@@ -1,0 +1,160 @@
+11808	Lancer la quête ({0})
+11809	Annuler
+11810	Pas assez d'argent
+11811	Stockage
+11812	Déposez les objets de votre caravane dans la réserve de votre faction. Les réserves de faction sont partagées entre tous les avant-postes de la faction et conservent leur contenu même si vous n'êtes plus engagé.
+11813	Service de capsules de largage
+11814	Utilisez le service de capsules de largage de cette faction pour voyager par les airs ! Gratuit.
+11815	Cette faction prend en charge vos frais de voyage.
+11816	Inventaire du stockage
+11817	Inventaire de la caravane
+11818	Stimulant Nérotonine-2
+11819	Vous n'avez pas les moyens de payer ce service.
+11820	Injection de Nérotonine-2 qui soigne instantanément tous les problèmes médicaux de votre caravane. Gratuit.
+11821	Options d'engagement actives
+11822	Salaire
+11823	Vous pouvez réclamer un paiement à cette faction tous les 7 jours.
+11824	Provisions
+11825	Les provisions ajoutent à l'inventaire de votre caravane toutes les 24 heures :\n\n- ×30 caviar\n- ×5 vin rouge\n- ×10 médicaments de monde-joyau\n- ×4 pilules de Nérotonine-8B
+11826	Dotation V.O.I.D.
+11827	La dotation V.O.I.D. ajoute à l'inventaire de votre caravane tous les 30 jours :\n\n- ×1 Dusk Razor\n- ×1 Dusk Enforcer\n- ×1 Dusk Striker\n- ×3 casques V.O.I.D.\n- ×3 V.O.I.D. Reactive\n- ×3 peaux Voidtech
+11828	Dotation Voidtech
+11829	La dotation Voidtech ajoute à l'inventaire de votre caravane tous les 14 jours :\n\n- ×1 ensemble complet d'organes Voidtech\n- ×1 ensemble complet de membres Voidtech\n- ×1 ensemble complet d'implants série X\n- ×1 implant du diable\n- ×1 implant volatil\n- ×1 implant de calamité\n- ×1 implant de célérité\n- ×1 implant de polyvalence\n- ×1 implant de maîtrise\n- ×1 sérum super séducteur\n- ×1 antidouleur\n- ×2 cellules d'énergie Voidtech
+11830	Entraînement : survie avancée
+11831	Entraînez votre caravane avec une réalité virtuelle très avancée et une stimulation cérébrale renforcée qui plonge vos pions dans un scénario post-apocalyptique.\n\nCette option entraîne toutes les compétences des membres de votre caravane.\n\nLe gain d'expérience horaire s'arrête quand cette faction se repose la nuit.
+11832	Livrer
+11833	Livrer des criminels au Conseil de V.O.I.D. pour qu'ils soient traités.
+11834	Vaisseau-mère
+11835	Renforts
+11836	Demander des renforts à la faction où vous êtes engagé. Le nombre de troupes envoyées dépend de vos relations actuelles.
+11837	Vous allez partir et dénoncer V.O.I.D.\n\n(-100 de relations)
+11838	Démissionnaire
+11839	Démissionner
+11840	Vous avez quitté {FACTION_name}\n\nIl y aura des conséquences. (-100 de relations)
+11841	quitter cette faction
+11842	Colonie du joueur requise
+11843	impossible d'entrer car vous êtes engagé auprès de leur ennemi, {HOSTILEFACTION_name}
+11844	Vous ne pouvez pas commercer avec cette faction. Vous n'avez rien à faire ici.
+11845	Vous n'avez rien à offrir à cette faction. Vous n'avez rien à faire ici.
+11846	Exilé
+11847	Un ordre d'excommunication de {FACTION_name} a été autorisé par le Conseil. Vous avez été exilé. Vous ne pourrez jamais revenir.
+11848	Promouvoir
+11849	Promouvoir l'un de vos pions au rôle de conseiller
+11850	Pour être promu, l'un de vos colons doit satisfaire les exigences de compétences suivantes :\n{0}
+11851	Dotation de conseiller
+11852	La dotation de conseiller ajoute à l'inventaire de votre caravane tous les 30 jours :\n\n- ×1 Dusk MAG\n- ×1 casque V.O.I.D.\n- ×1 V.O.I.D. Reactive\n- ×1 peau Voidtech\n- ×1 combinaison Voidtech\n- ×1 ensemble complet d'implants d'élite (sauf Dawn)\n- ×1 ensemble complet d'implants épiques\n- ×1 implant œil de chat\n- ×1 implant de destruction\n- ×1 implant ambre\n- ×1 implant de génie\n- ×1 implant de données\n- ×1 implant de ravage\n- ×1 implant Nérotonine-V\n- ×1 implant Nérotonine-2B\n- ×75 000 pièces d'argent\n- ×3 cellules d'énergie Voidtech\n- ×2 chimioréacteurs infinis
+11853	{PAWN_nameDef} a mangé de la chair contaminée. Le virus N-4 s'est installé.
+11854	L'infection N-4 de {PAWN_nameDef} a atteint le stade {1}.
+11855	N-4 terminal
+11856	L'infection N-4 de {PAWN_nameDef} est arrivée à son terme. Le pion est perdu dans la rage et le restera jusqu'à ce que l'infection disparaisse. Seul un sérum de Nérotonine-2b ou de Nérotonine-4b peut le ramener.\n\nS'il meurt dans cet état, le corps se transformera.
+11857	Terminal. Les soins n'aident plus ; seul un sérum de Nérotonine peut l'éliminer. Si l'hôte meurt, le corps se transformera.
+11858	Mutation N-4
+11859	Le corps de {0} a éclaté. Un {1} en est sorti.
+11860	Contaminé par le virus N-4. En manger, cru ou en repas, fait monter une infection N-4.
+11861	Un infecté N-4b est ressuscité.
+11862	{PAWN_nameDef} est ressuscité.
+11863	repousse de {0}
+11864	\nCroissance : {0}. Environ {1} restant.
+11865	{1} de {PAWN_nameDef} a repoussé.
+11866	Garantir les garnisons des bases V.O.I.D.
+11867	Quand une base V.O.I.D. est générée, les pions qui n'ont pas pu être placés (par exemple à cause de tourelles) sont déplacés vers la case libre la plus proche, les pions coincés dans des bâtiments sont libérés, et une base qui a encore trop peu de défenseurs est complétée. Désactivez pour retrouver l'ancien comportement.
+11868	Volume de respiration du Traqueur apprivoisé
+11869	Volume d'un Traqueur quand il ne vous est pas hostile (apprivoisé ou allié). Mettez 0 % pour le rendre totalement silencieux. Les Traqueurs hostiles ne sont pas affectés.
+11870	Couper l'ambiance près d'un Traqueur hostile
+11871	Tant qu'un Traqueur hostile est sur la carte, les sons d'ambiance sont atténués pour que sa respiration ressorte. Les Traqueurs apprivoisés ne font jamais cela. Désactivez pour garder une ambiance normale en permanence.
+11872	Tactiques V.O.I.D. plus intelligentes
+11873	Les tireurs V.O.I.D. gravement blessés se replient hors de la ligne de vue ennemie vers les leurs, se bandent et reviennent au combat. Les soldats isolés, au corps à corps ou avec un ennemi déjà sur eux continuent de se battre. Désactivez pour le comportement simple.
+11874	Taille des garnisons V.O.I.D.
+11875	Nombre de défenseurs d'une base V.O.I.D. nouvellement générée. 100 % par défaut ; baissez-le si les cartes des bases chargent lentement ou tournent mal sur votre machine, augmentez-le pour un combat plus difficile. Les bases existantes ne changent pas.
+11876	Effets de particules du fusil Gauss
+11877	Éclair de bouche, traînée et étincelles d'impact quand un fusil Gauss tire et touche. Désactivez si vous en tirez beaucoup à la fois et constatez des ralentissements.
+11878	Pas, fumée et grognements des monstres
+11879	Poussière et fumée soulevées par les grands monstres, sons de pas et de grognements, et effets supplémentaires de coups et de frappes. Désactivez pour la seule animation de base.
+11880	Volume des sons des monstres
+11881	Règle le volume des pas, grognements et attaques ajoutés par ce mod.
+11882	Tremblement d'écran des pas
+11883	Intensité du tremblement de l'écran quand un géant passe. L'option de tremblement d'écran du jeu s'applique en plus. Mettez 0 % pour aucun.
+11884	!CACHÉ! décomposition rapide des cadavres
+11885	acide
+11886	{0} a été dissous par l'acide.
+11887	résidu d'acide
+11888	acide volatil
+11889	brûlure acide
+11890	une brûlure acide
+11891	Une brûlure acide.
+11892	cicatrice de brûlure
+11893	Brûlé
+11894	Calciné
+11895	Nous avons le contrôle.
+11896	survivant de l'apocalypse
+11897	survivant
+11898	[PAWN_nameDef] a grandi parmi les nombreux survivants de la catastrophique épidémie de Nérotonine-4. [PAWN_pronoun] a vécu dans l'un des nombreux avant-postes de Fairview, migrant de Holdout jusqu'au dernier bunker Secronom.\n\n[PAWN_nameDef] a vu bien des horreurs et a dû endurer chaque jour la perte d'amis et de proches, tout en combattant la horde sans fin de créatures infectées au-delà des murs de la ville intérieure.\n\nTrès jeune, [PAWN_nameDef] a appris à marchander, tout en devant se battre pour ne pas mourir de faim quand le pillage n'était pas possible et que les cultures poussaient trop lentement.
+11899	pillard du couloir de la mort
+11900	couloir de la mort
+11901	[PAWN_nameDef] était un récupérateur en pleine épidémie de Nérotonine-4. [PAWN_pronoun] a croisé plusieurs créatures dangereuses et perdu beaucoup de camarades pendant sa vie de survivant. On le connaissait surtout pour l'une des tâches les plus dangereuses de la ville intérieure : piller les zones violettes du « couloir de la mort », occupées par des souches évoluées du virus.\n\nTrès jeune, [PAWN_nameDef] a dû aiguiser sa langue et ses relations, en plus de ses capacités de combat, pour continuer à nourrir sa famille.
+11902	survivant d'élite
+11903	élite
+11904	[PAWN_nameDef] a été recruté par une mystérieuse organisation apparue parmi les flammes et les monceaux de corps de la ville intérieure. [PAWN_pronoun] n'avait pas demandé à la rejoindre : on l'y a invité. Dès lors, sa vie a changé à jamais. Le clan avait accès à l'arsenal le plus puissant de leur monde, l'équipement Dusk. Il manipulait aussi le marché pour accumuler des masses de ressources pendant que les autres survivants survivaient à peine en pillant la ville intérieure.\n\n[PAWN_nameDef] a été formé à toutes les compétences que chaque membre du clan pouvait offrir, et a appris bien plus vite que la normale grâce à des implants. Le clan a trouvé le moyen de quitter la planète après avoir redéveloppé le vol spatial dans le plus grand secret, à l'insu des récupérateurs qui ne pensaient qu'à survivre.
+11905	champion Dusk
+11906	[PAWN_nameDef] a participé à une compétition appelée « meilleur survivant » lors d'un événement Dusk à Fairview. [PAWN_pronoun] l'a remportée après avoir perdu plusieurs amis et membres de son clan, en traversant d'innombrables hordes d'infectés N-4 dans les terres désolées et en combattant d'autres clans qui convoitaient eux aussi le très recherché équipement Dusk.\n\n[PAWN_nameDef] a ensuite été recruté par une mystérieuse organisation pour ses talents, et ces souvenirs ne le quitteront jamais.
+11907	balle .50 BMG
+11908	balle 14,5x114 mm
+11909	fusil GAUSS
+11910	rayon laser
+11911	balle .40 SW
+11912	balle .45 ACP
+11913	balle .45 ACP (perforante)
+11914	balle 9x19 mm Parabellum
+11915	balle 9x18 mm Makarov
+11916	balle 9x19 mm Parabellum (perforante)
+11917	balle 4,6x30 mm
+11918	balle 5,7x28 mm
+11919	balle .50 AE
+11920	balle 7,62x25 mm Tokarev
+11921	balle 7,62x38 mmR
+11922	balle .454 Casull
+11923	balle .44 Magnum
+11924	balle .45 Colt
+11925	balle .38 Special
+11926	balle .357 Magnum
+11927	balle 5,45x39 mm
+11928	balle .300 AAC Blackout
+11929	balle .380
+11930	balle .32 ACP
+11931	décharge de calibre 12
+11932	décharge 23x75 mmR
+11933	balle 7,62x54 mmR
+11934	balle 7,62x51 mm OTAN
+11935	balle 7,62x39R
+11936	balle .223 Remington
+11937	balle 5,56x45 mm
+11938	balle .303 British
+11939	balle 8 mm Mauser
+11940	balle 7x64 mm
+11941	balle 9x39 mm SP-6
+11942	balle 5,8x42 mm
+11943	balle 7,62 OTAN
+11944	balle .308 Winchester
+11945	balle .338 Lapua Magnum
+11946	balle .408 Cheyenne Tactical
+11947	balle 12,7x108 mm
+11948	chambre d'hibernation
+11949	Une chambre d'hibernation pour sujets fraîchement convertis à l'infection N-4. Elle réveille périodiquement les créatures.
+11950	chambre volatile
+11951	Une chambre volatile pour sujets fraîchement convertis à l'infection N-4. Elle réveille périodiquement les créatures.
+11952	chambre de renaissance
+11953	Une chambre de renaissance pour sujets fraîchement convertis à l'infection N-4. Elle réveille périodiquement les créatures.
+11954	Longshot PP-10
+11955	Le Longshot PP-10, chambré pour la cartouche antimatériel 14,5x115 mm. Ce fusil est construit à partir de pièces d'Ironsight 33-F, grandement améliorées par les meilleurs ingénieurs et armuriers survivants de Fairview. Son développement, comme celui du Wraith Cannon, a été financé par les factions les plus puissantes de la ville intérieure.
+11956	baïonnette
+11957	Wraith Cannon
+11958	Le Wraith Cannon « illimité », chambré pour la cartouche antimatériel 14,5x115 mm. Basé sur les plans d'origine de la mitrailleuse Gatling, c'est la dernière arme créée par le voyageur entre les mondes connu seulement sous le nom d'« AdminPwn », avant qu'il ne s'échappe du monde mourant où il était piégé et où cette arme est née. Il a utilisé des ressources de niveau ultratech de ses réserves personnelles pour doter l'arme d'un système interne d'autoréplication des munitions, d'où son surnom de Wraith Cannon « illimité ».\n\nCe minigun est entré dans l'histoire post-épidémie en devenant la première arme à surpasser le GAU-19 dans le monde clos de Fairview. Il a été développé par les efforts conjoints des ingénieurs et armuriers survivants pour armer les survivants les plus puissants de la ville intérieure face à la menace des Devil Hounds.\n\nOn l'a nommé « Wraith Cannon » car les premiers essais ont été menés contre les variantes Wraith de la Nérotonine type 4.
+11959	pointes de canon
+11960	canon lourd
+11961	GAU-19
+11962	Le GAU-19/A est conçu pour utiliser les munitions OTAN standard de calibre .50 à maillons M9. La cadence de tir est réglable à 1 000 ou 2 000 coups par minute. La version du kit d'armement Humvee tire à 1 300 coups par minute. La force de recul moyenne est de 1,7 kN, 2,2 kN ou 2,8 kN selon la cadence.
+11963	canons
+11964	Dusk MAG
+11965	Le Dusk MAG, une mitrailleuse lourde portative chambrée en 12,7x99 mm.\n\nFaisant partie de l'ensemble Dusk, ces armes rares sont entourées de mystère. La légende dit qu'avant que leurs plans ne soient débloqués pour la reproduction, le seul moyen de les obtenir était de gagner un sport sanglant de survivants dans un ancien monde perdu à cause d'une épidémie virale, le monde clos de Fairview. Un voyageur entre les mondes connu seulement sous le nom d'« AdminPwn » est l'auteur reconnu de l'ensemble Dusk, et c'est lui qui choisissait à qui remettre l'équipement dans la ville intérieure de Fairview.
+11966	corpse blaster
+11967	Un fusil à pompe semi-automatique grotesque, fabriqué à partir des restes conservés des « morts-vivants » N-4. Il utilise des cartouches de calibre 10. Selon les survivants qui l'ont vu à l'œuvre, on entend encore les cris des morts-vivants quand on tire avec.
