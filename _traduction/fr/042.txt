@@ -1,0 +1,82 @@
+4981	Je connais mon avenir, et il s'annonce bien !
+4982	Esclave psychique
+4983	Euuuh euuuh aaaaah
+4984	équipement en eltex
+4985	Confectionner et fabriquer des vêtements complexes en eltex, capables d'améliorer la concentration psychique de vos psylanceurs, ainsi qu'un bâton imprégné d'eltex.
+4986	équipement de lanceur
+4987	Fabriquer des vêtements, armures et équipements simples de psylanceur avec de l'eltex.
+4988	prédiction
+4989	a offert de l'eltex
+4990	a vendu de l'eltex
+4991	groupe
+4992	archotechnologie
+4993	science
+4994	richesse
+4995	esclave psychique
+4996	Asservissement psychique causé par une influence mentale incroyablement forte. Les esclaves psychiques n'ont besoin ni de dormir ni de loisirs, mais ne peuvent ni effectuer de travail qualifié ni avoir d'interactions sociales.
+4997	Quête expirée : [resolvedQuestName]
+4998	embraseur
+4999	archotechniste
+5000	seigneur de guerre
+5001	protecteur
+5002	orateur sauvage
+5003	embraseur
+5004	façonneur de givre
+5005	seigneur statique
+5006	parole de confiance
+5007	Parler au prisonnier en utilisant la suggestion psychique pour réduire sa résistance au recrutement. Ce psysort ne peut que réduire la résistance d'un prisonnier, pas le recruter.
+5008	parole de productivité
+5009	Des paroles de motivation accompagnées d'un coup de fouet au métabolisme font de la cible touchée un membre plus productif de la société pendant quelques jours. Considéré comme une action hostile ; la durée dépend de la sensibilité psychique de la cible.
+5010	impulsion aveuglante
+5011	Provoque du bruit dans les centres visuels du cerveau, brouillant la vue de tous ceux près du point ciblé. Dure une demi-minute, selon la sensibilité psychique.
+5012	parole d'alliance
+5013	Prononcer des paroles d'amitié et d'avantages à une cible proche grâce à la suggestion psychique, pour l'amener à améliorer ses relations. Inefficace contre l'hostilité ; plus efficace avec une sensibilité psychique élevée.
+5014	Crée une sphère de suggestion psychique autour du lanceur, liant tous les pions à l'intérieur au lanceur et permettant à tout psysort « Parole de » à cible unique d'affecter tous les autres. L'effet prend fin quand les personnes liées sortent de la portée.
+5015	parole de douleur
+5016	Provoque du bruit dans les centres de la douleur du cerveau de la cible et surstimule ses terminaisons nerveuses, selon sa sensibilité psychique.
+5017	brisure mentale
+5018	À l'aide d'un bruit psychique harmonique concentré, lobotomise la cible et en fait un esclave psychique docile et infatigable. Très mal vu par son ancienne faction.
+5019	parole de protection
+5020	À l'aide d'un bruit psychique harmonique, modifie physiquement le corps de la cible pour le rendre plus solide et résistant aux dégâts. Dure longtemps ; dépend de la sensibilité psychique du lanceur.
+5021	drainer la psyessence
+5022	En ciblant un pion à terre doué psychiquement, provoque un intense bruit psychique harmonique qui liquéfie sa chair et la convertit en psyessence absorbée par le lanceur comme son propre talent psychique accumulé. Les derniers instants de la désintégration psychique seront ressentis par tous à des kilomètres à la ronde, avec des conséquences diplomatiques auprès de toutes les factions.
+5023	hallucination de masse
+5024	Une énorme vague de suggestion psychique persuade les pions proches que les pièces sont absolument les meilleures possibles. Le lanceur tombe dans le coma et l'effet dure cinq jours.
+5025	fardeau
+5026	Ralentit brièvement la cible en inhibant l'activité motrice du cerveau. Considéré comme une action hostile ; dépend de la sensibilité psychique de la cible.
+5027	étourdissement
+5028	Perturbe momentanément les fonctions motrices du cerveau de la cible, l'empêchant de bouger. Dure quelques secondes ; considéré comme une action hostile.
+5029	Choque psychiquement l'esprit de la cible avec des images chaotiques, bloquant toute perception cohérente et la plongeant dans un état de choc psychique. Risque de lésions cérébrales ; ouvertement hostile.
+5030	déversement de chaleur neurale
+5031	Déverse instantanément toute votre chaleur neurale dans un allié conscient. Effet secondaire : la cible tombe dans un coma invalidant mais sans danger pendant environ une journée. La cible doit accepter activement l'invasion psychique, donc seuls des alliés conscients peuvent être ciblés.
+5032	berserk
+5033	Provoque une psychose berserk dans l'esprit de la cible, qui attaque tous ceux qui l'entourent. Elle retrouve la raison après 15 secondes, selon sa sensibilité psychique.
+5034	déversement de chaleur agressif
+5035	Déverse instantanément toute votre chaleur neurale dans une cible, qui explose avec une zone d'effet proportionnelle à la chaleur perdue. Une belle déclaration de guerre.
+5036	impulsion berserk
+5037	Génère une vague de rage incontrôlable chez tous ceux qui sont près du point ciblé. Considéré comme un acte d'agression manifeste ; dure plusieurs secondes.
+5038	Crée autour du lanceur une énorme aura d'onde psychique réglée sur les ennemis, qui les rend fréquemment fous jusqu'à ce qu'ils surmontent leur crise. La durée dépend de la sensibilité psychique du lanceur.
+5039	détonation de chaleur neurale
+5040	Déverse efficacement mais sans distinction toute la chaleur neurale du lanceur dans une explosion à distance de lui, dont la taille dépend de la chaleur perdue.
+5041	neuroséisme
+5042	Trouve une discontinuité dans le champ psychique et la déplie, libérant une énorme quantité d'énergie psychique. Toutes les créatures à portée mais hors du cercle intérieur de sécurité deviennent violemment folles. Le lancement nécessite 12 secondes de méditation, après quoi le lanceur tombe dans un coma psychique. Les échos troublants du neuroséisme infligeront de la douleur à tous à des kilomètres à la ronde, avec des conséquences diplomatiques auprès de toutes les factions.
+5043	saut temporel végétal
+5044	Fait pousser toutes les plantes dans un rayon autour du lanceur, avançant leur maturité de l'équivalent de 7 jours. Vieillit biologiquement le lanceur d'un an.
+5045	méditation de saut temporel
+5046	Plonge le lanceur dans un coma volontaire pendant lequel il gagne beaucoup d'expérience pour son prochain niveau de psysort et récupère toute sa psyconcentration. Vieillit biologiquement le lanceur de cinq ans.
+5047	parole de prédiction
+5048	Des murmures psychiques sur l'avenir. Les pions de la colonie sont inspirés, les neutres et alliés améliorent leurs relations, les prisonniers perdent leur résistance et les ennemis fuient leur funeste destin. Vieillit biologiquement le lanceur d'un an.
+5049	saut temporel d'artisanat
+5050	Grâce à un saut temporel très précis, amène l'objet voulu à son état terminé, comme si son créateur avait continué à y travailler. Vieillit biologiquement le lanceur d'un an.
+5051	vieillissement
+5052	Siphonne très inefficacement la force vitale d'une cible vivante, rajeunissant le lanceur de 2 ans et vieillissant la cible de 10 ans. Séquelles très invalidantes pour la victime ; considéré comme une action hostile par les alliés.
+5053	pause de raid
+5054	Selon la sensibilité psychique du lanceur, ralentit tous les pillards de la carte jusqu'à l'arrêt complet pendant jusqu'à cinq minutes. Attaquer un seul pillard affecté les remet tous en action.
+5055	saut temporel saisonnier
+5056	Plonge toute la planète dans un ralentissement psychique d'une saison, ce qui revient à sauter une saison. Effet quasi instantané, très éprouvant : le lanceur tombe dans le coma et vieillit biologiquement d'un an.
+5057	Comprime psychiquement l'écoulement du temps dans une zone. Les créatures vivantes vieillissent rapidement, les plantes s'épanouissent puis fanent, et les structures commencent à se désagréger sous cette contrainte étrange.
+5058	inversion temporelle
+5059	Transfère inefficacement de la force vitale à une cible vivante, vieillissant le lanceur de 5 ans et rajeunissant la cible de 10 ans. A un âge minimum, retire les malus liés à l'âge et plonge le lanceur dans le coma.
+5060	séisme temporel
+5061	Trouve une discontinuité dans le champ psychique et la comprime, libérant une énorme perturbation temporelle. Toutes les créatures à portée mais hors du cercle intérieur de sécurité vieillissent rapidement et les structures se déforment. Le lancement nécessite 20 secondes de méditation, après quoi le lanceur tombe dans un coma psychique. Les échos troublants du séisme temporel infligeront de la douleur à tous à des kilomètres à la ronde, avec des conséquences diplomatiques auprès de toutes les factions.
+5062	Lance un orbe de flammes condensées, semblable à une grenade, qui explose à l'impact. La portée dépend de la sensibilité psychique du lanceur.
