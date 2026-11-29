@@ -1,0 +1,63 @@
+5198	saut lointain
+5199	Fait sauter le lanceur, ainsi que tous ceux qui se tiennent près de lui, vers un allié consentant situé au loin. Cela peut envoyer des gens à l'autre bout de la planète ; les personnes téléportées apparaissent toujours près d'un allié aléatoire sur la carte ciblée et sont étourdies quelques secondes par le voyage.
+5200	Projette un faible éclair qui frappe une petite zone ciblée, à une distance qui dépend de la sensibilité psychique. Brûle en cas de coup direct et inflige des dégâts IEM de zone.
+5201	Tire sur une cible un éclair vivant qui peut se propager aux cibles proches, en nombre dépendant de la sensibilité psychique. Inflige de légères brûlures et des dégâts IEM.
+5202	coup de foudre
+5203	Invoque un éclair qui frappe une cible, infligeant des brûlures en cas de coup direct et des dégâts IEM sur une zone plus large. Le rayon d'impact dépend de la sensibilité psychique du lanceur, jusqu'à 12 cases maximum.
+5204	Le lanceur désigne une cible proche qui reçoit une aura d'électricité déferlante, infligeant des effets IEM à tout élément étranger qu'elle approche, y compris structures, pions et objets électriques.
+5205	Règle avec soin et délicatesse un flux d'électricité vers une batterie touchée pour la charger de 100 kW, soit l'équivalent de 100 Wj/s. La durée de charge dépend de la sensibilité psychique du lanceur.
+5206	Le lanceur comprime une boule d'électricité condensée qui se déplace lentement vers un endroit désigné. Quelques secondes après sa libération, elle commence à décharger des éclairs vivants sur les cibles environnantes.
+5207	impulsion statique
+5208	Le lanceur décharge une tension énorme dans l'air ambiant, provoquant une explosion IEM dans un immense rayon, par ailleurs inoffensive.
+5209	Fait apparaître un vortex béant d'électricité à haute tension, redirigé par porte de saut depuis une tempête de nébuleuse, sur une zone ciblée à large effet. Gêne fortement les déplacements et la manipulation, avec un effet maximal au centre.
+5210	Le lanceur change de force la météo, grâce à des portes de saut à pression différentielle étendues, en une averse accompagnée de vents d'ouragan qui dure tant qu'il supporte l'accumulation de chaleur, et qu'il peut arrêter instantanément à volonté. Les personnes à l'extérieur subissent des limitations de plus en plus sévères de la vue, des déplacements et de la manipulation, jusqu'à l'arrêt complet.
+5211	Utilise des portes de saut à pression différentielle concentrées dans l'atmosphère pour générer une tempête d'éclairs localisée. La tempête frappe la zone d'éclairs pendant un moment avant de se dissiper.
+5212	enchanter la qualité
+5213	Manipule psychiquement un objet ou une structure pour améliorer sa qualité. La qualité maximale dépend de la sensibilité psychique.
+5214	réparer
+5215	Manipule psychiquement un objet ou une structure pour restaurer son état. Nécessite une sensibilité psychique élevée pour une restauration significative.
+5216	invoquer des perles de chaleur
+5217	Convertit la chaleur neurale du lanceur en perles métaphysiques compressées. Totalement inoffensives, mais elles déversent une énorme quantité de chaleur neurale dans une petite zone quand elles se brisent.
+5218	Soumet une zone à une interférence psychique, reconfigurant temporairement jusqu'à 3 systèmes d'armes automatisés pour protéger le lanceur et ses alliés. La durée dépend de la sensibilité psychique du lanceur.
+5219	Modifie métaphysiquement l'alimentation de l'équipement désigné pour qu'il puise directement son énergie dans les fluctuations de l'écume quantique pendant quelques jours. La durée dépend de la sensibilité psychique.
+5220	Comprime une partie de la tolérance à la chaleur neurale du lanceur en cristaux métaphysiques, puis les implante dans un morceau de roche. Crée une construction capable de tâches simples. Briser les cristaux restaure la tolérance à la chaleur.
+5221	Comprime une partie de la tolérance à la chaleur neurale du lanceur en cristaux métaphysiques, puis les implante dans des scories d'acier. Crée une construction qui protège le lanceur. Briser les cristaux restaure la tolérance à la chaleur.
+5222	fabriquer un psyanneau
+5223	Modifie psychiquement un morceau d'eltex pour lui donner la forme d'un anneau imprégné du savoir de psysort du lanceur. Porté par un autre psylanceur, il lui permet temporairement d'utiliser ce savoir pour lancer le psysort stocké sans entraînement.
+5224	parole de progrès
+5225	Prononcer des paroles qui encouragent la résolution de problèmes tout en surchargeant psychiquement l'esprit de la cible d'intuitions vives. La cible bénéficie d'une vitesse de recherche et d'un gain de compétences intellectuelles doublés pendant 5 jours, selon sa sensibilité psychique.
+5226	rétro-ingénierie
+5227	Manipule psychiquement un objet ou une structure pour en apprendre l'histoire et les principes, en le détruisant au passage. Extrêmement éprouvant : le lanceur tombe dans un coma temporaire.
+5228	accélération
+5229	Augmente psychiquement les fibres musculaires, ligaments et articulations des jambes du lanceur, triplant sa vitesse de déplacement pendant environ deux minutes, selon sa sensibilité psychique.
+5230	Augmente psychiquement les fibres musculaires, ligaments et articulations des bras du lanceur, doublant sa vitesse d'attaque au corps à corps pendant environ deux minutes, selon sa sensibilité psychique.
+5231	Augmente psychiquement les mains, les yeux et la vitesse de réaction du lanceur, réduisant de 80 % le temps de recharge de ses attaques à distance pendant environ deux minutes, selon sa sensibilité psychique.
+5232	bond puissant
+5233	Renforce considérablement les jambes, les pieds et la colonne du lanceur pour lui permettre de bondir sur de grandes distances et d'atterrir sans blessure ; la distance augmente avec sa sensibilité psychique.
+5234	montée d'adrénaline
+5235	Provoque psychiquement une montée d'adrénaline chez le lanceur, bloquant toute douleur et améliorant sa vue, son ouïe et ses déplacements. Dure environ trente secondes selon sa sensibilité psychique.
+5236	frénésie contrôlée
+5237	Augmente psychiquement les prouesses et les pulsions meurtrières du lanceur, doublant ses dégâts avec toutes les armes. Chaque victime réduit sa chaleur de 10 et réinitialise la durée de la frénésie.
+5238	Projette pendant quelques instants une aura psychique qui permet au lanceur de modifier la trajectoire de ses balles, doublant en pratique la portée de son arme et garantissant chaque tir pendant la durée. La durée dépend de la sensibilité psychique du lanceur.
+5239	appel
+5240	Ordonne psychiquement à la cible de s'approcher du lanceur.
+5241	saut meurtrier
+5242	Se téléporte jusqu'à la cible et porte un coup au corps à corps, affaibli ou renforcé par la compétence de corps à corps du lanceur. Si la cible est tuée, se téléporte gratuitement vers l'ennemi le plus proche et attaque à nouveau, jusqu'à ce qu'il n'y ait plus rien à tuer.
+5243	appel de masse
+5244	Ordonne psychiquement aux cibles d'une zone de s'approcher du lanceur.
+5245	labyrinthe de ronces
+5246	Imprègne une zone fertile d'énergie vitale chaotique, y faisant pousser des ronces qui fanent au bout de 12 heures.
+5247	explosion de cultures
+5248	Imprègne une zone fertile d'énergie vitale, y faisant pousser des cultures plantables dont la croissance dépend de la sensibilité psychique du lanceur.
+5249	parole des animaux
+5250	Apaise un animal grâce à la suggestion psychique, soit en calmant un animal enragé, soit en l'apprivoisant. Selon la sensibilité psychique du lanceur et la taille de l'animal, le psysort peut se retourner contre lui et rendre l'animal enragé.
+5251	impulsion de rage animale
+5252	Plonge les animaux d'une grande zone dans une rage meurtrière pendant une minute grâce à une impulsion psychique. Considéré comme une déclaration de guerre si cela affecte les animaux d'une caravane.
+5253	pousse d'arbres
+5254	Imprègne une zone fertile d'une puissante énergie vitale, y faisant pousser des arbres indigènes adultes. Le rayon effectif dépend de la sensibilité psychique, jusqu'à 8 cases maximum.
+5255	protéger les animaux
+5256	Génère sur tous les animaux de la colonie à portée des portes de saut sphériques qui envoient au loin tous les projectiles entrants et sortants au niveau du sol. Les personnes et les objets ne sont pas affectés ; la durée dépend de la sensibilité psychique du lanceur.
+5257	alliés animaux
+5258	Imprègne une grande zone d'une force vitale harmonique qui influence le comportement des animaux, les poussant à attaquer les ennemis du lanceur pendant une durée qui dépend de leur sensibilité psychique.
+5259	bouclier sacré
+5260	Génère sur un sanctuaire naturel une porte de saut sphérique qui envoie au loin tous les projectiles entrants et sortants, obus de mortier compris. Les personnes et les objets ne sont pas affectés ; la taille de la sphère dépend de celle du sanctuaire, et la durée de la sensibilité psychique du lanceur.
