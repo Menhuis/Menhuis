@@ -1,0 +1,167 @@
+8746	Rééquiper la meilleure arme disponible
+8747	Rééquiper automatiquement les armes même pendant un combat, quand le pion ne se bat pas activement.
+8748	Rééquiper pendant le combat
+8749	Interdire l'équipement automatique d'armes dangereuses (cocktails Molotov, grenades à fragmentation, lance-roquettes, etc.)
+8750	Ignorer les armes dangereuses
+8751	Interdire l'équipement automatique d'armes IEM (les pions n'envisagent de toute façon de les équiper que contre des mécanoïdes).
+8752	Ignorer les armes IEM
+8753	Garder les armes secondaires dans le bon inventaire au retour des caravanes. (Expérimental, implémenté par XT-0xFF sur GitHub)
+8754	Conserver les armes secondaires en caravane
+8755	Masquer les armes secondaires dans les fenêtres de caravane, pour éviter de les vendre par erreur. (Expérimental, implémenté par XT-0xFF sur GitHub)
+8756	Masquer les armes secondaires dans les fenêtres de caravane
+8757	Afficher des alertes pour les colons qui se souviennent d'armes secondaires qu'ils n'ont plus et ne peuvent pas remplacer.
+8758	Afficher les alertes d'armes secondaires manquantes
+8759	Jouer des sons lors du changement d'arme.
+8760	Jouer des sons
+8761	Afficher un gizmo d'outil de développement qui révèle l'état interne des pions sélectionnés.
+8762	Afficher le Brainscope
+8763	Autoriser l'utilisation d'armes normalement bloquées (armes à persona, armes biocodées, armes réservées à un rôle idéologique) - voir XKCD #1172
+8764	Autoriser les armes bloquées
+8765	La liste suppose une capacité de transport standard de 35 kg
+8766	La réduction de la chance d'apparition d'une arme secondaire pour chaque arme secondaire supplémentaire.
+8767	Réduction supplémentaire de chance d'apparition
+8768	La valeur maximale d'une arme secondaire, basée sur l'arme principale par défaut.
+8769	Multiplicateur de budget des armes secondaires
+8770	La réduction du budget pour chaque arme secondaire supplémentaire.
+8771	Réduction supplémentaire du budget
+8772	Le mode de préférence d'arme par défaut des pions contrôlés par le joueur.
+8773	Mode d'arme par défaut des colons
+8774	Le mode de préférence d'arme par défaut des pions PNJ.
+8775	Mode d'arme par défaut des PNJ
+8776	Distance
+8777	Corps à corps
+8778	Selon la compétence
+8779	Selon l'arme principale
+8780	En détresse
+8781	Au combat
+8782	Arme lâchée !
+8783	Arme lâchée ! ({0})
+8784	Pas un outil. {0} est incapable de violence.
+8785	Pas encore lié
+8786	comme outil
+8787	Utiliser les armes à distance.
+8788	Utiliser les armes selon sa compétence ou sa passion.
+8789	Utiliser les armes de corps à corps.
+8790	Clic gauche pour définir {0} comme arme à distance par défaut.\nClic droit pour lâcher {0}.
+8791	Clic gauche pour définir {0} comme arme de corps à corps préférée.\nClic droit pour lâcher {0}.
+8792	Clic gauche pour forcer l'utilisation de {0}.\nClic droit pour retirer {0} comme arme à distance par défaut.
+8793	Clic gauche pour forcer l'utilisation de {0}.\nClic droit pour retirer la préférence de corps à corps pour {0}.
+8794	Clic droit pour retirer l'utilisation forcée de {0}.
+8795	Clic gauche pour forcer l'utilisation de {0} jusqu'à la fin du combat.
+8796	Aucune interaction en mobilisation.
+8797	Clic gauche pour forcer le combat à mains nues.\nClic droit pour retirer le combat à mains nues comme option de corps à corps préférée.
+8798	Clic droit pour retirer l'utilisation forcée du combat à mains nues.
+8799	Clic gauche pour forcer le combat à mains nues jusqu'à la fin du combat.
+8800	Arme inutilisable
+8801	Utiliser {0} empêchera d'utiliser {1}.
+8802	Équiper {0} déséquipera l'arme secondaire {1}.
+8803	Impossible d'équiper {0} en main secondaire : il faut d'abord une arme principale à associer.
+8804	Impossible d'équiper {0} en main secondaire : {1} est une arme à deux mains.
+8805	Impossible d'équiper {0} en main secondaire : tient déjà {1}.
+8806	Clic gauche sur l'icône de main secondaire pour équiper {0} en main secondaire.
+8807	SS : lâcher des armes secondaires
+8808	Les armes secondaires sur fond gris sont dans l'inventaire d'un colon et utilisables. Clic droit pour les lâcher.
+8809	SS : préférence d'arme
+8810	L'utilisation des armes secondaires peut être configurée pour chaque colon. Les options sont :\nUtiliser les armes à distance\nUtiliser les armes pour lesquelles le colon a une passion ou une compétence\nUtiliser les armes de corps à corps
+8811	SS : contrôles avancés (distance)
+8812	Clic gauche sur une arme à distance portée pour la définir comme arme à distance par défaut. Si la préférence du colon est « distance » (ou « compétence » pour un colon plus doué à distance), c'est cette arme qu'il équipera hors combat actif. Elle servira aussi pour la chasse.\n\nCliquez à nouveau sur une arme à distance par défaut pour forcer son utilisation quelles que soient la portée et les DPS.\n\nClic droit pour retirer l'utilisation forcée / le statut par défaut.
+8813	SS : contrôles avancés (corps à corps)
+8814	Clic gauche sur une arme de corps à corps portée pour la définir comme arme préférée. Le colon utilisera toujours cette arme quand sa préférence est « corps à corps » (ou « compétence » pour un colon plus doué au corps à corps) et quand il est forcé au combat rapproché.\n\nCliquez à nouveau sur une arme de corps à corps préférée pour forcer son utilisation en permanence.\n\nClic droit pour retirer l'utilisation forcée / la préférence.
+8815	SS : contrôles avancés (mobilisé)
+8816	Clic gauche sur une arme portée en mobilisation pour forcer son utilisation jusqu'à la fin du combat.\n\nNotez que la plupart des changements d'équipement secondaire nécessitent que le pion ne soit pas mobilisé.
+8817	SS : perte d'armes
+8818	Selon les réglages, Simple Sidearms peut faire lâcher leurs armes aux colons dans diverses situations (par défaut, lors d'attaques au corps à corps). Pas d'inquiétude : vos colons récupéreront leurs armes après le combat.\n\nC'est une fonction personnalisable — consultez les réglages du mod pour en savoir plus.
+8819	rééquipe TargetA comme arme secondaire.
+8820	Aucune cible disponible
+8821	Les véhicules de la caravane doivent avoir du carburant.
+8822	Véhicules
+8823	Charger/décharger {0}
+8824	Décharger {0}
+8825	Charger {0}
+8826	Charger ou éjecter un {0}.
+8827	Charger un {0}
+8828	Décharger un {0}
+8829	Le véhicule est hors service, détruit ou trop endommagé et ne peut pas être chargé.
+8830	Objets spécifiques manquants. Il faut {1}x {2}, il n'y en a que {0}
+8831	Impossible de construire {0} par manque de ressources
+8832	objet volant
+8833	Emplacement chargé
+8834	multiplicateur de chance de blocage au corps à corps
+8835	La chance de blocage au corps à corps du porteur du bouclier est multipliée par cette valeur. Plus c'est élevé, mieux c'est.
+8836	multiplicateur de chance de blocage à distance
+8837	La chance de blocage à distance du porteur du bouclier est multipliée par cette valeur. Plus c'est élevé, mieux c'est.
+8838	absorption des dégâts
+8839	Pourcentage des dégâts d'une attaque bloquée absorbé par les points de vie du bouclier. Remarque : une attaque bloquée n'inflige aucun dégât au porteur du bouclier.
+8840	chance de blocage au bouclier au corps à corps
+8841	Chance de bloquer avec un bouclier une attaque au corps à corps qui aurait sinon touché.
+8842	chance de blocage au bouclier à distance
+8843	Chance de bloquer avec un bouclier une attaque à distance qui aurait sinon touché.
+8844	fatigue du bouclier
+8845	Fatigue du bouclier
+8846	Le produit est actuellement apporté en zone de stockage. Cliquez pour le déposer au sol.
+8847	Le produit est actuellement déposé au sol. Cliquez pour l'apporter en zone de stockage.
+8848	Copier seulement cette commande
+8849	Rompre le lien avec les autres commandes
+8850	Apporter à
+8851	Meilleure
+8852	null
+8853	Renommer la commande (laisser vide pour réinitialiser)
+8854	Commandes
+8855	Aucune restriction de colon
+8856	Réserver à
+8857	Réserver la tâche à un colon précis
+8858	L'artisan apportera le produit final à la zone de stockage indiquée
+8859	Copier le filtre
+8860	Copier les réglages du filtre d'ingrédients, pour les coller dans un filtre correspondant
+8861	Coller le filtre
+8862	Cliquez pour saisir une valeur au clavier
+8863	Compter dans toutes les zones de stockage
+8864	Compter dans
+8865	Seuls les objets de la zone de stockage indiquée comptent pour l'objectif.
+8866	Filtre des objets comptés :
+8867	Seuls les objets dans la plage de points de vie indiquée comptent pour l'objectif
+8868	Seuls les objets dans la plage de qualité indiquée comptent pour l'objectif
+8869	Correspondre aux ingrédients
+8870	Seuls les objets faits d'ingrédients du filtre d'ingrédients (colonne de droite) comptent pour l'objectif
+8871	Compter les vêtements des cadavres
+8872	Inclure les vêtements portés par les cadavres dans le décompte
+8873	Compter les absents
+8874	Compter aussi les objets des colons ou animaux partis en caravane, dans des capsules de transport, des caissons de cryosommeil ou autrement indisponibles
+8875	Compter des objets supplémentaires
+8876	Compter aussi ces produits :
+8877	Compter les objets installés
+8878	Compter aussi les objets installés comme bâtiments
+8879	Ouvrir la commande précédente de l'établi
+8880	Ouvrir la commande suivante de l'établi
+8881	Faire jusqu'à X
+8882	Utilisez Détails pour changer le mode de commande liée
+8883	Tout copier
+8884	Copier toutes les commandes de cet établi
+8885	Tout coller
+8886	Coller
+8887	Coller ici la ou les commandes copiées comme nouvelles commandes.
+8888	Coller avec lien
+8889	Coller la ou les commandes copiées et les lier aux originales. Les changements seront répercutés sur toutes les commandes liées.
+8890	Ancienne commande trouvée
+8891	migration vers le nouveau format
+8892	Ouvrir automatiquement les onglets commandes et stockage
+8893	Quand un établi (ou une zone de stockage) est sélectionné, son onglet commandes (ou stockage) s'ouvre immédiatement
+8894	Afficher le nombre d'objets dans le filtre
+8895	Affiche le nombre d'objets dans l'onglet ingrédients des détails de commande
+8896	Glisser pour réordonner les commandes
+8897	Si cela entre en conflit avec d'autres mods, vous pouvez désactiver le réordonnancement par glisser dans l'aperçu de l'établi
+8898	Coller tous les réglages (sauf le produit) de la commande copiée dans celle-ci
+8899	Synchroniser la suspension
+8900	Si activé, quand une commande liée est suspendue ou reprise, toutes les commandes liées prennent le même statut. (Remarque : activer ce réglage déclenche la synchronisation de toutes les tâches liées)
+8901	Déposer au sol par défaut
+8902	Les nouvelles commandes seront réglées sur « Déposer au sol » au lieu de « Apporter à la meilleure zone de stockage ».
+8903	Afficher des boutons d'interface supplémentaires
+8904	Affiche des boutons pour saisir au clavier les valeurs « quantité visée » et « niveau de reprise » dans les détails de commande. Désactivez si un mod ou une langue décale ces boutons.
+8905	Compter les ressources hors des zones de stockage
+8906	Un bug du jeu vanilla empêche de compter les « ressources » (repas, médicaments...) hors des zones de stockage. Activez cette option pour le corriger, ou désactivez-la si un autre mod s'en charge.
+8907	Compter les ressources portées par des non-humains
+8908	Un bug du jeu vanilla empêche de compter les « ressources » (repas, médicaments...) portées par des non-humains, comme les animaux ou mécas de transport, ou les animaux partis en caravane. Activez cette option pour le corriger.
+8909	Restreindre l'établi
+8910	Appliquer la restriction de cette commande à toutes les commandes de l'établi
+8911	Compter l'inventaire (compatibilité Pick Up And Haul)
+8912	Compter les objets dans l'inventaire des pions ou portés par eux. Option de compatibilité avec Pick Up And Haul.
