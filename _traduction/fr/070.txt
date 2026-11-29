@@ -1,0 +1,142 @@
+8288	<color=#FFD700>━━━ CONTRAT DE RECRUTEMENT ━━━</color>\n\nCandidat : <color=#FFD700>rang {0}</color> {1}\n\n<color=#888888>⚔ Un duel d'honneur — pas un combat à mort. La Guilde attend que son candidat revienne vivant, vaincu mais pas anéanti.</color>\n\nBriefing de mission :\nLa Guilde des aventuriers a entendu parler de la renommée croissante de votre colonie. Elle a désigné l'un des siens — un {1} aspirant de <color=#FFD700>rang {0}</color> — pour se mesurer à vos champions. Le candidat se rendra dans votre colonie pour vous défier en combat singulier.\n\nConditions de victoire :\n• Faire passer la santé globale du duelliste sous <color=#88FF88>{2} %</color> — il abandonnera.\n• Ou simplement le mettre à terre — un aventurier à terre concède le combat.\n\nSi le duel est remporté, le candidat <color=#88FF88>quittera la Guilde</color> et rejoindra votre faction, reconnaissant votre colonie comme son nouveau foyer.\n\n<color=#FF8888>⚠ Attention :</color> tuer le duelliste <color=#FF8888>nuira à votre réputation</color> auprès de la Guilde. Il est venu de bonne foi. Faites preuve de retenue.\n\n<color=#666666>— Guilde des aventuriers, bureau du recrutement</color>
+8289	[Guilde] Duel de recrutement : candidat de rang {0}
+8290	<color=#FFD700>━━━ CANDIDAT DÉSIGNÉ ━━━</color>\n\nUn {1} de <color=#FFD700>rang {0}</color> de la Guilde des aventuriers s'est porté volontaire pour se mesurer à votre colonie.\n\nSi vous le battez dans un combat honorable — en faisant passer sa santé sous <color=#88FF88>{2} %</color> ou simplement en le mettant à terre — il <color=#88FF88>abandonnera et vous rejoindra</color>.\n\n<color=#FF8888>Tuer le candidat nuira à votre réputation auprès de la Guilde.</color>\n\nOuvrez l'onglet des quêtes pour consulter le briefing complet et accepter le contrat.\n\n<color=#666666>— Guilde des aventuriers</color>
+8291	Le duelliste arrive
+8292	<color=#FFD700>━━━ DUEL ENGAGÉ ━━━</color>\n\n<color=#FFD700>{0}</color> (rang {1}) est arrivé au bord de votre carte et avance vers votre colonie, arme au poing.\n\nFaites passer sa santé <color=#88FF88>sous {2} %</color> ou mettez-le <color=#88FF88>à terre</color>, et il abandonnera.\n\n<color=#FF8888>Ne le tuez pas.</color> La Guilde observe.
+8293	Le duelliste abandonne
+8294	<color=#FFD700>━━━ DUEL REMPORTÉ ━━━</color>\n\n<color=#88FF88>{0}</color> baisse son arme et incline la tête.\n\n« Vous m'avez vaincu. Selon la coutume de la Guilde, je renonce à mon ancienne allégeance et rejoins votre colonie comme compagnon juré. »\n\nL'aventurier de <color=#FFD700>rang {1}</color> a <color=#88FF88>quitté la Guilde des aventuriers</color> et rejoint votre faction. La Guilde a pris note de la force de votre colonie : votre réputation s'est améliorée.\n\n<color=#666666>— Guilde des aventuriers</color>
+8295	Recrue tuée
+8296	<color=#FF4444>━━━ CANDIDAT TUÉ ━━━</color>\n\n<color=#FF8888>{0}</color> gît mort — tué avant d'avoir pu abandonner.\n\nLa Guilde des aventuriers ne prend pas à la légère la perte d'un candidat. La nouvelle se répandra dans chaque maison de la Guilde. Votre réputation auprès de la Guilde a baissé de <color=#FF8888>{1}</color>.\n\n<color=#666666>— Guilde des aventuriers, bureau du recrutement</color>
+8297	Candidat perdu
+8298	<color=#FFAA66>━━━ DUEL INTERROMPU ━━━</color>\n\n<color=#FFAA66>{0}</color> a été abattu par {1} avant que le duel ne soit tranché.\n\nLa Guilde pleure un candidat perdu, mais elle a vu qui a porté le coup. Votre réputation auprès de la Guilde est inchangée.\n\n<color=#666666>— Guilde des aventuriers, bureau du recrutement</color>
+8299	Le duelliste s'est retiré
+8300	<color=#FFAA66>━━━ DUEL ABANDONNÉ ━━━</color>\n\n{0} s'est désengagé et a quitté la carte avant que le duel ne soit tranché.\n\nLa Guilde est un peu déçue — un aventurier de la Guilde est censé mener un contrat à son terme. Votre réputation auprès de la Guilde a légèrement baissé.\n\n<color=#666666>— Guilde des aventuriers</color>
+8301	Duel de recrutement annulé
+8302	Le duelliste de la Guilde n'a pas pu atteindre votre colonie. L'occasion de recrutement est annulée.
+8303	Aucune colonie adaptée n'était disponible pour accueillir le duel de recrutement.
+8304	L'offre expire dans
+8305	S'il n'est pas accepté avant la fin de ce délai, le candidat retournera à la Guilde et l'occasion de recrutement sera perdue.
+8306	Temps pour vaincre le duelliste
+8307	Si le duelliste n'est pas vaincu dans ce délai, le contrat est perdu et votre réputation auprès de la Guilde en souffrira.
+8308	<color=#FFD700>Statut :</color> En attente d'acceptation — un candidat de la Guilde de rang {0} est prêt à se rendre dans votre colonie.
+8309	<color=#FFD700>Statut :</color> Duel en cours — <color=#FFD700>{0}</color> (rang {1}). Faites passer sa santé sous 40 % ou mettez-le à terre pour le recruter.
+8310	<color=#FF8888>Statut :</color> Le duelliste a été tué avant d'abandonner. Votre réputation auprès de la Guilde en a souffert.
+8311	<color=#888888>Duel terminé.</color>
+8312	[Guilde] La visite du héros
+8313	<color=#FFD700>━━━ COURRIER DU HÉROS ━━━</color>\n\nLa Guilde des aventuriers sollicite l'honneur d'un séjour dans votre colonie.\n\n<color=#FFD700>Arthur Excalibur</color>, le héros légendaire de rang SSS de la Guilde, se rendra dans votre colonie accompagné de trois de ses plus proches compagnons — le maître de la Guilde et deux de ses frères d'armes de rang S. Ils souhaitent se reposer, partager des histoires et constater par eux-mêmes l'essor de la colonie que leur Guilde considère désormais comme alliée.\n\nLa visite durera <color=#88FF88>3 jours</color>. Pendant ce temps :\n• Le héros et ses compagnons vivront comme des <color=#88FF88>invités</color> — ils mangeront votre nourriture, dormiront dans vos lits et circuleront librement.\n• <color=#FFD700>Gardez le héros de bonne humeur.</color> Si son humeur s'effondre, il partira, dégoûté.\n• <color=#FF4444>Ne levez pas la main sur lui.</color> Si le héros est blessé, la Guilde réagira.\n• <color=#FF0000>Ne le laissez pas mourir.</color> La Guilde jurera une vengeance de sang.\n\nSi la visite se passe bien, le héros vous récompensera généreusement et votre réputation auprès de la Guilde augmentera considérablement.\n\n<color=#666666>— Guilde des aventuriers, bureau du héros</color>
+8314	[Guilde] Le héros demande à vous rendre visite
+8315	<color=#FFD700>━━━ COURRIER DU HÉROS ━━━</color>\n\n<color=#FFD700>Arthur Excalibur</color>, le héros de rang SSS de la Guilde des aventuriers, demande à passer trois jours dans votre colonie en tant qu'invité d'honneur, accompagné du maître de la Guilde et de deux de ses compagnons de rang S.\n\nGardez-le satisfait pendant tout le séjour et vous serez richement récompensé. Laissez-le être blessé et la Guilde ne l'oubliera pas.\n\nOuvrez l'onglet des quêtes pour consulter le briefing complet et accepter le contrat.\n\n<color=#666666>— Guilde des aventuriers</color>
+8316	Le héros arrive
+8317	<color=#FFD700>━━━ DÉBUT DE LA VISITE DU HÉROS ━━━</color>\n\n<color=#FFD700>{0}</color> et ses trois compagnons sont arrivés aux abords de votre colonie. Ils resteront <color=#88FF88>3 jours</color>.\n\nGardez le héros heureux, nourri et en sécurité. Fournissez des lits d'invités, une nourriture correcte et un endroit propre pour se reposer.\n\n<color=#FF8888>Si son humeur s'effondre, ou s'il est blessé, la Guilde l'apprendra.</color>
+8318	Le héros repart satisfait
+8319	<color=#FFD700>━━━ VISITE TERMINÉE ━━━</color>\n\nLes trois jours sont écoulés. <color=#88FF88>{0}</color> salue votre colonie avant de partir.\n\n« Vous nous avez honorés. La Guilde se souviendra de cette colonie comme nous nous souvenons des grandes maisons d'autrefois. À la prochaine, mes amis. »\n\nUne lourde bourse d'<color=#88FF88>argent</color> et un cadeau d'adieu vous ont été laissés. Votre réputation auprès de la Guilde des aventuriers a considérablement augmenté.\n\n<color=#666666>— Guilde des aventuriers, bureau du héros</color>
+8320	Le héros part, dégoûté
+8321	<color=#FF8888>━━━ DÉPART ANTICIPÉ DU HÉROS ━━━</color>\n\n<color=#FF8888>{0}</color> ne supporte plus les conditions de son séjour. La nourriture, le logement, la saleté — quelle qu'en soit la cause, sa patience est à bout.\n\nIl rassemble ses compagnons et quitte la carte sans un mot. Votre réputation auprès de la Guilde a baissé.\n\n<color=#666666>— Guilde des aventuriers</color>
+8322	Le héros a été attaqué
+8323	<color=#FF4444>━━━ HÉROS BLESSÉ ━━━</color>\n\n<color=#FF8888>{0}</color> a été blessé sous votre toit. Selon la coutume de la Guilde, aucun mal ne doit jamais arriver à un héros chez un allié.\n\nLe héros et ses compagnons quittent la carte. Votre réputation auprès de la Guilde a énormément souffert.\n\n<color=#666666>— Guilde des aventuriers</color>
+8324	LE HÉROS EST TOMBÉ
+8325	<color=#FF0000>━━━ LE HÉROS EST MORT ━━━</color>\n\n<color=#FF0000>{0}</color> gît mort dans votre colonie.\n\nLa Guilde des aventuriers jure une vengeance de sang. Chaque maison de la Guilde connaîtra votre nom d'ici l'aube. La Guilde a déclaré une <color=#FF0000>guerre permanente</color> à votre colonie.\n\n<color=#666666>— Guilde des aventuriers</color>
+8326	Les compagnons du héros sont partis plus tôt
+8327	<color=#FFAA66>━━━ VISITE ÉCOURTÉE ━━━</color>\n\n<color=#FFAA66>{0}</color> et ses compagnons ont quitté votre colonie avant la fin de leur séjour.\n\nLa Guilde ne s'en offusque pas — mais la visite étant inachevée, il n'y a aucune récompense.\n\n<color=#666666>— Guilde des aventuriers</color>
+8328	Visite du héros annulée
+8329	Les compagnons du héros n'ont pas pu atteindre votre colonie. La visite est annulée.
+8330	Aucune colonie adaptée n'était disponible pour accueillir la visite du héros.
+8331	S'il n'est pas accepté avant la fin de ce délai, le héros et ses compagnons reporteront leur visite.
+8332	<color=#FFD700>Statut :</color> En attente d'acceptation — le héros et ses trois compagnons sont prêts à se rendre dans votre colonie.
+8333	<color=#FFD700>Statut :</color> Le héros <color=#FFD700>{0}</color> séjourne dans votre colonie. Temps restant : <color=#88FF88>{1}</color>.
+8334	<color=#888888>Visite terminée.</color>
+8335	tableau de la guilde
+8336	Un tableau d'affichage en bois agréé par la Guilde des aventuriers. Les colons peuvent y consulter et accepter les contrats quotidiens de la Guilde sans se rendre au Hall de la Guilde. Les annonces sont renouvelées une fois par jour.
+8337	aventurier
+8338	marchand de la guilde
+8339	maître de la guilde
+8340	héros
+8341	visite du héros
+8342	duel de recrutement de la guilde
+8343	duelliste de la guilde
+8344	Un aventurier solitaire qui défie la colonie pour prouver sa valeur. Utilisé en interne pour les duels de recrutement de la Guilde.
+8345	duellistes
+8346	guilde des aventuriers
+8347	Guilde des aventuriers
+8348	La Guilde des aventuriers — une confrérie internationale légendaire de chasseurs, de mages et de champions. Elle accepte des contrats contre des bêtes et des menaces capables de bouleverser le monde, et classe ses membres du modeste rang F au mythique rang SSS. La rumeur dit que son héros actuel s'appelle Arthur Excalibur.
+8349	aventuriers
+8350	Chimicarburant insuffisant dans le jetpack cœur-de-dragon (il faut au moins {0} de chimicarburant pour décoller).
+8351	Chimicarburant insuffisant : le saut propulsé du dragon nécessite {0} de chimicarburant ({1} restant).
+8352	Bloqué par la roche de montagne au-dessus.
+8353	Impossible de lancer un vol mondial vers la case actuelle.
+8354	Au-delà de la portée actuelle en chimicarburant (max {0} cases)
+8355	{0} cases ({1} / {2} chimicarburant)
+8356	Case de destination invalide.
+8357	La case de destination est infranchissable et n'a aucun site accessible.
+8358	Chimicarburant insuffisant : le vol nécessite {0} de chimicarburant, il n'en reste que {1}.
+8359	{0} a allumé le jetpack cœur-de-dragon et s'est élancé dans le ciel comme une comète écarlate ! ({1} de chimicarburant utilisé)
+8360	Le pilote du jetpack cœur-de-dragon a atterri.
+8361	Arrivé au-dessus de la destination.
+8362	Le pilote du jetpack cœur-de-dragon a atterri et formé une caravane.
+8363	Entrer sur la carte et atterrir
+8364	Descendre sur la carte locale à cette case.
+8365	Former une caravane
+8366	Former une caravane à cette case.
+8367	Le point d'atterrissage est bloqué ou sous de la roche de montagne.
+8368	Organe draconique : calme
+8369	Organe draconique : charge ({0}/{1})
+8370	Organe draconique : absorption draconique
+8371	Organe draconique : cœur-de-dragon
+8372	Organe d'énergie draconique : surrégime supersonique de la Comète
+8373	Impossible de plonger à travers un toit de montagne
+8374	Cavalier de tête
+8375	Tireur dorsal
+8376	Cavalier de selle arrière
+8377	Selle de carapace thoracique
+8378	Selle avant du thorax arrière
+8379	Selle arrière du thorax arrière
+8380	Impossible à utiliser en vol
+8381	Partie brisée ! Queue du Valstrax tranchée — une épine-coque de Valstrax est tombée sur le champ de bataille !
+8382	Butin rare ! Un orbe de dragon rouge s'est cristallisé de l'évent crânien brisé du Valstrax !
+8383	Partie brisée ! Aile-lance du Valstrax brisée — une aile-lance de Valstrax est tombée au sol !
+8384	Partie brisée ! Crête crânienne du Valstrax brisée — une épine-coque de Valstrax est tombée au sol !
+8385	Partie brisée ! Griffe avant du Valstrax brisée — une épine-coque de Valstrax est tombée au sol !
+8386	Valstrax abattu ! Un précieux orbe de dragon rouge est tombé sur le champ de bataille !
+8387	Sky Render : assaut du Valstrax
+8388	Une traînée écarlate flamboyante déchire le ciel — la Comète d'argent, le Valstrax, s'abat sur la colonie.
+8389	Point d'intérêt : pinacle en ruine
+8390	{READER} a étudié les renseignements sur le Valstrax et localisé le pinacle en ruine au-dessus des nuages.
+8391	Pinacle en ruine
+8392	Aucune case du monde adaptée à proximité
+8393	Sky Render : chasse terminée
+8394	La Guilde des chasseurs a validé votre mission réussie contre la Comète d'argent !
+8395	Perchoir des hauts rochers du Valstrax
+8396	Organe draconique : cœur-de-dragon ({0} s)
+8397	Cœur-de-dragon déjà actif ({0} s restantes)
+8398	Absorption draconique déjà en cours
+8399	Cœur-de-dragon inactif
+8400	Durée active du cœur-de-dragon : {0} s
+8401	Temps restant du cœur-de-dragon : {0} s
+8402	« Comète d'argent »
+8403	▲ Absorption draconique {0} % · Frappez le thorax pour provoquer un retour de flamme
+8404	▲ Absorption {0} % · Retour de flamme thoracique {1}/{2}
+8405	Crête
+8406	Aile G.
+8407	Aile D.
+8408	Queue
+8409	Impossible de plonger pendant l'absorption d'énergie draconique
+8410	Le Valstrax doit être en vol
+8411	absorption thoracique d'énergie draconique
+8412	assemblage aile-lance à réaction droit
+8413	tuyères des ailes-lances à réaction
+8414	ailes à réaction bilatérales intactes
+8415	ailes-lances à réaction bilatérales intactes
+8416	Sky Render - Valstrax
+8417	Désactiver la musique de combat du Valstrax
+8418	Désactive la musique de fond personnalisée pendant les chasses et combats contre le Valstrax.
+8419	gouffre céleste
+8420	pilote comète écarlate
+8421	Un voyageur fusant dans le ciel sur deux panaches de réaction d'énergie draconique.
+8422	pilote cœur-de-dragon (en attente d'atterrissage)
+8423	Un pilote de jetpack cœur-de-dragon en vol stationnaire au-dessus de la case de destination.
+8424	Valstrax au repos
+8425	Valstrax marche
+8426	Valstrax court
+8427	Valstrax tourne à gauche
+8428	Valstrax tourne à droite
+8429	Valstrax en vol supersonique
