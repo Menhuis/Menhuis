@@ -1,0 +1,197 @@
+1203	rayures usées
+1204	Les rayures en spirale à l'intérieur du canon ont été lissées par l'usure. L'arme est nettement moins précise à toutes les distances.
+1205	encrassée
+1206	Le mécanisme interne est rempli de sable, de terre ou de graisse séchée. Il fonctionne lentement, ce qui augmente nettement le temps entre les tirs.
+1207	ferraille lourde
+1208	Cette arme a été réparée avec des pièces de ferraille lourdes et inadaptées. Elle est encombrante à porter et bien plus longue à viser.
+1209	conversion d'entraînement
+1210	Cette arme a été modifiée de façon permanente pour tirer des projectiles contondants non létaux destinés à l'entraînement. Ils provoquent douleur et ecchymoses, mais n'ont pas le pouvoir d'arrêt ni la pénétration nécessaires dans un vrai combat.
+1211	bancale
+1212	Les mécanismes internes de cette arme sont lâches et mal ajustés. Son cycle est irrégulier : le temps de recharge est totalement aléatoire après chaque rafale.
+1213	mécanisme à recul
+1214	Cette arme tire des rafales rapides de 3 coups. Le recul incontrôlable limite la portée effective et réduit fortement la précision à moyenne et longue distance.
+1215	canon Buntline
+1216	Cette arme est dotée d'un canon allongé qui augmente nettement la portée et la précision. Le poids supplémentaire la rend cependant plus lente à viser.
+1217	cartouches à grenaille fine
+1218	Cette arme tire de la grenaille dispersée au lieu de balles pleines. La précision est bien meilleure à courte portée, mais les dégâts sont réduits et la pénétration est nulle.
+1219	ouverture à bascule
+1220	Cette arme possède une carcasse articulée qui s'ouvre pour éjecter rapidement les douilles. Elle se recharge bien plus vite qu'un modèle standard, mais ce mécanisme la rend fragile et sujette à la casse.
+1221	balle à l'uranium
+1222	Cette arme tire des balles d'uranium ultra-denses, qui lui donnent une immense capacité de pénétration, mais le fort recul augmente le temps entre les tirs.
+1223	culasse à traction rectiligne
+1224	Cette arme utilise un mécanisme de culasse linéaire qui réduit fortement le temps de recharge, au détriment de la stabilité à longue portée.
+1225	rail d'accélération
+1226	Équipée d'un système de rail à charge pulsée, cette arme tire un unique trait d'énergie à grande vitesse qui améliore fortement les dégâts et la pénétration.
+1227	organes de visée déportés
+1228	Cette arme dispose d'un viseur secondaire monté à 45 degrés, permettant au tireur d'élite d'engager efficacement les cibles proches sans utiliser la lunette.
+1229	télé-objectif fixe
+1230	Cette arme est équipée d'une optique à grossissement extrême qui augmente nettement la portée effective, mais la rend totalement incapable de viser les ennemis dans un grand rayon minimal.
+1231	Le métal non essentiel de cette arme a été percé pour réduire fortement son poids. Elle augmente la vitesse de déplacement du porteur, mais son intégrité structurelle est compromise, ce qui réduit sa durabilité maximale.
+1232	crosse lestée
+1233	Cette arme possède une crosse lourde et renforcée conçue pour assommer. Elle augmente nettement les dégâts au corps à corps et les chances d'étourdir, mais le poids supplémentaire allonge le temps de visée.
+1234	canon ventilé
+1235	Cette arme a des évents percés près de la bouche pour compenser le recul. Le temps entre les tirs est réduit, permettant un tir soutenu plus rapide, mais la portée maximale baisse légèrement.
+1236	Cette arme est équipée d'organes de visée auto-lumineux. Ils augmentent la précision à toutes les distances, particulièrement utiles par faible luminosité.
+1237	détente de compétition
+1238	Cette arme possède une détente sensible et finement réglée. Elle améliore la précision à moyenne et longue portée, mais demande une pression douce et délibérée qui allonge légèrement le temps de visée.
+1239	sélecteur de tir
+1240	Cette arme a été modifiée pour tirer en semi-automatique contrôlé plutôt qu'en rafales automatiques. Elle tire moins de coups par rafale, mais gagne énormément en précision à moyenne et longue portée.
+1241	akimbo
+1242	Cette arme est accompagnée d'un double identique, permettant au colon de tirer à deux mains. Elle double le nombre de munitions par rafale et la cadence de tir, mais viser avec deux armes à la fois réduit fortement la précision.
+1243	tirer une fusée perturbatrice
+1244	Tire une fusée perturbatrice à moyenne distance. Peut être rechargée avec du bioferrite.
+1245	tirer au fusil à pompe
+1246	Tire une décharge de chevrotine avec le fusil à pompe monté sous le canon.
+1247	arme aux marques de déserteur
+1248	Balise commerciale sur toute la carte
+1249	Consommation d'énergie logarithmique
+1250	Inclure l'extérieur de la base
+1251	entre dans la tombe.
+1252	bodysize05
+1253	bodysize06
+1254	bodysize07
+1255	bodysize08
+1256	bodysize09
+1257	bodysize10
+1258	bodysize11
+1259	bodysize12
+1260	bodysize13
+1261	bodysize14
+1262	bodysize15
+1263	bodysize16
+1264	bodysize17
+1265	bodysize18
+1266	bodysize19
+1267	bodysize20
+1268	bodysize30
+1269	bodysize40
+1270	spécial
+1271	Taille 05
+1272	Taille 06
+1273	Taille 07
+1274	Taille 08
+1275	Taille 09
+1276	Taille 10
+1277	Taille 11
+1278	Taille 12
+1279	Taille 13
+1280	Taille 14
+1281	Taille 15
+1282	Taille 16
+1283	Taille 17
+1284	Taille 18
+1285	Taille 19
+1286	Taille 20
+1287	Taille 30
+1288	Taille 40
+1289	Vanilla Hair Expanded
+1290	Afficher ou non les barbes sur les pions.
+1291	Changer de coiffure
+1292	Coiffures
+1293	Barbes
+1294	Curseurs de couleur
+1295	Couleurs liées
+1296	gangster
+1297	maniaque
+1298	quadragénaire
+1299	gentleman
+1300	saule
+1301	homme fort
+1302	endeuillé
+1303	bibliothécaire
+1304	coupe en brosse
+1305	fausse crête
+1306	high top
+1307	petite afro
+1308	gominé
+1309	ignoble
+1310	oskar
+1311	gominé court
+1312	forgeron
+1313	royal
+1314	tresse
+1315	en bataille
+1316	raie
+1317	houppe
+1318	plaqué
+1319	renard
+1320	long
+1321	pin-up
+1322	tresse latérale
+1323	deux couettes
+1324	magnifique
+1325	courageux
+1326	festif
+1327	planque
+1328	longue afro
+1329	dean
+1330	sam
+1331	garçon de ferme
+1332	sénateur
+1333	contrebandier
+1334	célébrité
+1335	afro plate
+1336	karen
+1337	longue queue de cheval
+1338	triste
+1339	oint
+1340	élu
+1341	distingué
+1342	endurci
+1343	moine
+1344	mère
+1345	princesse
+1346	reine
+1347	négligé
+1348	veuve
+1349	sanchez
+1350	mortimer
+1351	summer
+1352	jerry
+1353	beth
+1354	dapp
+1355	connor
+1356	flak
+1357	shelby
+1358	blinder
+1359	iroquoise
+1360	crépuscule
+1361	fée
+1362	cyberpunk
+1363	pillard
+1364	soldat
+1365	sergent
+1366	caporal
+1367	général
+1368	abigail
+1369	bill
+1370	dutch
+1371	grimshaw
+1372	marston
+1373	micah
+1374	pearson
+1375	aslaug
+1376	erik
+1377	bjorn
+1378	egil
+1379	freydis
+1380	frida
+1381	gunnar
+1382	halfdan
+1383	harald
+1384	helga
+1385	lagertha
+1386	ragnar
+1387	sigurd
+1388	ulfrik
+1389	dreadlocks
+1390	mystique
+1391	raide
+1392	torsadé
+1393	enroulé
+1394	stérile
+1395	tresses de guerre
+1396	roi scorpion
+1397	crête touffue
+1398	sauvage
+1399	crête tressée
