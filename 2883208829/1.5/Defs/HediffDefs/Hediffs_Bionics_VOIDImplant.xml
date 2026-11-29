@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+	
+	  <!-- Voidtech Base -->
+  	<ThingDef Name="RH_VoidtechLE_ImplantBase" ParentName="BodyPartBase" Abstract="True">
+	<techLevel>Ultra</techLevel>
+	
+		<thingCategories>
+			<li>RH2_Voidtech_BodyParts</li>
+		</thingCategories>
+		
+	    <statBases>
+	    	<MarketValue>35000</MarketValue>
+			<Mass>1.0</Mass>
+		</statBases>
+	</ThingDef>
+	
+		<!-- V.O.I.D. implant -->
+
+	<HediffDef ParentName="ImplantHediffBase">
+		<defName>DF_Voidtech_Implant</defName>
+		<label>V.O.I.D. implant</label>
+		<labelNoun>a V.O.I.D. implant</labelNoun>
+		<description>An installed V.O.I.D. implant.</description>
+		<descriptionHyperlinks>
+			<ThingDef>DF_Voidtech_Implant</ThingDef>
+		</descriptionHyperlinks>
+		<spawnThingOnRemoved>DF_Voidtech_Implant</spawnThingOnRemoved>
+		<stages>
+			<li>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>0.5</offset>
+					</li>
+					<li>
+						<capacity>Manipulation</capacity>
+						<offset>0.5</offset>
+					</li>
+					<li>
+						<capacity>BloodPumping</capacity>
+						<offset>0.25</offset>
+					</li>
+					<li>
+						<capacity>BloodFiltration</capacity>
+						<offset>0.5</offset>
+					</li>
+			   <li>
+                  <capacity>Sight</capacity>
+                  <offset>0.5</offset>
+               </li>
+			   <li>
+                  <capacity>Hearing</capacity>
+                  <offset>0.5</offset>
+               </li>
+		       <li>
+                   <capacity>Breathing</capacity>
+                   <offset>0.25</offset>
+               </li>			   
+			   <li>
+                  <capacity>BloodPumping</capacity>
+                  <offset>0.25</offset>
+               </li>
+		       <li>
+                   <capacity>Consciousness</capacity>
+                   <offset>0.25</offset>
+               </li>		       
+			   <li>
+                   <capacity>Metabolism</capacity>
+                   <offset>0.25</offset>
+               </li>
+				</capMods>
+				<statOffsets>
+				    <GlobalLearningFactor>0.5</GlobalLearningFactor>
+					<ResearchSpeed>0.5</ResearchSpeed>
+					 <WorkSpeedGlobal>0.5</WorkSpeedGlobal>	
+				    <MeleeArmorPenetration>0.5</MeleeArmorPenetration>
+		            <MeleeHitChance>5</MeleeHitChance>
+	                <MeleeDodgeChance>3</MeleeDodgeChance>
+	                <MeleeDPS>3</MeleeDPS>
+	                <ShootingAccuracyPawn>2.5</ShootingAccuracyPawn>	
+					
+					<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+					<ArmorRating_Heat>1.00</ArmorRating_Heat>
+                    <ComfyTemperatureMax>600</ComfyTemperatureMax>										
+				
+				</statOffsets>
+			</li>
+		</stages>
+		<tags>
+			<li>DF_Voidtech_Implant</li>
+		</tags>
+	</HediffDef>
+
+	<ThingDef ParentName="RH_VoidtechLE_ImplantBase">
+		<defName>DF_Voidtech_Implant</defName>
+		<label>V.O.I.D. implant</label>
+		<description>The V.O.I.D. implant, a pinnacle of bionic engineering, is the result of Voidtech's advancements in the field, merging with the ancient implant technology of AdminPwn. It enhances the user's speed, cognitive capabilities, combat prowess, and physical endurance to an unprecedented level, making them almost superhuman. This implant is shrouded in secrecy and its availability is limited to only a select few, making it an exclusive asset of V.O.I.D. personnel.\n\nIn a world where bionics are becoming commonplace, the V.O.I.D. implant stands out as a rare and coveted piece of technology. Voidtech's recent re-production of ancient implants has led to sightings of these implants in markets across various worlds, often causing a stir among those in the know.</description>
+		<descriptionHyperlinks>
+			<RecipeDef>InstallDF_Voidtech_Implant</RecipeDef>
+		</descriptionHyperlinks>
+		<thingSetMakerTags>
+			<li>RewardStandardMidFreq</li>
+		</thingSetMakerTags>
+		<costList>
+			<Plasteel>20</Plasteel>
+			<ComponentSpacer>6</ComponentSpacer>
+		</costList>
+		<!--<recipeMaker>
+      <researchPrerequisite>SkinHardening</researchPrerequisite>
+    </recipeMaker>-->
+		<graphicData>
+			<texPath>Things/Item/Special/Voidtech_Implant</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.0</drawSize>
+			<color>(255, 255, 255)</color>
+		</graphicData>
+	</ThingDef>
+
+	<RecipeDef ParentName="SurgeryInstallImplantBase">
+		<defName>InstallDF_Voidtech_Implant</defName>
+		<label>install V.O.I.D. implant</label>
+		<uiIconThing>DF_Voidtech_Implant</uiIconThing>
+		<description>Install a V.O.I.D. implant.</description>
+		<descriptionHyperlinks>
+			<ThingDef>DF_Voidtech_Implant</ThingDef>
+		</descriptionHyperlinks>
+		<jobString>Installing V.O.I.D. implant.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>DF_Voidtech_Implant</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>DF_Voidtech_Implant</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<appliedOnFixedBodyParts>
+			<li>Torso</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>DF_Voidtech_Implant</addsHediff>
+		<incompatibleWithHediffTags>
+			<li>DF_UltraBoostImplant</li>
+		</incompatibleWithHediffTags>
+	</RecipeDef>
+
+	<RecipeDef ParentName="SurgeryRemoveImplantBase">
+		<defName>RemoveDF_Voidtech_Implant</defName>
+		<label>remove V.O.I.D. implant</label>
+		<description>Remove V.O.I.D. implant.</description>
+		<descriptionHyperlinks>
+			<ThingDef>DF_Voidtech_Implant</ThingDef>
+		</descriptionHyperlinks>
+		<jobString>Removing V.O.I.D. implant.</jobString>
+		<removesHediff>DF_Voidtech_Implant</removesHediff>
+	</RecipeDef>
+	
+</Defs>

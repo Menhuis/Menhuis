@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <!-- ══════════════════════════════════════════ -->
+    <!--  Guild Drop Zone — opt-in reward delivery marker          -->
+    <!--                                                           -->
+    <!--  Building one tells the Guild where to drop quest rewards. -->
+    <!--  With none built, rewards keep landing at the quest        -->
+    <!--  location exactly as before, so no existing save changes   -->
+    <!--  behaviour unless the player opts in by constructing it.   -->
+    <!--                                                           -->
+    <!--  Placement follows OrbitalTradeBeacon: a plain 1x1         -->
+    <!--  building on the Building altitude layer. It deliberately  -->
+    <!--  does NOT override isEdifice or canOverlapZones — those    -->
+    <!--  defaults are what make RimWorld enforce normal placement  -->
+    <!--  constraints. Overriding them (as an earlier revision did) -->
+    <!--  let the marker be placed on top of existing buildings,    -->
+    <!--  which pawns would then deconstruct to make room.          -->
+    <!-- ══════════════════════════════════════════ -->
+    <ThingDef ParentName="BuildingBase">
+        <defName>Isekai_GuildDropZone</defName>
+        <label>guild drop zone</label>
+        <description>A tile marked out with the Guild's colours, kept clear for courier deliveries.
+
+While a drop zone stands in your colony, the Guild delivers quest rewards straight to it by pod instead of leaving them where the contract was completed — no more hauling loot home across the world map.
+
+Without one, rewards are left at the quest location as usual.</description>
+        <graphicData>
+            <texPath>Building/Isekai_GuildDropZone</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(1,1)</drawSize>
+            <damageData>
+                <rect>(0.1,0.1,0.8,0.8)</rect>
+            </damageData>
+        </graphicData>
+        <size>(1,1)</size>
+        <altitudeLayer>Building</altitudeLayer>
+        <fillPercent>0.15</fillPercent>
+        <useHitPoints>true</useHitPoints>
+        <rotatable>false</rotatable>
+        <statBases>
+            <WorkToBuild>1200</WorkToBuild>
+            <MaxHitPoints>80</MaxHitPoints>
+            <Flammability>0.4</Flammability>
+            <Beauty>2</Beauty>
+        </statBases>
+        <costList>
+            <WoodLog>25</WoodLog>
+            <Silver>150</Silver>
+        </costList>
+        <designationCategory>Misc</designationCategory>
+        <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    </ThingDef>
+
+</Defs>

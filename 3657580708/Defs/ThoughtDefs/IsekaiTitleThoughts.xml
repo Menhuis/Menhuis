@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Build-title social and mood effects.
+
+     Titles grant no stat bonuses on purpose: a build title that buffed its own
+     stats would reward specialising for having specialised. What a title changes
+     is how a pawn is REGARDED, which is why everything here is opinion and mood.
+
+     The rank traits already carry SocialImpact, PawnBeauty and NegotiationAbility,
+     so nothing here repeats those. Rank answers "how strong are you"; a title
+     answers "what are you, and how far have you taken it". -->
+<Defs>
+
+    <!-- Renown: someone whose discipline outranks yours is someone you look up to. -->
+    <ThoughtDef>
+        <defName>Isekai_TitleRenown</defName>
+        <thoughtClass>Thought_SituationalSocial</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiTitleSocial</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>known for something</label>
+                <description>{0} has a name for what they do. I don't, not really.</description>
+                <baseOpinionOffset>8</baseOpinionOffset>
+            </li>
+            <li>
+                <label>spoken of elsewhere</label>
+                <description>People who have never met {0} still know the name. That is not nothing.</description>
+                <baseOpinionOffset>16</baseOpinionOffset>
+            </li>
+            <li>
+                <label>a living legend</label>
+                <description>{0} is what people mean when they talk about the top of a discipline. I am standing next to it.</description>
+                <baseOpinionOffset>25</baseOpinionOffset>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- Rivalry: two masters of the SAME discipline are competitors, not colleagues. -->
+    <ThoughtDef>
+        <defName>Isekai_TitleRivalry</defName>
+        <thoughtClass>Thought_SituationalSocial</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiTitleSocial</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>rival in the same art</label>
+                <description>{0} does what I do, about as well as I do it. Only one of us gets to be the one they name.</description>
+                <baseOpinionOffset>-14</baseOpinionOffset>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- Bearing: the mood of holding a title that means something. Saint and up. -->
+    <ThoughtDef>
+        <defName>Isekai_TitleBearing</defName>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiTitleBearing</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>recognised</label>
+                <description>I am not just competent at this any more. There is a word for what I am.</description>
+                <baseMoodEffect>2</baseMoodEffect>
+            </li>
+            <li>
+                <label>among the strongest</label>
+                <description>Very few people alive can do what I do. I know exactly where I stand.</description>
+                <baseMoodEffect>3</baseMoodEffect>
+            </li>
+            <li>
+                <label>a power in the world</label>
+                <description>What I have become reshapes whatever I turn it toward. Little troubles me now.</description>
+                <baseMoodEffect>5</baseMoodEffect>
+            </li>
+            <li>
+                <label>the summit</label>
+                <description>There is nothing above this. Nothing left to prove, and no one left to prove it to.</description>
+                <baseMoodEffect>7</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+</Defs>

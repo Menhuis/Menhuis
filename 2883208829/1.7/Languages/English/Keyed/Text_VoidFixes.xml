@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Added for the 1.7 update. Mod settings. -->
+	<Void.EnsureBaseGarrison>Guarantee V.O.I.D. base garrisons</Void.EnsureBaseGarrison>
+	<Void.EnsureBaseGarrisonTip>When a V.O.I.D. base is generated, pawns that could not be placed (for example because turrets took their spot) are moved to the nearest free cell, pawns buried inside buildings are freed, and a base that still ends up with too few defenders is topped up. Turn this off to get the old behaviour.</Void.EnsureBaseGarrisonTip>
+
+	<Void.TamedStalkerBreathingVolume>Tamed Stalker breathing volume</Void.TamedStalkerBreathingVolume>
+	<Void.TamedStalkerBreathingVolumeTip>How loud a Stalker is while it is not hostile to you (tamed or allied). Set to 0% to silence it completely. Hostile Stalkers are not affected.</Void.TamedStalkerBreathingVolumeTip>
+
+	<Void.SilenceAmbienceNearHostileStalker>Hush ambience near a hostile Stalker</Void.SilenceAmbienceNearHostileStalker>
+	<Void.SilenceAmbienceNearHostileStalkerTip>While a hostile Stalker is on the map, ambient sounds are held back so its breathing stands out. Tamed Stalkers never do this. Turn this off to keep normal ambience at all times.</Void.SilenceAmbienceNearHostileStalkerTip>
+
+	<!-- Added for Update 3. -->
+	<Void.SmarterVoidTactics>Smarter V.O.I.D. tactics</Void.SmarterVoidTactics>
+	<Void.SmarterVoidTacticsTip>Badly hurt V.O.I.D. shooters pull back out of the enemy's line of sight toward their own people, bandage themselves, and rejoin the fight. Soldiers on their own, in melee, or with an enemy already on top of them keep fighting. Turn this off for the plain behaviour.</Void.SmarterVoidTacticsTip>
+
+	<Void.GarrisonSize>V.O.I.D. garrison size</Void.GarrisonSize>
+	<Void.GarrisonSizeTip>How many defenders a newly generated V.O.I.D. base receives. 100% is the default; lower it if base maps load slowly or run badly on your machine, raise it for a harder fight. Bases that already exist are not changed.</Void.GarrisonSizeTip>
+
+	<Void.GaussEffects>Gauss rifle particle effects</Void.GaussEffects>
+	<Void.GaussEffectsTip>Muzzle flash, tracer trail and impact sparks when a Gauss rifle fires and lands. Turn this off if you fire a lot of them at once and notice slowdown.</Void.GaussEffectsTip>
+
+	<Void.MonsterEffects>Monster footsteps, smoke and growls</Void.MonsterEffects>
+	<Void.MonsterEffectsTip>Dust and smoke kicked up by the big monsters, footstep and growl sounds, and extra hit and strike effects. Turn this off for the plain animation only.</Void.MonsterEffectsTip>
+
+	<Void.MonsterSoundVolume>Monster sound volume</Void.MonsterSoundVolume>
+	<Void.MonsterSoundVolumeTip>Scales the footsteps, growls and attack sounds added by this mod.</Void.MonsterSoundVolumeTip>
+
+	<Void.MonsterCameraShake>Footstep screen shake</Void.MonsterCameraShake>
+	<Void.MonsterCameraShakeTip>How much the screen shudders when a giant walks past. The game's own screen shake option still applies on top of this. Set to 0% for none.</Void.MonsterCameraShakeTip>
+
+</LanguageData>

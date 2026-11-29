@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         CHARACTER FORGE — XML schema reference (this file ships no live defs)
+
+         An IsekaiCharacterDef is a complete authored character. Spawn one from
+         C# with:
+
+             IsekaiCharacterForge.Generate("MyMod_Athena", map.Tile);
+
+         then GenSpawn.Spawn the returned pawn wherever the quest or faction
+         needs it. The pawn arrives LOCKED: raid ranking, role redistribution,
+         stat generation, constellation auto-assign, the VPE psycast roll and
+         Nation promotion all stand down. XP and levelling still work; locked
+         protects who the character IS, not what they go on to do.
+
+         Every tag inside <spec> is OPTIONAL. Omit a tag and generation keeps
+         whatever it rolled, so a spec can be one line or a whole person.
+
+         The fastest way to author one: Dev Mode > Debug Actions > Isekai >
+         "Character Forge: edit pawn", dress the character in play, then
+         "capture pawn to XML" — the def below lands on your clipboard.
+
+    <IsekaiLeveling.CharacterForge.IsekaiCharacterDef>
+        <defName>MyMod_Athena</defName>
+        <label>athena</label>
+        <spec>
+            <pawnKind>Mercenary_Elite</pawnKind>       omit: Mercenary_Elite
+            <faction>OutlanderCivil</faction>           "player", a FactionDef name,
+                                                        or omit for a hostile faction
+            <firstName>Athena</firstName>
+            <nickName>Owl</nickName>
+            <lastName>Praxis</lastName>
+            <gender>Female</gender>                     Generate only
+            <biologicalAgeYears>34</biologicalAgeYears>
+            <childhood>Urchin13</childhood>             BackstoryDef names
+            <adulthood>Bodyguard95</adulthood>
+            <hairDef>Ponytail</hairDef>
+            <hairColor>(0.85, 0.7, 0.4)</hairColor>
+            <bodyType>Female</bodyType>
+            <headType>Female_AverageNormal</headType>
+            <skinColorOverride>(0.9, 0.8, 0.7)</skinColorOverride>
+            <clearExistingTraits>true</clearExistingTraits>
+            <traits>
+                <li><def>Isekai_QuickLearner</def><degree>0</degree></li>
+            </traits>
+            <skills>
+                <li><def>Shooting</def><level>14</level><passion>2</passion></li>
+                <li><def>Melee</def><level>8</level><passion>1</passion></li>
+            </skills>
+
+            Isekai layer. Rank is NEVER written: it always follows the final
+            level, and with stats but no <level> the level derives from the
+            allocation the way every organic pawn's does, so a def cannot
+            produce a stats/level/rank mismatch.
+            <strength>40</strength>
+            <dexterity>160</dexterity>
+            <vitality>60</vitality>
+            <wisdom>90</wisdom>
+            <constellation>Ranger</constellation>       treeClass; "" clears
+            <constellationNodes>                        EXACT build preset: these node
+                <li>RG_Start</li>                       ids unlock verbatim instead of
+                <li>RG_Accuracy1</li>                   the auto-spender walking the
+            </constellationNodes>                       tree. Capture a pawn to get one.
+            <rollPsycastBonus>true</rollPsycastBonus>   opt-in; no-op without VPE
+
+            <weapon><def>Gun_SniperRifle</def><quality>Masterwork</quality></weapon>
+            <clearExistingApparel>true</clearExistingApparel>
+            <apparel>
+                <li><def>Apparel_FlakVest</def></li>
+                <li><def>Apparel_Duster</def><stuff>Leather_Patch</stuff><quality>Excellent</quality></li>
+            </apparel>
+            <inventorySilver>800</inventorySilver>
+        </spec>
+    </IsekaiLeveling.CharacterForge.IsekaiCharacterDef>
+    ═══════════════════════════════════════════════════════════════════════ -->
+</Defs>

@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Monster and weapon effect sounds. Clips live in Sounds/VoidFx/<folder>; every clip in a folder is a variation. -->
+
+  <SoundDef>
+    <defName>RH_Fx_MutantStep</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/MutantStep</clipFolderPath></li>
+        </grains>
+        <volumeRange>16~20</volumeRange>
+        <pitchRange>0.9~1.1</pitchRange>
+        <distRange>10~40</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_BoneStep</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/BoneStep</clipFolderPath></li>
+        </grains>
+        <volumeRange>14~18</volumeRange>
+        <pitchRange>0.9~1.15</pitchRange>
+        <distRange>10~40</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_SpiderStep</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/SpiderStep</clipFolderPath></li>
+        </grains>
+        <volumeRange>13~17</volumeRange>
+        <pitchRange>0.95~1.2</pitchRange>
+        <distRange>10~38</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_GiantStep</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/GiantStep</clipFolderPath></li>
+        </grains>
+        <volumeRange>30~34</volumeRange>
+        <pitchRange>0.78~0.95</pitchRange>
+        <distRange>14~70</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_MutantAttack</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/MutantAttack</clipFolderPath></li>
+        </grains>
+        <volumeRange>24~28</volumeRange>
+        <pitchRange>0.9~1.08</pitchRange>
+        <distRange>15~55</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_BeastAttack</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/BeastAttack</clipFolderPath></li>
+        </grains>
+        <volumeRange>24~28</volumeRange>
+        <pitchRange>0.92~1.1</pitchRange>
+        <distRange>15~55</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_BeastBite</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/BeastBite</clipFolderPath></li>
+        </grains>
+        <volumeRange>22~26</volumeRange>
+        <pitchRange>0.95~1.1</pitchRange>
+        <distRange>12~45</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_GiantAttack</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>1</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/GiantAttack</clipFolderPath></li>
+        </grains>
+        <volumeRange>30~34</volumeRange>
+        <pitchRange>0.8~0.95</pitchRange>
+        <distRange>18~70</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_BoneAttack</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/BoneAttack</clipFolderPath></li>
+        </grains>
+        <volumeRange>22~26</volumeRange>
+        <pitchRange>0.92~1.1</pitchRange>
+        <distRange>12~45</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_SpiderAttack</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/SpiderAttack</clipFolderPath></li>
+        </grains>
+        <volumeRange>22~26</volumeRange>
+        <pitchRange>0.95~1.12</pitchRange>
+        <distRange>12~45</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_WraithAttack</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/WraithAttack</clipFolderPath></li>
+        </grains>
+        <volumeRange>24~28</volumeRange>
+        <pitchRange>0.9~1.05</pitchRange>
+        <distRange>15~55</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_MutantHurt</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/MutantHurt</clipFolderPath></li>
+        </grains>
+        <volumeRange>20~24</volumeRange>
+        <pitchRange>0.9~1.1</pitchRange>
+        <distRange>12~45</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_GiantHurt</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>1</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/GiantHurt</clipFolderPath></li>
+        </grains>
+        <volumeRange>26~30</volumeRange>
+        <pitchRange>0.8~0.95</pitchRange>
+        <distRange>16~65</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_BoneHurt</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/BoneHurt</clipFolderPath></li>
+        </grains>
+        <volumeRange>18~22</volumeRange>
+        <pitchRange>0.92~1.1</pitchRange>
+        <distRange>10~40</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_SpiderHurt</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/SpiderHurt</clipFolderPath></li>
+        </grains>
+        <volumeRange>18~22</volumeRange>
+        <pitchRange>0.95~1.12</pitchRange>
+        <distRange>10~40</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_MutantDeath</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>1</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/MutantDeath</clipFolderPath></li>
+        </grains>
+        <volumeRange>24~28</volumeRange>
+        <pitchRange>0.9~1.05</pitchRange>
+        <distRange>18~60</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_GiantGrowl</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>1</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/GiantGrowl</clipFolderPath></li>
+        </grains>
+        <volumeRange>24~28</volumeRange>
+        <pitchRange>0.75~0.92</pitchRange>
+        <distRange>20~75</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_BeastGrowl</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>1</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/BeastGrowl</clipFolderPath></li>
+        </grains>
+        <volumeRange>20~24</volumeRange>
+        <pitchRange>0.85~1.0</pitchRange>
+        <distRange>16~55</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_GiantRoar</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>1</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/GiantRoar</clipFolderPath></li>
+        </grains>
+        <volumeRange>30~34</volumeRange>
+        <pitchRange>0.78~0.92</pitchRange>
+        <distRange>25~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_WraithWhoosh</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/WraithWhoosh</clipFolderPath></li>
+        </grains>
+        <volumeRange>16~20</volumeRange>
+        <pitchRange>0.95~1.1</pitchRange>
+        <distRange>10~40</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_BoneRattle</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/BoneRattle</clipFolderPath></li>
+        </grains>
+        <volumeRange>14~18</volumeRange>
+        <pitchRange>0.95~1.1</pitchRange>
+        <distRange>8~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_LeapLand</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/LeapLand</clipFolderPath></li>
+        </grains>
+        <volumeRange>20~24</volumeRange>
+        <pitchRange>0.85~1.0</pitchRange>
+        <distRange>12~50</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_MotherHeave</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>1</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/MotherHeave</clipFolderPath></li>
+        </grains>
+        <volumeRange>26~30</volumeRange>
+        <pitchRange>0.8~0.95</pitchRange>
+        <distRange>15~60</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_AcidSpray</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/AcidSpray</clipFolderPath></li>
+        </grains>
+        <volumeRange>22~26</volumeRange>
+        <pitchRange>0.9~1.1</pitchRange>
+        <distRange>14~55</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_AcidHit</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/AcidHit</clipFolderPath></li>
+        </grains>
+        <volumeRange>18~22</volumeRange>
+        <pitchRange>0.9~1.15</pitchRange>
+        <distRange>10~40</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_GaussMuzzle</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>1</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/GaussMuzzle</clipFolderPath></li>
+        </grains>
+        <volumeRange>30~34</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>25~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RH_Fx_GaussImpact</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder"><clipFolderPath>VoidFx/GaussImpact</clipFolderPath></li>
+        </grains>
+        <volumeRange>32~36</volumeRange>
+        <pitchRange>0.9~1.05</pitchRange>
+        <distRange>20~80</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+</Defs>

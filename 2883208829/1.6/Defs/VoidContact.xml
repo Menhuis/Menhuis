@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<VoidEvents.VoidContactDef>
+		<defName>VoidContact</defName>
+		<negotiatorDef>RH_VOID_Negotiator</negotiatorDef>
+		<bodyguardDef>RH_VOID_Bodyguard</bodyguardDef>
+		<bodyguardCount>4</bodyguardCount>
+		<begSuccessChance>0.9</begSuccessChance>
+		<incidentsAfterDeclining>
+			<li>ChickenVOID_SolarFlare</li>
+			<li>ChickenVOID_ToxicFalloutCustomizable</li>
+		</incidentsAfterDeclining>
+		<incidentsAfterDecliningInTicks>60000</incidentsAfterDecliningInTicks>
+		<giftOptions>
+			<li>
+				<gift>MedicineUltratech</gift>
+				<count>3</count>
+			</li>
+			<li>
+				<gift>RH_RedWine</gift>
+				<count>1</count>
+			</li>
+		</giftOptions>
+
+		<netralPeriodAfterBeg>30</netralPeriodAfterBeg>
+		<netralPeriodAfterRespectfulDecline>1</netralPeriodAfterRespectfulDecline>
+		
+		<!-- dialogs -->
+		<voidStartingText>A group of five well dressed, heavily armed individuals with purple coloured masks and piercing blue eyes stare into your soul as they approach you. They come bearing gifts. They make it clear that they've come to negotiate, not to fight.\n\n"Greetings. We are V.O.I.D."\n\n"It's a pleasure to meet you. Currently this planet is under maintenance, unfortunately not everyone in the local sector received the memo. You have to leave effective immediately for your own safety, and because you are currently trespassing." a beat.\n\n"Terribly sorry for the inconvenience caused, but we do own all of the land rights to this planet. The digital records are available to view in our nearby settlements."\n\nThe advisor shrugs at you, like something wrong trying to act human, right before standing eerily still as you think of your reply. You have three response options below.</voidStartingText>
+		
+		<begOptionText>Beg for mercy. Try to plead to their humanity, they seem to be reasonable people.</begOptionText>
+		<disrespectOptionText>Say something incredibly insulting. Immediately attack them.</disrespectOptionText>
+		<respectfulDeclineOptionText>Respectfully decline. You aren't here to beg or to surrender to anyone.</respectfulDeclineOptionText>
+		
+		<begOptionResponses>
+			<li>"We understand. We aren't unreasonable people. You will be given 30 days grace period, after that I'm afraid we all answer to someone, and you will be violating our laws."\n\n"Please accept our token of hospitality, a leaving gift."\n\n"Goodbye."</li>
+			<li>"We understand. This situation isn't easy for everyone. You are hereby granted 30 days of grace period until we are permitted to remove you by force."\n\n"Please accept our token of hospitality, a leaving gift."\n\n"Goodbye."</li>
+			<li>"There's no need to worry. We grant you 30 days extension, consider this your final warning. If you are still here after your extension, we will return for you."\n\n"Please accept our token of hospitality, a leaving gift."\n\n"Goodbye."</li>
+			<li>"There is nothing to be afraid of. We are here to help. You are granted 30 days extension, V.O.I.D. will leave you alone for this duration. After this extension, you are no longer under protection."\n\n"Please accept our token of hospitality, a leaving gift."\n\n"Goodbye."</li>
+			<li>The V.O.I.D. advisor, cold and emotionless look down on you as you try to move them with words.\n\n"You have 30 days. That is all we will give you as grace period before you leave us no choice. Please extend us the courtesy and respect that we have given you, then we will find common ground."\n\n"One final thing, please accept our token of hospitality. We present to you a leaving gift."\n\n"Goodbye."</li>
+		</begOptionResponses>
+		
+		<disrespectOptionResponses>
+			<li>The V.O.I.D. advisor shakes their head at your response.\n\n"Well, there's that, then."</li>
+			<li>The V.O.I.D. advisor, surprised by your rude response, tilts their strange helmet obscured face.\n\n"I see. I was hoping you'd say something like that."</li>
+			<li>The V.O.I.D. advisor, surprised by your remarks, responds with a flat and dry tone.\n\n"I suppose someone has to teaach the savages some manners."</li>
+			<li>The V.O.I.D. advisor is taken back by your response.\n\n"Interesting. You must be confusing kindness with weakness."</li>
+			<li>The V.O.I.D. advisor is still and without emotion they utter a few cold words.\n\n"Interesting use of free will."</li>
+			<li>The skin tight mask of the V.O.I.D. advisor displays a smirking imprint, with the beady eyes glowing slightly brighter towards you.\n\n"And I thought this job was getting boring. Thank you."</li>
+			<li>You see a smirk unfold by the mouth of the eerie and skin tight mask of the V.O.I.D. advisor.\n\n"I'm starting to like you lot."</li>
+			<li>The V.O.I.D. advisor leans back with feigned surprise at your response, laced with sarcasm.\n\n"Well, you certainly shocked me with your decision to resort to violence." a beat as their hands twitch. "I'm afraid we'll have to defend ourselves."</li>
+			<li>The advisor shrugs at your response, as if they expected it.\n\n"Funny. I was just thinking about what I'd do to you if you said something like that."</li>
+			<li>The tone in the voice of the V.O.I.D. advisor shifts from neutral to a mildly frustrated one due to your response.\n\n"And I thought I had a screw loose in my head."</li>
+			<li>You see a wrinkle near the advisor's mouthpiece, indicating a smile behind the mask.\n\n"I do respect your tenacity."</li>
+			<li>The advisor analyzes the situation briefly after your response and looks back at you.\n\n"Then this means war."</li>
+			<li>You seemed to have angered the V.O.I.D. advisor. The voice behind the emotionless mask speaks the following words full of indignation.\n\n"And this is why I disagreed when I was told you could be reasoned with."</li>
+			<li>The cold and calculating V.O.I.D. advisor reacts to your response after a brief moment.\n\n'tsk' they kiss their teeth "And here I thought you were going to welcome us with open arms, tea and biscuits."</li>
+			<li>With a dry and condescending tone, the V.O.I.D. advisor quips back at your response.\n\n"And here I thought you were damsels in distress."</li>
+			<li>You see the advisor sent by V.O.I.D. slightly confused by your hostility, then immediately realizes your intentions.\n\n"Then we are at an impasse. they say with a sense of acceptance and finality."</li>
+			<li>In the tone of a disappointed parent, the advisor sent by V.O.I.D. tells you these final words.\n\n"Ever heard of the phrase "crossing the rubicon"?" they pause. "You have just reached it, and I wish you goodluck."</li>
+		</disrespectOptionResponses>
+		
+		<respectfulDeclineOptionResponses>
+			<li>The V.O.I.D. advisor gives you a warm nod and begins bidding you farewell.\n\n"We understand. I hope you and I will find our future encounters in good faith."\n\n"Please accept our token of hospitality, a leaving gift."</li>
+			<li>The V.O.I.D. advisor gives you a slight bow with their hand in their heart and bids you farewell.\n\n"We understand. Till we meet again."\n\n"Please accept our token of hospitality, a leaving gift."</li>
+			<li>The V.O.I.D. advisor nods and signs at their bodyguards to begin leaving.\n"Thank you for your time."\n\n"Please accept our token of hospitality, a leaving gift."</li>
+			<li>The V.O.I.D. advisor looks at one of the bodyguards and back to you with some final words.\n"Understandable. We respect your courage and integrity."\n\n"Please accept our token of hospitality, a leaving gift."</li>
+			<li>The V.O.I.D. advisor is surprised by your brazen response, their body language abruptly reveals this.\n\n"I see. What an unexpected turn of events. We'll be on our way then."\n\n"Please accept our token of hospitality, a leaving gift."</li>
+			<li>The V.O.I.D. advisor stands still, almost emotionless. They abruptly begin leaving.\n"Understandable. Have a good day."\n\n"Please accept our token of hospitality, a leaving gift."</li>
+		</respectfulDeclineOptionResponses>
+	</VoidEvents.VoidContactDef>
+	
+</Defs>

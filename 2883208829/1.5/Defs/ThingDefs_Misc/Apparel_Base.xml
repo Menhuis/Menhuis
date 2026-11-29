@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!-- yeah nice -->
+  <ThingDef Name="RH2_ArmorHelmetBase" ParentName="ApparelBase" Abstract="True">
+    <thingCategories>
+      <li>ArmorHeadgear</li>
+    </thingCategories>
+  </ThingDef>
+  
+  </Defs>

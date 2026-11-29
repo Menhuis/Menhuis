@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Title duel outcomes. Memory thoughts lasting 15 days: one quadrum, the closest
+     thing RimWorld has to "a month". Granted by TitleDuelTracker via IsekaiMoods. -->
+<Defs>
+
+    <ThoughtDef>
+        <defName>Isekai_DuelVictory</defName>
+        <durationDays>15</durationDays>
+        <stackLimit>1</stackLimit>
+        <stages>
+            <li>
+                <label>defended my title</label>
+                <description>Someone crossed the world to take my name from me, alone, blade to blade. They found out why it is mine. I have never felt more like what they call me.</description>
+                <baseMoodEffect>10</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <ThoughtDef>
+        <defName>Isekai_DuelDefeat</defName>
+        <durationDays>15</durationDays>
+        <stackLimit>1</stackLimit>
+        <stages>
+            <li>
+                <label>beaten before the world</label>
+                <description>I answered a challenge to my own name and could not hold it. They let me live, which is somehow worse. Every time someone says my title I hear theirs.</description>
+                <baseMoodEffect>-10</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!--
+      Letting the challenge stand. Granted only when the 15 days run out with the champion
+      never having gone: the mid-duel walk-away already takes Isekai_DuelDefeat through
+      Defeat(forfeit: true), and a champion who died before the meeting is not at fault.
+
+      STAGED BY THE CONTESTED RUNG, and the curve is the point. At Saint this is milder
+      than losing (-8 against -10): a young champion can duck one fight and it reads as
+      caution. From King up it is WORSE than losing, so ducking stops being the cheap
+      option and the only way to avoid the hit is to turn up. Stage index is
+      TitleTier - 3 (Saint 3 -> 0 ... God 6 -> 3); duels never fire below Saint.
+
+      Twenty days rather than the fifteen the other two use: a fight you lost is over,
+      a fight you refused is still being talked about.
+    -->
+    <ThoughtDef>
+        <defName>Isekai_DuelIgnored</defName>
+        <durationDays>20</durationDays>
+        <stackLimit>1</stackLimit>
+        <stages>
+            <li><!-- 0: Saint --><label>let the challenge stand</label>
+                <description>Someone came for my name and waited. I never went. Nothing was taken from me, and somehow that is the part I keep turning over.</description>
+                <baseMoodEffect>-8</baseMoodEffect></li>
+            <li><!-- 1: King --><label>let the challenge stand</label>
+                <description>They waited a fortnight at a marked place, for me, and went home. A king who will not answer is a king only until someone says so out loud.</description>
+                <baseMoodEffect>-11</baseMoodEffect></li>
+            <li><!-- 2: Emperor --><label>let the challenge stand</label>
+                <description>An emperor was called out and did not come. Whatever the reason was, it is not the version anyone will tell.</description>
+                <baseMoodEffect>-14</baseMoodEffect></li>
+            <li><!-- 3: God --><label>let the challenge stand</label>
+                <description>They stood on that ground for fifteen days waiting for a god, and a god did not come. I have to carry the title now knowing exactly what it is worth.</description>
+                <baseMoodEffect>-17</baseMoodEffect></li>
+        </stages>
+    </ThoughtDef>
+
+</Defs>

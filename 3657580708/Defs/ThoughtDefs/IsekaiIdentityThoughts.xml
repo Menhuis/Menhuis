@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!-- =====================================================================
+         ISEKAI SITUATIONAL + SOCIAL THOUGHTS
+         Driven by ThoughtWorker_IsekaiIdentity (mood) and
+         ThoughtWorker_IsekaiRankSocial (opinion) — recomputed by the game,
+         never fired from an event.
+         ===================================================================== -->
+
+    <!-- ============ A. PROGRESSION PRESSURE (the counterweights) ============ -->
+
+    <!-- A7 — Unspent star/stat points sitting idle. Nudges the player to spend. -->
+    <ThoughtDef>
+        <defName>Isekai_UntappedPotential</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiIdentity</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>untapped potential</label>
+                <description>There's power sitting inside me that nobody has bothered to shape. It itches.</description>
+                <baseMoodEffect>-4</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- A8 — No progress in a long time. -->
+    <ThoughtDef>
+        <defName>Isekai_Stagnating</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiIdentity</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>stagnating</label>
+                <description>I haven't grown in ages. Every day I stand still, the world gets further ahead of me.</description>
+                <baseMoodEffect>-3</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- ==================== C. GEAR STANDING ==================== -->
+
+    <!-- C24 — Carrying a well-refined weapon. -->
+    <ThoughtDef>
+        <defName>Isekai_WorthyWeapon</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiIdentity</workerClass>
+        <stages>
+            <li>
+                <label>worthy of my strength</label>
+                <description>This weapon can actually keep up with me. It feels right in my hands.</description>
+                <baseMoodEffect>3</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- C25 — High rank stuck with junk gear. -->
+    <ThoughtDef>
+        <defName>Isekai_BeneathMyRank</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiIdentity</workerClass>
+        <stages>
+            <li>
+                <label>armed beneath my rank</label>
+                <description>Someone of my rank should not be swinging junk like this. It's embarrassing.</description>
+                <baseMoodEffect>-4</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- ==================== E. STANDING IN THE COLONY ==================== -->
+
+    <!-- E34 — An S+ hero lives among us. Colony-wide inspiration. -->
+    <ThoughtDef>
+        <defName>Isekai_InspiredByLegend</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiIdentity</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>inspired by a legend</label>
+                <description>We have a real legend living under this roof. Some of that greatness has to rub off eventually.</description>
+                <baseMoodEffect>4</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- E35 — Weakest in a strong colony. -->
+    <ThoughtDef>
+        <defName>Isekai_Overshadowed</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiIdentity</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>overshadowed</label>
+                <description>Everyone here is so far beyond me. I'm the one they have to protect, and we all know it.</description>
+                <baseMoodEffect>-5</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- E36 — Strongest in the colony. -->
+    <ThoughtDef>
+        <defName>Isekai_PrideOfStrongest</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiIdentity</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>strongest of us all</label>
+                <description>Nobody here comes close to me. Their safety rests on my shoulders, and I carry it well.</description>
+                <baseMoodEffect>4</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- ==================== F. CLASS IDENTITY ==================== -->
+
+    <!-- F38 — Doing work that matches the constellation. -->
+    <ThoughtDef>
+        <defName>Isekai_InMyElement</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiIdentity</workerClass>
+        <stages>
+            <li>
+                <label>in my element</label>
+                <description>This is what my constellation made me for. Everything feels effortless right now.</description>
+                <baseMoodEffect>5</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- F39 — Warrior-type doing menial labour. -->
+    <ThoughtDef>
+        <defName>Isekai_BeneathMe</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiIdentity</workerClass>
+        <stages>
+            <li>
+                <label>this is beneath me</label>
+                <description>I was forged for battle, and here I am doing chores like a servant.</description>
+                <baseMoodEffect>-4</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- F40 — Combat class with no combat for a long time. -->
+    <ThoughtDef>
+        <defName>Isekai_UnfulfilledCalling</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiIdentity</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>unfulfilled calling</label>
+                <description>My blade hasn't tasted anything in far too long. I can feel myself going soft.</description>
+                <baseMoodEffect>-4</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- ==================== E. SOCIAL (OPINION) ==================== -->
+
+    <!-- E30 — Awe of someone far stronger. -->
+    <ThoughtDef>
+        <defName>Isekai_AweOfPower</defName>
+        <thoughtClass>Thought_SituationalSocial</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiRankSocial</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>awe-inspiring</label>
+                <description>{0} is on a completely different level than me. I can't help but look up to them.</description>
+                <baseOpinionOffset>20</baseOpinionOffset>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- E31 — Contempt for the far weaker (only from arrogant/high-rank pawns). -->
+    <ThoughtDef>
+        <defName>Isekai_ContemptForWeak</defName>
+        <thoughtClass>Thought_SituationalSocial</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiRankSocial</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>beneath my notice</label>
+                <description>{0} is so far below me they barely register. Why do I have to share a table with this?</description>
+                <baseOpinionOffset>-15</baseOpinionOffset>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- E32 — Same constellation. -->
+    <ThoughtDef>
+        <defName>Isekai_KindredConstellation</defName>
+        <thoughtClass>Thought_SituationalSocial</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiRankSocial</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>kindred constellation</label>
+                <description>{0} walks the same path I do. Nobody else really understands it the way we do.</description>
+                <baseOpinionOffset>12</baseOpinionOffset>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- E33 — Opposed constellations. -->
+    <ThoughtDef>
+        <defName>Isekai_RivalConstellation</defName>
+        <thoughtClass>Thought_SituationalSocial</thoughtClass>
+        <workerClass>IsekaiLeveling.ThoughtWorker_IsekaiRankSocial</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>opposed constellation</label>
+                <description>Everything {0} stands for is the opposite of what I believe. We will never see eye to eye.</description>
+                <baseOpinionOffset>-10</baseOpinionOffset>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+</Defs>

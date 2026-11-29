@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!--
+    1x1 courier marker, markings only. No plate and no disc behind the compass —
+    terrain shows through everywhere, so this reads as paint on the ground.
+    Black strokes are kept underneath each gold shape purely for readability at
+    a single tile.
+  -->
+
+  <!-- dashed landing ring -->
+  <circle cx="128" cy="128" r="94" fill="none"
+          stroke="#000000" stroke-width="17" opacity="0.5"
+          stroke-dasharray="26 18"/>
+  <circle cx="128" cy="128" r="94" fill="none"
+          stroke="#c9963c" stroke-width="11" stroke-dasharray="26 18"/>
+
+  <!-- inner ring -->
+  <circle cx="128" cy="128" r="50" fill="none"
+          stroke="#000000" stroke-width="12" opacity="0.5"/>
+  <circle cx="128" cy="128" r="50" fill="none"
+          stroke="#c9963c" stroke-width="6"/>
+
+  <!-- compass star -->
+  <path d="M128 78 L141 128 L128 178 L115 128 Z"
+        fill="#f0cf6e" stroke="#000000" stroke-width="5"/>
+  <path d="M78 128 L128 115 L178 128 L128 141 Z"
+        fill="#b8891f" stroke="#000000" stroke-width="5"/>
+  <circle cx="128" cy="128" r="14" fill="#f0cf6e" stroke="#000000" stroke-width="5"/>
+</svg>

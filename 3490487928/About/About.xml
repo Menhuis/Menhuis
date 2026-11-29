@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<packageId>AlenDio.DayCounter</packageId>
+	<name>Day Counter</name>
+	<author>AlenDio</author>
+	<description>Adds an always-on-display text that shows how many day passed.
+Go into mod settings to configure it.
+	</description>
+	<supportedVersions>
+		<li>1.7</li>
+		<li>1.6</li>
+		<li>1.5</li>
+	</supportedVersions>
+	<modVersion IgnoreIfNoMatchingField="True">4.2</modVersion>
+</ModMetaData>

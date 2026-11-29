@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-- Duelling ground for title duels. Same shape as Isekai_HuntGrounds: an empty
+         wilderness site whose only content is spawned by the tracker in code. The
+         siteTexture pair is REQUIRED on a core SitePartDef or Site.Material throws. -->
+    <SitePartDef>
+        <defName>Isekai_DuelGrounds</defName>
+        <label>duelling ground</label>
+        <description>Open ground marked out for a formal duel of titles. One challenger waits for one name. Anyone else who walks in voids the terms.</description>
+        <workerClass>RimWorld.SitePartWorker</workerClass>
+        <wantsThreatPoints>false</wantsThreatPoints>
+        <gravShipsCanLandOn>true</gravShipsCanLandOn>
+        <siteTexture>World/Sites/Isekai_Hunt</siteTexture>
+        <expandingIconTexture>World/Sites/Isekai_Hunt</expandingIconTexture>
+        <tags>
+            <li>Isekai_Duel</li>
+        </tags>
+    </SitePartDef>
+</Defs>

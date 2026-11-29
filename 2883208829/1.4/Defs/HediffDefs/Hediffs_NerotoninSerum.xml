@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+      <!-- Base -->
+  	<ThingDef Name="RH2_NerotoninSerum_ImplantBase" ParentName="BodyPartBase" Abstract="True">
+	<techLevel>Ultra</techLevel>
+	
+		<thingCategories>
+			<li>RH2_Nerotonin_Serum</li>
+		</thingCategories>
+		
+	</ThingDef>
+  
+  	<!-- NV -->
+	
+		<HediffDef ParentName="ImplantHediffBase">
+		<defName>RH2_NerotoninV_Implant</defName>
+		<label>nerotonin-V serum</label>
+		<labelNoun>a nerotonin-V serum</labelNoun>
+		<description>An installed nerotonin-V serum.</description>
+		<descriptionHyperlinks>
+			<ThingDef>RH2_NerotoninV_Implant</ThingDef>
+		</descriptionHyperlinks>
+		<spawnThingOnRemoved>RH2_NerotoninV_Implant</spawnThingOnRemoved>
+				<stages>
+			<li>
+				<statOffsets>
+					<ToxicResistance>1.00</ToxicResistance>								
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="VoidEvents.HediffCompProperties_LifeExpectancy">
+				<lifeExpectancy>3000</lifeExpectancy>
+			</li>
+		</comps>
+		<defaultLabelColor>(240, 179, 255)</defaultLabelColor>
+	</HediffDef>
+
+	<ThingDef ParentName="RH2_NerotoninSerum_ImplantBase">
+		<defName>RH2_NerotoninV_Implant</defName>
+		<label>nerotonin-V serum</label>
+		<description>Nerotonin-V serum extends life expectancy up to 1000 years and provides high resistance to toxicity. It was created by OVID and Voidtech, building upon Secronom's research. They used the Nerotonin-4 virus to create a life-changing product, but its limits are still unknown.</description>
+		<descriptionHyperlinks>
+			<RecipeDef>InstallRH2_NerotoninV_Implant</RecipeDef>
+		</descriptionHyperlinks>
+		<thingSetMakerTags>
+			<li>RewardStandardLowFreq</li>
+		</thingSetMakerTags>
+		<costList>
+			<Plasteel>15</Plasteel>
+			<ComponentSpacer>8</ComponentSpacer>
+		</costList>
+		<!--<recipeMaker>
+      <researchPrerequisite>HealingFactors</researchPrerequisite>
+    </recipeMaker>-->
+		<graphicData>
+			<texPath>Things/Item/Special/Serum/Nerotonin-V</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.90</drawSize>
+			<color>(255, 255, 255)</color>
+		</graphicData>
+		
+		<statBases>
+	    	<MarketValue>250000</MarketValue>
+			<Mass>0.25</Mass>
+		</statBases>
+	</ThingDef>
+
+	<RecipeDef ParentName="SurgeryInstallImplantBase">
+		<defName>InstallRH2_NerotoninV_Implant</defName>
+		<label>install nerotonin-V serum</label>
+		<uiIconThing>RH2_NerotoninV_Implant</uiIconThing>
+		<description>Install a nerotonin-V serum.</description>
+		<descriptionHyperlinks>
+			<ThingDef>RH2_NerotoninV_Implant</ThingDef>
+		</descriptionHyperlinks>
+		<jobString>Installing nerotonin-V serum.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>RH2_NerotoninV_Implant</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>RH2_NerotoninV_Implant</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<appliedOnFixedBodyParts>
+			<li>Torso</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>RH2_NerotoninV_Implant</addsHediff>
+	</RecipeDef>
+
+	<RecipeDef ParentName="SurgeryRemoveImplantBase">
+		<defName>RemoveInstallRH2_NerotoninV_Implant</defName>
+		<label>remove nerotonin-V serum</label>
+		<description>Remove nerotonin-V serum.</description>
+		<descriptionHyperlinks>
+			<ThingDef>RH2_NerotoninV_Implant</ThingDef>
+		</descriptionHyperlinks>
+		<jobString>Removing nerotonin-V serum.</jobString>
+		<removesHediff>RH2_NerotoninV_Implant</removesHediff>
+	</RecipeDef>
+	
+	<!-- N2 -->
+	
+		<HediffDef ParentName="ImplantHediffBase">
+		<defName>RH2_Nerotonin2b_Implant</defName>
+		<label>nerotonin-2b serum</label>
+		<labelNoun>a nerotonin-2b serum</labelNoun>
+		<description>An installed nerotonin-2b serum.</description>
+		<descriptionHyperlinks>
+			<ThingDef>RH2_Nerotonin2b_Implant</ThingDef>
+		</descriptionHyperlinks>
+		<spawnThingOnRemoved>RH2_Nerotonin2b_Implant</spawnThingOnRemoved>
+		<stages>
+			<li>
+				<statOffsets>
+					<ImmunityGainSpeed>2.0</ImmunityGainSpeed>
+				</statOffsets>
+				<naturalHealingFactor>200.0</naturalHealingFactor>
+				<capMods>
+					<li>
+						<capacity>BloodFiltration</capacity>
+						<offset>2.0</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+		<comps>
+			<li>
+				<compClass>RH_RapidHealing.HediffComp_Regeneration</compClass>
+			</li>
+		</comps>
+		<defaultLabelColor>(89, 201, 214)</defaultLabelColor>
+	</HediffDef>
+
+	<ThingDef ParentName="RH2_NerotoninSerum_ImplantBase">
+		<defName>RH2_Nerotonin2b_Implant</defName>
+		<label>nerotonin-2b serum</label>
+		<description>The Nerotonin-2b serum, developed by OVID and Voidtech, grants rapid healing and immunity, even regenerating lost limbs and eliminating cancer. Based on the ancient Nerotonin-2 serum, it was genetically engineered into self-replicating smart cells. OVID credits defunct company Secronom for the original research.</description>
+		<descriptionHyperlinks>
+			<RecipeDef>InstallRH2_Nerotonin2b_Implant</RecipeDef>
+		</descriptionHyperlinks>
+		<!--<thingSetMakerTags>
+			<li>RewardStandardLowFreq</li>
+		</thingSetMakerTags>
+		<costList>
+			<Plasteel>15</Plasteel>
+			<ComponentSpacer>8</ComponentSpacer>
+		</costList>
+		<recipeMaker>
+      <researchPrerequisite>HealingFactors</researchPrerequisite>
+    </recipeMaker>-->
+		<graphicData>
+			<texPath>Things/Item/Special/Serum/Nerotonin-2b</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.90</drawSize>
+			<color>(255, 255, 255)</color>
+		</graphicData>
+		
+		<statBases>
+	    	<MarketValue>260000</MarketValue>
+			<Mass>0.25</Mass>
+		</statBases>
+	</ThingDef>
+
+	<RecipeDef ParentName="SurgeryInstallImplantBase">
+		<defName>InstallRH2_Nerotonin2b_Implant</defName>
+		<label>install nerotonin-2b serum</label>
+		<uiIconThing>RH2_Nerotonin2b_Implant</uiIconThing>
+		<description>Install a nerotonin-2b serum.</description>
+		<descriptionHyperlinks>
+			<ThingDef>RH2_Nerotonin2b_Implant</ThingDef>
+		</descriptionHyperlinks>
+		<jobString>Installing nerotonin-2b serum.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>RH2_Nerotonin2b_Implant</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>RH2_Nerotonin2b_Implant</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<appliedOnFixedBodyParts>
+			<li>Torso</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>RH2_Nerotonin2b_Implant</addsHediff>
+	</RecipeDef>
+
+	<RecipeDef ParentName="SurgeryRemoveImplantBase">
+		<defName>RemoveInstallRH2_Nerotonin2b_Implant</defName>
+		<label>remove nerotonin-2b virus</label>
+		<description>Remove nerotonin-2b virus.</description>
+		<descriptionHyperlinks>
+			<ThingDef>RH2_Nerotonin2b_Implant</ThingDef>
+		</descriptionHyperlinks>
+		<jobString>Removing nerotonin-2b virus.</jobString>
+		<removesHediff>RH2_Nerotonin2b_Implant</removesHediff>
+	</RecipeDef>
+	
+	
+	<!-- The nerotonin-4b serum -->
+	
+	<HediffDef ParentName="ImplantHediffBase">
+		<defName>RH2_Nerotonin4b_Implant</defName>
+		<label>nerotonin-4b serum</label>
+		<labelNoun>a nerotonin-4b serum</labelNoun>
+		<description>An installed nerotonin-4b serum.</description>
+		<descriptionHyperlinks>
+			<ThingDef>RH2_Nerotonin4b_Implant</ThingDef>
+		</descriptionHyperlinks>
+		<spawnThingOnRemoved>RH2_Nerotonin4b_Implant</spawnThingOnRemoved>
+		<defaultLabelColor>(230, 28, 14)</defaultLabelColor>
+		<stages>
+			<li>
+				<statOffsets>
+					<ImmunityGainSpeed>1.8</ImmunityGainSpeed>
+				</statOffsets>
+				<totalBleedFactor>0.5</totalBleedFactor>
+				<naturalHealingFactor>100.0</naturalHealingFactor>
+				<capMods>
+					<li>
+						<capacity>BloodPumping</capacity>
+						<offset>0.25</offset>
+					</li>
+					<li>
+						<capacity>BloodFiltration</capacity>
+						<offset>0.25</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+		<comps>
+			<li Class="RH_Resurrector.HediffCompProperties_Resurrection">
+				<ticksToResurrect>2500</ticksToResurrect> <!-- 60 ticks is 1 second -->
+			</li>
+		</comps>
+	</HediffDef>
+
+	<ThingDef ParentName="RH2_NerotoninSerum_ImplantBase">
+		<defName>RH2_Nerotonin4b_Implant</defName>
+		<label>nerotonin-4b serum</label>
+		<description>The Nerotonin-4b serum is a rumored "cure for death" created in secret by Omnitech Viral Intelligence Department (OVID) and Voidtech. It replicates the resurrective properties of the Nerotonin Type 4 virus without causing subjects to turn into aggressive zombies. However, the development of Nerotonin-4b has come at a high cost, as it is linked to the destruction of multiple urbworlds and midworlds. OVID has sourced much of its research from Secronom, a fallen company that originally developed the Nerotonin Type 4 virus.</description>
+		<descriptionHyperlinks>
+			<RecipeDef>InstallRH2_Nerotonin4b_Implant</RecipeDef>
+		</descriptionHyperlinks>
+		<!--<thingSetMakerTags>
+			<li>RewardStandardLowFreq</li>
+		</thingSetMakerTags>
+		<costList>
+			<Plasteel>15</Plasteel>
+			<ComponentSpacer>8</ComponentSpacer>
+		</costList>
+		<recipeMaker>
+      <researchPrerequisite>HealingFactors</researchPrerequisite>
+    </recipeMaker>-->
+		<graphicData>
+			<texPath>Things/Item/Special/Serum/Nerotonin-4b</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.90</drawSize>
+			<color>(255, 255, 255)</color>
+		</graphicData>
+		
+		<statBases>
+	    	<MarketValue>500000</MarketValue>
+			<Mass>0.25</Mass>
+		</statBases>
+	</ThingDef>
+
+	<RecipeDef ParentName="SurgeryInstallImplantBase">
+		<defName>InstallRH2_Nerotonin4b_Implant</defName>
+		<label>install nerotonin-4b serum</label>
+		<uiIconThing>RH2_Nerotonin4b_Implant</uiIconThing>
+		<description>Install nerotonin-4b serum.</description>
+		<descriptionHyperlinks>
+			<ThingDef>RH2_Nerotonin4b_Implant</ThingDef>
+		</descriptionHyperlinks>
+		<jobString>Installing nerotonin-4b serum.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>RH2_Nerotonin4b_Implant</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>RH2_Nerotonin4b_Implant</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<appliedOnFixedBodyParts>
+			<li>Torso</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>RH2_Nerotonin4b_Implant</addsHediff>
+	</RecipeDef>
+
+	<RecipeDef ParentName="SurgeryRemoveImplantBase">
+		<defName>RemoveInstallRH2_Nerotonin4b_Implant</defName>
+		<label>extract nerotonin-4b serum</label>
+		<description>Extract nerotonin-4b serum.</description>
+		<descriptionHyperlinks>
+			<ThingDef>RH2_Nerotonin4b_Implant</ThingDef>
+		</descriptionHyperlinks>
+		<jobString>Extracting nerotonin-4b serum.</jobString>
+		<removesHediff>RH2_Nerotonin4b_Implant</removesHediff>
+	</RecipeDef>
+	
+	</Defs>

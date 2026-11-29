@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Tells the game exactly which folders to read for each game version.
+  Without this file the game 1.7 mixed the 1.7 and 1.6 folders: it read the 1.6 defs and patches but ran the 1.7
+  copy of VoidEvents.dll, so the two did not match (unknown field errors, V.O.I.D. defs "not found").
+  The 1.6 and 1.7 folders hold the same content, so 1.7 simply uses the 1.6 folder.
+-->
+<loadFolders>
+	<v1.4>
+		<li>/</li>
+		<li>1.4</li>
+	</v1.4>
+	<v1.5>
+		<li>/</li>
+		<li>1.5</li>
+	</v1.5>
+	<v1.6>
+		<li>/</li>
+		<li>1.6</li>
+	</v1.6>
+	<v1.7>
+		<li>/</li>
+		<li>1.6</li>
+	</v1.7>
+</loadFolders>

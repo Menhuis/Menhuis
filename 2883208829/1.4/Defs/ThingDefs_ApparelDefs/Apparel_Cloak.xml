@@ -1,0 +1,175 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!-- Cap -->
+  
+  <ThingDef ParentName="HatMakeableBase">
+    <defName>RHApparel_DFCloak_Hood</defName>
+    <label>cloak hood</label>
+    <description>A cloak hood that covers your head. Decent for warmth.</description>
+    <recipeMaker>
+      <researchPrerequisite>ComplexClothing</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Apparel/Display/CloakHood</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>0.80</drawSize>
+    </graphicData>
+    <costStuffCount>40</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToMake>1800</WorkToMake>
+      <Mass>0.15</Mass>
+      <StuffEffectMultiplierArmor>0.18</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.25</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.25</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>0.8</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <SocialImpact>0.10</SocialImpact>
+    </equippedStatOffsets>
+    <apparel>
+	<countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Apparel/Combat_Headgear/CloakHood</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+			<tags>
+				<li>RH_Cloak_DF</li>
+				<li>RH_Hood_VOID</li>
+				<li>PassiveCamo_Black_Set</li>
+				<li>RoyalTier7</li>
+			</tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+      </defaultOutfitTags>
+	  <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(48, 35, 29)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(156, 156, 156)</only>
+        </li>
+        <li>
+          <weight>30</weight>
+          <only>(64, 56, 48)</only>
+        </li>
+        <li>
+          <weight>6</weight>
+          <min>(82, 82, 82)</min>
+          <max>(36, 36, 36)</max>
+        </li>
+        <li>
+          <weight>2</weight>
+          <min>(89, 51, 51)</min>
+          <max>(64, 32, 32)</max>
+        </li>
+      </options>
+    </colorGenerator>
+  </ThingDef>  
+
+ <!-- ====================================== Black cloak =========================================== -->
+
+	<ThingDef ParentName="ApparelMakeableBase">
+		<defName>RHApparel_DFCloak_Poncho</defName>
+		<label>cloak</label>
+		<description>A windproof cloak, worn-out from it's years of use but keeps on going. It seems to be something wasteland survivors are too sentimental to let go of, before their time of using power armors. Maybe its just whats fashionable among their social circles.</description>
+	<recipeMaker>
+      <researchPrerequisite>ComplexClothing</researchPrerequisite>
+    </recipeMaker>
+		<graphicData>
+			<texPath>Things/Apparel/Display/WastelandCloak</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+      <drawSize>0.90</drawSize>
+		</graphicData>
+		<techLevel>Industrial</techLevel>
+		<costStuffCount>120</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<thingCategories>
+			<li>Apparel</li>
+		</thingCategories>
+		<statBases>
+			<MaxHitPoints>180</MaxHitPoints>
+			<WorkToMake>8000</WorkToMake>
+			<Mass>0.2</Mass>
+	  <Flammability>1.0</Flammability>
+      <StuffEffectMultiplierArmor>0.25</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.25</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.25</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>2.5</EquipDelay>
+		</statBases>
+		
+	<equippedStatOffsets>
+	  <PainShockThreshold>0.05</PainShockThreshold>
+	  <ForagedNutritionPerDay>0.25</ForagedNutritionPerDay>
+    </equippedStatOffsets>
+	
+		
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+                <li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Shell/Cloak/WastelandCloak</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+			</layers>
+			<tags>
+				<li>RH_Cloak_DF</li>
+				<li>RH_Shell_VOID</li>
+				<li>PassiveCamo_Black_Set</li>
+				<li>RoyalTier7</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		   
+	  <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(48, 35, 29)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(156, 156, 156)</only>
+        </li>
+        <li>
+          <weight>30</weight>
+          <only>(64, 56, 48)</only>
+        </li>
+        <li>
+          <weight>6</weight>
+          <min>(82, 82, 82)</min>
+          <max>(36, 36, 36)</max>
+        </li>
+        <li>
+          <weight>2</weight>
+          <min>(89, 51, 51)</min>
+          <max>(64, 32, 32)</max>
+        </li>
+      </options>
+    </colorGenerator>
+	</ThingDef>
+  
+</Defs>

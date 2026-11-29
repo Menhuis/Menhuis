@@ -1,0 +1,678 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="BasePawn" Name="Base_RHN4Mutant" Abstract="True">
+		<thingClass>VoidEvents.Mutant</thingClass>
+		<statBases>
+			<PsychicSensitivity>0</PsychicSensitivity>
+			<ComfyTemperatureMin>-55</ComfyTemperatureMin>
+			<ComfyTemperatureMax>500</ComfyTemperatureMax>
+			<Flammability>-1.0</Flammability>
+			<ToxicEnvironmentResistance>2.0</ToxicEnvironmentResistance>
+			<Wildness>0.80</Wildness>
+		</statBases>
+		<race>
+			<renderTree>RH_MutantRenderTree</renderTree>
+			<intelligence>ToolUser</intelligence>
+			<needsRest>false</needsRest>
+			<hasGenders>false</hasGenders>
+			<foodType>CarnivoreAnimal</foodType>
+			<lifeExpectancy>300</lifeExpectancy>
+			<trainability>Advanced</trainability>
+			<leatherDef>Leather_Plain</leatherDef>
+			<hediffGiverSets>
+				<li>OrganicStandard</li>
+			</hediffGiverSets>
+			<bloodDef>Filth_Blood</bloodDef>
+			<bloodSmearDef>Filth_BloodSmear</bloodSmearDef>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MeatExtension">
+				<meatGraphicData>
+					<texPath>Things/Item/Resource/MeatFoodRaw/Meat_Human</texPath>
+					<graphicClass>Graphic_StackCount</graphicClass>
+				</meatGraphicData>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+
+	<PawnKindDef Name="RH_BaseN4MutantKind" Abstract="True">
+		<defaultFactionDef>RH_VOID</defaultFactionDef>
+	</PawnKindDef>	
+	
+	<!-- MOTHER -->
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF_Mother</defName>
+		<label>mother</label>
+		<description>Nerotonin Type-4 strain Mother. This subject was formerly a pregnant woman; its unborn child is noticeably merged with the mother's belly forming a second face.\n\nThe Mother is one of the most abominable results of the N4 virus, a walking corpse with a permanent reminder of what a child's life could have been. Slow compared to other variants in its league, the Mother has a ranged attack, vomiting out fast-dissipating volatile acid that can melt through armor and buildings.\n\nThe N-4 strain allows this subject to be heavily resistant to fire.</description>
+		<statBases>
+			<MoveSpeed>4.0</MoveSpeed>
+			<Flammability>0</Flammability>
+			<ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+			<ArmorRating_Sharp>0.70</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>6</Insulation_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+		</statBases>
+		<tools>
+			<li>
+				<label>left claw</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>21</power>
+				<cooldownTime>5</cooldownTime>
+				<linkedBodyPartsGroup>RH_LeftClaw</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>30</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>right claw</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>24</power>
+				<cooldownTime>4.5</cooldownTime>
+				<linkedBodyPartsGroup>RH_RightClaw</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>30</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>head</label>
+				<capacities>
+					<li>ToxicBite</li>
+				</capacities>
+				<power>36</power>
+				<cooldownTime>14</cooldownTime>
+				<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+			</li>
+		</tools>
+		<verbs>
+			<li>
+				<verbClass>VoidEvents.Verb_AcidSpray</verbClass>
+				<label>acid vomit</label>
+				<hasStandardCommand>false</hasStandardCommand>
+				<range>11.9</range>
+				<minRange>3.9</minRange>
+				<warmupTime>1.8</warmupTime>
+				<burstShotCount>18</burstShotCount>
+				<ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+				<defaultCooldownTime>2.5</defaultCooldownTime>
+			</li>
+		</verbs>
+		<race>
+			<thinkTreeMain>Animal</thinkTreeMain>
+			<body>RH_N4Mutant_Mother</body>
+			<!--<deathActionWorkerClass>VoidEvents.DeathActionWorker_NoFireExplosion</deathActionWorkerClass>-->
+			<baseBodySize>18.0</baseBodySize>
+			<baseHealthScale>13.5</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.1</minAge>
+					<soundWounded>RHPawn_Mother_Hurt</soundWounded>
+					<soundDeath>RHPawn_Mother_Death</soundDeath>
+					<soundCall>RHPawn_Mother_Mad</soundCall>
+					<soundAngry>RHPawn_Mother_Call</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>12000</min>
+				<max>24000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RH_GiantSpiderHit</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RH_GiantSpiderHit</soundMeleeHitBuilding>
+			<soundMeleeMiss>RH_HulkMiss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Wallow</gait>
+				<stride>0.5</stride>
+				<bob>0.025</bob>
+				<sway>0.015</sway>
+				<roll>1.5</roll>
+				<lurch>0.03</lurch>
+				<snap>1.5</snap>
+				<limp>0.1</limp>
+				<squash>0.07</squash>
+				<twitch>3.9</twitch>
+				<twitchSize>0.02</twitchSize>
+				<twitchAngle>2</twitchAngle>
+				<idleShudder>0.96</idleShudder>
+				<breathe>0.025</breathe>
+				<stumble>0.03</stumble>
+				<lean>0</lean>
+				<seizure>1.5</seizure>
+				<seizureSize>0.04</seizureSize>
+				<frenzy>0.8</frenzy>
+				<lunge>0.08</lunge>
+				<flinch>0.03</flinch>
+				<flinchAngle>5</flinchAngle>
+				<noticeAngle>8</noticeAngle>
+				<stepSound>RH_Fx_GiantStep</stepSound>
+				<stepDust>3</stepDust>
+				<stepDustSize>2</stepDustSize>
+				<stepShake>0.04</stepShake>
+				<smoke>1.4</smoke>
+				<smokeSize>2.2</smokeSize>
+				<growlSound>RH_Fx_GiantGrowl</growlSound>
+				<growlEvery>16</growlEvery>
+				<noticeSound>RH_Fx_GiantRoar</noticeSound>
+				<chargeSound>RH_Fx_MotherHeave</chargeSound>
+				<attackSound>RH_Fx_GiantAttack</attackSound>
+				<hurtSound>RH_Fx_GiantHurt</hurtSound>
+				<rotStartDays>0.3</rotStartDays>
+				<dessicatedDays>1</dessicatedDays>
+				<skeletonLingerDays>1.5</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Megasloth/Dessicated_Megasloth_east</skeletonTexPath>
+				<skeletonScale>0.85</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- MOTHER END -->
+
+
+	<PawnKindDef ParentName="RH_BaseN4MutantKind">
+		<defName>RH_DF_Mother</defName>
+		<label>Mother</label>
+		<defaultFactionDef>RH_VOID</defaultFactionDef>
+		<race>RH_DF_Mother</race>
+		<combatPower>200</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Mother</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>6</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>
+
+
+	<!-- TITAN -->
+
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF_Titan</defName>
+		<label>titan</label>
+		<description>Nerotonin Type-4 variant Titan, an enlarged and muscle bound subject with bones protruding out of its body.\n\nThe Titan's strength is featured in its ability to run rampant across streets, running through vehicles in its path and losing very little speed to chase after its prey. The N4 strain changed this subject's bones into something as strong as concrete, if not stronger. This effectively makes the Titan a living tank, capable of taking many punishing hits before it goes down.\n\nThe N-4 strain allows this subject to be heavily resistant to fire.</description>
+		<statBases>
+			<MoveSpeed>7.8</MoveSpeed>
+			<Flammability>0</Flammability>
+			<ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+			<ArmorRating_Sharp>0.85</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>5</Insulation_Heat>
+			<Insulation_Cold>2</Insulation_Cold>
+		</statBases>
+		<tools>
+			<li>
+				<label>left fist</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>47</power>
+				<cooldownTime>4.2</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4LeftHand</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>45</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>right fist</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>51</power>
+				<cooldownTime>4.0</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4RightHand</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>45</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>head</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>54</power>
+				<cooldownTime>15</cooldownTime>
+				<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<thinkTreeMain>Animal</thinkTreeMain>
+			<body>RH_N4Mutant</body>
+			<baseBodySize>20.0</baseBodySize>
+			<baseHealthScale>16.2</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.1</minAge>
+					<soundWounded>RHPawn_Titan_Injured</soundWounded>
+					<soundDeath>RHPawn_Titan_Death</soundDeath>
+					<soundCall>RHPawn_Titan_Call</soundCall>
+					<soundAngry>RHPawn_Titan_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>12000</min>
+				<max>24000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RH_HulkPunch</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RH_HulkPoundVictim</soundMeleeHitBuilding>
+			<soundMeleeMiss>RH_HulkMiss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Heave</gait>
+				<stride>0.55</stride>
+				<bob>0.04</bob>
+				<sway>0.02</sway>
+				<roll>2</roll>
+				<lurch>0.06</lurch>
+				<snap>2.5</snap>
+				<limp>0.15</limp>
+				<squash>0.05</squash>
+				<twitch>1.95</twitch>
+				<twitchSize>0.02</twitchSize>
+				<twitchAngle>3</twitchAngle>
+				<idleShudder>0.48</idleShudder>
+				<breathe>0.012</breathe>
+				<stumble>0.05</stumble>
+				<lean>0.02</lean>
+				<seizure>0.6</seizure>
+				<frenzy>0.6</frenzy>
+				<lunge>0.12</lunge>
+				<flinch>0.04</flinch>
+				<flinchAngle>6</flinchAngle>
+				<noticeAngle>10</noticeAngle>
+				<stepSound>RH_Fx_GiantStep</stepSound>
+				<stepDust>3</stepDust>
+				<stepDustSize>1.8</stepDustSize>
+				<stepShake>0.045</stepShake>
+				<smoke>1.6</smoke>
+				<smokeSize>2</smokeSize>
+				<growlSound>RH_Fx_GiantGrowl</growlSound>
+				<growlEvery>15</growlEvery>
+				<noticeSound>RH_Fx_GiantRoar</noticeSound>
+				<attackSound>RH_Fx_GiantAttack</attackSound>
+				<hurtSound>RH_Fx_GiantHurt</hurtSound>
+				<rotStartDays>0.3</rotStartDays>
+				<dessicatedDays>1</dessicatedDays>
+				<skeletonLingerDays>1.5</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Rhino/Dessicated_Rhino_east</skeletonTexPath>
+				<skeletonScale>0.9</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- TITAN END -->
+
+
+	<PawnKindDef ParentName="RH_BaseN4MutantKind">
+		<defName>RH_Titan</defName>
+		<label>titan</label>
+		<defaultFactionDef>RH_VOID</defaultFactionDef>
+		<race>RH_DF_Titan</race>
+		<combatPower>200</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Titan</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>6</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>
+
+	<!-- WRAITH -->
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF_Wraith</defName>
+		<label>Wraith</label>
+		<description>Nerotonin Type-4 variant Wraith, also known as "The Destroying Angel".\n\nThe Wraith's tentacles are capable of penetrating heavy armour found in tanks. They are the archetype of all female N-4 mutants. Wraiths are perhaps the least mentally affected by the mutations of Nerotonin-4, allowing them to retain their premortem mental acuity. Known back in their world as an eerie reminder of humanity’s best.\n\nThe N-4 strain allows this subject to be heavily resistant to fire.</description>
+		<statBases>
+			<MoveSpeed>14.7</MoveSpeed>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+			<ArmorRating_Sharp>0.6</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>5</Insulation_Heat>
+			<Insulation_Cold>2</Insulation_Cold>
+		</statBases>
+		<tools>
+			<li>
+				<label>tentacles</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>43</power>
+				<cooldownTime>3.7</cooldownTime>
+				<linkedBodyPartsGroup>RH_LeftTentacle</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>85</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>tentacles</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>47</power>
+				<cooldownTime>3.9</cooldownTime>
+				<linkedBodyPartsGroup>RH_RightTentacle</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>85</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>head</label>
+				<capacities>
+					<li>ToxicBite</li>
+				</capacities>
+				<power>40</power>
+				<cooldownTime>13</cooldownTime>
+				<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<thinkTreeMain>Animal</thinkTreeMain>
+			<body>RH_N4Mutant_Wraith</body>
+			<baseBodySize>14.0</baseBodySize>
+			<baseHealthScale>15.3</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.1</minAge>
+					<!--<soundWounded>RHPawn_Wraith_Injured</soundWounded>
+          <soundDeath>Wraith_Death</soundDeath>-->
+					<soundCall>RHPawn_Wraith_Call</soundCall>
+					<soundAngry>RHPawn_Wraith_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>12000</min>
+				<max>24000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RH_HulkPoundVictim</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RH_HulkPunch</soundMeleeHitBuilding>
+			<soundMeleeMiss>RH_HulkMiss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Glitch</gait>
+				<stride>1.4</stride>
+				<bob>0.01</bob>
+				<sway>0.04</sway>
+				<roll>5</roll>
+				<lurch>0.12</lurch>
+				<snap>3</snap>
+				<frames>3</frames>
+				<stutterTicks>3</stutterTicks>
+				<jitter>0.04</jitter>
+				<twitch>7.8</twitch>
+				<twitchSize>0.05</twitchSize>
+				<twitchAngle>8</twitchAngle>
+				<idleShudder>0.72</idleShudder>
+				<stumble>0</stumble>
+				<lean>0</lean>
+				<seizure>3</seizure>
+				<seizureSize>0.08</seizureSize>
+				<frenzy>1.5</frenzy>
+				<lunge>0.32</lunge>
+				<flinch>0.12</flinch>
+				<flinchAngle>16</flinchAngle>
+				<noticeAngle>28</noticeAngle>
+				<noticeSound>RH_Fx_WraithWhoosh</noticeSound>
+				<attackSound>RH_Fx_WraithAttack</attackSound>
+				<hurtSound>RH_Fx_MutantHurt</hurtSound>
+				<rotStartDays>0.2</rotStartDays>
+				<dessicatedDays>0.7</dessicatedDays>
+				<skeletonLingerDays>1.2</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Spelopede/Dessicated_Spelopede_east</skeletonTexPath>
+				<skeletonScale>0.85</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- WRAITH END -->
+
+
+	<PawnKindDef ParentName="RH_BaseN4MutantKind">
+		<defName>RH_Wraith</defName>
+		<label>wraith</label>
+		<defaultFactionDef>RH_VOID</defaultFactionDef>
+		<race>RH_DF_Wraith</race>
+		<combatPower>180</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Wraith</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>5</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>
+
+	<!-- GIANT SPIDER -->
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF_GiantSpider</defName>
+		<label>giant spider</label>
+		<description>Nerotonin Type-4 variant Giant Spider, typically a strain found in athletic body type subjects.\n\nThis Nerotonin Type-4 strain is an evolved form of the "Spider" mutation, which causes the infected to grow an extra set of 4 arms.\n\nIt is not clear how they could have grown so exponentially. It is hypothesized that the N4 virus mutated the pituitary gland to excrete vast amounts of HGH (Human Growth Hormone), the same mutation that might be found in Titans and Wraiths. This creature's intelligence is about the same as its predecessor, a disadvantage that allows it to be trapped with ease.\n\nThe N-4 strain allows this subject to be heavily resistant to fire.</description>
+		<statBases>
+			<MoveSpeed>15.6</MoveSpeed>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+			<ArmorRating_Sharp>0.6</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>5</Insulation_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+		</statBases>
+		<tools>
+			<li>
+				<label>left claw</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>21</power>
+				<cooldownTime>3.7</cooldownTime>
+				<linkedBodyPartsGroup>RH_LeftClaw</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>20</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>right claw</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>24</power>
+				<cooldownTime>3.3</cooldownTime>
+				<linkedBodyPartsGroup>RH_RightClaw</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>20</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>teeth</label>
+				<capacities>
+					<li>ToxicBite</li>
+				</capacities>
+				<power>36</power>
+				<cooldownTime>9.7</cooldownTime>
+				<linkedBodyPartsGroup>RH_GSTeeth</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.95</chanceFactor>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>50</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+		</tools>
+		<race>
+			<body>RH_N4Mutant_GiantSpider</body>
+			<thinkTreeMain>Animal</thinkTreeMain>
+			<baseBodySize>20.0</baseBodySize>
+			<baseHealthScale>14.4</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.1</minAge>
+					<soundWounded>RHPawn_GiantSpider_Injured</soundWounded>
+					<soundDeath>RHPawn_GiantSpider_Death</soundDeath>
+					<soundCall>RHPawn_GiantSpider_Call</soundCall>
+					<soundAngry>RHPawn_GiantSpider_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>12000</min>
+				<max>24000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RH_GiantSpiderHit</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RH_HulkPunch</soundMeleeHitBuilding>
+			<soundMeleeMiss>RH_HulkMiss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Skitter</gait>
+				<stride>1.6</stride>
+				<sway>0.02</sway>
+				<roll>3</roll>
+				<lurch>0.1</lurch>
+				<snap>3.5</snap>
+				<frames>4</frames>
+				<jitter>0.012</jitter>
+				<twitch>6.5</twitch>
+				<twitchSize>0.04</twitchSize>
+				<twitchAngle>6</twitchAngle>
+				<idleShudder>0.6</idleShudder>
+				<stumble>0</stumble>
+				<lean>0</lean>
+				<seizure>2</seizure>
+				<seizureSize>0.05</seizureSize>
+				<frenzy>1.5</frenzy>
+				<lunge>0.32</lunge>
+				<flinch>0.08</flinch>
+				<noticeAngle>20</noticeAngle>
+				<stepSound>RH_Fx_SpiderStep</stepSound>
+				<noticeSound>RH_Fx_SpiderAttack</noticeSound>
+				<attackSound>RH_Fx_SpiderAttack</attackSound>
+				<hurtSound>RH_Fx_SpiderHurt</hurtSound>
+				<rotStartDays>0.25</rotStartDays>
+				<dessicatedDays>0.8</dessicatedDays>
+				<skeletonLingerDays>1.2</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Megaspider/Dessicated_Megaspider_east</skeletonTexPath>
+				<skeletonScale>0.9</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- TITAN END -->
+
+
+	<PawnKindDef ParentName="RH_BaseN4MutantKind">
+		<defName>RH_DFGiantSpider</defName>
+		<label>giant spider</label>
+		<defaultFactionDef>RH_VOID</defaultFactionDef>
+		<race>RH_DF_GiantSpider</race>
+		<combatPower>200</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/DF_GiantSpider</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>5</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>  
+
+</Defs>

@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ========================= Crashed ship parts ========================= -->
+
+  <ThingDef Abstract="True" Name="RH_DF_CrashedShipPartBase" ParentName="BuildingBase">
+    <size>(4,4)</size>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <altitudeLayer>Building</altitudeLayer>
+    <blockWind>true</blockWind>
+    <receivesSignals>true</receivesSignals>
+    <tickerType>Normal</tickerType>
+    <rotatable>false</rotatable>
+    <selectable>true</selectable>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+    <drawerType>MapMeshOnly</drawerType>
+    <repairEffect>ConstructMetal</repairEffect>
+    <forceDebugSpawnable>true</forceDebugSpawnable>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <neverMultiSelect>true</neverMultiSelect>
+    <canOverlapZones>false</canOverlapZones>
+    <statBases>
+      <MaxHitPoints>1200</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Beauty>-300</Beauty>
+    </statBases>
+    <damageMultipliers>
+      <li>
+        <damageDef>Flame</damageDef>
+        <multiplier>0</multiplier>
+      </li>
+    </damageMultipliers>
+    <building>
+      <combatPower>250</combatPower>
+      <claimable>false</claimable>
+      <roofCollapseDamageMultiplier>0.2</roofCollapseDamageMultiplier>
+      <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_WakeUpDormant" />
+    </comps>
+  </ThingDef>
+
+<!---->
+
+	<ThingDef ParentName="RH_DF_CrashedShipPartBase">
+		<defName>Void_DefoliatorShipPart</defName>
+		<label>N-4 conversion chamber</label>
+		<description>A Nerotonin-4 conversion chamber. Seems to have come from a spacecraft's laboratory.\n\nIt is slowly releasing fumes that are destroying plant life nearby.</description>
+		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+		<!-- Hack to draw defoliant radius -->
+		<thingClass>VoidEvents.DefoliatorShipPart</thingClass>
+		<placeWorkers>
+			<li>PlaceWorker_ShowPlantHarmRadius</li>
+		</placeWorkers>
+	<statBases>
+      <MaxHitPoints>2000</MaxHitPoints>
+    </statBases>
+		<graphicData>
+			<texPath>Things/Building/ConversionChamber</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(10,10)</drawSize>
+			<shadowData>
+				<volume>(0.9, 1.0, 0.9)</volume>
+			</shadowData>
+			<damageData>
+				<rect>(0.5, 0.1, 5, 2.8)</rect>
+			</damageData>
+		</graphicData>
+		<comps>
+			<li Class="CompProperties_PlantHarmRadius">
+				<radiusPerDayCurve>
+					<points>
+						<li>0  , 5</li>
+						<li>1.5, 18</li>
+						<li>6  , 40</li>
+						<li>20 , 100</li>
+					</points>
+				</radiusPerDayCurve>
+			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>RH_VOIDConversionChamber</sound>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="VoidEvents.ShipPawnTypes">
+				<pawnSpawnOptions>
+					<li>
+						<amount>1</amount>
+						<pawnKindDef>RH_DF_BlackLeaper</pawnKindDef>
+						<factionDef>RH2_Nerotonin4_Horde</factionDef>
+					</li>
+				</pawnSpawnOptions>
+			</li>
+		</modExtensions>
+		<killedLeavings>
+			<Steel>10</Steel>
+			<DF_Havoc_Implant>1</DF_Havoc_Implant>
+			<ComponentIndustrial>3</ComponentIndustrial>
+			<ComponentSpacer>2</ComponentSpacer>
+			<Plasteel>25</Plasteel>
+			<ChunkSlagSteel>3</ChunkSlagSteel>
+		</killedLeavings>
+	</ThingDef>		
+	
+	<!-- VL -->
+	
+	<ThingDef ParentName="CrashedShipPartBase">
+		<defName>VOID_Conversion_ShipPart</defName>
+		<label>N-4 conversion chamber</label>
+		<description>A Nerotonin-4 conversion chamber. Seems to have come from a spacecraft's laboratory. Something doesn't quite feel right about this one; those who approach it sense something incredibly ominous within.\n\nIt is slowly releasing fumes that are destroying plant life nearby.</description>
+		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+		<!-- Hack to draw defoliant radius -->
+		<thingClass>VoidEvents.DefoliatorShipPart</thingClass>
+		<placeWorkers>
+			<li>PlaceWorker_ShowPlantHarmRadius</li>
+		</placeWorkers>
+	<statBases>
+      <MaxHitPoints>2000</MaxHitPoints>
+    </statBases>
+		<graphicData>
+			<texPath>Things/Building/ConversionChamber</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(10,10)</drawSize>
+		</graphicData>
+		<comps>
+			<li Class="CompProperties_PlantHarmRadius">
+				<radiusPerDayCurve>
+					<points>
+						<li>0  , 5</li>
+						<li>1.5, 18</li>
+						<li>6  , 40</li>
+						<li>20 , 100</li>
+					</points>
+				</radiusPerDayCurve>
+			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>RH_VOIDConversionChamber</sound>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="VoidEvents.ShipPawnTypes">
+				<pawnSpawnOptions>
+					<li>
+						<amount>1</amount>
+						<pawnKindDef>RH_DF_VolatileLeaper</pawnKindDef>
+						<factionDef>RH2_Nerotonin4_Horde</factionDef>
+					</li>
+				</pawnSpawnOptions>
+			</li>
+		</modExtensions>
+		<killedLeavings>
+			<Steel>10</Steel>
+			<DF_Volatile_Implant>1</DF_Volatile_Implant>
+			<ComponentIndustrial>3</ComponentIndustrial>
+			<ComponentSpacer>2</ComponentSpacer>
+			<Plasteel>25</Plasteel>
+			<ChunkSlagSteel>3</ChunkSlagSteel>
+		</killedLeavings>
+	</ThingDef>	
+	
+	
+	<!-- BLACK TITAN -->
+	
+	
+	<ThingDef ParentName="RH_DF_CrashedShipPartBase">
+		<defName>VOID_Rebirth_ShipPart</defName>
+		<label>N-4 rebirth chamber</label>
+		<description>A Nerotonin-4 rebirth chamber. Seems to have come from a spacecraft's laboratory. \n\nA damaged screen with unintelligible words pleads with you, through warning symbols, to stay away.\n\nIt is slowly releasing fumes that are destroying plant life nearby.</description>
+		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+		<!-- Hack to draw defoliant radius -->
+		<thingClass>VoidEvents.DefoliatorShipPart</thingClass>
+		<placeWorkers>
+			<li>PlaceWorker_ShowPlantHarmRadius</li>
+		</placeWorkers>
+	<statBases>
+      <MaxHitPoints>2500</MaxHitPoints>
+    </statBases>
+		<graphicData>
+			<texPath>Things/Building/RebirthChamber</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(10,10)</drawSize>
+		</graphicData>
+		<comps>
+			<li Class="CompProperties_PlantHarmRadius">
+				<radiusPerDayCurve>
+					<points>
+						<li>0  , 5</li>
+						<li>1.5, 18</li>
+						<li>6  , 40</li>
+						<li>20 , 100</li>
+					</points>
+				</radiusPerDayCurve>
+			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>RH_VOIDRebirthChamber</sound>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="VoidEvents.ShipPawnTypes">
+				<pawnSpawnOptions>
+					<li>
+						<amount>1</amount>
+						<pawnKindDef>RH_BlackTitan</pawnKindDef>
+						<factionDef>RH2_Nerotonin4_Horde</factionDef>
+					</li>
+				</pawnSpawnOptions>
+			</li>
+		</modExtensions>
+		<killedLeavings>
+			<Steel>10</Steel>
+			<DF_Data_Implant>1</DF_Data_Implant>
+			<ComponentIndustrial>3</ComponentIndustrial>
+			<ComponentSpacer>2</ComponentSpacer>
+			<Plasteel>25</Plasteel>
+			<ChunkSlagSteel>3</ChunkSlagSteel>
+		</killedLeavings>
+	</ThingDef>	
+	
+	<!-- DH -->
+	
+	
+	<ThingDef ParentName="RH_DF_CrashedShipPartBase">
+		<defName>Void_DevilChamber_ShipPart</defName>
+		<label>N-4 devil chamber</label>
+		<description>A Nerotonin-4 conversion chamber. Seems to have come from a spacecraft's laboratory. \n\nThere's a dying screen that seems to be fighting for its life to stay on, flashing red and displaying warning symbols. Your eyes are drawn to one particular word that reads "Devil"; the rest of the text is illegible due to cracks and internal damage.\n\nIt is slowly releasing fumes that are destroying plant life nearby.</description>
+		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+		<!-- Hack to draw defoliant radius -->
+		<thingClass>VoidEvents.DefoliatorShipPart</thingClass>
+		<placeWorkers>
+			<li>PlaceWorker_ShowPlantHarmRadius</li>
+		</placeWorkers>
+	<statBases>
+      <MaxHitPoints>2500</MaxHitPoints>
+    </statBases>
+		<graphicData>
+			<texPath>Things/Building/DevilChamber</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(15,15)</drawSize>
+		</graphicData>
+		<comps>
+			<li Class="CompProperties_PlantHarmRadius">
+				<radiusPerDayCurve>
+					<points>
+						<li>0  , 5</li>
+						<li>1.5, 18</li>
+						<li>6  , 40</li>
+						<li>20 , 100</li>
+					</points>
+				</radiusPerDayCurve>
+			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>RH_VOIDDevilChamber</sound>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="VoidEvents.ShipPawnTypes">
+				<pawnSpawnOptions>
+					<li>
+						<amount>1</amount>
+						<pawnKindDef>RH_DF_DevilHound</pawnKindDef>
+						<factionDef>RH2_Nerotonin4_Horde</factionDef>
+					</li>
+				</pawnSpawnOptions>
+			</li>
+		</modExtensions>
+		<killedLeavings>
+			<Steel>10</Steel>
+			<DF_Devils_Implant>1</DF_Devils_Implant>
+			<ComponentIndustrial>3</ComponentIndustrial>
+			<ComponentSpacer>2</ComponentSpacer>
+			<Plasteel>25</Plasteel>
+			<ChunkSlagSteel>3</ChunkSlagSteel>
+		</killedLeavings>
+	</ThingDef>
+
+</Defs>

@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!-- =====================================================================
+         ISEKAI EVENT (MEMORY) THOUGHTS
+         Fired from code via IsekaiMoods.Gain(pawn, "defName").
+         Design rule: progression highs are SPIKES, not floors — big number,
+         short duration — so mood stays a meaningful game system.
+         ===================================================================== -->
+
+    <!-- ==================== A. PROGRESSION & GROWTH ==================== -->
+
+    <!-- A1 — Level up. Small and short; stacks a few times for a level spree. -->
+    <ThoughtDef>
+        <defName>Isekai_LevelUp</defName>
+        <durationDays>0.5</durationDays>
+        <stackLimit>3</stackLimit>
+        <stackedEffectMultiplier>0.6</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>growing stronger</label>
+                <description>I can feel it. I'm stronger than I was yesterday.</description>
+                <baseMoodEffect>3</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- A2 — Rank up. Staged by the rank reached (stage index = MobRankTier). -->
+    <ThoughtDef>
+        <defName>Isekai_RankUp</defName>
+        <durationDays>3</durationDays>
+        <stackLimit>1</stackLimit>
+        <stages>
+            <li><!-- 0: F --><label>ranked up</label>
+                <description>I've been formally ranked. It's a start.</description>
+                <baseMoodEffect>4</baseMoodEffect></li>
+            <li><!-- 1: E --><label>rose to E-rank</label>
+                <description>E-rank. Not much, but I'm climbing.</description>
+                <baseMoodEffect>6</baseMoodEffect></li>
+            <li><!-- 2: D --><label>rose to D-rank</label>
+                <description>D-rank. People are starting to take me seriously.</description>
+                <baseMoodEffect>8</baseMoodEffect></li>
+            <li><!-- 3: C --><label>rose to C-rank</label>
+                <description>C-rank. I can hold my own against most things out there now.</description>
+                <baseMoodEffect>10</baseMoodEffect></li>
+            <li><!-- 4: B --><label>rose to B-rank</label>
+                <description>B-rank. Few will stand in my way now.</description>
+                <baseMoodEffect>13</baseMoodEffect></li>
+            <li><!-- 5: A --><label>rose to A-rank</label>
+                <description>A-rank. I am among the strongest anyone here has ever seen.</description>
+                <baseMoodEffect>16</baseMoodEffect></li>
+            <li><!-- 6: S --><label>ascended to S-rank</label>
+                <description>S-rank. I have crossed into a tier most will never even witness.</description>
+                <baseMoodEffect>18</baseMoodEffect></li>
+            <li><!-- 7: SS --><label>ascended to SS-rank</label>
+                <description>SS-rank. Kingdoms would go to war to have me.</description>
+                <baseMoodEffect>20</baseMoodEffect></li>
+            <li><!-- 8: SSS --><label>ascended to SSS-rank</label>
+                <description>SSS-rank. Almost nothing above this. I have reached what was said to be the apex of what a living thing can be.</description>
+                <baseMoodEffect>22</baseMoodEffect></li>
+            <li><!-- 9: Nation --><label>became a world threat</label>
+                <description>Nation-rank. I am not a person to them any more. I am a thing nations plan around, and there is nobody left alive who stands where I stand.</description>
+                <baseMoodEffect>25</baseMoodEffect></li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- A3 — Constellation node unlocked. -->
+    <ThoughtDef>
+        <defName>Isekai_NodeUnlocked</defName>
+        <durationDays>1</durationDays>
+        <stackLimit>3</stackLimit>
+        <stackedEffectMultiplier>0.6</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>new power awakened</label>
+                <description>A new star in my constellation burns bright. I can feel the power settling into me.</description>
+                <baseMoodEffect>4</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- A4 — Entered a constellation for the first time (chose a class). -->
+    <ThoughtDef>
+        <defName>Isekai_PathFound</defName>
+        <durationDays>5</durationDays>
+        <stackLimit>1</stackLimit>
+        <stages>
+            <li>
+                <label>found my path</label>
+                <description>My constellation has revealed itself. For the first time, I know exactly what I am meant to become.</description>
+                <baseMoodEffect>12</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- A5 — Star fragment absorbed (multiclass unlock). -->
+    <ThoughtDef>
+        <defName>Isekai_StarTouched</defName>
+        <durationDays>3</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.6</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>touched the stars</label>
+                <description>A fragment of a fallen star dissolved into me. New paths I never knew existed are open now.</description>
+                <baseMoodEffect>10</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- A6 — Reached the absolute cap. Long-lived pride. -->
+    <ThoughtDef>
+        <defName>Isekai_ApexReached</defName>
+        <durationDays>30</durationDays>
+        <stackLimit>1</stackLimit>
+        <stages>
+            <li>
+                <label>apex of existence</label>
+                <description>I stand at the summit. Gods and kings are beneath me now. Nothing in this world can threaten me.</description>
+                <baseMoodEffect>15</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- A7 — Someone in the colony crossed into Nation rank. Colony-wide, and in
+         practice a once-per-save event, so it can afford to be large and long. -->
+    <ThoughtDef>
+        <defName>Isekai_NationAscended</defName>
+        <durationDays>10</durationDays>
+        <stackLimit>1</stackLimit>
+        <stages>
+            <li>
+                <label>we harbour a world threat</label>
+                <description>One of us crossed a line nobody here has ever crossed. Whatever they are now, they are ours, and every nation that hears the name will have to think twice about this colony.</description>
+                <baseMoodEffect>12</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- ==================== B. COMBAT & GLORY ==================== -->
+
+    <!-- B9 — Killed a higher-ranked foe. Staged by rank gap. -->
+    <ThoughtDef>
+        <defName>Isekai_GiantSlayer</defName>
+        <durationDays>2</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li><!-- 0: +1 rank --><label>punched above my weight</label>
+                <description>It was stronger than me, and it still fell. I'm capable of more than I thought.</description>
+                <baseMoodEffect>6</baseMoodEffect></li>
+            <li><!-- 1: +2 ranks --><label>giant-slayer</label>
+                <description>That thing was far beyond my rank and I killed it anyway. They'll talk about this one.</description>
+                <baseMoodEffect>12</baseMoodEffect></li>
+            <li><!-- 2: +3 or more --><label>slew a monster of legend</label>
+                <description>By every rule of this world, that thing should have killed me. It didn't. I am something else entirely.</description>
+                <baseMoodEffect>18</baseMoodEffect></li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- B10 — Elite kill. -->
+    <ThoughtDef>
+        <defName>Isekai_SlewElite</defName>
+        <durationDays>2</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>slew an elite</label>
+                <description>That one was a cut above the rest. Putting it down felt good.</description>
+                <baseMoodEffect>8</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- B11 — World boss slain. Applied colony-wide. -->
+    <ThoughtDef>
+        <defName>Isekai_BossSlain</defName>
+        <durationDays>6</durationDays>
+        <stackLimit>1</stackLimit>
+        <stages>
+            <li>
+                <label>legend of the colony</label>
+                <description>We killed it. The thing that was supposed to be unkillable. We'll be telling this story for the rest of our lives.</description>
+                <baseMoodEffect>15</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- B12 — First kill ever. -->
+    <ThoughtDef>
+        <defName>Isekai_FirstBlood</defName>
+        <durationDays>1</durationDays>
+        <stackLimit>1</stackLimit>
+        <stages>
+            <li>
+                <label>first blood</label>
+                <description>My first real kill. The world feels sharper now.</description>
+                <baseMoodEffect>5</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- B13 — Downed by a LOWER-ranked enemy. -->
+    <ThoughtDef>
+        <defName>Isekai_Humiliated</defName>
+        <durationDays>3</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>humiliated</label>
+                <description>Something beneath my rank put me on the ground. I can't stop replaying it.</description>
+                <baseMoodEffect>-10</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- B14 — Downed by a far higher rank. -->
+    <ThoughtDef>
+        <defName>Isekai_Outclassed</defName>
+        <durationDays>2</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>outclassed</label>
+                <description>I never stood a chance. I need to get stronger, or next time I won't wake up.</description>
+                <baseMoodEffect>-6</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- B16 — Used the Aura Pressure ability. -->
+    <ThoughtDef>
+        <defName>Isekai_CrushingPresence</defName>
+        <durationDays>1</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>crushing presence</label>
+                <description>They dropped where they stood, just from being near me. That is what power feels like.</description>
+                <baseMoodEffect>4</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- B17 — Survived being fainted by someone's Aura Pressure. -->
+    <ThoughtDef>
+        <defName>Isekai_BrokenWill</defName>
+        <durationDays>3</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>broken will</label>
+                <description>Their presence alone crushed me into unconsciousness. I couldn't even move. I've never felt so small.</description>
+                <baseMoodEffect>-12</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- ==================== C. FORGE, RUNES & GEAR ==================== -->
+
+    <!-- C18 — Successful refinement. Staged by how high the refine went. -->
+    <ThoughtDef>
+        <defName>Isekai_ForgeSuccess</defName>
+        <durationDays>2</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li><!-- 0: low refine --><label>a fine refinement</label>
+                <description>The metal took the enchantment cleanly. Good work.</description>
+                <baseMoodEffect>5</baseMoodEffect></li>
+            <li><!-- 1: mid refine --><label>masterwork forged</label>
+                <description>This piece is far beyond anything ordinary hands could make.</description>
+                <baseMoodEffect>8</baseMoodEffect></li>
+            <li><!-- 2: high refine --><label>forged a masterpiece</label>
+                <description>I've made something legendary. People will remember whose hands shaped this.</description>
+                <baseMoodEffect>12</baseMoodEffect></li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- C19 — Item destroyed in the forge. The big one. -->
+    <ThoughtDef>
+        <defName>Isekai_ForgeDestroyed</defName>
+        <durationDays>4</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>ruined my treasure</label>
+                <description>It shattered in the forge. Everything I put into that piece, gone in an instant.</description>
+                <baseMoodEffect>-15</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- C20 — Refinement downgraded. -->
+    <ThoughtDef>
+        <defName>Isekai_ForgeDowngrade</defName>
+        <durationDays>1</durationDays>
+        <stackLimit>3</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>botched the refinement</label>
+                <description>The enchantment slipped and took some of the work with it. Frustrating.</description>
+                <baseMoodEffect>-5</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- C21 — Rune socketed. -->
+    <ThoughtDef>
+        <defName>Isekai_RuneSocketed</defName>
+        <durationDays>1</durationDays>
+        <stackLimit>3</stackLimit>
+        <stackedEffectMultiplier>0.6</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>runic attunement</label>
+                <description>The rune settled into the metal and started to hum. My gear is truly mine now.</description>
+                <baseMoodEffect>4</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- C22 — Rune destroyed on removal. -->
+    <ThoughtDef>
+        <defName>Isekai_RuneShattered</defName>
+        <durationDays>1</durationDays>
+        <stackLimit>3</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>shattered a rune</label>
+                <description>Prying it loose destroyed it. Those aren't easy to come by.</description>
+                <baseMoodEffect>-4</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- C23 — Weapon mastery level gained. -->
+    <ThoughtDef>
+        <defName>Isekai_WeaponMastery</defName>
+        <durationDays>2</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.6</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>weapon mastery</label>
+                <description>My weapon has stopped being a tool. It moves like part of my own body now.</description>
+                <baseMoodEffect>6</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- ==================== D. QUESTS & GUILD ==================== -->
+
+    <!-- D26 — Quest completed. Staged by quest rank. -->
+    <ThoughtDef>
+        <defName>Isekai_QuestComplete</defName>
+        <durationDays>3</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li><!-- 0: low rank --><label>contract fulfilled</label>
+                <description>Job's done and the pay was fair. A good day's work.</description>
+                <baseMoodEffect>5</baseMoodEffect></li>
+            <li><!-- 1: mid rank --><label>a difficult contract, fulfilled</label>
+                <description>That contract would have broken a lesser adventurer. It didn't break me.</description>
+                <baseMoodEffect>8</baseMoodEffect></li>
+            <li><!-- 2: high rank --><label>legendary contract fulfilled</label>
+                <description>They post contracts like that expecting nobody to come back. I came back.</description>
+                <baseMoodEffect>12</baseMoodEffect></li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- D27 — Quest failed. -->
+    <ThoughtDef>
+        <defName>Isekai_QuestFailed</defName>
+        <durationDays>3</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>failed the contract</label>
+                <description>I took the job and I couldn't finish it. That stain follows an adventurer.</description>
+                <baseMoodEffect>-8</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- D28 — Bounty/hunt claimed. -->
+    <ThoughtDef>
+        <defName>Isekai_BountyClaimed</defName>
+        <durationDays>2</durationDays>
+        <stackLimit>2</stackLimit>
+        <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+        <stages>
+            <li>
+                <label>bounty claimed</label>
+                <description>Tracked it, found it, killed it, got paid. Exactly how it's supposed to go.</description>
+                <baseMoodEffect>6</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- E37 — A high-ranked colonist died. Applied colony-wide, staged by their rank. -->
+    <ThoughtDef>
+        <defName>Isekai_LegendFallen</defName>
+        <durationDays>8</durationDays>
+        <stackLimit>3</stackLimit>
+        <stackedEffectMultiplier>0.7</stackedEffectMultiplier>
+        <stages>
+            <li><!-- 0: B/A rank --><label>a strong one has fallen</label>
+                <description>One of our strongest is dead. If they could die, what chance do the rest of us have?</description>
+                <baseMoodEffect>-8</baseMoodEffect></li>
+            <li><!-- 1: S+ rank --><label>a legend has fallen</label>
+                <description>They were supposed to be untouchable. Watching them die took something out of all of us.</description>
+                <baseMoodEffect>-14</baseMoodEffect></li>
+        </stages>
+    </ThoughtDef>
+
+</Defs>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- N-4 infection -->
+	<Void_N4Infected>{PAWN_nameDef} has eaten tainted flesh. The N-4 virus has taken hold.</Void_N4Infected>
+	<Void_N4InfectionStage>{PAWN_nameDef}'s N-4 infection has reached the {1} stage.</Void_N4InfectionStage>
+	<Void_N4TerminalLabel>N-4 terminal</Void_N4TerminalLabel>
+	<Void_N4TerminalText>{PAWN_nameDef}'s N-4 infection has reached its end. They are lost to rage and will stay that way until the infection is gone. Only a nerotonin-2b or nerotonin-4b serum can pull them back.\n\nIf they die like this, the body will change.</Void_N4TerminalText>
+	<Void_N4TerminalTip>Terminal. Tending no longer helps; only a nerotonin serum can clear it. If the host dies, the body will change.</Void_N4TerminalTip>
+	<Void_N4MutatedLabel>N-4 mutation</Void_N4MutatedLabel>
+	<Void_N4MutatedText>The body of {0} has burst open. A {1} has climbed out of it.</Void_N4MutatedText>
+	<Void_TaintedMeatNote>Tainted with the N-4 virus. Eating it, raw or in a meal, builds up an N-4 infection.</Void_TaintedMeatNote>
+
+	<!-- Undying -->
+	<Void_UndyingResurrected>An N-4b infected has resurrected.</Void_UndyingResurrected>
+	<Void_UndyingResurrectedColonist>{PAWN_nameDef} has resurrected.</Void_UndyingResurrectedColonist>
+
+	<!-- Nerotonin-2b regrowth -->
+	<RH_RegrowingPart>regrowing {0}</RH_RegrowingPart>
+	<RH_RegrowthTip>\nGrowth: {0}. About {1} left.</RH_RegrowthTip>
+	<RH_LimbRegrown>{PAWN_nameDef}'s {1} has grown back.</RH_LimbRegrown>
+
+</LanguageData>

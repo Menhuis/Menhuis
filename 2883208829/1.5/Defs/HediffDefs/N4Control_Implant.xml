@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="ResourceBase" Name="VoidArtifactBase" Abstract="True">
+		<thingClass>ThingWithComps</thingClass>
+		<techLevel>Ultra</techLevel>
+		<thingCategories>
+			<li>RH2_Voidtech_BodyParts</li>
+		</thingCategories>
+		<tradeTags>
+			<li>Artifact</li>
+		</tradeTags>
+		<thingSetMakerTags>
+			<li>RewardStandardHighFreq</li>
+		</thingSetMakerTags>
+		<statBases>
+		<MarketValue>1200</MarketValue>
+			<Mass>0.5</Mass>
+		</statBases>
+	</ThingDef>
+
+	<ThingDef ParentName="VoidArtifactBase">
+		<defName>Void_SecronomControlChip</defName>
+		<label>N-4 control implant</label>
+		<description>The Nerotonin Type-4 control implant is a sinister creation of Voidtech Bionics and Omnitech Viral Intelligence Development (OVID) intended only for Nerotonin-4 infected variants. This insidious device can detect Nerotonin-4 variants within a short range, but the user must be in close proximity to the subject they wish to control. The implant contains a malevolent AI and tentacles that grip onto the subject's body with a violent force, burrowing its way into the brain to inject vast amounts of nanites. These nanites neutralize the Nerotonin-4 virus cells and render the subject docile, creating a friendly puppet under the control of the implant. Once the control chip has done its job, it remains in the subject's brain, regulating the nanites and continuing to exert control.
+
+Rumors suggest that the technology for this device was stolen from the lost Project Lazarus and Secronom archives. Dark organizations seek to weaponize the most extreme Nerotonin-4 variants or to control the infected until a cure can be found, but after countless trials, a cure has been deemed "impossible." The N-4 control chip has therefore found other sinister purposes beyond humanitarian aid.</description>
+		<graphicData>
+			<texPath>Things/Item/Special/Control_Implant/N4_Control_Implant</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<resourceReadoutPriority>Middle</resourceReadoutPriority>
+		<stackLimit>1</stackLimit>
+		<tradeNeverStack>true</tradeNeverStack>
+		<useHitPoints>true</useHitPoints>
+		<statBases>
+			<MarketValue>700</MarketValue>
+			<MaxHitPoints>80</MaxHitPoints>
+		</statBases>
+		<drawGUIOverlay>false</drawGUIOverlay>
+		<comps>
+			<li Class="CompProperties_Targetable">
+				<compClass>VoidEvents.CompTargetable_SingleMutant</compClass>
+                <fleckOnTarget>PsycastPsychicEffect</fleckOnTarget>
+                <fleckOnUsed>PsycastAreaEffect</fleckOnUsed>
+			</li>
+			<li Class="CompProperties_Usable">
+				<useJob>UseSecronomControlChip</useJob>
+				<useLabel>Activate</useLabel>
+			</li>
+			<li Class="CompProperties_UseEffectArtifact">
+				<sound>PsychicInsanityLanceCast</sound>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="VoidEvents.MutantsToTarget">
+				<mutants>
+					<li>RH_DF2_Stalker</li>
+					<li>RH_DF_DevilHound</li>
+					<li>RH_DF_VolatileLeaper</li>
+					<li>RH_DF_EvolvedRumbler</li>					
+					<li>RH_DF_EvolvedLongArms</li>					
+					<li>RH_DF_BlackLeaper</li>
+					<li>RH_Titan</li>
+					<li>RH_DF_Mother</li>
+					<li>RH_Wraith</li>
+					<li>RH_DFGiantSpider</li>
+					<li>RH_BlackTitan</li>					
+					<li>RH_DF2_RoidHulk</li>
+					<li>RH_DF_Bone</li>
+					<li>RH_DF_Reaper</li>
+					<li>RH_DF_Tendril</li>					
+					<li>RH_DF_IrridiatedLongArms</li>
+					<li>RH_BlackWraith</li>
+				</mutants>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

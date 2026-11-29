@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!--
+		Rank and file. The Member and Senior Member kinds are fully augmented soldiers; these are the ordinary staff
+		of a V.O.I.D. outpost, cheaper to field, so a base is filled with many bodies instead of a few very expensive ones.
+		They carry the faction's own weapons and almost no implants.
+
+		Clothing is fixed, not rolled: every kind is dressed in the standard V.O.I.D. Member outfit, at minimum: the V.O.I.D.
+		speed skin, V.O.I.D. armour (its shield is built in) and the V.O.I.D. helmet. It is listed in apparelRequired and there is no
+		apparel budget on top. Rolling clothing from vanilla tags with a small budget left most of them naked or in vanilla clothing,
+		because the faction only allows hyperweave and plasteel as materials.
+	-->
+
+	<PawnKindDef Name="RH_VOIDBasicBase" ParentName="RH_VOID_Base" Abstract="True">
+		<combatPower>45</combatPower>
+		<isFighter>true</isFighter>
+		<itemQuality>Good</itemQuality>
+		<gearHealthRange>
+			<min>0.8</min>
+			<max>1</max>
+		</gearHealthRange>
+		<minGenerationAge>22</minGenerationAge>
+		<maxGenerationAge>46</maxGenerationAge>
+		<initialWillRange>20~50</initialWillRange>
+		<initialResistanceRange>5~40</initialResistanceRange>
+		<apparelAllowHeadgearChance>2</apparelAllowHeadgearChance>
+		<apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+		<techHediffsChance>0.15</techHediffsChance>
+		<techHediffsMoney>
+			<min>300</min>
+			<max>1500</max>
+		</techHediffsMoney>
+		<techHediffsTags>
+			<li>Advanced</li>
+		</techHediffsTags>
+		<apparelTags>
+			<li>RH_Helmet_VOID</li>
+			<li>RH_Armor_VOID</li>
+			<li>RH_Onskin_VOID</li>
+		</apparelTags>
+		<apparelMoney>
+			<min>0</min>
+			<max>0</max>
+		</apparelMoney>
+		<apparelIgnorePollution>true</apparelIgnorePollution>
+		<apparelRequired>
+			<li>RHApparel_VOIDReactive_PowerArmor</li>
+			<li>RHApparel_VOIDReactive_Helmet</li>
+			<li>RHApparel_VOID_SpeedSkin</li>
+		</apparelRequired>
+		<inventoryOptions>
+			<skipChance>0.3</skipChance>
+			<thingDef>RH_Nerotonin8B</thingDef>
+			<countRange>
+				<min>1</min>
+				<max>1</max>
+			</countRange>
+		</inventoryOptions>
+		<modExtensions>
+			<li Class="RH_PawnKindSkills.PawnKindExtension">
+				<forcedSkills>
+					<li>
+						<skill>Shooting</skill>
+						<range>10~15</range>
+					</li>
+					<li>
+						<skill>Melee</skill>
+						<range>8~13</range>
+					</li>
+				</forcedSkills>
+			</li>
+		</modExtensions>
+	</PawnKindDef>
+
+	<!-- Sidearm and light armour. The most common face in a V.O.I.D. outpost. -->
+	<PawnKindDef ParentName="RH_VOIDBasicBase">
+		<defName>RH_VOID_Operative</defName>
+		<label>operative</label>
+		<combatPower>45</combatPower>
+		<weaponMoney>
+			<min>1000</min>
+			<max>2200</max>
+		</weaponMoney>
+		<weaponTags>
+			<li>RN_DuskEnforcer</li>
+			<li>RN_CorpseBlaster</li>
+		</weaponTags>
+	</PawnKindDef>
+
+	<!-- Gate and corridor guard: shotgun, takes a hit. -->
+	<PawnKindDef ParentName="RH_VOIDBasicBase">
+		<defName>RH_VOID_Guard</defName>
+		<label>guard</label>
+		<combatPower>60</combatPower>
+		<weaponMoney>
+			<min>1200</min>
+			<max>2000</max>
+		</weaponMoney>
+		<weaponTags>
+			<li>RN_DuskStriker</li>
+			<li>RN_CorpseBlaster</li>
+		</weaponTags>
+	</PawnKindDef>
+
+	<!-- Long rifle, stays back. -->
+	<PawnKindDef ParentName="RH_VOIDBasicBase">
+		<defName>RH_VOID_Marksman</defName>
+		<label>marksman</label>
+		<combatPower>70</combatPower>
+		<weaponMoney>
+			<min>3000</min>
+			<max>3600</max>
+		</weaponMoney>
+		<weaponTags>
+			<li>RN_DuskCarbine</li>
+		</weaponTags>
+		<modExtensions>
+			<li Class="RH_PawnKindSkills.PawnKindExtension">
+				<forcedSkills>
+					<li>
+						<skill>Shooting</skill>
+						<range>13~17</range>
+					</li>
+				</forcedSkills>
+			</li>
+		</modExtensions>
+	</PawnKindDef>
+
+	<!-- Machine gun: pins people down while the others move. -->
+	<PawnKindDef ParentName="RH_VOIDBasicBase">
+		<defName>RH_VOID_Gunner</defName>
+		<label>gunner</label>
+		<combatPower>75</combatPower>
+		<weaponMoney>
+			<min>2500</min>
+			<max>3000</max>
+		</weaponMoney>
+		<weaponTags>
+			<li>RN_CorpseDestroyer</li>
+		</weaponTags>
+	</PawnKindDef>
+
+	<!-- Closes the distance: bladed weapon and a good coat. -->
+	<PawnKindDef ParentName="RH_VOIDBasicBase">
+		<defName>RH_VOID_Breacher</defName>
+		<label>breacher</label>
+		<combatPower>65</combatPower>
+		<weaponMoney>
+			<min>2100</min>
+			<max>2600</max>
+		</weaponMoney>
+		<weaponTags>
+			<li>RN_DuskRazor</li>
+			<li>RN_Amputator</li>
+		</weaponTags>
+		<modExtensions>
+			<li Class="RH_PawnKindSkills.PawnKindExtension">
+				<forcedSkills>
+					<li>
+						<skill>Melee</skill>
+						<range>13~17</range>
+					</li>
+				</forcedSkills>
+			</li>
+		</modExtensions>
+	</PawnKindDef>
+
+</Defs>
