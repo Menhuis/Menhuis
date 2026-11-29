@@ -1,0 +1,237 @@
+2947	Un feu de joie incroyablement grand et lumineux, fait d'un tas de bûches soigneusement agencé sur une base en pierre. Très utilisé lors des rituels du feu, il ne peut être placé qu'en extérieur. Il dure au moins deux quadrimestres, apporte de la beauté aux alentours et compte pour le précepte Feu : désiré.
+2948	effigie mécanoïde
+2949	Une structure assemblée à partir de pièces de mécanoïdes récupérées. Elle émet un signal de programmation IFF capable de tromper les récepteurs des anciens mécanoïdes. S'il y en a deux par colon, le bruit du signal suffit à réinitialiser la programmation des anciens mécanoïdes, provoquant leur retraite immédiate. Ne fonctionne que sur les mécanoïdes en raid ; les grappes et les mécanoïdes « boss » ne sont pas affectés.
+2950	obélisque inquiétant
+2951	Un obélisque d'aspect inquiétant en pierre taillée. Il semble dégager une aura de désespoir et d'abattement.\n\nLe besoin de corruption des colons dans le rayon d'effet d'un obélisque ne diminue pas.
+2952	nid d'insectes
+2953	Une grande ruche gonflée qui semble suinter beaucoup de gelée d'insecte bouillonnante sans pour autant incuber d'insectoïdes.\n\nLe nid doit être entretenu par un colon ayant le rôle d'éleveur d'insectoïdes. Si l'entretien atteint 0 %, le nid sera détruit.\n\nL'entretien du nid d'insectes est un travail de dressage mis automatiquement en file si l'entretien de la ruche passe sous 50 %.
+2954	alcool
+2955	exigé
+2956	L'ivresse est au cœur d'une vie réussie.
+2957	désiré
+2958	Boire, c'est tout simplement amusant, mais sans excès.
+2959	abstinence modérée
+2960	L'alcool est acceptable en petites doses, mais mieux vaut s'en tenir éloigné le plus possible.
+2961	manque d'alcool
+2962	Je boirais bien un verre.
+2963	pas d'alcool
+2964	J'ai vraiment envie d'un verre, là.
+2965	besoin d'alcool
+2966	J'ai besoin d'un verre, de quelque chose de fort.
+2967	envie d'alcool
+2968	Je tuerais pour une goutte d'alcool.
+2969	exige de l'alcool
+2970	Je deviens fou sans alcool.
+2971	Ça fait un moment que je n'ai pas bu un verre.
+2972	envie de boire un verre
+2973	Ce qu'il faut à cette colonie, c'est un bar, pour boire quelques verres entre amis après une dure journée de travail.
+2974	veut boire un verre
+2975	Travailler dur, c'est bien, mais j'apprécierais vraiment de me détendre avec un alcool fort ou une bière.
+2976	a bu de l'alcool
+2977	J'ai bu un peu d'alcool. Pas bien grave, mais j'ai la tête qui tourne un peu.
+2978	s'est abstenu d'alcool
+2979	Je n'ai pas bu d'alcool récemment.
+2980	anonymat
+2981	requis
+2982	Grâce au véritable anonymat, nous pouvons accomplir de grandes choses.
+2983	accepté
+2984	Nous ne devrions pas nous sentir liés à notre idéologie actuelle.
+2985	méprisable
+2986	Être contraint ou manipulé pour suivre une autre croyance est un acte méprisable.
+2987	A changé d'idéoreligion
+2988	aurore
+2989	magnifique
+2990	Les aurores sont un phénomène beau et divin.
+2991	méprisé
+2992	Ces lumières aveuglantes dans le ciel nocturne nous donnent d'affreux maux de tête.
+2993	aurore magnifique
+2994	Cette aurore avait des couleurs incroyables.
+2995	aurore répugnante
+2996	Ces lumières aveuglantes dans le ciel me donnent mal à la tête.
+2997	efficacité de l'automatisation
+2998	augmentée
+2999	Nous devrions adopter l'automatisation, travailler à la main est primitif.\n\n<color=#E5E54C>Stats :</color>\n - Vitesse des établis électriques : x150 %.
+3000	réduite
+3001	L'automatisation est méprisable. Le travail à la main est le véritable artisanat.\n\n<color=#E5E54C>Stats :</color>\n - Vitesse des établis électriques : x50 %.
+3002	Les défenses automatisées sont un bon moyen de défendre notre colonie.
+3003	Tourelle automatique dans la colonie
+3004	exalté
+3005	Les défenses automatisées sont essentielles pour bien défendre ce qui nous appartient.
+3006	tourelles automatiques
+3007	Nous utilisons des tourelles automatiques. Elles sont une aubaine incroyable pour nos défenses.
+3008	Nous utilisons des tourelles automatiques. Les défenses automatisées sont essentielles pour bien défendre ce qui nous appartient.
+3009	a reçu une prothèse non naturelle
+3010	uniquement biologique
+3011	La chair ne doit être remplacée que par de la chair ; remplacer un corps par une machine est interdit.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Cela couvre les membres façonnés dans la chair, les membres naturels, les membres mutants d'Anomaly, les implants de Vanilla Genetics Expanded et les implants « oculaires » d'Alpha Animals.
+3012	J'ai dû recevoir une prothèse non naturelle. La chair ne doit être remplacée que par de la chair.
+3013	partie non naturelle
+3014	J'ai une partie du corps non naturelle. La chair ne doit être remplacée que par de la chair !
+3015	qualité des livres
+3016	Rien ne nous rendrait plus heureux que d'acquérir des livres légendaires pour notre colonie.
+3017	livre légendaire dans la colonie
+3018	Notre colonie a acquis un livre légendaire, c'est passionnant.
+3019	quelques livres légendaires dans la colonie
+3020	Notre colonie a acquis deux livres légendaires, c'est passionnant.
+3021	plusieurs livres légendaires dans la colonie
+3022	Notre colonie a acquis quelques livres légendaires, nous constituons une collection extraordinaire.
+3023	de nombreux livres légendaires dans la colonie
+3024	Notre colonie a acquis plusieurs livres légendaires, nous sommes en bonne voie pour bâtir une bibliothèque incroyable.
+3025	énormément de livres légendaires dans la colonie
+3026	Nous avons amassé énormément de littérature légendaire.
+3027	vitesse de lecture
+3028	Les livres sont une fenêtre ouverte sur un monde rempli de merveilles ; nous lirons rapidement tous les textes que nous trouverons.
+3029	La lecture ne se précipite pas. Il est important de passer beaucoup de temps sur chaque page pour en absorber tous les détails.
+3030	corruption
+3031	essentielle
+3032	Il est important d'accepter les dons de notre dieu sombre.
+3033	qualité de fabrication
+3034	Nous sommes fiers de notre travail et ne prenons aucun raccourci pour atteindre la perfection.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Augmente de 1 la qualité des objets fabriqués sur un établi, jusqu'à légendaire.
+3035	Le travail artisanal ne nous intéresse pas. Pourquoi fabriquer quelque chose quand on peut l'acheter ou le voler ?\n\n<color=#E5E54C>Effet en jeu :</color>\n - Réduit de 1 la qualité des objets fabriqués sur un établi, jusqu'à affreux.
+3036	vitesse de fabrication
+3037	plus lente
+3038	Un maître artisan ne doit jamais se précipiter, sous peine de nuire à la qualité du produit.
+3039	plus lente pour le manuel
+3040	Nous ne devrions pas gaspiller nos précieuses vies à trimer dans un travail manuel abrutissant.\n\n<color=#E5E54C>Stats :</color>\n - Vitesse des établis non électriques : x75 %.
+3041	plus rapide pour le manuel
+3042	Le travail manuel est notre spécialité et nous aimons nous y consacrer.\n\n<color=#E5E54C>Stats :</color>\n - Vitesse des établis non électriques : x125 %.
+3043	mort
+3044	indifférent
+3045	La mort est inévitable, mieux vaut ne pas pleurer les vies perdues.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les colons n'ont aucun effet d'humeur lorsqu'ils perdent d'autres colons.
+3046	La mort est inévitable, une réalité incroyablement triste de la vie.
+3047	troublante
+3048	La mort est inévitable, mais nous préférons ne pas nous y attarder et qu'on nous la rappelle le moins possible.
+3049	la mort est troublante
+3050	Je sais que la mort fait partie de la vie, mais je déteste qu'on me la rappelle.
+3051	défaite
+3052	déshonorante
+3053	Subir un revers sur le champ de bataille est une insulte au corps, à l'esprit et à l'âme.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Un colon mis à terre au combat par un ennemi humanoïde deux fois en moins de 30 jours devra accomplir un rituel de suicide cérémoniel pour laver son déshonneur. Les mécanoïdes et les animaux ne comptent pas.
+3054	vaincu au combat
+3055	J'ai été vaincu au combat, c'est un grand déshonneur pour moi.
+3056	vaincu au combat deux fois
+3057	J'ai de nouveau été vaincu au combat, mon déshonneur est incommensurable.
+3058	travail manuel bête
+3059	Une journée de dur labeur à nettoyer ou transporter mérite le respect.
+3060	apprécié
+3061	Le travail dur est bon pour le corps et pour l'esprit.
+3062	indifférent
+3063	Les tâches bêtes sont nécessaires. C'est tout.
+3064	détesté
+3065	Nous préférerions éviter le nettoyage et le transport, car ces tâches sont incroyablement épuisantes, mais elles sont nécessaires.
+3066	horrible
+3067	Nous ne devrions pas subir le déshonneur du travail manuel bête.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les rôles de chef et de moraliste seront incapables de travail manuel bête.
+3068	a fait du travail manuel bête
+3069	J'ai dû faire du travail manuel bête. Je suis un excellent exemple de la classe ouvrière.
+3070	J'ai dû faire du travail manuel bête. J'ai sué, mais c'était du travail honnête.
+3071	J'ai dû faire du travail manuel bête. Tellement épuisant.
+3072	J'ai dû faire du travail manuel bête. C'est horrible. Je n'en veux pas.
+3073	Les éclipses sont effrayantes, sûrement le signe que le pire est à venir.
+3074	éclipse répugnante
+3075	Les éclipses sont tellement effrayantes. Où est passée la lumière ?
+3076	aînés
+3077	C'est quoi ici, une maison de retraite ?
+3078	respectés
+3079	Nos aînés doivent être respectés.
+3080	sacrés
+3081	Nos aînés doivent être respectés et vénérés, et jamais nous ne leur demanderons de travailler dur.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les colons de plus de 65 ans ne font pas de travail manuel bête.
+3082	aîné
+3083	jeunesse
+3084	attentes
+3085	élevées
+3086	Il est important de bien vivre sur les rimworlds et de se détendre de temps en temps.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Attentes augmentées de 1 pour toute la colonie, sauf élite et suprême, inchangées pour des raisons d'équilibre.
+3087	basses
+3088	Les rimworlds sont inhospitaliers. Nous ne devrions pas espérer une vie confortable.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Attentes réduites de 1 pour toute la colonie, sauf élite et suprême, inchangées pour des raisons d'équilibre.
+3089	rendement agricole
+3090	La coupe du bois est si importante que nous la pratiquons avec beaucoup de concentration et de respect, ce qui nous rapporte plus de ressources.\n\n<color=#E5E54C>Stats :</color>\n - Rendement agricole : +10 %.
+3091	feu
+3092	Les flammes sont un spectacle impressionnant.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les colons ont des bonus d'humeur selon le nombre de feux actifs sur la carte. Les feux de camp, torches, autres sources de feu vanilla et feux de camp en pierre de Vanilla Furniture Expanded - Core comptent aussi.
+3093	Rien n'est aussi dangereux qu'un incendie incontrôlé. Les incendies doivent être évités par tous les moyens.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les colons ont des malus d'humeur selon le nombre de feux actifs sur la carte. Les feux de camp, torches, autres sources de feu vanilla et feux de camp en pierre de Vanilla Furniture Expanded - Core comptent aussi.
+3094	pas de feu à proximité
+3095	Ça fait trop longtemps que je n'ai pas vu de feu.
+3096	très peu de feux
+3097	Les flammes nues me manquent.
+3098	petit feu
+3099	J'ai récemment vu un petit feu.
+3100	a vu du feu
+3101	J'ai récemment vu une flamme brûler.
+3102	feux magnifiques
+3103	Je suis entouré de feu.
+3104	beaux feux
+3105	Je suis entouré de nombreuses belles flammes. Tout va bien.
+3106	Il n'y a pas de feu à proximité. C'est bien.
+3107	Regarder ces feux me met mal à l'aise.
+3108	J'ai récemment vu un petit feu. Je préférerais qu'il soit éteint.
+3109	J'ai récemment vu une flamme brûler. Ça me met très mal à l'aise !
+3110	feux ardents
+3111	Je suis entouré de feu ! C'est horrible !
+3112	brasier
+3113	AAAAAAH ! Tout est en feu !
+3114	lutte contre les incendies
+3115	abominable
+3116	Étouffer une flamme nue est un acte répugnant.
+3117	préférée
+3118	Rien n'est plus exaltant que d'éteindre un incendie dangereux.
+3119	a éteint un feu
+3120	J'ai dû éteindre un feu, j'ai détesté ça.
+3121	J'ai éteint un feu, je suis fier de moi.
+3122	Les champignons vont bien avec les lasagnes.
+3123	hôpital
+3124	Un hôpital propre est essentiel à la santé à long terme de toute communauté.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les colons ont des malus / bonus d'humeur selon la taille des hôpitaux de la carte. Seuls les hôpitaux au moins « corrects » en impressionnabilité comptent. Les hôpitaux doivent aussi être propres, sinon les colons se plaindront !
+3125	besoin d'un hôpital
+3126	Nous n'avons pas d'endroit pour soigner les gens et devrions avoir un hôpital dédié.
+3127	hôpital minable
+3128	Nous avons un hôpital, mais il doit être au moins « correct » !
+3129	hôpital sale
+3130	Nous avons un hôpital, mais il est incroyablement sale. Nous ne sommes pas des animaux !
+3131	petit hôpital
+3132	Nous avons un petit hôpital.
+3133	hôpital spacieux
+3134	Nous avons un hôpital très spacieux.
+3135	immense hôpital
+3136	Nous avons un immense hôpital professionnel !
+3137	maladie
+3138	Être malade, c'est être béni.
+3139	Être malade donne une excuse pour s'allonger et moins travailler.
+3140	La maladie fait partie de la vie, voilà tout.
+3141	malade
+3142	J'ai été béni, les bactéries se multiplieront dans mes veines.
+3143	veut être malade
+3144	J'espère retomber malade bientôt.
+3145	Je suis malade. Une excuse parfaite pour lever le pied.
+3146	immunité
+3147	renforcée
+3148	Peste, souffrance, douleur : tout cela peut être surmonté.
+3149	gelée d'insecte
+3150	a mangé de la gelée d'insecte
+3151	La gelée d'insecte est répugnante.
+3152	neutre
+3153	La gelée d'insecte est onctueuse, riche et nourrissante.
+3154	adorée
+3155	La gelée d'insecte est une ambroisie divine, un cadeau de créatures parfaites.
+3156	J'ai mangé de la gelée d'insecte. Pas mal.
+3157	Manger la chair des insectes est ignoble et répugnant.
+3158	La viande d'insecte n'est qu'une viande comme une autre.
+3159	a mangé de la viande d'insecte
+3160	J'ai mangé de la viande d'insecte. Pourquoi j'ai fait ça ?
+3161	a mangé de la viande d'insecte cuisinée
+3162	J'ai mangé un repas contenant de la viande d'insecte. Pourquoi j'ai fait ça ?
+3163	insectoïdes
+3164	insectoïde tué
+3165	Les insectes ne sont pas nos ennemis, seulement incompris.
+3166	Les insectes sont nos ennemis, un fléau qui mérite d'être exterminé.
+3167	insectoïde abattu
+3168	J'ai tué un insectoïde, je me sens mal.
+3169	J'ai tué un insectoïde. Bien.
+3170	ferraille
+3171	C'est merveilleux de vivre entouré des objets abandonnés par les autres.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les anciens bâtiments de ferraille peuvent être désinstallés et replacés à volonté.\n - Les colons ont des malus / bonus d'humeur selon le nombre d'anciens bâtiments de ferraille dans un rayon de 20 cases autour d'eux. L'effet est vérifié environ toutes les 5 heures.
+3172	La ferraille ancienne nous rappelle les épreuves de nos ancêtres, soumis à l'éternelle lutte de l'humanité parmi les étoiles. Étudier cette technologie abandonnée peut beaucoup nous apprendre.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les anciens bâtiments de ferraille peuvent être désinstallés et replacés à volonté.\n - Les colons ont des malus / bonus d'humeur modérés selon le nombre d'anciens bâtiments de ferraille dans un rayon de 20 cases autour d'eux. L'effet est vérifié environ toutes les 5 heures.
+3173	pas de ferraille
+3174	Ça fait trop longtemps que je n'ai pas vu de ferraille.
+3175	quelques morceaux de ferraille ancienne (1 à proximité)
+3176	Cet endroit est bien trop vide, voir de la ferraille me manque.
+3177	quelques morceaux de ferraille ancienne (2 à proximité)
+3178	Cet endroit a très peu de reliques de technologie ancienne.
+3179	quelques morceaux de ferraille ancienne (3 à proximité)
+3180	Nous devons rassembler plus de morceaux de ferraille ancienne.
+3181	quelques morceaux de ferraille ancienne (4 à proximité)
+3182	Nous avons trop peu de morceaux de ferraille ancienne qui traînent.
+3183	très peu de ferraille (5 à proximité)
