@@ -1,0 +1,149 @@
+2700	La structure d'une idéoreligion détermine le type d'entités et de forces qu'elle considère comme importantes dans l'ordre moral de l'univers. Elle a des effets mineurs sur le jeu.
+2701	Choisissez la structure symbolique de votre idéoreligion. Cela affecte surtout les symboles, styles et descriptions ; l'effet sur le jeu est minime.
+2702	Efficacité de l'automatisation : augmentée (précepte)
+2703	Efficacité de l'automatisation : réduite (précepte)
+2704	Vitesse de fabrication : plus lente pour le manuel (précepte)
+2705	Vitesse de fabrication : plus rapide pour le manuel (précepte)
+2706	Méditation : exquise (précepte)
+2707	Loisirs : adorés (précepte)
+2708	Rôle de pâtissier
+2709	Corruption occulte trop basse
+2710	Corruption occulte
+2711	{0} n'a pas de pensées suicidaires !
+2712	{0} doit être le meilleur combattant au corps à corps de la colonie !
+2713	Un emplacement rituel à ciel ouvert, de nuit. L'emplacement doit être sans toit avec au moins 25 cases sans toit autour.
+2714	Un homme d'osier construit.
+2715	Il vous faut un prisonnier pour lancer le rituel de l'homme d'osier.
+2716	Le participant doit être un esclave.
+2717	L'organisateur et les participants doivent être des adultes consentants.
+2718	Aucun homme d'osier accessible.
+2719	Cette capacité doit cibler une tourelle ou un mécanoïde.
+2720	Cette capacité doit cibler un insectoïde sauvage ou hostile.
+2721	Cette capacité doit cibler un emplacement vide sous un toit de montagne.
+2722	Cette capacité doit cibler un emplacement vide.
+2723	Cette capacité doit cibler une nourriture de la catégorie repas.
+2724	Une caravane marchande a été attirée par votre colonie et arrivera dans environ une journée.
+2725	Ce repas est déjà un dessert. Cette capacité doit cibler un repas qui n'est pas un dessert.
+2726	Cette capacité doit cibler un colon libre.
+2727	Cette capacité doit cibler un cadavre humanoïde frais.
+2728	L'idéologie de {0} n'a pas le précepte « Usage des organes : post-mortem ». La capacité ne peut pas être utilisée sans lui
+2729	Désinstaller le bâtiment
+2730	Désinstaller le bâtiment de ferraille pour pouvoir le déplacer et le réinstaller. Il peut être emporté en caravane hors de la carte, ce qui rend possibles les « expéditions de ferraille »
+2731	Annuler la désinstallation du bâtiment
+2732	Goutte d'eau : horreur cosmique
+2733	Doit être construit sur de l'eau franchissable.
+2734	Les nasses doivent être construites à au moins 10 cases les unes des autres.
+2735	Cette nasse peut attraper de petits poissons :
+2736	Prochain petit poisson attrapé dans
+2737	Cette nasse peut attraper des poissons moyens :
+2738	Prochain poisson moyen attrapé dans
+2739	Cette nasse peut attraper de gros poissons :
+2740	Prochain gros poisson attrapé dans
+2741	Prises avant de casser : {0}
+2742	Seuls les adultes peuvent participer à ce rituel
+2743	Entretien du nid d'insectes : {0} %
+2744	Entretien nécessaire. S'il atteint 0 %, le nid sera détruit.
+2745	Cet insectoïde gigantesque est immunisé contre cette capacité
+2746	Impossible de trouver un emplacement de fête valide, ou l'organisateur n'était pas disponible.
+2747	Il vous faut un prisonnier en assez bonne santé pour lancer le rituel
+2748	Malheureusement, {0} a refusé de voir la sagesse de nos voies et a été sacrifié.
+2749	{0} a vu la sagesse de nos voies et s'est converti à notre idéoreligion.
+2750	Le rituel doit avoir lieu de nuit, ou dans toute condition qui fait baisser la lumière sous 50 % partout (les éclipses ne comptent pas).
+2751	Le rituel doit avoir lieu de nuit, par temps clair.
+2752	Feu de joie à {0} % de puissance
+2753	Corruption élevée
+2754	Ces personnes ont un besoin de corruption trop élevé (plus de 90 %). S'il atteint 100 %, elles feront une crise mentale de niveau extrême :\n\n{0}
+2755	Corruption basse
+2756	Ces personnes ont un besoin de corruption trop bas (moins de 10 %). S'il atteint 0 %, elles se laisseront facilement convertir à une autre idéoreligion. Construisez des obélisques pour maintenir leur besoin de corruption ou faites des rituels d'incantation pour l'augmenter de 10 % :\n\n{0}
+2757	Des morceaux d'anciens débris spatiaux sont tombés à proximité. Vous pouvez les désinstaller et les déplacer pour construire votre décharge.\n\nCet événement se produit si l'un de vos colons a une idéologie avec le mème Ferrailleur.
+2758	Le colon doit être capable de parler
+2759	Le rituel nécessite le mème Clergé exalté
+2760	L'héritier a changé
+2761	Par héritage royal, {1} a été automatiquement désigné héritier de {0}
+2762	200 pièces d'argent doivent se trouver dans des zones de stockage près d'une balise commerciale pour que la foire ne soit pas considérée comme « bon marché »
+2763	mèmes max
+2764	rituels max
+2765	styles max
+2766	reliques max
+2767	bâtiments max
+2768	Nombre maximum de mèmes autorisés (4 par défaut)
+2769	Nombre maximum de mèmes autorisés. Ne s'applique qu'aux idéoreligions du joueur.
+2770	Nombre maximum de rituels non liés à un mème (6 par défaut)
+2771	Nombre maximum de rituels non liés à un mème. Les rituels imposés par un mème ne comptent GÉNÉRALEMENT pas dans cette limite, avec quelques exceptions.
+2772	Nombre maximum de styles visuels d'idéologie (3 par défaut)
+2773	Nombre maximum de styles visuels d'idéologie. Le mod le règle à 5 par défaut, au lieu de 3 dans le jeu de base, car nous en ajoutons beaucoup.
+2774	Nombre maximum de reliques d'idéologie (3 par défaut)
+2775	Nombre maximum de reliques d'idéologie
+2776	Nombre maximum de bâtiments d'idéologie (2 par défaut)
+2777	Nombre maximum de bâtiments d'idéologie. Inclut les autels, pictogrammes, etc., mais pas les bâtiments ajoutés par les mèmes.
+2778	Autoriser les mèmes à fort impact pour les idéologies fluides
+2779	Par défaut, les idéologies fluides ne permettent de choisir qu'un mème d'impact 1 ou 2, ce qui bloque les mèmes d'impact 3. Avec cette option, les mèmes d'impact 3 sont aussi disponibles.
+2780	Aucun gardien n'est capable de ce recrutement.
+2781	Interrogatoire réussi
+2782	{0} a interrogé {1} avec succès, qui a révélé l'emplacement de {2}.
+2783	Interrogatoire échoué !
+2784	interroger
+2785	Les gardiens utiliseront diverses méthodes pour soutirer au prisonnier des informations sur des lieux d'intérêt proches.
+2786	serketiste
+2787	corporatiste
+2788	autoritaire
+2789	shintaoïste
+2790	ésotérique
+2791	occulte
+2792	hédoniste
+2793	eschatologique
+2794	culte de la personnalité
+2795	panthéiste
+2796	omniste
+2797	agnostique
+2798	spiritualité laïque
+2799	dalle shintao (moyenne)
+2800	Un bas-relief en pierre aux motifs shintao pour décorer un sol.
+2801	dalle shintao (large)
+2802	dalle ésotérique (moyenne)
+2803	Un bas-relief en pierre aux motifs ésotériques pour décorer un sol.
+2804	dalle ésotérique (large)
+2805	dalle occulte (moyenne)
+2806	Un bas-relief en pierre aux motifs occultes pour décorer un sol.
+2807	dalle occulte (large)
+2808	dalle serketiste (moyenne)
+2809	Un bas-relief en pierre aux motifs serketistes pour décorer un sol.
+2810	dalle serketiste (large)
+2811	désinstalle un ancien bâtiment de ferraille.
+2812	entretient un nid d'insectes.
+2813	participe à une orgie.
+2814	interroge TargetA.
+2815	ancienne baie système
+2816	Une ancienne baie remplie d'appareils non identifiables. Les pièces de valeur ont disparu, et tout le reste est dégradé au point d'être inutile.
+2817	anciens blocs d'équipement
+2818	Un ensemble d'anciens blocs d'équipement à la fonction inconnue. Les pièces de valeur ont disparu, et tout le reste est dégradé au point d'être inutile.
+2819	ancienne machine
+2820	Un grand boîtier ancien rempli de machinerie inconnue. Les pièces de valeur ont disparu, et tout le reste est dégradé au point d'être inutile.
+2821	ancien cylindre de stockage
+2822	Un ancien appareil qui semble avoir contenu une sorte de fluide. Les pièces de valeur ont disparu, et tout le reste est dégradé au point d'être inutile.
+2823	ancienne lampe
+2824	Une ancienne lampe autonome. Sa réserve d'énergie interne est presque épuisée, mais elle émet encore une faible lueur.
+2825	ancien lit
+2826	Un vieux matelas pourri sur un cadre rouillé. Inconfortable, il reste utilisable, mais trop délabré pour être restauré.
+2827	ancien panneau d'affichage
+2828	Une ancienne interface informatique. Les pièces de valeur ont disparu, et tout le reste est dégradé au point d'être inutile.
+2829	anciens casiers
+2830	Une rangée de casiers anciens et rouillés. Tous ont été forcés et rien de valeur n'a été laissé.
+2831	ancienne caisse
+2832	Une ancienne caisse cassée. Les objets de valeur qu'elle contenait se sont dégradés au point d'être inutiles.
+2833	ancienne caisse militaire
+2834	Une ancienne caisse d'aspect militaire. Elle a été forcée il y a longtemps et tout ce qu'elle contenait de valeur a été pillé.
+2835	ancienne caisse spatiale
+2836	Une ancienne caisse cassée. Les objets de valeur qu'elle contenait ont été emportés il y a longtemps.
+2837	ancien baril
+2838	Un ancien baril cassé qui semble avoir contenu des déchets. Il ne contient plus qu'une traînée de boue séchée.
+2839	ancien générateur
+2840	Un ancien générateur électrique. Ses pièces utilisables ont été détruites ou pillées il y a longtemps, et le reste a rouillé au point d'être inutile.
+2841	ancienne table d'opération
+2842	Une table autrefois utilisée pour les opérations chirurgicales. Elle s'est depuis longtemps dégradée au point d'être inutile.
+2843	ancien caddie
+2844	Un ancien caddie rouillé. Comment il est arrivé ici reste un mystère, mais l'histoire est longue et sans doute assez triste.
+2845	ancienne boîte aux lettres
+2846	Une ancienne boîte aux lettres, défoncée et dégradée au point d'être inutile. Elle semble avoir été déplacée ici il y a longtemps, pour une raison inconnue.
+2847	ancien distributeur automatique
+2848	Un ancien distributeur automatique. Il a été défoncé il y a des lustres, et des générations de pillards ont emporté toutes les pièces imaginables. Comment il a atterri ici reste un mystère.
