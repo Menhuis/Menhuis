@@ -1,0 +1,153 @@
+3421	travail qualifié
+3422	lent
+3423	Le travail qualifié est méticuleux et long, mieux vaut se concentrer ailleurs.
+3424	posé
+3425	Le travail qualifié doit être abordé avec soin et patience.
+3426	commerce d'esclaves
+3427	a acheté un esclave
+3428	achat uniquement
+3429	Les esclaves doivent uniquement être achetés, pas vendus.
+3430	Quelqu'un a acheté un esclave
+3431	Quelqu'un a vendu un esclave
+3432	a vendu un esclave
+3433	nous avons vendu un esclave
+3434	Nous avons participé à l'horrible commerce d'esclaves. Quelle honte.
+3435	a acheté un esclave
+3436	Nous avons acheté un esclave à d'ignobles marchands d'esclaves.
+3437	L'esclavage est une pratique interdite, et les esclaves méritent notre respect. La seule raison d'acheter un esclave est de le libérer immédiatement.
+3438	Tout esclave dans la colonie (jusqu'à émancipation)
+3439	esclaves non émancipés dans la colonie
+3440	Il y a des esclaves dans la colonie. Nous devrions les émanciper dès que possible.
+3441	a subi l'esclavage
+3442	interactions sociales
+3443	interdites
+3444	La socialisation devrait être interdite ; y renoncer permet une compréhension supérieure.
+3445	vêtements souillés
+3446	Il n'y a rien de mal à porter des vêtements souillés.
+3447	Porter des vêtements souillés est répugnant.
+3448	Porter des vêtements souillés est une pratique horrible.
+3449	porte les vêtements d'un mort
+3450	Je porte des vêtements d'une personne morte. Je ne peux rien imaginer de plus répugnant.
+3451	vêtements en lambeaux
+3452	Il n'y a rien de mal à porter des vêtements en lambeaux.
+3453	Porter des vêtements en lambeaux fait miteux.
+3454	Porter des vêtements en lambeaux fait incroyablement miteux.
+3455	porte des vêtements miteux
+3456	Je porte des vêtements en lambeaux, et c'est incroyablement répugnant. Seuls les plus beaux tissus sont dignes de mon corps.
+3457	qualité des soins
+3458	Soigner les blessures doit être pris au sérieux.
+3459	commerce
+3460	Il est important de commercer et de s'enrichir.
+3461	a commercé récemment
+3462	Nous avons commercé récemment, c'est bien.
+3463	pas de commerce récent
+3464	Nous n'avons pas commercé depuis un moment.
+3465	prix du commerce
+3466	améliorés
+3467	Il est important de commercer et d'obtenir les meilleures affaires possibles.
+3468	voyage
+3469	Il est important de parcourir la planète et de ne jamais rester trop longtemps au même endroit.
+3470	Chaque moment passé loin de chez soi est du temps perdu, voyager ne sert à rien.
+3471	a parcouru le monde (il y a moins de 5 jours)
+3472	Rien n'est plus excitant que de découvrir ce que le monde a à offrir.
+3473	a parcouru le monde (il y a moins de 10 jours)
+3474	Voyager est formidable. Les souvenirs de mon dernier voyage sont encore frais.
+3475	a parcouru le monde (il y a moins de 15 jours)
+3476	Ça fait un moment que je n'ai pas voyagé, c'était agréable.
+3477	a parcouru le monde (il y a moins de 60 jours)
+3478	Ça fait un an que je n'ai pas voyagé, c'était le bon temps.
+3479	a dû quitter la colonie (il y a moins de 5 jours)
+3480	Je déteste voyager, quitter la colonie est affreux.
+3481	a dû quitter la colonie (il y a moins de 10 jours)
+3482	Je déteste voyager, la dernière fois était terrible.
+3483	a dû quitter la colonie (il y a moins de 15 jours)
+3484	Je déteste voyager, la dernière fois était désagréable.
+3485	a dû quitter la colonie (il y a moins de 60 jours)
+3486	J'ai dû quitter la colonie il y a un an, c'était nul.
+3487	violence
+3488	a attaqué des innocents
+3489	Commettre des actes de violence est honorable.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les colons reçoivent un bonus d'humeur s'ils doivent attaquer des cibles humanoïdes non hostiles.
+3490	acceptable
+3491	La violence fait partie de la vie, voilà tout.
+3492	Attaquer une personne inoffensive est immoral.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les colons reçoivent un malus d'humeur s'ils doivent attaquer des cibles humanoïdes non hostiles.
+3493	Recourir à la force mortelle est barbare et répugnant, cela ne devrait jamais être permis.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les colons reçoivent un fort malus d'humeur s'ils doivent attaquer des cibles humanoïdes non hostiles.\n - La seule crise mentale autorisée est l'errance psychotique.\n - Tous les colons mobilisés se démobilisent si un ennemi attaquant prend la fuite.
+3494	a attaqué une personne
+3495	J'ai utilisé la force mortelle contre un adversaire.
+3496	J'ai utilisé la force mortelle contre un adversaire. J'ai tellement honte.
+3497	rendement de coupe du bois
+3498	La coupe du bois est si importante que nous la pratiquons avec beaucoup de concentration et de respect, ce qui nous rapporte plus de ressources.\n\n<color=#E5E54C>Stats :</color>\n - Rendement de coupe du bois : +10 %.
+3499	Il est de notre devoir de répandre nos croyances, même par la force.
+3500	stricte
+3501	croisé
+3502	inquisitorial
+3503	astrologie
+3504	Nous sommes guidés par les étoiles.
+3505	astrologique
+3506	tarot
+3507	divinatoire
+3508	Notre chef doit être vénéré comme un dieu vivant.
+3509	divin
+3510	industrialisme
+3511	Le travail donne sa dignité à l'homme, être productif est notre devoir.
+3512	productif
+3513	gestalt
+3514	Chaque personne doit être en parfaite synchronie. Les gens doivent parvenir au consensus et se mettre d'accord.
+3515	façonnage de chair
+3516	Ce n'est que par l'expérimentation biologique extrême que nous libérerons notre potentiel caché.
+3517	biotechnologiste
+3518	façonnage
+3519	maladies sacrées
+3520	La maladie est une bénédiction et doit être considérée comme un cadeau.
+3521	porte-peste
+3522	malade
+3523	culture artisanale
+3524	L'artisanat est au cœur de notre culture et nous le traitons avec beaucoup de respect.
+3525	artisanat
+3526	fabrication
+3527	artificiel
+3528	bricolage
+3529	progressiste
+3530	Nous devrions utiliser l'automatisation pour faire notre travail ; les gens ne devraient pas faire le travail destiné aux machines.
+3531	automatique
+3532	aristocratique
+3533	Les rois et les reines sont la vraie voie vers la prospérité ; l'esprit de l'homme du commun est inapte à gouverner.
+3534	noble
+3535	république
+3536	Aucune personne seule ne doit gouverner ; le pouvoir doit être réparti entre quelques élus.
+3537	républicain
+3538	triumviral
+3539	clergé exalté
+3540	Notre chef doit aussi être notre prophète, et il est important de l'honorer.
+3541	papal
+3542	théocratique
+3543	ferrailleur
+3544	Les matériaux ne doivent pas être gaspillés, il est important de récupérer et de fouiller avec soin.
+3545	récupération
+3546	fouille
+3547	marchand
+3548	La richesse apporte le pouvoir, faire du profit est une part importante de la vie.
+3549	économique
+3550	riche
+3551	Les aînés doivent être respectés et nous devons tenir compte de leur sagesse.
+3552	aînés
+3553	végan
+3554	Manger des plantes est la bonne voie ; élever des animaux pour les manger ne l'est pas.
+3555	végétarien
+3556	égalitaire
+3557	Notre peuple et les autres méritent l'égalité et le respect.
+3558	pacifiste
+3559	La violence doit être découragée, le pacifisme est la bonne voie.
+3560	culte du feu
+3561	La flamme doit être vénérée.
+3562	adorateur du feu
+3563	bushido
+3564	L'honneur se trouve dans le combat et les démonstrations de courage.
+3565	lumière
+3566	Nous devons être guidés par la lumière ; la lumière noire est une chose malfaisante.
+3567	nomade
+3568	Le voyage est important pour les nôtres, il est imprudent de rester immobile.
+3569	cour de sang
+3570	Le combat est une pratique honorable et brutale.
+3571	violent
+3572	bâtisseurs de cités
+3573	La construction est importante pour les nôtres, il est imprudent de voyager. Nous devons bâtir notre foyer comme une cité.

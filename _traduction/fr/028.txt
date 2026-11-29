@@ -1,0 +1,112 @@
+3309	Il n'y a pas assez de bâtiments à proximité. Je ne me sens pas protégé.
+3310	pouvoir
+3311	Le pouvoir doit toujours être recherché.
+3312	Rechercher le pouvoir est un désir compréhensible.
+3313	Il est préférable d'être en position de pouvoir.
+3314	règne divin
+3315	Mon règne est suprême, semblable à celui d'un dieu.
+3316	en position de pouvoir
+3317	Je me sens important et tout le monde m'admire.
+3318	je suis important
+3319	Je me sens assez important.
+3320	convertir un prisonnier
+3321	par la force
+3322	Les gens doivent être forcés de suivre nos croyances.
+3323	jamais
+3324	Nous ne devrions jamais tenter de convertir les autres.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Désactive les rituels de conversion et la capacité de conversion du rôle de moraliste.
+3325	honorable
+3326	La force et l'honneur s'obtiennent en attaquant d'autres colonies.
+3327	Il est honteux d'attaquer ou de dépouiller plus faible que soi.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Tout raid déclenche ce précepte, même ceux à but défensif comme contre des fauteurs de troubles. Oui, c'est dur.
+3328	a participé à un raid
+3329	J'ai participé à un raid. Par la conquête, nous apportons l'honneur à notre colonie.
+3330	conquête récente
+3331	Nous avons récemment attaqué une autre faction. Par la conquête, nous apportons l'honneur à notre colonie.
+3332	pas de conquête récente
+3333	Ça fait bien trop longtemps que nous n'avons attaqué personne, nous devrions bientôt attaquer une colonie.
+3334	J'ai participé à un raid. Comment ai-je pu faire ça ? J'ai honte.
+3335	Nous avons récemment attaqué une autre faction. C'est horrible et cela fait honte à notre colonie.
+3336	Ça fait longtemps que nous n'avons attaqué personne. C'est très bien ainsi, nous ne sommes pas des brutes.
+3337	a attaqué un animal
+3338	Garder des animaux captifs pour consommer leur chair et leurs ressources est profondément immoral et doit être évité à tout prix. Cultiver nos propres fruits et légumes est une activité bien plus noble.
+3339	nomade
+3340	Un nomade n'est rien sans sa fidèle monture. Se lier aux bêtes de somme, c'est s'assurer de ne jamais parcourir ce monde seul.
+3341	pas d'enclos
+3342	Nous n'avons même pas d'enclos. Tant mieux.
+3343	un enclos
+3344	Nous avons un marqueur d'enclos dans notre colonie. Les animaux ne devraient pas être gardés captifs, c'est immoral.
+3345	des enclos
+3346	Nous avons plusieurs marqueurs d'enclos dans notre colonie. Les animaux ne devraient pas être gardés captifs, c'est immoral.
+3347	élevage industriel
+3348	Nous avons trop d'enclos, remplis de pauvres animaux entassés. Ça me dégoûte.
+3349	a attaqué un animal
+3350	J'ai dû attaquer un animal, je m'en veux.
+3351	a semé une plante comestible
+3352	J'ai semé une plante comestible pour les humains, une nourriture sans cruauté ni maltraitance.
+3353	loisirs
+3354	s'amuser
+3355	Les loisirs doivent être savourés pleinement.\n\n<color=#E5E54C>Stats :</color>\n - Les colons gagnent des loisirs à 50 % de la vitesse en utilisant des bâtiments de loisirs.\n - Augmente de 50 % le bonus d'humeur obtenu par les colons après une fête.
+3356	Les loisirs sont une part importante de la vie.
+3357	désapprouvés
+3358	Les loisirs sont une perte de temps.\n\n<color=#E5E54C>Stats :</color>\n - Les colons ont -5 d'humeur pendant une demi-journée après une activité de loisirs.
+3359	perte de temps
+3360	Les loisirs sont une perte de temps.
+3361	recrutement
+3362	être recruté
+3363	interdit
+3364	Il est mal d'accepter des étrangers dans nos rangs.
+3365	Nous ne devrions jamais nous laisser recruter par une autre faction.
+3366	tentative de recrutement
+3367	interrogatoire
+3368	Un immense feu de joie rituel.
+3369	suicide cérémoniel
+3370	Un suicide cérémoniel.
+3371	divination des étoiles
+3372	Un rituel de divination.
+3373	incantation
+3374	Une incantation. Un chant sombre pour apaiser les entités occultes qui défient toutes les lois naturelles.
+3375	hymne insectoïde
+3376	Un hymne insectoïde. Le rituel réinitialise le temps de recharge de la capacité « Construire un nid » de l'éleveur d'insectoïdes. Si le rituel obtient le meilleur résultat possible, tous les insectoïdes qui attaquent la colonie prendront la fuite. Sauf la Ruche noire, qui veut votre sang.
+3377	rituel de conversion (chef)
+3378	Le chef essaie de persuader quelqu'un de rejoindre votre idéoreligion.
+3379	défi pour la direction
+3380	Un défi pour la direction.
+3381	orgie
+3382	Une orgie. Les participants ignorent toute préférence sexuelle pendant la durée de l'événement.
+3383	festival de la peste
+3384	Un festival de la peste.
+3385	émancipation des esclaves
+3386	Brisez vos chaînes, et si vous nous jugez dignes, soyez accueillis dans notre communauté comme des nôtres. Si votre nouveau foyer ne vous convient pas, nous vous disons au revoir chaleureusement, bien qu'avec mélancolie.
+3387	foire commerciale
+3388	Une foire commerciale.
+3389	conversion violente
+3390	Les infidèles doivent rejoindre notre cause, ou leurs crânes seront défoncés par mille marteaux.
+3391	bûcher de l'homme d'osier
+3392	Le bûcher d'un homme d'osier.
+3393	commissaire
+3394	Un tacticien militaire courageux et impitoyable, spécialisé dans le commandement par la peur et les menaces. Capable d'exécuter les pions insubordonnés pour motiver les autres.
+3395	Un gardien de la flamme sacrée dont la tâche principale est de contrôler les bûchers, feux de joie et fours. Respecté unanimement par ses disciples, il n'hésite pas à éteindre les feux, et ses fidèles respecteront sa décision. Tous les gardiens du feu peuvent enflammer des sources de feu et provoquer une explosion.
+3396	gardien de la flamme sacrée
+3397	façonneur de chair
+3398	Un véritable expert en anatomie, capable de prélever les organes de cadavres récents. À cause des dégâts et de la décomposition, seuls un à trois organes sont prélevés au hasard, et le reste du corps est réduit en viande.
+3399	éleveur d'insectoïdes
+3400	Un dompteur d'insectoïdes talentueux. Par l'étude ou un talent naturel, ces chefs comprennent et contrôlent immédiatement les créatures insectoïdes ; en contrepartie de ce lien sacré, ils ne peuvent effectuer aucun autre type de travail. Les éleveurs d'insectoïdes peuvent ériger des ruches lors d'un court rituel.
+3401	mécapirate
+3402	Un ingénieur brillant capable d'assembler des effigies mécanoïdes. Contrairement à leurs homologues paresseux, les mécapirates acceptent tous les types de travail. Tous les mécapirates peuvent surcharger et faire exploser des tourelles ou des mécanoïdes hostiles.
+3403	marchand
+3404	Un commerçant accueillant et charismatique, quoiqu'un peu impitoyable, spécialisé dans l'établissement de routes commerciales avec les autres colonies. Peut faire venir tous les 5 jours une caravane marchande d'une faction amie au hasard directement à la colonie. Obtient aussi un petit bonus aux prix grâce à son charisme.
+3405	infirmier
+3406	Un professionnel de santé dévoué, capable de soigner les blessures avec une précision chirurgicale. Possède la capacité unique de se concentrer intensément sur ses patients lors de traumatismes de masse, supprimant temporairement ses besoins de repos, de loisirs et de nourriture.
+3407	maître de fête
+3408	Un joyeux fêtard incapable de comprendre que ce n'est pas toujours l'heure de faire la fête. Il peut organiser une fête incroyable à tout moment, mais a besoin d'environ deux fois plus de loisirs qu'une personne normale pour être heureux au quotidien.
+3409	deuxième triumvir
+3410	Un chef qui maintient la cohésion du groupe et représente votre faction lors des interactions diplomatiques.
+3411	troisième triumvir
+3412	cicatrices
+3413	Porter des cicatrices et continuer d'avancer est un acte tout simplement incroyable.
+3414	répugnantes
+3415	Un corps marqué de cicatrices est répugnant.
+3416	légèrement balafré
+3417	balafré
+3418	très balafré
+3419	extrêmement balafré
+3420	innombrables cicatrices de guerre
