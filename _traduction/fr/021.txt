@@ -1,0 +1,178 @@
+2407	accessoires
+2408	Bouclier
+2409	sous-vêtements
+2410	haut de sous-vêtement
+2411	par-dessus
+2412	oreilles
+2413	Ceinture
+2414	Sous-vêtement du haut
+2415	Yeux
+2416	Dents
+2417	Accessoires d'oreille
+2418	Cou (extérieur)
+2419	Accessoire de cou
+2420	Cou (haut)
+2421	Taille (extérieur)
+2422	Taille (sous-vêtement)
+2423	Jambes (extérieur)
+2424	Jambes (sous-vêtement)
+2425	Jambes (milieu)
+2426	Pieds (peau)
+2427	Pieds (extérieur)
+2428	Pieds (milieu)
+2429	Mains (peau)
+2430	Mains (extérieur)
+2431	Mains (milieu)
+2432	Accessoire main droite
+2433	Main droite (extérieur)
+2434	Accessoire main gauche
+2435	Main gauche (extérieur spécial)
+2436	Main gauche (extérieur)
+2437	Épaules
+2438	Cape
+2439	Artefact de cou
+2440	Artefact de bras
+2441	Artefact main droite
+2442	Artefact main gauche
+2443	Harnais
+2444	Sac à dos
+2445	Visage
+2446	Mâchoire
+2447	VAE - Accessoires
+2448	Vanilla Apparel Expanded - Accessoires
+2449	sac à dos
+2450	Un simple sac à dos spacieux. Augmente fortement la capacité de charge de son porteur.
+2451	bannière de guerre
+2452	Une bannière de guerre. Donne à son porteur esprit combatif et confiance.
+2453	sac de médecin
+2454	Un sac contenant tout le nécessaire pour prodiguer des soins médicaux.
+2455	carquois
+2456	Petit carquois pour flèches.
+2457	ceinture à outils
+2458	Une simple ceinture à outils avec tout le nécessaire pour clouer quelques planches ou réparer des appareils électriques.
+2459	cartouchière
+2460	Bandoulière garnie de munitions.
+2461	ceinture d'explosifs
+2462	Une ceinture garnie d'explosifs.
+2463	ceinture bouclier à distance
+2464	Un dispositif de répulsion des projectiles. Il tente d'arrêter les projectiles et éclats entrants, mais ne protège ni des attaques au corps à corps ni de la chaleur. Il n'empêche pas son porteur de tirer et s'éteint instantanément s'il est touché par une IEM.
+2465	ceinture de résurrection
+2466	Une ceinture contenant une dose de sérum de résurrection. Injecte le sérum immédiatement après la mort.
+2467	sac mini-tourelle
+2468	Un petit sac de munitions et de composants qui contrôlent une mini-tourelle montée sur l'épaule.
+2469	Arme
+2470	Une simple arme automatique conçue pour être montée sur l'épaule.
+2471	fabriquer un carquois
+2472	Fabriquer un carquois.
+2473	Fabrique un carquois.
+2474	Research whatever
+2475	Actif : les colons choisiront eux-mêmes quoi rechercher.
+2476	Inactif : les colons ne choisiront pas eux-mêmes quoi rechercher.
+2477	{0} n'a plus rien à rechercher
+2478	{0} a lancé une nouvelle recherche : {1}
+2479	Muet
+2480	Par défaut
+2481	Avis
+2482	Realistic Rooms
+2483	Les paliers inférieurs doivent être inférieurs ou égaux aux paliers supérieurs. Il est conseillé de finir par ,5 à cause de la façon dont le jeu arrondit
+2484	Taille minimum pour « plutôt étroit »
+2485	Taille minimum pour « de taille moyenne »
+2486	Taille minimum pour « assez spacieux »
+2487	Taille minimum pour « plutôt spacieux »
+2488	Taille minimum pour « très spacieux »
+2489	Taille minimum pour « extrêmement spacieux »
+2490	Réinitialiser
+2491	Ajustements supplémentaires
+2492	La saleté (terre et sable) vaut -4 de beauté en intérieur au lieu de -12
+2493	Se teindre
+2494	Activé : les colons teindront automatiquement leurs vêtements.
+2495	Désactivé : les colons ne teindront pas automatiquement leurs vêtements.
+2496	Préférer
+2497	Préférer la couleur de l'idéologie. La couleur favorite est secondaire.
+2498	Préférer la couleur favorite. La couleur de l'idéologie est secondaire.
+2499	Mode de coloration
+2500	Partiel
+2501	Les colons teindront assez de vêtements avec la couleur préférée pour obtenir un bonus d'humeur.
+2502	Complet
+2503	Les colons teindront tous leurs vêtements avec la couleur préférée.
+2504	Deux couleurs
+2505	Les colons teindront tous leurs vêtements en deux couleurs, la principale étant la préférée.
+2506	Forcer
+2507	Activé : toujours teindre les vêtements à coloration inactive.
+2508	Désactivé : ne pas teindre les vêtements à coloration inactive si ce n'est pas nécessaire.
+2509	La plupart des artefacts, des vêtements pillés et certains vêtements fabriqués (comme les casques simples et avancés) ont une coloration inactive (c'est-à-dire qu'ils ne sont normalement pas teints).
+2510	Motifs de coloration
+2511	Activé : teindre les vêtements selon des motifs de coloration.
+2512	Désactivé : ne pas utiliser de motifs de coloration.
+2513	Si les options « motifs » et « se teindre » sont toutes deux activées, « motifs » est prioritaire.
+2514	Couleur du motif
+2515	Couleur préférée
+2516	Couleur secondaire
+2517	Personnalisée
+2518	Ne pas teindre
+2519	Supprimer le motif
+2520	+ Ajouter un motif
+2521	Le colon utilise la tenue
+2522	Le vêtement fait partie de la tenue
+2523	Le vêtement a une couche
+2524	Le vêtement couvre une partie du corps
+2525	+ Ajouter une règle de motif
+2526	Tenue (C.)
+2527	Tenue (V.)
+2528	Couche
+2529	Partie du corps
+2530	Couleur de l'idéologie
+2531	Couleur favorite
+2532	Toujours
+2533	Toujours : les colons ignoreront la coloration inactive des objets.
+2534	Si nécessaire
+2535	Si nécessaire : les colons ignoreront la coloration inactive quand c'est nécessaire pour obtenir un bonus d'humeur.
+2536	Jamais
+2537	Jamais : les colons ne teindront pas les objets à coloration inactive.
+2538	Compétence utilisée
+2539	La compétence utilisée pour tailler les morceaux de roche en blocs.
+2540	Vitesse de travail et d'apprentissage
+2541	Définir les multiplicateurs de vitesse de travail et d'apprentissage.
+2542	Multiplicateur de quantité de travail
+2543	Multiplicateur de quantité de travail en lot x3
+2544	Facteur d'apprentissage de la compétence
+2545	vitesse de taille de pierre
+2546	Vitesse à laquelle cette personne taille la pierre brute en blocs.
+2547	Taille des blocs de pierre en lot.
+2548	fabriquer des blocs de pierre quelconque x3
+2549	Tailler des morceaux de roche en blocs de pierre utilisables, en lot.
+2550	fabriquer des blocs de grès x3
+2551	Taille des morceaux de grès en blocs utilisables, en lot.
+2552	fabriquer des blocs de granite x3
+2553	Taille des morceaux de granite en blocs utilisables, en lot.
+2554	fabriquer des blocs de calcaire x3
+2555	Taille des morceaux de calcaire en blocs utilisables, en lot.
+2556	fabriquer des blocs d'ardoise x3
+2557	Taille des morceaux d'ardoise en blocs utilisables, en lot.
+2558	fabriquer des blocs de marbre x3
+2559	Taille des morceaux de marbre en blocs utilisables, en lot.
+2560	fabriquer des blocs de marbre rose x3
+2561	Taille des morceaux de marbre rose en blocs utilisables, en lot.
+2562	fabriquer des blocs de granite bleu x3
+2563	Taille des morceaux de granite bleu en blocs utilisables, en lot.
+2564	fabriquer des blocs de marbre vert x3
+2565	Taille des morceaux de marbre vert en blocs utilisables, en lot.
+2566	fabriquer des blocs d'argilite x3
+2567	Taille des morceaux d'argilite en blocs utilisables, en lot.
+2568	fabriquer des blocs d'andésite x3
+2569	Taille des morceaux d'andésite en blocs utilisables, en lot.
+2570	fabriquer des blocs de syénite x3
+2571	Taille des morceaux de syénite en blocs utilisables, en lot.
+2572	fabriquer des blocs de gneiss x3
+2573	Taille des morceaux de gneiss en blocs utilisables, en lot.
+2574	fabriquer des blocs de quartzite x3
+2575	Taille des morceaux de quartzite en blocs utilisables, en lot.
+2576	fabriquer des blocs de schiste x3
+2577	Taille des morceaux de schiste en blocs utilisables, en lot.
+2578	fabriquer des blocs de gabbro x3
+2579	Taille des morceaux de gabbro en blocs utilisables, en lot.
+2580	fabriquer des blocs de diorite x3
+2581	Taille des morceaux de diorite en blocs utilisables, en lot.
+2582	fabriquer des blocs de dunite x3
+2583	Taille des morceaux de dunite en blocs utilisables, en lot.
+2584	fabriquer des blocs de pegmatite x3

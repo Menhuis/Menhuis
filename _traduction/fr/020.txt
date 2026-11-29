@@ -1,0 +1,120 @@
+2287	Couleur de police :
+2288	Change la couleur de la police. Permet aussi de changer sa transparence.
+2289	Lignes vides : {0}
+2290	Nombre de lignes vides à insérer avant le nom du mod. Permet de mieux voir où finit la description et où commence le nom du mod.
+2291	Ceci est un exemple de définition d'objet.\nCeci est une nouvelle ligne de la description, qui pourrait vous renseigner sur l'objet. Bla bla bla !
+2292	Afficher
+2293	Masquer
+2294	réglages avancés
+2295	Ajouter
+2296	Retirer les entrées vides
+2297	Mods exclus
+2298	Vous pouvez indiquer ici les mods qui ne seront pas étiquetés. Vous devez taper l'ID du mod, pas son nom.
+2299	Mod : {0}
+2300	Mod installé introuvable. Il faut taper l'ID, pas le nom !
+2301	Détecter les defs patchés
+2302	Si activé, les patchs de tous les mods actifs sont analysés pour détecter les defs patchés. Cela peut corriger certains cas où des objets patchés ne sont pas étiquetés correctement.\nCependant, analyser tous les patchs peut être assez lent, surtout avec de gros packs de mods.\nVous pouvez consulter le journal de débogage pour voir combien de temps l'analyse a pris ; si vous préférez que le jeu charge plus vite plutôt que d'avoir chaque objet étiqueté, désactivez cette option.
+2303	Analyse approfondie des patchs
+2304	Par défaut, ce mod analyse les patchs pour repérer les objets ajoutés, mais seulement leur « niveau supérieur » pour accélérer le chargement.\nActiver cette option analyse l'intégralité de tous les patchs, ce qui peut être bien plus lent mais peut détecter des defs patchés qui seraient sinon manqués.\nIl est recommandé de la laisser désactivée : elle a peu de chances d'avoir un effet mais ralentira toujours le chargement.
+2305	Compatibilité Combat Extended
+2306	Si activé, les stats des munitions sont ajoutées à la description de toutes les munitions de Combat Extended, pour les consulter d'un coup d'œil.
+2307	Stats des munitions :
+2308	(ノಠ益ಠ)ノ彡┻━┻ C'EST QUOI CE MOD ?!?
+2309	C'EST QUOI CET ANIMAL !? ლ(ಠ益ಠლ)
+2310	Mode zoo
+2311	Créé pour la série Jorassic Park et le défi communautaire de M. Samuel Streamer.\nAffiche un « score de zoo » selon les animaux apprivoisés de votre colonie. Nécessite EdB Prepare Carefully.
+2312	Compteur de zoo multithread
+2313	Si activé, le calcul du score de zoo s'exécute en arrière-plan, ce qui réduit fortement les chutes de framerate. Cela peut cependant provoquer des erreurs.\nSi le score ne fonctionne pas comme prévu, si des avertissements apparaissent dans le journal de débogage ou si le score ne se met plus à jour, désactivez cette option.
+2314	Seuil de réapprovisionnement {0} %
+2315	Piles similaires {0}
+2316	Piles similaires DÉSACTIVÉ
+2317	Vérifier les piles similaires réservées
+2318	Si activé, analyse les tâches de transport réservées à la recherche de piles similaires pour réduire les transports redondants. Avec un processeur lent ou une très grande colonie, vous pouvez le désactiver pour gagner un peu de performance, mais vous verrez alors des transports en trop. Par défaut : activé.
+2319	Considérer comme similaires les objets non empilables de matériaux différents
+2320	Si activé, des chapeaux melon faits de matériaux différents, par exemple, sont considérés comme similaires pour la limite de piles similaires. REMARQUE : ne s'applique qu'aux objets non empilables comme les vêtements et les armes, donc *pas* aux piles de viandes différentes. Par défaut : activé
+2321	Empêcher les transports en trop de PickUpAndHaul
+2322	Si activé et si le mod PUAH est détecté, toutes les tâches de transport vers une zone de stockage avec limite de piles similaires utiliseront à la place les tâches vanilla HaulToStorage pour éviter les transports en trop. PUAH ne gère pas correctement les réservations, c'est donc la meilleure solution pour l'instant, recommandée pour une meilleure expérience. REMARQUE : redémarrage nécessaire si vous changez ce réglage. Par défaut : activé
+2323	Progrès médiéval
+2324	Vous l'avez trouvée : l'étincelle qui fait passer votre compréhension du monde au niveau supérieur.
+2325	lance en bambou et silex
+2326	Un solide morceau de bambou avec un éclat de silex fixé au bout. Parfait pour chasser le gibier ou défendre la colonie.
+2327	dos
+2328	côté denté
+2329	tranchant dentelé
+2330	lancer le boomerang
+2331	boomerang
+2332	lancer une pierre
+2333	lancer une flèche
+2334	emplacement de gestion néolithique
+2335	Un coin de terrain parfait pour planifier les tâches de la colonie. Rien ne permet ici de suivre l'avancement, le gestionnaire peut donc facilement oublier ou négliger des choses.
+2336	établi de gestion en pierre
+2337	Une pierre aplatie servant à gérer plus efficacement les tâches de la colonie. Elle reste très basique, mais avec un fagot de brindilles et quelques cailloux, la surface plane permet au gestionnaire de visualiser les plans de la journée.
+2338	lit de foin pour 3 personnes
+2339	Une literie en foin. C'est doux... à peu près, et ça pique un peu. Assez grand pour trois.
+2340	lit en cuir pour 3 personnes
+2341	Un lit fait de cuir tendu sur un cadre en bois. Mieux que de dormir par terre. Assez grand pour trois.
+2342	totem d'os
+2343	Une grande statue artistique faite d'os. Vous reconnaissez quelqu'un ?
+2344	paillasson (tissu de foin)
+2345	petit paillasson (tissu de foin)
+2346	paillasson moyen (tissu de foin)
+2347	grand paillasson (tissu de foin)
+2348	paillasson raccordable (tissu de foin)
+2349	lance en bambou et os
+2350	Un solide morceau de bambou avec un éclat d'os fixé au bout. Parfait pour chasser le gibier ou défendre la colonie.
+2351	fibre de bambou
+2352	La fibre de bambou est un textile naturel, biodégradable et écologique. Elle est connue pour sa grande résistance à la traction, sa durabilité, sa stabilité et ses propriétés antibactériennes naturelles.
+2353	Traiter des fibres de bambou
+2354	Traiter des fibres de bambou à partir de bambou.\n\nProduit 5 fibres de bambou.
+2355	tisse des fibres de bambou.
+2356	Traiter vingt fibres de bambou
+2357	Traiter des fibres de bambou à partir de bambou.\n\nProduit 20 fibres de bambou.
+2358	pointe en os
+2359	estoc
+2360	crochets
+2361	harpon en bambou et os
+2362	Un os affûté fixé à un morceau de bambou, semblable à une lance mais doté de crochets barbelés conçus pour se loger dans la proie afin que le chasseur puisse la tirer vers lui et l'achever de près. Le harpon peut bien sûr aussi servir d'arme.
+2363	côté arrondi
+2364	côté tranchant
+2365	tranchant parfait
+2366	bâton
+2367	tête de balai sale
+2368	face avant
+2369	auvent en bois
+2370	Un auvent en bois temporaire ; ne vous attendez pas à y dormir confortablement.
+2371	Tente pliante
+2372	Une tente légère, mais un peu inconfortable.
+2373	Bagages de camping
+2374	Des bagages qui rendent les tentes voisines un peu plus confortables. En placer plusieurs près de la même tente n'a aucun effet.
+2375	Tas de bois
+2376	Un tas de bois qui rend les tentes voisines un peu plus confortables. En placer plusieurs près de la même tente n'a aucun effet.
+2377	Injured Carry
+2378	Secourir les non-blessés
+2379	Secourir les pions non blessés (à vos risques et périls)
+2380	secourt TargetA.
+2381	Onglet équipement - largeur
+2382	Onglet équipement - hauteur
+2383	RPG Style Inventory
+2384	Défense magique
+2385	Afficher TOUS les emplacements
+2386	Afficher tous les emplacements pris en charge, même ceux qu'il est impossible d'utiliser
+2387	Arme principale
+2388	Arme secondaire
+2389	Largeur auto (au plus près)
+2390	Largeur auto (serrée)
+2391	Largeur auto (large)
+2392	Afficher les températures confortables sur la même ligne
+2393	Simple
+2394	Afficher la barre de santé de l'équipement
+2395	Au lieu du fond de santé
+2396	Modification de {0}
+2397	Appliquer
+2398	Rouge :
+2399	Vert :
+2400	Bleu :
+2401	Aperçu :
+2402	Modifier
+2403	Utiliser un code couleur
+2404	Afficher le fond des emplacements
+2405	Afficher le fond par défaut des emplacements
+2406	Utiliser des bordures épaisses
