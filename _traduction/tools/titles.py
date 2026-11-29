@@ -1,5 +1,17 @@
 import re,sys,glob
 P={
+"Power that arrives before it can be read. Not the strongest in the room, but first, and first tends to settle it.":"Une puissance qui frappe avant qu'on puisse la lire. Pas la plus forte de la pièce, mais la première, et être premier suffit souvent à trancher.",
+"They are quick, and beginning to be heavy with it.":"Ils sont rapides, et cette vitesse commence à peser lourd.",
+"Openings they should not have found, taken before anyone saw them appear.":"Des ouvertures qu'ils n'auraient pas dû trouver, saisies avant que quiconque ne les voie apparaître.",
+"Speed and force at the same ceiling. The exchange is finished at the moment it begins, and the other side is still working out what happened.":"Vitesse et force au même sommet. L'échange est terminé au moment où il commence, et l'adversaire cherche encore à comprendre ce qui s'est passé.",
+"A blade carrying its own spellwork into the swing. Two disciplines most people are warned never to mix.":"Une lame qui porte ses propres sortilèges dans chaque coup. Deux disciplines qu'on conseille à la plupart des gens de ne jamais mélanger.",
+"The steel and the sigil still fight each other slightly.":"L'acier et le sceau se disputent encore un peu.",
+"Every swing arrives twice, once as a blade and once as whatever was written on it.":"Chaque coup frappe deux fois : une fois en tant que lame, une fois en tant que ce qui y était inscrit.",
+"Arm and mind at full extension together. No defence is shaped for both at once, and they have never had to choose.":"Le bras et l'esprit à pleine portée en même temps. Aucune défense n'est faite pour les deux à la fois, et ils n'ont jamais eu à choisir.",
+"Every shot carries more than the shot. Marksmanship with something written into it before it leaves the string.":"Chaque tir porte plus que le tir. Une adresse au tir dans laquelle quelque chose est inscrit avant même que la corde ne se détende.",
+"The shot lands, and sometimes so does what was written on it.":"Le tir porte, et parfois ce qui y était inscrit aussi.",
+"They put a spell exactly where a spell has no business reaching.":"Ils placent un sort exactement là où un sort n'a rien à faire.",
+"Precision and power at the same ceiling. Every shot arrives where it was aimed, and does something the target has no answer for.":"Précision et puissance au même sommet. Chaque tir arrive là où il était visé, et fait quelque chose à quoi la cible n'a aucune réponse.",
 "Everything spent on the arm that swings. Strength with an edge put on it, and no second answer to anything.":"Tout investi dans le bras qui frappe. De la force avec un tranchant, et aucune autre réponse à quoi que ce soit.",
 "The blade still argues back. They win more of those arguments than they lose now, which is new.":"La lame discute encore. Mais désormais, ils gagnent plus de ces disputes qu'ils n'en perdent, ce qui est nouveau.",
 "No one has heard of them yet, and that is fair enough.":"Personne n'a encore entendu parler d'eux, et c'est bien normal.",
@@ -26,6 +38,12 @@ P={
 "They no longer persuade, they state, and the world reorganises. Refusing has stopped occurring to people.":"Ils ne persuadent plus, ils énoncent, et le monde se réorganise. L'idée de refuser ne vient plus à personne.",
 }
 def stat(p):
+    m=re.fullmatch(r'-(\d+)% melee cooldown\.',p)
+    if m: return f"-{m.group(1)} % de recharge au corps à corps."
+    m=re.fullmatch(r'-(\d+)% incoming damage\.',p)
+    if m: return f"-{m.group(1)} % de dégâts subis."
+    m=re.fullmatch(r'\+(\d+)% shooting accuracy and move speed\.',p)
+    if m: return f"+{m.group(1)} % de précision au tir et de vitesse de déplacement."
     m=re.fullmatch(r'\+(\d+)% move speed and melee dodge\.',p)
     if m: return f"+{m.group(1)} % de vitesse de déplacement et d'esquive au corps à corps."
     m=re.fullmatch(r'-(\d+)% aiming time\.',p)
