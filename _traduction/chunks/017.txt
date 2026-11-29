@@ -1,0 +1,108 @@
+### MOD: Dubs Performance Analyzer
+2040	Map Component Update
+2041	The Update method for Map Components
+2042	Harmony Transpiled Methods
+2043	Profiles entire methods that have transpiler patches, doesn't show the impact of individual changes, only the whole method, a transpiler might change how often some code in a method runs, not just call extra methods, use to compare how a method runs before and after adding a mod that patches it
+2044	Draw Printed Things
+2045	Profile how long each thing takes to print
+2046	Sections
+2047	Shows the regenerate method for SectionLayers (sectionlayers are things like Snow, SunShadows, Zones)
+2048	Pawn Renderer
+2049	Shows the pawnrenderer function, which is responsible for the renderering of pawns and apparel
+2050	Root
+2051	Various root methods
+2052	Section Layer Things
+2053	More in-depth profiling of Section layers, including mesh creation and the TakePrintFrom function
+2054	MapDrawer
+2055	Draw method on each map section layer
+2056	Shooting and Combat
+2057	Shows a variety of methods related to combat and shooting, including verbs, turrets, projectiles etc
+2058	UI Root Update
+2059	A variety of update methods for GUI-related functionality, such as; AlertsReadout, Messages, Tutor
+2060	Thought Workers
+2061	Thought Workers, these drive the updates of pawns thoughts
+2062	Frame times
+2063	Shows entries which correlate to the frame times of your game (how long does each frame take to complete)
+2064	Custom Update
+2065	Custom Profiled methods in the update category
+2066	Custom Tick
+2067	Custom Profiled methods in the tick category
+2068	Fix Everything
+2069	Disable Alerts individually
+2070	Choose to disable expensive alerts
+2071	Disable all Alerts
+2072	Disable all alerts
+2073	Improve the speed of rendering for snow
+2074	Replaces a Mathf.Lerp with byte multiplication in the calculation for snow colour
+2075	Remove some stutters for raid AI
+2076	Removes a redundant damage-notification check from the Lord toils 'LordToil_AssaultColony' and 'LordToil_AssaultColonySappers'
+2077	Disable in-game music
+2078	Prevent music player bugs by destructively prefixing the 'MusicManagerPlay:MusicUpdate' function
+2079	Optimize the repair job
+2080	Removes objects that are not repairable or do not have hitpoints (which the Type 'ListerBuildingsRepairable' does not filter out)
+2081	Optimize roof jobgiver
+2082	Caches when roofs are removed / need replacing, and preventing the jobgiver from running when no state has changed
+2083	Optimize drawing for walls and conduits
+2084	Set the mesh draw type for walls and conduits to 'MapMeshOnly'
+2085	Optimize deep drills
+2086	Skips a check for the 'correct' stone under a drill, improves performance of drills when using pawns with high mining
+2087	Cache ComfortableTemperatureRange
+2088	Caches safe temperature range once per tick, reducing excess cpu load from spamming it for things like pathfinding
+2089	Reduce stutters while panning
+2090	Lowers the target tps when panning to reduce stuttering
+2091	Optimize pawn labels
+2092	Optimize the drawing of pawn and animal names in-map
+2093	Optimize Map Loading
+2094	Caches types in the constructor for 'Section' - this should be fixed in a future rw update
+2095	Fix mod removal, may solve grey screen issue
+2096	This fixes the area manager trying to loop through null area classes from missing mods
+2097	Fix missing mod factions
+2098	Removes all references to deleted factions in world objects. This will solve issues when removing factions mid-save
+2099	Frame Profiler
+2100	Open the Frame Profiler
+2101	Open the game's built-in Frame Profiler. Turn on "Mirror timings to the vanilla Frame Profiler" in Settings to see Analyzer's timings in it too.
+2102	Patches
+2103	Harmony patches from every mod. They can run anywhere, so each row says whether it ran in ticks, frame updates or the interface, and the percentages are of the whole frame
+2104	Spikes
+2105	How many runs in the samples shown at the top were spikes: over 1 ms and over 5 times the method's usual run. Hover a row's count for the details, including methods that run on a steady interval.
+2106	Rows shown use {0} of the root, counting each row's own time once.
+2107	Rows shown add up to {0} ms.
+2108	Rows shown add up to {0} ms at their highest.
+2109	Sorted by this column. Click again for the default order.
+2110	Click to sort by this column.
+2111	Solid: {0} ms of its own time ({1} of the root). Faded: {2} ms including the profiled methods it calls ({3}). Averages over {4} samples, on the same scale as the bar at the top.
+2112	tick
+2113	update
+2114	interface
+2115	other threads
+2116	outside the game loop
+2117	ticks
+2118	frame
+2119	frames
+2120	Whole frame
+2121	Game tick (TickManager.DoSingleTick)
+2122	game tick
+2123	Frame update (Root_Play.Update)
+2124	frame update
+2125	{0}: {1} ms per {2}, avg of last {3} {4}. Rows: {5} ms ({6})
+2126	Every number in this tab is an average over the last {0} {1} (up to 2,000), measured inside the {2} only. Calls made outside it are not counted here.\n\nThe rows below use {3} ms of it, counting each row's own time once.
+2127	{0}\n{1} ms per {2} of its own time, {3} of the {4}
+2128	{0} other rows
+2129	The whole bar is the {0}. Each coloured part is one row's own time, not counting other rows inside it, so nested rows are only counted once. The bar under each row uses the same colour and scale. This dark part is time this list doesn't cover.
+2130	PollEvents: the engine reading window, mouse and keyboard events.
+2131	GameUpdate: the game's update. Root_Play.Update and every game tick run in here.
+2132	CaptureFrame: building the frame to draw, including the map, the world and the interface (OnGUI).
+2133	Other engine work: everything else the engine does each frame, such as GPU memory and render queue work.
+2134	Waiting for the next frame: the main thread is idle, held back by vsync or the frame rate cap. This is not a cost; it is the headroom left before the game would drop below that rate.
+2135	waiting for next frame
+2136	{0}\n{1} ms per frame, {2} of the frame
+2137	x {0} ticks per frame
+2138	Frame map: where the work in this tab happens inside one average frame of {0} ms ({1} fps, last {2} frames)
+2139	A flame graph of one average frame, all on the same scale. The top bar is the engine's own breakdown: PollEvents, GameUpdate, CaptureFrame, other engine work, and waiting for the next frame. Under the part where this tab's root runs is the root itself, and under that the rows of this list, each by its own time. So the widths show how much of the whole frame what you are looking at really costs.
+2140	Game ticks
+2141	Frame update
+2142	This tab
+2143	{0}: {1} ms per {2}{3} = {4} ms per frame, {5} of the frame. It runs inside GameUpdate.
+2144	{0}\n{1} ms per {2} of its own time{3} = {4} ms per frame.\n{5} of the {6}, {7} of the whole frame.
+2145	This tab: {0}, {1} ms per {2}, avg of last {3} {4}. Rows: {5} ms ({6})
+2146	Every number in this tab is an average over the last {0} {1} (up to 2,000), measured inside the {2} only. Calls made outside it are not counted here.\n\nThe rows below use {3} ms of it, counting each row's own time once. The bar under each row uses the same colour as its part of the flame graph above.

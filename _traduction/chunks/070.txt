@@ -1,0 +1,90 @@
+### MOD: Monster Hunter RimWorld - Continued
+8226	tusk
+8227	Jaggia
+8228	cook meals at BBQ spit
+8229	cook
+8230	research wyverian history
+8231	Research old wyverian texts for any information on the history of hunting monsters.
+8232	hunter smithy
+8233	Research how to construct a smithy for crafting hunter weapons.
+8234	Light Siege Weapons
+8235	Research how to build light siege weapons.
+8236	Payment arrived
+8237	You have defeated the monsters!\n\nThe payment from [asker_faction_name] has arrived.
+8238	[asker_faction_royalFavorLabel]
+### MOD: GUILD FACTION ADD-ON - Isekai RPG Leveling
+8239	Quest Board
+8240	Browse the contracts posted on the Adventurer's Guild quest board. Pinned listings refresh once per day.
+8241	Adventurer's Guild — Quest Board
+8242	Listings refresh in approximately <color=#E9B14C>{0} hours</color>.
+8243	Complete quests to earn XP, silver, and enhance your reputation.
+8244	Track and dispatch a {0} that's been harassing trade routes near the colony.
+8245	Mount an expedition against a {0} that has grown bold enough to challenge seasoned adventurers.
+8246	Only the strongest may answer this contract — a {0} of legendary fame stalks the wilds.
+8247	A bounty has been posted: bring proof of the {0}'s death and claim your reward.
+8248	Reward:
+8249	{0} XP
+8250	{0} silver
+8251	The board is empty. Come back tomorrow.
+8252	{0} — {1}-Rank {2}
+8253	Reward: {0} XP, {1} silver
+8254	Accept
+8255	Hunt
+8256	Expedition
+8257	Raid
+8258	Bounty
+8259	No suitable settlement was found to host the quest.
+8260	The contract target is no longer available.
+8261	{0} ({1}-Rank) has been posted to your quest log.
+8262	Could not post the contract — see log for details.
+8263	The Adventurers' Guild does not exist in this world, so the board carries no contracts.
+8264	The Adventurers' Guild is hostile to your colony — they no longer post contracts for you.
+8265	adventurers' guild
+8266	Rank F
+8267	Rank E
+8268	Rank D
+8269	Rank C
+8270	Rank B
+8271	Rank A
+8272	Rank S
+8273	Rank SS
+8274	Rank SSS
+8275	Guild Add-on Out Of Date
+8276	<color=#FF8888>━━━ VERSION MISMATCH ━━━</color>\n\nThe Guild Faction add-on and Isekai RPG Leveling are out of sync, so the quest could not start.\n\n<color=#88FF88>Update both mods to their latest versions</color>, then restart RimWorld. Guild quests will work again once they match.\n\n<color=#666666>This is not a problem with your colony or your map.</color>
+8277	Adventurers' Guild is missing
+8278	The Guild Faction add-on is loaded, but the Adventurers' Guild doesn't exist in this world — likely because the mod was installed after the world was generated.\n\nSpawn the Guild now? This will create the Guild Hall settlement, generate the 40-pawn roster (Arthur, Magnus, and the rest), and place the Guild Hall on a random temperate tile.\n\nYou can decline and add it later by reloading.
+8279	Spawn the Guild
+8280	Not now
+8281	The Adventurers' Guild has arrived in your world.
+8282	Failed to spawn the Adventurers' Guild — see log for details.
+8283	Guild Quests Suspended
+8284	The Adventurer's Guild has become hostile toward your colony. They will no longer post hunt quests for you.\n\nRestore your standing with the Guild to resume receiving quests.
+8285	Hero Sighted: Arthur Excalibur
+8286	Arthur Excalibur, the legendary SSS-rank hero of the Adventurer's Guild, has been spotted nearby. His presence alone is said to shift the tide of any battle — approach with caution.
+8287	[Guild] {0}-Rank Recruitment Duel
+8288	<color=#FFD700>━━━ RECRUITMENT CONTRACT ━━━</color>\n\nCandidate: <color=#FFD700>{0}-Rank</color> {1}\n\n<color=#888888>⚔ A duel of honor — not a death match. The Guild expects their candidate returned alive, defeated but not destroyed.</color>\n\nMission Briefing:\nThe Adventurer's Guild has heard of your colony's growing renown. They have nominated one of their own — an aspiring <color=#FFD700>{0}-rank</color> {1} — to test their mettle against your champions. The candidate will travel to your settlement and challenge you to single combat.\n\nVictory Conditions:\n• Reduce the duelist's overall health below <color=#88FF88>{2}%</color> — they will yield.\n• Or simply knock them down — a downed adventurer concedes the match.\n\nUpon a successful duel, the candidate will <color=#88FF88>abandon the Guild</color> and join your faction, recognizing your colony as their new home.\n\n<color=#FF8888>⚠ Warning:</color> Killing the duelist outright will <color=#FF8888>damage your standing</color> with the Guild. They came in good faith. Show restraint.\n\n<color=#666666>— Adventurer's Guild, Recruitment Bureau</color>
+8289	[Guild] Recruitment Duel: {0}-Rank Candidate
+8290	<color=#FFD700>━━━ CANDIDATE NOMINATED ━━━</color>\n\nA <color=#FFD700>{0}-rank</color> {1} of the Adventurer's Guild has volunteered to test themselves against your colony.\n\nIf you can defeat them in honorable combat — bringing them below <color=#88FF88>{2}% health</color> or simply knocking them down — they will <color=#88FF88>yield and join you</color>.\n\n<color=#FF8888>Killing the candidate will damage your standing with the Guild.</color>\n\nOpen the quest tab to review the full briefing and accept the contract.\n\n<color=#666666>— Adventurer's Guild</color>
+8291	The Duelist Arrives
+8292	<color=#FFD700>━━━ DUEL ENGAGED ━━━</color>\n\n<color=#FFD700>{0}</color> ({1}-Rank) has arrived at the edge of your map and now advances toward your colony, weapon drawn.\n\nBring them <color=#88FF88>below {2}% health</color> or knock them <color=#88FF88>down</color>, and they will yield.\n\n<color=#FF8888>Do not kill them.</color> The Guild is watching.
+8293	The Duelist Yields
+8294	<color=#FFD700>━━━ DUEL WON ━━━</color>\n\n<color=#88FF88>{0}</color> lowers their weapon and bows their head.\n\n"You have bested me. By Guild custom, I forsake my prior allegiance and join your colony as your sworn companion."\n\nThe <color=#FFD700>{1}-rank</color> adventurer has <color=#88FF88>abandoned the Adventurer's Guild</color> and joined your faction. The Guild itself has taken note of your colony's strength — your standing has improved.\n\n<color=#666666>— Adventurer's Guild</color>
+8295	Recruit Slain
+8296	<color=#FF4444>━━━ CANDIDATE KILLED ━━━</color>\n\n<color=#FF8888>{0}</color> lies dead — slain before they could yield.\n\nThe Adventurer's Guild does not take the loss of a candidate lightly. Word of the killing will spread through every chapter house. Your standing with the Guild has dropped by <color=#FF8888>{1}</color>.\n\n<color=#666666>— Adventurer's Guild, Recruitment Bureau</color>
+8297	Candidate Lost
+8298	<color=#FFAA66>━━━ DUEL INTERRUPTED ━━━</color>\n\n<color=#FFAA66>{0}</color> was cut down by {1} before the duel could be decided.\n\nThe Guild mourns a lost candidate, but it saw whose hand struck the blow. Your standing with the Guild is unchanged.\n\n<color=#666666>— Adventurer's Guild, Recruitment Bureau</color>
+8299	Duelist Withdrew
+8300	<color=#FFAA66>━━━ DUEL ABANDONED ━━━</color>\n\n{0} disengaged and left the map before the duel was decided.\n\nThe Guild is mildly disappointed — a Guild adventurer is expected to see a contract through. Your standing with the Guild has dropped slightly.\n\n<color=#666666>— Adventurer's Guild</color>
+8301	Recruitment Duel Cancelled
+8302	The Guild duelist could not reach your colony. The recruitment opportunity has been cancelled.
+8303	No suitable settlement was available to host the recruitment duel.
+8304	Offer expires in
+8305	If not accepted before this timer runs out, the candidate will return to the Guild and the recruitment opportunity will be lost.
+8306	Time to defeat the duelist
+8307	If the duelist is not defeated within this time, the contract is forfeit and your standing with the Guild will suffer.
+8308	<color=#FFD700>Status:</color> Awaiting acceptance — a {0}-rank Guild candidate stands ready to travel to your colony.
+8309	<color=#FFD700>Status:</color> Active duel — <color=#FFD700>{0}</color> ({1}-rank). Bring them below 40% health, or knock them down, to recruit.
+8310	<color=#FF8888>Status:</color> The duelist was killed before yielding. Standing with the Guild has suffered.
+8311	<color=#888888>Duel resolved.</color>
+8312	[Guild] The Hero's Visit
+8313	<color=#FFD700>━━━ HERO'S COURIER ━━━</color>\n\nThe Adventurer's Guild requests the honor of a stay at your colony.\n\n<color=#FFD700>Arthur Excalibur</color>, the legendary SSS-rank hero of the Guild, will travel to your settlement accompanied by three of his closest companions — the Guild Master and two of his S-rank brothers-in-arms. They wish to rest, share stories, and witness firsthand the rise of the colony their Guild now calls ally.\n\nThe visit will last <color=#88FF88>3 days</color>. During that time:\n• The Hero and his party will live as <color=#88FF88>guests</color> — they will eat your food, sleep in your beds, and walk freely.\n• <color=#FFD700>Keep the Hero in good spirits.</color> If his mood collapses, he will leave in disgust.\n• <color=#FF4444>Do not raise a hand against him.</color> If the Hero is harmed, the Guild will respond.\n• <color=#FF0000>Do not let him die.</color> The Guild will swear blood vengeance.\n\nIf the visit ends well, the Hero will reward you generously and your standing with the Guild will rise considerably.\n\n<color=#666666>— Adventurer's Guild, Office of the Hero</color>

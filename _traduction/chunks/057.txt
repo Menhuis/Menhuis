@@ -1,0 +1,85 @@
+### MOD: Better autocasting for Vanilla Psycasts Expanded
+6657	MentalStateDefs that don't exist but are still configured.\nBecause they are from uninstalled mods, removed by updates, etc.\nThey can be kept without problem or cleaned up here.
+6658	Ignored mental states
+6659	Minimum psyfocus amount for a colonist to autocast
+6660	Minimum psyfocus threshold: {0}
+6661	<b>No nonexistent defs configured, nothing to do here.</b>
+6662	<b>Really reset settings?</b>
+6663	Reset settings
+6664	Better Autocasting for VPE
+6665	Show target validation messages - used for debugging
+6666	Target colonists
+6667	Target colony animals
+6668	Target enemies
+6669	Target prisoners
+6670	Target self
+6671	Target slaves
+6672	Target visitors
+6673	Target wild animals
+6674	Are you sure you want to uninstall the mod from the current game
+6675	Load a save to uninstall this mod from it
+6676	Removes all elements of this mod from the currently loaded game so you can safely uninstall the mod.\nCreates a backup save both before and after the removal, then puts you in the main menu.\n\nAlso turns off autocasting for all patched psycasts. For technical reasons, this does not check if they can be autocast without the mod and may need to be re-enabled on reload.\n\nOnly works if you currently have a save loaded.
+6677	Uninstall the mod from the current game
+6678	Ice Crystal spots
+6679	Add Ice Crystal spots
+6680	Designate an area where Frostshapers will automatically cast Ice Crystal.
+6681	Remove Ice Crystal spots
+6682	Removes Ice Crystal spots. Frostshapers will no longer automatically cast Ice Crystal in this area.
+6683	Show Ice Crystal spots designators
+6684	Cold Zone²
+6685	Expand Cold Zone area
+6686	Designate an area where Frostshapers will automatically cast Cold Zone.
+6687	Shrink Cold Zone Zone
+6688	Show Cold Zone area designators
+6689	Solar Pinhole spots
+6690	Add Solar Pinhole spots
+6691	Designate an area where Skipmasters will automatically cast Solar Pinhole.
+6692	Remove Solar Pinhole spots
+6693	Removes Solar Pinhole spots. Skipmasters will no longer automatically cast Solar Pinhole in this area.
+6694	Show Solar Pinhole spots designators
+6695	Craft Timeskip workshop
+6696	Add Craft Timeskip workshop
+6697	Designate an area where Chronopaths will automatically cast Craft Timeskip.
+6698	Remove Craft Timeskip workshop
+6699	Removes Craft Timeskip workshop. Chronopaths will no longer automatically cast Craft Timeskip in this area.
+6700	Show Ice Craft Timeskip workshop designators
+6701	Will autocast whenever they do not have the buff applied.
+6702	Will cast craft timeskip on the closest unfinished item the Craft Timeskip Workshop area.\n(Note that this isn't using stockpiles because you rarely store unfinished items.)
+6703	Will autocast whenever they do not have the buff applied.\nOtherwise will target the closest non-downed psychically sensitive colonist without the buff in casting range.
+6704	Targets the closest pawn without death shield in range, prioritizing by group in the order below.\nThat is, targets colonists firsts, then colony animals if no colonists are available, and so on.
+6705	Will autocast when there is no ongoing eclipse
+6706	Will look for enchantable items in the order listed below.\n\nWhen looking for items in "appropriately named" places, will look for names containing the word "enchant".\nFor example: `Enchanting`, `enchant`, `The Enchantress of Florence`
+6707	Will look for corpses in the order listed below.\n\nWhen looking for items in "appropriately named" places, will look for names containing the word "thrall".\nFor example: `Thrall corpses`, `Enthralling`, `thrall`
+6708	Will autocast whenever they do not have the buff applied.\nOtherwise will target the closest non-downed psychic sensitive pawn without the buff in casting range, in the order below.
+6709	Targets the pawn with highest psychic sensitivity in range, ignoring those that have no psychic sensitivity, prioritizing by group in the order below.\nThat is, target self first, then target colonists, and so on.
+6710	Will create ice crystals on a random cell in the Ice Crystal Spot area.\nWill only target cells without buildings.
+6711	Will cast Cold Zone on a random cell in the Cold Zone area.
+6712	Will autocast whenever they do not have the buff applied.\nOtherwise will target the closest non-downed psychic sensitive colonist without the buff in casting range.
+6713	Will look for damaged items in the order listed below.\n\nWhen looking for items in "appropriately named" places, will look for names containing the word "mend".\nFor example: `Mending`, `mend`, `The First Amendment`
+6714	Targets the building with the biggest power draw. If no buildings currently consuming power are found, targets a random colony mech.
+6715	Targets a random non-downed psychically sensitive colonist in range that doesn't have the Psychic Guidance buff.
+6716	Will look for appropriate rock chunks in the order listed below, unless the caster has passed the neural heat limit.\n\nWhen looking for items in "appropriately named" places, will look for names containing the word "construct".\nFor example: `Construct`, `construction`, `Under Construction`
+6717	Will create solar pinholes on a random cell in the Solar Pinhole Spot area.\nWill only target cells that don't already have a solar pinhole.
+6718	Preferred to normal solar pinhole if both are available to cast. Will create solar pinholes on a random cell in the Solar Pinhole Spot area.\nWill only target cells that don't already have a solar pinhole.\nLarge and normal solar pinholes will prevent the other from being created at that spot.
+6719	Targets the pawn with highest psychic sensitivity in range, ignoring those that have no psychic sensitivity, prioritizing by group in the order below.\nThat is, target prisoners first, if no prisoners are available, then target slaves, and so on.
+6720	Will look for steel slag in the order listed below, unless the caster has passed the neural heat limit.\n\nWhen looking for items in "appropriately named" places, will look for names containing the word "construct".\nFor example: `Construct`, `construction`, `Under Construction`
+6721	Will target a pawn of the faction with the least goodwill, prioritizing first by psychic sensitivity then by distance to the casting pawn.\nIgnores factions that don't have normal goodwill, are permanently hostile, or are outside the goodwill range below.\nMinimum value is inclusive, maximum value is exclusive.\nFor example -20 to 20 will cast on a faction with -20 goodwill, but ignore factions with 20 goodwill.
+6722	Will target the closest pawn in range with an immunizable disease that does not have the Psychic Immunity buff, prioritizing by group in the order below.\nThat is, target colonists first, if no colonists are available, then target colony animals, and so on.
+6723	Will target the closest non-downed psychically sensitive pawn that can receive an inspiration, prioritizing by group in the order below.\nThat is, target colonists first, if no colonists are available, then target slaves.
+6724	Targets the closest non-downed psychically sensitive colonist in range without the Joyfuzz effect and below the configured mood threshold.\nThe mood threshold is compared against the current "target" mood, not the actual current value of mood.
+6725	Targets a random non-downed colonist in range that doesn't have the Productivity buff.
+6726	Targets the closest psychically sensitive pawn in range with an ongoing mental state.
+6727	Maximum Neural Heat: {0}
+6728	Create constructs from stockpiles
+6729	Create constructs from storage (e.g. shelves)
+6730	Only create constructs from appropriately named stockpiles
+6731	Only create constructs from appropriately named storage groups
+6732	Enchant items in stockpiles
+6733	Enchant items in storage (e.g. shelves)
+6734	Only enchant items in appropriately named stockpiles
+6735	Only enchant items in appropriately named storage groups
+6736	Enthrall corpses in stockpiles
+6737	Enthrall corpses in storage (e.g. shelves)
+6738	Only enthrall corpses in appropriately named stockpiles
+6739	Only enthrall corpses in appropriately named storage groups
+6740	Maximum health for an item to be auto-targeted

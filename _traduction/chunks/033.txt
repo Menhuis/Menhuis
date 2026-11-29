@@ -1,0 +1,105 @@
+### MOD: Vanilla Ideology Expanded - Memes and Structures
+3865	That violent conversion was satisfying. The speech was stirring and enjoyable to listen to.
+3866	spectacular violent conversion
+3867	That violent conversion was electrifying! Surely our beliefs will prevail over any others!
+3868	poorly organized trading fair
+3869	With such a low quality effort, no additional caravans will be attracted to our settlement...
+3870	unexciting trading fair
+3871	Some exciting transactions took place, but the majority of it was boring business talk.
+3872	well organized trading fair
+3873	There was a lot of back and forth and networking.
+3874	wondrous trading fair
+3875	We discussed exciting and innovative economical paradigms, and our settlement will be renowned as a center of finance learning.
+3876	we tried to be cheap
+3877	We tried to organize a trading fair without spending any money on it. It is shameful to be so cheap.
+3878	terrible leadership challenge
+3879	That leadership challenge was terrible. Watching it just made people sad. I guess we have a strong leader, at least...
+3880	boring leadership challenge
+3881	That leadership challenge was not good. The fighters wouldn't commit, so there were no exciting moments. At least our leader is the strongest.
+3882	good leadership challenge
+3883	A good leadership challenge. The fighters went for blood and showed real heart. We now know that our leader is the strongest.
+3884	unforgettable leadership challenge
+3885	That leadership challenge was unforgettable! Both fighters gave all they had, and we know that our leader is now the strongest among us!
+3886	grotesque orgy
+3887	When you think of an orgy, you tend to imagine attractive people. This was... the entire opposite. The mental images will take a while to go away.
+3888	awkward orgy
+3889	Everyone sat around not knowing exactly what to do, naked bodies laying everywhere. Quite disappointing.
+3890	sexy orgy
+3891	We gave ourselves to each other in a communal expression of our deepest passions.
+3892	exhilarating orgy
+3893	We all donned our high-society masquerade masks and got naked. A barrage of orgasmic sexual ecstasy unlike no other made our bodies tremble with barely concealed excitement.
+3894	got some lovin'
+3895	There's nothing like a tumble between the sheets to lift the mood.
+3896	uninteresting insectoid hymn
+3897	What an incredibly uninteresting ritual. Yeah, yeah, insects are cool. Bah.
+3898	awkward insectoid hymn
+3899	The speech was repetitive, and it did nothing to convince me of the divinity of our beloved insects.
+3900	rousing insectoid hymn
+3901	The chanter showed impressing skill and the hymn appropriately extolled the virtues of our way of life.
+3902	entrancing insectoid hymn
+3903	I can still hear the mesmerizing words of the hymn, like a myriad insectile legs crawling all over our bodies.
+3904	terrible bonfire
+3905	Some pathetic little flames drifted around, and they went away too soon. "Bon" fire? More like "Lame" fire.
+3906	lackluster bonfire
+3907	We were expecting a wondrous conflagration, and instead we got an oversized campfire. At least it was kinda entertaining.
+3908	good bonfire
+3909	The flames rose and crackled majestically over the settlement, and it lifted all our spirits considerably.
+3910	glorious bonfire
+3911	It was super fun and we really connected with each other with the shared experience.
+3912	demagogic slave emancipation
+3913	We ended up looking as the evil guys here... With such a display, it's unlikely anyone will freely want to join the colony.
+3914	freethinking slave emancipation
+3915	Our leader's speech was clear and succint, explaining all the evils of slavery in a concise way.
+3916	unshackling slave emancipation
+3917	Our leader's speech was very inspiring, detailing all the evils caused by slavery and the immense advantages of a free society.
+3918	liberating slave emancipation
+3919	Our leader's speech was a masterclass in extolling the virtues of a free society, liberated for the shackles of slavery.
+3920	amazing slave emancipation
+3921	Legends will be told about our leader's speech, and how those words will resonate in the future, elevating the cause of emancipation.
+3922	terrible wicker man burning
+3923	The whole ritual smelled like rotten bacon. And, inexplicably the prisoner kept shouting "No! Not the bees!". What was that all about?
+3924	lackluster wicker man burning
+3925	The prisoner just burned to death too fast, and the fire didn't even lift our spirits much.
+3926	good wicker man burning
+3927	The anguished cries of the prisoner will resonate with us for a long time, another soul consumed by the flames.
+3928	glorious wicker man burning
+3929	We will forever remember the thrashing of the prisoner, the frightened crescendo of screams as another soul was consumed by the holy flames.
+3930	Either the body or mind of {PAWN_nameDef} is one of insight and experience. While some find them old fashioned, others will respect their guidance.
+3931	uninstall ancient junk
+3932	maintain insect nest
+3933	maintain
+3934	interrogate prisoners
+3935	enforce compliance
+3936	Executes a colonist. Every colonist sharing the Commissar's ideoligion receives a positive mood bonus.
+3937	Try to persuade someone to adopt your beliefs. If it goes well, they will lose some certainty in their ideoligion and may convert. If it backfires, they will gain certainty in their old beliefs.\n\nTo start this ritual at a specific place, select a ritual spot or matching altar/ideogram.
+3938	convert (leader)
+3939	Attempt to convert someone to the speaker's ideoligion. This will reduce the target's certainty in their own beliefs. The certainty reduction depends on the speaker's negotiation ability.
+3940	{INITIATOR_labelShort} has converted {RECIPIENT_labelShort} to {IDEO}.
+3941	{INITIATOR_labelShort} failed to convert {RECIPIENT_labelShort}. {RECIPIENT_labelShort} was upset by the attempt, but {RECIPIENT_possessive} certainty fell from {CERTAINTYBEFORE} to {CERTAINTYAFTER}.
+3942	preach health (leader)
+3943	Preach moral strength to a sick or wounded person through the concepts of your ideology. This will improve their rate of wound healing and immunity gain.
+3944	reassure (leader)
+3945	Increase someone's certainty in their own beliefs. The regained certainty is based on the speaker's negotiation ability.
+3946	{INITIATOR_labelShort} has reassured {RECIPIENT_labelShort}, increasing {RECIPIENT_possessive} certainty in {IDEO} from {BEFORECERTAINTY} to {AFTERCERTAINTY}.
+3947	Counsel (leader)
+3948	Offer counsel to a person to cancel the effect of a sad memory. The chance of success depends on the speaker's social skills and their relationship with the listener.
+3949	{INITIATOR_labelShort} successfully counselled {RECIPIENT_labelShort}, canceling the mood impact of {2}.
+3950	{INITIATOR_labelShort} botched the attempt to counsel {RECIPIENT_labelShort}. {RECIPIENT_labelShort} has become upset.
+3951	strengthen flame
+3952	An ability to ignite flame sources and cause an explosion. Only works on wild fires, not on man-made fire structures.
+3953	harvest body parts
+3954	Harvests a fleshcrafted body part from a corpse.
+3955	tame insectoid
+3956	Targets an insectoid creature and tames it instantly.
+3957	construct a nest
+3958	Constructs an insectoid nest that produces insect jelly. A sucessful insectoid hymn ritual must be conducted to reduce the cooldown of this ability.
+3959	enable self-destruct
+3960	An ability to command a turret or mechanoid to self-destruct. The mechacker can target any turret, even enemy ones, as well as any mechanoid.
+3961	throw party
+3962	Throws a party.
+3963	call trade caravan
+3964	Summon a trade caravan.
+3965	attempt interrogation
+3966	try to intimidate
+3967	speaker
+3968	If the incantation ritual goes well (positive outcome) it will increase the corruption need of all participants by 20%, as well as provide a mood bonus.

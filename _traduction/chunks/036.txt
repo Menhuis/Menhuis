@@ -1,0 +1,113 @@
+### MOD: Vanilla Ideology Expanded - Memes and Structures
+4126	royalty: baron
+4127	royalty: count
+4128	royalty: archcount
+4129	royalty: marquess
+4130	royalty: duke
+4131	royalty: archduke
+4132	royalty: consul
+4133	royalty: magister
+4134	royalty: despot
+4135	royalty: stellarch
+4136	royalty: high stellarch
+4137	titles
+4138	inherited
+4139	Nobility flows through blood, as titles pass from the fallen to their kin. A parent's demise elevates the firstborn, inheriting the mantle of leadership.
+4140	psychic focus
+4141	Mastering the power of the mind is essential to securing one’s place in the universe.
+4142	psychic
+4143	mentalist
+4144	psionic
+4145	royal
+4146	People should follow royalty, and treat them with great respect.
+4147	work command
+4148	Instruct everyone around to work harder and be more diligent, boosting global work speed and the cost of depleting recreation. The effect remains attached to the caster for 24 hours.
+4149	This person's work speed is boosted thanks to being near someone who is using the work command ability.
+4150	astrological corruptors
+4151	The stars beckon, and we obey. We shall be the faceless bearers of a new awakening, for we have peered into the unknown and its vastness has filled us with wonder.
+4152	inhuman ravagers
+4153	The dark confines of the Universe hid the existence of the Flesh that Hungers, a transdimensional conversion that reveals the true reality of life. We will forcefully bring its boon into the whole galaxy, erasing the obsolete examples of prior lifeforms, faulty and incomplete as they are.
+4154	pâtissier
+4155	A talented and epicurious provisioner of all things sweet. Capable of deftly altering any variety of meal into a most tantalizing dessert. Remarkably swift at cooking regardless of meal type.\n\n<color=#E5E54C>Stats:</color>\n - The pâtissier receives a +20% Cooking speed bonus.
+4156	sweets
+4157	ate simple dessert
+4158	ate fine dessert
+4159	ate lavish dessert
+4160	ate gourmet dessert
+4161	ate chocolate
+4162	craved
+4163	Desserts and treats shouldn’t be withheld, sugary confections should be eaten at least every couple days.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Bear in mind this precept has a minimum expectation required. Moderate expectations or higher are needed for the "Desserts" need to show up.\n\n - Desserts that increase the need: Chocolate (15%), Simple dessert (30%), Fine dessert (40%), Lavish dessert (50%), Gourmet dessert (75%)
+4164	impartial
+4165	Sweets aren’t that great, they can easily be left behind.
+4166	ate simple dessert (craved)
+4167	That dessert was very simple, but certainly tasty.
+4168	ate fine dessert (craved)
+4169	That dessert was really good! I want more!
+4170	ate lavish dessert (craved)
+4171	That dessert was unbelievably good, I'm so eager to eat more of it!
+4172	ate gourmet dessert (craved)
+4173	Oh my God! My palate had never experienced such an explosion of orgasmic tastes. That was pure food porn. I need more!
+4174	ate chocolate (craved)
+4175	Chocolate IS love.
+4176	sweet teeth
+4177	Every meal should include a dessert, it's important to indulge.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Unlocks a "Desserts Need" that will make colonists happier if they consume desserts and chocolate regularly (needs expectation to be moderate or higher)\n - Unlocks sowing the cocoa bush, a cocoa producing plant that is more efficient than the tree and can be grown indoors and on hydroponics\n - Colony receives 15 Chocolate to start
+4178	sweet-toothed
+4179	desserts
+4180	Dessert need represents the desire to engorge yourself with lusciously sinful confectionery creations.
+4181	craving dessert
+4182	I'm craving some sweet food badly... I feel so tired... this is ridiculous, I’d do just about anything for a single sprinkle.
+4183	desiring dessert
+4184	I haven't had a sweet treat in a while now. Is a chocolate bar or piece of cake too much to ask for?
+4185	wanting dessert
+4186	How about some dessert? It has been a while...
+4187	full
+4188	I've recently eaten some dessert, it was amazing.
+4189	completely full
+4190	I'm in heaven. Sweet, greasy, delicious heaven.
+4191	cocoa bush
+4192	A low-lying bush that produces chocolate, genetically engineered to sweeten its own product, and be plantable in almost any vessel.
+4193	make a dessert
+4194	Targets a meal to turn it into a dessert.
+4195	tackle box
+4196	A small metal box filled with different hooks, bobbers and baits meant to entice fish big and small to latch on before being reeled in via line and rod.
+4197	fishing
+4198	adept
+4199	Fishing is the right way; ranching and farming is not.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Adept fishermen will be able to catch additional fish from fishing zones. These fish are considered "adept catches" and provide double nutrition from other fish in the same size category.
+4200	discouraged
+4201	Why would we raise land animals or hunt, waste our time training and butchering them when we can get all the meat we need from the sea?
+4202	Fishing is one of the most relaxing and fulfilling activities you could possibly spend your free time doing.\n\n<color=#E5E54C>Stats:</color>\n - Colonists gain recreation when fishing.
+4203	fishing culture
+4204	Serene and therapeutic, placid lakes and lapping shores are criminally underappreciated. With a little time or simple engineering rivers and oceans alike can leave our bellies full of tasty fish.
+4205	angling
+4206	make tackle box
+4207	Make a tackle box.
+4208	Making tackle box.
+4209	book reading
+4210	read book
+4211	It’s important to soak up every bit of information we can, how else are we supposed to learn? Most books are even quite entertaining to boot.
+4212	Reading is just such a chore. We retain nothing from it.
+4213	read a book
+4214	Reading a good book is like nourishing the mind.
+4215	I hate reading. I was forced to read this book and hated every second of it.
+4216	book writing
+4217	writing speed
+4218	wrote book
+4219	Passing on one's knowledge is a purely respectful act. The authors of this world and their heirs shall be the ones to inherit it and all of its fruits.
+4220	Wrote an amazing new book
+4221	Why write down what can be taught much quicker semantically or through trial and error? What an absolute waste of time.
+4222	Put sinful words into paper
+4223	Writing comes naturally to us, and we do it fast and efficiently.
+4224	Writing is a chore, something that wastes time and requires a huge effort.
+4225	wrote a book
+4226	I did it! I am now a distinguished author.
+4227	distinguished author
+4228	I had to write a book. Putting your thoughts to paper is sinful and disgusting.
+4229	writer of thoughts
+4230	library
+4231	A place of learning is essential for our community. A nice collection of marvelous tomes and filled shelves will fill our hearts with joy.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Colonists gets mood penalties / bonuses depending on size of library rooms found in the map. Only library rooms with an impressiveness of "decent" or higher will count for this calculation. Libraries will need to be clean or colonists will complain too!
+4232	need library
+4233	We lack a place of knowledge.
+4234	lame library
+4235	We have a library, but it needs to be "decent" at least!
+4236	dirty library
+4237	We have a library, but it is incredibly dirty. We are not animals!

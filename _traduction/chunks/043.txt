@@ -1,0 +1,66 @@
+### MOD: Vanilla Psycasts Expanded
+5063	self explosion
+5064	Expels pressurized, flammable gas from the caster which immediately ignites. High chance of igniting those in the blast site, but does little damage without harming the caster.
+5065	explosion
+5066	Ignites a small amount of deepchem underneath the target area, which vents to the surface in an explosion. Burns the area and spills forth excess liquid.
+5067	Creates an aura of blazing flames around the target for a time, preventing them from immolation and igniting any who try to attack them in melee. Duration scales with the caster’s psychic sensitivity.
+5068	breathe flame
+5069	Spews forth flammable liquid which immediately ignites, along with everything the flames touch.
+5070	Emulating a star, the caster compresses highly energized gas which escapes in the desired direction, with damage scaling with psychic sensitivity. Ignites a small but distant area.
+5071	extinguish flames
+5072	Converts a local deposit of deepchem into fire-retardant foam which sprays forth from the user in a large area.
+5073	meteor shower
+5074	Skips and immolates orbiting meteoroids to strike a designated area. The number of impacts scales with psychic sensitivity.
+5075	Attempts to recreate the power of a star inside a concentrated column of almost liquidized oxygen. The resulting emission of plasma is so powerful that only the most advanced weapons systems can hope to compare. The long, intense concentration ends with the caster falling into a coma.
+5076	Attempts to recreate the power of a star inside a vortex of concentrated oxygen. The mess of reactions occurring creates flammable byproducts in its wake while also leaving its trajectory completely unpredictable.
+5077	word of joy
+5078	Speak happy, calming words to someone while using psychic suggestion to implant a joyfuzz loop in his mind. The joyfuzz will suppress uncomfortable thoughts and sensations in the target to improve mood. This has the side-effect of dulling sensation and decision-making, which reduces consciousness.
+5079	word of love
+5080	Speak about someone's romantic virtues while using psychic suggestion to implant romantic desire in the listener. For days afterward, the listener will feel psychically-induced romantic attraction towards the other person. This greatly increases opinion and makes them much more likely to attempt romantic advances and marriage proposals if they get the chance. This power can be used to connect two other people, induce love for the caster, or force oneself to love another.
+5081	word of serenity
+5082	Use calming words and psychic suggestion to end a mental break on a person or animal. The target will fall into a short psychic sleep. The psyfocus cost depends on the intensity of the target's mental break.
+5083	word of inspiration
+5084	Speak words encouraging creativity while psychically hypercharging the target's mind with new ideas. The target will experience a random inspiration appropriate to them.
+5085	psychic sooth (male)
+5086	Sends out a signal to a distant engine of happiness to begin projecting a positive psychic drone, while also manipulating an orbital amplifier that only affects males.
+5087	psychic sooth (female)
+5088	Sends out a signal to a distant engine of happiness to begin projecting a positive psychic drone, while also manipulating an orbital amplifier that only affects females.
+5089	After a brief meditation period, induce a sense of serenity in the target that reaches maximum magnitude near the effect’s end. As the calming feeling becomes more pronounced, they will find it harder to concentrate but it is not considered a malicious action.
+5090	energy dump
+5091	Purges the build-up of fatigue in a nearby target and leaves them completely refreshed, in exchange the caster is left completely exhausted and needing a good nap.
+5092	mind wipe
+5093	Induce a harmless, instantaneous retrograde amnesia in the target, purging all memories, social bonds and skills acquired outside of their backstory. They also feel a strong kinship with the caster’s colony and joy at rediscovering the joys of life without commitment.
+5094	reunion farskip
+5095	After a short meditation period and followed by a coma, taps into a target’s bloodline to skip all living family members to their proximity, knocked out through psychic shock. However, it does nothing to change their relationships and is considered rude by all other factions.
+5096	breathe ice
+5097	Breathe forward a stream of psychic entropy, the resulting cold cutting and inducing hypothermia scaling with the distance to the target.
+5098	Condenses vapor with psychic entropy into an icicle launched at a target, the damage and accuracy scaling with psychic sensitivity.
+5099	Creates an aura of psychic entropy around the target for a time, preventing them from experiencing cold and inducing hypothermia on any who try to attack them in melee. Duration scales with psychic sensitivity of the caster.
+5100	Push forth a concentrated stream of psychic entropy for a few seconds, rapidly inducing cuts and hypothermia. The duration scales with the caster’s psychic sensitivity.
+5101	Creates a node of psychic entropy in the form of a crystal, sapping the heat from the room for the next 5 days.
+5102	cold zone
+5103	Cause an area to manifest nodes of psychic entropy for the next 24 hours, drastically lowering the temperature.
+5104	ice block
+5105	Combining nodes of psychic entropy and a skipgate linked to an ocean, creating a large block of ice to form in the target location. Fragile and can melt if the temperature is above freezing.
+5106	snap freeze
+5107	Creates motes of psychic entropy and miniature skipgates to water reservoirs above all the targets in a small area, encasing them in ice. Victims will experience hypothermia but the ice can melt prematurely if the temperature is above freezing.
+5108	Combining nodes of psychic entropy and miniature skipgates linked to an ocean, creating a circular wall of ice to form around the caster. Fragile and can melt if the temperature is above freezing.
+5109	Using differential-pressure skipgates, water-linked skipgates and nodes of psychic entropy, creates a swirling blizzard away from the caster. Those exposed to the tempest experience reduced sight, moving and manipulation, as well as hypothermia buildup and cutting cold. Duration scales with the caster’s psychic sensitivity and puts them in a coma.
+5110	Psychically dominate a target for a brief period, scaling with their psychic sensitivity, giving the caster a second body. However, it’s difficult being two people at once.
+5111	Dampens the caster’s sight, hearing, movement and manipulation in exchange for overcharging the target’s own physical abilities.
+5112	transmute stone
+5113	Designates an area of stone which will have its minerals swapped out for a single, randomized type from an underground strata.
+5114	heat focus
+5115	Initiates harmonic meditation which converts all accumulated heat into psyfocus after 10 seconds. Can neither overcharge psyfocus nor heat dump.
+5116	luck transfer
+5117	Creates a rift in karmic balance by shifting the negative karma from the first target onto the second target, as well as receiving their positive karma. Only affects combat and the duration scales with the first target’s psychic sensitivity.
+5118	bend probability
+5119	Creates a ripple of cosmic scale that will force something to happen.
+5120	location swap
+5121	Using precision skipgates, swaps the positions of the caster and a visible target.
+5122	health swap
+5123	Through the law of equivalent exchange, returns the primary target’s vitality to its origin, transferring all foreign objects and injuries to the secondary target.
+5124	transmutation
+5125	Through the law of equivalent exchange, converts a targeted (stack of) item(s) into an item of equal or lesser value. Completely unpredictable.
+5126	skillroll
+5127	Initiates a shift in the target’s knowledge and accumulated skills, attempting to rebalance them somewhat chaotically with some beneficial guidance. The strain puts the caster in a coma.

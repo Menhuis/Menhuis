@@ -1,0 +1,123 @@
+### MOD: Vanilla Ideology Expanded - Memes and Structures
+3062	indifferent
+3063	Dumb tasks are necessary. That's all there is to it.
+3064	disliked
+3065	We'd rather not do cleaning and hauling tasks, as they are incredibly exhausting, but they are necessary.
+3066	horrible
+3067	We should not suffer the the dishonor of dumb labor.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Leader and Moralist roles will be incapable of Dumb Labor.
+3068	did dumb labor
+3069	I had to do dumb labor. I am an excellent example of the working class.
+3070	I had to do dumb labor. Broke a sweat but it was some honest work.
+3071	I had to do dumb labor. So exhausting.
+3072	I had to do dumb labor. It’s horrible. I don’t want it.
+3073	Eclipses are scary, surely a sign of worse things to come.
+3074	disgusting eclipse
+3075	Eclipses are so scary. Where did the light go?
+3076	elders
+3077	What is this, a retirement home?
+3078	respected
+3079	Our elders are to be respected.
+3080	holy
+3081	Our elders are to be respected and revered, and never shall we expect them to do hard work.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Colonists older than 65 will not do dumb labor.
+3082	elder
+3083	youth
+3084	expectations
+3085	high
+3086	It's important to live good life on the rimworlds and relax from time to time.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Expectations increased by 1 for everyone in the colony, except elite and supreme, which are unaffected for balance reasons.
+3087	low
+3088	The rimworlds are inhospitable. We shouldn't expect comfortable lives.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Expectations lowered by 1 for everyone in the colony, except elite and supreme, which are unaffected for balance reasons.
+3089	farming yield
+3090	Woodcutting is so important that we do it with great focus and respect, and we get more resources because of that.\n\n<color=#E5E54C>Stats:</color>\n - Farming yield: +10%.
+3091	fire
+3092	Flame is an awesome sight to behold.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Colonists get moods bonuses depending on the number of active fires on the map. Campfires, torches, other vanilla fire sources and Stone Campfires from Vanilla Furniture Expanded - Core also count.
+3093	There is nothing as dangerous as an out of control fire. Fires should be prevented by any means necessary.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Colonists get negative moods depending on the number of active fires on the map. Campfires, torches, other vanilla fire sources and Stone Campfires from Vanilla Furniture Expanded - Core also count.
+3094	no fires nearby
+3095	It has been too long since I’ve seen a fire.
+3096	very few fires
+3097	I miss seeing the open flames.
+3098	small fire
+3099	I recently saw a small fire.
+3100	saw fire
+3101	I recently saw a burning flame.
+3102	amazing fires
+3103	I am surrounded by fire.
+3104	beautiful fires
+3105	I am surrounded by many beautiful flames. This is fine.
+3106	There are no fires nearby. That's good.
+3107	Looking at those fires makes me uneasy.
+3108	I recently saw a small fire. I'd rather see it extinguished.
+3109	I recently saw a burning flame. It makes me very uncomfortable!
+3110	blazing fires
+3111	I am surrounded by fire! This is horrible!
+3112	conflagration
+3113	AHHHHHH! Everything is on fire!
+3114	firefighting
+3115	abhorrent
+3116	To snuff an open flame is a disgusting act.
+3117	preferred
+3118	There is nothing more exhilarating than extinguishing a dangerous fire.
+3119	extinguished fire
+3120	I had to extinguish fire, I hated it.
+3121	I extinguished a fire, I'm proud of myself.
+3122	Fungus goes well with lasagna.
+3123	hospital
+3124	A clean hospital is essential for the long-term health of any community.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Colonists gets mood penalties / bonuses depending on size of hospital rooms found in the map. Only hospital rooms with an impressiveness of "decent" or higher will count for this calculation. Hospitals will need to be clean or colonists will complain too!
+3125	need hospital
+3126	We lack a place to help people and should have a dedicated hospital.
+3127	lame hospital
+3128	We have a hospital, but it needs to be "decent" at least!
+3129	dirty hospital
+3130	We have a hospital, but it is incredibly dirty. We are not animals!
+3131	small hospital
+3132	We have a small hospital.
+3133	spacious hospital
+3134	We have a very spacious hospital.
+3135	huge hospital
+3136	We have a huge, professional hospital!
+3137	illness
+3138	To be sick is to be blessed.
+3139	Being sick gives you an excuse to lie down and work less.
+3140	Illness is just another fact of life.
+3141	sick
+3142	I've been blessed, bacteria shall breed in my veins.
+3143	wants to be sick
+3144	I hope I get sick again soon.
+3145	I am sick. A perfect excuse to take it easy.
+3146	immunity
+3147	enhanced
+3148	Plague, suffering, pain, these can all be overcome.
+3149	insect jelly
+3150	ate insect jelly
+3151	Insect jelly is disgusting.
+3152	neutral
+3153	Insect jelly is smooth, rich and nourishing.
+3154	loved
+3155	Insect jelly is divine ambrosia, a gift from perfect creatures.
+3156	I ate some insect jelly. Not bad.
+3157	Eating the flesh of insects is vile and disgusting.
+3158	Insect meat is just another type of meat.
+3159	ate insect meat
+3160	I ate some insect meat. Why did I do that?
+3161	ate cooked insect meat
+3162	I ate a meal that contained insect meat. Why did I do that?
+3163	insectoids
+3164	insectoid killed
+3165	Insects are not our enemies, only misunderstood.
+3166	Insects are our enemies, a plague that deserves to be exterminated.
+3167	insectoid slain
+3168	I have killed an insectoid being, I feel bad.
+3169	I killed an insectoid being. Good.
+3170	junk
+3171	It's wonderful to live surrounded by things discarded by others.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Ancient junk buildings can be uninstalled and placed again as needed.\n - Colonists get mood penalties / bonuses depending on amount of ancient junk buildings in a 20 tiles radius around them. Effect checks approximately once every 5 hours.
+3172	Ancient junk reminds us of the tribulations of our forefathers, subject to the eternal struggle of humanity among the stars. We can learn a great deal from studying this discarded tech.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Ancient junk buildings can be uninstalled and placed again as needed.\n - Colonists get moderate mood penalties / bonuses depending on amount of ancient junk buildings in a 20 tiles radius around them. Effect checks approximately once every 5 hours.
+3173	no junk
+3174	It has been too long since I’ve seen junk.
+3175	few pieces of ancient junk (1 nearby)
+3176	This area is way too sparse, I miss seeing the junk.
+3177	few pieces of ancient junk (2 nearby)
+3178	This area has very few relics of ancient technology.
+3179	few pieces of ancient junk (3 nearby)
+3180	We need to gather more pieces of ancient junk.
+3181	few pieces of ancient junk (4 nearby)
+3182	We have too few pieces of ancient junk lying around.
+3183	very little junk (5 nearby)

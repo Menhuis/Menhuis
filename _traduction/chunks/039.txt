@@ -1,0 +1,157 @@
+### MOD: Monster Hunter Rimworld Expansion
+4532	extract nourishing extract from monster parts
+4533	Extract nourishing extract from certain large monster parts.
+4534	Extracting from monster parts.
+4535	potion seller
+4536	mysterious trader
+### MOD: Map Preview
+4537	Upload log file and get a link that you can share with others
+4538	Compact message stacktraces
+4539	[Experimental] When enabled, the publisher will attempt to trim the stacktrace of every log message, leaving only the call site of the log method. Significantly reduces log file size.
+4540	Use alternative sharing service
+4541	Use an alternative online platform (paste.gg) as the upload destination. Useful if GitHub is not working.
+4542	Use previous log file
+4543	Instead of uploading the current log file, upload the one from the previous game session. Useful if the game closed / crashed to desktop.
+4544	Upload failed. Looks like sharing via GitHub is currently unavailable. You can try again using an alternative sharing service (paste.gg) by clicking "Retry" below.
+4545	GitHub access token
+4546	Publishes logs to your own GitHub account when set. Paste a token from GitHub > Settings > Developer Settings > Personal access tokens. Leave blank to publish to the public HugsLib account.\n\nLogs published to your account can only be viewed by others using a link.
+### MOD: Primitive Floors (Continued)
+4547	bamboo floor
+4548	tiki floor
+4549	log floor
+4550	woven floor
+4551	thatch floor
+4552	Bamboo Floor
+4553	Paintable bamboo floor
+4554	Tiki Floor (Bamboo)
+4555	A Nice Tiki Floor
+4556	Green Bamboo
+4557	A Nice bamboo Floor
+4558	Light Bamboo
+4559	A Nice light  bamboo Floor
+4560	Medium Bamboo
+4561	A Nice medium bamboo Floor
+4562	Red Bamboo
+4563	A Nice red bamboo Floor
+4564	Bamboo Leaf
+4565	A Nice bamboo leaf Floor
+4566	Tiki Floor
+4567	A paintable tiki floor.
+4568	Tiki Floor (Dark)
+4569	A Nice Dark Tiki Floor
+4570	Tiki Floor (Light)
+4571	A Nice Light Tiki Floor
+4572	Tiki Floor (Fancy)
+4573	A Nice Fancy Tiki Floor
+4574	Log Floor
+4575	A Nice Log Floor
+4576	Rustic Log Floor Medium
+4577	A Nice Rustic Log Floor
+4578	Rustic Log Floor Light
+4579	Another Nice Rustic Log Floor
+4580	Thatch Floor
+4581	A Nice Thatch Floor
+4582	Border Thatch Floor
+4583	A Nice Thatch Floor With a Border
+4584	Weave Floor
+4585	A paintable woven floor.
+4586	Thick Weave Floor
+4587	A nice woven floor.
+4588	Light Weave Floor
+4589	A nice light-colored woven floor.
+4590	Medium Weave Floor
+4591	A nice medium-colored woven floor
+4592	Dark Weave Floor
+4593	A nice dark-colored woven floor.
+4594	Woven Leaf Floor
+4595	A nice woven leaf floor.
+### MOD: Vanilla Psycasts Expanded
+4596	Target cannot be colonist.
+4597	Target must be prisoner or colonist.
+4598	Target must be prisoner or slave.
+4599	It was caused by the Degrade psycast.
+4600	Target must have brain leech from the caster.
+4601	Target is a puppet already.
+4602	Cannot have more puppets due to the puppet limit.
+4603	Puppets
+4604	A puppeteer can only sustain a puppet if there is enough psychic capacity to do so. Gain more psychic capacity to sustain more puppets by casting mind split, however bear in mind it will send the puppeteer and all their puppets into a {0} coma.\n\nPsychic capacity: {1}
+4605	Current puppets:
+4606	Target must be a puppet of the caster.
+4607	No puppets.
+4608	Mind jump
+4609	{Puppeteer_nameDef} has died. Before {Puppeteer_pronoun} died, {Puppeteer_pronoun} used the mind jump ability on {NewPuppeteer_nameDef}. Now {NewPuppeteer_nameDef} is a new puppeteer.
+4610	Must target a battery or fiendly mechanoid
+4611	Stop Hurricane
+4612	No nearby chunks
+4613	{PAWN_nameDef} must have living family members.
+4614	{0} things at level {1}
+4615	Not enough value, must be worth at least $1 per item.
+4616	Break Link
+4617	Break the link and immediately kill this construct
+4618	Next PsySet
+4619	Previous PsySet
+4620	Nearby
+4621	{0} wealth nearby out of {1} total wealth
+4622	{0} other pawns nearby
+4623	All
+4624	Move to the next PsySet. Right click to choose a specific one.\nCurrent: {0}, Next: {1}
+4625	Target must have quality
+4626	Target quality too high, must be lower than {0}.
+4627	Maximum quality: {0}
+4628	Not enough neural heat available.
+4629	Must consume power.
+4630	Target a stone chunk
+4631	Target steel slag
+4632	Psylink level gained: {0}
+4633	{0} has gained a new level of psylink. Upon reaching that level, {1} raised psycasting-related stats slightly. {1} can now also allocate a point to either learn a new psycast, improve psycasting stats further or unlock a new meditation focus.\n\nPsycasting experience needed for next level is: {2}.
+4634	Unlocked via Psycaster points
+4635	Must target eltex
+4636	Not a psycaster
+4637	Already wearing a psyring
+4638	Must be researchable
+4639	Already researched
+4640	Target must be ally or neutral.
+4641	Target must be downed.
+4642	Target must have at least one psycaster level.
+4643	Must have at least {0} neural heat.
+4644	Target must be corpse.
+4645	Corpse must be humanlike.
+4646	Pack Summoned!
+4647	A pack of wild animals have been summoned by {0} to defend the colony.
+4648	No available fingers.
+4649	Currently channeling {0}
+4650	Target must in the dark
+4651	Must be a psycaster
+4652	Already knows {0}
+4653	Target must be in the same faction.
+4654	Target's equipment must be damaged.
+4655	Cannot target animals
+4656	Target must be damaged
+4657	Vanilla Psycasts Expanded
+4658	Psycaster XP per Psyfocus % gained
+4659	Basilicus Bestower Psycaster spawn chance
+4660	Basilicus Bestower Psycaster strength factor
+4661	Allow shrinking?
+4662	Allow psycast gizmos to be shrunken to half size when there are a lot of them.
+4663	UI small mode
+4664	In small mode, the stats are moved to a tooltip and the psysets are moved to a separate dialog. If checked, this will force small mode. If X'ed, this will ban small mode. If partial (yellow line), this will allow default behavior (small mode will be active if your vertical resolution is less than 1080).
+4665	Mute Skipdoor Sound
+4666	Maximum psycaster level
+4667	Scale base psyfocus gain with stat points?
+4668	If enabled, then the base psyfocus gain before any foci can be increased by spending stat points.
+4669	Psycasts
+4670	Psycaster Level: {0}
+4671	Earn psycaster experience by meditating.
+4672	Available points to spend: {0}
+4673	Spend points on unlocking new paths, unlocking psycasts, unlocking meditation foci, improving stats, etc.
+4674	Psycaster stats
+4675	Upgrade
+4676	Focus types:
+4677	Customize Psysets
+4678	Drag and drop learnt psycasts into psysets that you can cycle between ingame.
+4679	Create Psyset
+4680	Unlock
+4681	Click to Unlock
+4682	Use alternative backgrounds
+4683	Destroy
+4684	Destroy this skipdoor. It will no longer be usable, but will no longer impact the max heat of {0}.

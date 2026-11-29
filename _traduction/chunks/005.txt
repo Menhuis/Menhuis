@@ -1,0 +1,195 @@
+### MOD: Range Finder
+396	Use Mouse Position Hotkey
+397	Hold down this key to show the range from the current mouse position instead of the pawns position.
+398	Use Color Coding
+399	When turned on this gives each range circle a distinct color and marks the pawn with the same color.
+400	Maximum Range To Show
+401	RimWorld has its own maximum cell count for rendering outline. Setting this value too high results in errors.
+402	Disabled
+403	Alt
+404	Ctrl
+405	Shift
+406	Win/Cmd
+407	No
+408	Yes
+409	Custom Colors
+410	Add Color
+411	When you add custom colors they will replace all existing colors and are assigned in the order listed here.
+### MOD: Replace Stuff
+412	Preferred Bridge order to place when needed:
+413	(First priority is bridges you have resources for ; Second priority is this list order - drag-and-drop to re-order)
+414	Replacement already in progess.
+### MOD: Numbers
+415	Numbers overview
+416	Row Count
+417	Click to select pawn type.
+418	Right click to remove column. Click and drag to move.
+419	Presets
+420	Load {0} preset
+421	medical
+422	combat
+423	worktab plus
+424	colonist needs
+425	psycasting
+426	Set current view as default
+427	Set the current view as the default for this type of view ({0}).\n\nThis view will then be used for new colonies.\n\nCan be deleted in the mod settings:\n  [Menu] => [Options] => [Mod settings] => [Numbers].
+428	There are no defaults stored for the currently viewed pawn type.
+429	Load default view
+430	Show needs and jobs even where it would normally be hidden.
+431	Numbers is everything I ever wanted from the Wildlife tab and I want it to take over.
+432	Numbers is everything I ever wanted from the Animal tab as well and I want it to take over.
+433	Maximum height of the Numbers window relative to your screensize.
+434	Mouse clicks in pawn tables select them. (Alt-click to work as before)
+435	Should behave intuitively like any other selection. Press Esc to close the tab window.\n\nShift-click to select/deselect multiple. Double click to center camera. Right-click to select a single pawn. Alt-click to close window, select and go to that one pawn. Note: Applies to *all* PawnTables, not just Numbers.
+436	Highlight selected pawns.
+437	Note: Applies to *all* PawnTables, not just Numbers.
+438	Use tiny font for headers (experimental)
+439	Reset tables to default columns.
+440	Enable Wild Men Table
+441	Load saved view
+442	Nothing saved
+443	Save current view
+444	Colonists
+445	Enemies
+446	Prisoners
+447	Corpses
+448	Guests
+449	Animals
+450	Wild animals
+451	Animal corpses
+452	WorkTab plus
+453	Wild Men
+454	Numbers
+455	See every possible stat on every colonist or prisoner in a single table.
+456	Age
+457	Egg progress
+458	Milk fullness
+459	Wool growth
+460	Race
+461	Title
+462	Equipment
+463	Inventory
+464	Current job
+465	Queued job
+466	Mental state
+467	Prisoner interaction
+468	Recruitment difficulty
+469	Resistance remaining
+470	Pain
+471	Bleedrate
+472	Needs treatment
+473	Operations
+474	Forbidden
+475	Inspiration
+476	Disease immunity margin
+477	Wildness
+478	Tame chance
+479	Faction
+480	Certainty
+481	Leather type
+482	Psyfocus
+483	Heat
+484	Psylevel
+485	Drop all inventory
+486	Filth rate
+487	Focus
+488	allowed area
+489	Traits
+490	Bandwidth
+491	Germline genes
+492	Xenogenes
+493	Genes Regrowing
+494	Guilt
+495	Ideology
+496	Will
+497	Food consumption
+498	Strip
+499	Unwaveringly loyal
+500	Ideology Certainty
+501	Toxic Buildup
+502	Caravan Carrying Capacity
+503	Extract skull
+### MOD: RandomPlus
+504	Random Editor
+505	Reset All
+506	Save/Load
+507	Save
+508	Overwrite
+509	Load
+510	Delete
+511	Filter
+512	Rerolls:
+513	Minimum Skill Level
+514	Passion Range: {0} - {1}
+515	Skill Range: {0} - {1}
+516	Count Only Highest Attack:
+517	Count Only Skills With Passion:
+518	Filter Traits
+519	No Traits
+520	Add
+521	Required Traits In Pool:
+522	(Req)
+523	(Pool)
+524	(Excl)
+525	(Disabled)
+526	Other Options
+527	Reroll Algorithm:
+528	Normal
+529	Fast (Beta)
+530	Reroll Limit:
+531	Gender Filter:
+532	Health Conditions:
+533	Allow All
+534	Only Start Conditions
+535	No Pain
+536	No Addiction
+537	Allow None
+538	Only Positive Implants
+539	Incapable:
+540	No Dumb Labor
+541	Age: {0} - {1}
+542	Test[RandomPlus]
+543	Close
+544	go to config pawn page
+### MOD: Dubs Mint Menus
+545	Pin the last hovered bill and compare it with the bill under the mouse
+546	Differences only
+547	No differences
+548	Disallow building {0}?
+549	Oops, something went wrong!
+550	Tabs
+551	Projects - Shift click to queue
+552	Current
+553	Step {0}/{1}
+554	Dialog
+555	Letter
+556	Weapon
+557	Colonist bar
+558	Pin this building and compare it with the building under the mouse. Shift+click any building to pin it.
+559	Sort by stat
+560	Default order
+561	{0}, highest first
+562	{0}, lowest first
+563	Sort the buildings on show by a stat and show each one's value. Pick the same stat again to reverse the order. With no category selected, every category is ranked together and buildings without the stat are left out.
+564	Search
+565	Pin this category to the top of the list
+566	Show as a list
+567	Show as a grid
+568	Layout
+569	Wheel: rings around the mouse.\nGrid: rows and columns around the mouse.
+570	Wheel
+571	Grid
+572	Size
+573	Fixed: a set number of slots that keep their place, empty ones shown.\nAuto: the wheel or grid grows as you add buttons.
+574	Fixed
+575	Auto
+576	Click designators in the architect or Mint build menu to add them, or click one already on the wheel to take it off. Click a button first to put the next designators in front of it.\nDrag buttons to swap them, right-click to take one off.
+577	Columns: {0}
+578	Rows: {0}
+579	Designator bars
+580	Show designator bars
+581	Rows of designator buttons that stay on screen. Set them up with the cog that shows when the mouse is over a bar.
+582	Set up bars
+583	Set up designator bars
+584	Click a slot, then click designators in the architect or Mint build menu to fill it.\nDrag slots to rearrange them, right-click to clear one. Drag a bar by its title.
+585	Add bar

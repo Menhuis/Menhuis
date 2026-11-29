@@ -1,0 +1,164 @@
+### MOD: Vanilla Events Expanded
+1586	wilted cyllen cluster
+1587	A dense grouping of bulbous alien foliage that pulsed with a slow, heartbeat-like rhythm. Now dead and withering.
+1588	wilted phorax tree
+1589	A towering, bizarre formation barely resembling a giant mushroom. Now dead and withering.
+1590	wilted xyril tree
+1591	A wilted, tree-like structure that refracted light in impossible colors. Now dead and withering.
+1592	wilted myrlox tree
+1593	A robust, twisted growth that resembles petrified muscle more than wood. Now dead and withering.
+### MOD: Trade Ships Drop Spot
+1594	Drop Spot has been moved.
+1595	Drop Spot
+1596	Designates a spot for trade ships to drop their items
+### MOD: Quarry
+1597	Stop pawns working in the qurry when over the percentage set.
+1598	Stop when at {0}% capacity
+1599	Base Mining Ticks
+1600	Max Variance Ticks
+1601	Base time(in ticks) per mining operation
+1602	the higher this number, the more effect a pawns mining skill has on the time taken to mine
+1603	Quarryable stone
+1604	Reclaimed Soil Fertility
+1605	Controls the fertility of reclaimed soil.
+1606	Place Anywhere
+1607	Allows quarries to be placed reguardless of quarryable resources.
+1608	Restricted to
+1609	med quarry
+1610	A medium pit for digging up long buried resources.
+1611	quarried ground
+1612	dirt
+### MOD: Vanilla Textures Expanded
+1613	Vanilla Textures Expanded
+1614	Menu button render mode
+1615	Icons and text (new)
+1616	Icons where possible (vanilla)
+1617	Text only (classic)
+1618	General
+### MOD: Tainted Renaming
+1619	Tainted Renaming
+### MOD: Vanilla Expanded Framework
+1620	Prevent slaughter
+1621	Prevent this animal from being slaughtered by the slaughter designation and the auto-slaughter system.
+1622	base health multiplier
+1623	Base health multiplier of this animal due to its genes.
+1624	spark
+1625	beating fire out.
+1626	extinguishing fires nearby.
+1627	extinguishing self.
+1628	This optional feature adds all the patches required for the Animal Genes system to work.
+1629	permanent burn
+1630	minor, receiving burns
+1631	moderate, receiving burns
+1632	serious, receiving burns
+1633	bandaged
+1634	tended
+1635	acid burn scar
+1636	Corroded
+1637	adequate light
+1638	poor light levels
+1639	very low light levels
+1640	lack of sunlight
+1641	extreme lack of sustenance
+1642	initial-hidden
+1643	critical
+1644	fight fires
+1645	extinguish
+### MOD: Compact Hediffs
+1646	Compact Hediffs
+1647	Select a pawn in game to see a preview.
+1648	Enabled
+1649	Inline augments
+1650	Augments that replace a body part will be listed as part of their label
+1651	Italicize missing body parts
+1652	Row highlighting
+1653	Highlight even rows (as in vanilla)
+1654	Separator (vertical)
+1655	Draw a vertical separator between body part labels and their related conditions
+1656	Separator (horizontal)
+1657	Draw a horizontal separator between body part entries
+1658	Separator (internal)
+1659	Draw a horizontal separator between individual conditions
+1660	Separator night mode
+1661	Separators are black instead of grey
+1662	Health bars
+1663	Draw health bars for body parts
+1664	Health bar position
+1665	Positioning of health bars
+1666	Sort by tend priority
+1667	Locally sort conditions of a body part by tend priority
+1668	Custom bleeding icons
+1669	Customized bleeding icons depending on bleed severity replace the vanilla one
+1670	Custom tend quality icons
+1671	Customized icons depending on threatment quality replace the vanilla one
+1672	Custom bloodloss handling
+1673	Special-case handling of bloodloss (color changing depending on severity, blink speed depending on speed)
+1674	Increase health tab width by
+1675	Increase health tab height by
+1676	Severity/Immunity bars
+1677	Draw a progress bar for condition severity/immunity progress
+1678	Off
+1679	Left to right
+1680	Edge to middle
+1681	Middle to edge
+1682	Single bar that progresses from left to right
+1683	Separate bars starting at the edges that reach the midpoint at full progress
+1684	Separate bars starting in the middle that reach the edge at full progress
+1685	Severity bar position
+1686	Positioning of severity bars
+1687	Bar textures
+1688	Select bars use a texture.
+1689	Severity bars high contrast
+1690	Severity/Immunity bar uses a high contrast color scheme (green is good, red is bad)
+1691	Show cumulative threatment bars
+1692	Show progress bars for conditions that require a set amount of threatment quality to cure
+1693	Show hidden progress condition bars
+1694	Show progress bars for conditions with progress hidden in vanilla Rimworld
+1695	Above
+1696	Behind
+1697	Below
+1698	Bar will be above the text
+1699	Bar will be behind the text
+1700	Bar will be below the text
+### MOD: Gunplay
+1701	Gunplay
+1702	Enable trails
+1703	Draw long trails for projectiles.
+1704	Enable sounds
+1705	Change fire and projectile impact sounds for some weapons. May require restart.
+1706	Enable weapon animations
+1707	Animate weapons like miniguns and bows, and also animate weapon movement for pawns missing their targets.
+1708	Enable effects
+1709	Show visual effects for projectiles impacting targets.
+1710	Projectile speed
+1711	Alter speed to specified percentage for all projectiles.
+1712	projectile trail
+### MOD: While You're Up (with add-on for PUAH)
+1713	Pick Up And Haul is not installed
+1714	PUAH is optional, but will be enhanced if installed.
+1715	{ORIGINAL} on the way to {DESTINATION}.
+1716	Efficiently {ORIGINAL}, on the way to {DESTINATION}.
+1717	{ORIGINAL}, headed closer to {DESTINATION}.
+1718	Efficiently {ORIGINAL}, closer to {DESTINATION}.
+1719	{ORIGINAL}.
+1720	Efficiently {ORIGINAL}.
+1721	Hauls of Opportunity
+1722	<color=#999999>"</color><color=#87f6f6>... on the way to ...</color><color=#999999>"\n\nHauling on the way to a job is a vanilla feature, hence generally compatible with all mods. Some storage mods use delays, so are disallowed by default.\n\nWe skip opportunities when bleeding or forming a caravan.</color>
+1723	Advanced Settings
+1724	Vanilla, Default, Pathfinding<color=#999999>: Maximum distance ratios (see tooltips).</color>
+1725	Vanilla<color=#999999>: Maximum distances/ratios to limit opportunities in exchange for performance.</color>\nDefault, Pathfinding<color=#999999>: Soft limits used as a performance heuristic.</color>
+1726	Vanilla only<color=#999999>: Maximum region-look count (faster than pathfinding but variable distance—see tooltip).</color>
+1727	Supplies & Ingredients
+1728	<color=#999999>"</color><color=#87f6f6>... closer to ...</color><color=#999999>"\n\nA pawn will find the closest resource, which is sometimes awaiting delivery to storage near our job site. By doing that first, our pawn can grab extras.</color>
+1729	<color=#999999>If a resource is already in storage, our pawn won't save a trip for a dedicated hauler, but can still grab extras that expedite their future work.</color>
+1730	Pick Up And Haul+
+1731	Enhancements & Integrations
+1732	Pick Up And Haul\n\n<color=#999999>Pawns will unload once at each destination, in closest order.\n\nHaulable destinations are cached to improve performance.</color>\n\nHauls of Opportunity\n\n<color=#999999>Gathering and unloading a pawn's entire inventory will never exceed the criteria for "opportunistic".</color>\n\nSupplies & Ingredients\n\n<color=#999999>Pawns hauling extra supplies or ingredients to closer storage will also grab non-resources, unless bleeding.</color>
+1733	Cell occupied
+1734	Too far
+1735	Dropping
+1736	Toggle entire mod without restarting.\nUseful for troubleshooting.
+1737	Use & improve Pick Up And Haul
+1738	Details in tab when enabled.
+1739	Draw colored path detours
+1740	Original job paths are red, new opportunistic paths are green.\n\nOriginal ingredient/supply paths are magenta, new optimal paths are cyan.\n\nYellow paths are rejected, inopportune unloading alternatives when original cell has become occupied.\n\n(This is sync'd to vanilla's <i>Development mode → inspector icon → Visibility → Draw Opportunistic Jobs</i>.)

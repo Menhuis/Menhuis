@@ -1,0 +1,126 @@
+### MOD: Vanilla Ideology Expanded - Memes and Structures
+3184	We should gather at least a few more pieces. Our junkyard is lacking.
+3185	small junk
+3186	I recently saw a small pile of junk.
+3187	saw junk
+3188	I recently saw junk.
+3189	amazing junk
+3190	I am surrounded by junk.
+3191	beautiful junk
+3192	I am surrounded by a junkyard and I love it.
+3193	I'd prefer if the colony had some examples of ancient junk.
+3194	This area is way too sparse, we could learn a lot from ancient technology.
+3195	We should gather at least a few more pieces. We can learn a lot from ancient technology.
+3196	plenty of junk
+3197	lots of junk
+3198	I am surrounded by a junkyard. I find these examples of ancient technology to be fascinating.
+3199	deconstruction yield
+3200	To throw away that which could be reused is utterly wasteful, everything can be repurposed.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Deconstructing a building returns 100% of its original materials. This also applies to destroying a building (as long as the building produces resources when destroyed), and when failing to construct it.
+3201	killing with fire
+3202	Enemies should be burnt to death.
+3203	Watching a person burn to death is horrible.
+3204	enemies burnt
+3205	Our enemies be engulfed by flame.
+3206	I watched a person get burnt to death, they didn't deserve that.
+3207	leader
+3208	leader divinity
+3209	leader abilities
+3210	godlike
+3211	Our leader should be exalted as a god.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Opinion of the leader depends on a person's certainty in its ideoligion.
+3212	best crafter
+3213	Our most skilled artisan is our leader.\n\n<color=#E5E54C>Gameplay effect:</color>\n - The leader role will periodically be forced upon the highest level crafter in the colony (this will only work if the ideology is the primary one).
+3214	best fighter
+3215	Our most talented fighter will be our leader.
+3216	three
+3217	We should put our trust in the hands of few rather than the hand of one.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Up to three people can be designated as leader.
+3218	moralist
+3219	Our leader is also a morale guide.\n\n<color=#E5E54C>Gameplay effect:</color>\n - The colony's leader can use moralist abilities too.
+3220	supreme god emperor
+3221	god emperor
+3222	dubious divinity
+3223	false god
+3224	leather apparel
+3225	Slaughtering an animal to use its skin as apparel is cruel and inhumane.
+3226	Using animal leathers is something that should be avoided.
+3227	wearing leather clothing
+3228	I'm wearing clothing made with animal leather. Slaughtering an animal to use its skin as apparel is cruel and inhumane.
+3229	I'm wearing clothing made with animal leather. Slaughtering an animal to use its skin should be avoided.
+3230	normal preferred
+3231	Darklight is an unnatural and cheap imitation of true light, and should be avoided.
+3232	Beyond being difficult to fight in, bloodshed should never take place in darkness.
+3233	darklight
+3234	Darklight is unnatural.
+3235	despised darkness
+3236	Darkness is unnatural and disgusting.
+3237	ate animal products
+3238	abhorrent (strict)
+3239	Eating meat of any kind is deeply evil. Consuming any animal product is immoral.
+3240	I had to eat animal products. It is wrong and immoral to imprison an animal and use for sustenance.
+3241	mechanoids
+3242	mechanoid destroyed
+3243	To destroy a mechanoid is a short-sighted and foolish act.
+3244	Mechanoids are an abomination, a reminder of man's hubris.
+3245	I have destroyed a mechanoid being, this will anger the gods.
+3246	I have destroyed a mechanoid. Good.
+3247	mood
+3248	dictated by stars
+3249	The stars will guide us.\n\n<color=#E5E54C>Gameplay effect:</color>\n - After every Divine the Stars ritual, a solar eclipse or an aurora, mood will randomly change between -30 and +30.
+3250	shared
+3251	Empathy is a quality we must all strive to possess. We bear each other's burdens as well as each other's jubilations.\n\n<color=#E5E54C>Gameplay effect:</color>\n - If the average colony mood is happy, colonists receive a positive thought, and vice versa.
+3252	low spirits
+3253	We are stranded on a lost, forgotten planet on the Rim. Things can hardly get worse.
+3254	I'm fine, thanks.
+3255	high spirits
+3256	The whole world is ours to explore and enjoy.
+3257	stars are aligned
+3258	The stars smile upon me.
+3259	stars are perfect
+3260	The stars tell a story of success.
+3261	stars are excellent
+3262	The stars tell me that my fate is comfortably in their hands.
+3263	stars are good
+3264	The stars tell me all is fine.
+3265	stars are indifferent
+3266	The stars have told me nothing.
+3267	stars are bad
+3268	The stars tell me to be worried.
+3269	stars are not on my side
+3270	The stars are cold and distant.
+3271	stars are a bad omen
+3272	The stars tell me to be afraid.
+3273	stars are aligned… against me
+3274	The stars have aligned against me, they threaten my very life.
+3275	rejoice
+3276	Everyone is in good mood, as am I.
+3277	grieve
+3278	Everyone is in bad mood, as am I.
+3279	bad mood
+3280	I'm just generally having a bad mood. The Rim is a hostile place.
+3281	good mood
+3282	I'm just generally having a good mood. The Rim is an amazing place.
+3283	post mortem
+3284	Organs should never go to waste.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Through the fleshcrafter role, the colony can butcher fresh humanoid bodies to acquire fleshcrafted organs.
+3285	Pain is only in your mind, it can be endured.
+3286	permanent bases
+3287	Our home is only temporary, it's important to keep moving.\n\n<color=#E5E54C>Stats:</color>\n - Farming yield: -10%.\n - Gathering yield: +40%.\n\n<color=#E5E54C>Gameplay effect:</color>\n - This precept will only work when using the vanilla game world system. Vehicles for example won't interact with it. Using other mods such as Caravan Adventure to leave the map won't work either. You need to use vanilla systems.
+3288	Our home should have many rooms and facilities, and we should never abandon it.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Colonists gets mood penalties / bonuses depending on amount of buildings on the map. "Building" is a completely enclosed structure with at least 25 tiles size.
+3289	wanderlust (initial - stayed 15 days)
+3290	We have been here for too long. Perhaps it is time to leave.
+3291	wanderlust (initial - stayed 16 days)
+3292	wanderlust (initial - stayed 17 days)
+3293	wanderlust (normal - stayed 20 days)
+3294	This colony is trite. We should we wandering, not staying on the same place.
+3295	wanderlust (normal - stayed 30 days)
+3296	wanderlust (serious - stayed 40 days)
+3297	Enough already! It is time to pack our things and hit the road.
+3298	wanderlust (serious - stayed 50 days)
+3299	wanderlust (extreme - stayed 60 days)
+3300	Agh! I can't stand being here anymore!
+3301	magnificent city
+3302	Our city is magnificent, a fine example of what humanity can achieve.
+3303	lots of beautiful buildings
+3304	We have so many beautiful buildings!
+3305	many beautiful buildings
+3306	burgeoning city
+3307	Our city is growing!
+3308	not enough buildings

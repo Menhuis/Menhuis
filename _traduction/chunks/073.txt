@@ -1,0 +1,150 @@
+### MOD: Tilled Soil
+8603	Allows you to correctly layer dirt on rough stone and other terrains to make underground greenhouses.
+### MOD: Hospitality
+8604	free bed
+8605	My bed was free so I can't complain.
+8606	extremely overpriced bed
+8607	My bed was absurdly more expensive than what it's worth.
+8608	overpriced bed
+8609	My bed was way too expensive for what it's worth.
+8610	lame bed
+8611	My bed was not worth the price.
+8612	appropriate bed
+8613	The price for a bed is alright here.
+8614	good value bed
+8615	My bed was a good deal.
+8616	great value bed
+8617	My bed was an excellent deal!
+8618	angered by recruitment
+8619	These guys are trying to steal our members!
+8620	involuntarily recruited
+8621	I'm not sure if I should be here.
+8622	insulted by colonist
+8623	insulted me
+8624	These guys are losers!
+8625	charmed by colonist
+8626	charmed me
+8627	Such nice people!
+8628	endorsed by recruiter
+8629	was endorsed to me
+8630	This person was recommended to me.
+8631	tired of talking
+8632	I'm done talking for now. Leave me alone.
+8633	expensive food
+8634	I had to pay for expensive food at a dispenser.
+8635	cheap food
+8636	I could buy cheap food at a dispenser.
+8637	can't afford a bed
+8638	I can't afford one of the beds.
+8639	no food
+8640	I don't have anything to eat.
+8641	no guest beds
+8642	They don't even have beds here.
+8643	not enough guest beds
+8644	There should be more beds for guests.
+8645	enough beds
+8646	There are enough beds in our room for all of us.
+8647	lots of beds
+8648	Wow, so many beds!
+### MOD: Defensive Positions
+8649	Defensive position
+8650	Send colonist to their defensive position.\nRight-click for setting the position and other options.
+8651	Positions
+8652	Send colonist to defensive position {0}.\nRight-click for setting the position and other options.
+8653	Save defensive position{0}
+8654	Clear saved position{0}
+8655	(slot {0})
+8656	Toggle advanced mode
+8657	No defensive position set. Right-click the button to set it.
+8658	Colonists missing defensive position: {0}
+8659	Defensive position has been set for {0} colonists.
+8660	Defensive position {0} has been set for {1} colonists.
+8661	Cleared defensive position for {0} colonists.
+8662	Cleared defensive position {0} for {1} colonists.
+8663	None of the selected pawns had a defensive position to clear.
+8664	No members assigned to squad {0}. Hold Control and press again to assign.
+8665	No squad members selected. Squad {0} cleared.
+8666	Assigned {0} members to squad {1}.
+8667	All colonists selected.
+8668	Sent {0} colonists to defensive position {1}.
+8669	None of the colonists have a defensive position set in slot {0}.
+8670	Undrafted {0} colonists.
+8671	All colonists are already undrafted.
+8672	Hotkey mode
+8673	Sets the behavior of the keyboard shortcuts for advanced mode:\n<b>First slot only:</b> always activates the first slot.\n<b>Last slot used:</b> activates the last slot that was clicked.\n<b>Multi-press:</b> press the key 1-4 times in a row to activate the corresponding slot.
+8674	First slot only
+8675	Last slot used
+8676	Multi-press
+8677	Shift key mode
+8678	Defines what holding the Shift key does in combination with clicking a position slot or pressing the hotkey. When the Shift key is set to queue orders, colonist positions can be assigned through the right-click menu of the slot.
+8679	Assign slot position
+8680	Queue move order
+8681	Minimum jump distance
+8682	How far from each other colonists can be to be considered as part of the same group. Used when jumping between squad locations by pressing the squad key multiple times.\nSet this to a low number (0+) to jump between squad members individually.\nSet this to a high number like 1000 to only jump between maps occupied by members of the same squad.
+8683	Jumping selects only nearby members
+8684	Affects what gets selected when jumping between members of a squad. Used when jumping between squad locations by pressing the squad key multiple times.\nWhen enabled, only other members close to the focused location are selected. Otherwise, always selects all squad members on the current map.
+8685	Mote
+8686	Moving to defensive position
+8687	Send pawn to defensive position
+8688	Select all colonists
+8689	All colonists to defensive positions
+8690	Undraft all colonists
+8691	Select squad 1
+8692	Select squad 2
+8693	Select squad 3
+8694	Select squad 4
+8695	Select squad 5
+8696	Select squad 6
+8697	Select squad 7
+8698	Select squad 8
+8699	Select squad 9
+8700	Defensive Positions
+8701	Shortcuts for actions in the Defensive Positions mod.
+### MOD: HugsLib
+8702	Reset {0} settings to default
+8703	Reset all {0} settings to their original values?
+8704	Include hidden settings ({0})
+8705	Hidden mod settings:
+8706	{0} settings have been reset.
+8707	Open
+8708	Quickstart configuration
+8709	Log publisher preferences
+8710	Ignored mod update news providers
+8711	Notify about future updates from this mod
+8712	Confirm
+8713	Ignore future update news from {0}?\n\nCan be re-enabled in Mod Options > All mod update news
+8714	Filter by mod
+8715	Current filter: {0}
+8716	All mods
+8717	{0} ({1} news{2})
+8718	, ignored
+8719	Use recommended settings
+8720	Use URL shortener
+8721	Produces a shorter link when uploading. Not recommended on Steam- short links are automatically removed.
+8722	Include platform information
+8723	Includes information about your CPU, memory and video card in the log.
+8724	Allow unlimited log size
+8725	When disabled, log size is limited to 10K lines to prevent very long logs from causing issues.
+8726	To clipboard
+8727	Upload
+8728	Library update required
+8729	<b>{0}</b> requires version <b>{1}</b> of the <b>HugsLib library</b> to work properly.\n\nWould you like to update it now?
+8730	Update now
+8731	Open Mod Setting window
+8732	Open Mod Update News window
+### MOD: Camera+
+8733	Suppress floating text when zoomed out
+8734	Disabled: choose at least one modifier.
+8735	Load and save use the same modifiers.
+8736	Hides general map floating text outside RimWorld's closest zoom level. This includes transient feedback such as damage and event text, not only static labels.\n\nThe Mouse reveals labels option also reveals nearby floating text while suppression is enabled. Turn this off to keep all floating feedback visible.
+### MOD: MinifyEverything
+8737	misc
+### MOD: Simple sidearms
+8738	First time running Simple Sidearms?\n\nThis icon indicates the mod's settings have not been configured yet. It will go away when the settings menu is first accessed.\n\nClick to go to settings now.
+8739	Should pawns switch tools/weapons with statboosts for their current job?
+8740	Tool use autoswitch
+8741	Chance to avoid weapon fumble
+8742	Vertical axis is chance to avoid fumbling\nHorizontal axis is melee or ranged skill (whichever is better)
+8743	After having dropped a weapon, auto-re-equip it after combat once out of immediate danger.
+8744	Re-equip dropped weapons
+8745	Auto-re-equip will find the best weapon available (instead of the closest)

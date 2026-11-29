@@ -1,0 +1,162 @@
+### MOD: While You're Up (with add-on for PUAH)
+1741	Path checking
+1742	Our default is performant, but impassable walls and locked doors are ignored until a final check—which means no opportunity if it fails. These circumstances are less common with an open base.\n\n"Pathfind during search" is slow, but guaranteed to find an opportunity if it exists. Recommended for small colonies, fast machines, or those desperate for hauls in a mountain base.
+1743	Within ranges & region count (vanilla)\nFPS: ★★★★  Opportunities: ★☆☆☆
+1744	Pathfind once after search (default)\nFPS: ★★★☆  Opportunities: ★★★☆
+1745	Pathfind during search\nFPS: ★☆☆☆  Opportunities: ★★★★
+1746	Show advanced opportunity settings tab...
+1747	<color=#dcffaf>start</color>➡<color=#87f6f6>haulable</color>
+1748	If (<color=#dcffaf>start</color>➡<color=#87f6f6>haulable</color>) exceeds this value, the haul is disqualified.\n\n"Start" is the pawn's starting location, \nIf a haulable is farther from the pawn's starting position than this, the haul is disqualified.
+1749	<color=#d09b61>storage</color>➡<color=#d46f68>job</color>
+1750	If (<color=#d09b61>storage</color>➡<color=#d46f68>job</color>) exceeds this value, the haul is disqualified.\n\nIf a haulable's storage is farther from the pawn's ending position than this, the haul is disqualified.
+1751	<color=#dcffaf>start</color>➡<color=#87f6f6>haulable</color> : <color=#dcffaf>start</color>➡<color=#d46f68>job</color>
+1752	If (<color=#dcffaf>start</color>➡<color=#87f6f6>haulable</color> / <color=#dcffaf>start</color>➡<color=#d46f68>job</color>) exceeds this percentage, the haul is disqualified.
+1753	<color=#d09b61>storage</color>➡<color=#d46f68>job</color> : <color=#dcffaf>start</color>➡<color=#d46f68>job</color>
+1754	If (<color=#d09b61>storage</color>➡<color=#d46f68>job</color> / <color=#dcffaf>start</color>➡<color=#d46f68>job</color>) exceeds this percentage, the haul is disqualified.
+1755	<color=#dcffaf>start</color>➡<color=#87f6f6>haulable</color> + <color=#d09b61>storage</color>➡<color=#d46f68>job</color> : <color=#dcffaf>start</color>➡<color=#d46f68>job</color>
+1756	This is a ratio of the "additional legs" of the new trip to the original trip.
+1757	<color=#dcffaf>start</color>➡<color=#87f6f6>haulable</color>➡<color=#d09b61>storage</color>➡<color=#d46f68>job</color> : <color=#dcffaf>start</color>➡<color=#d46f68>job</color>
+1758	This is a ratio of the new trip to the original trip.
+1759	To understand this, enable <i>Development mode → inspector icon → Visibility → Draw Regions</i>.\n\nExploration begins from the start region spreading out to all neighbors until encountering the destination region. This setting caps the total number explored - even those in the wrong direction.\n\nIt can't be calculated perfectly from distance, as regions will vary in size and neighbors. (A corridor has only forward and back, so they're explored further.)\nBut in a completely open field, if a pawn must travel the distance of n=3 full-sized 12x12 regions (~36 tiles), the algorithm will explore 2(n^2+n)+1 or 25 regions.
+1760	Stockpiles
+1761	Edit manually (won't update with mod)
+1762	Haul extra construction supplies closer
+1763	Haul extra bill ingredients closer
+1764	Haul extra resources closer from same-priority storage
+### MOD: Mo'Events (Continued)
+1765	Nauseated
+1766	I'm so sick and tired out of sudden... I need rest.
+1767	Experienced stroke
+1768	I suddenly felt down and lost control. My body hurts, what happened?
+1769	Blackout
+1770	I suddenly forgot everything, that's not good.
+1771	left fist
+1772	right fist
+### MOD: Biomes! Core
+1773	toxic sting
+1774	burning sting
+1775	paralyzing venom
+1776	superior toxic sting
+1777	{0} has been stabbed to death by a stinger.
+1778	{0} has been stabbed to death with a stinger.
+1779	dig up sand
+1780	Dig up chunks of sand.
+1781	dig up ice
+1782	Dig up chunks of ice.
+1783	thalassophobie
+1784	I don't want to know what's lurking underneath.
+1785	ate raw fish
+1786	I had to eat raw fish. We should be cooking that kind of food before eating it or at least add some rice.
+1787	ate raw gastropod
+1788	I had to eat raw gastropod. We should be cooking that kind of food before eating it, or at least add some salt.
+1789	pretty water
+1790	The nice blue water makes me feel relaxed.
+1791	Crab delicacy
+1792	I can't believe we can get real crab on this planet. It really made my day.
+1793	Ate fat
+1794	Chunks of fat in my food instead of real meat... At least it was flavorful.
+1795	Returning to water.
+1796	Perishing.
+1797	claws
+1798	leg
+1799	front left fin
+1800	fin
+1801	front right fin
+1802	rear left fin
+1803	rear right fin
+1804	left antenna
+1805	right antenna
+1806	middle left leg
+1807	middle right leg
+1808	central swarm
+1809	outer swarm
+1810	front left leg first claw
+1811	front left leg second claw
+1812	front left leg third claw
+1813	front left leg fourth claw
+1814	front left leg fifth claw
+1815	front right leg first claw
+1816	front right leg second claw
+1817	front right leg third claw
+1818	front right leg fourth claw
+1819	front right leg fifth claw
+1820	rear left leg first claw
+1821	rear left leg second claw
+1822	rear left leg third claw
+1823	rear left leg fourth claw
+1824	rear left leg fifth claw
+1825	rear right leg first claw
+1826	rear right leg second claw
+1827	rear right leg third claw
+1828	rear right leg fourth claw
+1829	rear right leg fifth claw
+1830	tail fin
+1831	left gill
+1832	right gill
+1833	left pectoral fin
+1834	right pectoral fin
+1835	left pelvic fin
+1836	right pelvic fin
+1837	dorsal fin
+1838	anal fin
+1839	left wing
+1840	right wing
+1841	proboscis
+1842	left anterior lateral eye
+1843	right anterior lateral eye
+1844	left anterior median eye
+1845	right anterior median eye
+1846	left posterior lateral eye
+1847	right posterier lateral eye
+1848	left posterior median eye
+1849	right posterior median eye
+1850	second middle left leg
+1851	second middle right leg
+1852	manta
+1853	left fin
+1854	right fin
+1855	left elytra
+1856	right elytra
+1857	front left scythe
+1858	front right scythe
+1859	first tentacle
+1860	second tentacle
+1861	third tentacle
+1862	fourth tentacle
+1863	fifth tentacle
+1864	sixth tentacle
+1865	seventh tentacle
+1866	eighth tentacle
+1867	fish
+1868	right tail fin
+1869	left tail fin
+1870	left flipper
+1871	right flipper
+1872	left ear
+1873	right ear
+1874	front left paw
+1875	front right paw
+1876	rear left paw
+1877	rear right paw
+1878	front left claw
+1879	front right claw
+1880	first dorsal fin
+1881	second dorsal fin
+1882	swarm center
+1883	make sand blocks
+1884	Break sand chunks into sand blocks.
+1885	sand digging spot
+1886	A place for gathering chunks of sand from the terrain.
+1887	ice digging spot
+1888	A place for gathering chunks of ice from the terrain.
+1889	magma pump
+1890	Very slowly cools nearby lava and magma by drawing the heat from it, converting it to usable stone. Does not affect deep lava or magma.
+1891	sharkskin
+1892	Sharkskin. Tough, but insulates poorly.
+1893	whaleskin
+1894	Leather from a whale. Durable in combat, but doesn't provide much insulation.
+1895	fish food
+1896	Fish food made from mixed meat and plant sources. Less efficient than kibble, but won't deteriorate in water. Humans can eat it, but they really, really don't like it.
+1897	make fish food
+1898	Make fish food by combining raw meat and plants.
+1899	Making fish food.

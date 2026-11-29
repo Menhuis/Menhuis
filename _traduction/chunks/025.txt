@@ -1,0 +1,116 @@
+### MOD: Vanilla Ideology Expanded - Memes and Structures
+2947	An incredibly large and bright-burning bonfire made out of a carefully organized pile of logs on a stone base. Used heavily during flame-based rituals and can only be placed outdoors. Will last for at least two quadrums and provide beauty nearby, as well as count for the Fire: Desired precept.
+2948	mechanoid effigy
+2949	A structure assembled from scrapped mechanoid parts. Emits an IFF programming signal capable of confusing ancient mechanoid receptors. Should two exist per colonist enough signal noise will soft reset ancient mechanoid programming, causing an immediate retreat. This will only work on raiding mechanoids, clusters and "boss" mechanoids won't be affected.
+2950	ominous obelisk
+2951	An ominous-looking obelisk of pure chiseled stone. It seems to radiate an aura of hopelessness and despair.\n\nThe Corruption need of any colonist in an obelisk's radius of effect won't decrease.
+2952	insect nest
+2953	A large, swollen hive that seems to be seeping high amounts of bubbling insectoid jelly but not incubating any insectoids themselves.\n\nThe nest will need maintenance by a colonist with the insectoid herder role. If maintenance reaches 0%, the nest will be destroyed.\n\nInsect nest maintenance is a Handling job that gets auto-queued if the hive's maintenance is lower than 50%..
+2954	alcohol
+2955	demanded
+2956	Inebriation is central to a good life.
+2957	desired
+2958	Drinking is just plain fun, though not in excess.
+2959	mild abstinence
+2960	Alcohol is okay when consumed in small dosages, but it is better to stay away from it as long as possible.
+2961	missing alcohol
+2962	I could use a drink.
+2963	no alcohol
+2964	I really want a drink right now.
+2965	needs alcohol
+2966	I need a drink, something strong.
+2967	craves alcohol
+2968	I’d kill for a drop of alcohol.
+2969	demands alcohol
+2970	I'm losing my mind without alcohol.
+2971	It's been a while since I've had a drink.
+2972	desiring a drink
+2973	What this colony needs is a bar so we can take a few drinks with our friends after a day of hard work.
+2974	wanting a drink
+2975	Hard work is fine, but I'd really appreciate relaxing with some strong spirits or a beer.
+2976	consumed alcohol
+2977	I drank a bit of alcohol. Not a big deal, but I feel a bit woozy.
+2978	abstained from alcohol
+2979	I haven't consumed alcohol lately.
+2980	anonymity
+2981	required
+2982	Through true anonymity we can achieve great things.
+2983	accepted
+2984	We should not feel bound to our current ideology.
+2985	despicable
+2986	Being coerced or otherwise manipulated into following a different belief is a despicable act.
+2987	Changed ideoligion
+2988	aurora
+2989	amazing
+2990	Auroras are a beautiful and divine phenomenon.
+2991	despised
+2992	Those blinding lights in the night sky give us nasty headaches.
+2993	amazing aurora
+2994	That aurora had such incredible colors.
+2995	disgusting aurora
+2996	The blinding lights in the heavens give me a headache.
+2997	automation efficiency
+2998	increased
+2999	We should embrace automation, working by hand is primitive.\n\n<color=#E5E54C>Stats:</color>\n - Electric work table speed: x150%.
+3000	decreased
+3001	Automation is despicable. Working by hand is true craftsmanship.\n\n<color=#E5E54C>Stats:</color>\n - Electric work table speed: x50%.
+3002	Automated defenses are a good way to defend our colony.
+3003	Automated turret in colony
+3004	exalted
+3005	Automated defenses are key to a proper defense of what is ours.
+3006	automated turrets
+3007	We use automated turrets. They are an incredible boon to our defenses.
+3008	We use automated turrets. Automated defenses are key to a proper defense of what is ours.
+3009	installed non-natural prosthetic
+3010	only biological
+3011	Flesh should only be replaced by flesh, to replace a body with a machine is forbidden.\n\n<color=#E5E54C>Gameplay effect:</color>\n - This covers fleshcrafted limbs, natural limbs, mutant limbs from Anomaly, Vanilla Genetics Expanded implants and Alpha Animals "ocular" implants.
+3012	I had to install a non-natural prosthetic. Flesh only should be replaced by flesh.
+3013	non-natural part
+3014	I have a non-natural body part in me. Flesh only should be replaced by flesh!
+3015	book quality
+3016	There is nothing that would make us happier than acquiring legendary books for our colony.
+3017	legendary book in colony
+3018	Our colony has acquired a legendary book, how exciting.
+3019	some legendary books in colony
+3020	Our colony has acquired two legendary books, how exciting.
+3021	a few legendary books in colony
+3022	Our colony has acquired a few legendary books, we are building an amazing collection.
+3023	several legendary books in colony
+3024	Our colony has acquired several legendary books, we are on our way to building an incredible library.
+3025	many legendary books in colony
+3026	We have amassed quite a lot of legendary literature.
+3027	reading speed
+3028	Books are an open window to a world filled with wonders, we will quickly read any texts we come across.
+3029	Reading is not something that can be rushed. It is important to spend a lot of time on each page, absorbing all the little details.
+3030	corruption
+3031	essential
+3032	It is important to embrace the gifts of our dark god.
+3033	crafting quality
+3034	We pride ourselves in our work, and take no shortcuts in achieving perfection.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Increases quality of items created on a worktable by 1, up to Legendary.
+3035	We don't care about artisanal work. Why create something when you can buy it or steal it from others?\n\n<color=#E5E54C>Gameplay effect:</color>\n - Decreases quality of items created on a worktable by 1, down to Awful.
+3036	crafting speed
+3037	slower
+3038	A craftmaster must never rush, lest the quality of the product suffer.
+3039	slower for manual
+3040	We should not waste our precious lives toiling away in mindless manual labour.\n\n<color=#E5E54C>Stats:</color>\n - Non-electric work table speed: x75%.
+3041	faster for manual
+3042	Manual labour is our expertise and we enjoy engaging in it.\n\n<color=#E5E54C>Stats:</color>\n - Non-electric work table speed: x125%.
+3043	death
+3044	don't care
+3045	Death is inevitable, it is best not to mourn losses of life.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Colonists won't get any mood effects for losing other colonists.
+3046	Death is inevitable, an incredibly sad fact of life.
+3047	troubling
+3048	Death is inevitable, but we prefer not to dwell on it and not be reminded of its reality as much as possible.
+3049	death is troubling
+3050	I know death is a part of life, but I hate being reminded of it.
+3051	defeat
+3052	dishonorable
+3053	Suffering a setback on the battlefield is an insult to body, mind, and spirit.\n\n<color=#E5E54C>Gameplay effect:</color>\n - A colonist that is downed in combat by a humanlike enemy twice in less than 30 days will start requiring a ceremonial suicide ritual to cleanse his dishonor. Mechanoids and animals don't count for this.
+3054	defeated in combat
+3055	I was defeated in combat, this brings me great dishonor.
+3056	defeated in combat twice
+3057	I was defeated in combat again, my dishonor is immeasurable.
+3058	dumb labor
+3059	A day of hard work cleaning or hauling is to be respected.
+3060	liked
+3061	Hard work is good for your body and for your mind.

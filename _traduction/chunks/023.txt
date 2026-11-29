@@ -1,0 +1,120 @@
+### MOD: Vanilla Ideology Expanded - Memes and Structures
+2730	Uninstall junk building to be able to move and reintall it. These can be caravaned out of a map, making "junk expeditions" possible
+2731	Cancel uninstall building
+2732	Last straw: cosmic horror
+2733	Must be built on passable water.
+2734	Fish traps must be built at least 10 tiles apart from each other.
+2735	This fish trap can catch small fish:
+2736	Next small fish caught in
+2737	This fish trap can catch medium fish:
+2738	Next medium fish caught in
+2739	This fish trap can catch large fish:
+2740	Next large fish caught in
+2741	Catches until breaking: {0}
+2742	Only adults can participate in this ritual
+2743	Insect nest maintenance: {0}%
+2744	Maintenance needed. If it reaches 0% the nest will be destroyed.
+2745	This gigantic insectoid is immune to this ability
+2746	Could not find any valid party spot or organizer was unavailable.
+2747	You need a reasonably healthy prisoner to start the ritual
+2748	Unfortunately, {0} refused to see our reasonable ways and was sacrificed.
+2749	{0} saw our reasonable ways and was converted to our ideoligion.
+2750	Ritual needs to be done at night, or under any condition that lowers light below 50% globally (eclipses don't count).
+2751	Ritual needs to be done at night, and with clear weather.
+2752	Bonfire at {0}% strength
+2753	High corruption
+2754	These people have a too high corruption need (more than 90%). If they reach 100% corruption they will get an extreme level mental break:\n\n{0}
+2755	Low corruption
+2756	These people have a too low corruption need (less than 10%). If they reach 0% corruption they will be easily swayed to a different ideoligion. Build obelisks to maintain their corruption need or perform Incantation rituals to increase it by 10%:\n\n{0}
+2757	Chunks of ancient space junk have impacted nearby. You can uninstall and move them to build your junkyard.\n\nThis event happens if you have any colonists with an ideo using the Scrapper meme.
+2758	Colonist must be capable of Talking
+2759	Ritual needs the Exalted Priesthood meme
+2760	Heir changed
+2761	Due to royal inheritance, {1} has been automatically designated as the heir of {0}
+2762	200 silver needs to be found in stockpiles near a trading beacon for the fair to bot be considered "cheap"
+2763	max memes
+2764	max rituals
+2765	max styles
+2766	max relics
+2767	max buildings
+2768	Max number of memes allowed (default is 4)
+2769	Max number of memes allowed. Note that this only applies to player ideoligions.
+2770	Max number non-meme specific rituals allowed (default is 6)
+2771	Max number non-meme specific rituals allowed. Rituals that are forced by a meme USUALLY don't count towards this limit, though there can be exceptions.
+2772	Max number of ideo visual styles allowed (default is 3)
+2773	Max number of ideo visual styles allowed. Note that we set this to start in the mod as 5 by default, up from base game's 3, because we add quite a lot of them.
+2774	Max number of ideo relics allowed (default is 3)
+2775	Max number of ideo relics allowed
+2776	Max number of ideo buildings allowed (default is 2)
+2777	Max number of ideo buildings allowed. This includes altars, pictograms and such, but not buildings added through memes.
+2778	Allow high impact memes for fluid ideos
+2779	By default, fluid ideos only let you choose one meme with impact 1 or 2, blocking impact 3 memes from being chosen. With this option toggle you can make it so impact 3 memes are available too.
+2780	No warden is capable of this recruitment.
+2781	Interrogation Success
+2782	{0} has successfully interrogated {1}, who has revealed the location of {2}.
+2783	Interrogation failed!
+2784	interrogate
+2785	Wardens will use various methods to extract information about nearby locations of interest from the prisoner.
+2786	serketist
+2787	corporate
+2788	authoritarian
+2789	shintaoist
+2790	esoteric
+2791	eldritch
+2792	hedonist
+2793	eschatological
+2794	cult of personality
+2795	pantheist
+2796	omnist
+2797	agnostic
+2798	secular spirituality
+2799	shintao slab (medium)
+2800	A stone bas relief of shintao imagery for decorating a floor.
+2801	shintao slab (broad)
+2802	esotericism slab (medium)
+2803	A stone bas relief of esoteric imagery for decorating a floor.
+2804	esotericism slab (broad)
+2805	eldritch slab (medium)
+2806	A stone bas relief of eldritch imagery for decorating a floor.
+2807	eldritch slab (broad)
+2808	serketist slab (medium)
+2809	A stone bas relief of serketist imagery for decorating a floor.
+2810	serketist slab (broad)
+2811	uninstalling ancient junk building.
+2812	maintaining insect nest.
+2813	participating in orgy.
+2814	interrogating TargetA.
+2815	ancient system rack
+2816	An ancient rack unit packed with unidentifiable devices. Valuable parts are missing, and everything else is degraded to uselessness.
+2817	ancient equipment blocks
+2818	A collection of ancient equipment blocks of unknown function. Valuable parts are missing, and everything else is degraded to uselessness.
+2819	ancient machine
+2820	A large ancient machine case filled with unknown machinery. Valuable parts are missing, and everything else is degraded to uselessness.
+2821	ancient storage cylinder
+2822	An ancient device that looks like it once stored some kind of fluid. Valuable parts are missing, and everything else is degraded to uselessness.
+2823	ancient lamp
+2824	An ancient self-powered lamp. Its internal power supply is badly depleted, but it still emits a weak glow.
+2825	ancient bed
+2826	An old, rotted mattress on a rusty frame. Though uncomfortable, it can still be used, but it's too dilapidated to restore.
+2827	ancient display bank
+2828	An ancient computer interface. Valuable parts are missing, and everything else is degraded to uselessness.
+2829	ancient locker bank
+2830	An ancient, rusted bank of lockers. All of the lockers have been forced open with nothing valuable left behind.
+2831	ancient crate
+2832	An ancient, broken crate. Any valuables it once contained have degraded to uselessness.
+2833	ancient military crate
+2834	An ancient, military-looking crate. It was broken long ago and any valuables it once contained were looted.
+2835	ancient spacer crate
+2836	An ancient, broken crate. Any valuables it once contained were taken long ago.
+2837	ancient barrel
+2838	An ancient, broken barrel that looks like it once contained waste of some sort. The only thing it contains now is a smear of dried sludge.
+2839	ancient generator
+2840	An ancient electrical generator. Its usable parts were smashed or looted long ago, and the rest has rusted into uselessness.
+2841	ancient operating table
+2842	A table once used for surgical operations. It has long since deteriorated into uselessness.
+2843	ancient shopping cart
+2844	An ancient, rusted shopping cart. How exactly it got here is a mystery, but the story is long and probably quite sad.
+2845	ancient postbox
+2846	An ancient postbox, smashed and deteriorated to uselessness. It seems to have been moved here long ago for some unknown reason.
+2847	ancient vending machine
+2848	An ancient vending machine. It was smashed ages ago and generations of looters have taken every conceivably useful part. How it ended up here is a mystery.

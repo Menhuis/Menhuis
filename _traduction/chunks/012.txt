@@ -1,0 +1,94 @@
+### MOD: Vanilla Hair Expanded
+1400	fire keeper
+1401	hunter
+1402	tribal
+1403	warrior
+1404	battle knot
+1405	double hawk
+1406	half-shaved
+1407	tower
+1408	spikey
+1409	medieval
+1410	hair
+1411	changing hairstyle at TargetA.
+1412	barber's table
+1413	A table equipped with various tools suited for restyling hair and beards.
+### MOD: Vanilla Fishing Expanded
+1414	relaxing fishing session
+1415	Nothing better to relax than fishing
+1416	fisherman
+1417	{PAWN_nameDef} enjoys the solitude and tranquility inherent to long fishing sessions. {PAWN_pronoun} will prefer fishing above other activities.
+### MOD: Vanilla Events Expanded
+1418	Animal pod crash
+1419	A transport pod carrying a {PAWN_kind} called {PAWN_nameDef} is crashing nearby. If it survives the crash, it will be badly wounded.\n\nIf you tend to its wounds, it may decide to stick around.
+1420	Rescued animal joined
+1421	The animal you rescued is joining the colony.
+1422	Rescued animal didn't join
+1423	The animal you rescued isn't joining the colony.
+1424	Traitor: {PAWN_nameDef}
+1425	{PAWN_nameDef} has revealed {PAWN_possessive} true colors!\n\n{PAWN_pronoun} was an agent of {Hostile_FactionName} sent to infiltrate your colony. {PAWN_pronoun} has violently turned against you and is now attacking your settlement from the inside. You can subdue or kill {PAWN_objective}!
+1426	Raid (Visitors)
+1427	The visitors turned out to be a deceptive raid from {0}. They are attacking immediately.
+1428	Orbital ship crash
+1429	A massive orbital ship from {0} has suffered a catastrophic structural failure in orbit directly above your region!\n\nFor the next several hours, massive chunks of hull, volatile engine components, cargo bays, and escape pods will rain down across the area.\n\nKeep your colonists under roofs or carefully dodge the falling debris. Once the shower ends, there will be a lot of resources to salvage, and likely survivors to rescue from the wreckage.
+1430	Shuttle crash
+1431	A heavily damaged shuttle is plummeting from the sky and will violently crash nearby.\n\nThe impact will scatter chemfuel and ignite a dangerous fire.\n\nCargo and passengers will be found among the wreckage.\n\nYou must act quickly if you want to rescue the survivors, salvage the cargo, and stop the fire from spreading out of control.
+1432	Earthquake (magnitude {0})
+1433	A magnitude {0} earthquake has struck the region!\n\nThe violent shaking has ruptured the ground and caused severe structural damage near the epicenter. Repairs may be required.
+1434	Cargo pods (weapon)
+1435	You have detected a cargo pod landing nearby!\n\nIt seems to have carried some weapon, which you can retrieve from the wreckage.
+1436	Cargo pods (apparel)
+1437	You have detected a cluster of cargo pods landing nearby!\n\nThey seem to contain random apparel, which you can retrieve from the wreckage.
+1438	Caravan animals wander in
+1439	A small group of {0} has wandered into the area from the wilderness.\n\nThey appear to be the remnants of a lost or destroyed merchant caravan, as they are burdened with packs full of trading goods.\n\nYou can attempt to tame the animals to claim them and their cargo safely, or you can hunt them down to forcibly take the supplies.
+1440	Wild {0} sprout
+1441	A grove of wild {0} has sprouted nearby!\n\nIf you wait for the plants to grow, you'll be able to harvest them.
+1442	Battle animals wander in
+1443	A small pack of {0} has wandered into the area from the wilderness.\n\nThey appear to be accustomed to human presence, and have immediately bonded with the colony. \n\nGiven their natural combat capabilities, they will make excellent defensive pets if you assign a handler to train them. Alternatively, if you cannot afford to feed them, they can be slaughtered for food.
+1444	Wild men wander in
+1445	A small tribe of humans living among wild animals has wandered into the area.\n\nThey are primitive and hungry, and will actively forage for food, which includes eating your crops or raiding unsecured food stockpiles.\n\nYou can attempt to tame them one by one to add them to your colony, arrest them, or deal with them by force if they become too much of a nuisance.
+1446	Hunting party
+1447	A small hunting party from {0} has entered the area.\n\nThey have come to hunt the local wildlife for meat and leather. They are peaceful and will not attack your colonists, but they may deplete the local game. Once each hunter bags an animal, they will pack up their kills and leave.
+1448	Decaying due to drought.
+1449	Adjusted fertility due to drought: {0}
+1450	Manhunter: {0}
+1451	A lone, scaria-infected {0} has entered the area from the wilderness.\n\nIt is entirely rabid and will aggressively attack any human it sees. Keep your colonists inside or draft them to deal with the threat.\n\nBecause of the disease, it will likely die on its own in a few days.
+1452	Crashlanded
+1453	Three escape pods have slammed into the ground nearby. \n\nThree survivors have emerged from the wreckage, looking dazed and lost. They appear to have barely escaped a ship being torn apart in orbit. They will likely rest here to recover from cryptosleep sickness before moving on.
+1454	Survivors offer to join
+1455	The crashlanded survivors have noticed your colony's struggling numbers. Realizing that survival on the rim is nearly impossible alone, they have offered to join your settlement, bringing their pet and supplies with them.\n\nDo you accept their offer?
+1456	Crashlanding survivors are packing their things and leaving.
+1457	Desperate refugees
+1458	A small group of {0} freezing survivors has appeared at the edge of your settlement.\n\nThey are severely hypothermic and starving due to the ongoing whiteout. They are begging you to open your doors and share your warmth and food.\n\nBe warned: they have the wild look of desperate people. If you turn them away to freeze in the snow, they will likely try to take your shelter by force.\n\nWill you accept them?
+1459	The refugees are grateful for your mercy and have joined the colony to recover from their ordeal.
+1460	The refugees have turned on you! Betrayed and desperate, they have sworn to take your shelter by force.\n\nThey are attacking immediately.
+1461	Young
+1462	Elder
+1463	Male
+1464	Female
+1465	Current stage: {0}. Stage has been active for {1}
+1466	You need to be ingame to end game conditions
+1467	Stop world condition...
+1468	Stop map condition...
+1469	Number of day(s) in-between purple events:
+1470	Hide haze visual effects
+1471	Remove the haze visual effect that appears with the "Scorch" purple event. This only affects the visual effect.
+1472	Sun sickness buildup multiplier
+1473	A factor on how fast sun sickness will be gained during a scorch incident.
+1474	psychic aurora
+1475	The view is amazing.
+1476	superbloom psychic drone
+1477	My heart pounds and I'm sweating. All I can think of is hurting and suffering and all these enemies around me. They're my nightmare, my nightmare, my nightmare...
+1478	hunting TargetA.
+1479	psychic lotus
+1480	Psychic lotus effecter.
+1481	crashed shuttle
+1482	A crashed, spacer-tech shuttle designed for transit between surface and orbit. Can be deconstructed to yield some valuable salvage.
+1483	crashed shuttle (incoming)
+1484	orbital ship chunk (incoming)
+1485	orbital ship chunk
+1486	A large chunk of an orbital ship, violently torn off during a catastrophic structural failure in high orbit. Having crashlanded not long ago, it still contains useful resources which you can acquire by deconstructing it.
+1487	Deconstruct for valuable resources.
+1488	slag (incoming)
+1489	deep snow
+1490	A heavy, compacted layer of snow that resists movement and muffles sound. Can be mined to remove it.

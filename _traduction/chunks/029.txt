@@ -1,0 +1,154 @@
+### MOD: Vanilla Ideology Expanded - Memes and Structures
+3421	skilled labor
+3422	slow
+3423	Skilled labor is meticulous and time-consuming, it is better to focus elsewhere.
+3424	relaxed
+3425	Skilled labour should be approached with care and time.
+3426	slave trading
+3427	bought slave
+3428	only buying
+3429	Slaves should only be bought, not sold.
+3430	Someone bought a slave
+3431	Someone sold a slave
+3432	sold slave
+3433	we sold a slave
+3434	We took part in the horrible act of slave trading. What a disgrace.
+3435	bought a slave
+3436	We have bought a slave from wicked slave traders.
+3437	Slavery is a forbidden practice, and slaves deserve our respect. The only reason to purchase a slave is with intent to immediately free them.
+3438	Any slave in colony (until emancipated)
+3439	unemancipated slaves in colony
+3440	There are slaves in the colony. We should emancipate them as soon as possible.
+3441	suffered slavery
+3442	social interactions
+3443	disallowed
+3444	Socializing should be forbidden, forgoing achieves a greater understanding.
+3445	tainted apparel
+3446	There is nothing wrong about wearing tainted clothing.
+3447	Wearing tainted clothing is disgusting.
+3448	Wearing tainted clothing is a horrible practice.
+3449	wearing dead person's clothing
+3450	I'm wearing clothing used by a dead person. I can't imagine anything more disgusting.
+3451	tattered apparel
+3452	There is nothing wrong about wearing tattered clothing.
+3453	Wearing tattered clothing is a trashy practice.
+3454	Wearing tattered clothing is an incredibly trashy practice.
+3455	wearing ratty clothes
+3456	I'm wearing clothing that is tattered, and this is incredibly disgusting. Only the finest threads are worthy of my body.
+3457	tend quality
+3458	Tending wounds should be taken seriously.
+3459	trading
+3460	It's important to trade and obtain wealth.
+3461	recently traded
+3462	We traded recently, that's good.
+3463	no recent trades
+3464	We haven't traded in a while.
+3465	trading price
+3466	improved
+3467	It is important to trade and get the best deals possible.
+3468	travel
+3469	It's important to travel the planet and never stay anywhere for too long.
+3470	Every moment spent away from home is a waste of time, traveling is pointless.
+3471	traveled the world (less than 5 days ago)
+3472	There is nothing as exciting as seeing what the world has to offer.
+3473	traveled the world (less than 10 days ago)
+3474	Travelling is amazing. The memories of my last travels are still fresh in my mind.
+3475	traveled the world (less than 15 days ago)
+3476	It's a while since I traveled, it was lovely.
+3477	traveled the world (less than 60 days ago)
+3478	It's been a year since I last traveled, good times.
+3479	had to leave the colony (less than 5 days ago)
+3480	I despise travelling, leaving the colony is awful.
+3481	had to leave the colony (less than 10 days ago)
+3482	I despise travelling, last time was terrible.
+3483	had to leave the colony (less than 15 days ago)
+3484	I despise travelling, last time was unpleasant.
+3485	had to leave the colony (less than 60 days ago)
+3486	I had to leave the colony a year ago, it sucked.
+3487	violence
+3488	attacked innocent people
+3489	Committing acts of violence is honorable.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Colonists will receive a positive mood if they are forced to attack non-hostile humanoid targets.
+3490	acceptable
+3491	Violence is just a fact of life.
+3492	Attacking a harmless person is immoral. \n\n<color=#E5E54C>Gameplay effect:</color>\n - Colonists will receive a negative mood if they are forced to attack non-hostile humanoid targets.
+3493	To resort to deadly forcee is barbaric and disgusting, it should never be allowed. \n\n<color=#E5E54C>Gameplay effect:</color>\n - Colonists will receive a substantial negative mood if they are forced to attack non-hostile humanoid targets.\n - The only mental break allowed is psychotic wander.\n - All drafted colonists will undraft if an attacking enemy starts fleeing.
+3494	attacked person
+3495	I used deadly force on an adversary.
+3496	I used deadly force on an adversary. I'm so ashamed.
+3497	woodcutting yield
+3498	Woodcutting is so important that we do it with great focus and respect, and we get more resources because of that..\n\n<color=#E5E54C>Stats:</color>\n - Woodcutting yield: +10%.
+3499	It is our duty to spread our beliefs, even by force.
+3500	strict
+3501	crusading
+3502	inquisitorial
+3503	astrology
+3504	We are guided by the stars.
+3505	astrological
+3506	tarot reading
+3507	divinatorial
+3508	Our leader must be worshipped as a living God.
+3509	divine
+3510	industrialism
+3511	Work gives a man dignity, being productive is our duty.
+3512	productive
+3513	gestalt
+3514	Each person should be in perfect synchronicity. People should achieve consensus and come to agreement.
+3515	fleshcrafting
+3516	Only through extreme biological experimentation may we unlock our hidden potential.
+3517	biotechnologistic
+3518	shaping
+3519	holy diseases
+3520	Sickness is a blesting, and should be considered a gift.
+3521	plaguebringer
+3522	diseased
+3523	craft culture
+3524	Crafting is an essential part of our culture, and we treat it with great respect.
+3525	crafting
+3526	making
+3527	artificial
+3528	tinkering
+3529	progressive
+3530	We should use automation to do our work, people should not do work normally meant for machines.
+3531	automatic
+3532	aristocratic
+3533	Kings and Queens are the true path to prosperity, the mind of the common man is unfit for leadership.
+3534	noble
+3535	republic
+3536	No one person should lead, leadership must be balanced between a select few.
+3537	republican
+3538	triumviral
+3539	exalted priesthood
+3540	Our leader must also be our prophet, and it’s important that we honor them.
+3541	papal
+3542	theocratic
+3543	scrapper
+3544	Materials should not be wasted, it's important to scrap and scavenge carefully.
+3545	scavenging
+3546	scrounging
+3547	trader
+3548	With wealth comes power, generating profit is an important part of life.
+3549	economic
+3550	wealthy
+3551	The elderly should be respected and we should consider their wisdom.
+3552	elderly
+3553	vegan
+3554	Eating plants is the right way; raising animals to eat is not.
+3555	vegetarian
+3556	egalitarian
+3557	Our people and others deserve equality and respect.
+3558	pacifist
+3559	Violence should be discouraged, pacifism is the right way.
+3560	fire worship
+3561	Flame should be revered.
+3562	fire worshipping
+3563	bushido
+3564	Honor can be found in combat, and displays of courage.
+3565	light
+3566	We should be guided by the light, darklight is a wicked thing.
+3567	nomad
+3568	Travel is important to our kind, it is unwise to remain stationary.
+3569	blood court
+3570	Combat is an honorable and brutal practice.
+3571	violent
+3572	city builders
+3573	Building is important to our kind, it is unwise to travel. We should build our home like a city.

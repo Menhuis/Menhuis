@@ -1,0 +1,88 @@
+### MOD: Vanilla Weapons Expanded
+1116	unique charge blaster
+1117	A charge blaster with customized parts.
+1118	unique heavy charge blaster
+1119	A heavy charge blaster with customized parts.
+1120	unique charge sniper rifle
+1121	A charge sniper rifle with customized parts.
+1122	arrow
+1123	VE Framework optional features for Vanilla Weapons Expanded
+1124	hunting stealth
+1125	The weapon held by this person provides increased hunting stealth.
+1126	This creature has increased pain sensitivity due to being struck by a barbed arrow.
+1127	increased pain sensitivity
+1128	encumbered
+1129	The weapon held by this person is very heavy, reducing move speed.
+1130	skeletonized frame
+1131	The weapon held by this person is very light, increasing move speed.
+1132	illuminated sights
+1133	The weapon held by this person is fitted with self-illuminating sights.
+1134	comfort grip
+1135	The weapon held by this person is fitted with a custom-molded, ergonomic handle wrapped in high-quality leather.
+1136	grim notches
+1137	The weapon held by this person is covered in crude, carved notches, each tallying a life taken by a previous owner.
+1138	void inscriptions
+1139	The weapon held by this person is etched with shifting, non-euclidean glyphs that whisper to the wielder, continually draining their mental stability while equipped.
+1140	comfortable gun
+1141	The custom-molded, ergonomic handle wrapped in high-quality leather feels reassuringly secure in my hand.
+1142	grim gun
+1143	It seems there’s 20 notches on this pistol. Who knows what lives it has taken.
+1144	underbarrel flarestriker
+1145	This weapon is equipped with an integrated under-barrel flare launcher. It fires bioferrite-fueled disruptor flares that illuminate the area and cause local psychic disruption.
+1146	underbarrel shotgun
+1147	This weapon features a stripped-down, under-barrel shotgun attachment. It provides the user with a secondary firing option specifically designed to breach doors or clear close-quarters threats without switching weapons.
+1148	pitch-soaked tips
+1149	These projectiles have been dipped in sticky, flammable tar and wrapped in cloth. They have a high chance of igniting the target upon impact.
+1150	high-tension limbs
+1151	The limbs of this weapon are incredibly stiff, storing massive amounts of kinetic energy. It takes much longer to draw or crank, but the projectile flies faster and hits harder.
+1152	whisper fletching
+1153	The projectiles use soft, owl-down fletching that silences their flight. It generates almost no noise, preventing animals from fleeing when missed.
+1154	barbed heads
+1155	The projectiles are tipped with jagged, cruel hooks designed to tear flesh and get stuck in the wound. They cause immense pain and have higher stopping power.
+1156	quick-draw string
+1157	This bow is strung with a flexible, slightly slacker string. It allows for rapid volley fire at the cost of range and armor penetration.
+1158	twin-nock
+1159	This weapon is designed to fire two projectiles simultaneously. It creates a hail of arrows but makes aiming at specific targets much more difficult.
+1160	blunt heads
+1161	The projectiles are tipped with heavy, flat weights instead of sharp points. They deal blunt trauma, cracking bones and causing bruising rather than bleeding wounds.
+1162	siege assembly
+1163	This weapon is modified with heavy pulleys, a windlass, or reinforced laminate limbs, effectively turning it into a portable ballista. It hits with devastating force, capable of piercing thick armor, but the weapon is incredibly heavy and agonizingly slow to aim.
+1164	blast tips
+1165	The arrowheads are replaced with crude, volatile explosive charges. Upon impact, they detonate in a small radius, dealing significant damage to clusters of enemies. However, the heavy and unbalanced payload causes the projectile to tumble in flight, making accurate fire nearly impossible.
+1166	slip-string
+1167	This bow uses a specifically waxed, low-friction string. It allows the archer to hold extra arrows in their draw hand and loose them in a blur of motion. The hasty release prevents a full draw, limiting the weapon's effective range.
+1168	hyper-capacitor
+1169	This weapon replaces a standard mechanical firing pin or gas system with an electronic rail-assist powered by a massive capacitor. It eliminates the mechanical cycling time between shots almost entirely, but the capacitor takes a significantly long time to charge before the first shot can be fired.
+1170	ultracoils
+1171	This weapon features extended, super-conductive acceleration rails that launch projectiles at hypersonic velocities, drastically increasing range and armor penetration at the cost of cycle time.
+1172	crypto-coated rails
+1173	The magnetic acceleration rails are coated in the crypto-particle cooling jacket, preventing the overheating common in charge weaponry and allowing for a much faster rate of fire.
+1174	vector compensator
+1175	The barrel is lined with micro-magnetic coils that adjust the projectile's trajectory in mid-air. This "smart bullet" system actively corrects aim error, granting perfect accuracy, but requires lighter, smaller projectiles to function.
+1176	water-cooled
+1177	This weapon is encased in a heavy, liquid-filled cooling jacket. It prevents overheating, allowing for much faster sustained fire, but drastically increases the weapon's weight.
+1178	bipod
+1179	This weapon features a heavy deployable bipod. It provides extreme stability and accuracy at long range, but the setup time nearly doubles the time it takes to aim.
+1180	saturation feed
+1181	This weapon has a modified feed mechanism designed to put as much lead in the air as possible. It doubles the number of shots per burst, but the violent vibration reduces accuracy significantly.
+1182	short-stroke piston
+1183	This weapon uses a modified short-travel bolt carrier that strictly limits burst length. It fires half as many shots per volley, but the mechanism resets twice as fast, allowing for extremely responsive engagement.
+1184	thump retrofit
+1185	This weapon incorporates reverse-engineered mechanoid technology to fire heavy, blunt-force energy slugs that devastate structures and armor at the cost of range.
+1186	acid-injector flechettes
+1187	This weapon has been re-barreled to fire fin-stabilized acid-injector flechettes. These rounds cause horrific internal dissolution in organic targets but are useless against mechanoids.
+1188	deserter markings
+1189	This weapon bears defaced Imperial crests; equipping it in the presence of Imperial caravans or visitors will be recognized as treason, causing an immediate and severe drop in relations.
+1190	high-angle draw
+1191	This weapon is strung for extreme parabolic arcing, allowing arrows to be lobbed over walls and obstacles to hit unseen targets, though it is impossible to aim precisely.
+1192	lucky shots
+1193	This weapon's action is tuned for occasional moments of perfect alignment, granting a chance for shots to bypass defenses and inflict significant bonus damage.
+1194	makeshift
+1195	This weapon is cobbled together from mismatched parts with a faulty sear mechanism. It is wildly unpredictable; sometimes it fails to fire entirely, while other times it accidentally discharges a double-length burst.
+1196	ancient
+1197	This weapon is a relic from a bygone era, its internal stress fractures held together by mere luck. It functions normally for a limited time, but after a set number of shots, the mechanism will shatter completely and the weapon will be destroyed.
+1198	crypto rounds
+1199	This weapon fires rounds coated in active cryptoparticles that induce a rapid stasis-freeze effect on impact.
+1200	This weapon is etched with shifting, non-euclidean glyphs that whisper to the wielder, continually draining their mental stability while equipped.
+1201	This weapon is fitted with a custom-molded, ergonomic handle wrapped in high-quality leather. It feels reassuringly secure in the hand, filling the user with a sense of pride and accomplishment.
+1202	This weapon is covered in crude, carved notches, each tallying a life taken by a previous owner. It seems there’s one, and nineteen more of them. The handle feels rough and disturbing to hold, filling the user with a sense of dread and guilt.

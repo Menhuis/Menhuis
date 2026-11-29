@@ -1,0 +1,124 @@
+### MOD: [sbz] Neat Storage
+6883	display cabinet
+6884	A display cabinet that can hold up to 8 stacks of various items.
+6885	narrow display cabinet
+6886	A narrow display cabinet that can hold up to 4 stacks of various items.
+6887	tall crate
+6888	A tall crate that can hold up to 24 stacks of various items.
+6889	large crate
+6890	A large crate that can hold up to 24 stacks of various items.
+6891	crate
+6892	A crate that can hold up to 12 stacks of various items.
+6893	small crate
+6894	A small crate that can hold up to 6 stacks of various items.
+6895	pallet
+6896	A pallet that can hold up to 24 stacks of various items.
+6897	half pallet
+6898	A half pallet that can hold up to 12 stacks of various items.
+6899	mini pallet
+6900	A mini pallet that can hold up to 6 stacks of various items.
+6901	weapon rack
+6902	A weapon rack that can display up to 6 weapons.
+6903	horizontal weapon rack
+6904	A horizontal weapon rack that can display up to 12 weapons.
+6905	vertical weapon rack
+6906	A vertical weapon rack that can display up to 12 weapons.
+6907	display case
+6908	A display case that can showcase a single item. Colonists can admire it like a work of art.
+6909	round pedestal
+6910	A round pedestal that can showcase a single item. Colonists can admire it like a work of art.
+6911	textile rack
+6912	A textile rack that can hold up to 6 stacks of various textiles.
+6913	meat hook
+6914	A meat hook that can hang up to 12 stacks of corpses or meat.
+6915	safe
+6916	A safe that can store up to 6 stacks of various items.
+6917	drum
+6918	A drum that can hold up to 6 stacks of various items.
+### MOD: Keep Converting
+6919	Keep Converting
+6920	Set target to automatically re-use Convert on, until their ideology matches yours.
+6921	Keep Converting: {0}
+6922	Click to cancel the target for Keep Converting.
+6923	Auto-convert cancelled: Target is not human.
+6924	Auto-convert cancelled: Can not be applied to self.
+6925	Auto-convert cancelled: Target is dead.
+6926	Auto-convert cancelled: Target is in cryptosleep.
+6927	Auto-convert cancelled: Target must not be hostile.
+6928	Auto-convert cancelled: Target has the same ideology now.
+6929	Ticks Between Checks: {0}
+6930	(2500 = 1 in-game hour, 60000 = 1 in-game day)
+6931	Limit Distance to Trigger Auto Convert
+6932	If the Moral Guide is greater than the specified distance away from the Target, they will ignore the Convert action for this check. This is to avoid having the Moral Guide run all over the map to use Convert.
+6933	Max Distance to Target to Trigger Auto Convert (in tiles): {0}
+6934	Allow waking up target
+6935	If unchecked, Moral Guide won't attempt to Convert target, if target is sleeping.
+6936	Skip Convert if Conversion ritual is ready
+6937	Conversion Ritual has a 20 day penalty period after being held. Enabling this option will disable auto-converting while Conversion Ritual is off penalty. Please note that Conversion Rituals are not automated.
+### MOD: [sbz] Fridge
+6938	fridge
+6939	A fridge that can keep up to 2 stacks of various items frozen.\n\nIt does not work well in temperatures above 100°C.
+6940	large fridge
+6941	A large fridge that can keep up to 10 stacks of various items frozen.\n\nIt does not work well in temperatures above 100°C.
+6942	single chest fridge
+6943	A single chest fridge that can keep up to 3 stacks of various items frozen.\n\nIt does not work well in temperatures above 100°C.
+6944	double chest fridge
+6945	A double chest fridge that can keep up to 6 stacks of various items frozen.\n\nIt does not work well in temperatures above 100°C.
+6946	single wall fridge
+6947	A single wall fridge that can keep up to 3 stacks of various items frozen. It cannot support a roof.\n\nIt does not work well in temperatures above 100°C.
+6948	double wall fridge
+6949	A double wall fridge that can keep up to 6 stacks of various items frozen. It cannot support a roof.\n\nIt does not work well in temperatures above 100°C.
+6950	corpse fridge
+6951	A corpse fridge that can keep up to 20 corpses frozen.\n\nIt does not work well in temperatures above 100°C.
+### MOD: QualityBuilder Unofficial 1.6
+6952	QualityBuilder
+6953	Quality Builder
+6954	Set Quality Builderer
+6955	Current quality: {0}. Set buildings for skillful workers
+6956	Unset Quality Builder
+6957	Current quality: {0}. Unset buildings for skillful workers
+6958	Selected settings
+6959	Click to switch between these default settings and settings specific to the current map
+6960	Default settings
+6961	Enable QualityBuilder by default
+6962	Ignore QualityBuilder at skill {0}
+6963	Quality builds require construction skill {0} (best builder: {1})
+6964	Allow builders up to {0} skill levels below the best builder
+6965	Default minimum quality
+6966	Override best builder with
+6967	Use these map settings (off = use default settings)
+6968	Give up after {0} failed rebuild attempts (∞ = never give up)
+6969	QualityBuilder gave up on {0} after {1} rebuild attempts (last quality: {2}). The building was kept. You can change this limit in the mod settings.
+6970	Mechanoids never do skilled builds
+6971	Mechanoids are excluded from the best-builder skill calculation and cannot take quality-designated construction. Manually prioritized (forced) orders still work. Useful when you want to train your colonists' Construction on quality builds instead of letting mechs take them.
+6972	Default Settings Active
+6973	Default Settings Inactive
+6974	This map is using the Default settings below. Tick "Use these map settings" on the Current map page to give this map its own independent settings.
+6975	This map is using its own settings, so changes on the Default settings page will not affect it. Untick "Use these map settings" to hand control back.
+6976	No colony is loaded, so only these Default settings exist right now. Once you load a colony, any map can be switched to its own independent settings.
+6977	Show quality gizmo only on blueprints/frames
+6978	Hides the QualityBuilder toggle gizmo and its right-click quality menu on finished buildings, restoring the pre-finished-buildings behavior. Blueprints and in-progress frames are unaffected. Existing designations and rebuild cycles keep working.
+### MOD: Pharmacist: Represcribed
+6979	Free members of your colony.
+6980	Prisoners in your colony, regardless of faction.
+6981	Slaves
+6982	Enslaved members of your colony.
+6983	Animals which have been tamed by your colony.
+6984	Entities
+6985	Anomalous entities and their variations.
+6986	Anything that doesn't fit into another category, such as guests or wildlife, will make use of these rules.
+6987	Ongoing conditions
+6988	Non-urgent illnesses that need regular tending, such as blood rot and gut worms. Also includes chronic conditions like asthma.
+6989	Search radius: {0}
+6990	Doctors will only search for medicine within this radius. If none can be found, they will use only whatever they have in their inventory.
+6991	Unlimited
+### MOD: Walk the World
+6992	Maps
+6993	Mutators
+6994	Selected Pawns Only
+6995	Ask every time
+6996	Entered Pawns
+6997	Map center
+6998	Prevent camera movement
+6999	Map size
+7000	Chance of event on entering map

@@ -1,0 +1,126 @@
+### MOD: Simple sidearms
+8746	Re-equip best available
+8747	Auto-re-equip weapons even in combat, when not actively fighting.
+8748	Re-equip during combat
+8749	Disallow auto-equip of dangerous weapons (molotov cocktails, frag grenades, rocket launchers, etc.)
+8750	Skip dangerous weapons
+8751	Disallow auto-equip of EMP weapons (note that pawns will only consider auto-equipping these when fighting mechanoids anyway).
+8752	Skip EMP weapons
+8753	Keep sidearms in the right inventory when returning from caravans. (Experimental, implemented by XT-0xFF @Github)
+8754	Preserve sideams through caravans
+8755	Hide sideams in caravan dialogs, to prevent accidentaly selling them. (Experimental, implemented by XT-0xFF @Github)
+8756	Hide sidearms in caravan dialogs
+8757	Show alerts for colonists that remember having sidearms that they no longer have and can't find a replacement for.
+8758	Show missing sidearm alerts
+8759	Play sounds when swapping weapons.
+8760	Play sounds
+8761	Show a dev tool gizmo that reveals the selected pawns internal state.
+8762	Show Brainscope
+8763	Allow usage of weapons that are normally blocked (such as persona weapons, biocoded weapons, and Ideology role-restricted weapons) - see XKCD #1172
+8764	Allow use of blocked weapons
+8765	Listing assumes standard carry capacity of 35 kg
+8766	The amount by which the chance to spawn a sidearm is reduced by per additional sidearm.
+8767	Additional spawn chance reduction
+8768	The amount of money a sidearm can be worth, based on the default primary weapon.
+8769	Sidearm budget multiplier
+8770	The amount by which the budget is reduced by per additional sidearm.
+8771	Additional sidearm budget reduction
+8772	The default weapon preference mode for player-controlled pawns.
+8773	Colonist default weapon mode
+8774	The default weapon preference mode for NPC pawns.
+8775	NPC default weapon mode
+8776	Ranged
+8777	Melee
+8778	By skill
+8779	By primary
+8780	In distress
+8781	In combat
+8782	Fumble!
+8783	Fumble! ({0})
+8784	Not a tool. {0} is incapable of violence.
+8785	Not yet bonded
+8786	as tool
+8787	Use ranged weapons.
+8788	Use weapons according to own skill or passion.
+8789	Use melee weapons.
+8790	Left click to set {0} as default ranged weapon.\nRight click to drop {0}.
+8791	Left click to set {0} as preferred melee weapon.\nRight click to drop {0}.
+8792	Left click to force use of {0}.\nRight click to unset {0} as default ranged weapon.
+8793	Left click to force use of {0}.\nRight click to remove melee weapon preference of {0}.
+8794	Right click to remove forced use of {0}.
+8795	Left click to force use of {0} until end of combat.
+8796	No interaction while drafted.
+8797	Left click to force use of unarmed combat. \nRight click to remove unarmed combat as preferred melee option.
+8798	Right click to remove forced use of unarmed combat.
+8799	Left click to force use of unarmed combat until end of combat.
+8800	Weapon unusable
+8801	Using {0} will prevent use of {1}.
+8802	Equipping {0} will unequip offhand {1}.
+8803	Cannot equip {0} as offhand weapon - need a primary weapon to pair it with first.
+8804	Cannot equip {0} as offhand weapon - {1} is a two-handed weapon.
+8805	Cannot equip {0} as offhand weapon - already holding {1}.
+8806	Left click on the offhand icon to equip {0} as offhand weapon.
+8807	SS: Dropping sidearms
+8808	Sidearms with a gray background are currently in a colonists inventory and eligible for use. Right click to drop.
+8809	SS: Weapon preference
+8810	Colonists can have sidearm use configured on an individual basis. The options are: \nUse ranged weapons\nUse weapons colonist is passionate about or skilled with \nUse melee weapons
+8811	SS: Advanced controls (ranged)
+8812	Left click a carried ranged weapon to set it as the default ranged weapon. If the colonist weapon preference is set to ranged (or skill on a colonist more skilled with ranged weapons), this weapon will be what the colonist equips when not in active combat. It will also be used while hunting. \n\nClick a default ranged weapon again to force its use regardless of range/DPS. \n\nRight click to remove forced use/default status.
+8813	SS: Advanced controls (melee)
+8814	Left click a carried melee weapon to set it as the preferred ranged weapon. The colonist will always use this weapon when weapon preference is set to melee (or skill on a colonist more skilled with melee weapons) and when forced into close combat. \n\nClick a preferred melee weapon again to force its use at all times. \n\nRight click to remove forced use/preference.
+8815	SS: Advanced controls (drafted)
+8816	Left click a carried weapon while drafted to force its use until end of combat. \n\nNote that most changes to sidearm loadout require the pawn to not be drafted.
+8817	SS: Losing weapons
+8818	Depending on the settings, Simple Sidearms can cause colonists to drop their weapons in a variety of situations (default is attacks in melee). Don't worry - your colonists will retrieve their weapons after the fight. \n\nThis is a customizable feature - take a look in the mod settings dialog to learn more.
+8819	re-equipping TargetA as sidearm.
+### MOD: JecsTools
+8820	No targets available
+8821	Vehicles in the caravan must be fueled.
+8822	Vehicles
+8823	Load/Unload {0}
+8824	Unload {0}
+8825	Load {0}
+8826	Load or eject one {0}.
+8827	Load one {0}
+8828	Unload one {0}
+8829	The vehicle disabled, destroyed, or simply too damaged and cannot be loaded.
+8830	Missing Specific Items. Need {1}x {2}, have only {0}
+8831	Failed to build {0} due to lack of resources
+8832	flying object
+8833	Loaded slot
+8834	melee block chance multiplier
+8835	Shield users melee block chance is multiplied by this. The higher the better.
+8836	ranged block chance multiplier
+8837	Shield users ranged block chance is multiplied by this. The higher the better.
+8838	damage absorption
+8839	How much percent of damage the shield's hit points absorbs from a blocked attack. Note: a blocked attack deals no damage to the shield wielder.
+8840	melee shield block chance
+8841	Chance to block with a shield a melee attack that would've otherwise hit.
+8842	ranged shield block chance
+8843	Chance to block with a shield a ranged attack that would've otherwise hit.
+8844	shield fatigue
+8845	Shield Fatigue
+### MOD: Better Workbench Management
+8846	Currently taking output to stockpile. Click to drop on floor.
+8847	Currently dropping output on floor. Click to take to stockpile.
+8848	Copy just this bill
+8849	Break link to other bills
+8850	Take to
+8851	Best
+8852	null
+8853	Rename bill (use empty string to reset)
+8854	Bills
+8855	No colonist restriction
+8856	Restrict to
+8857	Restrict job to specific colonist
+8858	Crafter will take final product to specified stockpile
+8859	Copy Filter
+8860	Copy ingredients filter settings, for pasting into a matching filter
+8861	Paste Filter
+8862	Click to enter a value using keyboard
+8863	Count in all stockpiles
+8864	Count in
+8865	Only items in specified stockpile will count towards target.
+8866	Counted items filter:
+8867	Only items with given hitpoints range will count towards target
+8868	Only items of given quality range will count towards target

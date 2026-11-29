@@ -1,0 +1,143 @@
+### MOD: Vanilla Psycasts Expanded
+4839	Making eltex staff.
+4840	make eltex helmet
+4841	Make an eltex helmet.
+4842	Making eltex helmet.
+4843	make eltex skullcap
+4844	Make an eltex skullcap.
+4845	Making eltex skullcap.
+4846	mind control
+4847	Psychically-induced mind control, giving absolute control to another person.
+4848	mind scramble
+4849	Psychically-induced mind scramble, caused by attempting to be two people at once.
+4850	psychic guidance
+4851	Psychically-induced guidance from another person.
+4852	psychic guide
+4853	Psychically-induced absence of mind caused by giving guidance to another person.
+4854	lucky
+4855	Psychically-induced luck that allows this person to always hit their target, and never be hit by their enemy.
+4856	unlucky
+4857	Psychically-induced bad luck that stops this person from ever hitting their target, whilst always being hit by the enemy.
+4858	recharge
+4859	Electricity is being channeled to a nearby battery.
+4860	An electirical vortex is causing difficulty moving.
+4861	A hurricane is causing difficulty moving and seeing.
+4862	bliss
+4863	Waves of serenity emanate deep from within, bringing peace of mind and lowering consciousness.
+4864	age sickness
+4865	Age-related psychic sickness greatly reducing manipulation and consciousness.
+4866	psychic drone
+4867	A strong psychic force affecting every enemy humanlike in the area, making them feel more disturbed, terrified, and paranoid.
+4868	ice shield
+4869	A psychic shield that protects from hypothermia and freezer enemies that interact with it.
+4870	A heavily damaging and freezing ray of frost.
+4871	frozen solid
+4872	This entity is completely frozen in a block of ice, and will not be able to move until it melts.
+4873	casting blizzard
+4874	This entity is casting blizzard.
+4875	blizzard
+4876	A huge wind with extreme snow that lowers sight, manipulation and movement speed.
+4877	haywire
+4878	Psychically hacked programming that disrupts the IFF operations.
+4879	powering
+4880	Generating infinite electricity supply to a given structure.
+4881	animal shield
+4882	An overshield that protects the animal from any ranged attacks.
+4883	smartbuzz
+4884	Psychically-induced feelings of clarity and curiosity. This improves research speed as well as skill gain speed.
+4885	Essence of
+4886	Psychically-split fragment of someone's personality imbued in this very being.
+4887	darkvision
+4888	Psychically-induced ability to see through the darkness and shadows.
+4889	Psychically-induced night vision.
+4890	psychic productivity
+4891	Psychically-induced improvement to work speed.
+4892	psychic soothe
+4893	Psychically-induced, self-satisfying perceptual distortions, giving a temporary mood boost.
+4894	group link
+4895	Psychically-induced link between several entities. Any 'word of' psycast will resonate between all linked individuals.
+4896	psychic pain
+4897	Psychically-induced extreme physical pain.
+4898	psychic protection
+4899	Psychically-induced physical protection from incoming damage.
+4900	hallucination
+4901	Strong psychic suggestion that reshapes reality in the eyes of the affected individuals, making them perceive their every day life as that of a luxury.
+4902	liferot
+4903	Psychically-induced mass necrosis, causing living and healthy limbs and organs to rot on the victim.
+4904	a rot
+4905	A rot.
+4906	Rotted away
+4907	psychic vitality
+4908	Psychically-induced vitality stolen from another person.
+4909	psychic weakness
+4910	Psychically-induced weakness caused by vitality being stolen by another person.
+4911	ghostwalk
+4912	Psychically-induced matter phasing.
+4913	corpse talk
+4914	Psychically-induced link with a spirit of a deceased individual.
+4915	bodies consumed
+4916	The amount of bodies that were consumed using the Consume Bodies psycast. Each body consumed increases a maximum neural heat by 1.
+4917	death shield
+4918	Psychically-induced immortality that lasts for one day.
+4919	obscured
+4920	Psychically-induced invisibility.
+4921	shadowfocus
+4922	Psychically-induced increase to psychic sensitivity based on the lack of light around the psycaster.
+4923	sacrificed
+4924	Psychically-induced limb removal caused by a powerful psycast. This body part will not regrow under any circumstances, even after using powerful healing artifacts.
+4925	This creature has a reduced pain sensitivity, and it takes longer to be downed due to pain.
+4926	no pain sensitivity
+4927	psychic shock
+4928	a psychic shock
+4929	A state of psychic chaos in the brain and mind. Caused by psychic attacks or critical level of neural heat, this effect is debilitating until it wears off.
+4930	psychic healing
+4931	Psychically-induced healing boost.
+4932	psychic stabilization
+4933	Psychically-induced stasis that stops any bleeding.
+4934	psychic immunity
+4935	Psychically-induced immunity boost.
+4936	psychic overshield
+4937	Psychically-induced personal skipbarrier. Impenetrable by ranged projectiles.
+4938	guardian skipbarrier
+4939	Psychically crafted defensive barrier that generates large amounts of psychic heat in order to sustain itself.
+4940	psychic regeneration coma
+4941	Psychically-induced tissue regeneration, which can close open wounds and regenerate missing body parts.
+4942	regenerating
+4943	Regenerating wounds, new and old.
+4944	Destroyed
+4945	psylink
+4946	Go away cheater
+4947	fire shield
+4948	A shield of fire, sets melee attackers on fire
+4949	static aura
+4950	An aura of static electricity, causes EMP damage to everything around
+4951	psychic agility
+4952	Psychically induced agility boost, greatly increasing movement speed.
+4953	blade focus
+4954	Psychically induced combat focus, greatly enhancing melee combat capabilities.
+4955	firing focus
+4956	Psychically induced combat focus, greatly enhancing ranged combat capabilities.
+4957	psychic rush
+4958	Psychically induced adrenaline rush, increasing sight, hearing and movement capabilities.
+4959	psychic frenzy
+4960	Temporary, psychically induced frenzy. The energy restores itself with each consecutive kill.
+4961	guided shot
+4962	Psychically induced insane accuracy.
+4963	steel construct
+4964	A piece of steel slag, animated by powerful psychic energy. It will engage nearby threats and defend the master from any harm that may come to them.\n\n<color=#E5E54C>Gameplay effect:</color>Constructs generate constant heat for the caster that summoned them. Keeping too many constructs alive could prevent the psycaster from casting other abilities.
+4965	VPE_BreakLink
+4966	VPE_BreakLinkDesc
+4967	A piece of rock chunk, animated by powerful psychic energy. It will do simple work around the colony tirelessly and with maximum dedication.\n\n<color=#E5E54C>Gameplay effect:</color>Constructs generate constant heat for the caster that summoned them. Keeping too many constructs alive could prevent the psycaster from casting other abilities.
+4968	A psychically re-animated husk of a deceased individual. Extremely aggressive, but will soon wither away into nothing.
+4969	Maybe it isn't all bad.
+4970	I think things are getting better.
+4971	Everything is improving, slowly but surely.
+4972	I'm feeling good right now, things are looking up.
+4973	I feel warm and fuzzy, just being alive feels great.
+4974	I'm just about to burst with excitement. I love this colony, I love this world and all the lives on it.
+4975	All the colors of this world are so vivid, the sounds are so tranquil, the air is so crisp. This life leaves me breathless.
+4976	This is it, isn't it? I've truly reached nirvana itself. Life itself is the very embodiment of happiness.
+4977	mind wiped
+4978	I don’t remember anything, I’m exploring everything anew!
+4979	Everyone I knew has changed so much. This timequake really did a number on me.
+4980	I know my future!

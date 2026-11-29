@@ -1,0 +1,147 @@
+### MOD: Vanilla Weapons Expanded
+970	trench gun
+971	A modernized pump-action shotgun for close-quarters trench warfare. Solid construction and a short barrel enable rapid firing and maneuvering, delivering a devastating blast of buckshot at short range.
+972	trench gun blast
+973	flamethrower shot
+974	crossbow
+975	A simple crossbow. It fires a standard bolt with decent accuracy and firing rate, making it a reliable mid-tier anti-armor ranged weapon.
+976	poke
+977	crossbow bolt
+978	throwing knives
+979	A small bundle of light, balanced knives designed to be thrown rapidly. Ineffective against armor, but capable of high close-range damage.
+980	small knife
+981	longbow
+982	A tall, powerful bow requiring great strength to draw. It launches high velocity arrows at extreme range.
+983	longbow arrow
+984	throwing rocks
+985	A handful of rocks. Can inflict minor injuries in close range. Doesn't drop on death. Simple but effective.
+986	rock
+987	small rock
+988	make throwing rocks
+989	Chip rock chunks into usable weapons.
+990	Chipping rock chunks into usable weapon.
+991	charge pistol shot
+992	charge pistol
+993	This high-tech, self-loading pistol uses pulse-charge technology to channel unstable energy into each shot. The charged energy is released on impact, delivering superior damage and armor penetration. Its compact size and reliability make it an ideal backup weapon in high-tech combat.
+994	charge shotgun blast
+995	charge shotgun
+996	A sophisticated, high-tech scattergun utilizing pulse-charge technology. The energy is channeled into a single, high-impact slug, delivering devastating damage and superior armor penetration at close range. Its integrated pump-action mechanism cycles rounds rapidly, making it the ultimate tool for close-quarters breach and clear operations.
+997	charge SMG shot
+998	charge SMG
+999	A compact submachine gun built using advanced pulse-charge technology. It fires a rapid burst of kinetic rounds charged with unstable energy, trading long-range precision for devastating, high-penetration firepower at close quarters. Its speed and size make it an exceptional weapon for clearing enclosed spaces.
+1000	charge blaster shot
+1001	charge blaster
+1002	A massive, portable charge weapon designed for sustained, suppressive fire. It uses advanced pulse-charge technology to channel and release devastating shots charged with unstable energy through its heavy-duty barrel. This design sacrifices spread for sheer focused power, making it capable of tearing apart multiple enemies or structures in a single, prolonged burst.
+1003	heavy charge blaster shot
+1004	heavy charge blaster
+1005	A colossal charge weapon adapted for portable use. It channels immense pulse-charge energy into heavy-caliber slugs, firing them in devastating, sustained bursts. While its mass makes it difficult to handle, it is unrivaled in its capacity to tear through hardened targets and armored columns.
+1006	charge missile launcher
+1007	A portable, shoulder-fired launcher that uses laser targeting to fire an explosive, charged missile high into the air. The projectile follows a ballistic arc, allowing it to bypass cover and strike targets without needing a direct line of sight. Must be used in an unroofed area.
+1008	antigrain rocket
+1009	charge sniper slug
+1010	charge sniper rifle
+1011	A specialized, high-velocity charge rifle designed for extreme-range engagement with anti-armor capabilities. It channels immense pulse-charge energy into a single, kinetic slug, delivering extremely high damage and armor penetration with pinpoint accuracy at maximum distance. Its bulk requires a stable firing position.
+1012	smoke grenades
+1013	Grenades loaded with liquified blind smoke. Upon landing, they instantly release their smoke payload. The non-toxic smoke covers an area, greatly reducing ranged accuracy and completely blocking automated turret targeting. It provides tactical cover for about a minute before dissipating.
+1014	throw smoke grenade
+1015	smoke grenade
+1016	stun grenades
+1017	A non-lethal tactical grenade designed to temporarily incapacitate enemies. Upon detonation, it emits a powerful flash of light and a loud sound, disorienting and stunning enemies in a radius, buying time for tactical advances or retreats.
+1018	throw flash grenade
+1019	flash grenade
+1020	trench warfare
+1021	Adapt a trench warfare doctrine with a selection of weapons for close-quarters combat.
+1022	heavy weapons
+1023	Construct heavy weapons that offer superior firepower, at the cost of being very physically demanding.
+1024	laser targeting systems
+1025	Adapt laser targeting systems for accurate and swift delivery of charged payloads.
+1026	Vanilla Expanded
+1027	Vanilla Weapons Expanded
+1028	Summon A Raid
+1029	Summon a Trade Caravan
+1030	Spawn Cargo Pods
+1031	Man in Black Joins
+1032	Random Event
+1033	Random Quest Item
+1034	Entrenched
+1035	Craft 10 trench guns
+1036	Posh Rock Lobber
+1037	Craft marble throwing rocks
+1038	Burn Them All!
+1039	Craft a flamethrower
+1040	Guns Gallore
+1041	Research Heavy Weapons
+1042	Supercharged!
+1043	Craft a legendary heavy charge blaster
+1044	blast tip arrow
+1045	blast tip bolt
+1046	blast tip compound arrow
+1047	homing charge shot
+1048	homing charge lance shot
+1049	homing charge pistol shot
+1050	homing charge shotgun blast
+1051	homing charge SMG shot
+1052	homing charge blaster shot
+1053	homing heavy charge blaster shot
+1054	crypto bullet
+1055	crypto revolver bullet
+1056	crypto bolt-action rifle bullet
+1057	crypto heavy SMG bullet
+1058	crypto LMG bullet
+1059	crypto assault rifle bullet
+1060	crypto sniper rifle bullet
+1061	crypto minigun bullet
+1062	crypto heavy revolver bullet
+1063	crypto combat handgun bullet
+1064	crypto semi-automatic rifle bullet
+1065	crypto lever-action rifle bullet
+1066	crypto light SMG bullet
+1067	crypto SMG bullet
+1068	crypto HMG bullet
+1069	crypto service rifle bullet
+1070	crypto battle rifle bullet
+1071	crypto carbine bullet
+1072	crypto marksman rifle bullet
+1073	crypto anti-materiel impact shell
+1074	snake-shot load
+1075	charge lance shot
+1076	unique crossbow
+1077	A crossbow with customized parts.
+1078	unique longbow
+1079	A longbow with customized parts.
+1080	unique compond bow
+1081	A compond bow with customized parts.
+1082	unique heavy revolver
+1083	A heavy revolver with customized parts.
+1084	unique combat handgun
+1085	A combat handgun with customized parts.
+1086	unique sawed-off shotgun
+1087	A sawed-off shotgun with customized parts.
+1088	unique semi-automatic rifle
+1089	A semi-automatic rifle with customized parts.
+1090	unique lever-action rifle
+1091	A lever-action rifle with customized parts.
+1092	unique trench gun
+1093	A trench gun with customized parts.
+1094	unique light SMG
+1095	A light SMG with customized parts.
+1096	unique SMG
+1097	A SMG with customized parts.
+1098	unique HMG
+1099	A HMG with customized parts.
+1100	unique service rifle
+1101	A service rifle with customized parts.
+1102	unique battle rifle
+1103	A battle rifle with customized parts.
+1104	unique carbine
+1105	A carbine with customized parts.
+1106	unique marksman rifle
+1107	A marksman rifle with customized parts.
+1108	unique anti-materiel rifle
+1109	An anti-materiel rifle with customized parts.
+1110	unique charge pistol
+1111	A charge pistol with customized parts.
+1112	unique charge shotgun
+1113	A charge shotgun with customized parts.
+1114	unique charge SMG
+1115	A charge SMG with customized parts.

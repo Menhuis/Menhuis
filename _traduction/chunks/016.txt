@@ -1,0 +1,142 @@
+### MOD: Biomes! Core
+1900	dense sand wall
+1901	A wall created using compacted sand. It uses more sand but is tougher than its softer version.
+1902	sand block
+1903	A block of fine-grained sand. It's coarse, rough, and irritating, and it gets everywhere.
+1904	constructed ice
+1905	A wall of ultra-cold, ultra-dense ice. Its special molecular structure makes it immune to melting.
+1906	A smooth terrain of unmelting ice, as cold as the depths of a glacier.
+1907	glacial ice
+1908	A smooth terrain of unmelting ice, as cold as the depths of a glacier, built from blocks of carved ice.
+1909	lava
+1910	magma
+1911	magma stone
+1912	sand
+1913	ash
+1914	ice
+### MOD: Dubs Performance Analyzer
+1915	Settings
+1916	Tick
+1917	Update
+1918	GUI
+1919	Modder
+1920	Enable and disable optional settings which effect which information is displayed
+1921	Methods which are tick based
+1922	Methods which are update based
+1923	Methods which are run on gui
+1924	Methods which have been added by modders via Analyzer.xml
+1925	Overrides
+1926	Disabling
+1927	Optimizations
+1928	Performance Options
+1929	Developer Options
+1930	Analyzer Wiki
+1931	Dubs Discord
+1932	Path to Dnspy (Including the Exe)
+1933	Stat updates per second
+1934	Verbose Logging
+1935	Disable FPS and TPS Counter
+1936	Disable automatic cleanup
+1937	Do NOT do this if you do not know what you are doing. This will prevent analyzer from cleaning up from after itself automatically. Analyzer can be forced to manually cleanup immediately by right clicking the menu tab button and selecting 'Cleanup'
+1938	Enable log without debug mode
+1939	Show the main tab icon on the bottom bar
+1940	Show methods in analyzer using long-form names (includes params)
+1941	Disable multi-threaded patching, may prevent issues with assembly patching.
+1942	Profile
+1943	Method
+1944	Method Internals
+1945	Method Harmony
+1946	Type
+1947	Subclass of Type
+1948	Type Harmony
+1949	Assembly
+1950	Pause/Unpause profiling that the analyzer is done, this is not equivalent to unpatching
+1951	Refresh the list of logs
+1952	Search by name or time to filter which entries show
+1953	This will show a rough estimate of the memory consumed and thrown away at a given time
+1954	This will show your calculated frames per second
+1955	This will show your ticks per second, ticks are the metric the game uses to quantiy time passing, multiple ticks can happen per second, the game aims to reach 60tps at 1x
+1956	Max
+1957	Average
+1958	Avg
+1959	Percent
+1960	Per Call
+1961	Total Calls
+1962	Name
+1963	Total
+1964	Calls
+1965	Frame
+1966	The most time the method took in a single tick or frame, in milliseconds, within the samples shown at the top.
+1967	Average time per tick or frame, in milliseconds, over the samples shown at the top. Includes the profiled methods it calls.
+1968	The method's share of the root shown at the top, averaged over the same samples. Includes the profiled methods it calls. The bar under each row shows its own time solid and the rest faded, in the same colour as the bar at the top.
+1969	Average time of a single call, in microseconds (us).
+1970	Total number of calls over the samples shown at the top.
+1971	The profiled method. A small square before the name is a spike flag; hover the name to see what it means.
+1972	Total time over all the samples shown at the top, in milliseconds.
+1973	Average number of calls per {0}.
+1974	Mod Name
+1975	Patch Type
+1976	Open in Github
+1977	Open in Dnspy (requires the local path to be set)
+1978	Colonist Bar OnGUI
+1979	The colonist bar along the top of the screen
+1980	Do Tabs
+1981	The inspect pane which opens up upon selecting a thing
+1982	Game Component OnGUI
+1983	The GUI methods for each gamecomponent
+1984	Resource Readout OnGUI
+1985	The UI function for the resource readout on the left of the screen
+1986	UI Root OnGUI
+1987	A variety of OnGUI methods for various types, including; UIRoot_Play, WindowStack, AlertsReadout, MainButtonsRoot
+1988	Window Stack OnGUI
+1989	The OnGUI method for the window stack, should show profiling for all active windows
+1990	ThingOverlayONGUI
+1991	Thing overlay ONGUI
+1992	Job Drivers
+1993	A breakdown of what is occuring in each job as it is being executed by a pawn
+1994	Single Tick
+1995	A variety of tick methods, including; World, History, FilthMonitor, Storyteller
+1996	Thing Comps
+1997	Thing comps, these can be added to any ThingWithComp, this collects them all into one category
+1998	Pathfinding
+1999	Shows a variety of methods which are used in pathfinding
+2000	Game Component Tick
+2001	The Tick methods for each gamecomponent
+2002	Lords
+2003	Lords are used for group AI, like weddings, raids, traders etc
+2004	Statistics
+2005	A variety of methods which are used to calculate and looking up stat-based values
+2006	Map Component Tick
+2007	The Tick method for Map Components
+2008	Needs
+2009	Shows a variety of methods which are used in Needs calculations
+2010	Pawn Generation
+2011	Shows methods around PawnGen and generation of pawns for raids
+2012	Pawn Tick
+2013	The variety of methods which are called on Pawn:Tick, including a variety of trackers
+2014	Rooms
+2015	The method which is responsible for the updating of room stats
+2016	Storyteller and Incidents
+2017	A variety of methods relating to both incident and quest generation
+2018	ThinkNodes
+2019	ThinkNodes are basically sets of general job givers filtered in an ai tree, like satisfying needs, optimizing apparel, fleeing, work is all combined in a single JobGiver_Work which can be individually profiled by looking at the Work Giver profiler tab
+2020	Tick Things
+2021	Profiles the ticking methods of various things on the map
+2022	Job Giver
+2023	All jobs which are manually looked for in the pawns thinktree, this includes work like satisfying needs, fleeing from danger, improving worn apparel etc
+2024	Work Giver
+2025	Work Giver is only jobs done for work, that means all the jobs listed in the Work tab, this does not include jobs run by the ai for things like satisfying needs or optimizing apparel, those can be found in the ThinkNodes profile tab
+2026	World Tick
+2027	Tick methods for various world entries, such as; WorldPawns, Factions, Caravans
+2028	Alerts
+2029	The recalculate and draw methods for Alerts
+2030	Draw Dynamic Things
+2031	The draw method for things which are drawn via the DynamicDrawManager
+2032	Game Component Update
+2033	The Update method for each gamecomponent
+2034	Harmony Patches
+2035	Harmony patches added by mods (Prefixes and Postfixes only)
+2036	Harmony Transpilers
+2037	Shows a semi-accurate profiling of all Harmony Transpilers, there is a writeup in the Wiki going into detail about it
+2038	Info Card
+2039	A variety of methods which relate to info panels, including stats, and gui methods

@@ -1,0 +1,91 @@
+### MOD: Vanilla Ideology Expanded - Memes and Structures
+3969	room impressiveness
+3970	participant count
+3971	{PAWN_labelShort}'s social impact
+3972	Squamous
+3973	The {0} was abnormal! An indescribably hideous gibbering! We'd even describe it as squamous, but we don't even know what that is! An unutterable word!
+3974	Accursed
+3975	The {0} was suitably accursed. A litany of dark morbidities expressed in crime, perversion, and insanity.
+3976	Blasphemous
+3977	The {0} was blasphemous. A promise of hidden and fathomless worlds of strange life which pulsate in the gulfs beyond the stars and press hideously upon our own globe in unholy dimensions which only the dead and the moonstruck can glimpse.
+3978	Loathsome
+3979	The {0} was loathsome! We live on a placid island of ignorance in the midst of black seas of infinity, and it was not meant that we should voyage far.
+3980	sacrifice
+3981	an animal with body size of at least 0.8
+3982	Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. If the ritual is boring or better, it will reward all participants with the Plague.
+3983	moral guide present
+3984	started at altar
+3985	Terrible
+3986	The {0} was terrible! The speech was stuttering and incoherent, and the killing technique was botched. The corpse laid there, inert, and no holy miasma was liberated from it. What a waste of time!
+3987	Boring
+3988	The {0} was boring. The speech was repetitive and the killing technique was noticeably flawed. However the blessed plague is now among us.
+3989	Satisfying
+3990	The {0} was satisfying. The speech felt meaningful, and a holy miasma was liberated from the corpse, bathing us all in a sacred plague wind.
+3991	Spectacular
+3992	The {0} was spectacular! The speech brought everyone to the edge of a frenzy and a sacred plague wind wafted from the animal's corpse, blessing us.
+3993	suicidal colonist
+3994	Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. All participants must be healthy to attend.
+3995	The {0} was terrible! The blade was thrust laterally and there was blood and entrails everywhere. Disgusting!
+3996	The {0} was boring. The speech seemed forced. At the very least we have restored the honor of our colony.
+3997	Honorable
+3998	The {0} has restored the honor of our colony. The shadow of defeat no longer clouds our minds.
+3999	Unforgettable
+4000	The {0} was unforgettable! Everyone will remember the courage, self-control, and strong resolve. The honor of our colony is now spotless.
+4001	convertee
+4002	If it goes well, target's ideoligion certainty will be reduced or they will convert. If it goes badly, they will gain certainty in their old beliefs.
+4003	{PAWN_labelShort}'s expectations
+4004	The {0} was terrible! From the first word, it was a fruitless back-and-forth argument. It dragged on for a cringe-inducingly long time.
+4005	Ineffective
+4006	The {0} was ineffective. Most of the arguments were unclear, and the convertee countered those that made sense.
+4007	Effective
+4008	The {0} was effective. The speech not only delivered solid arguments and visibly swayed the convertee's thoughts, but kept the crowd entertained as well.
+4009	Masterful
+4010	The {0} was masterful! Old beliefs seemed to dissolve effortlessly and inevitably, and our true knowledge was accepted.
+4011	Spectators must be willing to watch the violent conversion.
+4012	inquisitor
+4013	prisoner
+4014	a prisoner
+4015	Violent conversion has a 50% chance of either completely converting the participant to your ideoligion or just being executed. Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.
+4016	started at altar or ideogram
+4017	Awkward
+4018	The {0} was awkward. The speech dragged on and it was a fruitless back-and-forth argument. The words were vague and unconvincing.
+4019	The {0} was satisfying. The speech was stirring and enjoyable to listen to.
+4020	The {0} was spectacular! Surely our beliefs will prevail over any others!
+4021	trading fair organizer
+4022	Depending on ritual quality and as long as it is positive, between 1 and 6 trade caravans arrive from friendly factions. Also, depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.\n\nIf Microelectronics has been researched, you will need to have at least 200 silver near a valid trading beacon for the fair to work properly, or else participants will receive a "cheap trading fair" mood penalty.
+4023	trading fair organizer present
+4024	Poorly Organized
+4025	The {0} was very poorly organized! With such a low quality effort, no additional caravans will be attracted to our settlement...
+4026	Unexciting
+4027	The {0} was unexciting. Some exciting transactions took place, but the majority of it was boring business talk. Luckily, it was interesting enough to attract a caravan to our settlement, which should arrive soon.
+4028	Well Organized
+4029	The {0} was very well organized. There was a lot of back and forth and networking. Luckily, at least three caravans will be attracted to our settlement, which should arrive soon.
+4030	Wondrous
+4031	The {0} was a wondrous event! We discussed exciting and innovative economical paradigms, and our settlement will be renowned as a center of finance learning. With such a display, at least six caravans will be attracted to our settlement, and they should arrive soon.
+4032	duelist
+4033	the current leader
+4034	duelist2
+4035	a colonist with the highest melee skill
+4036	Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.
+4037	challenge organizer present
+4038	The leadership challenge was terrible! The fighters bumbled around, ineptly avoiding each other in a extended display of cowardice and weakness. Watching it just made people sad.
+4039	The leadership challenge was boring. The fighters wouldn't commit, so there were no exciting moments. At least our leader is the strongest.
+4040	Good
+4041	The leadership challenge was good. The fighters went for blood and showed real heart. We now know that our leader is the strongest.
+4042	The leadership challenge was unforgettable! Both fighters gave all they had, and we know that our leader is now the strongest among us!
+4043	astrologer
+4044	Participants will get completely random results, with no regard for ritual quality.
+4045	Inscrutable
+4046	Our destiny has been revealed by the stars.
+4047	Participants must be consenting adults.
+4048	orgy organizer
+4049	Every participant will get a "got some lovin'" memory, but the negative effects of a bad quality orgy will be much more severe than usual. Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.\nNote that all participants must be consenting adults. If the moral guide is not an adult the ritual will appear as blocked.
+4050	orgy organizer present
+4051	Grotesque
+4052	The {0} was grotesque! When you think of an orgy, you tend to imagine attractive people. This was... the entire opposite. The mental images will take a while to go away.
+4053	The {0} was awkward. Everyone sat around not knowing exactly what to do, naked bodies laying everywhere. Quite disappointing.
+4054	Sexy
+4055	The {0} was very sexy. We gave ourselves to each other in a communal expression of our deepest passions.
+4056	Exhilarating
+4057	The {0} was exhilarating! We all donned our high-society masquerade masks and uncovered our bodies. A barrage of ecstasy unlike no other made our bodies tremble with barely concealed excitement.
+4058	chanter

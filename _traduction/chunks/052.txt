@@ -1,0 +1,189 @@
+### MOD: TD Find Lib
+6059	temperature
+6060	deteriorating
+6061	nearby
+6062	health %
+6063	designated
+6064	faction
+6065	reservation
+6066	is art
+6067	Accessible parts
+6068	Materials or parts that you can potentially get, by smelting / deconstructing / operation / killing
+6069	From a mod
+6070	currently on screen
+6071	filter grouping
+6072	custom (advanced)
+6073	selectable
+6074	C# Class Type
+6075	drawer Type
+6076	fogged (also you need to turn on godmode)
+6077	personal details
+6078	statistics
+6079	status
+6080	guests
+6081	assign
+6082	animal details
+6083	item info
+6084	building info
+6085	plants and food
+6086	location
+6087	Expansion/Mod
+6088	Dev/Cheat options
+6089	market value
+6090	LTO Group
+6091	Real Fog of War: Visible
+6092	CAI Fog of War: Visible
+6093	has royal title
+6094	royal title range
+6095	unmet royal requirement
+6096	honor
+6097	permit
+6098	permit points
+6099	psyfocus
+6100	neural heat
+6101	ideoligion
+6102	style
+6103	ideoligion has meme
+6104	ideoligion has precept
+6105	ideoligion role
+6106	preferred xenotype
+6107	venerated animal
+6108	weapon class
+6109	The weapon class for an ideoligion's preferred weapons
+6110	weapon preference
+6111	If a weapon is preferred by your ideoligion; or the ideoligion of its wielder; or if a person is wielding a preferred weapon according to their ideoligion
+6112	gauranlen tree
+6113	biotech
+6114	is mechanitor
+6115	is work mech
+6116	mech energy
+6117	has no xenogenes
+6118	Mechanitor Bandwidth
+6119	Controlled mech/Overseer
+6120	mechanoid weight class
+6121	mechanoid bandwidth cost
+6122	mechanoid work mode
+6123	mechanoid uncontrolled
+6124	xenotype
+6125	gene
+### MOD: Map Reroll (1.4/1.5)
+6126	Reroll Map{0}
+6127	Reroll Geysers{0}
+6128	Keep this map
+6129	Confirm this map, and hide the reroll controls.
+6130	Reroll already in progress.
+6131	Remaining map resources: {0}%
+6132	Previews
+6133	Favorites ({0})
+6134	Next page{0} >
+6135	< Previous page
+6136	Generate this map
+6137	Favorite
+6138	Zoom out
+6139	Generating previews ({0} left) {1}
+6140	Done: generated {0} previews.
+6141	Configure map
+6142	Completing preview
+6143	Map Reroll
+6144	Resources remaining: {0}%
+6145	Reroll costs are disabled
+6146	Rerolls cost resources
+6147	When enabled, generating map previews and rerolling geysers will cost unmined resources from the map.
+6148	Deterministic map rerolls
+6149	When enabled, rerolling a map will always generate the same sequence of maps for the same world seed and world position.
+6150	Custom loading messages
+6151	Will display custom loading messages on the loading screen while rerolling a map.
+6152	Dice button size
+6153	The size of the red dice button in pixels.
+6154	Log consumed resources
+6155	Writes the amounts of resources consumed by the reroll operations to the console.
+6156	Disable Cryptosleep sickness
+6157	Enable this to keep your colonists from vomiting all over your shiny new map.
+6158	Anti-cheese
+6159	When enabled, rerolling a map will destroy all things generated with the old map, except for your colonists.
+6160	Map generator mode
+6161	When set to "accurate previews", the map generator will produce slightly different maps than the stock game. Setting this to "original map generator" is useful if you're using a vanilla world seed to get a specific map.
+6162	Accurate previews
+6163	Original map generator
+6164	Show geyser arrows
+6165	Highlights new geysers with arrows when rerolling them.
+6166	Reveal caves on previews
+6167	When enabled, the previews will show cave systems, including hidden ones. Turning this off will keep them hidden and make preview generation a bit faster.
+6168	New map size
+6169	Changes the size of generated maps when rerolling or settling a new world tile.\nSizes larger than 400 are not officially supported, but are viable on more powerful PCs. Keep in mind that a size 400 map is 4 times as big as a size 200.
+6170	Load or start a game to use this setting
+6171	Re-enable rerolls
+6172	This will undo "Keep this map" for the currently visible map.
+6173	Bribing Fates
+6174	Reticulating Splines
+6175	Rewinding Time
+6176	Meanwhile, in Texas
+6177	Twiddling thumbs
+6178	Recreating universe
+6179	Shifting continents
+6180	Growing rocks
+6181	Breeding Thrumbos
+6182	You saw nothing
+6183	Cranking Magic
+6184	Poking God
+6185	Hiding treasure
+6186	Taunting mechanoids
+6187	Fueling OCD
+6188	Making More Better
+6189	Breaking rules
+6190	Draining oceans
+6191	Rolling dice
+6192	Compacting steel
+6193	Hiding gold
+6194	Flushing evidence
+6195	We must go deeper
+6196	'T was only a dream
+6197	Mocking pirates
+6198	Grinding gears
+6199	Fluffing bunnies
+6200	Refueling Boomalopes
+6201	Rerolling hills
+6202	Flattening world
+6203	Preparing carefully
+6204	Spinning up world
+6205	Building pirate bases
+6206	Hiding pentagons
+6207	Sorting rocks
+6208	Sticking the landing
+### MOD: Melee Animation
+6209	Epicguru's Melee Animation
+6210	Loading Melee Animation
+6211	Animation
+6212	Cannot lasso: {0}
+6213	Lasso {0}
+6214	Use a lasso to pull {1} towards {0}.\nThis does not harm {1}.
+6215	Use a lasso to pull {1} towards {0}.\nThis does not harm {1}, but it does put them into melee/execution range.
+6216	Execute {0}
+6217	Perform an execution animation on {1}.\nPossible outcomes based on weapon, melee skill, armor, mod settings etc:\n{2}
+6218	(walk to target)
+6219	(lasso)
+6220	Int.Error: {Error}
+6221	{Target} is already in melee range
+6222	Kill
+6223	Down
+6224	Injure
+6225	Fail
+6226	{Pawn} is dead
+6227	{Pawn} is downed
+6228	{Pawn} cannot be dueled right now
+6229	{Pawn} is not available
+6230	{Pawn} does not have a valid melee weapon
+6231	The weapon(s) these pawns are carrying cannot be used to duel with.
+6232	These melee weapons cannot be used to duel
+6233	{0} cannot reach {1} to start a duel
+6234	{0}'s duel is on cooldown
+6235	{0} got tired of waiting for {1} to arrive to their duel, and called it off.
+6236	Start duel
+6237	Manually start a duel between two friendly pawns with valid weapons. Prisoners cannot participate.\n\nThis is a friendly duel, nobody will be hurt.
+6238	The duel spot is currently in use
+6239	The duel spot is forbidden
+6240	{0} does not have a valid melee weapon (must be long weapon, not short)
+6241	{0}'s weapon cannot be used to duel {1}, their weapons are incompatible (must be long weapons, not short)
+6242	{0}'s current job cannot be interrupted
+6243	{0} cannot reach the duel spot
+6244	{0} cannot do a friendly duel for another {2} seconds

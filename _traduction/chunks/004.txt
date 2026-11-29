@@ -1,0 +1,113 @@
+### MOD: Designator Shapes
+287	Restrict flood fill to revealed cells
+288	When enabled, flood fill cannot start in or pass through fogged cells or concealed natural rock. Natural rock and resource ore must have a face exposed to an unfogged cell that is neither linked as rock nor fully blocked by an edifice; hidden interiors of ore veins are excluded until exposed by mining. Disabled by default to preserve the existing ore-scouting behavior.
+289	Apply flood fill
+290	Apply {0} to {1} cells? Cancelling keeps the tool selected and changes nothing.
+291	Keep map unchanged
+292	Enable additional flood-fill barriers
+293	Selected buildings, their blueprints and frames also stop ordinary region fill. Existing barriers remain. Starting on matching walls or ore still fills that same type. Disabled by default.
+294	Escape or right-click cancels the current stroke while keeping the tool
+295	Confirm destructive flood-fill actions
+296	Ask once before flood-fill mining, deconstruction, cutting plants, removing floors, or cancelling designations and deleting plans. Previewing changes nothing. Disabled by default.
+297	Remember a shape for each designator
+298	Remember explicit shape choices per designator type and building or floor definition in this save (up to 512 entries). A remembered choice takes priority over auto-select; unseen tools use the existing auto-select/global fallback. Reset shape on resume also clears this memory.
+299	Search building labels to choose additional barriers:
+300	Shape shortcuts (Ctrl+Alt plus a key). Search by shape name:
+301	Press Ctrl+Alt plus a key for this shape shortcut. Escape cancels; Backspace clears.
+302	Press a key or key combination for the interface toggle. To bind Alt, Ctrl, or Shift alone, press and release it. Escape cancels; Backspace clears.
+303	That combination is already bound to another command. Choose another combination.
+304	Interface toggle binding
+305	Enable interface toggle shortcut
+306	Previous shape
+307	Thickness
+308	Skip
+309	Radius
+310	{0} corners. Click to add; Enter or first corner to finish.\nBackspace: remove corner. Escape/right-click: cancel.
+311	Add at least three non-collinear corners before finishing.
+312	Polygons support up to 128 corners and 512 cells per axis.
+313	Include in vanilla palette
+314	Add this mod's version of the shape to compatible vanilla drawing palettes. Collapse the Shapes panel to use the vanilla palette. Changes apply immediately. Built-in shapes and standalone mods' entries are independent.
+315	parallel lines
+316	Drag an area to draw parallel stripes. Thickness is the number of selected cells per stripe; Skip is the number of empty cells between stripes. The longer drag axis sets the direction. Rotation swaps horizontal and vertical.
+317	rounded rectangle
+318	Drag a rounded rectangle. Radius sets the corner radius in cells and is limited to fit the dragged area. Set Radius to zero for square corners.
+319	filled rounded rectangle
+320	Drag a filled rounded rectangle. Radius sets the corner radius in cells and is limited to fit the dragged area. Set Radius to zero for square corners.
+321	3x3 grid
+322	Designate in a 3x3 grid
+323	4x4 grid
+324	Designate in a 4x4 grid
+325	5x5 grid
+326	Designate in a 5x5 grid
+327	6x6 grid
+328	Designate in a 6x6 grid
+329	7x7 grid
+330	Designate in a 7x7 grid_7
+331	Custom grid
+332	Designate in a custom dimmensioned grid
+333	Inverse 3x3 grid
+334	Designate in an inverse 3x3 grid
+335	Inverse 4x4 grid
+336	Designate in a 4x4 Inverse grid
+337	Inverse5x5 grid
+338	Designate in a 5x5 Inverse grid
+339	Inverse 6x6 grid
+340	Designate in a 6x6 Inverse grid
+341	Inverse 7x7 grid
+342	Designate in a 7x7 Inverse grid
+343	Custom inverse grid
+344	Designate in a custom dimmensioned inverse grid
+345	Octagon outline
+346	Eight-sided outline fitted to the drag rectangle; thickness follows the line tool. Drag spans are limited to 512 cells per axis.
+347	Filled octagon
+348	Eight-sided fill fitted to the drag rectangle. Drag spans are limited to 512 cells per axis.
+349	Checkerboard: starting cell selected
+350	Alternate tiles (default 1x1 cells), with W/H setting each tile's dimensions, anchored to the first clicked cell. Thickness does not change parity. Drag spans are limited to 512 cells per axis.
+351	Checkerboard: starting cell skipped
+352	Opposite phase of checkerboard tiles (default 1x1 cells). W/H set each tile's dimensions, anchored to the first clicked cell. Drag spans are limited to 512 cells per axis.
+353	L corner
+354	Two perpendicular sides meeting at the lower-left bound. Rotate to choose another corner. Drag spans are limited to 512 cells per axis.
+355	Opposite L corner
+356	Two perpendicular sides meeting at the upper-right bound. Rotate to choose another corner. Drag spans are limited to 512 cells per axis.
+357	Quarter ellipse arc
+358	Open quarter ellipse fitted to the full drag width and height. Default center is lower-left; rotation turns its orientation. Drag spans are limited to 512 cells per axis.
+359	Semicircle / half ellipse arc
+360	Open half ellipse fitted to the full drag rectangle. Default diameter is the bottom edge. A width of twice the height minus one gives a circular half-arc. Rotate to choose its orientation. Drag spans are limited to 512 cells per axis.
+361	Midpoint octagon outline
+362	Draw an octagon from its center to an edge. The larger X/Z offset defines the radius, matching midpoint hexagons. Radius is limited to 255 cells to keep a symmetric odd diameter.
+363	Filled midpoint octagon
+364	custom polygon
+365	Click to add corners. Click the first corner again or press Enter to finish. Backspace removes the last corner. Escape or right-click cancels while keeping the tool selected. Supports concave polygons; limited to 128 corners and 512 cells per axis.
+366	filled custom polygon
+367	midpoint pentagon
+368	Designate in a pentagon from the center. Drag outward to set its radius; use rotation to change its orientation.
+369	filled midpoint pentagon
+370	Designate in a filled pentagon from the center. Drag outward to set its radius; use rotation to change its orientation.
+371	Rounded rectangles
+372	Rounded rectangle outlines and fills with adjustable corner radius.
+373	Grids
+374	Grids.
+375	Inverse grids
+376	Inverse grids.
+377	Octagons
+378	Arcs
+379	Checkerboards
+380	Pentagons
+381	Hexagons
+382	Custom polygons
+383	Custom sized grids
+384	Custom sized inverse grids
+### MOD: Pick Up And Haul
+385	Allow putting corpses into inventory
+386	Default Off. Only carry those directly in hands instead.
+387	Allow tamed pack animals using their inventory for hauling
+388	Default On. Works best with mods that give backpacks to more animals, like VFME Caravan Packs
+389	Allow hacked mechanoids using their inventory for hauling
+390	Requires What The Hack or similar mods. Default On.
+391	Minimum free inventory space to consider hauling to inventory
+392	Pawns with less free inventory space than defined here just directly use vanilla hauling. 0% makes them always try hauling to inventory, regardless of them having room for more than one potato or not. 100% results in PUAH requiring pawns to be completely naked. Default 20%
+### MOD: Meals On Wheels
+393	Meals On Wheels
+### MOD: Range Finder
+394	Show Weapon Range Hotkey
+395	To show the weapon range, select the pawn, then press this hotkey. If you double-press the key the range will be shown until you press the key again.

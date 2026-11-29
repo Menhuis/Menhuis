@@ -1,0 +1,168 @@
+### MOD: Romance On The Rim
+4367	I sometimes catch myself wondering if this was all a mistake. This marriage unroot my life.
+4368	prideful marriage
+4369	Leaving my colony for this marriage is a significant sacrifice, but I'm proud to be chosen for this role, knowing I'm contributing to a greater good.
+4370	exciting marriage
+4371	This marriage is a step into the unknown, but I'm filled with excitement at the prospect of starting anew.
+4372	marriage apprehension
+4373	What awaits me beyond our borders? Can I find my place in a new community, bound by marriage to someone I've never met?
+4374	marriage duty
+4375	I know this marriage is for the greater good of our colony, but it's hard not to feel like I'm being sacrificed. I'm proud to serve our people, yet I can't shake off the feeling of loss.
+4376	hurtful marriage
+4377	Leaving my friends and family behind is tearing me apart. How can I say goodbye to those I love for a marriage that feels more like a political strategy than a personal choice?
+4378	remarried to {0}
+4379	All the past pain seems small compared to what we've overcome together.
+4380	remarriage
+4381	I respect and love {0} more than ever.
+4382	trade resolved
+4383	Hope is ours at last, though at a steep price.
+4384	trade refused
+4385	What to do now...
+4386	open arms
+4387	This colony, this sanctuary, is where our past sorrows can finally rest.
+4388	a fleeting haven
+4389	This temporary refuge offers us a rare moment of peace and safety. It's a bittersweet feeling, knowing we must leave soon.
+4390	Standing at the closed gates, the rejection stings sharply, a familiar echo of our journey's solitude.
+4391	terrible wedding
+4392	The wedding ceremony was a disaster! The coordination was off, leading to a series of mishaps and an overall disjointed atmosphere.
+4393	underwhelming wedding
+4394	The wedding ceremony felt somewhat underwhelming and lacked any memorable or special moments. The decorations were sparse, lacking in both vibrancy and elegance.
+4395	beautiful wedding
+4396	The wedding ceremony was beautiful. A perfect blend of elegance and charm, it captivated everyone with its heartfelt moments and stunning decor.
+4397	unforgettable wedding
+4398	The wedding ceremony was unforgettable! Every moment was a harmonious blend of beauty and joy, leaving everyone mesmerized by the enchanting and perfectly orchestrated event.
+4399	Plant {0_label}
+### MOD: Performance Optimizer
+4400	UI settings
+4401	Hide resource readout
+4402	Hide bottom button bar
+4403	Hide bottom right overlay buttons
+4404	Minimize alerts readout
+4405	Hide speed buttons
+4406	Disable speed buttons (leave only keybindings)
+4407	Performance & misc. tweaks
+4408	Faster GetComp methods replacement
+4409	Cache text size calculations
+4410	Cache gizmos retrieval from selected objects
+4411	Disable Steam Manager callbacks checks
+4412	Disable plant sway calculations if plant sway is disabled
+4413	Disable sounds completely
+4414	Try to fix duplicate XML nodes errors
+4415	Cache Faction:OfPlayer
+4416	Cache StatWorker_MarketValue:CalculableRecipe
+4417	Cache and throttle settings
+4418	QuestUtility:IsQuestLodger
+4419	PawnUtility:IsTeetotaler
+4420	ExpectationsUtility:CurrentExpectationForPawn
+4421	ExpectationsUtility:CurrentExpectationForMap
+4422	ThoughtHandler:TotalMoodOffset
+4423	MentalBreaker:BreakThresholdMinor
+4424	MentalBreaker:BreakThresholdMajor
+4425	MentalBreaker:BreakThresholdExtreme
+4426	Thing:AmbientTemperature
+4427	Need_Beauty:CurrentInstantBeauty
+4428	IdeoUtility:GetStyleDominance
+4429	JobDriver:CheckCurrentToilEndOrFail
+4430	InspectGizmoGrid:DrawInspectGizmoGridFor GetGizmos
+4431	BuildCopyCommandUtility:FindAllowedDesignator
+4432	GridsUtility:GetRoom
+4433	GridsUtility:Fogged
+4434	PawnCollisionTweenerUtility:PawnCollisionPosOffsetFor
+4435	refresh rate {0}
+4436	throttle rate {0}
+4437	Performance Optimizer mod overview
+4438	Greetings, you have installed Performance Optimizer mod! After that you usually don't need to do anything, but I recommend going into the mod settings, where you can configure everything in the mod. The mod also comes with UI elements hiding (shows on hover), which is disabled by default. If you want some extra FPS/TPS, you can enable them in the mod settings.
+4439	UI hiding key toggle
+4440	One key mode
+4441	Cache Traverse reflections
+4442	Pawn_JobTracker:DetermineNextConstantThinkTreeJob
+4443	JobGiver_ConfigurableHostilityResponse:TryGiveJob
+4444	Pawn:Label
+4445	Pawn:DrawPos
+4446	Building_Door:DoorRotationAt
+4447	Cache HediffDef:PossibleToDevelopImmunityNaturally
+4448	Optimize Thing:Spawned
+4449	Pawn_InteractionsTracker:CurrentSocialMode
+4450	Plant:TickLong
+4451	Building_Door:FreePassage
+4452	GenCelestial:CurCelestialSunGlow
+4453	PlantFallColors:GetFallColorFactor
+4454	GenTemperature:AverageTemperatureAtTileForTwelfth
+4455	Optimize IdeoBuildingPresenceDemand:BuildingPresent
+4456	Cache WorldGrid:LongLatOf
+4457	Precept_RoleMulti:RecacheActivity
+4458	Precept_RoleSingle:RecacheActivity
+4459	SkillRecord:LearnRateFactor
+4460	Frame:WorkToBuild
+4461	Building_Door:TicksToOpenNow
+4462	PawnUtility:IsInvisible
+4463	ForbidUtility:IsForbidden
+4464	Designator:CreateReverseDesignationGizmo
+4465	FormCaravanComp:AnyActiveThreatNow
+4466	Building_Door:ClearReachabilityCache
+4467	CompOverseerSubject:CanGoFeral
+4468	Performance Optimizer
+4469	Keybinds for Performance Optimizer.
+4470	Performance Optimizer first key
+4471	Performance Optimizer second key
+### MOD: Monster Hunter Rimworld Expansion
+4472	blue mushroom
+4473	A mushroom infused with power-enhancing effects. Used in restorative items.
+4474	chillshroom
+4475	This mushroom is a primary ingredient in Cool Drinks.
+4476	adamant seed
+4477	Temporarily raises your defense when ingested by hardening tissue.
+4478	might seed
+4479	Temporarily strengthens your attacks when ingested by improving energy flow.
+4480	nulberry
+4481	A mysterious berry that cures various blights.
+4482	affected by adamant seed
+4483	Defense boosted by ingesting adamant seed.
+4484	affected by might seed
+4485	Attack boosted by ingesting might seed.
+4486	affected by nulberry
+4487	Blights removed by ingesting nulberry.
+4488	affected by mega potion
+4489	mega potion
+4490	Healing from a mega potion.
+4491	affected by potion
+4492	Healing from a potion.
+4493	affected by armorskin
+4494	armorskin
+4495	Defense boosted by armorskin potion.
+4496	affected by mega armorskin
+4497	mega armorskin
+4498	Defense boosted by mega armorskin potion.
+4499	had a cool drink
+4500	Cooled from drinking a cool drink.
+4501	had a hot drink
+4502	Warmed from drinking a hot drink.
+4503	affected by dash juice
+4504	dash juice
+4505	Dulls one's sense of exhaustion and increases movement speed.
+4506	affected by mega dash juice
+4507	mega dash juice
+4508	Lets you run without tiring for longer than regular Dash Juice does.
+4509	affected by demondrug
+4510	demondrug
+4511	Attack boosted by demondrug potion.
+4512	affected by mega demondrug
+4513	mega demondrug
+4514	Attack boosted by mega demondrug potion.
+4515	potion
+4516	An ingestible potion. Restores a small amount of health.
+4517	An ingestible potion. Restores a moderate amount of health.
+4518	nourishing extract
+4519	Can be obtained from certain large monsters. Has the ability to amplify the effects of certain medicines.
+4520	catalyst
+4521	Works with other materials to enhance their effects. Cannot be used by itself.
+4522	An ingestible potion. Boosts your defense by turning your skin as hard as rock.
+4523	An ingestible potion. Boosts your defense even more than a regular armorskin.
+4524	cool drink
+4525	An ingestible potion. Provides temporary relief from extreme heat.
+4526	hot drink
+4527	An ingestible potion. Provides temporary relief from extreme cold.
+4528	dash extract
+4529	A mysterious substance culled from certain monsters that increases endurance.
+4530	Boosts your attack power by filling you with - guess what? - demonic strength.
+4531	Boosts your attack power even more than a regular Demondrug.

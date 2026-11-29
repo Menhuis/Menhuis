@@ -1,0 +1,113 @@
+### MOD: Vanilla Ideology Expanded - Memes and Structures
+3309	There are not enough buildings nearby. I feel unprotected.
+3310	power
+3311	Power should always be sought after.
+3312	Seeking power is an understandable desire.
+3313	It's preferable to be in a position of power.
+3314	divine rule
+3315	My rule is supreme, akin to a god.
+3316	in a position of power
+3317	I feel important and everyone looks up to me.
+3318	i am important
+3319	I feel reasonably important.
+3320	converting a prisoner
+3321	forceful
+3322	People should be forced to follow our beliefs.
+3323	never
+3324	We should never attempt to convert others.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Disables conversion rituals and the convert ability of the moralist role.
+3325	honorable
+3326	Strength and honor can be achieved by raiding other settlements.
+3327	It is shameful to attack or take from those weaker than you.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Any raid will trigger this precept. Even those with a defensive focus such as problem causers. Yes, it's tough.
+3328	participated in raid
+3329	I participated in a raid. Through conquest, we bring honor to our colony.
+3330	recent conquest
+3331	We recently raided another faction. Through conquest, we bring honor to our colony.
+3332	no recent conquest
+3333	It's been far too long since we raided anyone, we should attack a settlement soon.
+3334	I participated in a raid. How could I do that? I'm ashamed.
+3335	We recently raided another faction. This is horrible and brings shame to our colony.
+3336	It's been a long time since we raided anyone. This is as it should be, we are not bullies.
+3337	attacked animal
+3338	Keeping animals captive to consume their flesh and their resources is deeply immoral and should be avoided at all costs. Growing our own fruits and vegetables is a much nobler pursuit.
+3339	nomadic
+3340	A nomad is nothing without their trusty steed. Developing a bond with beasts of burden means traveling this world will never be a lonely endeavour.
+3341	no pen markers around
+3342	We don't even have a pen. Good.
+3343	pen marker around
+3344	We have a pen marker in our colony. Animals shouldn't be kept captive, it's immoral.
+3345	pen markers around
+3346	We have several pen markers in our colony. Animals shouldn't be kept captive, it's immoral.
+3347	factory farming
+3348	We have too many pens, filled with poor animals in cramped conditions. I'm disgusted.
+3349	attacked an animal
+3350	I had to attack an animal, I feel bad about it.
+3351	sowed human food plant
+3352	I sowed a human food plant, food free from cruelty and abuse.
+3353	recreation
+3354	having fun
+3355	Recreation should be enjoyed to the fullest.\n\n<color=#E5E54C>Stats:</color>\n - Colonists gain recreation at 50% the speed when using any Joy buildings.\n - Increases by 50% the mood buff acquired by colonists after a party.
+3356	Recreation is an important part of life.
+3357	disapproved
+3358	Recreation is a waste of time.\n\n<color=#E5E54C>Stats:</color>\n - Colonists get -5 mood for half a day after doing a recreation job.
+3359	waste of time
+3360	Recreation is a waste of time.
+3361	recruiting
+3362	being recruited
+3363	forbidden
+3364	It is wrong to accept any outsiders into our ranks.
+3365	We should never allow ourselves to be recruited by another faction.
+3366	recruit attempt
+3367	interrogation
+3368	A huge ritual bonfire.
+3369	ceremonial suicide
+3370	A ceremonial suicide.
+3371	divine the stars
+3372	A divination ritual.
+3373	incantation
+3374	An incantation. A dark chant to appease the eldritch entities that defy all natural laws.
+3375	insectoid hymn
+3376	An insectoid hymn. The ritual will refresh the cooldown of the insectoid herder's "Construct a Nest" ability. If the ritual gets the best possible result it will make any insectoids currently assaulting the colony flee. Except the Black HIve, those want your blood.
+3377	conversion ritual (leader)
+3378	The leader tries to persuade someone into joining your ideoligion.
+3379	leadership challenge
+3380	A leadership challenge.
+3381	orgy
+3382	An orgy. Participants will ignore any sexual preferences during the event's duration.
+3383	plague festival
+3384	A plague festival.
+3385	slave emancipation
+3386	Cast off your shackles, and should you find us suitable, be welcomed within our community as kin and kith alike. Should you find your new home ill-suited for your needs, we wish you a warm, albeit melancholy goodbye.
+3387	trading fair
+3388	A trading fair.
+3389	violent conversion
+3390	Infidels must either join our cause, or their skulls shall be caved in with a thousand hammers.
+3391	wicker man burning
+3392	A wicker man burning.
+3393	commissar
+3394	A brave and ruthless military tactician who specializes in leading by means of fear and threats. Capable of executing insubordinate pawns in order to motivate the rest.
+3395	A keeper of sacred flame whose primary job is to control pyres, bonfires, and kilns. Respected unanimously by their disciples, they have no qualms extinguishing fires and followers will respect their decisions to do so. All Firekeepers possess the ability to ignite flame sources and cause an explosion.
+3396	keeper of sacred flame
+3397	fleshcrafter
+3398	A veritable anatomical expert capable of excising organs from recently deceased cadavers. Because of organ damage and decay only between one and three organs will be harvested at random and the rest of the corpse will be reduced to meat.
+3399	insectoid herder
+3400	A talented tamer of insectoids. Through study or natural talent these leaders are capable of immediately understanding and controlling insectoid creatures, however, as a sacred bond they are not allowed to partake in any other kinds of work. Insectoid herders can erect insectoid hives as part of a short ritual.
+3401	mechacker
+3402	A brilliant engineer capable of assembling mechanoid effigies. Unlike their lazy counterparts, Mechackers are willing to do all work types. All Mechackers possess the ability to overload and detonate turrets or hostile mechanoids, causing an explosion.
+3403	merchant
+3404	A welcoming and charismatic, though somewhat cutthroat trader, specializes in establishing mercantile routes with other colonies. Can signal for a random friendly faction trade caravan to make a detour directly to the colony every 5 days. Also receives a small bonus to trading prices through sheer charisma.
+3405	nurse
+3406	A dedicated medical professional able to tend to wounds with surgical precision. Possesses the unique ability to hyperfocus on their doctoring patients in times of mass trauma, temporarily suppressing their needs for rest, recreation, or hunger.
+3407	party host
+3408	A most jovial hooligan incapable of understanding that not all times can be party time. A party leader is able to throw an amazing party at any time. However, they will find themselves needing about twice the recreation time as the normal person to be happy on a day-to-day basis.
+3409	second triumvir
+3410	A leader who holds the group together and represents your faction in diplomatic interactions.
+3411	third triumvir
+3412	scars
+3413	To be scarred and continue on is nothing short of an incredible act.
+3414	disgusting
+3415	A body marked with scars is disgusting.
+3416	faintly scarred
+3417	scarred
+3418	heavily scarred
+3419	extremely scarred
+3420	innumerable battlefield scars

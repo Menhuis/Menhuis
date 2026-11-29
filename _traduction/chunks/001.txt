@@ -1,0 +1,83 @@
+### MOD: Dinosauria
+146	The tanned skin of a smaller sized pterosaur. Very light, this type of skin insulates very poorly.
+147	theropod leather
+148	Thick leather partially covered in scales and dino-fuzz. Harvested from a large theropod, this thick skin insulates and protects very well.
+149	sauropod leather
+150	Very thick leather from a gigantic sauropod. This thick skin insulates and protects very well.
+151	redhide
+152	Thick scaly leather harvested from a carnotaurus. This skin, despite its thickness, keeps the wearer quite cool, while offering good  protection.
+153	tyrannosaurus leather
+154	Strong leather, almost as strong as the animal it came from. It's definitely prestigious to wear anything made out of tyrannosaurus leather, as a legacy of the hunt. This leather particularly insulates well against cold.
+155	spinosaurus leather
+156	Strong leather, almost as strong as the animal it came from. It's definitely prestigious to wear anything made out of spinosaurus leather, as a legacy of the hunt. This leather particularly insulates well against heat.
+157	bluefuzz
+158	Strong leather obtained from skinning a Yutyrannus, covered in dino-fuzz of various densities, which are simply stage-one and stage-two dinosaur feathers. This leather particularly insulates well against the cold.
+159	armored dinosaur hide
+160	Super strong leather obtained from a heavily armored dinosaur, such as an ankylosaurus or a minmi.
+161	theropod
+162	left lung
+163	right lung
+164	left kidney
+165	right kidney
+166	left eye
+167	right eye
+168	left leg
+169	left foot
+170	right leg
+171	right foot
+172	left claw
+173	right claw
+174	knucklehead
+175	bipedal runner
+176	bipedal other dinosaurs
+177	left shoulder
+178	left arm
+179	left front claw
+180	right shoulder
+181	right arm
+182	right front claw
+183	bird mimic
+184	left foot claw
+185	right foot claw
+186	ceratopsid
+187	left horn
+188	right horn
+189	front horn
+190	front left leg
+191	front left foot
+192	front right leg
+193	front right foot
+194	rear left leg
+195	rear left foot
+196	rear right leg
+197	rear right foot
+198	sauropod
+199	thyreophorae with spikes
+200	thyreophorae with club
+201	tail
+202	arm claws
+203	sickle claws
+204	crest
+205	spikes
+206	club
+207	skull dome
+208	sickle claw
+209	claw
+210	tyrannosaurus rex
+211	Long extinct theropods, brought back to life as a part of the Dinosaur Revival Project.\n\nThe king of the tyrants; that's the name the earliest of paleontologists deemed suitable for this gigantic beast. A true carnivore, with hind legs clearly made for running, a massive head balanced by a long, thick tail, the T-Rex was one of the largest theropods of its time. It has been debated extensively if this beast was actually a scavenger rather than a predator, or whether it was covered in feathers or scales, but the DNA samples replicated for the reintroduction of the species to the Rimworlds most definitely turned this beast into a scale-covered hunter, putting an end to the debate forever.
+212	teeth
+213	yutyrannus
+214	Long extinct theropods, brought back to life as a part of the Dinosaur Revival Project.\n\nA genus of the tyrannosaurid dinosaurs, the Yutyrannus is unique in the sense that it has at least three nearly complete fossils recovered during the 20th and early 21st Centuries. The oldest known specimen had an estimated lenght of 9 meters (about 30 ft.). Similar to its other Coelurosaurian cousins (which includes modern birds, by the way), the Yutyrannus sported feathers. In fact, it was the largest species which had direct fossil evidence towards the existence of feathers; the Yutyrannus was mostly covered in what is referred to as filamentous "stage 1" feathers.
+215	carnotaurus
+216	Long extinct theropods, brought back to life as a part of the Dinosaur Revival Project.\n\nWith a set of menacing teeth and two horns sticking from the top of its head, the Carnotaurus surely was a confusing specimen when first discovered. Literally named "meat-eating bull", the Carnotaurus is a cousin of the famed Tyrannosaurus Rex, although much smaller. Its jaw was capable of quick bites in a rapid succession, but not necessarily as strong as that of its larger cousins. It probably swallowed its prey as a whole due to the unusual flexibility of its jaw, similar to snakes. The true purpose of the horns are not known, but it's speculated that they may have been used to headbutt rival members of the same species (although nobody beats pachycephalosaurus in that department).
+217	allosaurus
+218	Long extinct theropods, brought back to life as a part of the Dinosaur Revival Project.\n\nBefore the Tyrannosaurids existed, the Allosaurus was the king among predators of its time. Having originally existed during the Late Jurassic period, these beasts probably came in constant contact with the Stegosaurus and Diplodocus. Its skull was large and equipped with dozens of sharp, serrated teeth, capable of tearing through the thick skin of large sauropods. Perhaps it was the Allosaurids which caused the Sauropods to grow so large in size. These relentless predators were quite well distributed, with fossils of its subspecies popping up everywhere from Africa to Asia and the Americas.
+219	spinosaurus
+220	Long extinct theropods, brought back to life as a part of the Dinosaur Revival Project.\n\nWhat the T-Rex and its cousins were for the Americas, the Spinosaurus was for what is today North Africa. With an elongated crocodilian skull, two arms that have not yet deteriorated into small seemingly useless limbs, and a huge fan-like spinal crest, the Spinosaurus was most certainly built to survive in an acquatic biome. With its name literally meaning "spine lizard", it was theorized for long that the spinal fan-sail was to collect heat from sunlight during times of rest. Other theories suggest that the spines were actually covered in fat rather than being connected via skin, and that the animal actually had a hump-back appearance instead of adorning a decorative dorsal-sail.
+221	baryonyx
+222	Long extinct theropods, brought back to life as a part of the Dinosaur Revival Project.\n\nThese monstrosities of the Early Cretaceous period quite possibly lived in shallow swamplands and alongside riverbeds, since the elongated jaw and needle-like teeth suggest that this animal mostly had a fish-heavy diet. While not completely aquatic, the Baryonyx possibly knew how to swim. As is the common feature of theropods, this beast was probably bipedal, with the front legs being strong enough for the beast to maintain a quadrupedal posture, or even locomotion when necessary. Similar to crocodiles and hippos, these animals probably spent the majority of the day in water, despite still being primarily land vertebrates.
+223	ankylosaurus
+224	Long extinct armored dinosaur, brought back to life as a part of the Dinosaur Revival Project.\n\nThe ankylosaurus was a walking, breathing tank, covered in bony armor embedded to its skin, with only small patches left unprotected. The name literally means 'stiff lizard', not a nickname given due to the animal's social awkwardness, and possibly required really determined huge theropods to down one. The upper part of its skull was completely covered in said armor, along with spikes protruding from its jaw, and a bony club at the end of its tail, which the beast probably used to defend itself against predators. Similar to all other heavily-armored animals that have existed throughout history, the ankyulosaurus was also a herbivore.
+225	head
+226	minmi
+227	Long extinct armored dinosaur, brought back to life as a part of the Dinosaur Revival Project.\n\nThe Minmi (no, not mini-me, unless you're an Ankylosaurus) was an armored dinosaur the size of a deer. It lived in Cretaceous Australia as a peaceful herbivore. Only standing about 3 meters in length and at most 300-400 kg in weight, this relatively small creature had the longest leg to body proportion among the ankylosaurids, which it probably used in its advantage to hide within the bushes by simply kneeling, in order not to be turned around by predators to expose its belly.

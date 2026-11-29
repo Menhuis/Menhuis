@@ -1,0 +1,201 @@
+### MOD: Vanilla Weapons Expanded
+1203	worn rifling
+1204	The spiral grooves inside this weapon's barrel have been worn smooth by overuse. It is significantly less accurate at all ranges.
+1205	grit-clogged
+1206	The internal mechanism is filled with sand, dirt, or dried grease. It cycles sluggishly, significantly increasing the time between shots.
+1207	heavy scrap
+1208	This weapon has been repaired using heavy, improper scrap metal components. It is cumbersome to carry and takes much longer to aim.
+1209	training conversion
+1210	This weapon has been permanently modified to fire non-lethal blunt pellets for target practice. While it causes pain and bruising, it lacks the stopping power and penetration to be useful in a real firefight.
+1211	janky
+1212	This weapon's internal mechanisms are loose and poorly fitted. It suffers from inconsistent cycling issues, meaning the cooldown duration is completely randomized after every single burst.
+1213	recoil-Op mechanism
+1214	This weapon fires a rapid 3-round burst. The uncontrollable recoil limits the weapon's effective range and severely reduces accuracy at medium and long distances.
+1215	buntline barrel
+1216	This weapon features an extended barrel that significantly increases range and accuracy. However, the added weight makes the weapon slower to aim.
+1217	snake-shot loads
+1218	This weapon fires spread-shot pellets instead of solid slugs. It provides a major accuracy boost at close range, but deals less damage and has zero armor penetration.
+1219	top-break action
+1220	This weapon features a hinged frame that breaks open for rapid casing ejection. It reloads significantly faster than a standard model, but the mechanism makes the weapon fragile and prone to breaking.
+1221	uranium slug
+1222	This weapon fires ultra-dense uranium slugs, giving it immense armor-penetrating capabilities, though the heavy recoil increases the time between shots.
+1223	straight-pull action
+1224	This weapon uses a linear bolt mechanism to drastically reduce cooldown time, though it compromises long-range stability.
+1225	acceleration rail
+1226	Retrofitted with a pulse-charge rail system, this weapon fires a single, high-velocity energy bolt that drastically improves damage and armor penetration.
+1227	canted iron sights
+1228	This weapon includes a secondary sight mounted at a 45-degree angle, allowing the sniper to effectively engage targets at close range without using the scope.
+1229	fixed tele-lens
+1230	This weapon is fitted with extreme magnification optics that significantly extend effective range but render the weapon completely unable to target enemies within a large minimum radius.
+1231	This weapon has had non-essential metal drilled out to drastically reduce weight. It increases the user's movement speed, but the structural integrity is compromised, lowering the weapon's maximum durability.
+1232	weighted stock
+1233	This weapon features a reinforced, heavy stock designed for bludgeoning. It significantly increases melee damage and stun chance, but the added weight increases aiming time.
+1234	ported barrel
+1235	This weapon has gas vents drilled near the muzzle to counteract recoil. It reduces the cooldown time between shots, allowing for faster sustained fire, but slightly reduces maximum range.
+1236	This weapon is fitted with self-illuminating sights. It provides a consistent accuracy increase across all ranges, particularly useful in poor lighting conditions.
+1237	match trigger
+1238	This weapon features a finely tuned, sensitive trigger mechanism. It improves accuracy at medium and long ranges, but requires a deliberate, gentle squeeze, which slightly increases aiming time.
+1239	fire selector
+1240	This weapon has been modified to fire controlled, semi-automatic shots rather than fully automatic sprays. It fires fewer shots per burst, but gains a massive accuracy boost at medium and long ranges.
+1241	akimbo
+1242	This weapon is paired with a matching duplicate, allowing the colonist to dual-wield. It doubles the number of rounds fired in a burst and doubles the fire rate, but aiming two weapons simultaneously significantly reduces accuracy.
+1243	fire disruptor flare
+1244	Fire a disruptor flare over a medium distance. Can be reloaded using bioferrite.
+1245	fire shotgun
+1246	Fire a blast of buckshot from the underslung shotgun.
+1247	weapon with deserter markings
+### MOD: Map Wide Orbital Trade Beacon
+1248	Map Wide Trade Beacon
+1249	Logarithmic Power Consumption
+1250	Include outside of base
+### MOD: Character Editor
+1251	entering grave.
+1252	bodysize05
+1253	bodysize06
+1254	bodysize07
+1255	bodysize08
+1256	bodysize09
+1257	bodysize10
+1258	bodysize11
+1259	bodysize12
+1260	bodysize13
+1261	bodysize14
+1262	bodysize15
+1263	bodysize16
+1264	bodysize17
+1265	bodysize18
+1266	bodysize19
+1267	bodysize20
+1268	bodysize30
+1269	bodysize40
+1270	special
+1271	Bodysize 05
+1272	Bodysize 06
+1273	Bodysize 07
+1274	Bodysize 08
+1275	Bodysize 09
+1276	Bodysize 10
+1277	Bodysize 11
+1278	Bodysize 12
+1279	Bodysize 13
+1280	Bodysize 14
+1281	Bodysize 15
+1282	Bodysize 16
+1283	Bodysize 17
+1284	Bodysize 18
+1285	Bodysize 19
+1286	Bodysize 20
+1287	Bodysize 30
+1288	Bodysize 40
+### MOD: Vanilla Hair Expanded
+1289	Vanilla Hair Expanded
+1290	Whether or not beards are rendered on pawns.
+1291	Change hairstyle
+1292	Hairstyles
+1293	Beards
+1294	Colour sliders
+1295	Colours tied
+1296	gangster
+1297	maniac
+1298	midlife
+1299	gentleman
+1300	willow
+1301	strongman
+1302	bereaved
+1303	librarian
+1304	buzzcut
+1305	faux hawk
+1306	high top
+1307	small afro
+1308	slicked
+1309	vile
+1310	oskar
+1311	slicked short
+1312	smith
+1313	regal
+1314	braid
+1315	messy
+1316	part
+1317	quaf
+1318	slick
+1319	fox
+1320	long
+1321	pin up
+1322	side braid
+1323	two tails
+1324	beautiful
+1325	brave
+1326	festive
+1327	hideout
+1328	long afro
+1329	dean
+1330	sam
+1331	farmboy
+1332	senator
+1333	smuggler
+1334	celebrity
+1335	flat afro
+1336	karen
+1337	long ponytail
+1338	sad
+1339	annointed
+1340	chosen
+1341	distinguished
+1342	hardened
+1343	monk
+1344	mother
+1345	princess
+1346	queen
+1347	unkept
+1348	widow
+1349	sanchez
+1350	mortimer
+1351	summer
+1352	jerry
+1353	beth
+1354	dapp
+1355	connor
+1356	flak
+1357	shelby
+1358	blinder
+1359	mohawk
+1360	dusk
+1361	faerie
+1362	cyberpunk
+1363	raider
+1364	private
+1365	sarge
+1366	corporal
+1367	general
+1368	abigail
+1369	bill
+1370	dutch
+1371	grimshaw
+1372	marston
+1373	micah
+1374	pearson
+1375	aslaug
+1376	erik
+1377	bjorn
+1378	egil
+1379	freydis
+1380	frida
+1381	gunnar
+1382	halfdan
+1383	harald
+1384	helga
+1385	lagertha
+1386	ragnar
+1387	sigurd
+1388	ulfrik
+1389	dreadlock
+1390	mystic
+1391	straight
+1392	twisted
+1393	wrap
+1394	barren
+1395	battle braids
+1396	scorpion king
+1397	tufthawk
+1398	wilderness
+1399	braided hawk

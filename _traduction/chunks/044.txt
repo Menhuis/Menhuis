@@ -1,0 +1,71 @@
+### MOD: Vanilla Psycasts Expanded
+5128	word of fear
+5129	Induces panic by overloading their flight response system for a duration scaling with their psychic sensitivity. Considered a hostile action.
+5130	Psychically induces randomized mass necrosis in a target, exposing the afflicted body parts to infection and inducing vomiting. Duration scales with the target’s psychic sensitivity and is an overtly hostile action.
+5131	steal vitality
+5132	Siphons vitality from a nearby source, transferring the target’s natural healing factor, movement speed, and consciousness to the caster for a full day. Considered an overtly hostile action.
+5133	paralysis pulse
+5134	Emits a cloud of black particles from the caster, which afflicts all, caster included, within the area with paralytic abasia for a full day. The radius scales with the caster’s psychic sensitivity.
+5135	corpsetalk
+5136	Target a corpse and temporarily appropriate the victim’s skills to make up for the caster’s deficiencies. Effect lasts for a season before returning to normal.
+5137	Coats the caster in a layer of temporary psychic atrophy, allowing them to walk through structures unimpeded and without damaging anything. Duration scales with the caster’s psychic sensitivity.
+5138	consume bodies
+5139	Psychically strips all remaining life force from nearby humanoid corpses and stores the essence as a permanent stacking buffer to neural heat.
+5140	deathshield
+5141	Locks the touched target’s life force in place for a day, preventing them from dying. After this period, they can die from accumulated wounds, blood loss, or missing limbs or organs.
+5142	enthrall
+5143	Psychically strips the deceased target’s life force and infuses it directly into their bones, animating them for a full day. The only remaining instinct is to inflict pain on the caster’s enemies.
+5144	resurrect
+5145	By sacrificing a natural finger, the caster is able to imitate the effects of resurrector mech serum on any non-dessicated corpse, the psychic energy repairing broken-down tissues and kickstarting the body back to life. The target will be incapacitated and their allegiances will remain the same. The less preserved the body is, the more likely the target is to suffer from negative side effects. The long, intense concentration ends with the caster falling into a coma.
+5146	Gives the targeted pawn a nictitating membrane that allows them to see equally well in darkness and daytime. Duration scales with the target's psychic sensitivity.
+5147	Select a target area to generate an orb of completely obfuscating darkness, the duration scaling with the caster’s psychic sensitivity. All vision is blocked and any attacks within or passing through will miss entirely.
+5148	obscure
+5149	Creates a field of optical disharmony around the caster, causing affected allies standing in darkness to be completely invisible. Attacking breaks the illusion.
+5150	eclipse
+5151	By strategically placing an orb of obfuscating darkness high in the sky, the caster can effectively cause a spontaneous eclipse.
+5152	shadowskip
+5153	Linking the caster with their own shadow allows them to teleport themselves to an area of darkness, even if they can’t see the location.
+5154	Creates a localized field of optical disharmony to travel and remain in a desired location, with a duration scaling with psychic sensitivity. The illusion will draw the ire of all enemies.
+5155	Emitting particles of absorptive darkness allows the caster to augment their psychic sensitivity, which scales inversely with the local light level.
+5156	intensify shadows
+5157	Links the caster’s shadow with the shade and infuses it with obfuscating darkness, plummeting all areas on the map with less than 50% light levels into pitch darkness. Duration scales with the caster’s psychic sensitivity.
+5158	assassinate
+5159	Links the caster’s shadow to a target in dark areas, allowing them to skip back and forth multiple times to attack in melee. The amount of hits depends on the caster’s psychic sensitivity.
+5160	nightstep
+5161	Briefly links nearby allies to a distant colonist’s shadow to instantly teleport them, even across the planet as long as they are not overburdened. Can only be cast at night and temporarily stuns the caster.
+5162	painblock
+5163	Severely limit pain pathways in the target's brain for a couple of minutes. This can allow a person to move and act even with grievous injuries which would normally incapacitate them.
+5164	word of healing
+5165	Psychically stimulates a person’s regenerative capabilities into overdrive, effectively tripling their natural healing factor for a few days.
+5166	stabilize
+5167	Temporarily puts the target’s cardiovascular system in stasis, which prevents them from bleeding out for a time, scaling with the psychic sensitivity of the caster.
+5168	word of immunity
+5169	Psychically stimulates a person’s immune system into overdrive, effectively nearly doubling their immunity gain speed for a few days.
+5170	overshield
+5171	Generate a spherical skipgate on a target that sends all incoming ground-level projectiles to some distant place, the duration scaling with the target’s psychic sensitivity. People and items are not affected.
+5172	focus
+5173	Psychically focus the target's mind for a minute, boosting their sight, hearing and moving capacities.
+5174	skipshield
+5175	Generate a spherical skipgate that sends all incoming and outgoing ground-level projectiles to some distant place. People and items are not affected. Duration scales with psychic sensitivity of the caster.
+5176	invisibility
+5177	Psychically manipulate the visual centers of everyone nearby, rendering them unable to perceive a particular individual for a short time.
+5178	regrow limbs
+5179	Induces a psychic, regenerative coma in the target that lasts for a full day. The psychic energy assists the target by slowly regrowing any missing limbs.
+5180	Generate a spherical skipgate around the caster that sends all incoming ground-level projectiles to some distant place, lasting as long as they can manage the heat accumulation. People and items are not affected. It takes immense concentration to hold, as such the caster needs to be mindful of their steps.
+5181	solar pinhole
+5182	Generate a microscopic skipgate linked to the core of a nearby star for a few days. Solar material leaks through the pinprick in spacetime, illuminating and warming the surrounding area until it closes. The light is enough to work by, but not enough to grow plants.
+5183	chunk skip
+5184	Skip the 5 chunks of rock or slag to scatter them near the target point. This is useful for producing cover during offensive operations.
+5185	waterskip
+5186	Douse a target in water, extinguishing fires and shorting any electrical structures. The water is archotechnologically skipped from distant bodies of water or underground aquifers, with the amount skipped scaling with psychic sensitivity.
+5187	chaos skip
+5188	Teleport the target to a random position from where he started, the distance scaling with the caster’s psychic sensitivity. Stuns the target for a second and is considered a hostile action.
+5189	skip
+5190	Teleport the target to a desired position, the distance scaling with the caster’s psychic sensitivity, from his starting point. This is considered a hostile action.
+5191	wall raise
+5192	Form a temporary wall by skipping rubble and soil up from deep under the ground. Decent range and useful in blocking line of sight and movement for a few hours.
+5193	smokepop
+5194	Skip dust particles up from under the ground surface to form a thick cloud. This reduces the accuracy of any shot fired through it, and prevents turrets from locking on entirely.
+5195	mass chaos skip
+5196	Skip everyone near a target point to a random location nearby. Considered a nuisance as it can put allies in danger.
+5197	Creates an opening to a network of skipgates which can be placed in any location with a permanent presence. The network is tied to a group’s collective consciousness, allowing others to use it and different psycasters can add to it. However, the entry points are sensitive to physical disturbances which can cause them to collapse.

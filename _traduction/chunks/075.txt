@@ -1,0 +1,45 @@
+### MOD: Better Workbench Management
+8869	Match input ingredients
+8870	Only items made from ingredients in input ingredients filter (on rightmost column) will count towards target
+8871	Count corpse clothes
+8872	Include corpse worn clothing in item count
+8873	Count when away
+8874	Also count items on any colonist or animal sent on a caravan, in transport pods, in cryptosleep chambers, or otherwise unavailable
+8875	Count additional items
+8876	Also count these products:
+8877	Count installed items
+8878	Also count items that have been installed as a building
+8879	Open previous bill in workbench
+8880	Open next bill in workbench
+8881	Do until X
+8882	Use Details to change linked bill mode
+8883	Copy All
+8884	Copy all bills in this workbench
+8885	Paste All
+8886	Paste
+8887	Paste copied bill(s) as new bill(s) here.
+8888	Paste Link
+8889	Paste copied bill(s) and link them back to original(s). Changes will be mirrored to all connected bills.
+8890	Found old Bill
+8891	migrating to new format
+8892	Automatically open bills and storage tabs
+8893	When a workbench (or stockpile) is selected, its bills (or storage) tab will be opened immediately
+8894	Show item count in filter
+8895	Shows item counts in ingredients tab in bill details
+8896	Drag to reorder bills
+8897	If you find it conflicting with other mods, you can disable the 'drag to reorder bills' functionality in workbench overview
+8898	Paste all settings (except output product) from copied bill into this one
+8899	Mirror suspended status
+8900	If enabled, when a linked bill is suspended or unsuspended, all linked bills will take on the same status. (Note: Toggling this setting to True will trigger synchronisation on all linked jobs)
+8901	Drop on floor by default
+8902	New bills will default to "Drop on floor" instead of "Take to best stockpile".
+8903	Show extra UI buttons
+8904	Show buttons that let you set "target count" and "resume level" values in bill details via the keyboard. Disable if you have a mod or language that causes these buttons to become misplaced.
+8905	Count resources outside stockpiles
+8906	A bug in the vanilla game prevents "resource items" (e.g. meals and medicine) from being counted if they are not in stockpiles. Enable this option to fix that, or disable if you are using another mod to do that.
+8907	Count resources carried by non-humans
+8908	A bug in the vanilla game prevents "resource items" (e.g. meals and medicine) from being counted if they are carried by non-humans, such as hauling animals or mechs, or animals leaving in a caravan. Enable this option to fix that.
+8909	Restrict workbench
+8910	Apply the restriction of this bill to all bills in the workbench
+8911	Count inventory (Pick up and Haul compatibility)
+8912	Count items pawn have in their inventory or carried by them. This is a compatibility option for Pickup and Haul.

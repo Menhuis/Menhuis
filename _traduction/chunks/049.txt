@@ -1,0 +1,130 @@
+### MOD: Research Reinvented
+5520	[Prototype]
+5521	Prototype
+5522	[Experimental]
+5523	Experimental
+5524	Equivalent research bench
+5525	This kit provides portable versions of the tools avaiable at this type of research bench.
+5526	Equivalent research facilities
+5527	This kit provives portable versions of these research facilities.
+5528	Remote connection facility
+5529	Establishes connection to research benches (and their networked facilities) through this facility.
+5530	Research speed factor (via uplink)
+5531	Research speed multiplier provided by remote connection to the research facility.
+5532	Category finished
+5533	Global config
+5534	Category presets
+5535	Category config
+5536	Mod integrations
+5537	Configure global Research Reinvented settings.
+5538	Select a preset of research point distribution between opportunity categories.
+5539	Configure individual research opportunity categories.
+5540	Display and configure optional integrations with other mods.
+5541	Changes in settings. Regenerate?
+5542	Clear all currently generated opportunities? This will NOT reset research progress!
+5543	Changes made here will not correctly apply to research projects already started (including progress gained from reading schematics).\nIf you are currently in game you will be prompted for applying a fix after closing this window, otherwise a fix button will be available in the in-game menu after loading a save with older settings.\n(The fix is not applied automatically in case you want to avoid accidentally double-dipping).
+5544	Show progress motes
+5545	When enabled, motes (floating messages) will briefly appear above pawns that have made significant research progress.
+5546	Research window defaults to compact mode
+5547	When enabled, the research opportunities list window will default to compact mode.
+5548	Allow field research without research kit
+5549	When enabled, field research can be performed without any research kit for research projects that only require a simple research table/kit.
+5550	Allow field research without kit for neolithic technologies
+5551	When enabled, field research can be performed without any research kit for research projects that are of neolithic tech level.
+5552	Disable prototype bill cancellation
+5553	Some people experience issues where switching or finishing research results in cancelled construction or bills. Toggle this setting on to disable the function responsible - note that you will be able to exploit prototype bills/constructions by switching research!
+5554	Enable prisoner knowledge extraction by default
+5555	If enabled, all new prisoners have knowledge extraction automatically enabled.
+5556	Select category
+5557	Category enabled
+5558	Toggle this to disable this category of research opportunities entirely.
+5559	Available at overall progress
+5560	Controls during which phase of research is this category available.
+5561	Static importance
+5562	Importance of this category based solely on the project itself used when calculating how many research points will be distributed to this category.
+5563	Importance
+5564	Importance of this category relative to others used when calculating how many research points will be distributed to this category.
+5565	Importance counted
+5566	Importance of this category relative to others used when calculating how many research points will be distributed to other categories. Must be smaller or equal to the actual importance multiplier.
+5567	Target iterations
+5568	The maximum individual opportunities required to fully complete this category.
+5569	Infinite overflow
+5570	Allow research in this category to always continue if there are more opportunities of this type available.
+5571	Research speed multiplier
+5572	Opportunities of this category will have their research speed multiplied by the set percentage.
+5573	Total target fraction multiplier
+5574	Research speed
+5575	Reset to preset default
+5576	{0} patch active.
+5577	{0} patch failed.
+5578	{0} not detected.
+5579	Combat Extended
+5580	Dubs Mint Menus
+5581	Humanoid Alien Races detected.
+5582	Research Data detected.
+5583	Compatability mode
+5584	Theory only
+5585	Research Data "fuel" will only be needed and consumed by theory research.
+5586	All research
+5587	Research Data "fuel" will be needed and consumed by any research done at a research bench.
+5588	Enable debug mode
+5589	When enabled, various developer printouts and visuals will be active.
+5590	Target fraction multiplier
+5591	The generated opportunities try to split the research cost of the project according to the relative fraction sizes of categories, depending on this value.
+5592	Extra fraction multiplier
+5593	Additional research allowed for this category that is not included in the initial fraction assigned to it.
+5594	Research Data not detected.
+5595	satchel
+5596	simple field research kit
+5597	This basic field research kit contains the tools necessary to perform research in the field, where a researcher does not have access to a full-sized research bench.
+5598	field research kit
+5599	This advanced field research kit contains the tools necessary to perform research in the field, where a researcher does not have access to a full-sized research bench. The advanced tools in this kit allow researching technologies that would ordinarily require a hi-tech research bench.
+5600	field research analyzer-kit
+5601	This advanced field research kit contains the tools necessary to perform research in the field, where a researcher does not have access to a full-sized research bench. The advanced tools in this kit allow researching technologies that would ordinarily require a hi-tech research bench. An expansion module contains a portable microanalyzer.
+5602	remote field research kit
+5603	This advanced field research kit contains the tools necessary to perform research in the field, where a researcher does not have access to a full-sized research bench. The advanced tools in this kit allow researching technologies that would ordinarily require a hi-tech research bench. An expansion module contains an uplink system that allows remote usage of local research benches by connecting to their microanalyzer.
+5604	examining {0}.
+5605	examining {0} at {1}.
+5606	analysing terrain.
+5607	researching.
+5608	interrogating {0}.
+5609	learning at {0}.
+5610	project
+5611	Manage current research project.
+5612	knowledge extraction
+5613	Extract useful knowledge relating to current research project.
+5614	field research speed multiplier
+5615	Affects how fast this person performs research in the field.
+5616	analyse
+5617	analyse in place
+5618	analyse terrain
+5619	learn from allies
+5620	learn
+5621	do research
+5622	research
+5623	applied science
+5624	Theoretical research is disabled. Progress requires experimentation.
+5625	blank slate
+5626	A settings preset with no defaults set.
+5627	default
+5628	Default settings preset. Research will be faster if your colony is well-organized and has an adequate supply of research subjects, and slower if not.
+5629	full steam ahead
+5630	Faster research settings preset.
+5631	the information superhighway
+5632	Fastest research settings preset.
+5633	holywood science
+5634	Research whatever is available at the same speed, with no restrictions on required amounts or variable research speed. Focused on aesthetics over complex mechanics.
+5635	science marches on
+5636	No limit on research gained by prototyping or reverse engineering. Theoretical research speed greatly decreased.
+5637	peer reviewed
+5638	A slower, vanilla-like research speed settings preset.
+5639	vanilla
+5640	A settings preset that behaves nearly identically to vanilla Rimworld.
+5641	talk about science
+5642	extract knowledge
+5643	share knowledge
+5644	note knowledge
+5645	theory
+5646	Theoretical or abstract research.
+5647	corpus familiarization
+5648	Study of preexisting recorded knowledge, such as schematics or techprints.

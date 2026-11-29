@@ -1,0 +1,96 @@
+### MOD: Dubs Performance Analyzer
+2147	Runs every {0} {1}.
+2148	1 spike in the last {0} {1}: worst {2} ms, usual run {3} ms.
+2149	{0} spikes in the last {1} {2}: worst {3} ms, usual run {4} ms.
+2150	These are well above its usual run, so the interval doesn't explain them.
+2151	Each run takes about {0} ms. That's normal for this method, but it causes a regular hitch.
+2152	Each run takes about {0} ms, so its time comes in bursts. That's expected.
+2153	Trace callers
+2154	Record which code paths call this method, sample by sample, so you can click a point below and see who made the calls in it. Ticking it again starts a fresh recording.
+2155	Tracing {0}: {1} stacks captured, {2} different paths. Pause the analyzer to hold the samples still.
+2156	Stopped: {0} stacks captured, {1} different paths.
+2157	Tick 'Trace callers' to start recording.
+2158	Drag to resize the samples and the stacks below them.
+2159	Click a sample to see its stacks, scroll to zoom at the mouse, drag to pan
+2160	Selected: {0} ago (click it again to show all)
+2161	{0} {1} ago: {2} ms, {3} calls
+2162	No stacks recorded for this sample.
+2163	Click to see who made these calls.
+2164	Sample {0} {1} ago: {2} calls
+2165	on {0}
+2166	split by caller from sampled stacks
+2167	All recorded samples
+2168	All recorded samples, calls on {0}
+2169	No stacks were recorded for the selected sample
+2170	Called from
+2171	Mod
+2172	Each row is one distinct call path into this method. Every call is counted. When a sample has many calls, stacks are captured for the first 128 and then for every 2nd, 4th, 8th... call, and each captured stack counts for the calls it stands for, so the split between callers is then an estimate that adds up to the real total. When the row you selected is one type of a shared method (such as Pawn under Tick Things), only calls on that type are recorded. Called from is the method that made the call. Patches counts the Harmony patches on every method along the path. Click a row to see its full call stack.
+2173	Select a row to see its full call stack
+2174	Full call stack, nearest caller first. Click a method to profile it
+2175	Profile {0} (Custom {1})
+2176	Profile the methods {0} calls (Custom {1})
+2177	Profile the Harmony patches on {0} (Custom {1})
+2178	Copy
+2179	Open in dnSpy
+2180	Unknown mod
+2181	All of this mod's rows. The values are the totals of its rows, and the groups follow the column you sort by. Click to collapse or expand.
+2182	Dubs Performance Analyzer
+2183	Keybinds for Dubs Performance Analyzer.
+2184	Restart game
+2185	Toggle Alerts
+2186	Open Analyzer.
+### MOD: Vanilla Plants Expanded
+2187	Plums drying
+2188	These plums are frozen and will not dry into prunes
+2189	These plums are refrigerated and will not dry into prunes as fast as they could (dries in {0})
+2190	These plums are drying into prunes correctly (dries in {0})
+2191	apples
+2192	Glossy, red apples. Apples have been used as snacking food, a dessert ingredient, and brewed into cider since early mankind.
+2193	peaches
+2194	An edible juicy fruit called peach or nectarine. A ripe peach will have a fragrant aroma and be delicious eaten fresh out of hand.
+2195	cherries
+2196	Tiny purple-red sweet cherries. Cherries are notable for requiring a brief freezing season, as such they quickly became a favorite among northern occidental cultures.
+2197	plums
+2198	A smooth-skinned purple fruit. Many cultures dry-age plums into prunes for long-term preservation. Instead of rotting, once the 15 days have passed the plums will dry into prunes, which are considered preserved food.
+2199	prunes
+2200	Dried plums. Prunes take a very long time to deteriorate.
+2201	pears
+2202	Crispy green pears. While at first similar to apples, pears are slightly more fibrous and less sweet.
+2203	prickly pears
+2204	Pink, melon-like edible fruits, used historically for both snacking as well as medicine by desert natives.
+2205	bearberries
+2206	These are small, pink berries known as bearberries. While raw bearberries possess an acidic and bland taste, after cooking a natural sweetness comes through and the results can be much more palatable.
+2207	bananas
+2208	Yellow, elongated berries, easily peeled to reveal a deeply sweet, nearly mushy flesh inside. They have been a favorite of both humans and other primates across the tropics for millenia.
+2209	oranges
+2210	Spherical and perforated, oranges are notoriously annoying to peel and quite pulpy, but known as one of the absolute juiciest fruits with a bright tang and sour aftertaste.
+2211	onions
+2212	An edible bulb of pungent, savory taste and smell with almost as many varieties as cooking applications.
+2213	pumpkins
+2214	Technically a giant berry, pumpkins are renowned for being trivial to both sow and harvest.
+2215	peppers
+2216	Tiny, spicy, crimson pods often used in sauces, relishes, or powders. While the flavor itself is mild the capsaicin contained inside means humans find them oddly addicting, if painful when consumed in mass. Animals are known to avoid eating the plant entirely.
+2217	peas
+2218	Spherical green seeds tucked safely away in a fleshy pod. Peas are notable for having potentially long shelf-lives when dried properly.
+2219	eggplants
+2220	A bulbous purple fruit of the nightshade family. Eggplant is rarely served as a side, generally filling the role of the main component of the dish.
+2221	cabbages
+2222	A somewhat hardy, leafy green vegetable, often chopped and then fermented or stewed.
+2223	beets
+2224	An herb-like vegetable widely cultivated for humans and livestock alike, notably nutritious and historically used in dye making.
+2225	tomatoes
+2226	A series of juicy, glossy red fruits attached by vine, used commonly as a vegetable. Strong stewing releases natural sugars and mellows out acids contained within.
+2227	tilled soil
+2228	Tillage is the agricultural preparation of soil by mechanical agitation of various types, increasing terrain fertility. Tilling soil can only be done on normal soil (not rich soil). When a plant is harvested on a plowed soil, the floor becomes a normal soil again and needs to be plowed again manually.
+2229	Grass
+2230	Cultivated grass. Grows anywhere there is a little light and minimally fertile ground.\n\n<color=#E5E54C>Gameplay effect:</color> Grass can be used to feed cattle, similar to haygrass. It isn't affected by blight, but can't be harvested and stored as hay can.
+2231	tall grass
+2232	Cultivated tall grass. Grows anywhere there is a little light and minimally fertile ground. Slows down anyone moving over it.\n\n<color=#E5E54C>Gameplay effect:</color> Grass can be used to feed cattle, similar to haygrass. It isn't affected by blight, but can't be harvested and stored as hay can.
+2233	agave
+2234	A large-leafed desert plant with edible flowers and stalks.
+2235	onion plant
+2236	An edible bulb of pungent, savory taste and smell with almost as many varieties as cooking applications.\n\n<color=#E5E54C>Gameplay effect:</color> Onion isn't affected by blight.
+2237	pumpkin plant
+2238	Technically a giant berry, pumpkins are renowned for being trivial to both sow and harvest. However, their durability means added weight and mass - Too cumbersome for hydroponics basins.\n\n<color=#E5E54C>Gameplay effect:</color> Pumpkin harvests will always succeed, independently of the colonist's plants skill.
+2239	pepper plant
+2240	Tiny, spicy, crimson pods often used in sauces, relishes, or powders. While the flavor itself is mild the capsaicin contained inside means humans find them oddly addicting, if painful when consumed in mass. Animals are known to avoid eating them entirely.\n\n<color=#E5E54C>Gameplay effect:</color> Animals won't eat the pepper plant, having an effective nutrition of zero. Note however that they will eat the harvested produce normally.

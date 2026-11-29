@@ -1,0 +1,149 @@
+### MOD: Better autocasting for Vanilla Psycasts Expanded
+6741	Mend health threshold (maximum): {0}
+6742	Mend items in stockpiles
+6743	Mend items in storage (e.g. shelves)
+6744	Mend colony mechs
+6745	Only mend items in appropriately named stockpiles
+6746	Only mend items in appropriately named storage groups
+6747	Mend equipped gear
+6748	Provide power to buildings
+6749	Provide power to colony mechs
+6750	Maximum range: {0}
+6751	Only consider targets in a maximum range
+6752	Autocasts if any map pawn is below the given mood and doesn't have the psychic soothe buff.\nPawns get ignored for the check if their category is disabled.
+6753	Check moods of Colonists
+6754	Check moods of Prisoners
+6755	Check moods of Slaves
+6756	Target minimum mood: {0}
+6757	Check moods of Visitors
+6758	Only cast in allowed area
+6759	Goodwill range:
+6760	Maximum mood for a pawn to be auto-targeted
+6761	Mood threshold: {0}
+6762	Target pawns with scaria
+6763	Runecircle spots
+6764	Greater Runecircle spots
+6765	Add Runecircle spots
+6766	Designate an area where Runesmiths will automatically cast Runecircle.
+6767	Remove Runecircle spots
+6768	Removes Runecircle spots. Runesmiths will no longer automatically cast Runecircle in this area.
+6769	Show Runecircle spots designators
+6770	Add Greater Runecircle spots
+6771	Designate an area where Runesmiths will automatically cast Greater Runecircle spots.
+6772	Remove Greater Runecircle spots
+6773	Removes Greater Runecircle spots. Runesmiths will no longer automatically cast Greater Runecircle spots in this area.
+6774	Show Greater Runecircle spots designators
+6775	Preferred to normal etch runecircles if both are available to cast. Will etch greater runecircles on a random cell in the Greater Runecircle Spot area.\nWill only target cells that don't already have any runecircle of any level.
+6776	Will etch runecircles on a random cell in the Runecircle Spot area.\nWill only target cells that don't already have any runecircle of any level.
+6777	Targets the closest psychically sensitive pawn in range, prioritzing by group in the order below.\nThat is, target prisoners first, if no prisoners are available, then target slaves.
+### MOD: Primitive Fridge
+6778	Advanced Tribal Refrigeration
+6779	Learn the techniques to build advanced refrigeration systems using tribal methods.
+6780	primitive refrigerator
+6781	An unpowered, sealed primitive container which can be used to refrigerate perishable food. Must be regularly replenished with wood.
+6782	doublewide primitive refrigerator
+6783	An unpowered, sealed primitive container which can be used to refrigerate perishable food. This unit is double the size.
+6784	wall primitive refrigerator
+6785	An unpowered, sealed primitive container which can be used to refrigerate perishable food. This unit is meant to be installed into a wall and is accessible from both sides.
+### MOD: Blood Animations
+6786	Blood Animations
+6787	*High numbers may impact performance
+6788	Amount of blood particles (Flying particles from direct damage on pawns)
+6789	Amount of debris particles (Flying particles from direct damage on structures)
+6790	Amount of bleeding particles (Animated bleeding based on pawn bleed rate)
+6791	Time until particles fade
+6792	Filth left by particles (Percentage of particles that leave blood/debris filth that require colonists to clean up)
+6793	Enable bullet casings (Shell ejection animation from firing guns)
+6794	Enable filth left by bullets (Chance for gunfire to leave bullet casing filth that require colonists to clean up)
+6795	Enable ground impact particles (Bullets hitting the ground will create flying dirt chunks)
+6796	bullet casings
+6797	shotgun hulls
+6798	energy cartridges
+6799	blood
+### MOD: Search and Destroy (Continued)
+6800	Cannot activate Search and Destroy for a downed pawn.
+6801	Cannot activate Search and Destroy for an untrained Animal.
+6802	Search and Destroy (m)
+6803	Activate search and destroy for a melee pawn.
+6804	Search and Destroy (r)
+6805	Activate search and destroy for a ranged pawn.
+### MOD: SimpleCameraSetting
+6806	<Label>Simple Camera Setting</Label>
+6807	Zoom Range
+6808	Zoom Speed
+6809	Silhouette Distance
+6810	Hide Pawn Name
+6811	Hide Pawn's name when displaying its silhouette.
+6812	Display Distance
+6813	Smooth Zoom
+6814	Hide Pawn Border
+6815	Zoom Debug Message
+6816	Displays the current zoom as a message.
+6817	Default Value
+6818	Follow Camera Key
+6819	Auto Off Following
+6820	If you are not selecting your pawn, turns off Following automatically.
+6821	Following Message
+6822	Show a message when camera following is turned on or off.
+6823	Smooth Following
+6824	Controls how smoothly the camera follows the selected pawn. At 0 the pawn stays locked to the center of the screen; higher values follow more smoothly but let the pawn lag slightly behind. At 0, slight screen jitter may occur.
+6825	Camera Speed Settings
+6826	Adjust the camera movement speed for each zoom level.\nThis controls camera movement speed, not zoom speed.\nYou can check the current zoom level via the "Zoom Debug Message" option.
+6827	Camera Speed (Zoom < 1)
+6828	Camera Speed (Zoom < 3)
+6829	Camera Speed (Zoom < 5)
+6830	Camera Speed (Zoom < 10)
+6831	Camera Speed (Zoom < 20)
+6832	Camera Speed (Zoom < 40)
+6833	Camera Speed (Zoom < 60)
+6834	Camera Speed (Zoom < 100)
+6835	Camera Speed (Zoom < 200)
+6836	Zoom Speed (Zoom < 1)
+6837	Zoom Speed (Zoom < 3)
+6838	Zoom Speed (Zoom < 5)
+6839	Zoom Speed (Zoom < 10)
+6840	Zoom Speed (Zoom < 20)
+6841	Zoom Speed (Zoom < 40)
+6842	Zoom Speed (Zoom < 60)
+6843	Zoom Speed (Zoom < 100)
+6844	Zoom Speed (Zoom < 200)
+6845	Selection Bracket
+6846	Choose when to hide the selection brackets.
+6847	Always show
+6848	Always hide
+6849	Hide when following
+6850	Set to 100 to disable
+6851	Display distance for item quantities and progress bars
+### MOD: Follow Me
+6852	Follow Me!
+6853	Key bindings
+6854	Toggle following selected
+6855	Toggle cinematic camera
+6856	ambulance chaser
+6857	blood and gore, the more disturbing, the better.
+6858	attenborough
+6859	the circle of life, wildlife big and small. Voice not included.
+6860	flog it
+6861	antiques and boutiques. Shows off those dusty gems hidden in your storage.
+6862	royalty watch
+6863	Rich, famous and a god-given right to rule. Shows off their face, fashion and affairs.
+### MOD: [sbz] Neat Storage
+6864	storage
+6865	corpse dump spot
+6866	A spot for piling up to 12 corpses.
+6867	open shelf
+6868	An open shelf that can hold up to 12 stacks of various items.
+6869	2-tier display shelf
+6870	A 2-tier display shelf that can hold up to 12 stacks of various items.
+6871	display shelf
+6872	A display shelf that can hold up to 6 stacks of various items.
+6873	small display shelf
+6874	A small display shelf that can hold up to 3 stacks of various items.
+6875	tall shelf
+6876	A tall shelf that can hold up to 12 stacks of various items.
+6877	narrow tall shelf
+6878	A tall and narrow shelf that can hold up to 6 stacks of various items.
+6879	wardrobe
+6880	A wardrobe that can hold up to 8 pieces of apparel.
+6881	narrow wardrobe
+6882	A narrow wardrobe that can hold up to 4 pieces of apparel.

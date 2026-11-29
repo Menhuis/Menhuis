@@ -1,0 +1,70 @@
+### MOD: Melee Animation
+6360	Lasso Travel Speed
+6361	Adjusts the speed <b>(not cooldown)</b> of lassos, making it faster or slower to ensnare and pull in an enemy.\nHigher values make the lasso faster.\nAffects all pawns.
+6362	Max Building Fill For Lasso Drag
+6363	The maximum 'fill' percentage of a building that a pawn can be dragged through by a lasso.\nLower values mean that pawns can <b>not</b> be dragged through/over partial cover such as sand bags or embrasures. A value of 100% means that the lasso can pull pawns though/over anything except completely solid walls and buildings.
+6364	Executions & Duels
+6365	Enable Executions
+6366	Entirely enables or disables the execution system. Disabling this means that no pawns will ever be able to do executions, and the option is removed from the UI.
+6367	Auto Execute
+6368	If true, your pawns will automatically execute enemy pawns in combat, without your input.\nThis may include opportunistically using their grappling hooks if the Auto Grapple setting is enabled.\n\nThis only changes the <b>default</b> setting. It can also be configured on a per-pawn basis.
+6369	Enemies Can Perform Executions
+6370	Can enemies perform execution animations?
+6371	Automatic Execution Average Interval (Friendly)
+6372	This is the average time, in seconds, at which friendly pawns will attempt to start an execution animation on the enemy they are currently fighting.\nFor example, if this is set to 5 and your pawn is fighting in melee, an execution animation will be triggered on average after 5 seconds.\nThis does not affect execution cooldown, which is a pawn-specific stat.\n\nLower values can greatly impact performance on populated maps.
+6373	Automatic Execution Average Interval (Enemy)
+6374	This is the average time, in seconds, at which enemy pawns will attempt to start an execution animation on the target they are currently fighting.\nFor example, if this is set to 5 and an enemy is fighting in melee, an execution animation will be triggered on average after 5 seconds.\nThis does not affect execution cooldown, which is a pawn-specific stat.\n\nLower values can greatly impact performance on populated maps.
+6375	Animals Can Be Executed
+6376	Allows animals to be executed.\nYou are a bad person if you enable this.
+6377	Execution Lethality Modifier
+6378	A general modifier on the lethality of execution animations. Higher values make executions more lethal. Affects all pawns.
+6379	Executions Are Non Lethal On Friendlies
+6380	If enabled, execution animations on friendly pawns are always non-lethal regardless of other settings.\nPrisoners and slaves are considered friendly.\n\nUseful when trying to stop a mental break or prisoner uprising without causing a bloodbath.
+6381	Execution Armor Strength
+6382	A multiplier on the effectiveness of armor when calculating execution animation outcome.\nLower values decrease the effect of armor on the outcome, higher values increase the strength of armor.\nSet to 0% to make armor be ignored.
+6383	Executions Can Destroy Body Parts
+6384	If true, executions can destroy specific vital body parts, such as the heart or head.\nIf false, the pawn is simply killed by 'magic' (no specific part takes damage)\nNote: if disabled, combat log generation does not work properly for the execution, and will give a default message: "<i>name was killed.</i>"
+6385	Amount Skill Affects Execution Cooldown
+6386	The amount that melee skill affects execution cooldown time.\nHigher melee skill means lower cooldown, changing this value increases or decreases the effect of melee skill.\nSet to 0% to disable melee skill as a factor.\n\nNote: only affects friendly pawns.
+6387	Execution Cooldown Factor (Friendly)
+6388	This adjust the execution cooldown time for friendly pawns. Lower values decrease the cooldown. You can see the final cooldown time in the pawn's stats.
+6389	Execution Cooldown Factor (Enemy)
+6390	This adjust the execution cooldown time for hostile pawns. Lower values decrease the cooldown. You can see the final cooldown time in the pawn's stats.
+6391	Min Duel Duration
+6392	The minimum number of attacks in a duel. Just affects the duration of the animation, has no impact on the outcome of the duel.
+6393	Max Duel Duration
+6394	The maximum number of attacks in a duel. Just affects the duration of the animation, has no impact on the outcome of the duel.
+6395	Friendly Duel Cooldown
+6396	The cooldown time, in seconds, after a friendly duel where a friendly duel cannot be started again.
+6397	Visuals
+6398	Show Hands
+6399	Should pawn hands be displayed holding melee weapons?
+6400	Damage Effect
+6401	Enable or disable the damage affect in animations.\nThe damage effect is normally a small, temporary puff of blood.
+6402	Blood (filth)
+6403	Enable or disable the spawning of blood in animations.\nThe blood is filth that must be cleaned up. Includes modded blood and mechanoid blood (oil).
+6404	Corpse Offset Mode
+6405	In order for the animation to transition seamlessly to regular gameplay, execution animations leave the corpse of the victim in non-vanilla positions and rotations.\nThis offset can be confusing however, because the corpse no longer occupies the center of the tile.\n<b>Note:</b> The offset corpses are reset after a save-reload.
+6406	Move Animation Speed
+6407	Changes the speed of the movement animations.\nHigher values increase the speed. This is just a visual change, it obviously doesn't change the pawn's movement speed.
+6408	Increase Animation Speed When Attacks Are Fast
+6409	If enabled, the speed of melee attack animations will be automatically increased to match the pawn's melee speed.\nIf false, the attack animation speed will never change however the animation may be interrupted by the next attack animation starting before the last one ended.\nThis is a purely visual change and does not affect combat.
+6410	Idle Animation Average Interval
+6411	Pawns standing with their weapon out (such as when drafted) will sometimes play an animation where they swing their weapon about, flourish it etc.\nThis option controls the average time, in seconds, between the occurrence of this animation.\nSet to 0 to disable the animations entirely.
+6412	Attack Pause Duration
+6413	When doing a regular melee attack, the animation will very briefly pause at the point when the weapon intersects the target.\nThis lets you know whether an attack connected, as well as giving the hit a bit more visual <i>oomph</i>.\nThis setting changes the duration of that pause, or disables it entirely. This is a purely visual change and does not affect combat.
+6414	Weapon Trail Color
+6415	The base color of weapon trails. If you set the alpha to 0, trails will be disabled.
+6416	Weapon Trail Length
+6417	A multiplier on the length of weapon trails. If 0%, trails are disabled.
+6418	Draw Names In Animation
+6419	If true, the name of pawns is drawn below them, just like in the base game.\nIf false, the name is not drawn, for a more cinematic animation.
+6420	Show Execution Outcome Text
+6421	Enables or disables the text popup that shows the outcome of an execution (i.e. injure, down or kill) when an execution animation plays.
+6422	Performance
+6423	Max Processing Threads
+6424	The maximum number of CPU threads to use when processing pawns for automatic executions & lasso usage.\nIf set to 0, the thread count is automatically determined based on your CPU, and if set to 1 then multi-threaded processing is disabled.\nSet to 1 if you experience error spam caused by a mod conflict, although it will decrease performance considerably.
+6425	Multithreaded Matrix Calculations
+6426	When enabled, multiple CPU threads are used to calculate complex matrix transformation needed for animations.\nThe number of threads is given by the Max Processing Threads setting.
+6427	Offscreen Culling
+6428	When enabled, offscreen animations are not drawn to save time and increase FPS.\nThis option is only here in case there are unexpected bugs related to this culling.

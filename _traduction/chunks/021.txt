@@ -1,0 +1,184 @@
+### MOD: RPG Style Inventory Revamped
+2407	accessories
+2408	Shield
+2409	underwear
+2410	underwear top
+2411	on top
+2412	ears
+2413	Torso Belt
+2414	Torso Upper Underwear
+2415	Headgear Eyes
+2416	Teeth
+2417	Ear Accessories
+2418	Neck Outer
+2419	Neck Accessory
+2420	Neck Upper
+2421	Waist Outer
+2422	Waist Underwear
+2423	Legs Outer
+2424	Leg Underwear
+2425	Legs Middle
+2426	Feet Skin
+2427	Feet Outer
+2428	Feet Middle
+2429	Hands Skin
+2430	Hands Outer
+2431	Hands Middle
+2432	Right Hand Accessory
+2433	Right Hand Outer
+2434	Left Hand Accessory
+2435	Left Hand Outer Special
+2436	Left Hand Outer
+2437	Shoulders
+2438	Cloak
+2439	Neck Artifact
+2440	Arms Artifact
+2441	Right Hand Artifact
+2442	Left Hand Artifact
+2443	Webbing
+2444	Backpack
+2445	Face
+2446	Jaw
+### MOD: Vanilla Apparel Expanded — Accessories
+2447	VAE - Accessories
+2448	Vanilla Apparel Expanded - Accessories
+2449	backpack
+2450	A simple roomy backpack. Greatly increases the carry weight of the wearer.
+2451	battle banner
+2452	A battle banner. Gives the wearer a fighting spirit and confidence.
+2453	medic bag
+2454	A bag with everything needed to provide medical treatment.
+2455	quiver
+2456	Small quiver for arrows.
+2457	tool belt
+2458	A simple tool belt with everything needed to nail a couple of planks or fix electrical appliances.
+2459	ammo pack
+2460	Bandolier with ammunition.
+2461	explosive belt
+2462	A belt with explosives.
+2463	ranged shield belt
+2464	A projectile-repulsion device. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks or heat. It doesn't prevent the wearer from firing out, and shuts down instantly if hit by EMP.
+2465	resurrector belt
+2466	A belt containing a dose of resurrector serum. Injects the serum immediately after death.
+2467	mini-turret pack
+2468	A small pack of ammunition and components that control a shoulder mounted mini-turret.
+2469	Gun
+2470	A simple automatic gun made to be mounted on a shoulder.
+2471	make quiver
+2472	Make a quiver.
+2473	Making quiver.
+### MOD: Research Whatever
+2474	Research whatever
+2475	Active - colonists will choose something to research on their own.
+2476	Inactive - colonists will not choose something to research on their own.
+2477	{0} has nothing left to research
+2478	{0} has started a new research: {1}
+2479	Mute
+2480	Default
+2481	Notice
+### MOD: Realistic Rooms Rewritten
+2482	Realistic Rooms
+2483	Lower tiers must be either equal or less than higher tiers. Ending in .5 is recommended due to how the game rounds
+2484	Minimum size for Rather Tight
+2485	Minimum size for Average Sized
+2486	Minimum size for Somewhat Spacious
+2487	Minimum size for Quite Spacious
+2488	Minimum size for Very Spacious
+2489	Minimum size for Extremely Spacious
+2490	Reset to Defaults
+2491	Extra Tweaks
+2492	Enable Dirt and Sand filth to be -4 Beauty indoors instead of -12
+### MOD: Self Dyeing
+2493	Dye Self
+2494	Enabled: colonists will dye their clothes automatically.
+2495	Disabled: colonists will not dye their clothes automatically.
+2496	Prefer
+2497	Prefer Ideology Color. Favorite Color is secondary.
+2498	Prefer Favorite Color. Ideology Color is secondary.
+2499	Coloring Mode
+2500	Partial
+2501	Colonists will dye enough clothes to get a mood bonus using Preferred Color.
+2502	Full
+2503	Colonists will dye all clothes using Preferred Color.
+2504	Two Color
+2505	Colonists will dye all clothes with two colors, using primary as preferred.
+2506	Overriding
+2507	Enabled: always dye apparel with inactive coloring.
+2508	Disabled: do not dye apparel with inactive coloring if not necessary.
+2509	Most artifacts, looted apparel and some crafted apparel (ex. simple and advanced helmets) have inactive coloring (i.e. they're normally not dyed).
+2510	Coloring Patterns
+2511	Enabled: dye apparel according to coloring patterns.
+2512	Disabled: do not use coloring patterns.
+2513	If both "patterns" and "dye self" options are enabled, "patterns" will have priority over the latter.
+2514	Pattern Color
+2515	Preferred Color
+2516	Secondary Color
+2517	Custom
+2518	Do not dye
+2519	Delete Pattern
+2520	+ Add New Pattern
+2521	Colonist uses Outfit
+2522	Apparel is part of Outfit
+2523	Apparel has a Layer
+2524	Apparel has a Body Part
+2525	+ Add Pattern Rule
+2526	C. Outfit
+2527	A. Outfit
+2528	Layer
+2529	Body Part
+2530	Ideology Color
+2531	Favorite Color
+2532	Always
+2533	Always: colonists will ignore that items have inactive coloring.
+2534	When Needed
+2535	When Needed: colonists will ignore inactive coloring when it's required to get a bonus mood.
+2536	Never
+2537	Never: colonists will not dye items with inactive coloring.
+### MOD: Stonecutting Extended
+2538	Used Skill
+2539	The skill used for cutting chunks into stone blocks.
+2540	Working and Learning Speed
+2541	Set the multipliers for working and learning speed.
+2542	Work Amount Multiplier
+2543	Bulk Work Amount Multiplier 3x
+2544	Skill Learning Factor
+2545	stonecutting speed
+2546	Speed at which this person cuts rough stone into blocks.
+2547	Cutting stone blocks from chunks in bulk.
+2548	make any stone blocks x3
+2549	Cut rock chunks into usable stone blocks in bulk.
+2550	make sandstone blocks x3
+2551	Cuts sandstone chunks into usable blocks in bulk.
+2552	make granite blocks x3
+2553	Cuts granite chunks into usable blocks in bulk.
+2554	make limestone blocks x3
+2555	Cuts limestone chunks into usable blocks in bulk.
+2556	make slate blocks x3
+2557	Cuts slate chunks into usable blocks in bulk.
+2558	make marble blocks x3
+2559	Cuts marble chunks into usable blocks in bulk.
+2560	make pink marble blocks x3
+2561	Cuts pink marble chunks into usable blocks in bulk.
+2562	make blue granite blocks x3
+2563	Cuts blue granite chunks into usable blocks in bulk.
+2564	make green marble blocks x3
+2565	Cuts green marble chunks into usable blocks in bulk.
+2566	make claystone blocks x3
+2567	Cuts claystone chunks into usable blocks in bulk.
+2568	make andesite blocks x3
+2569	Cuts andesite chunks into usable blocks in bulk.
+2570	make syenite blocks x3
+2571	Cuts syenite chunks into usable blocks in bulk.
+2572	make gneiss blocks x3
+2573	Cuts gneiss chunks into usable blocks in bulk.
+2574	make quartzite blocks x3
+2575	Cuts quartzite chunks into usable blocks in bulk.
+2576	make schist blocks x3
+2577	Cuts schist chunks into usable blocks in bulk.
+2578	make gabbro blocks x3
+2579	Cuts gabbro chunks into usable blocks in bulk.
+2580	make diorite blocks x3
+2581	Cuts diorite chunks into usable blocks in bulk.
+2582	make dunite blocks x3
+2583	Cuts dunite chunks into usable blocks in bulk.
+2584	make pegmatite blocks x3

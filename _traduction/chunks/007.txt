@@ -1,0 +1,119 @@
+### MOD: Sometimes Raids Go Wrong
+745	just laying here
+746	I fell down. And I can't get back up. Maybe I'll just lie here for a while.
+747	enemy raid
+### MOD: LWM's Deep Storage
+748	This is now called a {0} again.
+749	storage unit settings
+750	You may change the settings for this storage unit. For example, you may rename it, or change the maximum number of items stored in it.\n\nNOTE: Changes will only affect this particular {0} (and its storage group)
+751	All storage units must be in the same Storage Group to edit settings
+752	ew
+753	This is already rotten
+754	This item is frozen but would rot in {0} days if it were at {1}.
+755	Even at {0} this item would not rot for a long time!
+756	This item would rot in {0} days if it were at {1}.
+757	Vanilla Shelf Balance
+758	Vanilla Shelves cost 20 by default. Vanilla stools cost 25 by default. This seems to me rather silly... Real world cheap shelves cost considerably more than real world cheap chairs. While a full grown pawn weighs more than 2 suits of plate mail armor, shelves are much taller than a stool...  The shelves(20) even cost less than a table(28), despite needing 3(or 4) levels! I feel 60 material is a more reasonable amount. BUT - you can go with vanilla value of 20 if you want :)
+759	New cost of Vanilla Shelves (vanilla is 20, LWM says 60):
+760	Make all storage Deep Storage?
+761	Treat all storage items (for example, vanilla Shelves) as Deep Storage. Mostly, this doesn't affect much, but it does mean you get DS's fancy inventory tab, so there's that?
+762	Disable Mass Limits
+763	This completely disables checking for mass limits for storage units. It DOES NOT disable the limit on some items being too large for some units (so a small shelf still can't hold a 600kg statue). Requires restart to take effect (and you're lucky to get this at all)
+764	RimWorld 1.4 introduced bracket buttons to select items in shelves. This is great, but if you have 957457 things in storage, the buttons can fill up the screen. You can change the way it works here. NOTE: All settings require a restart to take effect!
+765	Vanilla Behavior
+766	When a storage building is selected, all stored items are available as buttons to select on the bottom of the screen. RESTART NEEDED
+767	Show [item buttons] at all?
+768	If this is turned off, none of these will be shown. Less clutter! Faster! Great if you have a large number of various items. RESTART NEEDED
+769	How many [buttons] can be shown?
+770	Use older (boring, but tidy) stacking graphic?
+771	Starting in RW 1.4, items in storage are stacked so that every item is visible. Many people find this untidy, ugly, overly busy, or irritating. Select this option to use the old graphics, where all items were directly on top of each other. NOTE: REQUIRES RESTART TO TAKE EFFECT
+772	Storage Unit Settings
+773	Settings for THIS {0}
+774	These changes apply to all {0} members of the group
+775	This storage building is part of a group of {0} members - all of the members' settings will update to match these when you change them!
+776	Changing any of these settings will only affect THIS building (and its storage group, if it has one). All others will not be affected - if you want to change settings for all units of this type, use the Mod Options
+777	Remove
+778	This storage unit is part of a named group. If there is only one unit in the group, you can REMOVE the name here - it will no longer show up as a destination for bills. Otherwise, you may set the group to a DEFAULT name.
+779	Currently: {0} stacks/cell ({1} total)
+780	Default: {0} stacks/cell ({1} total)
+### MOD: [NL] Facial Animation - WIP
+781	General Settings
+782	Force No-Cache
+783	When Conflicting other forced update mods, please disable this feature.
+784	Enable Facial Animation in Portraits
+785	If your game is slow, please increase the update interval or disable this feature.
+786	Update Interval:{0} Ticks
+787	Draw Settings
+788	Switch Left And Right Eyes
+789	Fix an issue where the left and right eye scars are swapped.
+790	Hide Vanilla Eye Textures
+791	Hides textures that cover the FA's eyes.
+792	Draw the eyebrows above the hat.
+793	Gene-parts Settings
+794	Enable Special Gene Face Parts
+795	When enabled, special facial parts for specific genes will be added.
+796	Draw Vanilla gene-parts (experimental)
+797	Draw gene-parts (experimental)
+798	Headbone
+799	Ears
+800	Eyes
+801	Nose
+802	Race and Xenotype Settings
+803	For users who wish to partially disable FA-enabled functions.
+804	Select a race
+805	If disabled, facial animation is no longer applied to the races + xenotype combination.
+806	Animation Settings
+807	Apply Facial Animation's Heads to Males
+808	Apply Facial Animation's Heads to Females
+809	Apply Facial Animation's Heads to Non-binary Races
+810	Enable Facial Animation for All Pawns
+811	If disabled, it stop to apply all animations. significantly reducing computational load. For players who only enjoy changing facial parts.
+812	Enable Facial Animation for Non-Colonists.
+813	If disabled, it stop to apply non-colonists's animations. It will reduce the load on the facial animation's load.
+814	Remove all images above eyes.
+815	When enabled, nothing will be displayed when blindness, eye sensors or Alcotech eyes are worn.
+816	Fix beard misalignment issues (experimental)
+817	When enabled, ignore beard mesh size and offset params
+818	Fix hair misalignment issues (experimental)
+819	When enabled, ignore hair mesh size params
+820	Odd eye probability: {0} %
+821	Enable MainTab
+822	If disabled, the UI on the main tab will be hidden
+823	Head
+824	Brow
+825	Lid
+826	Eye
+827	Mouth
+828	Skin
+829	Hair
+830	BodyType
+831	HeadType
+832	Animation Control
+833	Supported
+834	Not Supported
+835	Status Simulation
+836	Enable Red Tint Correction for Low-Brightness Skin
+837	The vanilla skin shading has an issue where darker skin tones appear reddish. Enabling this option will change the processing of darker skin tones to be the same as Xenohumans. A reload is required.
+838	Brightness threshold: {0} %
+839	NLFaceSelectTab
+840	[NL]Facial Animation
+841	normal
+### MOD: BetaTraps
+842	Auto Rearm
+843	If this is on, this trap will automatically be designated for rearming when it springs.
+844	{1_labelShort} hit trap
+845	{1_labelShort} has accidentally sprung a trap and taken damage from it.
+846	Rearm trap
+847	Rearm a sprung trap so it can be triggered again.
+848	Rearm Trap
+849	Armed
+850	Not armed
+851	Friendly Fire Enabled
+852	If traps should be able to hit friendly pawns
+853	Reduce Animal Spring Chance
+854	By default animals are 10x less likely to spring a trap
+855	Animal Body Size Matters
+856	By default smaller animals have a lower chance to spring the traps
+857	Wild Animals Can Hit Traps
+858	Let non hostile wild animals no longer be aware of the traps for pathing
+859	Super Slow Traps

@@ -1,0 +1,116 @@
+### MOD: Melee Animation
+6245	Select a pawn to duel
+6246	An unexpected error caused the duel to not be able to be started. Please send logs to the mod author.
+6247	Toggle visibility
+6248	Makes this duel spot invisible, or shows it again.\nWarning: it really is invisible! Don't forget where you put it down or you may struggle to find it again...
+6249	{Grappler} is dead
+6250	{Grappler} is stunned
+6251	{Target} is dead
+6252	{Grappler} is downed
+6253	{Target} is already being lassoed
+6254	Already being lassoed
+6255	Cannot execute: {0}
+6256	{Exec} is dead
+6257	{Target} cannot be reached
+6258	{Exec} is downed
+6259	{Target} is downed. Downed pawns cannot be executed.
+6260	{Target} is downed
+6261	{Target} is not a valid target.
+6262	{Target} is not a valid target
+6263	{Exec} has no weapon and cannot use their fists: {Additional}
+6264	{Exec} cannot use their fists
+6265	{Exec} cannot execute anyone right now
+6266	{Target} cannot be executed right now
+6267	{Exec} is stunned
+6268	{Target} is not adjacent to {Exec}, and cannot be lassoed or walked to.
+6269	{Exec} is not wielding a valid melee weapon
+6270	No melee weapon
+6271	{Exec}'s execution is on cooldown
+6272	Execution on cooldown
+6273	{Exec} cannot perform any execution animations using their {Weapon}.\nThis is probably due to a lack of melee skill or because all animations are disabled in the mod settings.
+6274	No animations available
+6275	There is not enough space to perform any execution animation here
+6276	Not enough space
+6277	{Exec} cannot reach {Target} by walking, and their lasso is unavailable or unusable.
+6278	No path to target
+6279	{Exec} use their fists for execution: {Additional}.
+6280	Cannot use their fists for execution
+6281	No line of sight
+6282	{Target} is out of reach of {Grappler}'s lasso
+6283	Too far away
+6284	{Target} cannot be lassoed right now
+6285	{Grappler} cannot lasso right now
+6286	{Target} is not a valid lasso target.
+6287	{Target} is not a valid lasso target
+6288	{Target} is too heavy for {Grappler} to lasso
+6289	{Target} is too heavy
+6290	{Target} is too large for {Grappler} to lasso
+6291	{Target} is too large
+6292	{Grappler}'s lasso is on cooldown
+6293	Lasso on cooldown
+6294	{Grappler} does not have the required melee skill ({MeleeSkill}) to use their lasso
+6295	Not enough melee skill
+6296	{Grappler} does not have the required manipulation to use their lasso
+6297	Not enough manipulation
+6298	There is no free spot around {Grappler} to drag {Target} to
+6299	No free spot around {Grappler}
+6300	Base Value: {0}
+6301	Melee Skill ({0}) Effect: {1}
+6302	Consciousness ({0}) Effect: {1}
+6303	Manipulation ({0}) Effect: {1}
+6304	Weapon Damage Type ({0}) Effect: {1}
+6305	Weapon DPS ({0}) Effect: {1}
+6306	No Melee Weapon Equipped: {0}
+6307	Global {0} Multiplier (from mod settings): {1}
+6308	Friendly Pawn Multiplier (from mod settings): x{0}
+6309	Melee Skill Multiplier: x{0}
+6310	Hostile Pawn Multiplier (from mod settings): x{0}
+6311	lethality
+6312	duel ability
+6313	Friendly Pawn Bonus (from mod settings): {0}
+6314	Cast unique skill '{0}' on {1}
+6315	Can't cast {0}: {1}
+6316	Can't cast {0} on {1} right now.
+6317	Target invalid state.
+6318	The skill is already active.
+6319	On cooldown for {0} seconds.
+6320	On cooldown for {0} seconds (because of recent execution).
+6321	Missing required weapon.
+6322	Psylink level {0} is below required level {1}.
+6323	Melee level {0} is below required level {1}.
+6324	The invisibilty optimization has been disabled by the Melee Animation mod due to visual bugs.
+6325	Preset:
+6326	Right-click to set an option back to its default value.
+6327	Enables all features the mod has to offer
+6328	No Lassos
+6329	Everything is enabled except lassos. You can still craft and use lassos manually if you want but enemies will not spawn with or use lassos.\n\n* Adds melee attack animations.\n* Adds melee weapon idle animations\n* Adds duels\n* Adds execution animations\n* Adds Unique Skills
+6330	Vanilla+
+6331	Keeps things very close to vanilla combat. Your pawns will not use lassos unless you manually instruct them to. Your pawns can not do executions, ever. Enemies will never do executions or use lassos.\n\n* Adds melee attack animations.\n* Adds melee weapon idle animations\n* Lassos can be used by friendly pawns, but must be equipped and triggered manually.
+6332	Always Animate Weapons
+6333	If enabled, melee weapons are animated whenever they are held, such as when standing drafted or while moving in combat.\nIf disabled, animations are limited to duels, special skills and executions.\n\n<b>Leaving this enabled can have a large performance impact on densely populated maps.\nPlease reload your save after changing this setting.</b>
+6334	Enable Unique Skills
+6335	Enables or disables the Unique Skill system.\nUnique Skills are powerful attacks or abilities that are unlocked under certain conditions.\nOnly your colonists can use these skills and they must be activated manually. See the Steam workshop page for more info.
+6336	Animated Pawns Considered Invisible
+6337	When in an animation, such as an execution, pawns are considered invisible by all other pawns and turrets: they will not be actively targeted or shot at. This makes executions less risky.\nNote that pawns in animations can still take damage, such as from stray gunfire or explosions.
+6338	Global Animation Speed
+6339	A modifier on the speed of all animations.\nHigher is faster.
+6340	Individual Animation Settings
+6341	Lasso
+6342	Auto Lasso
+6343	If true, your colonists will automatically use their lassos against enemies.\n\nThis only changes the <b>default</b> setting. It can also be configured on a per-pawn basis.
+6344	Automatic Lasso Average Interval (Friendly)
+6345	This is the average time, in seconds, at which friendly pawns will attempt to use their lasso to pull an enemy into melee range.\nIf their execution is off cooldown and Auto Execute is enabled, they will immediately execute the lassoed target too.
+6346	Lasso Commonality
+6347	This is the % chance for any <b>melee fighter</b> pawn to spawn with a lasso equipped.\nSet this to 0% to disable natural lasso generation on pawns.
+6348	Enemies Can Lasso
+6349	Can enemies use lassos (if they have any) to pull your colonists into melee range?
+6350	Automatic Lasso Average Interval (Enemy)
+6351	This is the average time, in seconds, at which enemy pawns will attempt to use their lasso to pull a target into melee range.\nIf their execution is off cooldown and 'Enemies Can Perform Executions' is enabled, they will immediately execute the lassoed target too.
+6352	Minimum Melee Skill
+6353	The minumum melee skill required to use a lasso.\nAffects all pawns.
+6354	Minimum Manipulation
+6355	The minimum Manipulation stat required to use a lasso.\nAffects all pawns.
+6356	Max Pawn Mass
+6357	The maximum mass that a pawn can have in order for it to be lassoed. The mass is measured in kilograms. You can check the mass of pawns in their Stat sheet.\nSet to zero to disable the mass limit.
+6358	Max Pawn Size
+6359	The maximum 'body size' that a pawn can have in order for it to be lassoed.\nFor reference, here are some example body sizes:\n• Chicken: 0.3\n• Human: 1\n• Boomalope: 2\n• Warg: 3\n• Thrumbo: 4\n\n\nSet to zero to disable the body size limit.

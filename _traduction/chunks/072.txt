@@ -1,0 +1,176 @@
+### MOD: Sky Render-Valstrax
+8430	Valstrax jet takeoff
+8431	Valstrax jet landing
+8432	Valstrax Dragon Intake
+8433	Valstrax Spinning Wing Sweep
+8434	Valstrax Dragon Energy Cannon
+8435	Valstrax Jet Rush
+8436	Valstrax Comet
+8437	Valstrax sky-render dive slam
+8438	Valstrax bite
+8439	Valstrax left foreleg claw
+8440	Valstrax right foreleg claw
+8441	Valstrax left lancewing sweep
+8442	Valstrax right lancewing sweep
+8443	Valstrax tail sweep
+8444	Valstrax downed
+8445	Valstrax death collapse
+8446	silver dragon carapace
+8447	falcon dragon skull
+8448	cranial exhaust crest
+8449	dragon-energy intake organ
+8450	dragon forelimb
+8451	forelimb talon
+8452	dragon hindleg
+8453	hind talon
+8454	jet-wing arm
+8455	spearhead wrist cowl
+8456	jet-lance wing blade
+8457	trident tail-spear
+8458	elder dragon brain
+8459	elder dragon heart
+8460	elder dragon intake lung
+8461	elder dragon stomach
+8462	elder dragon cyan eye
+8463	A craggy mountain peak piercing the sea of clouds, strewn with weathered ancient ruins.
+8464	approaching the Ruined Pinnacle.
+8465	High above the drifting sea of clouds, ancient stone bridges link the weathered ruins of the Ruined Pinnacle. Upon the northern summit, a wild Valstrax rests in silence.
+8466	Valstrax high-crag perch
+8467	A windswept high-altitude crag scarred by scorched rock, where the Argent Comet has alighted.
+8468	approaching the Valstrax high-crag perch.
+8469	Your party has reached the windswept crag. Scorched earth and crimson sparks linger in the thin mountain air — the Argent Comet awaits above.
+8470	<li>questName-&gt;Sky Render</li>
+8471	<li>questDescription-&gt;Pub Manager:\nWell, darling, this one will be hairy with a capital H. Your target? It tears through the sky, leaving red trails, and all who see it relay tales of woe and misfortune. In short, it's a Valstrax. Don't let your guard down for a second.</li>
+8472	<li>questName-&gt;Ruined Pinnacle</li>
+8473	<li>questDescription-&gt;Piercing high above the sea of clouds stand weathered stone ruins atop windswept crags: [site_label]. Far from the world below, the Argent Comet rests upon its lofty summit.</li>
+8474	Silver-Winged Scarlet Star / Valstrax
+8475	Spinning Wing Sweep
+8476	Ignite the wing nozzles to whip the body through a blistering full-circle spin, sweeping aside everything within reach of the extended lancewing.
+8477	Dragon Energy Cannon
+8478	Invert both wings forward and open every lancewing vent toward the quarry, unleashing a searing barrage of condensed crimson dragon energy.
+8479	Jet Rush
+8480	Fold both lancewings aft into a razor-sleek cone and ignite all six vents, rocketing straight ahead at supersonic speed like a crimson streak.
+8481	Comet
+8482	Soar into the upper atmosphere on twin blazing trails, circle high above like an omen of calamity, and plummet straight down as a streaking crimson comet.
+8483	Sky-Render Dive Slam
+8484	While airborne, angle both blazing lancewings into a supersonic delta wedge and rocket diagonally onto ground prey, cleaving the earth with a twin wing-lance shockwave on touchdown.
+8485	Valstrax 46-bone comet elder dragon rig
+8486	Argent Comet Valstrax boss health bar
+8487	unfinished dragonheart jetpack
+8488	An unfinished propulsion harness being forged from Valstrax materials.
+8489	dragonheart jetpack
+8490	A waist-mounted propulsion harness wrought in the image of the Argent Comet's twin wings. Dragon energy awakened within its crimson core erupts through twin lancewing vents, hurling the wearer skyward like a streaking red star.
+8491	chemfuel
+8492	on cooldown
+8493	world flight
+8494	dragon jet jump
+8495	dragonheart jetpack (launching)
+8496	dragonheart jetpack (landing)
+8497	dragonheart jet leap
+8498	Valstrax Spineshell
+8499	A Valstrax shell used to protect its back. Its sharp, glittering points look like sharpened blades.
+8500	Valstrax Lancewing
+8501	A Valstrax wing, capable of infinite subtle variety. Requires special handling to work with.
+8502	Red Dragon Orb
+8503	The source of evil heavenly omens. Fly fleetly, as a comet 'cross the skies.
+8504	Valstrax intel
+8505	An Elder Dragon observation dossier compiled from scorched shells and crimson trails left by Valstrax, pointing toward the Ruined Pinnacle above the clouds.
+8506	Read {0_label}
+8507	Valstrax
+8508	An elder dragon that soars at very high altitudes far from human habitation. Its flaming red wings are often the only visible sign of it, giving rise to its nickname, the Argent Comet. Those wings aren't just for flying, though, and are easily used to stab, rend and blow away its enemies. Occasionally, one can find the scorched shells it has left behind.
+8509	GCF_CrewRole_ElderDragonLeadRider
+8510	GCF_CrewRole_ElderDragonMidRider
+8511	GCF_CrewRole_ElderDragonAftRider
+8512	make Valstrax intel
+8513	Compile high-altitude traces from Valstrax materials into an Elder Dragon observation dossier.
+8514	Compiling Valstrax ecological intel.
+8515	Dragonheart
+8516	Overflowing crimson dragon energy courses through the elder dragon's body, darkening its crests and wingblades while supercharging its jet propulsion.
+8517	dragon intake
+8518	inhaling air
+8519	Valstrax comet elder dragon
+8520	thorax core
+8521	left intake lung
+8522	right intake lung
+8523	chest dragon-energy intake
+8524	neck base
+8525	mid neck
+8526	upper neck
+8527	falcon skull
+8528	left cyan eye
+8529	right cyan eye
+8530	left cranial crest
+8531	right cranial crest
+8532	rear thorax
+8533	lumbar spine
+8534	pelvic girdle
+8535	sacral plate
+8536	tail segment 1
+8537	tail segment 2
+8538	tail segment 3
+8539	tail segment 4
+8540	tail segment 5
+8541	tail spear base
+8542	trident tail spear
+8543	left thigh
+8544	left shin
+8545	left ankle
+8546	left hind paw
+8547	right thigh
+8548	right shin
+8549	right ankle
+8550	right hind paw
+8551	left upper foreleg
+8552	left forearm
+8553	left forepaw
+8554	right upper foreleg
+8555	right forearm
+8556	right forepaw
+8557	left wing shoulder
+8558	left wing humerus
+8559	left wing forearm
+8560	left spearhead wrist cowl
+8561	left outer jet lance
+8562	left middle jet lance
+8563	left inner jet lance
+8564	right wing shoulder
+8565	right wing humerus
+8566	right wing forearm
+8567	right spearhead wrist cowl
+8568	right outer jet lance
+8569	right middle jet lance
+8570	right inner jet lance
+8571	bite
+8572	tail sweep
+8573	left foreleg claw
+8574	right foreleg claw
+8575	left lancewing sweep
+8576	right lancewing sweep
+8577	Valstrax spinning wing sweep
+8578	Valstrax dragon intake
+8579	Valstrax dragon-energy cannon
+8580	Valstrax jet rush
+8581	Valstrax comet
+8582	Valstrax EntryApproach
+8583	Valstrax EntryManeuver
+8584	Valstrax EntryCircle
+8585	Valstrax EntryDive
+### MOD: Xeva's Rimhair
+8586	Round
+8587	Spiky
+8588	Hero
+8589	Tied Up
+8590	High Pony
+8591	Cuty
+8592	Funky
+8593	Wonky
+8594	Octopus
+8595	Straightish
+8596	Messy
+8597	Xeva
+8598	Blobby
+### MOD: Tilled Soil
+8599	soil
+8600	Standard soil. Tastes like dirt.
+8601	Tilled soil, for planting crops properly.
+8602	Terrain Rehabilitation

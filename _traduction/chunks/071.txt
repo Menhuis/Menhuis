@@ -1,0 +1,118 @@
+### MOD: GUILD FACTION ADD-ON - Isekai RPG Leveling
+8314	[Guild] The Hero Requests a Visit
+8315	<color=#FFD700>━━━ HERO'S COURIER ━━━</color>\n\n<color=#FFD700>Arthur Excalibur</color>, the SSS-rank hero of the Adventurer's Guild, asks to spend three days at your colony as your honored guest, accompanied by the Guild Master and two of his S-rank companions.\n\nKeep him content for the duration and you will be richly rewarded. Allow him to come to harm and the Guild will not forget.\n\nOpen the quest tab to review the full briefing and accept the contract.\n\n<color=#666666>— Adventurer's Guild</color>
+8316	The Hero Arrives
+8317	<color=#FFD700>━━━ HERO'S VISIT BEGINS ━━━</color>\n\n<color=#FFD700>{0}</color> and his three companions have arrived at the edge of your settlement. They will stay for <color=#88FF88>3 days</color>.\n\nKeep the Hero happy, fed, and safe. Provide guest beds, decent food, and a clean place to rest.\n\n<color=#FF8888>If his mood collapses, or if he is harmed, the Guild will hear of it.</color>
+8318	The Hero Departs Satisfied
+8319	<color=#FFD700>━━━ VISIT CONCLUDED ━━━</color>\n\nThe three days are over. <color=#88FF88>{0}</color> bows to your colony before turning to leave.\n\n"You have honored us. The Guild will remember this colony as we remember the great houses of old. Until we meet again, friends."\n\nA heavy purse of <color=#88FF88>silver</color> and a parting gift have been left in your care. Your standing with the Adventurer's Guild has risen considerably.\n\n<color=#666666>— Adventurer's Guild, Office of the Hero</color>
+8320	The Hero Leaves in Disgust
+8321	<color=#FF8888>━━━ HERO DEPARTS EARLY ━━━</color>\n\n<color=#FF8888>{0}</color> can no longer abide the conditions of his stay. The food, the lodging, the squalor — whatever the cause, his patience is at an end.\n\nHe gathers his companions and leaves the map without another word. Your standing with the Guild has dropped.\n\n<color=#666666>— Adventurer's Guild</color>
+8322	The Hero Was Attacked
+8323	<color=#FF4444>━━━ HERO HARMED ━━━</color>\n\n<color=#FF8888>{0}</color> has been wounded under your roof. By Guild custom, no harm should ever befall a hero in the home of an ally.\n\nThe hero and his party leave the map. Your standing with the Guild has suffered greatly.\n\n<color=#666666>— Adventurer's Guild</color>
+8324	THE HERO HAS FALLEN
+8325	<color=#FF0000>━━━ THE HERO IS DEAD ━━━</color>\n\n<color=#FF0000>{0}</color> lies dead at your colony.\n\nThe Adventurer's Guild swears blood vengeance. Every chapter house will know your name by sunrise. The Guild has declared <color=#FF0000>permanent war</color> on your colony.\n\n<color=#666666>— Adventurer's Guild</color>
+8326	The Hero's Party Departed Early
+8327	<color=#FFAA66>━━━ VISIT CUT SHORT ━━━</color>\n\n<color=#FFAA66>{0}</color> and his companions left your settlement before their stay was over.\n\nThe Guild takes no offence — but with the visit unfinished, there is no reward to collect.\n\n<color=#666666>— Adventurer's Guild</color>
+8328	Hero's Visit Cancelled
+8329	The Hero's party could not reach your colony. The visit has been cancelled.
+8330	No suitable settlement was available to host the Hero's visit.
+8331	If not accepted before this timer runs out, the Hero's party will postpone their visit.
+8332	<color=#FFD700>Status:</color> Awaiting acceptance — the Hero and his three companions are ready to travel to your colony.
+8333	<color=#FFD700>Status:</color> The Hero <color=#FFD700>{0}</color> is staying at your colony. Time remaining: <color=#88FF88>{1}</color>.
+8334	<color=#888888>Visit resolved.</color>
+8335	guild board
+8336	A wooden notice board sanctioned by the Adventurers' Guild. Colonists can browse and accept the Guild's daily contracts here without traveling to the Guild Hall. Listings refresh once per day.
+8337	adventurer
+8338	guild trader
+8339	guild master
+8340	hero
+8341	hero's visit
+8342	guild recruitment duel
+8343	guild duelist
+8344	A lone adventurer challenging the colony to prove their worth. Used internally for Guild recruitment duels.
+8345	duelists
+8346	adventurer's guild
+8347	Adventurer's Guild
+8348	The Adventurer's Guild — a storied international brotherhood of hunters, mages, and champions. They take contracts on beasts and world-bending threats, and rank their members from the lowly F to the mythical SSS. Rumor says their current hero is a man named Arthur Excalibur.
+8349	adventurers
+### MOD: Sky Render-Valstrax
+8350	Insufficient chemfuel in dragonheart jetpack (requires at least {0} chemfuel to launch).
+8351	Insufficient chemfuel: dragon jet jump requires {0} chemfuel ({1} remaining).
+8352	Blocked by overhead mountain rock.
+8353	Cannot launch world flight to the current tile.
+8354	Beyond current chemfuel range (max {0} tiles)
+8355	{0} tiles ({1} / {2} chemfuel)
+8356	Invalid destination tile.
+8357	Destination tile is impassable and has no accessible site.
+8358	Insufficient chemfuel: flight requires {0} chemfuel, only {1} remaining.
+8359	{0} ignited the dragonheart jetpack and blasted skyward like a crimson comet! ({1} chemfuel used)
+8360	Dragonheart jetpack flyer has touched down.
+8361	Arrived above the destination.
+8362	Dragonheart jetpack flyer has landed and formed a caravan.
+8363	Enter map and land
+8364	Descend onto the local map at this tile.
+8365	Form caravan
+8366	Form a caravan at this tile.
+8367	Landing spot is blocked or beneath overhead mountain rock.
+8368	Dragon Organ: Calm
+8369	Dragon Organ: Charging ({0}/{1})
+8370	Dragon Organ: Dragon Intake
+8371	Dragon Organ: Dragonheart
+8372	Dragon-energy organ: supersonic Comet overdrive
+8373	Cannot dive through overhead mountain roof
+8374	Lead Dragon Rider
+8375	Dorsal Marksman
+8376	Aft Saddle Rider
+8377	Thorax Carapace Saddle
+8378	Rear Thorax Fore Saddle
+8379	Rear Thorax Aft Saddle
+8380	Cannot use while airborne
+8381	Part Broken! Severed Valstrax's tail — a Valstrax Spineshell dropped onto the battlefield!
+8382	Rare Drop! A Red Dragon Orb crystallized from Valstrax's shattered cranial dragon-vent!
+8383	Part Broken! Shattered Valstrax's lancewing — a Valstrax Lancewing dropped onto the ground!
+8384	Part Broken! Shattered Valstrax's cranial crest — a Valstrax Spineshell dropped onto the ground!
+8385	Part Broken! Shattered Valstrax's foreclaw — a Valstrax Spineshell dropped onto the ground!
+8386	Valstrax slain! A prized Red Dragon Orb dropped onto the battlefield!
+8387	Sky Render: Valstrax Assault
+8388	A blazing crimson trail tears across the sky — the Argent Comet, Valstrax, has descended upon the colony.
+8389	Point of Interest: Ruined Pinnacle
+8390	{READER} has studied the Valstrax intel and charted the Ruined Pinnacle above the clouds.
+8391	Ruined Pinnacle
+8392	No suitable world tile nearby
+8393	Sky Render: Hunt Complete
+8394	The Hunters' Guild has verified your successful commission against the Argent Comet!
+8395	Valstrax High-Crag Perch
+8396	Dragon Organ: Dragonheart ({0}s)
+8397	Dragonheart already active ({0}s remaining)
+8398	Already performing Dragon Intake
+8399	Dragonheart is not active
+8400	Dragonheart active duration: {0}s
+8401	Current Dragonheart time remaining: {0}s
+8402	« Argent Comet »
+8403	▲ Dragon Intake {0}% · Strike chest to backfire
+8404	▲ Intake {0}% · Chest Backfire {1}/{2}
+8405	Crest
+8406	L.Wing
+8407	R.Wing
+8408	Tail
+8409	Cannot dive while intaking Dragon Energy
+8410	Requires Valstrax to be airborne
+8411	thoracic dragon-energy intake
+8412	right jet-wing lance assembly
+8413	jet-wing lance nozzles
+8414	intact bilateral jet-wings
+8415	intact bilateral jet-lance wings
+8416	Sky Render - Valstrax
+8417	Disable Valstrax Battle Music
+8418	Disable the custom battle background music during Valstrax hunts and combat encounters.
+8419	sky chasm
+8420	crimson comet flyer
+8421	A traveller rocketing across the sky on twin dragon-energy exhaust plumes.
+8422	dragonheart flyer (awaiting touchdown)
+8423	A dragonheart jetpack flyer hovering above the destination tile.
+8424	Valstrax idle
+8425	Valstrax walk
+8426	Valstrax run
+8427	Valstrax turn left
+8428	Valstrax turn right
+8429	Valstrax supersonic flight

@@ -1,0 +1,48 @@
+### MOD: Vanilla Plants Expanded
+2241	pea plant
+2242	Spherical green seeds tucked safely away in a fleshy pod. Pea plants are known to be quite thirsty, and will benefit greatly from rainfall. Peas are also notable for having potentially long shelf-lives when dried properly.\n\n<color=#E5E54C>Gameplay effect:</color> Normally less efficient than corn, rice or potatoes, peas will however receive a huge 50% growth boost if it is raining.
+2243	eggplant
+2244	A bulbous purple fruit of the nightshade family. Eggplant is rarely served as a side, generally filling the role of the main component of the dish. Flourishes in warm weather.\n\n<color=#E5E54C>Gameplay effect:</color> Eggplants will grow 30% faster if temperature is between 37 and 60 ºC.
+2245	cabbage plant
+2246	A somewhat hardy, leafy green vegetable, often chopped and then fermented or stewed. This particular strain seems highly resistant to airborne toxin and radiation. \n\n<color=#E5E54C>Gameplay effect:</color> Cabbages are unaffected by toxic fallout and, contrary to other plants, won't die from it.
+2247	beet plant
+2248	An herb-like vegetable widely cultivated for humans and livestock alike, notably nutritious and historically used in dye making.\n\n<color=#E5E54C>Gameplay effect:</color> While beets do require rich soil they are quite hearty, and will continue to grow at 10% speed through winter. They need to be planted during growing season, though.
+2249	tomato plant
+2250	A series of juicy, glossy red fruits attached by vine, used commonly as a vegetable. Strong stewing releases natural sugars and mellows out acids contained within. Tomatoes are easily removed from the vine without having to uproot the plant.\n\n<color=#E5E54C>Gameplay effect:</color> Tomatoes won't be destroyed on harvest, similar to fruit trees.
+2251	apple tree
+2252	A tree bearing glossy, red apples, while a myriad of different varieties exist this particular type favors warm summers and mild winters. Apples have been used as snacking food, a dessert ingredient, and brewed into cider since early mankind.\n\n<color=#E5E54C>Gameplay effect:</color> All fruit trees take about four times as much space as regular crops, take a long time to grow and produce fruits that can be eaten raw. They aren't destroyed after harvesting but have a limited lifespan and will eventually need to be replanted.
+2253	peach tree
+2254	A deciduous tree bearing fuzzy, stone fruit known as peaches, peach trees often require full sunlight and warm temperatures. Ancient oriental cultures cultivated these trees groves at a time, noting its ability to survive in drought conditions. \n\n<color=#E5E54C>Gameplay effect:</color> All fruit trees take about four times as much space as regular crops, take a long time to grow and produce fruits that can be eaten raw. They aren't destroyed after harvesting but have a limited lifespan and will eventually need to be replanted.
+2255	cherry tree
+2256	A tree bearing tiny purple-red sweet cherries. Cherry trees are notable for requiring a brief freezing season, as such their fruit quickly became a favorite among northern occidental civilizations. This particular genus is quite beautiful, speckled with pink blossoms throughout, blooming fully each winter.\n\n<color=#E5E54C>Gameplay effect:</color> All fruit trees take about four times as much space as regular crops, take a long time to grow and produce fruits that can be eaten raw. They aren't destroyed after harvesting but have a limited lifespan and will eventually need to be replanted.\n\nCherry trees have double beauty compared to other fruit trees.
+2257	plum tree
+2258	A bushy tree bearing a smooth-skinned purple fruit. Plums are particularly tart and produced into a variety of jams, jellies, and ciders. Many cultures also dry-age plums into prunes for long-term preservation.\n\n<color=#E5E54C>Gameplay effect:</color> All fruit trees take about four times as much space as regular crops, take a long time to grow and produce fruits that can be eaten raw. They aren't destroyed after harvesting but have a limited lifespan and will eventually need to be replanted.\n\nPlums can be consumed raw or dried into prunes.
+2259	pear tree
+2260	A stout tree bearing crispy green pears, pear trees are notable for requiring high amounts of water and cool weather, and also doing quite well in shade. While at first similar to apples, pears are slightly more fibrous and less sweet.\n\n<color=#E5E54C>Gameplay effect:</color> All fruit trees take about four times as much space as regular crops, take a long time to grow and produce fruits that can be eaten raw. They aren't destroyed after harvesting but have a limited lifespan and will eventually need to be replanted.\n\nPear trees can be grown indoors and they won't block wind turbines.
+2261	opuntia
+2262	More often referred to as the “prickly pear” cactus, this plant is known to be quite bountiful even in hot, dry deserts. The pads of this tall, spiny cactus bloom pink, melon-like edible fruits, used historically for both snacking as well as medicine by desert natives.\n\n<color=#E5E54C>Gameplay effect:</color> All fruit trees take about four times as much space as regular crops, take a long time to grow and produce fruits that can be eaten raw. They aren't destroyed after harvesting but have a limited lifespan and will eventually need to be replanted.\n\nOpuntis can be planted close to each other as they don't block sowing plants adjacent to them.
+2263	bearberry bush
+2264	A low-lying bush speckled with pink berries that thrives in poor, even sandy soil. While raw bearberries possess an acidic and bland taste, after cooking a natural sweetness comes through and the results can be much more palatable.\n\n<color=#E5E54C>Gameplay effect:</color> All fruit trees take about four times as much space as regular crops, take a long time to grow and produce fruits that can be eaten raw. They aren't destroyed after harvesting but have a limited lifespan and will eventually need to be replanted.\n\nBearberry bushes can be grown in pots. They won't block wind turbines.
+2265	banana tree
+2266	A broad-leafed, tall tropical tree adorned with a cluster of yellow, elongated berries succinctly known as bananas. Bananas are easily peeled to reveal a deeply sweet, nearly mushy flesh inside and have been a favorite of both humans and other primates across the tropics for millenia.\n\n<color=#E5E54C>Gameplay effect:</color> All fruit trees take about four times as much space as regular crops, take a long time to grow and produce fruits that can be eaten raw. They aren't destroyed after harvesting but have a limited lifespan and will eventually need to be replanted.\n\nBananas are easy to harvest, since a whole "hand" can be cut at the same time, making their harvest time much lower than other trees'.
+2267	orange tree
+2268	A bushy, semi-tropical tree dotted with orange fruits well equipped for growing in humid environments and in wet soil. Spherical and perforated, oranges are notoriously annoying to peel and quite pulpy, but known as one of the absolute juiciest fruits with a bright tang and sour aftertaste.\n\n<color=#E5E54C>Gameplay effect:</color> All fruit trees take about four times as much space as regular crops, take a long time to grow and produce fruits that can be eaten raw. They aren't destroyed after harvesting but have a limited lifespan and will eventually need to be replanted.\n\nOrange trees receive a 1% boost to growth for each river terrain in a 3 tile radius around them.
+2269	raw fruits
+2270	till
+2271	till soil
+### MOD: What's That Mod
+2272	You must restart the game for changes to take effect.
+2273	Flag vanilla:
+2274	If enabled, vanilla objects will also be labeled using the custom name '{0}'.
+2275	Vanilla name:
+2276	Visual options
+2277	Mod label format:
+2278	This allows you to customize how the mod name will be displayed. In this label {0} will be replaced with the mod name.\nSo, for example, typing ({0}) would result in mod names being displayed: (ModName), and typing xX{0}Xx would result in: xXModNameXx.
+2279	Invalid! You must include "{0}" in the format.
+2280	Invalid! Tag format is invalid.
+2281	Italics:
+2282	If true, the mod name will be drawn in italics.
+2283	Bold:
+2284	If true, the mod name will be drawn bold.
+2285	Custom font size: {0}
+2286	Optional custom font size. Value of 0 means that the default Rimworld font size will be used.

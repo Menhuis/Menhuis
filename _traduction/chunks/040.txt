@@ -1,0 +1,155 @@
+### MOD: Vanilla Psycasts Expanded
+4685	Rename
+4686	Rename this skipdoor.
+4687	Teleport to {0}
+4688	Cancel Skipbarrier
+4689	Click to cancel Skipbarrier on the caster.
+4690	Edit
+4691	Untitled
+4692	Contents:
+4693	Click to Remove
+4694	Selling Eltex is against Imperial law. This may or may not affect your relations with the Empire in the future.
+4695	Gifting Eltex is against Imperial law. This may or may not affect your relations with the Empire in the future.
+4696	Empire angered
+4697	Empire caught wind that you have been {0} Eltex behind their back. They consider it to be against Imperial law, and your relations have degraded.
+4698	gifting
+4699	Goodwill with {FACTION_name} is now {1}. (Reduced by {2})
+4700	Choose Psycast:
+4701	Create Psyring
+4702	Locked
+4703	Bodies consumed: +{0}
+4704	Developer mode
+4705	Not enough points available
+4706	Psycasts included:
+4707	hover
+4708	{0}\n\nCapturing psycasters is a viable strategy and can be considered beneficial.
+4709	Locked: Requires a Royal Title
+4710	Locked: Cannot be unlocked with points
+4711	Success chance
+4712	Psychic coma for
+4713	hurricane
+4714	Extreme wind will cause a slowdown to everyone not under the roof.
+4715	psyfocus cost factor
+4716	A multiplier on psyfocus cost of psycasts.
+4717	minimum neural heat
+4718	The minimum amount of neural heat. This is increased by maintaining certain psycasts, which give heat that never fades.
+4719	eltex mask
+4720	An artistically impressive mask emanating psychic energy. Hides the face of the wearer but provides little physical protection. Its special materials enhance the wearer's psychic sensitivity and dissipate neural heat.
+4721	eltex cape
+4722	A long cape of mystical design. It hangs over one side of the torso. Its special materials enhance the wearer's psychic sensitivity and dissipate neural heat.
+4723	prestige plate armor
+4724	Overlapping solid plates of armor covering the entire body from neck to feet.\n\nExpensive and beautiful, prestige armor like this is usually made for those of high status. Embedded eltex threads also enhance the wearer's psychic sensitivity.
+4725	psyring
+4726	An eltex ring created by a skilled technomancer. It holds the knowledge of one particular psycast, and can be used by other psycasters to cast it.
+4727	metal slag
+4728	rock rubble
+4729	eltex dagger
+4730	A medieval dagger threaded with psychic focusing materials. While it enhances the wielder’s psychic sensitivity and neural heat dissipation, it also serves as an excellent melee weapon, as it follows the same idea as any other knife: A handle for holding and a sharp edge for cutting.
+4731	eltex mace
+4732	A medieval mace threaded with psychic focusing materials. While it enhances the wielder’s psychic sensitivity and neural heat dissipation, it also serves as an excellent melee weapon, engineered for efficient swinging and deadly impacts.
+4733	eltex sword
+4734	A medieval sword threaded with psychic focusing materials. While it enhances the wielder’s psychic sensitivity and neural heat dissipation, it also serves as an excellent melee weapon. Good for stabbing or slashing. It's light and nimble, which sometimes lets it beat bigger, heavier weapons.
+4735	heat pearls
+4736	Mystical heat pearls created by a technomancer in a process of condensing psychic heat into a physical form. They can be thrown at the other psycasters to unleash an insane amount of psychic heat, disabling their psycasting ability for the short duration.
+4737	throw heat pearl
+4738	usage
+4739	transfering essence to TargetA
+4740	standing.
+4741	eltex ore
+4742	Rock containing bits of eltex.
+4743	eltex meteor
+4744	A location of an eltex meteor, highly desired by the empire. Travelling here will allow you to obtain eltex that can be used to craft psycasting gear.
+4745	eltex
+4746	An extremely mysterious mineral that is both malleable and serves as a physical conduit for psycasts. As psycasting originates from archotech engines, some speculate that either these minerals were manufactured by the archotechs or that they developed their engines using this strange mineral.
+4747	rocky head
+4748	rocky body
+4749	metal head
+4750	metal body
+4751	skull
+4752	skeletal leg
+4753	skeletal arm
+4754	rock construct
+4755	metal construct
+4756	skeleton
+4757	skipdoor
+4758	A psychic entry-point to a portal network.
+4759	ice crystal
+4760	A small crystal of ice that cools down the temperature in the room. Can help freeze perishable items.
+4761	ice wall
+4762	A fragile wall made of ice. It will melt in heat.
+4763	fire beam
+4764	fire tornado
+4765	vortex
+4766	hurricane maker
+4767	time sphere
+4768	sky changer
+4769	emerging
+4770	small shrineshield
+4771	large shrineshield
+4772	darkness
+4773	decoy
+4774	flameball
+4775	A ball of flame launched by a conflagrator
+4776	eye blast
+4777	bolt
+4778	A bolt launched by a staticlord
+4779	chain bolt
+4780	ball lightning
+4781	ice spike
+4782	A spike of ice launched by the frostshaper.
+4783	frost ray
+4784	fire breath
+4785	ice breathe
+4786	small meteorite
+4787	soul
+4788	Basilicus Bestower
+4789	Basilicus enforces the will of the emperor wherever he goes, bestowing great powers on those who deserve it. Epic ballads become even more fantastic if everyone has access to psychic powers.
+4790	neural heat blast
+4791	rot
+4792	{0} has been rotted to death.
+4793	sad wandering
+4794	{0} is no longer wandering in sadness.
+4795	sad wander
+4796	{0} has broken down and is wandering around in sadness.
+4797	Mental state: Sad wandering
+4798	territorial manhunter
+4799	{0} has become a territorial manhunter!
+4800	{0}'s territorial defense instincts have come to an end.
+4801	Maddened: Territorial Manhunter
+4802	rage
+4803	{0} is raging!
+4804	{0}'s rage has come to an end.
+4805	Raging
+4806	fleeing
+4807	flee
+4808	{0} is fleeing.
+4809	{0} is no longer fleeing.
+4810	Mental state: Fleeing
+4811	paused raid
+4812	A Chronopath is pausing a raid.
+4813	time quake
+4814	A massive temporal disturbance.
+4815	forced hurricane
+4816	A Staticlord is creating a hurricane.
+4817	flashstorm
+4818	A freak localized storm is blasting a small area with repeated lightning strikes.
+4819	A freak localized flashstorm is striking a small area with lightning. This can cause massive fires.
+4820	intensified shadows
+4821	All areas on this zone with less than 50% light levels have been plunged into pitch darkness.
+4822	make eltex robe
+4823	Make an eltex robe.
+4824	Making eltex robe.
+4825	make eltex mask
+4826	Make an eltex mask.
+4827	Making eltex mask.
+4828	make eltex cape
+4829	Make an eltex cape.
+4830	Making eltex cape.
+4831	make eltex vest
+4832	Make an eltex vest.
+4833	Making eltex vest.
+4834	make eltex shirt
+4835	Make an eltex shirt.
+4836	Making eltex shirt.
+4837	make eltex staff
+4838	Make an eltex staff.

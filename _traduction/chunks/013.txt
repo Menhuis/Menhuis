@@ -1,0 +1,96 @@
+### MOD: Vanilla Events Expanded
+1491	whiteout
+1492	Heavy, chilling snow that severely reduces the accuracy of ranged weapons, extinguishes fire and slows people down.
+1493	swelter
+1494	An unnatural, oppressive heat.
+1495	inferno
+1496	A catastrophic, unnatural, oppressive heat.
+1497	psychic rain
+1498	A seemingly supernatural rain that alters the very composition of time. Any person or creature not under a roof will age significantly faster.
+1499	long night
+1500	A catastrophic celestial eclipse that blankets the world in an endless, freezing twilight, forcing the world to adapt to artificial light and increased psychic sensitivity as nocturnal predators and subterranean threats emerge in the darkness.
+1501	Oh you dirty cheater, stop peeking behind the curtain!
+1502	traitor
+1503	might join
+1504	sun sickness
+1505	Severe cellular damage and blistering caused by unprotected exposure to solar radiation. Recovery is incredibly slow and leaves the skin highly sensitive for days.
+1506	initial
+1507	serious
+1508	The celestial entity is emitting a heavy cosmic resonance. Organic beings will tire much faster than normal, and their psychic sensitivity will be dangerously amplified.
+1509	psychic bloom
+1510	The psychic lotuses are mutating nearby flora into vibrant, otherworldly variants, and the ambient psychic sensitivity of everyone in the region has doubled.
+1511	psychic relaxation
+1512	Some distant engine of joy sent psychic vibrations that washed over the region, specifically resonating with the minds of a particular demographic.
+1513	psychic overdrive
+1514	A wave of psychic energy has washed over the colony, resonating specifically with the minds of some of your colonists!
+1515	psychic hum
+1516	A weird, discordant psychic hum is vibrating through the minds of some people, seemingly chosen at random.
+1517	drought
+1518	Drought
+1519	An extreme drought has set over the area. Rain clouds have vanished, and the sun is baking the earth.\n\nOutdoor crops and wild plants will suffer heavily from the lack of moisture, almost halting their growth and eventually dying off. The fires will spread much quicker.\n\nPlants sown in hydroponics systems are not affected.
+1520	orbital ship crash
+1521	meteorite shower
+1522	Meteorite Shower
+1523	A cluster of meteorites has entered the atmosphere and is breaking apart directly over your area! \n\nSeveral rocks will strike the ground in a localized area over the next few hours. They will obliterate anything they hit.\n\nMeteorites like that are likely to leave behind some resources.
+1524	crop sprout
+1525	animal pod crash
+1526	shuttle crash
+1527	earthquake
+1528	cargo pods (weapon)
+1529	cargo pods (apparel)
+1530	caravan animals wander in
+1531	battle animals wander in
+1532	wild men wander in
+1533	hunting party
+1534	wanderer join (traitor)
+1535	manhunter animal
+1536	crashlanded survivors
+1537	psychic stimulation
+1538	visitor group
+1539	enemy raid whiteout
+1540	manhunter pack
+1541	infestation
+1542	Infestation
+1543	Giant insects are tunneling towards you! They will break through in a few seconds and plant hives.\n\nThe hives will spawn more insects and more hives.\n\nIf you don't want the insects to infest the whole area, destroy the hives. But beware - the bugs will defend their home.
+1544	mass animal insanity
+1545	desperate refugees
+1546	scorch
+1547	Psychic Rain
+1548	A dangerous psychic entity caused disturbance on subatomic levels, resonating across all particles of the atmosphere.\n\nA seemingly endless supernatural rain has begun, altering the very composition of time. Any person or creature not under the roof will age significantly faster.\n\nIt will last anywhere between a season to several years.
+1549	A catastrophic global deep freeze that plunges the planet into extreme cold, halting all human travel and trade while forcing the world to survive an extended, dangerous winter.
+1550	Scorch
+1551	A catastrophic global heatwave that plunges the planet into extreme heat, halting all outdoor farming and travel while forcing the world to survive an extended, dangerous summer.
+1552	A dimensional rift tears through the sky, blanketing the world in a perpetual purple aurora while alien seedlings sprout and mutate local flora into psychic lotuses, forcing the world to manage rapidly growing, otherworldly vegetation and intensifying psychic pressure.
+1553	A massive orbital ship has suffered a catastrophic structural failure in orbit directly above your region!
+1554	Every {0} colonist seems more joyful!\n\nSome distant engine of joy sent psychic vibrations that washed over the region, specifically resonating with the minds of a particular demographic. Your colonists feel a deep, soothing calm as their minds are stimulated by the ethereal energy. They are finding great relaxation in this mental state. For a few days, their recreation will be completely satisfied.
+1555	Every {0} colonist focuses much more on their work!\n\nA wave of psychic energy has washed over the colony, resonating specifically with the minds of some of your colonists!\n\nTheir thoughts are racing, and their bodies are moving with newfound efficiency. For the next few days, their work speed will be significantly boosted by this psychic overcharge.
+1556	A weird, discordant psychic hum is vibrating through the minds of some people, seemingly chosen at random.\n\nThey are unable to rest or find any relief, and their mental state is rapidly deteriorating as their exhaustion and need for recreation skyrocket.\n\nColonists affected:\n\n{0}.
+1557	psychic lotus seedling
+1558	An unnatural, faintly glowing sprout that seems to root itself in reality rather than soil. While harmless, it is the beginning of a highly dangerous bloom and should be uprooted before it matures.
+1559	A mesmerizing, ethereal bloom that acts as a dimensional anchor, emitting floating, firefly-like flecks of light. It actively terraforms the area by continuously spawning alien flora around it. Destroying it may trigger a final, rapid burst of otherworldly growth.
+1560	pink grass
+1561	A vibrant, otherworldly groundcover that feels unsettlingly smooth to the touch. It appears to feed on ambient psychic energy rather than soil or sunlight.
+1562	tall pink grass
+1563	Overgrown stalks of alien grass. Its long, vibrant blades sway rhythmically, completely ignoring the direction of the local wind.
+1564	vysp strands
+1565	Bizarre, thread-like growths that hum faintly when approached. The strands vibrate constantly, potentially echoing the psychic pressure of their home dimension.
+1566	cyllen cluster
+1567	A dense grouping of bulbous alien foliage that pulses with a slow, heartbeat-like rhythm. Standing near it leaves observers with the uneasy, creeping sensation of being watched by a thousand eyes.
+1568	phorax tree
+1569	A towering, bizarre formation barely resembling a giant mushroom. Touching its trunk leaves a lingering, static-like tingling sensation in the mind.
+1570	xyril tree
+1571	A hauntingly beautiful, tree-like structure that refracts light in impossible colors. It appears almost crystalline and fragile, despite piercing the earth to anchor itself.
+1572	myrlox tree
+1573	A robust, twisted growth that resembles petrified muscle more than wood. It radiates a barely felt, unnatural warmth and smells sharply of ozone and burning copper.
+1574	bluebell
+1575	A garden flower with a violet–blue teint, with strongly recurved petals. Bluebells are very beautiful, and last long.
+1576	gardenia
+1577	A flower with large petals. Gardenias are very beautiful.
+1578	gentian
+1579	A large cultivated flower with inimitable blue petals. Gentians are very beautiful.
+1580	petunia
+1581	A long lasting flower with purple petals. Petunias are very beautiful.
+1582	wilted psychic lotus
+1583	A wilted, ethereal bloom that acted as a dimensional anchor. Now dead and withering.
+1584	wilted vysp strands
+1585	Bizarre, thread-like growths that hummed faintly when approached. Now dead and withering.

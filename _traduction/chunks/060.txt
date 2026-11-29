@@ -1,0 +1,160 @@
+### MOD: Walk the World
+7001	events disabled
+7002	Guaranteed event for each: {0} map
+7003	Guaranteed event for every X maps is disabled
+7004	Who should enter new tile when travelling?
+7005	Where camera should jump when entering the map?
+7006	Should explore events be filtered or not?
+7007	Filtered events - only caravan and world related events will try to start at exploration site. Less variety, but better stability
+7008	Unfiltered events - any world event will try to start at exploration site. More variety, but can be buggy
+7009	Restore Defaults
+7010	Map mutators affect the map generation - for example, "Caves" mutator will force the map to have caves. Odyssey landmarks are mutators, too.\n\nBy default, Walk the World will remove any ruin-related structures when you are leaving a landmark map - this will prevent from abusing the loot and is considered a fair option. You can disable it, if you like - although it is counts as a "cheating".\n\nChoose, which mutators should be removed when you are leaving a landmark map. You can also add modded mutators here so that modded ruins would also work well with Walk the World mod.
+7011	Clear mutators
+7012	Default mutators
+7013	Add mutator
+7014	Click the button below to see what mutators are marked for deletion on leaving. Click on the mutator to remove it from the list.
+7015	Abandon this site? You can return later, but all items left here will be lost.
+7016	Can't abandon site with Pawns on it!
+7017	Walk this Tile
+7018	Convert caravan from the world map to the exploration tile and walk around the world manually.
+7019	Show confirmation preview menu on leaving the map?
+7020	Too far to take a quest
+7021	Ask for a quest
+7022	Map exit zone is a green outline of a map used in combat situations. Leaving the map in such zone will force the game to form a caravan of fled pawns.\nExit zones are disabled in Exploration Sites, and additionally can be disabled in any other maps, making Walk thw World travelling an only way to leave the map in battle.
+7023	Should map exit zone be disabled for all maps?
+7024	exploration site
+7025	A location the player caravan has explored.
+### MOD: RPG Dialog
+7026	Dialog Window Position:
+7027	EchoColony Chat Window Position:
+7028	Don't pause game on open
+7029	If checked, the game will NOT pause when a dialog window opens.
+7030	Open window immediately on event
+7031	If checked, the dialog window will open immediately when an event occurs, without waiting for the player to click the letter.
+7032	Enable Typing Effect
+7033	If checked, dialog text will appear with a typing effect.
+7034	Enable typing sound
+7035	Plays a sound as the text is being typed out.
+7036	Typing Sound Volume
+7037	Typing Speed
+7038	chars/sec
+7039	Window Width
+7040	Window Height
+7041	Reset All Settings
+7042	Are you sure you want to reset all settings to their default values? This cannot be undone.
+7043	Open Custom Typing Sounds Folder
+7044	Click to open the folder for custom typing sounds.\n\nChanges require a game restart to apply.
+7045	Open Custom Portraits Folder
+7046	Click to open the folder for custom storyteller portraits.\n\nImage names must match the storyteller's defName.\nChanges require a game restart to apply.
+7047	Dialog Font Size
+7048	Adjust the font size used in dialog windows (in pixels).
+7049	Dialog Button Font Size
+7050	Choice Button Font Size
+7051	Narrator Settings
+7052	Use Other Faction Narrator
+7053	If checked, messages from other factions will show their pawn as the narrator.
+7054	Storyteller Name Settings
+7055	Show trader's portrait
+7056	If checked, the trader's portrait will be displayed during trade.
+7057	Show negotiator's portrait
+7058	If checked, your negotiator's portrait will be displayed during trade.
+7059	Unknown
+7060	Narrator
+7061	Choices
+7062	Switch to default dialog
+7063	Switch to RPG Dialog
+7064	Custom Typing Sound Settings
+7065	Custom Portrait Settings
+7066	Refresh List
+7067	Reload the list of custom typing sounds from the disk.
+7068	Preview Sound
+7069	Select Image
+7070	Select Portrait for {0}
+7071	Reset to Default
+7072	Names
+7073	Portraits
+7074	Sounds
+7075	Current Portrait
+7076	Change...
+7077	No entity selected.
+7078	Only show in active game
+7079	If enabled, RPG Dialogs will only appear when a game is loaded, preventing issues in menus or character creation.
+7080	Dialog Appearance
+7081	Typing
+7082	Audio Profiles
+7083	Auto Mode Settings
+7084	Auto Close on Finish
+7085	If checked, Auto Mode will automatically close the window when the dialog ends (no choices left).
+### MOD: RunAndGun - Continued
+7086	Prepare RunAndGun for Combat Extended
+7087	It seems you're using the latest version Run and Gun and Combat Extended together for the first time. Combat Extended works great with Run and Gun, but not for each weapon. \nFor the best experience, please allow Combat Extended to set for which weapons running and gunning is forbidden. If you configured forbidden weapons for Run and Gun before, your configuration (of only that specific setting) will be overwritten.
+7088	Allow
+7089	Disallow
+### MOD: Vanilla Landmarks Expanded
+7090	devoid of {MINERAL_label}
+7091	This area has a complete lack of {MINERAL_label} deposits. Other resource ores are however twice as common.
+7092	Tornado touching down!
+7093	A dangerous and highly destructive tornado has formed and is descending upon the colony! There is no way to get rid of the tornado, so buckle down and prepare to ride it out!
+7094	meteor crater
+7095	resurgent caldera
+7096	crater lake
+7097	toxic crater lake
+7098	volcano
+7099	calm basin
+7100	lone island
+7101	detached iceberg
+7102	ice and fire
+7103	central lake island
+7104	resurgent island
+7105	coral reef
+7106	salt plains
+7107	rock ridge
+7108	jagged rocks
+7109	serpentine canyons
+7110	dry river
+7111	mangrove
+7112	dust bowl
+7113	sulfuric lake
+7114	sulfuric river
+7115	burned forest
+7116	blooming fields
+7117	cactus fields
+7118	flood plains
+7119	contaminated reservoir
+7120	contaminated river
+7121	contaminated coast
+7122	quicksand pits
+7123	abandoned farmlands
+7124	driftwood shore
+7125	alluvial fan
+7126	relict delta
+7127	stagnant rivulet
+7128	anima forest
+7129	anima coast
+7130	cradle of life
+7131	wind-blown plateau
+7132	stone forest
+7133	gravel beach
+7134	auburn forest
+7135	cenotes
+7136	basalt cape
+7137	red sand desert
+7138	volcanic sand desert
+7139	permafrost basin
+7140	quicksand dunes
+7141	pebble dunes
+7142	littoral dunes
+7143	rising waters
+7144	flesh pits
+7145	temperate grasslands
+7146	ice spires
+7147	glacial moraine
+7148	sinkholes
+7149	tropical beach
+7150	laurel forest
+7151	moor
+7152	lush lava fields
+7153	abundant predators
+7154	Animals considered predators appear in greater numbers here.
+7155	reduced predators
+7156	Animals considered predators appear in lesser numbers here.

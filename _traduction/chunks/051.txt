@@ -1,0 +1,236 @@
+### MOD: TD Find Lib
+5824	(Installing)
+5825	(Blueprint)
+5826	(Frame)
+5827	(Terrain Blueprint)
+5828	(Terrain Frame)
+5829	Misc
+5830	Living
+5831	Mineable
+5832	(Other)
+5833	TD Find Lib: Search Library
+5834	New Group
+5835	Name for New Group
+5836	Add New Group...
+5837	New Search
+5838	Name for New Search
+5839	Edit this search
+5840	Active Searches
+5841	View this search
+5842	Open the mod controlling this search
+5843	Stop this search from running (I trust you know what you're doing)
+5844	Every {0} ticks
+5845	Set refresh period in ticks
+5846	God mode is allowing you to see things in fogged areas, things you can't normally know, and various other weird things
+5847	Editing
+5848	List things matching this search
+5849	Viewing
+5850	Matching all filters
+5851	Matching any filter
+5852	Search current map only
+5853	Search all maps
+5854	Search chosen maps (once loaded)
+5855	A filter is forcing this search to run on the current map only
+5856	Rename {0}
+5857	Missing {0}: {1}?
+5858	Filter {0}: {1} needs a map - was given null map?
+5859	Missing {0}: {1} in {2}?
+5860	Search {0} tried to load {1} filter but no map was given to find {2}
+5861	No Map
+5862	Any Aggresive
+5863	Is Helper
+5864	Is Lodger
+5865	Secure Prisoner
+5866	Secure Slave
+5867	Any bleeding
+5868	Keep changes?
+5869	Any Passion
+5870	Ignore Passion
+5871	Resource
+5872	Rock
+5873	Permit is Ready
+5874	Holds Permit
+5875	Containers
+5876	Structures
+5877	Level {0}: {1}
+5878	Remove Paint From Building
+5879	Remove Paint From Floor
+5880	Player's Ideoligion
+5881	Other Ideoligion
+5882	Their Ideoligion
+5883	Can Be
+5884	Has Role
+5885	Wants apparel for role
+5886	Any non-leader role
+5887	Any leader role
+5888	Owner's Ideoligion
+5889	opinion
+5890	Chronological
+5891	Biological
+5892	Mech's overseer
+5893	Mechanitor's mechs
+5894	Any Common
+5895	No gene
+5896	Any gene
+5897	is
+5898	as
+5899	Work Mechanoid
+5900	Reserver matches
+5901	Is Reserved
+5902	Addiction
+5903	Implant
+5904	Injury
+5905	High
+5906	Sickness
+5907	This Custom Filter is advanced, requiring knowledge of game code. It lets the search access any C# field or property to compare its value. Nearly everything is accessible, even mod content.\n\nNow, I'm not providing a guide on how to navigate the game's code, because holy cow, is it too big to explain. In short, you should know what you're looking for instead of just browsing the endless possibilities. A lot of the options are simply not useful, and some are slow, and some are supposed to be hidden in-game. It's a thorough list, not filtered for ease of use.
+5908	Look, the Custom Filter is advanced enough, but this is an extension method.\n\nYou should only use this if you know what the code does. Usually, Custom Filter only lets you access fields and properties - code that doesn't change anything. Extension methods might modify things. You don't want a search to modify things. So you should know what method you're using, and that it only accesses data.
+5909	.Any x => x
+5910	Could not find def {0} for ({1}) {2}.{3}
+5911	Couldn't find Type {0}
+5912	Couldn't find how to handle {0}
+5913	{0} options
+5914	No options!
+5915	Unknown Mod
+5916	ALL OPTIONS
+5917	Everything
+5918	Literally Everything
+5919	Junk
+5920	Everyone
+5921	Buildings
+5922	Natural
+5923	Plants
+5924	Haulables
+5925	Mergables
+5926	Filth In Home Area
+5927	Allowed
+5928	Forbiddable
+5929	Person
+5930	Animal
+5931	Item
+5932	Building
+5933	Plant
+5934	Drafted
+5935	Undrafted
+5936	Controllable
+5937	Predator
+5938	Prey
+5939	Herd
+5940	Pack
+5941	Petness
+5942	Trainability
+5943	Intelligence
+5944	Milk ready
+5945	Wool ready
+5946	Hatching progress
+5947	Is Colonist
+5948	Is Free Colonist
+5949	Is Your Prisoner
+5950	Is Your Slave
+5951	Is A Prisoner
+5952	Is A Slave
+5953	Is Your Mech
+5954	Is Downed
+5955	Is Dead
+5956	Has Psylink
+5957	Known
+5958	On Cooldown
+5959	Available
+5960	Active
+5961	Charges Available
+5962	Has any
+5963	At least one
+5964	All of them
+5965	None of them
+5966	Current is
+5967	Schedule matches
+5968	Schedule doesn't match
+5969	equipped or worn
+5970	equipped weapon
+5971	other equipment
+5972	apparel
+5973	Revenge on tame fail
+5974	Revenge on harm
+5975	inventory
+5976	carried in hand
+5977	carried or inventory
+5978	Tool User
+5979	Humanlike
+5980	Genderless
+5981	Want royal-specific apparel
+5982	Want royal-quality apparel
+5983	Preferred
+5984	Disliked
+5985	No Opinion
+5986	Is Connected
+5987	Dryad Caste Is
+5988	Connection Strength
+5989	Desired Strength
+5990	Max Dryads
+5991	Dryad Count
+5992	Days until new Dryad
+5993	Used
+5994	any gene
+5995	endogene
+5996	xenogene
+5997	active
+5998	inactive
+5999	held
+6000	search by name
+6001	specific thing
+6002	general category
+6003	stat
+6004	dies in
+6005	skill
+6006	trait
+6007	thought
+6008	need
+6009	health condition
+6010	capacity
+6011	mental state
+6012	comfort at temperature
+6013	incapable
+6014	area restriction
+6015	gear
+6016	ability
+6017	drafted
+6018	current action
+6019	schedule
+6020	inspiration
+6021	guest status
+6022	quest status
+6023	work enabled
+6024	apparel policy
+6025	food restriction
+6026	drug policy
+6027	age group
+6028	relation
+6029	gender
+6030	missing Body Part
+6031	race
+6032	meat
+6033	leather
+6034	eggs per year
+6035	milk per year
+6036	wool per year
+6037	progress
+6038	trained
+6039	item category
+6040	quality
+6041	made From
+6042	special filter
+6043	apparel layer
+6044	apparel coverage
+6045	mineable
+6046	Building category
+6047	Door Status
+6048	is a crop
+6049	harvest product
+6050	harvestable now
+6051	plant growth
+6052	plant growth rate
+6053	freshness
+6054	rots within days
+6055	dies to cold
+6056	blighted
+6057	area
+6058	zone

@@ -1,0 +1,163 @@
+### MOD: Dubs Mint Menus
+586	Bar {0}: {1}x{2}
+587	Drag to move the bar.
+588	Delete this bar.
+589	Delete this bar and its buttons?
+590	Bigger buttons.
+591	Smaller buttons.
+592	Add a row.
+593	Remove the bottom row.
+594	Add a column.
+595	Remove the right column.
+596	Click a slot, then click designators in the architect or Mint build menu to fill it. With no slot chosen, a click adds to the first empty slot, or takes a designator already on the wheel off.\nDrag slots to swap them, right-click to clear one.
+597	Rings: {0}
+598	Button size: {0}
+599	Add a ring of slots.
+600	Remove the outer ring.
+601	The Mint wheel is full. Add a ring in the wheel's setup.
+### MOD: OgreStack
+602	OgreStack
+603	Scalar
+604	Stack Settings
+605	Ogre's Modes
+606	Ogre (Default)
+607	Ogre Mid
+608	Ogre Low
+609	Vanilla
+610	Double
+611	Triple
+612	4x
+613	5x
+614	6x
+615	7x
+616	8x
+617	9x
+618	10x
+619	Category
+620	Mode
+621	Fixed: Means each item that matches the category will have a stack size specified by the value.\n(Good for items that are similar and have similar base stack sizes: like cloth and leather).\n\nScalar: Means each item that matches the category will have its base game stacksize multipled by the value.\n(Good for items that are not similar or have vastly different base stack sizes: like manufactured).
+622	Value
+623	Small Volume Resources
+624	Gold, Uranium ...
+625	Resources
+626	Steel, plasteel, wood, jade ...
+627	Raw Meat
+628	Meat, milk, eggs ...
+629	Raw Veggies
+630	Corn, berries, rice, ...
+631	Raw Plants
+632	Hops, psychoid leaves, smokeleaf leaves ...
+633	Meals
+634	Fine meal, lavish meal ...
+635	Animal Food
+636	Hay, kibble ...
+637	Foods
+638	Pemmican, chocolate ...
+639	Items
+640	Horns, mech serums ...
+641	Body parts and Implants
+642	Organs, arms, bionics, implants ...
+643	Leathers
+644	Leathers ...
+645	Textiles
+646	Cloths, Wool ...
+647	Stone Blocks
+648	Granite, marble ...
+649	Manufactured
+650	Wort, components, neutroamine, chemfuel ...
+651	Drugs
+652	Beer, ambrosia, yayo ...
+653	Medicine
+654	Medicine, herbal, glitterworld ...
+655	Mortar Shells
+656	High explosive, antigrain, EMP ...
+657	Artifacts
+658	Psychic insanity lance, psychic animal pulser ...
+659	Other
+660	Anything else that is stackable
+661	<color=#ffa500ff>(Advanced)</color> Individual Item Targeting
+662	defName
+663	stackLimit
+664	This section is only for people comfortable editing an XML file outside of RimWorld who want to set <color=#ffa500ff>Individual ThingDef</color> stackLimits that override the general stackLimits configured above. The Overrides.xml file is located here: <color=#ffa500ff><size=13>{0}</size></color>
+665	Debug
+666	Write Processed DefsList CSV
+667	Writes all the ThingDefs that are stackable, their original stack values, which ModFile modified them, final stackvalues, i.e. debug information.\n\nNote this only happens when stacks are modified. Not just from checking this checkbox.\n\nOutput file is named OgreStack_DefsList.csv and will be located in the RimWorld savedata location in the OgreStack folder.\n\nLocation: {0}
+### MOD: Smart Speed
+668	Event Speed
+669	Change Event Speed
+670	Slow (half of normal speed)
+671	Fast (twice normal speed)
+672	Half current speed
+673	Ignore (no slowdown)
+674	Normal speed (speed 1)
+675	Multiplier for normal speed. Default is 1, which translates to 60 ticks per second.
+676	Fast speed (speed 2)
+677	Multiplier for fast speed. Default is 3, which translates to 180 ticks per second.
+678	Superfast speed (speed 3)
+679	Multiplier for superfast speed. Default is 6, which translates to 360 ticks per second.
+680	Ultrafast speed  (speed 4)
+681	Multiplier for ultrafast speed. Default is 15, which translates to 900 ticks per second. Bear in mind this isn't magic. If your PC can handle 8000 ticks per second, it will. If not, it will be capped.
+682	Reset
+### MOD: Sometimes Raids Go Wrong
+683	Sometimes Raids Go Wrong
+684	Minimum number on dice
+685	Maximum number on dice
+686	Toggle debug mode
+687	Unused toggle
+688	To stay up to date with the latest version of this mod, visit Ryder's Mods or add it on Steam Workshop.
+689	Overall weight
+690	Enabled Events
+691	1: Raiders are afflicted by mechanites. May appear to age rapidly.
+692	2: Raiders are attacked by manhunters
+693	or raider drop pods malfunction and crash instead of landing.
+694	3: Meteorites fall from the sky near the raiders
+695	or raiders are intoxicated to varying degrees when they drop.
+696	4: Raiders are pursued by mechanoids, some of them on fire
+697	or some of the raiders decide to run wild.
+698	Raiders are afflicted by mechanites. May appear to age rapidly.
+699	Raiders are attacked by manhunters
+700	Raider drop pods malfunction and crash instead of landing.
+701	Meteorites fall from the sky near the raiders
+702	Raiders are intoxicated to varying degrees when they drop.
+703	Raiders are pursued by mechanoids, some of them on fire
+704	Some of the raiders decide to run wild.
+705	Choose things to go wrong
+706	Chosen event
+707	Change weights of events
+708	Weight for
+709	Test Weights
+710	Overall weight for raids going wrong
+711	Toggle
+712	Rapid Ageing
+713	Manhunters
+714	Pod Malfunction
+715	Meteorites
+716	Drunk Drop
+717	Burning Men
+718	Run Wild
+719	Vanilla Events Expanded is active, built in weight slider is disabled. Please adjust in VEE Settings.
+720	Reset Settings
+721	youth serum
+722	A one-use super-dose of mechanites tuned specifically to heal the effects of ageing. The mechanites will target and heal most of the health conditions resulting from age, and generally restore the body to a more youthful state. It does not restore missing body parts or heal injuries, however.
+723	Use {0_label}
+724	administer youth serum
+725	Administers youth serum.
+726	Administering youth serum.
+727	rapid ageing
+728	Advanced mechanites programmed to incapacitate enemies. A bug in their program code causes them to continue operating after accomplishing their task. Treatment involves boosting the patient's immune response, more research is required.
+729	minor
+730	moderate
+731	major
+732	severe
+733	very severe
+734	extreme
+735	feeling slow
+736	Am I a little slower on my feet today? Strange.
+737	feeling lethargic
+738	I can't seem to keep my eyes open. I feel like I might fall asleep standing up.
+739	aches in the joints
+740	So Bones says to Kirk, it's advanced arthritis, and it's spreading. That's how I feel right about now.
+741	everything aches
+742	My feet ache, along with just about everything else. The only thing I can think about is taking a nap.
+743	jumbled thoughts
+744	I can't remember what I was supposed to be doing, and right now falling into a bed sounds like the best thing ever.

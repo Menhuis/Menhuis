@@ -1,0 +1,114 @@
+### MOD: BetaTraps
+860	Increase the speed reduction effect by 10x
+861	Traps Don't slow
+862	Removes the speed reduction caused by active traps
+863	Traps Immunity Matters
+864	If an entity that is immune to traps should be immune to these traps too
+865	Trap Immune Entities Know About Traps
+866	If an entity that is immune to traps should know about them and try to avoid them
+867	Rearm Speed
+868	Amount of ticks taken to rearm a trap
+869	Rearmable Deadfall trap
+870	A suspended spiked weight held up by a delicate trigger. When the victim disturbs the trigger, the weight is released and falls on his head or torso.
+871	rearming Target.
+872	rearm traps
+873	rearm
+874	Rearm
+875	Rearmer
+876	Rearming trap
+877	Rearm used traps
+878	trapsRearmed
+879	The number of traps I have rearmed.
+### MOD: Everybody Gets One
+880	(This recipe cannot have a surplus count because it has multiple ingredients.)
+881	People for bill:
+882	Edit who counts as a person
+883	Use as person counter
+884	One per colonist + X
+885	X per colonist
+886	With surplus
+887	One per slave + X
+888	X per slave
+889	One per person (+ X)
+890	X per person
+### MOD: Grazing Lands
+891	Nutrition value of a grass: {0}%
+892	Chance to destroy a grass patch on consumption: {0}%
+893	Damage done to a crop based on ratio of amount consumed to its yield: {0}%
+### MOD: Vanilla Weapons Expanded
+894	{0}, equipped by {1}, has fully deteriorated.
+895	This weapon will deteriorate after a certain number of shots.
+896	Shots remaining: {0}
+897	shovel
+898	One of the most versatile tools for a soldier, the entrenching tool is a simple but effective weapon. With a sturdy handle and a sharpened, heavy blade, it serves equally well for digging a trench or bludgeoning an enemy.
+899	handle
+900	edge
+901	baton
+902	A sturdy, weighted club used for incapacitation and crowd control. Its dense construction delivers powerful blunt force trauma, favored by police and security forces for non-lethal (and sometimes lethal) engagements.
+903	combat knife
+904	OA refined and deadly tool, the military combat knife has taken many forms, but the concept has always remained the same: A handle for a sure grip and a sharp edge for cutting and thrusting, optimized for battlefield use.
+905	blade
+906	hammer
+907	A simple, single-handed weapon with a heavy head, designed to deliver powerful blunt force to crush enemies. Using a hammer increases the construction speed slightly.
+908	battle axe
+909	A hefty, two-handed axe designed for cleaving through foes. Its wide, sharp blade delivers devastating cutting damage, while its mass allows for powerful but slow strikes.
+910	poleaxe
+911	A versatile polearm featuring a sharp axe head and a back spike, designed for rapid, decisive blows against armored foes. The reach of the poleaxe allows to strike enemies much further away.
+912	shaft
+913	spike
+914	hatchet
+915	A small, single-handed axe designed for quick, repeated strikes. Its light weight and short handle allow for fast swinging speed. Using a hatchet increases the plant harvest yield slightly.
+916	rocket launcher
+917	A single-use rocket launcher firing a massive, high-explosive warhead. Slow to aim with a significant minimum range due to its power, it excels against structures, mechanoids, and armored foes. Its unwieldiness, single-use nature, and sheer destruction make it a rare and scary sight in combat.
+918	barrel
+919	rocket
+920	compound bow
+921	A compact, sophisticated compound hunting bow. Its cam system stores high energy, providing superior accuracy and launching armor-piercing, high-velocity arrows. The reduced sound signature makes it ideal for stealthy hunting.
+922	limb
+923	compound bow arrow
+924	heavy revolver bullet
+925	heavy revolver
+926	A massive, high-caliber revolver, designed to deliver a devastating single punch. Its heavy frame and long barrel manage the immense recoil, making it slow to draw but highly effective at putting down targets with its powerful, armor-piercing rounds.
+927	grip
+928	combat handgun bullet
+929	combat handgun
+930	A modern, blowback-operated self-loading pistol designed for close-quarters engagement. It can be fired rapidly for superior short-range lethality and is slightly more accurate than standard autopistols.
+931	shotgun blast
+932	sawn-off shotgun
+933	A compact, double-barreled shotgun with a shortened stock and barrel. Designed for close-quarters engagements, it delivers a devastating, wide-spread blast at extremely short range, making it a terrifying ambush weapon.
+934	stock
+935	frag grenade
+936	grenade launcher
+937	A lightweight, breech-loaded launcher that fires fragmentation grenades. It projects a frag grenade a moderate distance, inflicting damage in a small blast radius.
+938	flamethrower
+939	A specialized, man-portable incendiary weapon. It projects a stream of searing hot fuel that ignites on contact, rapidly spreading flame across a short-to-medium range. Highly effective against unarmored targets and excellent for clearing enclosed spaces or burning away flammable cover.
+940	semi-automatic rifle bullet
+941	semi-automatic rifle
+942	A durable, self-loading rifle designed for rapid, controlled fire at medium-to-long ranges. Its mechanism allows for a high rate of fire compared to bolt-action models, making it ideal for maintaining continuous pressure on an enemy.
+943	lever-action rifle bullet
+944	lever-action rifle
+945	A traditional hunting rifle utilizing a lever-action mechanism. It offers a balance of moderate firepower, decent accuracy, and a fast follow-up shot compared to bolt-action designs, making it a reliable weapon for medium-range engagements.
+946	light SMG bullet
+947	light SMG
+948	A small, lightweight submachine gun designed for maneuverability in close-quarters combat. It fires a rapid burst of small-caliber rounds, making it highly effective at short range but quickly losing accuracy over distance.
+949	SMG bullet
+950	SMG
+951	Modern, magazine-fed SMG built for overwhelming close-quarters fire. It uses small-caliber rounds in a long burst, sacrificing long-range accuracy for sheer, close-up firepower.
+952	HMG bullet
+953	HMG
+954	A gas-operated heavy machine gun. Its massive frame and long barrel make it extremely heavy and slow to maneuver, but it delivers devastatingly long bursts of heavy-caliber fire, designed to suppress and tear through armored targets and groups of enemies.
+955	service rifle bullet
+956	service rifle
+957	A versatile and rugged assault rifle widely used around the galaxy by militia forces and mercenaries.\n\nNot as powerful as an assault rifle, but deliver 4 shot bursts.
+958	battle rifle bullet
+959	battle rifle
+960	A gas-operated rifle designed to deliver a powerful, accurate shot in medium-to-long-range engagements. It uses a heavier caliber round than a standard assault rifle, sacrificing burst size for superior damage and armor penetration.
+961	carbine bullet
+962	carbine
+963	A general-purpose gas-operated assault rifle, slightly shortened and lighter for enhanced maneuverability. It fires an intermediate-caliber round in a long burst, offering good close-to-medium range accuracy but sacrificing long-range precision for superior handling.
+964	marksman rifle bullet
+965	marksman rifle
+966	A specialized, semi-automatic rifle. It fires a powerful round with higher velocity than a standard assault rifle, offering an excellent balance of long-range precision and a faster rate of follow-up shots.
+967	anti-materiel impact shell
+968	anti-materiel rifle
+969	Devastating, heavy-caliber bolt-action rifle designed to engage fortified positions and armored targets. It fires an exceptionally large round for superior damage and penetration at extreme ranges. Due to its weight and recoil, it's physically demanding and requires a long aiming period before it can be accurately fired.

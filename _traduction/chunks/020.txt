@@ -1,0 +1,127 @@
+### MOD: What's That Mod
+2287	Font color:
+2288	Change the font color. Can also change font transparency.
+2289	Blank lines: {0}
+2290	The number of blank lines to insert before the mod name. This can make it easier to see where the description ends and the mod name starts.
+2291	This is an example definition for an item.\nThis is a new line of the description, which might tell you about the item. Bla bla bla!
+2292	Show
+2293	Hide
+2294	advanced settings
+2295	Add new
+2296	Remove blank entries
+2297	Excluded mods
+2298	Here you can specify mods that will not be labeled. You must type the ID of the mod, not it's name.
+2299	Mod: {0}
+2300	Installed mod not found. Must type ID, not name!
+2301	Detect patched defs
+2302	If enabled, all active mod's patches are scanned to detect patched defs. This can catch some errors where patched items are not tagged correctly.\nHowever, scanning all patches can be quite slow, especially with large mod packs.\nYou can check the debug log to see how long scanning patches took, and if you would rather the game load faster than have each and every item tagged, you should disable this option.
+2303	Deep patch scan
+2304	By default this mod will scan patches to look added items, however it will only scan the 'top level' of patches to speed up loading.\nEnabling this option will make the entirety of all patches be scanned, which can be much slower but might catch some patched defs that would otherwise be missed.\nRecommended to leave it disabled, as it is unlikely to have any effect but will always slow down loading.
+2305	Combat Extended compatibility
+2306	When enabled, the ammo stats will be added to the description of all combat extended ammunitions, making it easier to check ammo stats at a glance.
+2307	Ammo stats:
+2308	(ノಠ益ಠ)ノ彡┻━┻ WHAT'S THAT MOD?!?
+2309	WHAT'S THAT ANIMAL!? ლ(ಠ益ಠლ)
+2310	Zoo Mode
+2311	Created for Mr. Samuel Streamer's Jorassic Park series and community challenge.\nDisplays a 'zoo score' based on what tamed animals your colony has. Requires EdB Prepare Carefully to be installed.
+2312	Multithreaded Zoo Counter
+2313	If enabled, the zoo score calculation will run on a background thread, greatly reducing framerate lag spikes. However, it may cause errors.\nIf the score does not work as expected, warnings appear in the debug log, or the score stops updating, disable this option.
+### MOD: KanbanStockpile
+2314	Refill Threshold {0}%
+2315	Similar Stacks {0}
+2316	Similar Stacks OFF
+2317	Reserved Similar Stack Checking
+2318	If enabled, this scans reserved hauling jobs for similar stacks to reduce redundant hauling. If you have a slow CPU or a very large colony you may disable this to gain a little performance, but will then see overhauling. Default: Enabled.
+2319	Consider Different Material Non-Stackables Similar
+2320	If enabled, this considers say bowler hats made from different material to be similar for the purpose of Similar Stack Limit. NOTE: This only applies to non-stackable items like apparel and weapons, so it does *not* apply to various stacks of different meat. Default: Enabled
+2321	Prevent PickUpAndHaul OverHauling
+2322	If enabled and PUAH mod detected, all hauling jobs going to a stockpile with Similar Stack Limit enabled will fallback to vanilla HaulToStorage jobs to prevent overhauling. PUAH does not do reservations properly so this is the best solution for now and recommended enabled for best experience. NOTE: Restart required to pickup this config if changed. Default: Enabled
+### MOD: Primitive Workbenches
+2323	Medieval Advancment
+2324	You found it, the spark that advances your understanding of the world to the next level.
+2325	bamboo flint spear
+2326	A solid piece of bamboo with a fragment of flint attached at the end. Perfect for hunting game or defending the colony.
+2327	back side
+2328	teeth side
+2329	serrated edge
+2330	throw boomerang
+2331	boomerang
+2332	throw rock
+2333	throw arrow
+2334	neolithic manager spot
+2335	A spot of ground perfect for planning work tasks for the colony. There's nothing here to keep track of progress so it's easy for the manager to forget or overlook things.
+2336	stone manager bench
+2337	A flattened stone used for managing colony tasks more efficiantly. It's still quite basic, yet, with a bundle of twigs and some pebbles, the flat surface allows the manger to visualize daily plans.
+2338	3-person hay bed
+2339	Bedding made from hay. It's soft...ish and kinda pokey. Big enough for three.
+2340	3-person leather bed
+2341	A bed made from stretched leather over a wooden frame. It beats sleeping on the ground. Big enough for three.
+2342	bone totem
+2343	A tall artistic statue constructed of bones. Do you recognize anyone?
+2344	doormat (haycloth)
+2345	small doormat (haycloth)
+2346	medium doormat (haycloth)
+2347	large doormat (haycloth)
+2348	linked doormat (haycloth)
+2349	bamboo bone spear
+2350	A solid piece of bamboo with a fragment of bone attached at the end. Perfect for hunting game or defending the colony.
+2351	bamboo fiber
+2352	Bamboo fiber is a natural, biodegradable, environment-friendly textile. It is known for its high tensile strength, durability, stability, and inherent anti-bacterial properties.
+2353	Process bamboo fibers
+2354	Process bamboo fibers from bamboo. \n\nMakes 5 bamboo fibers.
+2355	weaving bamboo fibers.
+2356	Process twenty bamboo fibers
+2357	Process bamboo fibers from bamboo. \n\nMakes 20 bamboo fibers.
+### MOD: Primitive Tools
+2358	bone point
+2359	jab
+2360	hooks
+2361	bamboo bone harpoon
+2362	Sharpened bone attached to a piece of bamboo, similar to a spear, but with barbed hooks (aka, toggling claws) designed to secure itself within the hunted creature so the hunter can pull it towards them and get closer for a kill. The harpoon can, of course, be used as a weapon as well.
+2363	rounded side
+2364	sharp side
+2365	perfect edge
+2366	stick
+2367	dirty broom head
+2368	front side
+### MOD: Camping Tent
+2369	wooden canopy
+2370	A temporary wooden canopy, don't expect to sleep comfortably inside it.
+2371	Folding tent
+2372	a light-weighted tent, light but a bit not comfortable.
+2373	Camping Luggage
+2374	Some luggage that makes nearby tents a bit more comfortable. Placing more than one near the same tent has no effect.
+2375	Wood Pile
+2376	A wood pile that makes nearby tents a bit more comfortable. Placing more than one near the same tent has no effect.
+### MOD: Injured Carry
+2377	Injured Carry
+2378	Rescue not injured
+2379	Rescue not injured pawns (Use at your own risks)
+2380	rescuing TargetA.
+### MOD: RPG Style Inventory Revamped
+2381	Gear Tab - Width
+2382	Gear Tab - Height
+2383	RPG Style Inventory
+2384	Magic Defense
+2385	Display ALL slots
+2386	Display all supported slots even if it's impossible to use them
+2387	Primary Weapon
+2388	Off-hand Weapon
+2389	Autofit Width (Closest)
+2390	Autofit Width (Tight)
+2391	Autofit Width (Wide)
+2392	Display comfortable temperature values on the same line
+2393	Simple
+2394	Display equipment healthbar
+2395	Instead of health-background
+2396	Changing {0}
+2397	Apply
+2398	Red:
+2399	Green:
+2400	Blue:
+2401	Preview:
+2402	Change
+2403	Use color coding
+2404	Display slot backgrounds
+2405	Display default solt backgrounds
+2406	Use thick borders

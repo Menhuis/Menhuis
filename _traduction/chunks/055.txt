@@ -1,0 +1,116 @@
+### MOD: Melee Animation
+6429	Scan Tick Interval
+6430	The number of ticks between scanning all pawns on the map for automatic execution/duel/lasso opportunities.\nHigher values can increase FPS at the cost of less responsiveness.
+6431	Friendly Pawn Lethality Bonus
+6432	Positive values act as a lethality bonus for friendly pawns (including slaves) in execution & duel outcomes, meaning that they will be lethal more often.
+6433	Friendly Pawn Duel Ability Bonus
+6434	Positive values act as a duel ability bonus for friendly pawns (including slaves), meaning that they will win duels more often.
+6435	Duel Normal Distribution
+6436	Higher values make duel outcomes less dependent on duel ability and more on randomness, lower values make the outcome more dependent on duel ability and less on randomness.\n\nTechnical: This is the standard deviation used in the duel outcome normal distribution curve.
+6437	Show Warning Before Executing Friendly
+6438	Prevents you from accidentally executing a friendly pawn by requiring you to hold the [Shift] key when selecting a friendly pawn for execution.
+6439	Send Anonymous Patch Statistics
+6440	When a mod is missing a patch (that allows the melee weapons to do animations), the ID of said mod is anonymously logged to let this mod's author know that a patch is needed. The <b>only</b> information logged is: mod ID, mod name, weapon count.\nYou can opt out of this functionality by disabling this option.\nNote: logging does not occur the first time you run the game with this mod.
+6441	Execution Failure Chance (Low Skill)
+6442	The chance that an execution attempt will result in failure, stunning the attacking pawn and leaving them vulnerable for a short time.\nThis is the chance when a pawn has 0 melee skill.\nAffects all pawns.
+6443	Execution Failure Chance (High Skill)
+6444	The chance that an execution attempt will result in failure, stunning the attacking pawn and leaving them vulnerable for a short time.\nThis is the chance when a pawn has 20 melee skill.\nAffects all pawns.
+6445	Injured
+6446	Downed
+6447	Killed
+6448	Failed!
+6449	Melee Animation: Brawl
+6450	Artwork created by @No_Tables for the Melee Animation mod.\nThis background is dynamic, with a parallax effect.
+6451	Duel
+6452	Dueling [OTHER].
+6453	Win Friendly Duel
+6454	Deafeating [OTHER] in a duel!
+6455	Duel Bow
+6456	Bowing before a duel.
+6457	Executing [OTHER].
+6458	Execution: Stab
+6459	Execution: Fail
+6460	Execution: Shank
+6461	Execution: Bash
+6462	Execution: Big Bash
+6463	Execution: Upwards Slash
+6464	Execution: Upwards Slash (doubletap)
+6465	Execution: Up & Down Slash
+6466	Execution: Acrobatic Backstab
+6467	Execution: Throw Sharp
+6468	Execution: Punt
+6469	Execution: Head Stab
+6470	Execution: Knockdown Stab
+6471	Execution: Passover
+6472	Execution: Whirlwind
+6473	Execution: Head Be Gone
+6474	Execution: Behead
+6475	Execution: Jumping Behead
+6476	Execution: Spear Stab
+6477	Execution: Jump Throw
+6478	Execution: Pocket Sand!
+6479	knocked out
+6480	being knocked out
+6481	The result of being knocked out during melee combat.\nRecovery will happen automatically over time, or it can be cured by another pawn, even without medicine.
+6482	in animation
+6483	casting animation
+6484	moving towards TargetA to perform execution.
+6485	engaging in friendly duel with TargetA
+6486	spectating duel: cheering for TargetC
+6487	lassoing pawn
+6488	duel training
+6489	lasso slot
+6490	A cloth lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.
+6491	Devilstrand Lasso
+6492	A devilstrand lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.\nAllows increased lasso reach compared to a regular lasso.
+6493	Hyperweave Lasso
+6494	A hyperweave lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.\nAllows increased lasso reach compared to a devilstrand lasso.
+6495	duel spot
+6496	Designates a spot where friendly duels can take place. Two colonists with valid melee weapons may spar here for fun and practice.
+6497	Max Lasso Distance
+6498	The maximum distance from which an enemy can be lassoed by this pawn.\nAffected by the equipped lasso type.
+6499	Melee Lethality
+6500	This pawn's lethality when performing executions. This value represents the chance to kill when performing execution animations, including when winning a duel.
+6501	Melee Duel Ability
+6502	This pawn's effectiveness in melee duels. This stat value is compared against the opponents, and influcenes the outcome of the duel.
+6503	Lasso Cooldown
+6504	The cooldown, measured in seconds, between lasso uses. Affected by lasso type and pawn health status.
+6505	Execution Cooldown
+6506	The cooldown, measured in seconds, between melee executions. Affected by pawn melee skill and other factors.
+6507	Lasso Reel Speed
+6508	The speed of ensnaring and then reeling in an enemy using a lasso.\nHigher values mean that it takes less time to grab and pull the target into melee range.\nThis is NOT the lasso cooldown.
+6509	won friendly duel
+6510	I won a friendly duel against {OTHERPAWN}!\nIt was a relaxed bout but it still feels good to be victorious.
+6511	lost friendly duel
+6512	I lost in a friendly duel against {OTHERPAWN}.\nLosing is disappointing but it was still good practice. I'll get em' next time!
+6513	Mystic Weapon Summon
+6514	Summons a myriad of weapons, of unknown origin, to impale the target.\nDoes not require line of sight, and the onslaught of weapons is sure to kill the victim.\nHowever, such a feat of psychic ability will put the summoner in a psychic coma for around 2 days.
+6515	Scarlet Edge
+6516	Slash through a single enemy using Scarlet Edge, killing them instantly.
+6517	Lance Ultrakill
+6518	Kill a single target in a complex and stylish animation that launches them into the air.\nAlways kills the target.
+6519	Execution: Mystic Weapon Summon
+6520	Casting unique skill: mystic weapon summon
+6521	Uh oh...
+6522	Execution: You insulted m'lady
+6523	Execution: Gáe Bulg
+6524	A legendary weapon of origin unknown.\nThe wielder of this mighty weapon feels compelled to wear a dark trenchcoat and answer questions with a grunt. Some may find this unsettling but none can deny its effectiveness in combat.\nUnlocks a unique and deadly Special Skill animation.
+### MOD: [MUS]捕鱼装饰 FishingDecorative
+6525	MUS
+6526	Added various styles of museum exhibits.
+6527	Fish Pile
+6528	Since the Neolithic Age, fishing has always played an important role in the food production activities of the human world.
+6529	Fish Shelf
+6530	The ancients used coarse cloth and hemp as raw materials to make fishing nets by tying them together, which greatly improved their fishing efficiency.
+6531	Boat Oars
+6532	Boat oars have appeared alongside canoes since the Neolithic Age.
+6533	Boat Canoe
+6534	Humans began with canoes, created wooden boats, and today's various types of ships.
+6535	Fish Hanging
+6536	On Earth, there were at least 12000 species of fish in the ocean.
+6537	Boat Wooden boat
+6538	Adding contact plates on both sides of the canoe and adding lateral supports inside the hull, the initial form of a wooden boat is formed.
+6539	Fish Seafood
+6540	Seafood includes fish, shrimp, crabs, shellfish, mollusks, and other categories.
+6541	Fish box
+6542	The protein content of most fish can reach 18 to 20%, which is higher than the protein content in meat, poultry, eggs, and milk.

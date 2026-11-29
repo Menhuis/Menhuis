@@ -1,0 +1,180 @@
+### MOD: Research Reinvented
+5649	prototyping
+5650	Construction of prototypes. Prototypes take much longer to produce and are typically of lower quality due to their experimental nature. The researcher will require both research skill as well as the product's applicable work skill.
+5651	clinical
+5652	Experimental treatments and medicine. Experimental treatments are riskier and require skilled surgeons that are also capable of research.
+5653	tooling
+5654	Analysis of tools used in the production of the researched products.
+5655	reverse engineering
+5656	Reverse engineering of existing sample products.
+5657	production experience
+5658	Gathering experience from products with an already known production process.
+5659	logistics
+5660	Determining effective means of resupply.
+5661	geology
+5662	Analysis of geological samples.
+5663	biology
+5664	Analysis of biological samples, such as plant cuttings or seeds.
+5665	chemistry
+5666	Analysis of chemical samples, such as pharmaceuticals or other drugs.
+5667	gastronomy
+5668	Analysis of edible ingredients or meals.
+5669	material studies
+5670	Studies of viability of possible raw materials used in construction or production.
+5671	information exchange
+5672	Knowledge gained from social interactions between your faction members and members of other factions.
+### MOD: [GMT] Trading Spot
+5673	Trading Spot
+5674	Visitors go to Trading Spot
+5675	Requires Work To Place
+### MOD: Yayo's Animation (Continued)
+5676	Only player pawn animations
+5677	Prevents any pawn (be it human, animal, or mechanoid) from having any animations unless they're from player's faction.
+5678	Update frequency (in ticks)
+5679	Maximum zoom level: {0}
+5680	Determines maximum zoom level at which the animations will play. If you zoom beyond it, the animations will stop playing.
+5681	Closest
+5682	Middle
+5683	Far
+5684	Any zoom level
+5685	Walking animations
+5686	Walking motion speed
+5687	Walking motion angle
+5688	Combat animations
+5689	Weapon twirling
+5690	Disable weapon twirling for weapons over specific mass
+5691	Max weapon mass for twirling
+5692	All work animations
+5693	Sleeping animations
+5694	Lovin' animations
+5695	Mechanoid walking animations
+5696	Mechanoid work animations
+5697	Mechanoid combat animations
+5698	Animal walking animations
+5699	Animal work animations
+5700	Animal combat animations
+5701	Requires walking animations to be enabled as well
+5702	Requires all work animations to be anbled as well
+5703	Requires combat animations to be enabled as well
+5704	Debug mode
+5705	Reset to default
+### MOD: Primitive Core
+5706	smashing rocks.
+5707	smash obsidian rocks
+5708	Smash two obsidian rocks together to break into smaller fragments of flint.
+5709	make obsidian blocks w/ flint byproduct
+5710	A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.
+5711	smash chalk rocks
+5712	Smash two chalk rocks together to break into smaller fragments of flint.
+5713	make chalk blocks w/ flint byproduct
+5714	A less careful way of cutting chalk blocks that results in both blocks and a flint by-product.
+5715	smash rose quartz rocks
+5716	Smash two rose quartz rocks together to break into smaller fragments of flint.
+5717	make rose quartz blocks w/ flint byproduct
+5718	A less careful way of cutting rose quartz blocks that results in both blocks and a flint by-product.
+5719	smash white limestone rocks
+5720	Smash two white limestone rocks together to break into smaller fragments of flint.
+5721	make white limestone blocks w/ flint byproduct
+5722	A less careful way of cutting white limestone blocks that results in both blocks and a flint by-product.
+5723	make limestone blocks w/ flint byproduct in bulk
+5724	A less careful way of cutting limestone blocks that results in both blocks and a flint by-product.
+5725	make obsidian blocks w/ flint byproduct in bulk
+5726	make rose quartz blocks w/ flint byproduct in bulk
+5727	make chalk blocks w/ flint byproduct in bulk
+5728	make limestone blocks w/ flint byproduct (x3)
+5729	make limestone blocks w/ flint byproduct (x5)
+5730	make limestone blocks w/ flint byproduct (x10)
+5731	make chalk blocks w/ flint byproduct (x3)
+5732	make chalk blocks w/ flint byproduct (x5)
+5733	make chalk blocks w/ flint byproduct (x10)
+5734	make obsidian blocks w/ flint byproduct (x3)
+5735	make obsidian blocks w/ flint byproduct (x5)
+5736	make obsidian blocks w/ flint byproduct (x10)
+5737	make rose quartz blocks w/ flint byproduct (x3)
+5738	make rose quartz blocks w/ flint byproduct (x5)
+5739	make rose quartz blocks w/ flint byproduct (x10)
+### MOD: TD Find Lib
+5740	TD Find Lib
+5741	Delete {0}?
+5742	Stop refreshing {0}?
+5743	All maps
+5744	Current map
+5745	Chosen maps
+5746	Inc
+5747	Exc
+5748	Delete this filter
+5749	Enable this filter
+5750	Include or Exclude things matching this filter
+5751	TDFindLib problem! Search "{0}" tried to load "{1}" filter named "{2}" but none could be found
+5752	Search "{0}" tried to load "{1}" filter named "{2}" on {3} but none could be found
+5753	Spoils
+5754	Refrigerated
+5755	Frozen
+5756	Player
+5757	Mechanoid
+5758	Insectoid
+5759	No Faction
+5760	Not made from stuff
+5761	Any Stockpile
+5762	Any Growing Zone
+5763	Opened
+5764	Blocked Open
+5765	Include things that match
+5766	Exclude things that match
+5767	of these filters:
+5768	The thing holding this
+5769	Anything this is holding
+5770	matches
+5771	of:
+5772	Anything
+5773	steps nearby matches
+5774	From
+5775	(invisible)
+5776	Cold
+5777	A little cold
+5778	Comfortable
+5779	A little hot
+5780	Hot
+5781	Is Prisoner
+5782	In Cell
+5783	There are no options available (Perhaps you should hold shift when clicking to show all options)
+5784	Lock Editing
+5785	Searching Through:
+5786	Name:
+5787	Only show existing things as an option (shift invert)
+5788	For example, When selecting filter options, don't show the option 'Made from Plasteel' if nothing is made from plasteel.\n\nShift-click the option to reverse this setting for that click.
+5789	Add new filter...
+5790	Any
+5791	{0} thing(s)
+5792	Select All ( game allows up to {0} )
+5793	Refresh
+5794	Continuous Refresh (about every second)
+5795	Saved Searches
+5796	(Copy)
+5797	Settings:
+5798	Open the Saved Search Library
+5799	View
+5800	Save To Library
+5801	Load From Library
+5802	Save to {0}
+5803	TD Find Library
+5804	Save changes to {0}?
+5805	Overwrite Search
+5806	Save as Copy
+5807	Open the library of searches
+5808	Import search from...
+5809	Export search to...
+5810	Import group from...
+5811	Export group to...
+5812	Import library from...
+5813	Export library to...
+5814	Copy to clipboard
+5815	Paste from clipboard
+5816	AND
+5817	OR
+5818	NOT
+5819	Hey man we have to search somewhere
+5820	Searching:
+5821	Named:
+5822	Host Is
+5823	Is

@@ -1,0 +1,119 @@
+### MOD: [MUS]捕鱼装饰 FishingDecorative
+6543	Fish specimen Shark head
+6544	Sharks have lived on Earth for about 180 million years, and they existed over 300 million years ago.
+6545	Fish specimen Ordinary
+6546	Fish are the oldest vertebrates that breathe through their gills, move through their fins, and maintain body balance.
+6547	Fish specimen Large
+6548	Large fish species play an important role in marine ecosystems, feeding on small fish and other aquatic organisms, and are an important component of the ocean.
+6549	Fish specimen Tropical
+6550	Tropical fish is a species of fish that is born in tropical waters and has ornamental value.
+6551	Fish specimen Rare
+6552	From warm waters to the icy seabed, there are various peculiar looking fish species.
+6553	Fish specimen special
+6554	Although they all live in the ocean, nautilus are mollusks, crabs and lobsters are arthropods, and seahorses are fish.
+6555	Tropical style wall
+6556	Tropical style walls, more aesthetically pleasing but also more fragile than regular walls.
+6557	Tropical style Column
+6558	Tropical style columns consume less material but are also more fragile than regular columns.
+6559	Tropical style Decorative Column
+6560	A wall mounted pillar with fish shaped carving.
+6561	Fish Tank Decorative Column
+6562	Combination of fish tank and decorative column, illuminated by fluorescent algae.
+6563	Rattan chair
+6564	A rattan chair, comfortable and environmentally friendly.
+6565	Rattan sofa
+6566	A double sofa made of rattan, suitable for placing on the balcony to enjoy the sea breeze.
+6567	Rattan Table
+6568	A table decorated with a rattan mat for easy cleaning.
+6569	Rattan cabinet
+6570	Cabinets woven into various shapes using rattan.
+6571	Rattan wardrobe
+6572	The wardrobe woven with rattan strips emits a plant fragrance that helps with sleep.
+6573	Rattan bed
+6574	A bed covered in rattan mats, although it feels a bit cold to the touch.
+6575	Rattan double bed
+6576	A double bed with a rattan mat and a blanket for more comfort.
+6577	Tropical decoration small
+6578	Several tropical flower pots, pineapple baskets, and coconut juice make up your vacation plan.
+6579	Tropical decoration large
+6580	Tropical potted plants composed of plants such as Fusang and pineapple.
+6581	Rattan carpet
+6582	A cool and comfortable rattan carpet with fringes on the edges.
+6583	Fish Tank
+6584	Large decorative fish tank, illuminated by fluorescent algae.
+6585	Small Fish Tank
+6586	Small decorative fish tank, illuminated by fluorescent algae.
+### MOD: Dynamic Trade Interface
+6587	Mirror columns
+6588	When enabled, the columns are mirrored for the trader.
+6589	Durability
+### MOD: Adaptive Storage Framework
+6590	That's the tab saying 'Contents' on the bottom left panel with a building selected. 'None' displays contents in the vanilla way through 'Select x' gizmos on the bar to the right instead of tab.
+6591	Drop specific count
+6592	total storage capacity
+6593	The maximum number of stacks fitting into this storage building for all cells combined.\n\n{sizeX} * {sizeZ} cells with individually set capacities.
+6594	The maximum number of stacks fitting into this storage building for all cells combined.\n\n{sizeX} * {sizeZ} cells with a maximum capacity of {maxItemsInCell} stacks per cell.
+6595	Automatically open contents tab
+6596	Selecting a storage building automatically opens its Contents tab with this enabled, or storage settings when empty.
+6597	Hide labels when zoomed out
+6598	Affects labels shown on the map, like [ count ] or Item xY. Only show them at a close zoom level when enabled.
+6599	Hide labels until mouseover
+6600	Affects labels shown on the map, like [ count ] or Item xY. Only show them when pointed at with the mouse when enabled. Overridden by the Toggleable Overlays mod when having that mod enabled.
+6601	Default label style
+6602	What to display for storage labels on the map. Individual buildings can override this in their config.
+6603	Maximum zoom level
+6604	The maximum zoom level to show labels for. They get hidden past this point.
+6605	Other items
+6606	Automatic
+6607	Automatically choose between item names getting displayed with their count when hidden and count only when having visible contents, either directly or through the building only accepting one kind
+6608	Total count
+6609	Display the total count of all items in storage in a format [ COUNT ]
+6610	Item names with count
+6611	Display item names and their count in a format of Item xY, one entry per line
+6612	Item names with count or total count
+6613	Display up to 3 item names and their count in a format of Item xY, one entry per line, or the total count when having more items
+6614	Item names
+6615	Display names of stored items, one entry per line
+6616	Item names or total count
+6617	Display up to 3 names of stored items, one entry per line, or the total count when having more items
+6618	Item names or name count
+6619	Display up to 3 names of stored items, one entry per line, or the count of different names when having more items
+6620	None
+6621	Do not display any labels
+6622	Display item counts individually on each item
+### MOD: Vanilla Factions Expanded - Tribals
+6623	no expectations
+6624	Expectations? What’s that?
+6625	ineffective tribal gathering
+6626	We tried to discuss some new developments in the tribe, but it devolved into petty bickering about food and shelter...
+6627	uninspiring tribal gathering
+6628	There were some new ideas floating around, but not much of substance. At least it was kinda entertaining.
+6629	encouraging tribal gathering
+6630	Hey, some of those ideas were pretty great! I think we are unto something here.
+6631	inspiring tribal gathering
+6632	We are close to a breakthrough, I can feel it!
+### MOD: Better autocasting for Vanilla Psycasts Expanded
+6633	Before uninstalling Better Autocasting
+6634	After uninstalling Better Autocasting
+6635	Autocasting interval while drafted (only applies to patched psycasts)
+6636	Drafted autocasting interval: {0} ticks
+6637	Autocasting interval while undrafted (only applies to patched psycasts)
+6638	Undrafted autocasting interval: {0} ticks
+6639	The defName of the JobDef
+6640	<b>Really uncheck all checkboxes?</b>
+6641	Uncheck all checkboxes
+6642	<b>Really check all checkboxes?</b>
+6643	Check all checkboxes
+6644	Manage which jobs should not be interrupted for autocasting.
+6645	A list of all JobDefs and a toggle on if it should <b><i>not</i></b> be interrupted for autocasting.
+6646	JobDefs that don't exist but are still configured.\nBecause they are from uninstalled mods, removed by updates, etc.\nThey can be kept without problem or cleaned up here.
+6647	The reportString of the JobDef
+6648	Blocked Jobs
+6649	Cast while drafted
+6650	Cast while undrafted
+6651	"In range" below considers allowed areas when undrafted, but ignores them when drafted.\n\nForbidden targets are ignored unless drafted.\nThis includes checking if they are in allowed areas, or reserved by a pawn.\n\nAll psycasts check if the target is valid by the regular rules before casting.\n\nAll psycasts that target pawns without specific hediffs also check that casting wil not be considered a hostile action.
+6652	Log messages for debugging autocasting.
+6653	The defName of the MentalStateDefs
+6654	Manage which mental states should <b><i>not</i></b> be targeted by pawns autocasting Word of Serenity.
+6655	The label of the MentalStateDefs
+6656	A list of all MentalStateDefs and a toggle on if they should <b><i>not</i></b> be targeted by pawns autocasting by Word of Serenity.
