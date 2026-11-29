@@ -1,0 +1,142 @@
+6741	Seuil de santé pour réparer (maximum) : {0}
+6742	Réparer les objets des zones de stockage
+6743	Réparer les objets du stockage (ex. étagères)
+6744	Réparer les mécas de la colonie
+6745	Ne réparer que les objets des zones de stockage bien nommées
+6746	Ne réparer que les objets des groupes de stockage bien nommés
+6747	Réparer l'équipement porté
+6748	Alimenter les bâtiments
+6749	Alimenter les mécas de la colonie
+6750	Portée maximale : {0}
+6751	Ne considérer que les cibles dans une portée maximale
+6752	Lance automatiquement si un pion de la carte est sous l'humeur indiquée et n'a pas le bonus d'apaisement psychique.\nLes pions sont ignorés si leur catégorie est désactivée.
+6753	Vérifier l'humeur des colons
+6754	Vérifier l'humeur des prisonniers
+6755	Vérifier l'humeur des esclaves
+6756	Humeur minimale visée : {0}
+6757	Vérifier l'humeur des visiteurs
+6758	Ne lancer que dans la zone autorisée
+6759	Plage de bonne volonté :
+6760	Humeur maximale d'un pion pour être ciblé automatiquement
+6761	Seuil d'humeur : {0}
+6762	Cibler les pions atteints de scaria
+6763	Emplacements de cercle runique
+6764	Emplacements de grand cercle runique
+6765	Ajouter des emplacements de cercle runique
+6766	Désigner une zone où les forgerons runiques lanceront automatiquement Cercle runique.
+6767	Retirer des emplacements de cercle runique
+6768	Retire des emplacements de cercle runique. Les forgerons runiques ne lanceront plus automatiquement Cercle runique dans cette zone.
+6769	Afficher les désignateurs d'emplacements de cercle runique
+6770	Ajouter des emplacements de grand cercle runique
+6771	Désigner une zone où les forgerons runiques lanceront automatiquement Grand cercle runique.
+6772	Retirer des emplacements de grand cercle runique
+6773	Retire des emplacements de grand cercle runique. Les forgerons runiques ne lanceront plus automatiquement Grand cercle runique dans cette zone.
+6774	Afficher les désignateurs d'emplacements de grand cercle runique
+6775	Préféré au cercle runique normal si les deux sont disponibles. Gravera des grands cercles runiques sur une case aléatoire de la zone d'emplacements de grand cercle runique.\nNe cible que les cases sans cercle runique, quel que soit son niveau.
+6776	Gravera des cercles runiques sur une case aléatoire de la zone d'emplacements de cercle runique.\nNe cible que les cases sans cercle runique, quel que soit son niveau.
+6777	Cible le pion sensible psychiquement le plus proche à portée, par groupe dans l'ordre ci-dessous.\nC'est-à-dire les prisonniers d'abord, puis les esclaves s'il n'y a pas de prisonniers.
+6778	Réfrigération tribale avancée
+6779	Apprendre les techniques pour construire des systèmes de réfrigération avancés avec des méthodes tribales.
+6780	réfrigérateur primitif
+6781	Un conteneur primitif hermétique sans électricité, qui sert à réfrigérer la nourriture périssable. Doit être régulièrement réapprovisionné en bois.
+6782	réfrigérateur primitif double
+6783	Un conteneur primitif hermétique sans électricité, qui sert à réfrigérer la nourriture périssable. Cette unité fait deux fois la taille normale.
+6784	réfrigérateur primitif mural
+6785	Un conteneur primitif hermétique sans électricité, qui sert à réfrigérer la nourriture périssable. Cette unité s'installe dans un mur et est accessible des deux côtés.
+6786	Blood Animations
+6787	*Des valeurs élevées peuvent affecter les performances
+6788	Quantité de particules de sang (particules projetées par les dégâts directs sur les pions)
+6789	Quantité de débris (particules projetées par les dégâts directs sur les structures)
+6790	Quantité de particules de saignement (saignement animé selon le taux de saignement du pion)
+6791	Temps avant disparition des particules
+6792	Saleté laissée par les particules (pourcentage de particules qui laissent du sang/des débris à nettoyer par les colons)
+6793	Activer les douilles (animation d'éjection des douilles lors des tirs)
+6794	Activer la saleté des balles (chance que les tirs laissent des douilles à nettoyer par les colons)
+6795	Activer les particules d'impact au sol (les balles qui touchent le sol projettent des mottes de terre)
+6796	douilles
+6797	étuis de cartouche
+6798	cartouches d'énergie
+6799	sang
+6800	Impossible d'activer Search and Destroy pour un pion à terre.
+6801	Impossible d'activer Search and Destroy pour un animal non dressé.
+6802	Recherche et destruction (c)
+6803	Activer la recherche et destruction pour un pion de corps à corps.
+6804	Recherche et destruction (d)
+6805	Activer la recherche et destruction pour un pion à distance.
+6806	<Label>Simple Camera Setting</Label>
+6807	Plage de zoom
+6808	Vitesse du zoom
+6809	Distance de silhouette
+6810	Masquer le nom du pion
+6811	Masquer le nom du pion quand sa silhouette est affichée.
+6812	Distance d'affichage
+6813	Zoom fluide
+6814	Masquer le contour du pion
+6815	Message de débogage du zoom
+6816	Affiche le zoom actuel sous forme de message.
+6817	Valeur par défaut
+6818	Touche de suivi caméra
+6819	Arrêt automatique du suivi
+6820	Si vous ne sélectionnez pas votre pion, le suivi s'arrête automatiquement.
+6821	Message de suivi
+6822	Affiche un message quand le suivi caméra est activé ou désactivé.
+6823	Suivi fluide
+6824	Contrôle la fluidité avec laquelle la caméra suit le pion sélectionné. À 0, le pion reste au centre de l'écran ; des valeurs plus élevées suivent plus en douceur mais le pion prend un léger retard. À 0, l'écran peut trembler légèrement.
+6825	Réglages de vitesse de la caméra
+6826	Règle la vitesse de déplacement de la caméra pour chaque niveau de zoom.\nCela contrôle la vitesse de déplacement de la caméra, pas celle du zoom.\nVous pouvez voir le niveau de zoom actuel avec l'option « Message de débogage du zoom ».
+6827	Vitesse de la caméra (zoom < 1)
+6828	Vitesse de la caméra (zoom < 3)
+6829	Vitesse de la caméra (zoom < 5)
+6830	Vitesse de la caméra (zoom < 10)
+6831	Vitesse de la caméra (zoom < 20)
+6832	Vitesse de la caméra (zoom < 40)
+6833	Vitesse de la caméra (zoom < 60)
+6834	Vitesse de la caméra (zoom < 100)
+6835	Vitesse de la caméra (zoom < 200)
+6836	Vitesse du zoom (zoom < 1)
+6837	Vitesse du zoom (zoom < 3)
+6838	Vitesse du zoom (zoom < 5)
+6839	Vitesse du zoom (zoom < 10)
+6840	Vitesse du zoom (zoom < 20)
+6841	Vitesse du zoom (zoom < 40)
+6842	Vitesse du zoom (zoom < 60)
+6843	Vitesse du zoom (zoom < 100)
+6844	Vitesse du zoom (zoom < 200)
+6845	Crochets de sélection
+6846	Choisir quand masquer les crochets de sélection.
+6847	Toujours afficher
+6848	Toujours masquer
+6849	Masquer pendant le suivi
+6850	Mettre à 100 pour désactiver
+6851	Distance d'affichage des quantités d'objets et barres de progression
+6852	Follow Me !
+6853	Raccourcis clavier
+6854	Activer/désactiver le suivi de la sélection
+6855	Activer/désactiver la caméra cinématique
+6856	chasseur d'ambulances
+6857	du sang et des tripes, plus c'est dérangeant, mieux c'est.
+6858	attenborough
+6859	le cycle de la vie, la faune grande et petite. Voix non incluse.
+6860	brocante
+6861	antiquités et boutiques. Met en valeur les trésors poussiéreux cachés dans votre stockage.
+6862	chasseur de têtes couronnées
+6863	Riches, célèbres et dotés d'un droit divin à gouverner. Met en valeur leur visage, leur mode et leurs affaires.
+6864	stockage
+6865	dépôt de cadavres
+6866	Un emplacement pour empiler jusqu'à 12 cadavres.
+6867	étagère ouverte
+6868	Une étagère ouverte pouvant contenir jusqu'à 12 piles d'objets divers.
+6869	présentoir à 2 niveaux
+6870	Un présentoir à 2 niveaux pouvant contenir jusqu'à 12 piles d'objets divers.
+6871	présentoir
+6872	Un présentoir pouvant contenir jusqu'à 6 piles d'objets divers.
+6873	petit présentoir
+6874	Un petit présentoir pouvant contenir jusqu'à 3 piles d'objets divers.
+6875	grande étagère
+6876	Une grande étagère pouvant contenir jusqu'à 12 piles d'objets divers.
+6877	grande étagère étroite
+6878	Une étagère haute et étroite pouvant contenir jusqu'à 6 piles d'objets divers.
+6879	armoire
+6880	Une armoire pouvant contenir jusqu'à 8 vêtements.
+6881	armoire étroite
+6882	Une armoire étroite pouvant contenir jusqu'à 4 vêtements.

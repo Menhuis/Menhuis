@@ -1,0 +1,118 @@
+6883	vitrine
+6884	Une vitrine pouvant contenir jusqu'à 8 piles d'objets divers.
+6885	vitrine étroite
+6886	Une vitrine étroite pouvant contenir jusqu'à 4 piles d'objets divers.
+6887	caisse haute
+6888	Une caisse haute pouvant contenir jusqu'à 24 piles d'objets divers.
+6889	grande caisse
+6890	Une grande caisse pouvant contenir jusqu'à 24 piles d'objets divers.
+6891	caisse
+6892	Une caisse pouvant contenir jusqu'à 12 piles d'objets divers.
+6893	petite caisse
+6894	Une petite caisse pouvant contenir jusqu'à 6 piles d'objets divers.
+6895	palette
+6896	Une palette pouvant contenir jusqu'à 24 piles d'objets divers.
+6897	demi-palette
+6898	Une demi-palette pouvant contenir jusqu'à 12 piles d'objets divers.
+6899	mini-palette
+6900	Une mini-palette pouvant contenir jusqu'à 6 piles d'objets divers.
+6901	râtelier d'armes
+6902	Un râtelier pouvant exposer jusqu'à 6 armes.
+6903	râtelier d'armes horizontal
+6904	Un râtelier horizontal pouvant exposer jusqu'à 12 armes.
+6905	râtelier d'armes vertical
+6906	Un râtelier vertical pouvant exposer jusqu'à 12 armes.
+6907	vitrine d'exposition
+6908	Une vitrine pouvant mettre en valeur un seul objet. Les colons peuvent l'admirer comme une œuvre d'art.
+6909	piédestal rond
+6910	Un piédestal rond pouvant mettre en valeur un seul objet. Les colons peuvent l'admirer comme une œuvre d'art.
+6911	étagère à textiles
+6912	Une étagère pouvant contenir jusqu'à 6 piles de textiles divers.
+6913	crochet à viande
+6914	Un crochet à viande pouvant suspendre jusqu'à 12 piles de cadavres ou de viande.
+6915	coffre-fort
+6916	Un coffre-fort pouvant stocker jusqu'à 6 piles d'objets divers.
+6917	tonneau
+6918	Un tonneau pouvant contenir jusqu'à 6 piles d'objets divers.
+6919	Keep Converting
+6920	Définir une cible sur laquelle réutiliser automatiquement Convertir, jusqu'à ce que son idéologie corresponde à la vôtre.
+6921	Keep Converting : {0}
+6922	Cliquez pour annuler la cible de Keep Converting.
+6923	Conversion auto annulée : la cible n'est pas humaine.
+6924	Conversion auto annulée : impossible sur soi-même.
+6925	Conversion auto annulée : la cible est morte.
+6926	Conversion auto annulée : la cible est en cryosommeil.
+6927	Conversion auto annulée : la cible ne doit pas être hostile.
+6928	Conversion auto annulée : la cible a désormais la même idéologie.
+6929	Ticks entre les vérifications : {0}
+6930	(2500 = 1 heure en jeu, 60000 = 1 jour en jeu)
+6931	Limiter la distance pour la conversion auto
+6932	Si le guide moral est plus loin de la cible que la distance indiquée, il ignore l'action Convertir pour cette vérification. Cela évite que le guide moral traverse toute la carte pour convertir.
+6933	Distance max de la cible pour la conversion auto (en cases) : {0}
+6934	Autoriser à réveiller la cible
+6935	Si décoché, le guide moral ne tentera pas de convertir la cible si elle dort.
+6936	Ignorer Convertir si le rituel de conversion est prêt
+6937	Le rituel de conversion a une période de pénalité de 20 jours après avoir été organisé. Cette option désactive la conversion auto quand le rituel de conversion n'est plus en pénalité. Notez que les rituels de conversion ne sont pas automatisés.
+6938	réfrigérateur
+6939	Un réfrigérateur pouvant garder congelées jusqu'à 2 piles d'objets divers.\n\nIl fonctionne mal au-delà de 100 °C.
+6940	grand réfrigérateur
+6941	Un grand réfrigérateur pouvant garder congelées jusqu'à 10 piles d'objets divers.\n\nIl fonctionne mal au-delà de 100 °C.
+6942	congélateur coffre simple
+6943	Un congélateur coffre simple pouvant garder congelées jusqu'à 3 piles d'objets divers.\n\nIl fonctionne mal au-delà de 100 °C.
+6944	congélateur coffre double
+6945	Un congélateur coffre double pouvant garder congelées jusqu'à 6 piles d'objets divers.\n\nIl fonctionne mal au-delà de 100 °C.
+6946	réfrigérateur mural simple
+6947	Un réfrigérateur mural simple pouvant garder congelées jusqu'à 3 piles d'objets divers. Il ne peut pas soutenir de toit.\n\nIl fonctionne mal au-delà de 100 °C.
+6948	réfrigérateur mural double
+6949	Un réfrigérateur mural double pouvant garder congelées jusqu'à 6 piles d'objets divers. Il ne peut pas soutenir de toit.\n\nIl fonctionne mal au-delà de 100 °C.
+6950	réfrigérateur à cadavres
+6951	Un réfrigérateur à cadavres pouvant garder congelés jusqu'à 20 cadavres.\n\nIl fonctionne mal au-delà de 100 °C.
+6952	QualityBuilder
+6953	Construction de qualité
+6954	Activer la construction de qualité
+6955	Qualité actuelle : {0}. Réserver les bâtiments aux ouvriers compétents
+6956	Désactiver la construction de qualité
+6957	Qualité actuelle : {0}. Ne plus réserver les bâtiments aux ouvriers compétents
+6958	Réglages sélectionnés
+6959	Cliquez pour basculer entre ces réglages par défaut et les réglages propres à la carte actuelle
+6960	Réglages par défaut
+6961	Activer QualityBuilder par défaut
+6962	Ignorer QualityBuilder à partir de la compétence {0}
+6963	Les constructions de qualité nécessitent la compétence de construction {0} (meilleur bâtisseur : {1})
+6964	Autoriser les bâtisseurs jusqu'à {0} niveaux sous le meilleur bâtisseur
+6965	Qualité minimale par défaut
+6966	Remplacer le meilleur bâtisseur par
+6967	Utiliser ces réglages de carte (désactivé = réglages par défaut)
+6968	Abandonner après {0} tentatives de reconstruction ratées (∞ = jamais)
+6969	QualityBuilder a abandonné {0} après {1} tentatives de reconstruction (dernière qualité : {2}). Le bâtiment a été conservé. Vous pouvez changer cette limite dans les réglages du mod.
+6970	Les mécanoïdes ne font jamais de constructions de qualité
+6971	Les mécanoïdes sont exclus du calcul de la compétence du meilleur bâtisseur et ne peuvent pas prendre les constructions désignées de qualité. Les ordres prioritaires (forcés) fonctionnent toujours. Utile pour entraîner la construction de vos colons sur les constructions de qualité au lieu de laisser les mécas s'en charger.
+6972	Réglages par défaut actifs
+6973	Réglages par défaut inactifs
+6974	Cette carte utilise les réglages par défaut ci-dessous. Cochez « Utiliser ces réglages de carte » sur la page Carte actuelle pour donner à cette carte ses propres réglages.
+6975	Cette carte utilise ses propres réglages : les changements de la page Réglages par défaut ne l'affecteront pas. Décochez « Utiliser ces réglages de carte » pour revenir aux réglages par défaut.
+6976	Aucune colonie n'est chargée, seuls ces réglages par défaut existent pour l'instant. Une fois une colonie chargée, chaque carte peut avoir ses propres réglages.
+6977	N'afficher le gizmo de qualité que sur les plans/charpentes
+6978	Masque le bouton QualityBuilder et son menu de qualité au clic droit sur les bâtiments terminés, comme avant. Les plans et charpentes en cours ne sont pas affectés. Les désignations et cycles de reconstruction existants continuent de fonctionner.
+6979	Membres libres de votre colonie.
+6980	Prisonniers de votre colonie, quelle que soit leur faction.
+6981	Esclaves
+6982	Membres asservis de votre colonie.
+6983	Animaux apprivoisés par votre colonie.
+6984	Entités
+6985	Entités anormales et leurs variantes.
+6986	Tout ce qui ne rentre dans aucune autre catégorie, comme les invités ou la faune, utilisera ces règles.
+6987	Affections en cours
+6988	Maladies non urgentes qui nécessitent des soins réguliers, comme la pourriture du sang et les vers intestinaux. Inclut aussi les affections chroniques comme l'asthme.
+6989	Rayon de recherche : {0}
+6990	Les médecins ne chercheront des médicaments que dans ce rayon. S'ils n'en trouvent pas, ils utiliseront seulement ce qu'ils ont dans leur inventaire.
+6991	Illimité
+6992	Cartes
+6993	Mutateurs
+6994	Pions sélectionnés uniquement
+6995	Demander à chaque fois
+6996	Pions entrés
+6997	Centre de la carte
+6998	Empêcher le déplacement de la caméra
+6999	Taille de la carte
+7000	Chance d'événement en entrant sur la carte
