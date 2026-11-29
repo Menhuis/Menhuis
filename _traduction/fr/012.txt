@@ -1,0 +1,91 @@
+1400	gardien du feu
+1401	chasseur
+1402	tribal
+1403	guerrier
+1404	nœud de guerre
+1405	double crête
+1406	à moitié rasé
+1407	tour
+1408	hérissé
+1409	médiéval
+1410	cheveux
+1411	change de coiffure à TargetA.
+1412	table de barbier
+1413	Une table équipée de divers outils pour coiffer cheveux et barbes.
+1414	session de pêche relaxante
+1415	Rien de mieux que la pêche pour se détendre
+1416	pêcheur
+1417	{PAWN_nameDef} apprécie la solitude et la tranquillité des longues sessions de pêche. {PAWN_pronoun} préférera la pêche aux autres activités.
+1418	Crash d'une capsule animale
+1419	Une capsule de transport contenant un {PAWN_kind} nommé {PAWN_nameDef} s'écrase à proximité. S'il survit au crash, il sera gravement blessé.\n\nSi vous soignez ses blessures, il décidera peut-être de rester.
+1420	L'animal secouru a rejoint la colonie
+1421	L'animal que vous avez secouru rejoint la colonie.
+1422	L'animal secouru n'a pas rejoint la colonie
+1423	L'animal que vous avez secouru ne rejoint pas la colonie.
+1424	Traître : {PAWN_nameDef}
+1425	{PAWN_nameDef} a révélé son vrai visage !\n\n{PAWN_pronoun} était un agent de {Hostile_FactionName} envoyé pour infiltrer votre colonie. {PAWN_pronoun} s'est violemment retourné contre vous et attaque votre colonie de l'intérieur. Vous pouvez le maîtriser ou le tuer !
+1426	Raid (visiteurs)
+1427	Les visiteurs étaient en fait un raid déguisé de {0}. Ils attaquent immédiatement.
+1428	Crash d'un vaisseau orbital
+1429	Un immense vaisseau orbital de {0} a subi une défaillance structurelle catastrophique en orbite juste au-dessus de votre région !\n\nPendant les prochaines heures, d'énormes morceaux de coque, des composants de moteur instables, des soutes et des capsules de sauvetage vont pleuvoir sur la zone.\n\nGardez vos colons à l'abri sous un toit ou évitez prudemment les débris. Une fois la pluie terminée, il y aura beaucoup de ressources à récupérer, et sans doute des survivants à sauver des décombres.
+1430	Crash d'une navette
+1431	Une navette lourdement endommagée tombe du ciel et va violemment s'écraser à proximité.\n\nL'impact va répandre du chimicarburant et déclencher un dangereux incendie.\n\nDe la cargaison et des passagers se trouveront parmi les débris.\n\nVous devez agir vite si vous voulez secourir les survivants, récupérer la cargaison et empêcher le feu de se propager.
+1432	Séisme (magnitude {0})
+1433	Un séisme de magnitude {0} a frappé la région !\n\nLes violentes secousses ont fissuré le sol et causé d'importants dégâts structurels près de l'épicentre. Des réparations peuvent être nécessaires.
+1434	Capsules de cargaison (arme)
+1435	Vous avez détecté une capsule de cargaison atterrissant à proximité !\n\nElle semble transporter une arme, que vous pouvez récupérer dans les débris.
+1436	Capsules de cargaison (vêtements)
+1437	Vous avez détecté un groupe de capsules de cargaison atterrissant à proximité !\n\nElles semblent contenir des vêtements variés, que vous pouvez récupérer dans les débris.
+1438	Arrivée d'animaux de caravane
+1439	Un petit groupe de {0} est arrivé dans la zone depuis la nature.\n\nIl semble s'agir des restes d'une caravane marchande perdue ou détruite, car ils sont chargés de sacs remplis de marchandises.\n\nVous pouvez essayer d'apprivoiser les animaux pour récupérer en toute sécurité les bêtes et leur cargaison, ou les chasser pour prendre les marchandises de force.
+1440	Pousse de {0} sauvages
+1441	Un bosquet de {0} sauvages a poussé à proximité !\n\nSi vous attendez que les plantes poussent, vous pourrez les récolter.
+1442	Arrivée d'animaux de combat
+1443	Une petite meute de {0} est arrivée dans la zone depuis la nature.\n\nIls semblent habitués à la présence humaine et se sont immédiatement liés à la colonie.\n\nVu leurs capacités de combat naturelles, ils feront d'excellents animaux de défense si vous chargez un dresseur de les entraîner. Si vous ne pouvez pas les nourrir, ils peuvent aussi être abattus pour leur viande.
+1444	Arrivée de sauvages
+1445	Une petite tribu d'humains vivant parmi les animaux sauvages est arrivée dans la zone.\n\nPrimitifs et affamés, ils vont activement chercher de la nourriture, y compris en mangeant vos cultures ou en pillant les stocks de nourriture non protégés.\n\nVous pouvez essayer de les apprivoiser un par un pour les ajouter à votre colonie, les arrêter, ou les traiter par la force s'ils deviennent trop gênants.
+1446	Groupe de chasse
+1447	Un petit groupe de chasseurs de {0} est entré dans la zone.\n\nIls sont venus chasser la faune locale pour sa viande et son cuir. Pacifiques, ils n'attaqueront pas vos colons, mais ils risquent d'épuiser le gibier local. Une fois que chaque chasseur aura abattu un animal, ils emballeront leurs prises et partiront.
+1448	Dépérit à cause de la sécheresse.
+1449	Fertilité ajustée par la sécheresse : {0}
+1450	Animal enragé : {0}
+1451	Un {0} solitaire infecté par la scaria est entré dans la zone depuis la nature.\n\nIl est complètement enragé et attaquera violemment tout humain qu'il verra. Gardez vos colons à l'intérieur ou mobilisez-les pour faire face à la menace.\n\nÀ cause de la maladie, il mourra probablement de lui-même d'ici quelques jours.
+1452	Atterrissage forcé
+1453	Trois capsules de sauvetage se sont écrasées à proximité.\n\nTrois survivants sont sortis des débris, hébétés et perdus. Ils semblent avoir échappé de justesse à un vaisseau déchiqueté en orbite. Ils vont sans doute se reposer ici pour se remettre du mal de cryosommeil avant de repartir.
+1454	Les survivants proposent de rejoindre la colonie
+1455	Les survivants de l'atterrissage forcé ont remarqué que votre colonie manque de monde. Comprenant que survivre seul sur la bordure est presque impossible, ils proposent de rejoindre votre colonie avec leur animal et leurs provisions.\n\nAcceptez-vous leur offre ?
+1456	Les survivants de l'atterrissage forcé rassemblent leurs affaires et s'en vont.
+1457	Réfugiés désespérés
+1458	Un petit groupe de {0} survivants frigorifiés est apparu à la limite de votre colonie.\n\nIls souffrent d'hypothermie sévère et meurent de faim à cause du blizzard. Ils vous supplient d'ouvrir vos portes et de partager votre chaleur et votre nourriture.\n\nAttention : ils ont le regard sauvage des gens désespérés. Si vous les laissez geler dans la neige, ils essaieront probablement de prendre votre abri par la force.\n\nLes accueillez-vous ?
+1459	Les réfugiés vous remercient de votre clémence et ont rejoint la colonie pour se remettre de leur épreuve.
+1460	Les réfugiés se sont retournés contre vous ! Trahis et désespérés, ils ont juré de prendre votre abri par la force.\n\nIls attaquent immédiatement.
+1461	Jeune
+1462	Âgé
+1463	Homme
+1464	Femme
+1465	Étape actuelle : {0}. Étape active depuis {1}
+1466	Vous devez être en jeu pour mettre fin aux conditions de jeu
+1467	Arrêter une condition mondiale...
+1468	Arrêter une condition de carte...
+1469	Nombre de jours entre les événements violets :
+1470	Masquer les effets visuels de brume
+1471	Retire l'effet visuel de brume qui apparaît avec l'événement violet « Fournaise ». Cela n'affecte que l'effet visuel.
+1472	Multiplicateur d'accumulation du mal solaire
+1473	Facteur de vitesse d'accumulation du mal solaire pendant une fournaise.
+1474	aurore psychique
+1475	La vue est magnifique.
+1476	onde psychique de superfloraison
+1477	Mon cœur bat fort et je transpire. Je ne pense qu'à la douleur, à la souffrance et à tous ces ennemis autour de moi. C'est mon cauchemar, mon cauchemar, mon cauchemar...
+1478	chasse TargetA.
+1479	lotus psychique
+1480	Effet du lotus psychique.
+1481	navette écrasée
+1482	Une navette spatiale écrasée, conçue pour faire la liaison entre la surface et l'orbite. Peut être déconstruite pour récupérer des matériaux précieux.
+1483	navette écrasée (en approche)
+1484	débris de vaisseau orbital (en approche)
+1485	débris de vaisseau orbital
+1486	Un gros morceau de vaisseau orbital, violemment arraché lors d'une défaillance structurelle catastrophique en haute orbite. Écrasé il y a peu, il contient encore des ressources utiles que vous pouvez récupérer en le déconstruisant.
+1487	Déconstruire pour obtenir des ressources précieuses.
+1488	scories (en approche)
+1489	neige profonde
+1490	Une épaisse couche de neige compacte qui gêne les déplacements et étouffe les sons. Peut être minée pour être retirée.
