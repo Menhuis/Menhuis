@@ -1,0 +1,65 @@
+5063	auto-explosion
+5064	Expulse du lanceur un gaz inflammable sous pression qui s'enflamme immédiatement. Fortes chances d'enflammer ceux qui sont dans la zone d'explosion, mais peu de dégâts, sans blesser le lanceur.
+5065	explosion
+5066	Enflamme une petite quantité de chimiprofond sous la zone ciblée, qui jaillit à la surface en explosant. Brûle la zone et répand le liquide en excès.
+5067	Crée pour un temps une aura de flammes ardentes autour de la cible, l'empêchant de brûler et enflammant quiconque tente de l'attaquer au corps à corps. La durée dépend de la sensibilité psychique du lanceur.
+5068	cracher des flammes
+5069	Crache un liquide inflammable qui s'enflamme immédiatement, ainsi que tout ce que les flammes touchent.
+5070	Imitant une étoile, le lanceur comprime un gaz très énergétique qui s'échappe dans la direction voulue, avec des dégâts dépendant de la sensibilité psychique. Enflamme une zone petite mais lointaine.
+5071	éteindre les flammes
+5072	Convertit un gisement local de chimiprofond en mousse ignifuge que l'utilisateur projette sur une grande zone.
+5073	pluie de météores
+5074	Fait sauter des météoroïdes en orbite et les enflamme pour frapper une zone désignée. Le nombre d'impacts dépend de la sensibilité psychique.
+5075	Tente de recréer la puissance d'une étoile dans une colonne concentrée d'oxygène presque liquéfié. L'émission de plasma qui en résulte est si puissante que seuls les systèmes d'armes les plus avancés peuvent rivaliser. La longue et intense concentration se termine par la chute du lanceur dans le coma.
+5076	Tente de recréer la puissance d'une étoile dans un vortex d'oxygène concentré. Le chaos de réactions qui s'ensuit laisse des sous-produits inflammables dans son sillage et rend sa trajectoire totalement imprévisible.
+5077	parole de joie
+5078	Prononcer des paroles joyeuses et apaisantes à quelqu'un tout en utilisant la suggestion psychique pour implanter une boucle de bonheur dans son esprit. Elle étouffe les pensées et sensations désagréables de la cible pour améliorer son humeur, avec pour effet secondaire d'émousser les sensations et la prise de décision, ce qui réduit la conscience.
+5079	parole d'amour
+5080	Vanter les qualités romantiques de quelqu'un tout en utilisant la suggestion psychique pour implanter un désir romantique chez l'auditeur. Pendant des jours, l'auditeur ressentira une attirance romantique d'origine psychique envers l'autre personne. Cela augmente fortement l'opinion et rend beaucoup plus probables les avances et demandes en mariage si l'occasion se présente. Ce pouvoir peut lier deux autres personnes, susciter l'amour envers le lanceur, ou se forcer soi-même à aimer quelqu'un.
+5081	parole de sérénité
+5082	Utiliser des paroles apaisantes et la suggestion psychique pour mettre fin à la crise mentale d'une personne ou d'un animal. La cible tombe dans un court sommeil psychique. Le coût en psyconcentration dépend de l'intensité de la crise.
+5083	parole d'inspiration
+5084	Prononcer des paroles qui encouragent la créativité tout en surchargeant psychiquement l'esprit de la cible de nouvelles idées. La cible reçoit une inspiration aléatoire adaptée.
+5085	apaisement psychique (hommes)
+5086	Envoie un signal à un lointain moteur de bonheur pour qu'il projette une onde psychique positive, tout en manipulant un amplificateur orbital qui n'affecte que les hommes.
+5087	apaisement psychique (femmes)
+5088	Envoie un signal à un lointain moteur de bonheur pour qu'il projette une onde psychique positive, tout en manipulant un amplificateur orbital qui n'affecte que les femmes.
+5089	Après une courte méditation, provoque chez la cible un sentiment de sérénité qui atteint son maximum vers la fin de l'effet. Plus le calme s'intensifie, plus la concentration devient difficile, mais ce n'est pas considéré comme une action malveillante.
+5090	transfert d'énergie
+5091	Purge la fatigue accumulée d'une cible proche et la laisse totalement reposée ; en échange, le lanceur est complètement épuisé et a besoin d'une bonne sieste.
+5092	effacement mental
+5093	Provoque chez la cible une amnésie rétrograde instantanée et sans danger, effaçant tous les souvenirs, liens sociaux et compétences acquis hors de son passé. Elle ressent aussi une forte affinité avec la colonie du lanceur et la joie de redécouvrir les plaisirs de la vie sans engagement.
+5094	saut lointain des retrouvailles
+5095	Après une courte méditation suivie d'un coma, puise dans la lignée de la cible pour faire sauter près d'elle tous les membres vivants de sa famille, assommés par un choc psychique. Cela ne change rien à leurs relations et toutes les autres factions trouvent cela impoli.
+5096	cracher de la glace
+5097	Crache un flux d'entropie psychique ; le froid qui en résulte tranche et provoque une hypothermie selon la distance à la cible.
+5098	Condense de la vapeur avec de l'entropie psychique en un glaçon lancé sur une cible ; les dégâts et la précision dépendent de la sensibilité psychique.
+5099	Crée pour un temps une aura d'entropie psychique autour de la cible, l'empêchant d'avoir froid et provoquant une hypothermie chez quiconque tente de l'attaquer au corps à corps. La durée dépend de la sensibilité psychique du lanceur.
+5100	Projette pendant quelques secondes un flux concentré d'entropie psychique, provoquant rapidement coupures et hypothermie. La durée dépend de la sensibilité psychique du lanceur.
+5101	Crée un nœud d'entropie psychique sous forme de cristal, qui absorbe la chaleur de la pièce pendant 5 jours.
+5102	zone froide
+5103	Fait apparaître des nœuds d'entropie psychique dans une zone pendant 24 heures, abaissant fortement la température.
+5104	bloc de glace
+5105	En combinant des nœuds d'entropie psychique et une porte de saut reliée à un océan, crée un grand bloc de glace à l'endroit ciblé. Fragile, il peut fondre si la température est positive.
+5106	gel instantané
+5107	Crée des particules d'entropie psychique et de minuscules portes de saut vers des réservoirs d'eau au-dessus de toutes les cibles d'une petite zone, les enfermant dans la glace. Les victimes subissent une hypothermie, mais la glace peut fondre prématurément si la température est positive.
+5108	En combinant des nœuds d'entropie psychique et de minuscules portes de saut reliées à un océan, crée un mur de glace circulaire autour du lanceur. Fragile, il peut fondre si la température est positive.
+5109	À l'aide de portes de saut à pression différentielle, de portes de saut reliées à l'eau et de nœuds d'entropie psychique, crée un blizzard tourbillonnant loin du lanceur. Ceux qui y sont exposés voient leur vue, leurs déplacements et leur manipulation réduits, subissent une hypothermie et un froid tranchant. La durée dépend de la sensibilité psychique du lanceur, qui tombe dans le coma.
+5110	Domine psychiquement une cible pendant une courte durée, selon sa sensibilité psychique, donnant au lanceur un second corps. Mais il est difficile d'être deux personnes à la fois.
+5111	Affaiblit la vue, l'ouïe, les déplacements et la manipulation du lanceur en échange d'une surcharge des capacités physiques de la cible.
+5112	transmutation de pierre
+5113	Désigne une zone de pierre dont les minéraux seront remplacés par un seul type aléatoire provenant d'une strate souterraine.
+5114	focus de chaleur
+5115	Lance une méditation harmonique qui convertit toute la chaleur accumulée en psyconcentration après 10 secondes. Ne peut ni surcharger la psyconcentration ni déverser de chaleur.
+5116	transfert de chance
+5117	Crée une faille dans l'équilibre karmique en transférant le karma négatif de la première cible sur la seconde, tout en recevant son karma positif. N'affecte que le combat ; la durée dépend de la sensibilité psychique de la première cible.
+5118	plier les probabilités
+5119	Crée une onde d'échelle cosmique qui force quelque chose à se produire.
+5120	échange de position
+5121	À l'aide de portes de saut de précision, échange les positions du lanceur et d'une cible visible.
+5122	échange de santé
+5123	Par la loi de l'échange équivalent, rend à la cible principale sa vitalité d'origine, en transférant tous les corps étrangers et blessures à la cible secondaire.
+5124	transmutation
+5125	Par la loi de l'échange équivalent, convertit un objet (ou une pile d'objets) ciblé en un objet de valeur égale ou inférieure. Totalement imprévisible.
+5126	redistribution des compétences
+5127	Provoque un changement dans les connaissances et compétences acquises de la cible, tentant de les rééquilibrer de façon un peu chaotique avec quelques orientations bénéfiques. L'effort plonge le lanceur dans le coma.
