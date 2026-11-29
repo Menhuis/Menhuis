@@ -1,0 +1,191 @@
+11406	Le métal a pris l'enchantement proprement. Beau travail.
+11407	chef-d'œuvre forgé
+11408	Cette pièce dépasse de loin tout ce que des mains ordinaires pourraient faire.
+11409	a forgé un chef-d'œuvre
+11410	J'ai créé quelque chose de légendaire. On se souviendra de qui l'a façonné.
+11411	a ruiné mon trésor
+11412	Elle s'est brisée dans la forge. Tout ce que j'avais mis dans cette pièce, disparu en un instant.
+11413	affinage raté
+11414	L'enchantement a dérapé et emporté une partie du travail avec lui. Frustrant.
+11415	harmonie runique
+11416	La rune s'est logée dans le métal et s'est mise à bourdonner. Mon équipement m'appartient vraiment désormais.
+11417	a brisé une rune
+11418	En la retirant, je l'ai détruite. Ce n'est pas facile à trouver.
+11419	maîtrise d'arme
+11420	Mon arme n'est plus un outil. Elle bouge comme une partie de mon propre corps.
+11421	contrat rempli
+11422	Travail terminé et paie correcte. Une bonne journée de travail.
+11423	un contrat difficile, rempli
+11424	Ce contrat aurait brisé un aventurier moindre. Il ne m'a pas brisé.
+11425	contrat légendaire rempli
+11426	On publie ce genre de contrats en s'attendant à ce que personne ne revienne. Je suis revenu.
+11427	contrat raté
+11428	J'ai accepté le travail et je n'ai pas pu le finir. Cette tache suit un aventurier.
+11429	prime encaissée
+11430	Pisté, trouvé, tué, payé. Exactement comme ça doit se passer.
+11431	l'un des forts est tombé
+11432	L'un de nos plus forts est mort. S'il a pu mourir, quelle chance avons-nous, nous autres ?
+11433	une légende est tombée
+11434	Ils étaient censés être intouchables. Les voir mourir nous a tous vidés de quelque chose.
+11435	présence troublante
+11436	Quelque chose chez {0} m'emplit d'effroi. Sa seule présence respire la malveillance.
+11437	arraché à son foyer
+11438	J'ai été arraché à mon monde pour être le héros de quelqu'un d'autre. Je n'ai jamais demandé ça.
+11439	se sent chanceux
+11440	J'ai un bon pressentiment pour aujourd'hui. Les choses finissent toujours par s'arranger pour moi.
+11441	maudit par le destin
+11442	La malchance me suit partout. Quelque chose de terrible va forcément arriver bientôt.
+11443	touché par la mort
+11444	J'ai senti l'étreinte glacée de la mort. Le destin ne me laisse pas mourir, mais le souvenir persiste.
+11445	connu pour quelque chose
+11446	{0} a un nom pour ce qu'il fait. Moi, pas vraiment.
+11447	connu ailleurs
+11448	Des gens qui n'ont jamais rencontré {0} connaissent son nom. Ce n'est pas rien.
+11449	une légende vivante
+11450	{0} est ce que les gens veulent dire quand ils parlent du sommet d'une discipline. Et je me tiens juste à côté.
+11451	rival dans le même art
+11452	{0} fait ce que je fais, à peu près aussi bien que moi. Un seul de nous deux sera celui qu'on nomme.
+11453	reconnu
+11454	Je ne suis plus seulement compétent. Il existe un mot pour ce que je suis.
+11455	parmi les plus forts
+11456	Très peu de gens en vie peuvent faire ce que je fais. Je sais exactement où je me situe.
+11457	une puissance du monde
+11458	Ce que je suis devenu transforme tout ce vers quoi je me tourne. Peu de choses me troublent désormais.
+11459	le sommet
+11460	Il n'y a rien au-dessus. Plus rien à prouver, et plus personne à qui le prouver.
+11461	terrain de duel
+11462	Un terrain dégagé délimité pour un duel de titres en bonne et due forme. Un challenger attend un nom. Toute autre personne qui y entre annule les conditions.
+11463	terrain de chasse
+11464	Un terrain de chasse désigné par la guilde, où une créature puissante a établi son territoire.
+11465	territoire de boss mondial
+11466	La Guilde des aventuriers a identifié une créature catastrophique qui rôde dans cette zone. Seuls les plus forts devraient s'en approcher.
+11468	Une rune solide qui renforce la structure de toute armure, augmentant fortement sa durabilité.
+11470	Une rune vive qui rend son porteur plus léger sur ses pieds, améliorant l'esquive au corps à corps.
+11472	Une rune dense qui durcit l'armure portée et absorbe une partie de tous les dégâts reçus.
+11474	Une rune verte et pulsante qui accélère la guérison naturelle des blessures.
+11476	Une rune apaisante qui protège l'esprit de son porteur, abaissant son seuil de crise mentale.
+11478	Une rune chaude qui renforce les défenses du corps, accélérant le développement de l'immunité contre les maladies.
+11480	Une rune légère qui améliore l'agilité de son porteur, lui donnant une plus grande vitesse de déplacement.
+11482	Une rune protectrice massive qui réduit fortement tous les dégâts subis. Se cumule avec Résistance.
+11484	Une rune ardente qui accélère la main de son porteur, réduisant la recharge des armes de corps à corps.
+11486	Une rune calme et concentrée qui stabilise la visée et aiguise l'œil à distance.
+11488	Une rune pourpre sombre qui draine la force vitale des ennemis touchés et soigne son porteur.
+11490	Une rune crépitante d'éclairs qui peut brièvement paralyser l'ennemi touché.
+11492	Une rune incandescente qui enveloppe les coups d'un feu brûlant.
+11494	Une rune glaciale qui gèle les ennemis touchés jusqu'aux os, ralentissant leurs mouvements.
+11496	Une rune acérée qui affûte le tranchant de toute arme pour trancher les armures les plus résistantes.
+11498	Une rune violente qui projette une force destructrice vers l'extérieur, blessant les ennemis proches de la cible.
+11500	Une rune instable qui amplifie la force destructrice des projectiles, augmentant leurs dégâts.
+11501	protagoniste
+11502	Cet individu est le Protagoniste — choisi par le destin lui-même. Il gagne de l'expérience à un rythme extraordinaire et progresse plus vite que quiconque.\n\n• Multiplicateur d'XP x10\n• Incompatible avec : Antagoniste, Régresseur, Héros invoqué
+11503	antagoniste
+11504	Cet individu suit la voie de l'Antagoniste — craint et haï. Il devient puissant par le conflit et obtient d'énormes bonus de combat, mais sa seule présence met les autres mal à l'aise.\n\n• Multiplicateur d'XP x8\n• +25 % de dégâts au corps à corps\n• +10 % de vitesse de déplacement\n• -25 % d'impact social\n• -25 d'opinion de tous les autres pions\n• Incompatible avec : Protagoniste, Héros invoqué
+11505	réincarné
+11506	Cet individu s'est réincarné — né dans une nouvelle vie avec les souvenirs de l'ancienne. Son niveau et ses stats ont été réinitialisés, mais il a conservé sa progression de constellation et obtenu de puissants bonus de croissance.\n\n• Remet le niveau à 1 et toutes les stats à leur base (nouvelle partie+)\n• Multiplicateur d'XP x5\n• +10 points d'étoile bonus\n• +1 point d'étoile tous les 3 niveaux au lieu de 5\n• Progression de l'arbre de constellation conservée\n• Incompatible avec : Protagoniste, Antagoniste, Noyau creux
+11507	régresseur
+11508	Cet individu a régressé — revenu dans le passé avec des fragments de connaissances du futur. Il monte de niveau plus vite et peut réadapter librement sa constellation à tout moment.\n\n• Multiplicateur d'XP x4\n• Redistribution de constellation gratuite (toujours)\n• Incompatible avec : Protagoniste
+11509	héros invoqué
+11510	Cet individu a été invoqué d'un autre monde en tant que héros. Il gagne rapidement en puissance et a une grande résilience mentale, mais l'arrachement à son monde d'origine lui pèse.\n\n• Multiplicateur d'XP x3\n• +1 point de stats bonus par niveau\n• Très résistant aux crises mentales\n• +25 % d'impact social\n• -8 d'humeur (arraché à son foyer)\n• Incompatible avec : Protagoniste, Antagoniste
+11511	talent naturel
+11512	Né avec un potentiel latent exceptionnel. Cet individu gagne des points d'étoile bonus en montant de niveau, ce qui lui permet de débloquer plus de nœuds de constellation.\n\n• +1 point d'étoile bonus tous les 5 niveaux (2 au lieu de 1)
+11513	prodige
+11514	Un génie qui absorbe le savoir à une vitesse stupéfiante. Son esprit fonctionne à un tout autre niveau.\n\n• Multiplicateur d'XP x2\n• +50 % de vitesse de recherche
+11515	éclosion tardive
+11516	Commence lentement mais devient inarrêtable. Le gain d'XP augmente fortement avec le niveau — faible au début, divin à la fin.\n\n• Niveau 1-10 : XP x0,5\n• Niveau 11-25 : XP x1,0\n• Niveau 26-50 : XP x1,5\n• Niveau 51-100 : XP x2,0\n• Niveau 101+ : XP x3,0
+11517	apprend vite
+11518	Progresse et gagne en puissance plus vite que la plupart. Un avantage fiable et constant en toute situation.\n\n• Multiplicateur d'XP x1,5
+11519	progression lente
+11520	Monte lentement de niveau mais tire le maximum de chaque niveau gagné. La qualité avant la vitesse.\n\n• Multiplicateur d'XP x0,5\n• +2 points de stats bonus par niveau
+11521	pic de puissance
+11522	Connaît des poussées soudaines de puissance à intervalles réguliers, avec d'énormes bonus de stats aux niveaux clés.\n\n• +5 points de stats bonus tous les 10 niveaux
+11523	potentiel éveillé
+11524	Une puissance endormie s'éveille au niveau 25 et augmente fortement l'efficacité de toutes les stats. Avant l'éveil, le pion est quelconque.\n\n• Sous le niveau 25 : -10 % à toutes les stats\n• Niveau 25+ : +50 % d'efficacité de toutes les stats
+11525	génie
+11526	Un intellect immense dans un corps médiocre. Les stats mentales progressent deux fois plus vite, mais les stats physiques deux fois moins vite.\n\n• Gains d'INT et de SAG doublés\n• Gains de FOR et de VIT divisés par deux
+11527	maniaque du combat
+11528	Ne vit que pour la bataille. Gagne énormément plus d'XP en combat mais est presque incapable d'apprendre par des activités paisibles.\n\n• XP de combat x3 (dégâts, victimes)\n• XP de travail/social x0,1\n• +15 % d'esquive au corps à corps
+11529	sang de berserker
+11530	Blessé, une rage primale déferle dans ses veines. Plus il saigne, plus il se bat fort.\n\n• Sous 50 % de PV : +30 % de dégâts au corps à corps, +15 % de vitesse\n• Sous 25 % de PV : +60 % de dégâts au corps à corps, +30 % de vitesse\n• -10 % de seuil de crise mentale (craque plus facilement)
+11531	volonté de fer
+11532	Un esprit incassable forgé dans l'adversité. Presque immunisé contre les crises mentales et la douleur, mais émotionnellement distant.\n\n• -25 % de seuil de crise mentale\n• +30 % de seuil de choc de douleur\n• -20 % d'impact social
+11533	canon de verre
+11534	D'une puissance dévastatrice mais dangereusement fragile. Chaque attaque frappe comme un camion, mais il ne supporte pas les coups.\n\n• +50 % de dégâts au corps à corps\n• +30 % d'efficacité au combat à distance\n• Efficacité de la VIT divisée par deux
+11535	forteresse
+11536	Un bastion défensif inébranlable. Incroyablement robuste et résistant aux dégâts, mais lent et sans grande puissance offensive.\n\n• +20 % d'armure naturelle (tous types)\n• -25 % de vitesse de déplacement\n• -20 % de dégâts au corps à corps
+11537	pas de l'ombre
+11538	Bouge comme une ombre, presque impossible à cerner. Esquive et vitesse exceptionnelles, mais pas la constitution pour encaisser les coups.\n\n• +25 % de vitesse de déplacement\n• +20 % d'esquive au corps à corps\n• -10 % de dégâts au corps à corps
+11539	instinct de prédateur
+11540	Possède des instincts de chasse primaux — un sens inné du combat et du danger qui améliore toutes ses capacités de combat.\n\n• +15 % de toucher au corps à corps\n• +15 % de précision au tir\n• -15 % de chance de déclencher les pièges
+11541	immortel
+11542	Le destin refuse de laisser cet individu mourir. Frappé d'un coup mortel, il survit miraculeusement — mais l'expérience laisse une marque permanente sur sa psyché.\n\n• Tromper la mort : survit à des dégâts mortels une fois tous les 3 jours\n• +20 % de seuil de choc de douleur\n• -5 d'humeur (touché par la mort) après déclenchement
+11543	puissant
+11544	Doté d'une force physique exceptionnelle mais manquant de finesse.\n\n• Efficacité de la FOR x1,5\n• Efficacité de la DEX x0,75
+11545	agile
+11546	Gracieux et rapide avec des réflexes exceptionnels, mais physiquement plus faible.\n\n• Efficacité de la DEX x1,5\n• Efficacité de la FOR x0,75
+11547	résilient
+11548	Une constitution de fer qui encaisse ce qui terrasserait les autres, mais spirituellement émoussée.\n\n• Efficacité de la VIT x1,5\n• Efficacité de la SAG x0,75
+11549	brillant
+11550	Un esprit analytique vif qui traite l'information à une vitesse incroyable, mais socialement maladroit.\n\n• Efficacité de l'INT x1,5\n• Efficacité du CHA x0,75
+11551	éclairé
+11552	Profondément perceptif et en harmonie spirituelle. Une grande sagesse au prix de l'endurance physique.\n\n• Efficacité de la SAG x1,5\n• Efficacité de la VIT x0,75
+11553	langue d'argent
+11554	Un meneur et diplomate né dont les paroles ont du poids, mais qui manque de profondeur analytique.\n\n• Efficacité du CHA x1,5\n• Efficacité de l'INT x0,75
+11555	œil de marchand
+11556	Un sens inné de la valeur et de la négociation. Obtient toujours les meilleures affaires.\n\n• +25 % d'amélioration des prix\n• +20 % de capacité de négociation
+11557	âme d'artisan
+11558	Un artisan né, doté d'une compréhension instinctive des matériaux et de la construction. Tout ce qu'il fabrique est un cran au-dessus.\n\n• +25 % de vitesse de travail (tous types)\n• +1 chance de palier de qualité de fabrication
+11559	murmureur des bêtes
+11560	A un lien troublant avec les animaux. Les créatures de toutes sortes sont attirées par lui, ce qui rend l'apprivoisement et le dressage d'une facilité déconcertante.\n\n• +40 % de chance d'apprivoisement\n• +30 % de chance de dressage\n• +25 % de rendement de récolte animale\n• Les animaux n'attaquent pas sans provocation
+11561	toucher guérisseur
+11562	La guérison coule de ses mains comme par magie. Ses compétences médicales dépassent de loin ce que la seule formation pourrait expliquer.\n\n• +30 % de qualité des soins\n• +25 % de réussite chirurgicale\n• +20 % de vitesse de gain d'immunité
+11563	La fortune lui sourit sans cesse. Les bonnes choses semblent simplement arriver autour de cet individu.\n\n• +15 % de réussite chirurgicale\n• +10 % de précision au tir\n• +10 % aux prix du commerce\n• +5 d'humeur (se sent chanceux)
+11564	malchance maudite
+11565	Une terrible malchance le poursuit, et pourtant il prospère dans l'adversité. Le malheur le renforce de façon mystérieuse.\n\n• Multiplicateur d'XP x2\n• -15 % de réussite chirurgicale\n• -10 % aux prix du commerce\n• +20 % de dégâts au corps à corps\n• -5 d'humeur (maudit par le destin)
+11566	noyau creux
+11567	Son noyau spirituel est brisé — il peut canaliser une puissance brute mais ne peut pas former les connexions nécessaires aux compétences de constellation.\n\n• Multiplicateur d'XP x3\n• Ne peut débloquer aucun nœud de constellation\n• Aucun point d'étoile gagné
+11568	réceptacle fragile
+11569	Son corps n'était pas fait pour contenir autant de puissance. Il progresse rapidement mais sa forme physique se détériore sous la contrainte.\n\n• Multiplicateur d'XP x2,5\n• -50 % de santé max\n• Efficacité de la VIT divisée par deux
+11570	écho de la défaite
+11571	Devient plus fort par l'échec. Chaque défaite nourrit sa détermination à s'améliorer.\n\n• +10 % d'XP en permanence\n• XP x2 pendant 3 jours après avoir été mis à terre\n• -5 % de dégâts au corps à corps
+11572	pouvoir scellé
+11573	Une puissance immense scellée, en attente d'être libérée. Faible et bridé jusqu'à ce que le sceau se brise au niveau 25, il gagne alors une explosion de puissance.\n\n• Avant le niveau 25 : -30 % à toutes les stats, pas de points d'étoile\n• Au niveau 25 : le sceau se brise !\n• Après le niveau 25 : points de stats doublés par niveau (jusqu'à +2 bonus), +2 points d'étoile tous les 5 niveaux
+11574	Cet individu est reconnu comme rang F — la classification la plus faible. Les autres le regardent avec pitié ou mépris, et sa présence n'inspire aucun respect.
+11575	Cet individu est classé rang E — en dessous de la moyenne mais pas totalement inutile. On l'ignore souvent et il peine à être reconnu.
+11576	Cet individu a une classification de rang D — parfaitement moyen. Il ne se distingue pas et ne reste pas en arrière, il se fond dans la foule.
+11577	Cet individu est reconnu comme rang C — une personne compétente au-dessus du commun. Il inspire un respect modeste et est jugé fiable.
+11578	Cet individu a atteint le rang B — un vétéran talentueux digne de respect. Sa réputation le précède, et les autres le traitent avec déférence.
+11579	Cet individu est une élite de rang A — parmi les meilleurs qui existent. Sa seule présence attire l'attention, et il dégage une aura de puissance et d'autorité que peu peuvent égaler.
+11580	Cet individu détient le légendaire rang S — un héros d'une puissance incroyable. On prononce son nom avec révérence, et un seul de ses regards peut faire taire une pièce. Les autres se sentent humbles en sa présence.
+11581	Cet individu s'est élevé au rang SS — un demi-dieu marchant parmi les mortels. Sa puissance est la matière des légendes, et des nations entières paieraient n'importe quel prix pour s'assurer sa loyauté. Il rayonne d'une magnificence venue d'ailleurs.
+11582	Cet individu a accompli l'impossible — le rang SSS, l'apogée absolue de l'existence. C'est un dieu parmi les mortels, d'une puissance incompréhensible. Des royaumes tomberaient pour le posséder, et son existence même remodèle le monde qui l'entoure.
+11583	Rang Nation
+11584	Cet individu ne se mesure plus aux personnes. Les nations le comparent à des armées, et les traités sont rédigés en pensant à lui. Son nom est prononcé dans des salles de guerre à un continent d'ici, et chaque guilde de la bordure tient un dossier sur l'endroit où il a été vu pour la dernière fois.
+11585	épée
+11586	Tout investi dans le bras qui frappe. De la force avec un tranchant, et aucune autre réponse à quoi que ce soit.
+11587	titre retiré
+11588	Un titre d'une version précédente de ce mod. Il est remplacé automatiquement au premier chargement de cette sauvegarde.
+11589	Disciple de l'épée
+11591	Expert de l'épée
+11594	Roi de l'épée
+11596	Empereur de l'épée
+11598	Dieu de l'épée
+11600	archer
+11601	Tout investi dans la main qui stabilise. La distance n'est pas un désavantage pour eux, c'est là qu'ils préfèrent que le combat ait lieu.
+11602	Disciple de l'arc
+11604	Expert de l'arc
+11606	Saint de l'arc
+11608	Roi de l'arc
+11610	Empereur de l'arc
+11612	Dieu de l'arc
+11614	magie
+11615	Tout investi dans l'esprit qui façonne la force. Là où un épéiste entraîne son bras, celui-ci entraîne sa compréhension, et la compréhension ne se fatigue pas.
+11616	Disciple de la magie
+11618	Expert de la magie
+11620	Saint de la magie
+11622	Roi de la magie
+11624	Empereur de la magie
+11626	Dieu de la magie
+11628	voix
+11629	Tout investi dans la présence. Une pièce se réorganise autour d'eux, et ils ont très rarement besoin d'élever la voix.
+11630	Disciple de la voix
+11632	Expert de la voix
