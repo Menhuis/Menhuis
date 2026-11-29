@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_SmallManaCore.comps.1.useLabel>Absorber le noyau de mana</Isekai_SmallManaCore.comps.1.useLabel>
+  <Isekai_SmallManaCore.label>petit noyau de mana</Isekai_SmallManaCore.label>
+  <Isekai_SmallManaCore.description>Un minuscule fragment cristallisé de mana extrait d'une créature tuée. Il pulse d'une faible lueur bleue. Pas très puissant, il contient tout de même assez d'essence magique pour renforcer un aventurier.\n\nAbsorber ce noyau donne 700 XP.</Isekai_SmallManaCore.description>
+  <Isekai_ManaCore.comps.1.useLabel>Absorber le noyau de mana</Isekai_ManaCore.comps.1.useLabel>
+  <Isekai_ManaCore.label>noyau de mana</Isekai_ManaCore.label>
+  <Isekai_ManaCore.description>Un fragment cristallisé de mana extrait d'une créature tuée. Il brille d'une lumière bleue régulière et bourdonne doucement au toucher. L'énergie magique concentrée qu'il contient peut renforcer considérablement un aventurier.\n\nAbsorber ce noyau donne 2 100 XP.</Isekai_ManaCore.description>
+  <Isekai_BigManaCore.comps.1.useLabel>Absorber le noyau de mana</Isekai_BigManaCore.comps.1.useLabel>
+  <Isekai_BigManaCore.label>gros noyau de mana</Isekai_BigManaCore.label>
+  <Isekai_BigManaCore.description>Un gros noyau cristallisé de mana concentré. Il rayonne d'une lumière bleue éclatante et dégage de la chaleur. Extrait de créatures puissantes, son énergie peut propulser un aventurier au-delà de ses limites actuelles.\n\nAbsorber ce noyau donne 7 000 XP.</Isekai_BigManaCore.description>
+  <Isekai_HugeManaCore.comps.1.useLabel>Absorber le noyau de mana</Isekai_HugeManaCore.comps.1.useLabel>
+  <Isekai_HugeManaCore.label>énorme noyau de mana</Isekai_HugeManaCore.label>
+  <Isekai_HugeManaCore.description>Un énorme noyau cristallisé de mana pur et concentré. Il flamboie d'une intense lumière azur qui projette des ombres dansantes, et l'air autour crépite d'énergie magique. Seules les créatures les plus puissantes offrent de tels trésors. Son énergie écrasante peut propulser un aventurier plusieurs niveaux au-delà de sa force actuelle.\n\nAbsorber ce noyau donne 21 000 XP.</Isekai_HugeManaCore.description>
+</LanguageData>

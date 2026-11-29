@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_DF_EvolvedRumbler.label>rumbler évolué</RH_DF_EvolvedRumbler.label>
+  <RH_DF_EvolvedRumbler.description>Un rumbler évolué. Cette créature est une variante de Nérotonine type 4 que l'on trouvait souvent dans des zones dangereuses appelées « zones violettes » sur les cartes où la peste s'est répandue. Ces zones sont réputées plus dangereuses que les zones noires et les survivants les ont surnommées « couloir de la mort » à cause de la forte mortalité des pillards qui s'y aventurent.</RH_DF_EvolvedRumbler.description>
+  <RH_DF_EvolvedRumbler.tools.0.label>griffe gauche</RH_DF_EvolvedRumbler.tools.0.label>
+  <RH_DF_EvolvedRumbler.tools.1.label>griffe droite</RH_DF_EvolvedRumbler.tools.1.label>
+  <RH_DF_EvolvedRumbler.tools.2.label>tête</RH_DF_EvolvedRumbler.tools.2.label>
+  <RH_DF_EvolvedLongArms.label>long-bras évolué</RH_DF_EvolvedLongArms.label>
+  <RH_DF_EvolvedLongArms.description>Un long-bras évolué : la créature a des os renforcés qui sortent de ses bras allongés et forment une lame. Cette créature est une variante de Nérotonine type 4 que l'on trouvait souvent dans des zones dangereuses appelées « zones violettes » sur les cartes où la peste s'est répandue. Ces zones sont réputées plus dangereuses que les zones noires et les survivants les ont surnommées « couloir de la mort » à cause de la forte mortalité des pillards qui s'y aventurent.</RH_DF_EvolvedLongArms.description>
+  <RH_DF_EvolvedLongArms.tools.0.label>lame du bras gauche</RH_DF_EvolvedLongArms.tools.0.label>
+  <RH_DF_EvolvedLongArms.tools.1.label>lame du bras droit</RH_DF_EvolvedLongArms.tools.1.label>
+  <RH_DF_EvolvedLongArms.tools.2.label>tête</RH_DF_EvolvedLongArms.tools.2.label>
+  <RH_DF_IrridiatedLongArms.label>long-bras irradié</RH_DF_IrridiatedLongArms.label>
+  <RH_DF_IrridiatedLongArms.description>Le long-bras irradié, une étape au-delà de la variante long-bras évolué : il grandit, change de couleur de peau et gagne en férocité. Cette créature est une variante de Nérotonine type 4 que l'on trouvait souvent dans des zones dangereuses appelées « zones violettes » sur les cartes où la peste s'est répandue. Ces zones sont réputées plus dangereuses que les zones noires et les survivants les ont surnommées « couloir de la mort » à cause de la forte mortalité des pillards qui s'y aventurent.</RH_DF_IrridiatedLongArms.description>
+  <RH_DF_IrridiatedLongArms.tools.0.label>lame du bras gauche</RH_DF_IrridiatedLongArms.tools.0.label>
+  <RH_DF_IrridiatedLongArms.tools.1.label>lame du bras droit</RH_DF_IrridiatedLongArms.tools.1.label>
+  <RH_DF_IrridiatedLongArms.tools.2.label>tête</RH_DF_IrridiatedLongArms.tools.2.label>
+  <RH_DF_VolatileLeaper.label>leaper volatil</RH_DF_VolatileLeaper.label>
+  <RH_DF_VolatileLeaper.description>Le Leaper volatil. Incroyablement rapide. Une version évoluée du leaper qui explose en substances irradiées à sa mort ; son mouvement caractéristique est un tressaillement à très grande vitesse, comme s'il était possédé.\n\nLe Leaper était une créature tristement célèbre pour tuer les survivants imprudents de Fairview. Lent au sol, il compensait avec sa langue, son arme principale, durcie au point de percer la plupart des matériaux connus, et avec une peau presque insensible aux armes légères. À l'origine, la créature avait la taille d'un humain de 1,80 m ; le Leaper volatil a subi plusieurs mutations forcées qui le rendent supérieur à son prédécesseur en tout point.\n\nÀ cause du fonctionnement de la souche N-4, cette créature est immunisée contre les dégâts de chaleur, mais reste vulnérable aux coups de chaleur.</RH_DF_VolatileLeaper.description>
+  <RH_DF_VolatileLeaper.tools.0.label>griffe gauche</RH_DF_VolatileLeaper.tools.0.label>
+  <RH_DF_VolatileLeaper.tools.1.label>griffe droite</RH_DF_VolatileLeaper.tools.1.label>
+  <RH_DF_VolatileLeaper.tools.2.label>langue</RH_DF_VolatileLeaper.tools.2.label>
+  <RH_DF_BlackTitan.label>titan noir</RH_DF_BlackTitan.label>
+  <RH_DF_BlackTitan.description>Un Titan noir militarisé, résultat de l'exposition prolongée d'un Titan à une forte chaleur en environnement contrôlé.\n\nIl a la peau noire comme la suie, une carrure plus massive et des os qui sortent du corps à cause de son « changement ». Il est nettement plus rapide et plus fort que son prédécesseur Titan ; ses os et ses muscles sont devenus aussi durs que le titane. Le virus Nérotonine-4, connu pour survivre aux hautes températures, peut dans les bonnes conditions évoluer pour préserver son hôte. Les Titans noirs étaient parmi les abominations les plus redoutées des terres désolées de Fairview ; très peu de survivants ont vécu assez longtemps pour signaler en avoir vu dans les zones noires.\n\nÀ cause du fonctionnement de la souche N-4, cette créature est immunisée contre les dégâts de chaleur, mais reste vulnérable aux coups de chaleur.</RH_DF_BlackTitan.description>
+  <RH_DF_BlackTitan.tools.0.label>poing gauche</RH_DF_BlackTitan.tools.0.label>
+  <RH_DF_BlackTitan.tools.1.label>poing droit</RH_DF_BlackTitan.tools.1.label>
+  <RH_DF_BlackTitan.tools.2.label>tête</RH_DF_BlackTitan.tools.2.label>
+  <RH_DF_BlackWraith.label>Wraith noire</RH_DF_BlackWraith.label>
+  <RH_DF_BlackWraith.description>Variante Wraith noire de Nérotonine type 4, l'Ange destructeur calciné. Les Wraiths noires sont une évolution de la variante Wraith, due à une mutation du sujet sous exposition constante à une forte chaleur.\n\nLes tentacules du Wraith peuvent percer le blindage lourd des chars. Ce sont l'archétype de toutes les mutantes N-4. Les Wraiths sont peut-être les moins atteintes mentalement par les mutations de la Nérotonine-4, ce qui leur permet de garder leur acuité mentale d'avant la mort. Dans leur monde, on les voyait comme un rappel inquiétant de ce que l'humanité avait de meilleur.\n\nLa souche N-4 rend ce sujet très résistant au feu.</RH_DF_BlackWraith.description>
+  <RH_DF_BlackWraith.tools.0.label>tentacules</RH_DF_BlackWraith.tools.0.label>
+  <RH_DF_BlackWraith.tools.1.label>tentacules</RH_DF_BlackWraith.tools.1.label>
+  <RH_DF_BlackWraith.tools.2.label>tête</RH_DF_BlackWraith.tools.2.label>
+  <RH_DF_BlackLeaper.label>leaper noir</RH_DF_BlackLeaper.label>
+  <RH_DF_BlackLeaper.description>Un Leaper noir militarisé expérimental, un mutant infecté par une souche modifiée du virus N-4.\n\nLe Leaper était une créature tristement célèbre pour tuer les survivants imprudents de Fairview. Lent au sol, il compensait avec sa langue, son arme principale, durcie au point de percer la plupart des matériaux connus, et avec une peau presque insensible aux armes légères. À l'origine, la créature avait la taille d'un humain de 1,80 m ; le Leaper noir a subi plusieurs mutations forcées qui le rendent supérieur à son prédécesseur en tout point.\n\nÀ cause du fonctionnement de la souche N-4, cette créature est immunisée contre les dégâts de chaleur, mais reste vulnérable aux coups de chaleur.</RH_DF_BlackLeaper.description>
+  <RH_DF_BlackLeaper.tools.0.label>griffe gauche</RH_DF_BlackLeaper.tools.0.label>
+  <RH_DF_BlackLeaper.tools.1.label>griffe droite</RH_DF_BlackLeaper.tools.1.label>
+  <RH_DF_BlackLeaper.tools.2.label>langue</RH_DF_BlackLeaper.tools.2.label>
+  <RH_DF_DevilHound.label>Devil Hound</RH_DF_DevilHound.label>
+  <RH_DF_DevilHound.description>Le redouté Devil Hound des terres désolées, un chien infecté par une souche instable du virus N-4.\n\nLe Devil Hound est l'une des créatures de Nérotonine type 4 les plus dangereuses jamais recensées. Sans avoir la létalité garantie de la langue d'un Leaper volatil, c'est la créature la plus rapide et la plus résistante de toutes les variantes abominables.</RH_DF_DevilHound.description>
+  <RH_DF_DevilHound.tools.0.label>pinces</RH_DF_DevilHound.tools.0.label>
+  <RH_DF_DevilHound.tools.1.label>pinces</RH_DF_DevilHound.tools.1.label>
+  <RH_DF_DevilHound.tools.2.label>tête</RH_DF_DevilHound.tools.2.label>
+</LanguageData>

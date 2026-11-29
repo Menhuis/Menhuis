@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH2_Nerotonin4_Horde.label>horde de morts-vivants</RH2_Nerotonin4_Horde.label>
+  <RH2_Nerotonin4_Horde.description>La horde infectée de Nérotonine-4 ; les survivants appellent ces créatures des « zombies ». Ces monstres n'ont de cesse que tous les êtres vivants non infectés autour d'eux soient morts. De nombreux mondes ont succombé au virus Nérotonine type 4, issu d'une société disparue appelée Secronom qui a déclenché une pandémie qu'on ne peut décrire que comme une horreur. Ces derniers temps, la dernière source connue du virus provient des expériences de la société pharmaceutique intergalactique Omnitech Viral Intelligence Development (OVID en abrégé). Personne ne sait ce qui se passe dans l'esprit de ces créatures, sinon qu'elles ne sont mues que par la violence.</RH2_Nerotonin4_Horde.description>
+  <RH2_Nerotonin4_Horde.pawnSingular>mort-vivant</RH2_Nerotonin4_Horde.pawnSingular>
+  <RH2_Nerotonin4_Horde.pawnsPlural>mort-vivant</RH2_Nerotonin4_Horde.pawnsPlural>
+  <RH2_Nerotonin4_Horde.fixedName>infecté N-4</RH2_Nerotonin4_Horde.fixedName>
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Void.EnsureBaseGarrison>Garantir les garnisons des bases V.O.I.D.</Void.EnsureBaseGarrison>
+  <Void.EnsureBaseGarrisonTip>Quand une base V.O.I.D. est générée, les pions qui n'ont pas pu être placés (par exemple à cause de tourelles) sont déplacés vers la case libre la plus proche, les pions coincés dans des bâtiments sont libérés, et une base qui a encore trop peu de défenseurs est complétée. Désactivez pour retrouver l'ancien comportement.</Void.EnsureBaseGarrisonTip>
+  <Void.TamedStalkerBreathingVolume>Volume de respiration du Traqueur apprivoisé</Void.TamedStalkerBreathingVolume>
+  <Void.TamedStalkerBreathingVolumeTip>Volume d'un Traqueur quand il ne vous est pas hostile (apprivoisé ou allié). Mettez 0 % pour le rendre totalement silencieux. Les Traqueurs hostiles ne sont pas affectés.</Void.TamedStalkerBreathingVolumeTip>
+  <Void.SilenceAmbienceNearHostileStalker>Couper l'ambiance près d'un Traqueur hostile</Void.SilenceAmbienceNearHostileStalker>
+  <Void.SilenceAmbienceNearHostileStalkerTip>Tant qu'un Traqueur hostile est sur la carte, les sons d'ambiance sont atténués pour que sa respiration ressorte. Les Traqueurs apprivoisés ne font jamais cela. Désactivez pour garder une ambiance normale en permanence.</Void.SilenceAmbienceNearHostileStalkerTip>
+  <Void.SmarterVoidTactics>Tactiques V.O.I.D. plus intelligentes</Void.SmarterVoidTactics>
+  <Void.SmarterVoidTacticsTip>Les tireurs V.O.I.D. gravement blessés se replient hors de la ligne de vue ennemie vers les leurs, se bandent et reviennent au combat. Les soldats isolés, au corps à corps ou avec un ennemi déjà sur eux continuent de se battre. Désactivez pour le comportement simple.</Void.SmarterVoidTacticsTip>
+  <Void.GarrisonSize>Taille des garnisons V.O.I.D.</Void.GarrisonSize>
+  <Void.GarrisonSizeTip>Nombre de défenseurs d'une base V.O.I.D. nouvellement générée. 100 % par défaut ; baissez-le si les cartes des bases chargent lentement ou tournent mal sur votre machine, augmentez-le pour un combat plus difficile. Les bases existantes ne changent pas.</Void.GarrisonSizeTip>
+  <Void.GaussEffects>Effets de particules du fusil Gauss</Void.GaussEffects>
+  <Void.GaussEffectsTip>Éclair de bouche, traînée et étincelles d'impact quand un fusil Gauss tire et touche. Désactivez si vous en tirez beaucoup à la fois et constatez des ralentissements.</Void.GaussEffectsTip>
+  <Void.MonsterEffects>Pas, fumée et grognements des monstres</Void.MonsterEffects>
+  <Void.MonsterEffectsTip>Poussière et fumée soulevées par les grands monstres, sons de pas et de grognements, et effets supplémentaires de coups et de frappes. Désactivez pour la seule animation de base.</Void.MonsterEffectsTip>
+  <Void.MonsterSoundVolume>Volume des sons des monstres</Void.MonsterSoundVolume>
+  <Void.MonsterSoundVolumeTip>Règle le volume des pas, grognements et attaques ajoutés par ce mod.</Void.MonsterSoundVolumeTip>
+  <Void.MonsterCameraShake>Tremblement d'écran des pas</Void.MonsterCameraShake>
+  <Void.MonsterCameraShakeTip>Intensité du tremblement de l'écran quand un géant passe. L'option de tremblement d'écran du jeu s'applique en plus. Mettez 0 % pour aucun.</Void.MonsterCameraShakeTip>
+</LanguageData>

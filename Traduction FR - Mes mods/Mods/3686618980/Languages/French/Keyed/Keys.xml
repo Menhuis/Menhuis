@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PS_LostControl>Contrôle du personnage perdu.</PS_LostControl>
+  <PS_TakeControl>Incarner le personnage</PS_TakeControl>
+  <PS_SwapCharacter>Passer à ce personnage</PS_SwapCharacter>
+  <PS_ReturnToDirector>Revenir à la vue réalisateur</PS_ReturnToDirector>
+  <PS_AuthenticLocked>Verrouillé sur le personnage</PS_AuthenticLocked>
+  <PS_AuthenticLockedReason>Le mode authentique empêche de changer de personnage.</PS_AuthenticLockedReason>
+  <PS_DirectorToggleUnavailable>Votre style de jeu ne permet pas de passer de la vue réalisateur à un personnage.</PS_DirectorToggleUnavailable>
+  <PS_DirectorToggleNoCharacter>Aucun personnage à retrouver. Incarnez-en un d'abord.</PS_DirectorToggleNoCharacter>
+  <PS_PickedUp>{0} ramassé</PS_PickedUp>
+  <PS_MoveCancelled>Déplacement annulé</PS_MoveCancelled>
+  <PS_ControlTaken>Vous êtes maintenant {0}.</PS_ControlTaken>
+  <PS_SelectRole>Choisissez votre rôle</PS_SelectRole>
+  <PS_RoleDirector>Jouer en réalisateur</PS_RoleDirector>
+  <PS_RoleDirectorDesc>Vivez le jeu d'un point de vue omniscient, en gérant seulement les personnages. L'expérience classique.</PS_RoleDirectorDesc>
+  <PS_RoleCharacter>Jouer les personnages</PS_RoleCharacter>
+  <PS_RoleCharacterDesc>Vivez le jeu du point de vue d'un ou plusieurs de vos personnages. Personnalisable.</PS_RoleCharacterDesc>
+  <PS_Recommended>RECOMMANDÉ</PS_Recommended>
+  <PS_Setup>Configuration</PS_Setup>
+  <PS_Configure>Configurer</PS_Configure>
+  <PS_SettingsChangeableNote>Ces réglages peuvent être modifiés à tout moment dans les options « Jouabilité » du menu pause.</PS_SettingsChangeableNote>
+  <PS_InhabitedControls>Liste des commandes en incarnation</PS_InhabitedControls>
+  <PS_NeverShowAgain>Ne plus afficher</PS_NeverShowAgain>
+  <PS_ShowControlsOnFirstInhabit>Afficher les commandes à la première incarnation</PS_ShowControlsOnFirstInhabit>
+  <PS_ShowControlsOnFirstInhabitDesc>La première fois que vous prenez le contrôle d'un personnage dans une partie, ouvre un résumé des commandes du personnage. Désactiver cette option le masque partout, y compris dans les parties où il n'a pas encore été affiché.</PS_ShowControlsOnFirstInhabitDesc>
+  <PS_InhabitedControlsRebindWarning>Si vous avez réassigné vos touches, celles-ci peuvent ne plus s'appliquer. Ceci ne s'affiche qu'une fois par partie.</PS_InhabitedControlsRebindWarning>
+  <PS_ControlsMovement>Déplacement</PS_ControlsMovement>
+  <PS_ControlsInteracting>Interaction</PS_ControlsInteracting>
+  <PS_ControlsCharacter>Votre personnage</PS_ControlsCharacter>
+  <PS_KeyWASD>ZQSD (WASD)</PS_KeyWASD>
+  <PS_KeyShiftHold>Maintenir Maj gauche</PS_KeyShiftHold>
+  <PS_KeyCtrlHold>Maintenir Ctrl gauche</PS_KeyCtrlHold>
+  <PS_KeyShiftPress>Appuyer sur Maj gauche</PS_KeyShiftPress>
+  <PS_KeyCtrlPress>Appuyer sur Ctrl gauche</PS_KeyCtrlPress>
+  <PS_KeyLeftClick>Clic gauche</PS_KeyLeftClick>
+  <PS_KeyLeftClickHold>Maintenir le clic gauche</PS_KeyLeftClickHold>
+  <PS_KeyRightClick>Clic droit</PS_KeyRightClick>
+  <PS_KeyRightClickHauling>Clic droit (en transportant)</PS_KeyRightClickHauling>
+  <PS_KeyDoubleClickHauling>Double-clic (en transportant)</PS_KeyDoubleClickHauling>
+  <PS_KeyE>E</PS_KeyE>
+  <PS_KeyQ>Q</PS_KeyQ>
+  <PS_KeyH>H</PS_KeyH>
+  <PS_KeyF>F</PS_KeyF>
+  <PS_KeyJ>J</PS_KeyJ>
+  <PS_ControlMove>Se déplacer</PS_ControlMove>
+  <PS_ControlSprint>Sprinter</PS_ControlSprint>
+  <PS_ControlSneak>Se faufiler</PS_ControlSneak>
+  <PS_ControlLeftClick>Commencer à transporter un objet, ou l'utiliser</PS_ControlLeftClick>
+  <PS_ControlLeftClickHold>Tâches spécifiques comme construire, miner ou abattre</PS_ControlLeftClickHold>
+  <PS_ControlRightClick>Programmer des tâches plus avancées sur les choses</PS_ControlRightClick>
+  <PS_ControlStoreItem>Ranger l'objet porté dans votre inventaire</PS_ControlStoreItem>
+  <PS_ControlEquipItem>Équiper l'objet porté</PS_ControlEquipItem>
+  <PS_ControlInventory>Ouvrir votre inventaire</PS_ControlInventory>
+  <PS_ControlNeeds>Ouvrir l'onglet des besoins</PS_ControlNeeds>
+  <PS_ControlHealth>Ouvrir l'onglet de santé</PS_ControlHealth>
+  <PS_ControlEat>Faire manger votre personnage</PS_ControlEat>
+  <PS_ControlRecreation>Se divertir</PS_ControlRecreation>
+  <PS_SelectPlaystyle>Choisissez le style de jeu des personnages</PS_SelectPlaystyle>
+  <PS_ModeAuthentic>Style authentique</PS_ModeAuthentic>
+  <PS_ModeAuthenticDesc>Vous devez rester avec le personnage choisi pour toujours. Vous ne pourrez jamais passer en vue omnisciente et serez toujours dans la peau de votre personnage.\n\nRecommandé pour les expériences narratives.</PS_ModeAuthenticDesc>
+  <PS_ModeSwap>Style échange</PS_ModeSwap>
+  <PS_ModeSwapDesc>Vous pouvez passer d'un personnage à l'autre, mais devez toujours rester dans la perspective des personnages.\n\nRecommandé aux joueurs qui aiment ce style mais veulent plus de contrôle sur plusieurs personnages.</PS_ModeSwapDesc>
+  <PS_ModeDynamic>Style dynamique</PS_ModeDynamic>
+  <PS_ModeDynamicDesc>Votre jeu se fera principalement à travers vos personnages, mais vous pouvez à tout moment passer au style réalisateur ou jouer n'importe lequel de vos personnages.\n\nRecommandé aux joueurs qui veulent la flexibilité de tous les styles de perspective.</PS_ModeDynamicDesc>
+  <PS_ZoomSpeed>Vitesse de zoom : {0}</PS_ZoomSpeed>
+  <PS_MinZoom>Zoom minimum : {0}</PS_MinZoom>
+  <PS_MaxZoom>Zoom maximum : {0}</PS_MaxZoom>
+  <PS_GrabRange>Portée de saisie : {0}</PS_GrabRange>
+  <PS_DisableAimingDelay>Désactiver le temps de visée du personnage joueur</PS_DisableAimingDelay>
+  <PS_DisableAimingDelayDesc>Si coché, votre personnage contrôlé tire instantanément sans attendre le cycle de visée de l'arme. Le temps de recharge entre les tirs s'applique toujours.</PS_DisableAimingDelayDesc>
+  <PS_EnableDamageScreenEffect>Activer l'effet d'écran de dégâts</PS_EnableDamageScreenEffect>
+  <PS_EnableDamageScreenEffectDesc>Affiche un bref voile rouge quand votre personnage contrôlé subit des dégâts.</PS_EnableDamageScreenEffectDesc>
+  <PS_DamageEffectStyle>Style de l'effet de dégâts</PS_DamageEffectStyle>
+  <PS_DamageEffectStyle_Flash>Flash plein écran</PS_DamageEffectStyle_Flash>
+  <PS_DamageEffectStyle_Vignette>Vignettage des bords</PS_DamageEffectStyle_Vignette>
+  <PS_InstantEquip>Équipement instantané par double-clic</PS_InstantEquip>
+  <PS_InstantEquipDesc>Double-cliquer sur une arme ou un vêtement porté l'équipe ou le revêt immédiatement, sans passer par la tâche d'équipement ni son délai. L'équipement remplacé tombe à vos pieds.</PS_InstantEquipDesc>
+  <PS_SleepingPreventsVision>Le sommeil empêche la vision</PS_SleepingPreventsVision>
+  <PS_SleepingPreventsVisionDesc>Quand le personnage que vous incarnez dort ou est inconscient, le monde s'assombrit jusqu'à son réveil. Votre interface reste visible.</PS_SleepingPreventsVisionDesc>
+  <PS_WeaponTooltips>Infobulles d'armes</PS_WeaponTooltips>
+  <PS_WeaponTooltipsDesc>Survoler une arme à portée affiche son nom, sa qualité, et compare ses DPS et sa pénétration d'armure avec votre équipement actuel.</PS_WeaponTooltipsDesc>
+  <PS_ApparelTooltips>Infobulles de vêtements</PS_ApparelTooltips>
+  <PS_ApparelTooltipsDesc>Survoler un vêtement à portée affiche son nom, sa qualité, et compare son armure et son isolation avec ce qu'il remplacerait.</PS_ApparelTooltipsDesc>
+  <PS_CustomCursors>Curseurs personnalisés</PS_CustomCursors>
+  <PS_CustomCursorsDesc>Interrupteur général de tous les curseurs de cet onglet. Désactivez-le pour garder le pointeur normal au lieu des curseurs de tâche et de dépôt.</PS_CustomCursorsDesc>
+  <PS_HaulingCursor>Curseur de transport</PS_HaulingCursor>
+  <PS_HaulingCursorDesc>Quand vous portez quelque chose, le curseur devient un marqueur de dépôt, remplaçant le réticule de visée même en mode combat. Les curseurs d'établi sont prioritaires là où un clic le déposerait dans une commande.</PS_HaulingCursorDesc>
+  <PS_EatTooltips>Infobulles de nourriture</PS_EatTooltips>
+  <PS_EatTooltipsDesc>Survoler de la nourriture à portée affiche un rappel indiquant qu'un double-clic la mange.</PS_EatTooltipsDesc>
+  <PS_DrugTooltips>Infobulles de drogues</PS_DrugTooltips>
+  <PS_DrugTooltipsDesc>Affiche une infobulle avec le nom et les statistiques de base de la drogue quand on se tient dessus.</PS_DrugTooltipsDesc>
+  <PS_DisableDoubleClickDrug>Désactiver le double-clic pour consommer les drogues</PS_DisableDoubleClickDrug>
+  <PS_DisableDoubleClickDrugDesc>Empêche un double-clic sur une drogue tenue de la faire consommer par l'avatar.</PS_DisableDoubleClickDrugDesc>
+  <PS_BookTooltips>Infobulles de livres</PS_BookTooltips>
+  <PS_BookTooltipsDesc>Affiche une infobulle avec le titre, la qualité et l'apport de la lecture du livre quand on se tient dessus.</PS_BookTooltipsDesc>
+  <PS_DisableDoubleClickRead>Désactiver le double-clic pour lire les livres</PS_DisableDoubleClickRead>
+  <PS_DisableDoubleClickReadDesc>Empêche un double-clic sur un livre tenu de le faire lire par l'avatar.</PS_DisableDoubleClickReadDesc>
+  <PS_HintDps>DPS</PS_HintDps>
+  <PS_HintArmorPenetration>PA</PS_HintArmorPenetration>
+  <PS_HintArmorSharp>Tranchant</PS_HintArmorSharp>
+  <PS_HintArmorBlunt>Contondant</PS_HintArmorBlunt>
+  <PS_HintInsulationCold>Froid</PS_HintInsulationCold>
+  <PS_HintInsulationHeat>Chaleur</PS_HintInsulationHeat>
+  <PS_HintNutrition>Nutrition</PS_HintNutrition>
+  <PS_HintJoy>Joie</PS_HintJoy>
+  <PS_HintAddictiveness>Addiction</PS_HintAddictiveness>
+  <PS_HintMentalBreak>Crise mentale</PS_HintMentalBreak>
+  <PS_HintPerHour>{0}/h</PS_HintPerHour>
+  <PS_HintXpPerHour>{0} XP/h</PS_HintXpPerHour>
+  <PS_HintNoGain>Aucun gain</PS_HintNoGain>
+  <PS_ClickAndHoldToHarvest>Cliquer et maintenir pour récolter</PS_ClickAndHoldToHarvest>
+  <PS_ClickToHarvest>Cliquer pour récolter</PS_ClickToHarvest>
+  <PS_HarvestTooltips>Infobulles de récolte</PS_HarvestTooltips>
+  <PS_HarvestTooltipsDesc>Survoler une plante récoltable à portée affiche ce qu'elle rapporte et la valeur nutritive de la récolte.</PS_HarvestTooltipsDesc>
+  <PS_BillTooltips>Infobulles d'établi</PS_BillTooltips>
+  <PS_BillTooltipsDesc>Survoler un établi à portée affiche la commande qu'un clic lancerait : ce qu'elle fabrique, les ingrédients utilisés et votre compétence.</PS_BillTooltipsDesc>
+  <PS_ClickToStartBill>Cliquer pour lancer cette commande</PS_ClickToStartBill>
+  <PS_ClickToResumeBill>Cliquer pour reprendre cette commande</PS_ClickToResumeBill>
+  <PS_ClickToDropAndStartBill>Cliquer pour utiliser des ressources pour cette commande</PS_ClickToDropAndStartBill>
+  <PS_ClickToDropAndResumeBill>Cliquer pour reprendre avec cette commande</PS_ClickToDropAndResumeBill>
+  <PS_DoubleClickToEquip>Double-cliquer pour équiper</PS_DoubleClickToEquip>
+  <PS_DoubleClickToWear>Double-cliquer pour porter</PS_DoubleClickToWear>
+  <PS_DoubleClickToEat>Double-cliquer pour manger</PS_DoubleClickToEat>
+  <PS_DoubleClickToIngest>Double-cliquer pour consommer</PS_DoubleClickToIngest>
+  <PS_DoubleClickToRead>Double-cliquer pour lire</PS_DoubleClickToRead>
+  <PS_WashYourself>Se laver</PS_WashYourself>
+  <PS_DrinkWater>Boire de l'eau</PS_DrinkWater>
+  <PS_RelieveBladder>Se soulager dans l'eau</PS_RelieveBladder>
+  <PS_EnableSprinting>Activer le sprint</PS_EnableSprinting>
+  <PS_SprintBehavior>Comportement du sprint</PS_SprintBehavior>
+  <PS_SneakBehavior>Comportement de la marche furtive</PS_SneakBehavior>
+  <PS_KeyHoldMode_Hold>Maintenir</PS_KeyHoldMode_Hold>
+  <PS_KeyHoldMode_Toggle>Activer/désactiver</PS_KeyHoldMode_Toggle>
+  <PS_SprintSpeedMultiplier>Multiplicateur de vitesse de sprint : {0}</PS_SprintSpeedMultiplier>
+  <PS_EnableSneaking>Activer la marche furtive</PS_EnableSneaking>
+  <PS_SneakSpeedMultiplier>Multiplicateur de vitesse furtive : {0}</PS_SneakSpeedMultiplier>
+  <PS_MoveSpeedMultiplier>Multiplicateur de vitesse de déplacement : {0}</PS_MoveSpeedMultiplier>
+  <PS_ShootAccuracyMultiplier>Multiplicateur de précision de tir : {0}</PS_ShootAccuracyMultiplier>
+  <PS_PlayerMoveSpeedCap>Vitesse de déplacement max du joueur : {0}</PS_PlayerMoveSpeedCap>
+  <PS_GizmoCorner>Position de l'interface des commandes</PS_GizmoCorner>
+  <PS_RotateCornerTip>Déplacer l'interface vers le coin suivant.</PS_RotateCornerTip>
+  <PS_ScaleInterfaceTip>Faites glisser pour redimensionner les besoins et les commandes. Clic droit pour revenir à la taille normale.</PS_ScaleInterfaceTip>
+  <PS_TotalFreedom>Liberté totale</PS_TotalFreedom>
+  <PS_TotalFreedomDesc>Toujours autoriser le changement de personnage, quels que soient les réglages.</PS_TotalFreedomDesc>
+  <PS_AllowNonHuman>Autoriser le contrôle des non-humains</PS_AllowNonHuman>
+  <PS_AllowNonHumanDesc>Permet de posséder les animaux, mécanoïdes et autres pions non colons.</PS_AllowNonHumanDesc>
+  <PS_RequirePawnInFaction>Exiger que la cible soit de la faction</PS_RequirePawnInFaction>
+  <PS_RequirePawnInFactionDesc>Garantit que vous ne pouvez prendre le contrôle que des pions de votre faction. Désactivez avec prudence : ce n'est pas pris en charge et ne sert qu'à s'amuser.</PS_RequirePawnInFactionDesc>
+  <PS_NoPlayerRestNeed>Désactiver le besoin de repos du joueur</PS_NoPlayerRestNeed>
+  <PS_NoPlayerRestNeedDesc>Quand vous incarnez un personnage, son besoin de repos reste plein.</PS_NoPlayerRestNeedDesc>
+  <PS_NoPlayerFoodNeed>Désactiver le besoin de nourriture du joueur</PS_NoPlayerFoodNeed>
+  <PS_NoPlayerFoodNeedDesc>Quand vous incarnez un personnage, son besoin de nourriture reste plein.</PS_NoPlayerFoodNeedDesc>
+  <PS_NoPlayerRecreationNeed>Désactiver le besoin de divertissement du joueur</PS_NoPlayerRecreationNeed>
+  <PS_NoPlayerRecreationNeedDesc>Quand vous incarnez un personnage, son besoin de divertissement reste plein.</PS_NoPlayerRecreationNeedDesc>
+  <PS_NoPlayerHygieneNeed>Désactiver le besoin d'hygiène du joueur</PS_NoPlayerHygieneNeed>
+  <PS_NoPlayerHygieneNeedDesc>Quand vous incarnez un personnage, son besoin d'hygiène reste plein. Nécessite Dubs Bad Hygiene.</PS_NoPlayerHygieneNeedDesc>
+  <PS_NoPlayerBladderNeed>Désactiver le besoin de vessie du joueur</PS_NoPlayerBladderNeed>
+  <PS_NoPlayerBladderNeedDesc>Quand vous incarnez un personnage, son besoin de vessie reste plein. Nécessite Dubs Bad Hygiene.</PS_NoPlayerBladderNeedDesc>
+  <PS_NoPlayerMentalBreaks>Désactiver les crises mentales du joueur</PS_NoPlayerMentalBreaks>
+  <PS_NoPlayerMentalBreaksDesc>Quand vous incarnez un personnage, il n'aura pas de crises mentales et aucune alerte de risque de crise n'est levée pour lui. Les états mentaux forcés par d'autres sources, comme un pulseur de rage, s'appliquent toujours.</PS_NoPlayerMentalBreaksDesc>
+  <PS_HideGizmosOnWorldMap>Masquer les commandes d'incarnation sur la carte du monde</PS_HideGizmosOnWorldMap>
+  <PS_HideGizmosOnWorldMapDesc>Quand vous incarnez un personnage, son panneau de commandes et ses barres de besoins sont masqués quand la carte du monde est ouverte, pour ne pas la recouvrir. Ils réapparaissent dès que vous la quittez.</PS_HideGizmosOnWorldMapDesc>
+  <PS_DisableCustomGizmos>Désactiver l'interface de commandes personnalisée</PS_DisableCustomGizmos>
+  <PS_DisableCustomGizmosDesc>Désactive la surcouche de commandes de Perspective Shift. Vous devrez cliquer manuellement sur votre personnage pour voir ses commandes, comme dans RimWorld de base.</PS_DisableCustomGizmosDesc>
+  <PS_EnableFulfillNeedsGizmo>Activer la commande « Satisfaire les besoins »</PS_EnableFulfillNeedsGizmo>
+  <PS_EnableFulfillNeedsGizmoDesc>Affiche une commande qui permet à votre personnage contrôlé de s'occuper de ses besoins quand vous n'êtes pas occupé à autre chose.</PS_EnableFulfillNeedsGizmoDesc>
+  <PS_FulfillNeeds>Satisfaire les besoins</PS_FulfillNeeds>
+  <PS_FulfillNeedsDesc>Si activé, votre personnage ira manger, dormir et prendre soin de lui quand il est inactif.\n\nClic droit pour choisir les besoins gérés.</PS_FulfillNeedsDesc>
+  <PS_AutoNeed_Food>Nourriture</PS_AutoNeed_Food>
+  <PS_AutoNeed_Sleep>Sommeil</PS_AutoNeed_Sleep>
+  <PS_AutoNeed_Bladder>Vessie</PS_AutoNeed_Bladder>
+  <PS_AutoNeed_Hygiene>Hygiène</PS_AutoNeed_Hygiene>
+  <PS_AutoNeed_Recreation>Divertissement</PS_AutoNeed_Recreation>
+  <PS_AutoNeedThreshold>Sous {0}</PS_AutoNeedThreshold>
+  <PS_ReturnAfterFulfillment>Revenir à l'emplacement d'origine après la tâche</PS_ReturnAfterFulfillment>
+  <PS_ReturnAfterFulfillmentDesc>Une fois que votre personnage a satisfait un besoin de lui-même, il retourne là où il se trouvait au début.</PS_ReturnAfterFulfillmentDesc>
+  <PS_ShowJobCallouts>Afficher les annonces de tâches</PS_ShowJobCallouts>
+  <PS_ShowJobCalloutsDesc>Votre personnage annonce ce qu'il part faire et dit quand il est de retour.</PS_ShowJobCalloutsDesc>
+  <PS_PlayDoneSound>Jouer un son de fin</PS_PlayDoneSound>
+  <PS_PlayDoneSoundDesc>Joue un son quand l'avatar a fini de satisfaire ses besoins.</PS_PlayDoneSoundDesc>
+  <PS_Callout_Food>Mange…</PS_Callout_Food>
+  <PS_Callout_Sleep>Dort…</PS_Callout_Sleep>
+  <PS_Callout_Bladder>Défèque…</PS_Callout_Bladder>
+  <PS_Callout_Hygiene>Se lave…</PS_Callout_Hygiene>
+  <PS_Callout_Recreation>Se détend…</PS_Callout_Recreation>
+  <PS_Callout_Done>Terminé.</PS_Callout_Done>
+  <PS_AttendParty>Voulez-vous assister à la fête ?</PS_AttendParty>
+  <PS_AttendWedding>Voulez-vous assister au mariage ?</PS_AttendWedding>
+  <PS_ChooseYourCharacter>Choisissez votre personnage</PS_ChooseYourCharacter>
+  <PS_ChooseYourStartingCharacter>Choisissez votre personnage de départ</PS_ChooseYourStartingCharacter>
+  <PS_MustSelectCharacter>Vous devez choisir un personnage avant de continuer.</PS_MustSelectCharacter>
+  <PS_You>(vous)</PS_You>
+  <PS_ReturnToCharacter>Revenir au personnage</PS_ReturnToCharacter>
+  <PS_StatPart_AvatarAimingDelay>Contrôle direct</PS_StatPart_AvatarAimingDelay>
+  <PS_StatPart_AvatarShootingAccuracy>Bonus de précision en contrôle direct</PS_StatPart_AvatarShootingAccuracy>
+  <PS_StorageNotPermitted>Vous essayez de placer {0} dans {1}, mais ses réglages de stockage ne le permettent pas. Voulez-vous autoriser le stockage de cet objet ?\n\nRemarque : les autres colons pourront aussi stocker cet objet ici.</PS_StorageNotPermitted>
+  <PS_StorageImpossible>{0} ne peut pas être stocké ici.</PS_StorageImpossible>
+  <PS_CannotCarryMoreWeight>Vous ne pouvez plus porter de poids. Pensez à lâcher quelques objets.</PS_CannotCarryMoreWeight>
+  <PS_BlueprintFull>Ce plan dispose de tous les matériaux nécessaires à la construction.</PS_BlueprintFull>
+  <PS_ChatWith>Discuter avec {0}</PS_ChatWith>
+  <PS_Insult>Insulter {0}</PS_Insult>
+  <PS_IncapableOfWorkType>Vous êtes incapable de faire : {0}.</PS_IncapableOfWorkType>
+  <PS_NoResearchProject>Aucun projet de recherche sélectionné.</PS_NoResearchProject>
+  <PS_PlayerOnly>Joueur uniquement</PS_PlayerOnly>
+  <PS_PlayerOnlyRestrictions>Restrictions joueur uniquement</PS_PlayerOnlyRestrictions>
+  <PS_NoRestriction>Aucune restriction</PS_NoRestriction>
+  <PS_OnlyPlayerCanStore>Les colons ne peuvent pas stocker</PS_OnlyPlayerCanStore>
+  <PS_OnlyPlayerCanTake>Les colons ne peuvent pas prendre</PS_OnlyPlayerCanTake>
+  <PS_OnlyPlayerCanUse>Seul le joueur peut utiliser</PS_OnlyPlayerCanUse>
+  <PS_PerspectiveSettings>Réglages de perspective</PS_PerspectiveSettings>
+  <PS_Modify>Modifier</PS_Modify>
+  <PS_Storage>Stockage</PS_Storage>
+  <PS_StorageDoesNotAccept>Le stockage n'accepte pas cet objet.</PS_StorageDoesNotAccept>
+  <PS_DropItemHereToTake>Déposez l'objet ici pour le prendre</PS_DropItemHereToTake>
+  <PS_Keep>Garder</PS_Keep>
+  <PS_Hold>Maintenir</PS_Hold>
+  <PS_Wear>Porter</PS_Wear>
+  <PS_Equip>Équiper</PS_Equip>
+  <PS_YouDied>Vous êtes mort.</PS_YouDied>
+  <PS_InhabitNewCharacter>Incarner un nouveau personnage</PS_InhabitNewCharacter>
+  <PS_ContinueDynamicMode>Continuer en mode dynamique</PS_ContinueDynamicMode>
+  <PS_ContinueSwapMode>Continuer en mode échange</PS_ContinueSwapMode>
+  <PS_ContinueDirectorMode>Continuer en mode réalisateur</PS_ContinueDirectorMode>
+  <PS_EndRun>Terminer la partie</PS_EndRun>
+  <PS_RomanceAdvanceTitle>{0} vous fait des avances.</PS_RomanceAdvanceTitle>
+  <PS_MarriageProposalTitle>{0} vous demande en mariage.</PS_MarriageProposalTitle>
+  <PS_Reciprocate>Répondre</PS_Reciprocate>
+  <PS_Reciprocate_Desc>Lui répondre et devenir amants.</PS_Reciprocate_Desc>
+  <PS_Rebuff>Repousser</PS_Rebuff>
+  <PS_Rebuff_Desc>Refuser les avances.</PS_Rebuff_Desc>
+  <PS_GoWithYourGut>Suivre son instinct</PS_GoWithYourGut>
+  <PS_GoWithYourGut_Desc>Laisser faire les chiffres : ce que ferait ce personnage s'il n'était pas sous votre contrôle.</PS_GoWithYourGut_Desc>
+  <PS_Yes>Oui</PS_Yes>
+  <PS_Yes_Desc>Accepter la demande.</PS_Yes_Desc>
+  <PS_No>Non</PS_No>
+  <PS_No_Desc>Refuser la demande.</PS_No_Desc>
+  <PS_Permadeath>Mort permanente</PS_Permadeath>
+  <PS_PermadeathDesc>Avec cette option activée, pendant toute cette partie vous ne pourrez ni passer à d'autres pions ni revenir au mode réalisateur pour continuer après votre mort. Vous êtes votre seul espoir.\n\nRecommandé uniquement aux joueurs prêts à tout perdre : impossible de revenir en arrière après avoir activé cette option.</PS_PermadeathDesc>
+  <PS_AllowSwitchingToDirectorMode>Autoriser le passage au mode réalisateur</PS_AllowSwitchingToDirectorMode>
+  <PS_AllowSwitchingToDirectorModeDesc>Avec cette option activée, pendant toute cette partie vous pourrez passer au mode réalisateur quand vous le souhaitez. Vous restez toutefois obligé d'incarner un seul colon et de protéger sa vie.\n\nRecommandé aux joueurs qui veulent incarner un personnage précis tout en gardant, en option, le jeu d'origine intact.</PS_AllowSwitchingToDirectorModeDesc>
+  <PS_SprintFoodDrainMultiplier>Multiplicateur de consommation de nourriture en sprint : {0}</PS_SprintFoodDrainMultiplier>
+  <PS_SprintSleepDrainMultiplier>Multiplicateur de fatigue en sprint : {0}</PS_SprintSleepDrainMultiplier>
+  <PS_SeekAtWill>Recherche passive</PS_SeekAtWill>
+  <PS_SeekAtWillDesc>Cherche et attaque automatiquement les ennemis à portée. Indisponible en mode combat.</PS_SeekAtWillDesc>
+  <PS_SeekAtWillDraftedReason>L'attaque à volonté est indisponible en mode combat. Le mode combat est réservé au contrôle manuel.</PS_SeekAtWillDraftedReason>
+  <PS_InhabitNewCharacter_Desc>Jouez quelqu'un d'autre dans votre partie. Vous reviendrez au mode réalisateur, où vous pourrez cliquer sur un nouveau personnage et choisir de l'incarner définitivement.</PS_InhabitNewCharacter_Desc>
+  <PS_ContinueDynamicMode_Desc>Continuez votre partie en liberté totale : passez à volonté entre vos personnages ou le mode réalisateur.</PS_ContinueDynamicMode_Desc>
+  <PS_ContinueSwapMode_Desc>Continuez votre partie du point de vue de vos personnages, en passant librement de l'un à l'autre.</PS_ContinueSwapMode_Desc>
+  <PS_ContinueDirectorMode_Desc>Continuez votre partie d'un point de vue omniscient, en dirigeant et gérant vos personnages.</PS_ContinueDirectorMode_Desc>
+  <PS_AbilityCancelled>{0} annulé à cause du déplacement.</PS_AbilityCancelled>
+  <PS_VehicleNoSeat>{0} n'a pas de siège libre.</PS_VehicleNoSeat>
+  <PS_StorageFull>{0} ne peut pas être déposé : le stockage est plein.</PS_StorageFull>
+  <PS_SaveAndEndRun>Sauvegarder et terminer la partie</PS_SaveAndEndRun>
+  <PS_BedForPrisonersOnly>Ce lit est réservé aux prisonniers.</PS_BedForPrisonersOnly>
+  <PS_BedForSlavesOnly>Ce lit est réservé aux esclaves.</PS_BedForSlavesOnly>
+  <PS_BedForColonistsOnly>Ce lit est réservé aux colons.</PS_BedForColonistsOnly>
+  <PS_EatingFood>Mange {0}</PS_EatingFood>
+  <PS_DoingRecreation>Vous êtes {0}</PS_DoingRecreation>
+  <PS_NoRecreationAvailable>Aucun divertissement disponible</PS_NoRecreationAvailable>
+  <PS_ShellLoaded>{0} chargé</PS_ShellLoaded>
+  <PS_HoldToFire>Maintenir pour tirer</PS_HoldToFire>
+  <PS_HoldToFireDesc>Maintenir le bouton gauche de la souris en mode combat tire en continu avec votre arme, sans désactiver les temps de recharge.</PS_HoldToFireDesc>
+  <PS_CameraEasing>Activer le lissage de la caméra</PS_CameraEasing>
+  <PS_CameraEasingDesc>Rapproche la caméra de votre personnage en douceur. Désactivez si vous souffrez du mal des transports.</PS_CameraEasingDesc>
+  <PS_RequireHeldClickForJobs>Exiger un clic maintenu pour certaines tâches (couper, miner, etc.)</PS_RequireHeldClickForJobs>
+  <PS_RequireHeldClickForJobsDesc>Vous devez maintenir le bouton gauche de la souris pour continuer des tâches comme miner ou récolter. Désactivez pour l'accessibilité.</PS_RequireHeldClickForJobsDesc>
+  <PS_DisableDoubleClickEquip>Désactiver le double-clic pour équiper</PS_DisableDoubleClickEquip>
+  <PS_DisableDoubleClickEquipDesc>Double-cliquer sur une destination en portant une arme ou un vêtement ne l'équipera ou ne le revêtira plus au lieu de le déposer.</PS_DisableDoubleClickEquipDesc>
+  <PS_DisableDoubleClickEat>Désactiver le double-clic pour manger</PS_DisableDoubleClickEat>
+  <PS_DisableDoubleClickEatDesc>Double-cliquer sur une destination en portant de la nourriture ne la mangera plus au lieu de la déposer.</PS_DisableDoubleClickEatDesc>
+  <PS_WorkSpeedMultiplier>Multiplicateur de vitesse de travail : {0}</PS_WorkSpeedMultiplier>
+  <PS_StatPart_AvatarWorkSpeed>Vitesse de travail en contrôle direct</PS_StatPart_AvatarWorkSpeed>
+  <PS_FullyRested>Vous êtes parfaitement reposé.</PS_FullyRested>
+  <PS_NeedRanOut>Votre besoin de {1} est au plus bas.</PS_NeedRanOut>
+  <PS_NeedRanOut_Food>Vous mourez de faim.</PS_NeedRanOut_Food>
+  <PS_NeedRanOut_Rest>Vous avez besoin de repos.</PS_NeedRanOut_Rest>
+  <PS_NeedRanOut_Mood>Vous faites une crise mentale.</PS_NeedRanOut_Mood>
+  <PS_NeedRanOut_Comfort>Vous vous sentez très mal à l'aise.</PS_NeedRanOut_Comfort>
+  <PS_NeedRanOut_Joy>Vous vous ennuyez énormément.</PS_NeedRanOut_Joy>
+  <PS_CannotDropOnBlueprint>Impossible de déposer ici : le plan n'a pas besoin de ce matériau.</PS_CannotDropOnBlueprint>
+  <PS_Kidnapped>{PAWN_nameDef} a été enlevé.</PS_Kidnapped>
+  <PS_LostToFaction>{PAWN_nameDef} n'est plus sous votre contrôle.</PS_LostToFaction>
+  <PS_CannotSprintExhausted>Vous êtes trop épuisé pour sprinter.</PS_CannotSprintExhausted>
+  <PS_HoldingPlatformOccupied>Cette plateforme de confinement est déjà occupée.</PS_HoldingPlatformOccupied>
+  <PS_CannotCaptureEntity>Cette entité ne peut pas être capturée sur une plateforme de confinement.</PS_CannotCaptureEntity>
+  <PS_StartFishing>Commencer à pêcher</PS_StartFishing>
+  <PS_FishingNeedsResearch>nécessite {0}</PS_FishingNeedsResearch>
+  <PS_FishingIncapable>incapable de pêcher</PS_FishingIncapable>
+  <PS_MineCursor>Curseur de minage</PS_MineCursor>
+  <PS_MineCursorDesc>Remplace le curseur par une pioche au survol de la roche ou d'un mur que votre personnage pourrait miner.</PS_MineCursorDesc>
+  <PS_SmoothCursor>Curseur de lissage</PS_SmoothCursor>
+  <PS_SmoothCursorDesc>Affiche un curseur au survol d'un mur marqué pour le lissage que votre personnage pourrait lisser maintenant. Prioritaire sur le curseur de minage pour ce mur. Ne s'affiche que si Construction est assigné à votre personnage.</PS_SmoothCursorDesc>
+  <PS_ChunkWorkoutLift>Soulever {0}</PS_ChunkWorkoutLift>
+  <PS_ChunkWorkoutPress>Développé militaire avec {0}</PS_ChunkWorkoutPress>
+  <PS_ChunkWorkoutSquat>Squat avec {0}</PS_ChunkWorkoutSquat>
+  <PS_ChunkWorkoutTooTired>trop fatigué</PS_ChunkWorkoutTooTired>
+  <PS_ChunkWorkoutExhausted>s'est déjà assez entraîné</PS_ChunkWorkoutExhausted>
+  <PS_ResetToDefault>Réinitialiser…</PS_ResetToDefault>
+  <PS_ResetThisTab>Réinitialiser l'onglet {0}</PS_ResetThisTab>
+  <PS_ResetAll>Réinitialiser tous les réglages</PS_ResetAll>
+  <PS_ResetAllConfirm>Remettre tous les réglages de Perspective Shift à leur valeur par défaut ?</PS_ResetAllConfirm>
+  <PS_TabCamera>Caméra</PS_TabCamera>
+  <PS_TabInteraction>Interaction</PS_TabInteraction>
+  <PS_TabCursors>Curseurs</PS_TabCursors>
+  <PS_TabMovement>Déplacement</PS_TabMovement>
+  <PS_TabInterface>Interface</PS_TabInterface>
+  <PS_TabGameplay>Jouabilité</PS_TabGameplay>
+  <PS_BuildCursor>Curseur de construction</PS_BuildCursor>
+  <PS_BuildCursorDesc>Remplace le curseur par un marteau au survol d'une structure en construction qui a tous ses matériaux.</PS_BuildCursorDesc>
+  <PS_ChopCursor>Curseur d'abattage</PS_ChopCursor>
+  <PS_ChopCursorDesc>Remplace le curseur par une hache au survol d'un arbre que votre personnage pourrait abattre.</PS_ChopCursorDesc>
+  <PS_HarvestCursor>Curseur de récolte</PS_HarvestCursor>
+  <PS_HarvestCursorDesc>Remplace le curseur par une faucille au survol d'une plante que votre personnage pourrait récolter.</PS_HarvestCursorDesc>
+  <PS_CutCursor>Curseur de coupe</PS_CutCursor>
+  <PS_CutCursorDesc>Affiche un curseur en forme de faux quand maintenir le clic gauche couperait une plante marquée pour la coupe.</PS_CutCursorDesc>
+  <PS_PlantCursor>Curseur de plantation</PS_PlantCursor>
+  <PS_PlantCursorDesc>Affiche un curseur au survol d'une case de zone de culture, de bac hydroponique ou de pot que votre personnage pourrait semer maintenant. Ne s'affiche que si Culture est assigné à votre personnage.</PS_PlantCursorDesc>
+  <PS_PlowCursor>Curseur de déblaiement</PS_PlowCursor>
+  <PS_PlowCursorDesc>Affiche un curseur au survol de neige ou de sable dans la zone de déblaiement que votre personnage pourrait dégager maintenant. Ne s'affiche que si Nettoyage est assigné à votre personnage.</PS_PlowCursorDesc>
+  <PS_TraverseCursor>Curseur de passage</PS_TraverseCursor>
+  <PS_TraverseCursorDesc>Affiche un curseur au survol d'escaliers, d'échelles ou d'un ascenseur que l'avatar peut utiliser pour changer de niveau. Nécessite As above, So below II.</PS_TraverseCursorDesc>
+  <PS_ReloadCursors>Curseurs de rechargement</PS_ReloadCursors>
+  <PS_ReloadCursorsDesc>Affiche un curseur de flèche, de munitions ou de charge au survol d'un bâtiment de ravitaillement qui peut recharger l'arme équipée de l'avatar. Nécessite Progression: Ammunition.</PS_ReloadCursorsDesc>
+  <PS_OpenCursor>Curseur d'ouverture</PS_OpenCursor>
+  <PS_OpenCursorDesc>Affiche un curseur au survol d'un objet que l'avatar peut ouvrir, comme une caisse, un cercueil ou une tombe remplie.</PS_OpenCursorDesc>
+  <PS_LaunchCursor>Curseur de décollage</PS_LaunchCursor>
+  <PS_LaunchCursorDesc>Remplace le curseur au survol d'une console de pilotage depuis laquelle votre personnage pourrait faire décoller le vaisseau gravitationnel. Masqué quand le vaisseau ne peut pas décoller, par exemple sans carburant ou avec des propulseurs bloqués.</PS_LaunchCursorDesc>
+  <PS_SleepCursor>Curseur de sommeil</PS_SleepCursor>
+  <PS_SleepCursorDesc>Remplace le curseur au survol d'un lit où votre personnage pourrait dormir. Masqué si vous vous reposez déjà.</PS_SleepCursorDesc>
+  <PS_RecreationCursor>Curseur de divertissement</PS_RecreationCursor>
+  <PS_RecreationCursorDesc>Affiche un curseur au survol d'un bâtiment de divertissement utilisable par l'avatar, comme une table d'échecs ou de billard. Pour les bâtiments à regarder, comme une télévision, il s'affiche quand l'avatar se trouve à un endroit d'où il peut regarder.</PS_RecreationCursorDesc>
+  <PS_ResearchCursor>Curseur de recherche</PS_ResearchCursor>
+  <PS_ResearchCursorDesc>Remplace le curseur au survol d'un établi de recherche où votre personnage pourrait travailler. Masqué si vous faites déjà de la recherche.</PS_ResearchCursorDesc>
+  <PS_CookCursor>Curseur de cuisine</PS_CookCursor>
+  <PS_CookCursorDesc>Affiche un curseur au survol d'une cuisinière ou d'un feu de camp où un clic lancerait la cuisine. Ne s'affiche que si une commande de cuisine est prête, que ses ingrédients sont à portée et que Cuisine est assigné à votre personnage. En portant un ingrédient, il montre aussi où un clic le déposerait pour lancer la cuisine.</PS_CookCursorDesc>
+  <PS_ButcherCursor>Curseur de boucherie</PS_ButcherCursor>
+  <PS_ButcherCursorDesc>Affiche un curseur au survol d'une table ou d'un emplacement de boucherie où un clic lancerait la découpe. Ne s'affiche que si une commande de boucherie est prête, qu'un cadavre est à portée et que Cuisine est assigné à votre personnage. En portant un cadavre, il montre aussi où un clic le déposerait pour lancer la découpe.</PS_ButcherCursorDesc>
+  <PS_StonecuttingCursor>Curseur de taille de pierre</PS_StonecuttingCursor>
+  <PS_StonecuttingCursorDesc>Affiche un curseur au survol d'une table de tailleur de pierre où un clic lancerait la taille de blocs. Ne s'affiche que si une commande de taille est prête, qu'un morceau de roche est à portée et que Artisanat est assigné à votre personnage. En portant un morceau de roche, il montre aussi où un clic le déposerait pour lancer la taille.</PS_StonecuttingCursorDesc>
+  <PS_BrewCursor>Curseur de brassage</PS_BrewCursor>
+  <PS_BrewCursorDesc>Affiche un curseur au survol d'une brasserie où un clic lancerait le brassage. Ne s'affiche que si une commande de brassage est prête, que ses ingrédients sont à portée et que Cuisine est assigné à votre personnage. En portant un ingrédient, il montre aussi où un clic le déposerait pour lancer le brassage.</PS_BrewCursorDesc>
+  <PS_SmeltCursor>Curseur de fonte</PS_SmeltCursor>
+  <PS_SmeltCursorDesc>Affiche un curseur au survol d'une fonderie où un clic lancerait la fonte. Ne s'affiche que si une commande de fonte est prête, que quelque chose à fondre est à portée et que Artisanat est assigné à votre personnage. En portant quelque chose à fondre, il montre aussi où un clic le déposerait pour lancer la fonte.</PS_SmeltCursorDesc>
+  <PS_TailorCursor>Curseur de couture</PS_TailorCursor>
+  <PS_TailorCursorDesc>Affiche un curseur au survol d'un établi de couture où un clic lancerait la couture. Ne s'affiche que si une commande de couture est prête, que ses matériaux sont à portée et que Couture est assigné à votre personnage. En portant des matériaux, il montre aussi où un clic les déposerait pour lancer la couture.</PS_TailorCursorDesc>
+  <PS_TameCursor>Curseur de dressage</PS_TameCursor>
+  <PS_TameCursorDesc>Affiche un curseur au survol d'un animal marqué pour l'apprivoisement que votre personnage pourrait apprivoiser maintenant. Ne s'affiche que si Dressage est assigné à votre personnage et qu'il porte ou a à portée une nourriture adaptée.</PS_TameCursorDesc>
+  <PS_SlaughterCursor>Curseur d'abattage d'animaux</PS_SlaughterCursor>
+  <PS_SlaughterCursorDesc>Affiche un curseur au survol d'un animal marqué pour l'abattage que votre personnage pourrait abattre maintenant. Ne s'affiche que si Dressage est assigné à votre personnage.</PS_SlaughterCursorDesc>
+  <PS_ReleaseToWildCursor>Curseur de remise en liberté</PS_ReleaseToWildCursor>
+  <PS_ReleaseToWildCursorDesc>Affiche un curseur au survol d'un animal marqué pour la remise en liberté que votre personnage pourrait relâcher maintenant. Ne s'affiche que si Dressage est assigné à votre personnage.</PS_ReleaseToWildCursorDesc>
+  <PS_RoofCursor>Curseur de toiture</PS_RoofCursor>
+  <PS_RoofCursorDesc>Remplace le curseur au survol d'une case marquée pour la toiture que votre personnage pourrait couvrir.</PS_RoofCursorDesc>
+  <PS_FishingMinigame>Mini-jeu de pêche</PS_FishingMinigame>
+  <PS_FishingMinigameDesc>Remplace les zones de pêche par un mini-jeu interactif. Faites un clic droit sur une eau poissonneuse avec votre personnage pour lancer la ligne, attendez une touche, puis remontez-la. Tant que c'est activé, le pion incarné ne pêche plus automatiquement.</PS_FishingMinigameDesc>
+  <PS_FishingMinigameTitle>Remonter</PS_FishingMinigameTitle>
+  <PS_FishingHit>TOUCHE !</PS_FishingHit>
+  <PS_FishingLanded>Attrapé !</PS_FishingLanded>
+  <PS_FishingReelHint>Maintenir le clic gauche</PS_FishingReelHint>
+  <PS_FishingEscaped>Il s'est échappé.</PS_FishingEscaped>
+  <PS_FishingEscapedMessage>La prise s'est décrochée.</PS_FishingEscapedMessage>
+  <PS_FishingCaught>{0} attrapé.</PS_FishingCaught>
+  <PS_FishingNothingBiting>Ça ne mord pas ici.</PS_FishingNothingBiting>
+</LanguageData>

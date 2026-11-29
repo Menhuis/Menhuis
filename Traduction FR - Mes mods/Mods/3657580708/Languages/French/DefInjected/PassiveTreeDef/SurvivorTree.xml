@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PassiveTree_Survivor.label>Survivant</PassiveTree_Survivor.label>
+  <PassiveTree_Survivor.nodes.0.label>Éveil du survivant</PassiveTree_Survivor.nodes.0.label>
+  <PassiveTree_Survivor.nodes.0.description>Vous avez regardé la mort en face si souvent qu'elle vous est devenue familière. Là où d'autres s'effondrent sous les épreuves, quelque chose en vous se durcit. Aujourd'hui, vous commencez à comprendre que la souffrance n'est pas votre ennemie — c'est votre carburant.</PassiveTree_Survivor.nodes.0.description>
+  <PassiveTree_Survivor.nodes.1.label>Sang fort</PassiveTree_Survivor.nodes.1.label>
+  <PassiveTree_Survivor.nodes.2.label>Combattant de la fièvre</PassiveTree_Survivor.nodes.2.label>
+  <PassiveTree_Survivor.nodes.3.label>Sang de fer</PassiveTree_Survivor.nodes.3.label>
+  <PassiveTree_Survivor.nodes.3.description>La maladie, c'est pour les autres. Votre système immunitaire attaque les infections avec une férocité qui surprend les médecins — des fièvres qui devraient durer des jours tombent en quelques heures, et des plaies qui devraient s'infecter guérissent proprement. Votre sang bouillonne d'un défi ancestral contre la mort.</PassiveTree_Survivor.nodes.3.description>
+  <PassiveTree_Survivor.nodes.4.label>Résistant à la peste</PassiveTree_Survivor.nodes.4.label>
+  <PassiveTree_Survivor.nodes.5.label>Constitution solide</PassiveTree_Survivor.nodes.5.label>
+  <PassiveTree_Survivor.nodes.6.label>Défieur de peste</PassiveTree_Survivor.nodes.6.label>
+  <PassiveTree_Survivor.nodes.6.description>Pestes, infections, toxines — votre corps les traite toutes comme de légers désagréments. Là où des colonies entières succombent à la maladie, vous restez indemne, monument vivant de résilience biologique. Les médecins étudient vos échantillons de sang avec autant d'incrédulité que de fascination.</PassiveTree_Survivor.nodes.6.description>
+  <PassiveTree_Survivor.nodes.7.label>Vigueur immortelle</PassiveTree_Survivor.nodes.7.label>
+  <PassiveTree_Survivor.nodes.8.label>Esprit intuable</PassiveTree_Survivor.nodes.8.label>
+  <PassiveTree_Survivor.nodes.8.description>Votre corps refuse de mourir. Des infections qui devraient être mortelles disparaissent en quelques jours. Des blessures qui devraient estropier guérissent à une vitesse stupéfiante. Vous avez survécu à des choses qui ont tué tous les autres dans la pièce — non par chance, mais par un entêtement biologique qui frôle le surnaturel.\n\nCONTREPARTIE : la priorité donnée à la survie détourne l'énergie de la force physique brute.</PassiveTree_Survivor.nodes.8.description>
+  <PassiveTree_Survivor.nodes.9.label>Peau épaisse</PassiveTree_Survivor.nodes.9.label>
+  <PassiveTree_Survivor.nodes.10.label>Guérison rapide</PassiveTree_Survivor.nodes.10.label>
+  <PassiveTree_Survivor.nodes.11.label>Régénération</PassiveTree_Survivor.nodes.11.label>
+  <PassiveTree_Survivor.nodes.11.description>Votre corps se répare à une vitesse troublante. Les coupures se referment en quelques heures au lieu de jours, les bleus disparaissent avant de se former complètement, et les os cassés se ressoudent avec une détermination qui rend les chirurgiens inutiles pour les blessures légères. D'autres appellent ça un miracle — vous appelez ça mardi.</PassiveTree_Survivor.nodes.11.description>
+  <PassiveTree_Survivor.nodes.12.label>Insensible à la douleur</PassiveTree_Survivor.nodes.12.label>
+  <PassiveTree_Survivor.nodes.13.label>Corps endurci</PassiveTree_Survivor.nodes.13.label>
+  <PassiveTree_Survivor.nodes.14.label>Peau de fer</PassiveTree_Survivor.nodes.14.label>
+  <PassiveTree_Survivor.nodes.14.description>La douleur est devenue un bruit de fond — toujours présente, jamais dominante. Votre corps a été tellement malmené qu'il a développé une indifférence endurcie aux blessures. Des plaies qui terrassent les autres se font à peine sentir, et vous continuez à vous battre malgré des dégâts qui feraient hurler la plupart des gens.</PassiveTree_Survivor.nodes.14.description>
+  <PassiveTree_Survivor.nodes.15.label>Cicatrices de guerre</PassiveTree_Survivor.nodes.15.label>
+  <PassiveTree_Survivor.nodes.16.label>Tissu cicatriciel</PassiveTree_Survivor.nodes.16.label>
+  <PassiveTree_Survivor.nodes.17.label>Indestructible</PassiveTree_Survivor.nodes.17.label>
+  <PassiveTree_Survivor.nodes.17.description>Votre tolérance à la douleur et aux coups a atteint des niveaux inhumains. Des coups qui brisent les armures entament à peine votre résolution. On vous a tiré dessus, poignardé, brûlé et écrasé — et à chaque fois, vous vous êtes relevé. Votre corps n'est pas seulement robuste, c'est une forteresse de chair et de volonté obstinée.</PassiveTree_Survivor.nodes.17.description>
+  <PassiveTree_Survivor.nodes.18.label>Adamantin</PassiveTree_Survivor.nodes.18.label>
+  <PassiveTree_Survivor.nodes.19.label>Corps de diamant</PassiveTree_Survivor.nodes.19.label>
+  <PassiveTree_Survivor.nodes.19.description>Votre corps a dépassé les limites biologiques normales. La douleur n'est qu'un lointain souvenir, les dégâts sont réduits à une fraction de leur force, et votre peau semble avoir développé sa propre armure naturelle. Les balles ricochent, les lames glissent, et les coups contondants se dissipent sur une carcasse qui refuse tout simplement de céder.\n\nCONTREPARTIE : votre corps de forteresse sacrifie l'agilité au profit de l'endurance brute.</PassiveTree_Survivor.nodes.19.description>
+  <PassiveTree_Survivor.nodes.20.label>Peau déflectrice</PassiveTree_Survivor.nodes.20.label>
+  <PassiveTree_Survivor.nodes.21.label>Absorption des chocs</PassiveTree_Survivor.nodes.21.label>
+  <PassiveTree_Survivor.nodes.22.label>Mur de pierre</PassiveTree_Survivor.nodes.22.label>
+  <PassiveTree_Survivor.nodes.22.description>Vous encaissez les coups comme un mur de pierre encaisse la pluie — régulièrement, sans vous plaindre et sans effet visible. Les assaillants s'épuisent contre vos défenses pendant que vous restez immobile, attendant le moment parfait pour finir le combat à vos conditions.</PassiveTree_Survivor.nodes.22.description>
+  <PassiveTree_Survivor.nodes.23.label>Estomac solide</PassiveTree_Survivor.nodes.23.label>
+  <PassiveTree_Survivor.nodes.24.label>Terrain accidenté</PassiveTree_Survivor.nodes.24.label>
+  <PassiveTree_Survivor.nodes.25.label>Immunité naturelle</PassiveTree_Survivor.nodes.25.label>
+  <PassiveTree_Survivor.nodes.25.description>La nature sauvage ne vous fait pas peur. Des zones de déversement toxique qui tuent les autres en quelques jours sont pour vous simplement inconfortables. Votre corps s'est adapté à l'environnement hostile de la bordure — métabolisant les poisons, résistant aux radiations et traversant des terrains qui piégeraient n'importe qui.</PassiveTree_Survivor.nodes.25.description>
+  <PassiveTree_Survivor.nodes.26.label>Filtre à toxines</PassiveTree_Survivor.nodes.26.label>
+  <PassiveTree_Survivor.nodes.27.label>Coureur d'endurance</PassiveTree_Survivor.nodes.27.label>
+  <PassiveTree_Survivor.nodes.28.label>Coureur des tempêtes</PassiveTree_Survivor.nodes.28.label>
+  <PassiveTree_Survivor.nodes.28.description>Pluie, neige, retombées toxiques — rien ne vous ralentit. Vous traversez les pires conditions du monde avec l'aisance d'une promenade. Votre corps est devenu une machine à filtrer, et vos jambes ne se fatiguent jamais, quel que soit l'environnement.</PassiveTree_Survivor.nodes.28.description>
+  <PassiveTree_Survivor.nodes.29.label>Survivant ultime</PassiveTree_Survivor.nodes.29.label>
+  <PassiveTree_Survivor.nodes.30.label>Superprédateur</PassiveTree_Survivor.nodes.30.label>
+  <PassiveTree_Survivor.nodes.30.description>Vous êtes le survivant ultime — adapté à chaque biome, résistant à chaque toxine et plus rapide que tout ce qui tente de vous rattraper. L'hostilité de la bordure est votre élément. Pendant que d'autres se cachent derrière des murs, vous prospérez à découvert, puisant votre force dans les dangers mêmes qui tuent les imprévoyants.\n\nCONTREPARTIE : votre indépendance sauvage érode vos manières sociales.</PassiveTree_Survivor.nodes.30.description>
+  <PassiveTree_Survivor.nodes.31.label>Pied agile</PassiveTree_Survivor.nodes.31.label>
+  <PassiveTree_Survivor.nodes.32.label>Cueilleur</PassiveTree_Survivor.nodes.32.label>
+  <PassiveTree_Survivor.nodes.33.label>Éclaireur</PassiveTree_Survivor.nodes.33.label>
+  <PassiveTree_Survivor.nodes.33.description>Vous traversez la nature sauvage avec une vitesse et une efficacité surnaturelles, trouvant des passages dans des terrains qui arrêteraient net une caravane. Chaque pas est posé avec l'assurance de quelqu'un qui a cartographié chaque centimètre du monde dans sa tête.</PassiveTree_Survivor.nodes.33.description>
+  <PassiveTree_Survivor.nodes.34.label>Sommeil léger</PassiveTree_Survivor.nodes.34.label>
+  <PassiveTree_Survivor.nodes.35.label>Siestes rapides</PassiveTree_Survivor.nodes.35.label>
+  <PassiveTree_Survivor.nodes.36.label>Récupération rapide</PassiveTree_Survivor.nodes.36.label>
+  <PassiveTree_Survivor.nodes.36.description>Le sommeil est un outil, pas un luxe. Vous avez appris à tirer un maximum de repos d'un minimum de sommeil — un talent né d'innombrables nuits passées dans des endroits dangereux où chaque heure d'inconscience était un risque inabordable.</PassiveTree_Survivor.nodes.36.description>
+  <PassiveTree_Survivor.nodes.37.label>Sommeil réparateur</PassiveTree_Survivor.nodes.37.label>
+  <PassiveTree_Survivor.nodes.38.label>Guérisseur naturel</PassiveTree_Survivor.nodes.38.label>
+  <PassiveTree_Survivor.nodes.39.label>Second souffle</PassiveTree_Survivor.nodes.39.label>
+  <PassiveTree_Survivor.nodes.39.description>Quand les autres vous croient fini, vous revenez avec une énergie nouvelle. Votre corps possède une réserve inépuisable de récupération — les blessures se referment plus vite, la fatigue s'évapore plus tôt, et vous revenez du bord du gouffre avec une régularité alarmante.</PassiveTree_Survivor.nodes.39.description>
+  <PassiveTree_Survivor.nodes.40.label>Volonté de fer</PassiveTree_Survivor.nodes.40.label>
+  <PassiveTree_Survivor.nodes.41.label>Renaissance du phénix</PassiveTree_Survivor.nodes.41.label>
+  <PassiveTree_Survivor.nodes.41.description>La mort a essayé et échoué tant de fois que votre corps a appris ses tours. Vous récupérez de blessures qui devraient être permanentes, revenez du seuil de la mort comme d'un simple contretemps, et votre repos est si efficace qu'une courte sieste vous laisse frais et prêt au combat.\n\nCONTREPARTIE : votre focalisation sur la récupération se paie en précision à distance.</PassiveTree_Survivor.nodes.41.description>
+  <PassiveTree_Survivor.nodes.42.label>Soin des plaies</PassiveTree_Survivor.nodes.42.label>
+  <PassiveTree_Survivor.nodes.43.label>Conscience corporelle</PassiveTree_Survivor.nodes.43.label>
+  <PassiveTree_Survivor.nodes.44.label>Afflux vital</PassiveTree_Survivor.nodes.44.label>
+  <PassiveTree_Survivor.nodes.44.description>Votre corps se régénère avec une vitalité qui frôle le miracle. Les plaies légères se referment en quelques minutes, les os cassés se ressoudent en jours au lieu de semaines, et votre guérison naturelle rend l'intervention médicale presque inutile hors blessures catastrophiques.</PassiveTree_Survivor.nodes.44.description>
+  <PassiveTree_Survivor.nodes.45.label>Entêtement</PassiveTree_Survivor.nodes.45.label>
+  <PassiveTree_Survivor.nodes.46.label>Résolution farouche</PassiveTree_Survivor.nodes.46.label>
+  <PassiveTree_Survivor.nodes.47.label>Ne jamais céder</PassiveTree_Survivor.nodes.47.label>
+  <PassiveTree_Survivor.nodes.47.description>Quand les conditions empirent — quand le moral s'effondre et que le désespoir s'installe — vos instincts de survie s'aiguisent au lieu de s'émousser. Plus votre humeur baisse, plus votre corps se bat pour vous garder en vie. L'immunité et l'efficacité du repos grimpent tandis que votre volonté refuse de capituler.\n\n[PALIER DE SPÉCIFICITÉ 1] : sous 50 % d'humeur, jusqu'à +20 % d'immunité/repos à 0 % d'humeur.</PassiveTree_Survivor.nodes.47.description>
+  <PassiveTree_Survivor.nodes.48.label>Résistance défiante</PassiveTree_Survivor.nodes.48.label>
+  <PassiveTree_Survivor.nodes.48.description>[PALIER DE SPÉCIFICITÉ 2] : sous 50 % d'humeur, jusqu'à +35 % d'immunité/repos à 0 % d'humeur.</PassiveTree_Survivor.nodes.48.description>
+  <PassiveTree_Survivor.nodes.49.label>Dernier rempart</PassiveTree_Survivor.nodes.49.label>
+  <PassiveTree_Survivor.nodes.49.description>[PALIER DE SPÉCIFICITÉ 3] : sous 50 % d'humeur, jusqu'à +55 % d'immunité/repos à 0 % d'humeur.</PassiveTree_Survivor.nodes.49.description>
+  <PassiveTree_Survivor.nodes.50.label>Volonté indomptable</PassiveTree_Survivor.nodes.50.label>
+  <PassiveTree_Survivor.nodes.50.description>Vous êtes l'incarnation de la survie obstinée. Quand le monde vous jette le pire — peste, famine, désespoir — votre corps répond non par l'effondrement, mais par un refus de fer de mourir. À puissance maximale, un survivant au plus bas de son humeur gagne jusqu'à +80 % d'immunité et d'efficacité du repos. Les ténèbres ne vous affaiblissent pas. Elles vous rendent plus fort.\n\n[PALIER DE SPÉCIFICITÉ 4] : sous 50 % d'humeur, jusqu'à +80 % d'immunité/repos à 0 % d'humeur. Incassable.</PassiveTree_Survivor.nodes.50.description>
+  <PassiveTree_Survivor.nodes.51.label>Sang défiant</PassiveTree_Survivor.nodes.51.label>
+  <PassiveTree_Survivor.nodes.52.label>Volonté endurcie</PassiveTree_Survivor.nodes.52.label>
+  <PassiveTree_Survivor.nodes.53.label>Sang toxique</PassiveTree_Survivor.nodes.53.label>
+  <PassiveTree_Survivor.nodes.54.label>Repos de combat</PassiveTree_Survivor.nodes.54.label>
+  <PassiveTree_Survivor.nodes.55.label>Tout endurer</PassiveTree_Survivor.nodes.55.label>
+</LanguageData>

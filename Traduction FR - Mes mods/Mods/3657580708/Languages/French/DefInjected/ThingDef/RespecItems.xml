@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_RespecOrb.label>orbe de renaissance</Isekai_RespecOrb.label>
+  <Isekai_RespecOrb.description>Un orbe de cristal chatoyant imprégné de l'essence de la renaissance. Utilisé sur un aventurier, il remet tous les points de stats attribués à leurs valeurs de base et rend tous les points dépensés pour les redistribuer.\n\nL'orbe se dissout à l'usage, son énergie remodelant le potentiel de l'aventurier. Le niveau, l'XP et les titres sont conservés — seule la répartition des stats est réinitialisée.\n\nPeut être fabriqué sur un établi d'usinage à partir de noyaux de mana, ou acheté à des marchands exotiques.</Isekai_RespecOrb.description>
+  <Isekai_RespecOrb.comps.1.useLabel>Utiliser l'orbe de renaissance pour réinitialiser les points de stats</Isekai_RespecOrb.comps.1.useLabel>
+</LanguageData>

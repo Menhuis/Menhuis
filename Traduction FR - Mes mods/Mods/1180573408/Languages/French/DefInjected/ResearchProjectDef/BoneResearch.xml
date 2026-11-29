@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BoneRefine.label>raffinage des os</BoneRefine.label>
+  <BoneRefine.description>Permet de créer du béton d'os et du polymère calcique dans les raffineries.</BoneRefine.description>
+  <BoneRefineII.label>raffinage avancé des os</BoneRefineII.label>
+  <BoneRefineII.description>Permet d'utiliser le raffinage par nanopolymères pour fabriquer du plastacier à partir d'acier et de polymère calcique.</BoneRefineII.description>
+</LanguageData>

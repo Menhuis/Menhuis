@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Void_MutantSpawner.label>chambre d'hibernation</Void_MutantSpawner.label>
+  <Void_MutantSpawner.description>Une chambre d'hibernation pour sujets fraîchement convertis à l'infection N-4. Elle réveille périodiquement les créatures.</Void_MutantSpawner.description>
+  <Void_Volatile_MutantSpawner.label>chambre volatile</Void_Volatile_MutantSpawner.label>
+  <Void_Volatile_MutantSpawner.description>Une chambre volatile pour sujets fraîchement convertis à l'infection N-4. Elle réveille périodiquement les créatures.</Void_Volatile_MutantSpawner.description>
+  <Void_Rebirth_MutantSpawner.label>chambre de renaissance</Void_Rebirth_MutantSpawner.label>
+  <Void_Rebirth_MutantSpawner.description>Une chambre de renaissance pour sujets fraîchement convertis à l'infection N-4. Elle réveille périodiquement les créatures.</Void_Rebirth_MutantSpawner.description>
+</LanguageData>

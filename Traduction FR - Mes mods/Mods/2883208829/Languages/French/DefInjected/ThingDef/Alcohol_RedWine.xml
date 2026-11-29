@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_RedWine.label>vin rouge</RH_RedWine.label>
+  <RH_RedWine.description>Le vin rouge est un vin fait de cépages à peau foncée. Le vin peut être bon, mais son effet principal est l'ivresse. Une consommation excessive peut entraîner des trous noirs et, à terme, une dépendance.</RH_RedWine.description>
+  <RH_RedWine.ingestible.ingestCommandString>Boire {0}</RH_RedWine.ingestible.ingestCommandString>
+  <RH_RedWine.ingestible.ingestReportString>Boit {0}.</RH_RedWine.ingestible.ingestReportString>
+  <RH_RedWine.tools.0.label>bouteille</RH_RedWine.tools.0.label>
+  <RH_RedWine.tools.1.label>cou</RH_RedWine.tools.1.label>
+</LanguageData>

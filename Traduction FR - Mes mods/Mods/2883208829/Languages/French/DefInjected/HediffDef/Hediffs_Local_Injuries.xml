@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DF_VolatileAcid_Burn.label>brûlure acide</DF_VolatileAcid_Burn.label>
+  <DF_VolatileAcid_Burn.labelNoun>une brûlure acide</DF_VolatileAcid_Burn.labelNoun>
+  <DF_VolatileAcid_Burn.description>Une brûlure acide.</DF_VolatileAcid_Burn.description>
+  <DF_VolatileAcid_Burn.comps.0.labelTendedWell>bandé</DF_VolatileAcid_Burn.comps.0.labelTendedWell>
+  <DF_VolatileAcid_Burn.comps.0.labelTendedWellInner>soigné</DF_VolatileAcid_Burn.comps.0.labelTendedWellInner>
+  <DF_VolatileAcid_Burn.comps.0.labelSolidTendedWell>soigné</DF_VolatileAcid_Burn.comps.0.labelSolidTendedWell>
+  <DF_VolatileAcid_Burn.comps.2.permanentLabel>cicatrice de brûlure</DF_VolatileAcid_Burn.comps.2.permanentLabel>
+  <DF_VolatileAcid_Burn.injuryProps.destroyedLabel>Brûlé</DF_VolatileAcid_Burn.injuryProps.destroyedLabel>
+  <DF_VolatileAcid_Burn.injuryProps.destroyedOutLabel>Calciné</DF_VolatileAcid_Burn.injuryProps.destroyedOutLabel>
+</LanguageData>

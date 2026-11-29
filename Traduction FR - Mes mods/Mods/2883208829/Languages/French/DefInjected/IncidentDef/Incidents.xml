@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ChickenVOID_DroneCustomizable.label>onde V.O.I.D.</ChickenVOID_DroneCustomizable.label>
+  <ChickenVOID_DroneCustomizable.letterLabel>V.O.I.D.</ChickenVOID_DroneCustomizable.letterLabel>
+  <ChickenVOID_SolarFlare.label>éruption V.O.I.D.</ChickenVOID_SolarFlare.label>
+  <ChickenVOID_SolarFlare.letterLabel>V.O.I.D.</ChickenVOID_SolarFlare.letterLabel>
+  <ChickenVOID_ToxicFalloutCustomizable.label>retombées V.O.I.D.</ChickenVOID_ToxicFalloutCustomizable.label>
+  <ChickenVOID_ToxicFalloutCustomizable.letterLabel>V.O.I.D.</ChickenVOID_ToxicFalloutCustomizable.letterLabel>
+  <VOID_DefoliatorShipPartCrash.label>chambre de conversion N-4</VOID_DefoliatorShipPartCrash.label>
+  <VOID_DefoliatorShipPartCrash.letterLabel>Chambre de conversion</VOID_DefoliatorShipPartCrash.letterLabel>
+  <VOID_DefoliatorShipPartCrash.letterText>Une mystérieuse chambre de conversion s'est écrasée à proximité. Des vapeurs toxiques qui tuent toute végétation semblent s'en échapper.\n\nDes échos troublants de pleurs et de hurlements s'en font entendre.\n\nVous devriez peut-être vous en éloigner.</VOID_DefoliatorShipPartCrash.letterText>
+  <VOID_VolatileLeaper_ShipPartCrash.label>Chambre volatile N-4</VOID_VolatileLeaper_ShipPartCrash.label>
+  <VOID_VolatileLeaper_ShipPartCrash.letterLabel>chambre volatile</VOID_VolatileLeaper_ShipPartCrash.letterLabel>
+  <VOID_VolatileLeaper_ShipPartCrash.letterText>Une mystérieuse chambre de conversion s'est écrasée à proximité. Des vapeurs toxiques qui tuent toute végétation semblent s'en échapper.\n\nDes échos troublants de pleurs et de hurlements s'en font entendre.\n\nVous devriez peut-être rester très loin.</VOID_VolatileLeaper_ShipPartCrash.letterText>
+  <VOID_BlackTitan_ShipPartCrash.label>chambre de renaissance N-4</VOID_BlackTitan_ShipPartCrash.label>
+  <VOID_BlackTitan_ShipPartCrash.letterLabel>Chambre de renaissance</VOID_BlackTitan_ShipPartCrash.letterLabel>
+  <VOID_BlackTitan_ShipPartCrash.letterText>Une mystérieuse chambre sphérique s'est écrasée à proximité.\n\nDes vapeurs toxiques qui tuent toute végétation semblent s'en échapper.\n\nOn entend des rugissements, des coups et une respiration menaçante venant de la chambre.\n\nVous devriez peut-être la laisser tranquille.</VOID_BlackTitan_ShipPartCrash.letterText>
+  <VOID_DevilHound_ShipPartCrash.label>chambre du diable N-4</VOID_DevilHound_ShipPartCrash.label>
+  <VOID_DevilHound_ShipPartCrash.letterLabel>chambre du diable</VOID_DevilHound_ShipPartCrash.letterLabel>
+  <VOID_DevilHound_ShipPartCrash.letterText>Une mystérieuse chambre laissant fuir des vapeurs toxiques s'est écrasée à proximité. Des tumeurs se développent dans et autour de la chambre, d'où sortent une fourrure rouge et de grands os hérissés. Un logo d'entreprise gravé, « OVID », est visible sur le côté.\n\nDes vapeurs toxiques qui tuent toute végétation semblent s'en échapper.\n\nQuelque chose semble grogner à l'intérieur ; ceux qui la regardent ont l'impression d'être observés en retour.\n\nLe frisson qui vous parcourt l'échine vous dit qu'il vaudrait mieux la laisser tranquille.</VOID_DevilHound_ShipPartCrash.letterText>
+  <Void_PlanetKiller.letterLabel>arme tueuse de planètes</Void_PlanetKiller.letterLabel>
+  <Void_Stalker.label>traqueur</Void_Stalker.label>
+  <VOID_N4Manhunter_RedZone.label>Errance N-4</VOID_N4Manhunter_RedZone.label>
+  <VOID_N4Manhunter_RedZone.letterLabel>Errance N-4</VOID_N4Manhunter_RedZone.letterLabel>
+  <VOID_N4Manhunter_RedZone.letterText>Des variantes « zone rouge » de Nérotonine type 4 ont été repérées en train d'errer dans votre secteur. Elles semblent très agressives et chassent activement.</VOID_N4Manhunter_RedZone.letterText>
+  <VOID_N4Manhunter_DeathRow.label>Errance N-4</VOID_N4Manhunter_DeathRow.label>
+  <VOID_N4Manhunter_DeathRow.letterLabel>Errance N-4</VOID_N4Manhunter_DeathRow.letterLabel>
+  <VOID_N4Manhunter_DeathRow.letterText>Des variantes « couloir de la mort » de Nérotonine type 4 ont été repérées en train d'errer dans votre secteur. Elles semblent très agressives et chassent activement.</VOID_N4Manhunter_DeathRow.letterText>
+  <Void_Contact.label>Contact V.O.I.D.</Void_Contact.label>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RG_Dialog_CE_Title>Préparer RunAndGun pour Combat Extended</RG_Dialog_CE_Title>
+  <RG_Dialog_CE_Description>Il semble que vous utilisiez pour la première fois ensemble la dernière version de Run and Gun et Combat Extended. Combat Extended fonctionne très bien avec Run and Gun, mais pas pour toutes les armes.\nPour une meilleure expérience, autorisez Combat Extended à définir les armes avec lesquelles il est interdit de courir en tirant. Si vous aviez déjà configuré des armes interdites pour Run and Gun, votre configuration (de ce seul réglage) sera écrasée.</RG_Dialog_CE_Description>
+  <RG_Dialog_CE_ConfirmButton>Autoriser</RG_Dialog_CE_ConfirmButton>
+  <RG_Dialog_CE_DisallowButton>Refuser</RG_Dialog_CE_DisallowButton>
+</LanguageData>

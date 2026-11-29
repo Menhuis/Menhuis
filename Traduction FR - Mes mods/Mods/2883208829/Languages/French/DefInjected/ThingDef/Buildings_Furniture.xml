@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_VOIDPowerCell.label>cellule d'énergie Voidtech</RH_VOIDPowerCell.label>
+  <RH_VOIDPowerCell.description>Génère une énergie infinie. Cette technologie a été développée par Voidtech, géant intergalactique de l'aérospatiale et de la bionique. C'est sa reproduction et sa refonte des cellules d'énergie vanométriques, fruit d'un siècle de recherche pour reproduire cette technologie au profit de quiconque peut s'offrir un tel appareil. Les savants se demandent encore comment Voidtech a trouvé les réponses à leurs questions.</RH_VOIDPowerCell.description>
+  <RH_Corpo_Armchair.label>fauteuil corpo</RH_Corpo_Armchair.label>
+  <RH_Corpo_Armchair.description>Un grand siège moderne, moelleux et confortable. Idéal pour se détendre. Peut servir aux tables, aux postes de travail et ailleurs.</RH_Corpo_Armchair.description>
+  <RH_Corpo_Table1x2c.description>Les gens mangent à une table quand des chaises sont placées face à elle.</RH_Corpo_Table1x2c.description>
+  <RH_Corpo_Table1x2c.label>table corpo (1x2)</RH_Corpo_Table1x2c.label>
+  <RH_Corpo_Desk1x2c.description>Les gens mangent à une table quand des chaises sont placées face à elle.</RH_Corpo_Desk1x2c.description>
+  <RH_Corpo_Desk1x2c.label>bureau corpo (1x2)</RH_Corpo_Desk1x2c.label>
+  <RH_Corpo_Table2x4c.description>Les gens mangent à une table quand des chaises sont placées face à elle.</RH_Corpo_Table2x4c.description>
+  <RH_Corpo_Table2x4c.label>table corpo (2x4)</RH_Corpo_Table2x4c.label>
+  <RH_Corpo_Table1x1c.description>Les gens mangent à une table quand des chaises sont placées face à elle.</RH_Corpo_Table1x1c.description>
+  <RH_Corpo_Table1x1c.label>table corpo (1x1)</RH_Corpo_Table1x1c.label>
+  <RH_Corpo_StandingLamp.label>lampe corpo</RH_Corpo_StandingLamp.label>
+  <RH_Corpo_StandingLamp.description>Un lampadaire électrique qui éclaire une zone. Les gens ont besoin de lumière pour se déplacer et travailler à pleine vitesse.</RH_Corpo_StandingLamp.description>
+  <RH_Corpo_StandingLamp_Red.label>lampe corpo (rouge)</RH_Corpo_StandingLamp_Red.label>
+  <RH_Corpo_StandingLamp_Red.description>Un lampadaire qui éclaire une zone en rouge.</RH_Corpo_StandingLamp_Red.description>
+  <RH_Corpo_StandingLamp_Green.label>lampe corpo (verte)</RH_Corpo_StandingLamp_Green.label>
+  <RH_Corpo_StandingLamp_Green.description>Un lampadaire qui éclaire une zone en vert.</RH_Corpo_StandingLamp_Green.description>
+  <RH_Corpo_StandingLamp_Blue.label>lampe corpo (bleue)</RH_Corpo_StandingLamp_Blue.label>
+  <RH_Corpo_StandingLamp_Blue.description>Un lampadaire qui éclaire une zone en bleu.</RH_Corpo_StandingLamp_Blue.description>
+  <RH_Corpo_Drape.label>tenture corpo</RH_Corpo_Drape.label>
+  <RH_Corpo_Drape.description>Une toile décorative suspendue à un cadre vertical en bois. Convient aux pièces d'entreprise.</RH_Corpo_Drape.description>
+  <RH_Corpo_Whiteboard_A.label>tableau blanc de réunion (graphiques)</RH_Corpo_Whiteboard_A.label>
+  <RH_Corpo_Whiteboard_A.description>Un tableau décoratif suspendu à un cadre vertical en bois. Convient aux pièces d'entreprise.</RH_Corpo_Whiteboard_A.description>
+  <RH_Corpo_Whiteboard_B.label>tableau blanc de réunion (diagrammes)</RH_Corpo_Whiteboard_B.label>
+  <RH_Corpo_Whiteboard_B.description>Un tableau décoratif suspendu à un cadre vertical en bois. Convient aux pièces d'entreprise.</RH_Corpo_Whiteboard_B.description>
+  <RH_Corpo_Brazier.label>brasero corpo</RH_Corpo_Brazier.label>
+  <RH_Corpo_Brazier.description>Un meuble carré servant à contenir un feu. Éclaire les environs et produit de la chaleur.</RH_Corpo_Brazier.description>
+</LanguageData>

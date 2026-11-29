@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DF_Trinity_Implant.label>implant trinité</DF_Trinity_Implant.label>
+  <DF_Trinity_Implant.labelNoun>un implant trinité</DF_Trinity_Implant.labelNoun>
+  <DF_Trinity_Implant.description>Un implant trinité installé.</DF_Trinity_Implant.description>
+  <DF_Ghastly_Implant.label>implant macabre</DF_Ghastly_Implant.label>
+  <DF_Ghastly_Implant.labelNoun>un implant macabre</DF_Ghastly_Implant.labelNoun>
+  <DF_Ghastly_Implant.description>Un implant macabre installé.</DF_Ghastly_Implant.description>
+  <DF_Celerity_Implant.label>implant de célérité</DF_Celerity_Implant.label>
+  <DF_Celerity_Implant.labelNoun>un implant de célérité</DF_Celerity_Implant.labelNoun>
+  <DF_Celerity_Implant.description>Un implant de célérité installé.</DF_Celerity_Implant.description>
+  <DF_Scrutiny_Implant.label>implant d'examen</DF_Scrutiny_Implant.label>
+  <DF_Scrutiny_Implant.labelNoun>un implant d'examen</DF_Scrutiny_Implant.labelNoun>
+  <DF_Scrutiny_Implant.description>Un implant d'examen installé.</DF_Scrutiny_Implant.description>
+  <DF_Versatility_Implant.label>implant de polyvalence</DF_Versatility_Implant.label>
+  <DF_Versatility_Implant.labelNoun>un implant de polyvalence</DF_Versatility_Implant.labelNoun>
+  <DF_Versatility_Implant.description>Un implant de polyvalence installé.</DF_Versatility_Implant.description>
+  <DF_Mastery_Implant.label>implant de maîtrise</DF_Mastery_Implant.label>
+  <DF_Mastery_Implant.labelNoun>un implant de maîtrise</DF_Mastery_Implant.labelNoun>
+  <DF_Mastery_Implant.description>Un implant de maîtrise installé.</DF_Mastery_Implant.description>
+  <DF_Calamity_Implant.label>implant de calamité</DF_Calamity_Implant.label>
+  <DF_Calamity_Implant.labelNoun>un implant de calamité</DF_Calamity_Implant.labelNoun>
+  <DF_Calamity_Implant.description>Un implant de calamité installé.</DF_Calamity_Implant.description>
+  <DF_Lethality_Implant.label>implant de létalité</DF_Lethality_Implant.label>
+  <DF_Lethality_Implant.labelNoun>un implant de létalité</DF_Lethality_Implant.labelNoun>
+  <DF_Lethality_Implant.description>Un implant de létalité installé.</DF_Lethality_Implant.description>
+  <DF_Mortality_Implant.label>implant de mortalité</DF_Mortality_Implant.label>
+  <DF_Mortality_Implant.labelNoun>un implant de mortalité</DF_Mortality_Implant.labelNoun>
+  <DF_Mortality_Implant.description>Un implant de mortalité installé.</DF_Mortality_Implant.description>
+  <DF_Prosperity_Implant.label>implant de prospérité</DF_Prosperity_Implant.label>
+  <DF_Prosperity_Implant.labelNoun>un implant de prospérité</DF_Prosperity_Implant.labelNoun>
+  <DF_Prosperity_Implant.description>Un implant de prospérité installé.</DF_Prosperity_Implant.description>
+</LanguageData>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PassiveTree_Paladin.label>Paladin</PassiveTree_Paladin.label>
+  <PassiveTree_Paladin.nodes.0.label>Éveil du paladin</PassiveTree_Paladin.nodes.0.label>
+  <PassiveTree_Paladin.nodes.0.description>Un mur se dresse entre les faibles et la destruction. Aujourd'hui, ce mur, c'est vous.</PassiveTree_Paladin.nodes.0.description>
+  <PassiveTree_Paladin.nodes.1.label>Posture fortifiée</PassiveTree_Paladin.nodes.1.label>
+  <PassiveTree_Paladin.nodes.2.label>Endurance de pierre</PassiveTree_Paladin.nodes.2.label>
+  <PassiveTree_Paladin.nodes.3.label>Forteresse vivante</PassiveTree_Paladin.nodes.3.label>
+  <PassiveTree_Paladin.nodes.3.description>Votre corps est devenu un bastion. Les lames glissent sur votre peau ; les coups contondants se font à peine sentir. Vous êtes le dernier rempart — immuable et éternel.</PassiveTree_Paladin.nodes.3.description>
+  <PassiveTree_Paladin.nodes.4.label>Sang de titan</PassiveTree_Paladin.nodes.4.label>
+  <PassiveTree_Paladin.nodes.5.label>Cœur de montagne</PassiveTree_Paladin.nodes.5.label>
+  <PassiveTree_Paladin.nodes.6.label>Indomptable</PassiveTree_Paladin.nodes.6.label>
+  <PassiveTree_Paladin.nodes.6.description>Vous avez encaissé tout ce que le monde pouvait vous lancer. Et vous tenez toujours debout. Aucune blessure n'est assez profonde, aucun ennemi assez féroce pour vous abattre définitivement.</PassiveTree_Paladin.nodes.6.description>
+  <PassiveTree_Paladin.nodes.7.label>Constitution de fer</PassiveTree_Paladin.nodes.7.label>
+  <PassiveTree_Paladin.nodes.8.label>Colosse</PassiveTree_Paladin.nodes.8.label>
+  <PassiveTree_Paladin.nodes.8.description>Vous n'êtes plus simplement grand — vous êtes une force de la nature. Les armes se brisent contre votre carcasse. Votre présence sur le champ de bataille change entièrement le cours du combat.\n\nCONTREPARTIE : votre masse ralentit vos déplacements.</PassiveTree_Paladin.nodes.8.description>
+  <PassiveTree_Paladin.nodes.9.label>Peau de bastion</PassiveTree_Paladin.nodes.9.label>
+  <PassiveTree_Paladin.nodes.10.label>Forme de barrière</PassiveTree_Paladin.nodes.10.label>
+  <PassiveTree_Paladin.nodes.11.label>Corps de diamant</PassiveTree_Paladin.nodes.11.label>
+  <PassiveTree_Paladin.nodes.11.description>Votre peau s'est durcie au-delà de la chair. Les lames n'y ont aucune prise ; les flammes non plus ; les forces les plus hostiles de l'univers non plus. Vous endurez, tout simplement.</PassiveTree_Paladin.nodes.11.description>
+  <PassiveTree_Paladin.nodes.12.label>Volonté trempée</PassiveTree_Paladin.nodes.12.label>
+  <PassiveTree_Paladin.nodes.13.label>Marqué par la guerre</PassiveTree_Paladin.nodes.13.label>
+  <PassiveTree_Paladin.nodes.14.label>Tissu cicatriciel</PassiveTree_Paladin.nodes.14.label>
+  <PassiveTree_Paladin.nodes.14.description>Chaque ancienne blessure est devenue une armure. La douleur est une langue que vous avez appris à ignorer. Vos cicatrices racontent des batailles survécues — et des ennemis qui ne sont pas repartis.</PassiveTree_Paladin.nodes.14.description>
+  <PassiveTree_Paladin.nodes.15.label>Forme endurcie</PassiveTree_Paladin.nodes.15.label>
+  <PassiveTree_Paladin.nodes.16.label>Résistance aux toxines</PassiveTree_Paladin.nodes.16.label>
+  <PassiveTree_Paladin.nodes.17.label>Immunité de fer</PassiveTree_Paladin.nodes.17.label>
+  <PassiveTree_Paladin.nodes.17.description>Poison, peste et pestilence glissent sur votre système immunitaire comme la pluie sur le fer. Là où d'autres s'effondrent d'infection, vous avancez sans être affecté.</PassiveTree_Paladin.nodes.17.description>
+  <PassiveTree_Paladin.nodes.18.label>Volonté indestructible</PassiveTree_Paladin.nodes.18.label>
+  <PassiveTree_Paladin.nodes.19.label>Immortel</PassiveTree_Paladin.nodes.19.label>
+  <PassiveTree_Paladin.nodes.19.description>Vous avez regardé la mort en face tant de fois qu'elle a renoncé. Chaque maladie, toxine et traumatisme qui aurait dû vous achever n'a fait que vous rendre plus terriblement résilient.\n\nCONTREPARTIE : votre obsession de la survie laisse peu de place à la paix intérieure.</PassiveTree_Paladin.nodes.19.description>
+  <PassiveTree_Paladin.nodes.20.label>Charpente adamantine</PassiveTree_Paladin.nodes.20.label>
+  <PassiveTree_Paladin.nodes.21.label>Constitution bénie</PassiveTree_Paladin.nodes.21.label>
+  <PassiveTree_Paladin.nodes.22.label>Égide sacrée</PassiveTree_Paladin.nodes.22.label>
+  <PassiveTree_Paladin.nodes.22.description>Votre corps n'est pas seulement résistant — il est consacré. Aucune maladie, aucune toxine et aucune blessure ne peut atteindre le cœur sacré d'un paladin qui a parcouru jusqu'au bout la voie cuirassée.</PassiveTree_Paladin.nodes.22.description>
+  <PassiveTree_Paladin.nodes.23.label>Bouclier de la foi</PassiveTree_Paladin.nodes.23.label>
+  <PassiveTree_Paladin.nodes.24.label>Avant-garde sacrée</PassiveTree_Paladin.nodes.24.label>
+  <PassiveTree_Paladin.nodes.25.label>Garde sacrée</PassiveTree_Paladin.nodes.25.label>
+  <PassiveTree_Paladin.nodes.25.description>Le vœu a été prononcé. Chaque blessure reçue a désormais un sens — une dette de l'univers, à rembourser par une force juste. La rétribution divine s'éveille.\n\n[PALIER DE SPÉCIFICITÉ 1] : les dégâts reçus accumulent une charge de rétribution. Le prochain coup au corps à corps libère jusqu'à +15 % de dégâts bonus.</PassiveTree_Paladin.nodes.25.description>
+  <PassiveTree_Paladin.nodes.26.label>Résolution du martyr</PassiveTree_Paladin.nodes.26.label>
+  <PassiveTree_Paladin.nodes.26.description>[PALIER DE SPÉCIFICITÉ 2] : la charge de rétribution max passe à 75 dégâts → jusqu'à +30 % de bonus à la libération.</PassiveTree_Paladin.nodes.26.description>
+  <PassiveTree_Paladin.nodes.27.label>Veille sacrée</PassiveTree_Paladin.nodes.27.label>
+  <PassiveTree_Paladin.nodes.27.description>[PALIER DE SPÉCIFICITÉ 3] : la charge de rétribution max passe à 100 dégâts → jusqu'à +45 % de bonus à la libération.</PassiveTree_Paladin.nodes.27.description>
+  <PassiveTree_Paladin.nodes.28.label>Vœu de rétribution</PassiveTree_Paladin.nodes.28.label>
+  <PassiveTree_Paladin.nodes.28.description>Le pacte est complet. Vous avez juré sur chaque cicatrice, chaque os brisé, chaque instant d'agonie — que ceux qui vous frappent recevront la monnaie de leur pièce. Avec les intérêts.\n\n[PALIER DE SPÉCIFICITÉ 4] : la charge de rétribution max passe à 150 dégâts → jusqu'à +60 % de bonus à la libération. Le mur a des dents.</PassiveTree_Paladin.nodes.28.description>
+  <PassiveTree_Paladin.nodes.29.label>Riposte</PassiveTree_Paladin.nodes.29.label>
+  <PassiveTree_Paladin.nodes.30.label>Contre-force</PassiveTree_Paladin.nodes.30.label>
+  <PassiveTree_Paladin.nodes.31.label>Tranchant du vengeur</PassiveTree_Paladin.nodes.31.label>
+  <PassiveTree_Paladin.nodes.31.description>Le guerrier qui se bat en défense reste dangereux. Ceux qui prennent la patience pour de la faiblesse découvrent la vérité trop tard — chaque coup qu'ils ont porté était un investissement dans leur propre perte.</PassiveTree_Paladin.nodes.31.description>
+  <PassiveTree_Paladin.nodes.32.label>Vengeance</PassiveTree_Paladin.nodes.32.label>
+  <PassiveTree_Paladin.nodes.33.label>Fureur juste</PassiveTree_Paladin.nodes.33.label>
+  <PassiveTree_Paladin.nodes.34.label>Posture du vengeur</PassiveTree_Paladin.nodes.34.label>
+  <PassiveTree_Paladin.nodes.34.description>Votre style de combat repose sur l'endurance et les représailles. Vous savez encaisser un coup — et savez exactement comment faire compter le suivant.</PassiveTree_Paladin.nodes.34.description>
+  <PassiveTree_Paladin.nodes.35.label>Jugement dernier</PassiveTree_Paladin.nodes.35.label>
+  <PassiveTree_Paladin.nodes.36.label>Justice divine</PassiveTree_Paladin.nodes.36.label>
+  <PassiveTree_Paladin.nodes.36.description>Vous ne vous battez pas pour dominer. Vous vous battez pour protéger. Mais ceux qui menacent ce que vous gardez apprendront que le coup le plus dangereux est celui d'un défenseur à bout de patience.\n\nLe mur ne se contente pas de tenir. Il frappe en retour.</PassiveTree_Paladin.nodes.36.description>
+  <PassiveTree_Paladin.nodes.37.label>Œil vigilant</PassiveTree_Paladin.nodes.37.label>
+  <PassiveTree_Paladin.nodes.38.label>Contre du chasseur</PassiveTree_Paladin.nodes.38.label>
+  <PassiveTree_Paladin.nodes.39.label>Patience du bourreau</PassiveTree_Paladin.nodes.39.label>
+  <PassiveTree_Paladin.nodes.39.description>Vous attendez. Vous encaissez. Vous étudiez chaque mouvement. Et quand le moment vient, votre contre-attaque frappe avec la précision de quelqu'un qui a mémorisé chaque faille de la garde ennemie.</PassiveTree_Paladin.nodes.39.description>
+  <PassiveTree_Paladin.nodes.40.label>Présence protectrice</PassiveTree_Paladin.nodes.40.label>
+  <PassiveTree_Paladin.nodes.41.label>Voix rassurante</PassiveTree_Paladin.nodes.41.label>
+  <PassiveTree_Paladin.nodes.42.label>Gardien de la colonie</PassiveTree_Paladin.nodes.42.label>
+  <PassiveTree_Paladin.nodes.42.description>Vous vous êtes interposé entre votre peuple et la catastrophe tant de fois qu'on ne vous remet plus en question — on vous suit. Votre seule présence empêche le moral de s'effondrer aux heures les plus sombres.</PassiveTree_Paladin.nodes.42.description>
+  <PassiveTree_Paladin.nodes.43.label>Foi en autrui</PassiveTree_Paladin.nodes.43.label>
+  <PassiveTree_Paladin.nodes.44.label>Soutien indéfectible</PassiveTree_Paladin.nodes.44.label>
+  <PassiveTree_Paladin.nodes.45.label>Rempart inspirant</PassiveTree_Paladin.nodes.45.label>
+  <PassiveTree_Paladin.nodes.45.description>Vous n'êtes pas seulement efficace au combat — vous êtes inspirant. Vos alliés se battent plus dur en vous sachant là. Vos ennemis y réfléchissent à deux fois en vous sachant là. Votre réputation est en soi une arme.</PassiveTree_Paladin.nodes.45.description>
+  <PassiveTree_Paladin.nodes.46.label>Phare d'espoir</PassiveTree_Paladin.nodes.46.label>
+  <PassiveTree_Paladin.nodes.47.label>Berger des tombés</PassiveTree_Paladin.nodes.47.label>
+  <PassiveTree_Paladin.nodes.47.description>Vous avez ramené trop de gens du bord du gouffre. Les mourants, les brisés, les désespérés — tous retrouvent leur chemin parce que vous avez refusé de les laisser partir. Ce n'est pas un don. C'est un vœu.\n\nVous les protégez. Tous. Toujours.</PassiveTree_Paladin.nodes.47.description>
+  <PassiveTree_Paladin.nodes.48.label>Portée du guérisseur</PassiveTree_Paladin.nodes.48.label>
+  <PassiveTree_Paladin.nodes.49.label>Guérison sacrée</PassiveTree_Paladin.nodes.49.label>
+  <PassiveTree_Paladin.nodes.50.label>Toucher divin</PassiveTree_Paladin.nodes.50.label>
+  <PassiveTree_Paladin.nodes.50.description>Vos mains ont refermé des blessures qui auraient dû être mortelles. Des opérations que d'autres médecins n'oseraient pas tenter, vous les pratiquez en routine. La colonie vous confie sa vie — et vous ne l'avez jamais déçue.</PassiveTree_Paladin.nodes.50.description>
+  <PassiveTree_Paladin.nodes.51.label>Pacte du rempart</PassiveTree_Paladin.nodes.51.label>
+  <PassiveTree_Paladin.nodes.52.label>Pacte cuirassé</PassiveTree_Paladin.nodes.52.label>
+  <PassiveTree_Paladin.nodes.53.label>Fureur du gardien</PassiveTree_Paladin.nodes.53.label>
+  <PassiveTree_Paladin.nodes.54.label>Cœur de fer</PassiveTree_Paladin.nodes.54.label>
+  <PassiveTree_Paladin.nodes.55.label>But commun</PassiveTree_Paladin.nodes.55.label>
+</LanguageData>

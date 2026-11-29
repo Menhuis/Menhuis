@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Void_DefoliatorShipPart.label>chambre de conversion N-4</Void_DefoliatorShipPart.label>
+  <Void_DefoliatorShipPart.description>Une chambre de conversion à la Nérotonine-4. Elle semble provenir du laboratoire d'un vaisseau spatial.\n\nElle libère lentement des vapeurs qui détruisent la végétation alentour.</Void_DefoliatorShipPart.description>
+  <VOID_Conversion_ShipPart.label>chambre de conversion N-4</VOID_Conversion_ShipPart.label>
+  <VOID_Conversion_ShipPart.description>Une chambre de conversion à la Nérotonine-4. Elle semble provenir du laboratoire d'un vaisseau spatial. Quelque chose cloche avec celle-ci ; ceux qui s'en approchent sentent à l'intérieur une présence incroyablement menaçante.\n\nElle libère lentement des vapeurs qui détruisent la végétation alentour.</VOID_Conversion_ShipPart.description>
+  <VOID_Rebirth_ShipPart.label>chambre de renaissance N-4</VOID_Rebirth_ShipPart.label>
+  <VOID_Rebirth_ShipPart.description>Une chambre de renaissance à la Nérotonine-4. Elle semble provenir du laboratoire d'un vaisseau spatial.\n\nUn écran endommagé aux mots inintelligibles vous supplie, par des symboles d'avertissement, de rester à l'écart.\n\nElle libère lentement des vapeurs qui détruisent la végétation alentour.</VOID_Rebirth_ShipPart.description>
+  <Void_DevilChamber_ShipPart.label>chambre du diable N-4</Void_DevilChamber_ShipPart.label>
+  <Void_DevilChamber_ShipPart.description>Une chambre de conversion à la Nérotonine-4. Elle semble provenir du laboratoire d'un vaisseau spatial.\n\nUn écran mourant semble lutter pour rester allumé, clignotant en rouge et affichant des symboles d'avertissement. Votre regard est attiré par un mot en particulier : « Devil » ; le reste du texte est illisible à cause des fissures et des dégâts internes.\n\nElle libère lentement des vapeurs qui détruisent la végétation alentour.</Void_DevilChamber_ShipPart.description>
+</LanguageData>

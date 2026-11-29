@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BoneFloor.label>sol en os</BoneFloor.label>
+  <BoneFloor.description>Sols en os. Rapides à parcourir et très rapides à construire, mais neutres esthétiquement.</BoneFloor.description>
+  <BoneFloor_Blackened.label>sol en os (noirci)</BoneFloor_Blackened.label>
+  <BoneFloor_Blackened.description>Sols en os. Rapides à parcourir et très rapides à construire, mais neutres esthétiquement.</BoneFloor_Blackened.description>
+  <BoneChinaFloor.label>sol en porcelaine d'os</BoneChinaFloor.label>
+  <BoneChinaFloor.description>Carreaux de porcelaine d'os durcis. Jolis, mais coûteux en travail et en matériaux.</BoneChinaFloor.description>
+  <BoneFloor_Ashen.label>sol en os (cendre)</BoneFloor_Ashen.label>
+  <BoneFloor_Ashen.description>Sols en os durcis pavés de cendres. Assez jolis, mais coûteux en travail et en matériaux.</BoneFloor_Ashen.description>
+  <BoneFloor_Tile.label>carrelage en os</BoneFloor_Tile.label>
+  <BoneFloor_Tile.description>Carreaux en os, durcis ensemble et polis. Jolis, mais coûteux en travail et en matériaux.</BoneFloor_Tile.description>
+</LanguageData>

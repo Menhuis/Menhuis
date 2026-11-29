@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DF_XHyper_Implant.label>implant X-Hyper</DF_XHyper_Implant.label>
+  <DF_XHyper_Implant.labelNoun>un implant X-Hyper</DF_XHyper_Implant.labelNoun>
+  <DF_XHyper_Implant.description>Un implant X-Hyper installé.</DF_XHyper_Implant.description>
+  <DF_XPerception_Implant.label>implant X-Perception</DF_XPerception_Implant.label>
+  <DF_XPerception_Implant.labelNoun>un implant X-Perception</DF_XPerception_Implant.labelNoun>
+  <DF_XPerception_Implant.description>Un implant X-Perception installé.</DF_XPerception_Implant.description>
+  <DF_XIronskin_Implant.label>implant X-Ironskin</DF_XIronskin_Implant.label>
+  <DF_XIronskin_Implant.labelNoun>un implant X-Ironskin</DF_XIronskin_Implant.labelNoun>
+  <DF_XIronskin_Implant.description>Un implant X-Ironskin installé.</DF_XIronskin_Implant.description>
+  <DF_XViolence_Implant.label>implant X-Violence</DF_XViolence_Implant.label>
+  <DF_XViolence_Implant.labelNoun>un implant X-Violence</DF_XViolence_Implant.labelNoun>
+  <DF_XViolence_Implant.description>Un implant X-Violence installé.</DF_XViolence_Implant.description>
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_N4Infection.label>infection N-4</RH_N4Infection.label>
+  <RH_N4Infection.description>Une souche du virus Nérotonine type 4 présente dans la chair des créatures infectées. Elle s'aggrave à chaque repas contaminé et s'estompe lentement quand l'hôte arrête d'en manger. Au stade terminal, l'hôte devient définitivement enragé, et s'il meurt dans cet état, le corps se transforme en infecté.\n\nLes soins la ralentissent avant le stade terminal. Les sérums de Nérotonine-2b et de Nérotonine-4b l'éliminent du sang à n'importe quel stade.</RH_N4Infection.description>
+  <RH_N4Infection.stages.0.label>dormant</RH_N4Infection.stages.0.label>
+  <RH_N4Infection.stages.1.label>implantation</RH_N4Infection.stages.1.label>
+  <RH_N4Infection.stages.2.label>propagation</RH_N4Infection.stages.2.label>
+  <RH_N4Infection.stages.3.label>fiévreux</RH_N4Infection.stages.3.label>
+  <RH_N4Infection.stages.4.label>terminal</RH_N4Infection.stages.4.label>
+</LanguageData>

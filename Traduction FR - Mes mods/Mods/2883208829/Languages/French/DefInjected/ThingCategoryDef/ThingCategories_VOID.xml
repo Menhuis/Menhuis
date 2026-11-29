@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DF_MeleeMain.label>Fairview corps à corps</DF_MeleeMain.label>
+  <DF_RangedMain.label>Fairview distance</DF_RangedMain.label>
+  <DF_VoidtechApparel.label>vêtements Voidtech</DF_VoidtechApparel.label>
+  <DF_ArmorHeadgear.label>casques d'armure Fairview</DF_ArmorHeadgear.label>
+  <DF_Armor.label>armure Fairview</DF_Armor.label>
+  <VOID_Monsters.label>monstres de V.O.I.D.</VOID_Monsters.label>
+</LanguageData>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DF_MOTL_Implant.label>implant MOTL</DF_MOTL_Implant.label>
+  <DF_MOTL_Implant.labelNoun>un implant MOTL</DF_MOTL_Implant.labelNoun>
+  <DF_MOTL_Implant.description>Un implant MOTL installé.</DF_MOTL_Implant.description>
+  <DF_Haste_Implant.label>implant de hâte</DF_Haste_Implant.label>
+  <DF_Haste_Implant.labelNoun>un implant de hâte</DF_Haste_Implant.labelNoun>
+  <DF_Haste_Implant.description>Un implant de hâte installé.</DF_Haste_Implant.description>
+  <DF_CatEye_Implant.label>implant œil de chat</DF_CatEye_Implant.label>
+  <DF_CatEye_Implant.labelNoun>un implant œil de chat</DF_CatEye_Implant.labelNoun>
+  <DF_CatEye_Implant.description>Un implant œil de chat installé.</DF_CatEye_Implant.description>
+  <DF_Ghost_Implant.label>implant fantôme</DF_Ghost_Implant.label>
+  <DF_Ghost_Implant.labelNoun>un implant fantôme</DF_Ghost_Implant.labelNoun>
+  <DF_Ghost_Implant.description>Un implant fantôme installé.</DF_Ghost_Implant.description>
+  <DF_Destruction_Implant.label>implant de destruction</DF_Destruction_Implant.label>
+  <DF_Destruction_Implant.labelNoun>un implant de destruction</DF_Destruction_Implant.labelNoun>
+  <DF_Destruction_Implant.description>Un implant de destruction installé.</DF_Destruction_Implant.description>
+  <DF_Amber_Implant.label>implant ambre</DF_Amber_Implant.label>
+  <DF_Amber_Implant.labelNoun>un implant ambre</DF_Amber_Implant.labelNoun>
+  <DF_Amber_Implant.description>Un implant ambre installé.</DF_Amber_Implant.description>
+  <DF_Genius_Implant.label>implant de génie</DF_Genius_Implant.label>
+  <DF_Genius_Implant.labelNoun>un implant de génie</DF_Genius_Implant.labelNoun>
+  <DF_Genius_Implant.description>Un implant de génie installé.</DF_Genius_Implant.description>
+  <DF_GoldenRabbit_Implant.label>implant lapin doré</DF_GoldenRabbit_Implant.label>
+  <DF_GoldenRabbit_Implant.labelNoun>un implant lapin doré</DF_GoldenRabbit_Implant.labelNoun>
+  <DF_GoldenRabbit_Implant.description>Un implant lapin doré installé.</DF_GoldenRabbit_Implant.description>
+  <DF_Data_Implant.label>implant de données</DF_Data_Implant.label>
+  <DF_Data_Implant.labelNoun>un implant de données</DF_Data_Implant.labelNoun>
+  <DF_Data_Implant.description>Un implant de données installé.</DF_Data_Implant.description>
+  <DF_Havoc_Implant.label>implant de ravage</DF_Havoc_Implant.label>
+  <DF_Havoc_Implant.labelNoun>un implant de ravage</DF_Havoc_Implant.labelNoun>
+  <DF_Havoc_Implant.description>Un implant de ravage installé.</DF_Havoc_Implant.description>
+</LanguageData>

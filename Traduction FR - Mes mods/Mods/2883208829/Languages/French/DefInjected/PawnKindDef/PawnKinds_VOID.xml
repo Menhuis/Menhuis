@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_VOID_Member.label>membre</RH_VOID_Member.label>
+  <RH_VOID_Collaborator.label>membre</RH_VOID_Collaborator.label>
+  <RH_VOID_Associate.label>membre senior</RH_VOID_Associate.label>
+  <RH_VOID_Destroyer.label>membre senior</RH_VOID_Destroyer.label>
+  <RH_VOID_Grinder.label>membre senior</RH_VOID_Grinder.label>
+  <RH_VOID_Elite.label>élite</RH_VOID_Elite.label>
+  <RH_VOID_Elite.labelPlural>élite</RH_VOID_Elite.labelPlural>
+  <RH_VOID_Boss.label>cadre</RH_VOID_Boss.label>
+  <RH_VOID_Boss.labelPlural>cadres</RH_VOID_Boss.labelPlural>
+  <RH_VOID_Negotiator.label>conseiller</RH_VOID_Negotiator.label>
+  <RH_VOID_Bodyguard.label>protection rapprochée</RH_VOID_Bodyguard.label>
+</LanguageData>

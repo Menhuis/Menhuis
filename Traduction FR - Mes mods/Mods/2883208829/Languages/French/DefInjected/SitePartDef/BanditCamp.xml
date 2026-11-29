@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Void_PlanetaryKillerSite.label>arme tueuse de planètes</Void_PlanetaryKillerSite.label>
+  <Void_PlanetaryKillerSite.description>Un avant-poste de V.O.I.D. qui contient l'arme tueuse de planètes.</Void_PlanetaryKillerSite.description>
+  <Void_PlanetaryKillerSite.approachOrderString>Attaquer {0}</Void_PlanetaryKillerSite.approachOrderString>
+  <Void_PlanetaryKillerSite.approachingReportString>Attaque {0}</Void_PlanetaryKillerSite.approachingReportString>
+</LanguageData>

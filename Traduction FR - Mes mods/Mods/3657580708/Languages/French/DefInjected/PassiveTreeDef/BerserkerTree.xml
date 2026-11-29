@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PassiveTree_Berserker.label>Berserker</PassiveTree_Berserker.label>
+  <PassiveTree_Berserker.nodes.0.label>Éveil du berserker</PassiveTree_Berserker.nodes.0.label>
+  <PassiveTree_Berserker.nodes.0.description>Une fureur primale s'agite dans votre sang. Le champ de bataille appelle — répondez par la violence.</PassiveTree_Berserker.nodes.0.description>
+  <PassiveTree_Berserker.nodes.1.label>Frappe sauvage</PassiveTree_Berserker.nodes.1.label>
+  <PassiveTree_Berserker.nodes.2.label>Force brutale</PassiveTree_Berserker.nodes.2.label>
+  <PassiveTree_Berserker.nodes.3.label>Coup déchirant</PassiveTree_Berserker.nodes.3.label>
+  <PassiveTree_Berserker.nodes.4.label>Broyeur d'os</PassiveTree_Berserker.nodes.4.label>
+  <PassiveTree_Berserker.nodes.4.description>Vos coups brisent les os et déchirent la chair. Chaque frappe porte avec une force dévastatrice.</PassiveTree_Berserker.nodes.4.description>
+  <PassiveTree_Berserker.nodes.5.label>Fureur guerrière</PassiveTree_Berserker.nodes.5.label>
+  <PassiveTree_Berserker.nodes.6.label>Force annihilatrice</PassiveTree_Berserker.nodes.6.label>
+  <PassiveTree_Berserker.nodes.7.label>Avatar du carnage</PassiveTree_Berserker.nodes.7.label>
+  <PassiveTree_Berserker.nodes.7.description>Vous devenez la destruction incarnée. Votre puissance au corps à corps atteint des sommets terrifiants — mais votre esprit se déforme, affaiblissant vos liens sociaux.</PassiveTree_Berserker.nodes.7.description>
+  <PassiveTree_Berserker.nodes.8.label>Pieds agiles</PassiveTree_Berserker.nodes.8.label>
+  <PassiveTree_Berserker.nodes.9.label>Taureau chargeant</PassiveTree_Berserker.nodes.9.label>
+  <PassiveTree_Berserker.nodes.10.label>Ruée inarrêtable</PassiveTree_Berserker.nodes.10.label>
+  <PassiveTree_Berserker.nodes.11.label>Blitz</PassiveTree_Berserker.nodes.11.label>
+  <PassiveTree_Berserker.nodes.11.description>Vous comblez la distance avant que l'ennemi ne réagisse. Vos charges éclair le laissent sonné.</PassiveTree_Berserker.nodes.11.description>
+  <PassiveTree_Berserker.nodes.12.label>Tourbillon</PassiveTree_Berserker.nodes.12.label>
+  <PassiveTree_Berserker.nodes.13.label>Vitesse de la tempête</PassiveTree_Berserker.nodes.13.label>
+  <PassiveTree_Berserker.nodes.14.label>Carnage sans fin</PassiveTree_Berserker.nodes.14.label>
+  <PassiveTree_Berserker.nodes.14.description>Rien n'arrête votre charge. Vous vous déplacez à une vitesse terrifiante — mais votre avancée imprudente affaiblit vos défenses.</PassiveTree_Berserker.nodes.14.description>
+  <PassiveTree_Berserker.nodes.15.label>Goût du sang</PassiveTree_Berserker.nodes.15.label>
+  <PassiveTree_Berserker.nodes.16.label>Buveur de sang</PassiveTree_Berserker.nodes.16.label>
+  <PassiveTree_Berserker.nodes.17.label>Marée pourpre</PassiveTree_Berserker.nodes.17.label>
+  <PassiveTree_Berserker.nodes.18.label>Vigueur vampirique</PassiveTree_Berserker.nodes.18.label>
+  <PassiveTree_Berserker.nodes.18.description>Le sang de vos ennemis vous nourrit. Vos blessures se referment tandis que l'adrénaline déferle.</PassiveTree_Berserker.nodes.18.description>
+  <PassiveTree_Berserker.nodes.19.label>Rage immortelle</PassiveTree_Berserker.nodes.19.label>
+  <PassiveTree_Berserker.nodes.20.label>Fureur régénératrice</PassiveTree_Berserker.nodes.20.label>
+  <PassiveTree_Berserker.nodes.21.label>Immortel sanguinaire</PassiveTree_Berserker.nodes.21.label>
+  <PassiveTree_Berserker.nodes.21.description>Votre corps se régénère à une vitesse surnaturelle. La douleur nourrit votre guérison — mais vos capacités de recherche dépérissent faute d'entretien.</PassiveTree_Berserker.nodes.21.description>
+  <PassiveTree_Berserker.nodes.22.label>Peau épaisse</PassiveTree_Berserker.nodes.22.label>
+  <PassiveTree_Berserker.nodes.23.label>Corps endurci</PassiveTree_Berserker.nodes.23.label>
+  <PassiveTree_Berserker.nodes.24.label>Volonté blindée</PassiveTree_Berserker.nodes.24.label>
+  <PassiveTree_Berserker.nodes.25.label>Mastodonte</PassiveTree_Berserker.nodes.25.label>
+  <PassiveTree_Berserker.nodes.25.description>La douleur ne signifie rien. Vous ignorez des blessures qui terrasseraient de moindres guerriers.</PassiveTree_Berserker.nodes.25.description>
+  <PassiveTree_Berserker.nodes.26.label>Endurer</PassiveTree_Berserker.nodes.26.label>
+  <PassiveTree_Berserker.nodes.27.label>Chair inflexible</PassiveTree_Berserker.nodes.27.label>
+  <PassiveTree_Berserker.nodes.28.label>Bête indestructible</PassiveTree_Berserker.nodes.28.label>
+  <PassiveTree_Berserker.nodes.28.description>Votre corps est une forteresse de muscles et de cicatrices. La douleur se fait à peine sentir — mais vos sens émoussés gênent le combat à distance.</PassiveTree_Berserker.nodes.28.description>
+  <PassiveTree_Berserker.nodes.29.label>Soif de sang</PassiveTree_Berserker.nodes.29.label>
+  <PassiveTree_Berserker.nodes.30.label>Fureur montante</PassiveTree_Berserker.nodes.30.label>
+  <PassiveTree_Berserker.nodes.31.label>Frénésie sanglante I</PassiveTree_Berserker.nodes.31.label>
+  <PassiveTree_Berserker.nodes.31.description>Le premier goût du sang attise votre fureur. Les victimes accumulent désormais des cumuls de frénésie.</PassiveTree_Berserker.nodes.31.description>
+  <PassiveTree_Berserker.nodes.32.label>Instinct sauvage</PassiveTree_Berserker.nodes.32.label>
+  <PassiveTree_Berserker.nodes.33.label>Frénésie sanglante II</PassiveTree_Berserker.nodes.33.label>
+  <PassiveTree_Berserker.nodes.33.description>Votre tuerie s'intensifie. Plus de cumuls, une fureur plus forte.</PassiveTree_Berserker.nodes.33.description>
+  <PassiveTree_Berserker.nodes.34.label>Courroux primal</PassiveTree_Berserker.nodes.34.label>
+  <PassiveTree_Berserker.nodes.35.label>Frénésie sanglante III</PassiveTree_Berserker.nodes.35.label>
+  <PassiveTree_Berserker.nodes.35.description>Le champ de bataille tremble à votre approche. Votre frénésie s'approfondit à chaque ennemi abattu.</PassiveTree_Berserker.nodes.35.description>
+  <PassiveTree_Berserker.nodes.36.label>Superprédateur</PassiveTree_Berserker.nodes.36.label>
+  <PassiveTree_Berserker.nodes.37.label>Frénésie sanglante IV</PassiveTree_Berserker.nodes.37.label>
+  <PassiveTree_Berserker.nodes.37.description>Vous êtes un avatar de la guerre. Aucun être vivant ne peut résister à votre fureur pourpre.</PassiveTree_Berserker.nodes.37.description>
+  <PassiveTree_Berserker.nodes.38.label>Pont sauvage</PassiveTree_Berserker.nodes.38.label>
+  <PassiveTree_Berserker.nodes.39.label>Pont rapide</PassiveTree_Berserker.nodes.39.label>
+  <PassiveTree_Berserker.nodes.40.label>Pont de la furie</PassiveTree_Berserker.nodes.40.label>
+  <PassiveTree_Berserker.nodes.41.label>Pont du sang</PassiveTree_Berserker.nodes.41.label>
+  <PassiveTree_Berserker.nodes.42.label>Pont de la rage</PassiveTree_Berserker.nodes.42.label>
+</LanguageData>

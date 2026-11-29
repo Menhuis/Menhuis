@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_CreatureRank.label>rang de la créature</Isekai_CreatureRank.label>
+  <Isekai_CreatureRank.description>Le rang isekai de cette créature, de F (le plus faible) à Nation (boss mondial). Les rangs élevés ont des stats plus fortes et sont plus dangereux.</Isekai_CreatureRank.description>
+  <Isekai_CreatureLevel.label>niveau de la créature</Isekai_CreatureLevel.label>
+  <Isekai_CreatureLevel.description>Le niveau isekai de cette créature. Les créatures gagnent de l'XP et montent de niveau quand elles appartiennent au joueur.</Isekai_CreatureLevel.description>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_N4Mutant_Head.label>tête</RH_N4Mutant_Head.label>
+  <RH_N4Mutant_Skull.label>crâne</RH_N4Mutant_Skull.label>
+  <RH_N4Mutant_Brain.label>cerveau</RH_N4Mutant_Brain.label>
+  <RH_N4Mutant_Eye.label>œil</RH_N4Mutant_Eye.label>
+  <RH_N4Mutant_Ear.label>oreille</RH_N4Mutant_Ear.label>
+  <RH_N4Mutant_Nose.label>nez</RH_N4Mutant_Nose.label>
+  <RH_N4Mutant_Jaw.label>mâchoire</RH_N4Mutant_Jaw.label>
+  <RH_N4Mutant_Neck.label>cou</RH_N4Mutant_Neck.label>
+  <RH_N4Mutant_Ribcage.label>cage thoracique</RH_N4Mutant_Ribcage.label>
+  <RH_N4Mutant_Spine.label>colonne vertébrale</RH_N4Mutant_Spine.label>
+  <RH_N4Mutant_Leg.label>patte</RH_N4Mutant_Leg.label>
+  <RH_N4Mutant_Foot.label>pied</RH_N4Mutant_Foot.label>
+</LanguageData>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PassiveTree_Mage.label>Mage</PassiveTree_Mage.label>
+  <PassiveTree_Mage.nodes.0.label>Éveil du mage</PassiveTree_Mage.nodes.0.label>
+  <PassiveTree_Mage.nodes.0.description>La flamme arcanique en vous s'embrase. Toute maîtrise commence par un unique instant de clarté.</PassiveTree_Mage.nodes.0.description>
+  <PassiveTree_Mage.nodes.1.label>Soif de savoir</PassiveTree_Mage.nodes.1.label>
+  <PassiveTree_Mage.nodes.2.label>Habitude studieuse</PassiveTree_Mage.nodes.2.label>
+  <PassiveTree_Mage.nodes.3.label>Savoir mystique</PassiveTree_Mage.nodes.3.label>
+  <PassiveTree_Mage.nodes.3.description>Un savoir ancien parcourt l'esprit du mage comme un courant vivant. La recherche vient naturellement, comme si les réponses avaient toujours été là, attendant qu'on s'en souvienne.</PassiveTree_Mage.nodes.3.description>
+  <PassiveTree_Mage.nodes.4.label>Analyse accélérée</PassiveTree_Mage.nodes.4.label>
+  <PassiveTree_Mage.nodes.5.label>Synthèse arcanique</PassiveTree_Mage.nodes.5.label>
+  <PassiveTree_Mage.nodes.6.label>Omniscience</PassiveTree_Mage.nodes.6.label>
+  <PassiveTree_Mage.nodes.6.description>L'esprit du mage a dépassé sa capacité d'origine. Les liens entre disciplines se forment sans effort — les frontières du savoir se dissolvent dans une compréhension infinie.</PassiveTree_Mage.nodes.6.description>
+  <PassiveTree_Mage.nodes.7.label>Curiosité sans limite</PassiveTree_Mage.nodes.7.label>
+  <PassiveTree_Mage.nodes.8.label>Grande bibliothèque</PassiveTree_Mage.nodes.8.label>
+  <PassiveTree_Mage.nodes.8.description>Votre esprit devient une archive vivante de tout savoir. La recherche n'est qu'une formalité — vous avez déjà lu les réponses. Mais l'obsession ne dort jamais.\n\nCONTREPARTIE : la quête dévorante du savoir déstabilise la psyché.</PassiveTree_Mage.nodes.8.description>
+  <PassiveTree_Mage.nodes.9.label>Théorie appliquée</PassiveTree_Mage.nodes.9.label>
+  <PassiveTree_Mage.nodes.10.label>Efficacité intellectuelle</PassiveTree_Mage.nodes.10.label>
+  <PassiveTree_Mage.nodes.11.label>Polymathe</PassiveTree_Mage.nodes.11.label>
+  <PassiveTree_Mage.nodes.11.description>Maître de toutes les disciplines, de la médecine à la mécanique. Le mage excelle dans tous les métiers et transforme la théorie en pratique avec une aisance surnaturelle.</PassiveTree_Mage.nodes.11.description>
+  <PassiveTree_Mage.nodes.12.label>Calme intérieur</PassiveTree_Mage.nodes.12.label>
+  <PassiveTree_Mage.nodes.13.label>Eaux dormantes</PassiveTree_Mage.nodes.13.label>
+  <PassiveTree_Mage.nodes.14.label>Troisième œil</PassiveTree_Mage.nodes.14.label>
+  <PassiveTree_Mage.nodes.14.description>Un nouvel organe de perception s'ouvre dans l'esprit du mage. Les actes médicaux deviennent triviaux — le mage perçoit le flux même de la vie, guidant les plaies à se refermer et les corps à guérir.</PassiveTree_Mage.nodes.14.description>
+  <PassiveTree_Mage.nodes.15.label>Intuition curative</PassiveTree_Mage.nodes.15.label>
+  <PassiveTree_Mage.nodes.16.label>Résonance empathique</PassiveTree_Mage.nodes.16.label>
+  <PassiveTree_Mage.nodes.17.label>Sérénité</PassiveTree_Mage.nodes.17.label>
+  <PassiveTree_Mage.nodes.17.description>Le mage a trouvé l'immobilité parfaite au cœur de la tempête de l'existence. Des outils chirurgicaux guidés par un esprit en paix ne peuvent échouer.</PassiveTree_Mage.nodes.17.description>
+  <PassiveTree_Mage.nodes.18.label>Compassion infinie</PassiveTree_Mage.nodes.18.label>
+  <PassiveTree_Mage.nodes.19.label>Esprit transcendant</PassiveTree_Mage.nodes.19.label>
+  <PassiveTree_Mage.nodes.19.description>Le mage a atteint une illumination perpétuelle. L'esprit et le corps sont en parfaite harmonie — la maladie ne peut s'installer, l'âme se régénère sans fin, et les crises mentales cessent tout simplement.\n\nUne âme en paix est immunisée contre le chaos du monde.</PassiveTree_Mage.nodes.19.description>
+  <PassiveTree_Mage.nodes.20.label>Concentration du chirurgien</PassiveTree_Mage.nodes.20.label>
+  <PassiveTree_Mage.nodes.21.label>Mains prudentes</PassiveTree_Mage.nodes.21.label>
+  <PassiveTree_Mage.nodes.22.label>Lumière curative</PassiveTree_Mage.nodes.22.label>
+  <PassiveTree_Mage.nodes.22.description>En canalisant l'énergie spirituelle par ses mains, le mage devient à la fois médecin et faiseur de miracles. Chaque blessure qu'il soigne guérit comme bénie par la nature elle-même.</PassiveTree_Mage.nodes.22.description>
+  <PassiveTree_Mage.nodes.23.label>Psyché trempée</PassiveTree_Mage.nodes.23.label>
+  <PassiveTree_Mage.nodes.24.label>Résilience au néant</PassiveTree_Mage.nodes.24.label>
+  <PassiveTree_Mage.nodes.25.label>Regard du néant</PassiveTree_Mage.nodes.25.label>
+  <PassiveTree_Mage.nodes.25.description>Contempler l'abîme et en ressortir intact — le mage a regardé le néant et n'y a trouvé que le calme. Les poisons et la corruption qui détruiraient des esprits plus faibles glissent sur lui comme l'eau sur le verre.</PassiveTree_Mage.nodes.25.description>
+  <PassiveTree_Mage.nodes.26.label>Force obscure</PassiveTree_Mage.nodes.26.label>
+  <PassiveTree_Mage.nodes.27.label>Patience abyssale</PassiveTree_Mage.nodes.27.label>
+  <PassiveTree_Mage.nodes.28.label>Barrière arcanique</PassiveTree_Mage.nodes.28.label>
+  <PassiveTree_Mage.nodes.28.description>Un écran invisible d'énergie arcanique intercepte en permanence le mal avant qu'il n'atteigne le mage. Coups physiques et agents chimiques perdent leur puissance avant d'arriver.</PassiveTree_Mage.nodes.28.description>
+  <PassiveTree_Mage.nodes.29.label>Manteau du néant</PassiveTree_Mage.nodes.29.label>
+  <PassiveTree_Mage.nodes.30.label>Intouchable</PassiveTree_Mage.nodes.30.label>
+  <PassiveTree_Mage.nodes.30.description>Le mage s'est enveloppé d'une carapace d'énergie du néant absolue. Rien ne la traverse — ni poison, ni altération, ni désespoir, ni acier. Mais le poids de cette vigilance constante ralentit ses pas.\n\nCONTREPARTIE : protection totale au prix de la mobilité.</PassiveTree_Mage.nodes.30.description>
+  <PassiveTree_Mage.nodes.31.label>Filtre à toxines</PassiveTree_Mage.nodes.31.label>
+  <PassiveTree_Mage.nodes.32.label>Protection contre les altérations</PassiveTree_Mage.nodes.32.label>
+  <PassiveTree_Mage.nodes.33.label>Protection psychique</PassiveTree_Mage.nodes.33.label>
+  <PassiveTree_Mage.nodes.33.description>Une protection permanente contre la corruption et la contamination. Les toxines brûlent avant d'atteindre le sang, et le système immunitaire fonctionne avec une efficacité surnaturelle.</PassiveTree_Mage.nodes.33.description>
+  <PassiveTree_Mage.nodes.34.label>Harmonie vitale</PassiveTree_Mage.nodes.34.label>
+  <PassiveTree_Mage.nodes.35.label>Aura reposante</PassiveTree_Mage.nodes.35.label>
+  <PassiveTree_Mage.nodes.36.label>Lien spirituel</PassiveTree_Mage.nodes.36.label>
+  <PassiveTree_Mage.nodes.36.description>Le mage lie sa force vitale au monde qui l'entoure. Le repos vient vite et profondément, et les défenses du corps contre la maladie se renforcent au-delà des limites naturelles.</PassiveTree_Mage.nodes.36.description>
+  <PassiveTree_Mage.nodes.37.label>Fortification vitale</PassiveTree_Mage.nodes.37.label>
+  <PassiveTree_Mage.nodes.38.label>Essence rajeunissante</PassiveTree_Mage.nodes.38.label>
+  <PassiveTree_Mage.nodes.39.label>Floraison de vie</PassiveTree_Mage.nodes.39.label>
+  <PassiveTree_Mage.nodes.39.description>L'énergie vitale émane du mage comme un phare. Le repos devient presque instantané et le corps combat les infections avec une détermination furieuse.</PassiveTree_Mage.nodes.39.description>
+  <PassiveTree_Mage.nodes.40.label>Vitalité immortelle</PassiveTree_Mage.nodes.40.label>
+  <PassiveTree_Mage.nodes.41.label>Pierre philosophale</PassiveTree_Mage.nodes.41.label>
+  <PassiveTree_Mage.nodes.41.description>La conjuration ultime — le mage a découvert la formule de l'immortalité. La maladie ne peut gagner, le repos restaure tout, et le poison perd tout son sens. Le secret de la vitalité éternelle est révélé.\n\nTransforme tous les maux en simples désagréments.</PassiveTree_Mage.nodes.41.description>
+  <PassiveTree_Mage.nodes.42.label>Rêve profond</PassiveTree_Mage.nodes.42.label>
+  <PassiveTree_Mage.nodes.43.label>Récupération crépusculaire</PassiveTree_Mage.nodes.43.label>
+  <PassiveTree_Mage.nodes.44.label>Flamme éternelle</PassiveTree_Mage.nodes.44.label>
+  <PassiveTree_Mage.nodes.44.description>Une douce chaleur éternelle entoure le mage en permanence, accélérant la guérison et guidant le corps vers un rythme parfait. Le repos devient un luxe d'abondance plutôt qu'une nécessité.</PassiveTree_Mage.nodes.44.description>
+  <PassiveTree_Mage.nodes.45.label>Éther montant</PassiveTree_Mage.nodes.45.label>
+  <PassiveTree_Mage.nodes.46.label>Esprit cristallin</PassiveTree_Mage.nodes.46.label>
+  <PassiveTree_Mage.nodes.47.label>Concentration arcanique</PassiveTree_Mage.nodes.47.label>
+  <PassiveTree_Mage.nodes.47.description>L'esprit du mage se cristallise en une lentille d'énergie arcanique pure. Quand la psyconcentration déborde, ce surplus enflamme une sensibilité psychique accrue, rendant chaque capacité psychique plus puissante.\n\nDébloque DÉBORDEMENT ARCANIQUE (palier 1) : au-dessus de 50 % de psyconcentration → jusqu'à +20 % de sensibilité psychique.</PassiveTree_Mage.nodes.47.description>
+  <PassiveTree_Mage.nodes.48.label>Amplificateur éthérique</PassiveTree_Mage.nodes.48.label>
+  <PassiveTree_Mage.nodes.48.description>Débloque DÉBORDEMENT ARCANIQUE (palier 2) : au-dessus de 40 % de psyconcentration → jusqu'à +35 % de sensibilité psychique.</PassiveTree_Mage.nodes.48.description>
+  <PassiveTree_Mage.nodes.49.label>Conduit de débordement</PassiveTree_Mage.nodes.49.label>
+  <PassiveTree_Mage.nodes.49.description>Débloque DÉBORDEMENT ARCANIQUE (palier 3) : au-dessus de 30 % de psyconcentration → jusqu'à +55 % de sensibilité psychique.</PassiveTree_Mage.nodes.49.description>
+  <PassiveTree_Mage.nodes.50.label>Ascension de l'archimage</PassiveTree_Mage.nodes.50.label>
+  <PassiveTree_Mage.nodes.50.description>Le mage a transcendé la conscience ordinaire. Son esprit et son champ éthérique ont fusionné en un instrument unique et parfait de la volonté cosmique. La psyconcentration résonne comme un accord divin — et maintenue au-dessus du seuil, le débordement qui en résulte est écrasant.\n\nComplète DÉBORDEMENT ARCANIQUE (palier 4) : au-dessus de 20 % de psyconcentration → jusqu'à +80 % de sensibilité psychique.</PassiveTree_Mage.nodes.50.description>
+  <PassiveTree_Mage.nodes.51.label>Marée arcanique</PassiveTree_Mage.nodes.51.label>
+  <PassiveTree_Mage.nodes.52.label>Courant spirituel</PassiveTree_Mage.nodes.52.label>
+  <PassiveTree_Mage.nodes.53.label>Logique ancrée</PassiveTree_Mage.nodes.53.label>
+  <PassiveTree_Mage.nodes.54.label>Harmonie vitale</PassiveTree_Mage.nodes.54.label>
+  <PassiveTree_Mage.nodes.55.label>Équilibre</PassiveTree_Mage.nodes.55.label>
+</LanguageData>

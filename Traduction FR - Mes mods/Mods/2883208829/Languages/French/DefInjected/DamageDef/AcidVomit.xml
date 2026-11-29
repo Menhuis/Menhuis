@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_Damage_AcidVomit.label>acide</RH_Damage_AcidVomit.label>
+  <RH_Damage_AcidVomit.deathMessage>{0} a été dissous par l'acide.</RH_Damage_AcidVomit.deathMessage>
+</LanguageData>

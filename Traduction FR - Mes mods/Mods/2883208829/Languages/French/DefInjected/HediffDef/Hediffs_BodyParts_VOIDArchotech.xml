@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH2_VOIDArchotechEye.label>œil Voidtech</RH2_VOIDArchotechEye.label>
+  <RH2_VOIDArchotechEye.labelNoun>un œil Voidtech</RH2_VOIDArchotechEye.labelNoun>
+  <RH2_VOIDArchotechEye.description>Un œil Voidtech installé.</RH2_VOIDArchotechEye.description>
+  <RH2_VOIDArchotechArm.label>bras Voidtech</RH2_VOIDArchotechArm.label>
+  <RH2_VOIDArchotechArm.labelNoun>un bras Voidtech</RH2_VOIDArchotechArm.labelNoun>
+  <RH2_VOIDArchotechArm.description>Un bras Voidtech installé.</RH2_VOIDArchotechArm.description>
+  <RH2_VOIDArchotechArm.comps.0.tools.0.label>poing</RH2_VOIDArchotechArm.comps.0.tools.0.label>
+  <RH2_VOIDArchotechLeg.label>jambe Voidtech</RH2_VOIDArchotechLeg.label>
+  <RH2_VOIDArchotechLeg.labelNoun>une jambe Voidtech</RH2_VOIDArchotechLeg.labelNoun>
+  <RH2_VOIDArchotechLeg.description>Une jambe Voidtech installée.</RH2_VOIDArchotechLeg.description>
+</LanguageData>

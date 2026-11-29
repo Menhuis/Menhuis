@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <InstallDF_Trinity_Implant.label>installer un implant trinité</InstallDF_Trinity_Implant.label>
+  <InstallDF_Trinity_Implant.description>Installer un implant trinité.</InstallDF_Trinity_Implant.description>
+  <InstallDF_Trinity_Implant.jobString>Installation de l'implant trinité.</InstallDF_Trinity_Implant.jobString>
+  <RemoveDF_Trinity_Implant.label>retirer l'implant trinité</RemoveDF_Trinity_Implant.label>
+  <RemoveDF_Trinity_Implant.description>Retirer l'implant trinité.</RemoveDF_Trinity_Implant.description>
+  <RemoveDF_Trinity_Implant.jobString>Retrait de l'implant trinité.</RemoveDF_Trinity_Implant.jobString>
+  <InstallDF_Ghastly_Implant.label>installer un implant macabre</InstallDF_Ghastly_Implant.label>
+  <InstallDF_Ghastly_Implant.description>Installer un implant macabre.</InstallDF_Ghastly_Implant.description>
+  <InstallDF_Ghastly_Implant.jobString>Installation de l'implant macabre.</InstallDF_Ghastly_Implant.jobString>
+  <RemoveDF_Ghastly_Implant.label>retirer l'implant macabre</RemoveDF_Ghastly_Implant.label>
+  <RemoveDF_Ghastly_Implant.description>Retirer l'implant macabre.</RemoveDF_Ghastly_Implant.description>
+  <RemoveDF_Ghastly_Implant.jobString>Retrait de l'implant macabre.</RemoveDF_Ghastly_Implant.jobString>
+  <InstallDF_Celerity_Implant.label>installer un implant de célérité</InstallDF_Celerity_Implant.label>
+  <InstallDF_Celerity_Implant.description>Installer un implant de célérité.</InstallDF_Celerity_Implant.description>
+  <InstallDF_Celerity_Implant.jobString>Installation de l'implant de célérité.</InstallDF_Celerity_Implant.jobString>
+  <RemoveDF_Celerity_Implant.label>retirer l'implant de célérité</RemoveDF_Celerity_Implant.label>
+  <RemoveDF_Celerity_Implant.description>Retirer l'implant de célérité.</RemoveDF_Celerity_Implant.description>
+  <RemoveDF_Celerity_Implant.jobString>Retrait de l'implant de célérité.</RemoveDF_Celerity_Implant.jobString>
+  <InstallDF_Scrutiny_Implant.label>installer un implant d'examen</InstallDF_Scrutiny_Implant.label>
+  <InstallDF_Scrutiny_Implant.description>Installer un implant d'examen.</InstallDF_Scrutiny_Implant.description>
+  <InstallDF_Scrutiny_Implant.jobString>Installation de l'implant d'examen.</InstallDF_Scrutiny_Implant.jobString>
+  <RemoveDF_Scrutiny_Implant.label>retirer l'implant d'examen</RemoveDF_Scrutiny_Implant.label>
+  <RemoveDF_Scrutiny_Implant.description>Retirer l'implant d'examen.</RemoveDF_Scrutiny_Implant.description>
+  <RemoveDF_Scrutiny_Implant.jobString>Retrait de l'implant d'examen.</RemoveDF_Scrutiny_Implant.jobString>
+  <InstallDF_Versatility_Implant.label>installer un implant de polyvalence</InstallDF_Versatility_Implant.label>
+  <InstallDF_Versatility_Implant.description>Installer un implant de polyvalence.</InstallDF_Versatility_Implant.description>
+  <InstallDF_Versatility_Implant.jobString>Installation de l'implant de polyvalence.</InstallDF_Versatility_Implant.jobString>
+  <RemoveDF_Versatility_Implant.label>retirer l'implant de polyvalence</RemoveDF_Versatility_Implant.label>
+  <RemoveDF_Versatility_Implant.description>Retirer l'implant de polyvalence.</RemoveDF_Versatility_Implant.description>
+  <RemoveDF_Versatility_Implant.jobString>Retrait de l'implant de polyvalence.</RemoveDF_Versatility_Implant.jobString>
+  <InstallDF_Mastery_Implant.label>installer un implant de maîtrise</InstallDF_Mastery_Implant.label>
+  <InstallDF_Mastery_Implant.description>Installer un implant de maîtrise.</InstallDF_Mastery_Implant.description>
+  <InstallDF_Mastery_Implant.jobString>Installation de l'implant de maîtrise.</InstallDF_Mastery_Implant.jobString>
+  <RemoveDF_Mastery_Implant.label>retirer l'implant de maîtrise</RemoveDF_Mastery_Implant.label>
+  <RemoveDF_Mastery_Implant.description>Retirer l'implant de maîtrise.</RemoveDF_Mastery_Implant.description>
+  <RemoveDF_Mastery_Implant.jobString>Retrait de l'implant de maîtrise.</RemoveDF_Mastery_Implant.jobString>
+  <InstallDF_Calamity_Implant.label>installer un implant de calamité</InstallDF_Calamity_Implant.label>
+  <InstallDF_Calamity_Implant.description>Installer un implant de calamité.</InstallDF_Calamity_Implant.description>
+  <InstallDF_Calamity_Implant.jobString>Installation de l'implant de calamité.</InstallDF_Calamity_Implant.jobString>
+  <RemoveDF_Calamity_Implant.label>retirer l'implant de calamité</RemoveDF_Calamity_Implant.label>
+  <RemoveDF_Calamity_Implant.description>Retirer l'implant de calamité.</RemoveDF_Calamity_Implant.description>
+  <RemoveDF_Calamity_Implant.jobString>Retrait de l'implant de calamité.</RemoveDF_Calamity_Implant.jobString>
+  <InstallDF_Lethality_Implant.label>installer un implant de létalité</InstallDF_Lethality_Implant.label>
+  <InstallDF_Lethality_Implant.description>Installer un implant de létalité.</InstallDF_Lethality_Implant.description>
+  <InstallDF_Lethality_Implant.jobString>Installation de l'implant de létalité.</InstallDF_Lethality_Implant.jobString>
+  <RemoveDF_Lethality_Implant.label>retirer l'implant de létalité</RemoveDF_Lethality_Implant.label>
+  <RemoveDF_Lethality_Implant.description>Retirer l'implant de létalité.</RemoveDF_Lethality_Implant.description>
+  <RemoveDF_Lethality_Implant.jobString>Retrait de l'implant de létalité.</RemoveDF_Lethality_Implant.jobString>
+  <InstallDF_Mortality_Implant.label>installer un implant de mortalité</InstallDF_Mortality_Implant.label>
+  <InstallDF_Mortality_Implant.description>Installer un implant de mortalité.</InstallDF_Mortality_Implant.description>
+  <InstallDF_Mortality_Implant.jobString>Installation de l'implant de mortalité.</InstallDF_Mortality_Implant.jobString>
+  <RemoveDF_Mortality_Implant.label>retirer l'implant de mortalité</RemoveDF_Mortality_Implant.label>
+  <RemoveDF_Mortality_Implant.description>Retirer l'implant de mortalité.</RemoveDF_Mortality_Implant.description>
+  <RemoveDF_Mortality_Implant.jobString>Retrait de l'implant de mortalité.</RemoveDF_Mortality_Implant.jobString>
+  <InstallDF_Prosperity_Implant.label>installer un implant de prospérité</InstallDF_Prosperity_Implant.label>
+  <InstallDF_Prosperity_Implant.description>Installer un implant de prospérité.</InstallDF_Prosperity_Implant.description>
+  <InstallDF_Prosperity_Implant.jobString>Installation de l'implant de prospérité.</InstallDF_Prosperity_Implant.jobString>
+  <RemoveDF_Prosperity_Implant.label>retirer l'implant de prospérité</RemoveDF_Prosperity_Implant.label>
+  <RemoveDF_Prosperity_Implant.description>Retirer l'implant de prospérité.</RemoveDF_Prosperity_Implant.description>
+  <RemoveDF_Prosperity_Implant.jobString>Retrait de l'implant de prospérité.</RemoveDF_Prosperity_Implant.jobString>
+</LanguageData>

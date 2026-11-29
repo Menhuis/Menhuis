@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DF_UltraBoost_Implant.label>implant Ultra Boost</DF_UltraBoost_Implant.label>
+  <DF_UltraBoost_Implant.labelNoun>un implant Ultra Boost</DF_UltraBoost_Implant.labelNoun>
+  <DF_UltraBoost_Implant.description>Un implant Ultra Boost installé.</DF_UltraBoost_Implant.description>
+  <DF_Devils_Implant.label>implant du diable</DF_Devils_Implant.label>
+  <DF_Devils_Implant.labelNoun>un implant du diable</DF_Devils_Implant.labelNoun>
+  <DF_Devils_Implant.description>Un implant du diable installé.</DF_Devils_Implant.description>
+  <DF_Volatile_Implant.label>implant volatil</DF_Volatile_Implant.label>
+  <DF_Volatile_Implant.labelNoun>un implant volatil</DF_Volatile_Implant.labelNoun>
+  <DF_Volatile_Implant.description>Un implant volatil installé.</DF_Volatile_Implant.description>
+  <DF_XDusk_Implant.label>implant X-Dusk</DF_XDusk_Implant.label>
+  <DF_XDusk_Implant.labelNoun>un implant X-Dusk</DF_XDusk_Implant.labelNoun>
+  <DF_XDusk_Implant.description>Un implant X-Dusk installé.</DF_XDusk_Implant.description>
+  <DF_Dawn_Implant.label>implant Dawn</DF_Dawn_Implant.label>
+  <DF_Dawn_Implant.labelNoun>un implant Dawn</DF_Dawn_Implant.labelNoun>
+  <DF_Dawn_Implant.description>Un implant Dawn installé.</DF_Dawn_Implant.description>
+</LanguageData>

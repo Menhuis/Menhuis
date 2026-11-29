@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RNMelee_DFDuskBlade_Sword.label>Dusk Razor</RNMelee_DFDuskBlade_Sword.label>
+  <RNMelee_DFDuskBlade_Sword.description>Le Dusk Razor est une étrange et puissante lame semblable à un fauchon.\n\nFaisant partie de l'ensemble Dusk, ces armes rares sont entourées de mystère. La légende dit qu'avant que leurs plans ne soient débloqués pour la reproduction, le seul moyen de les obtenir était de gagner un sport sanglant de survivants dans un ancien monde perdu à cause d'une épidémie virale, le monde clos de Fairview. Un voyageur entre les mondes connu seulement sous le nom d'« AdminPwn » est l'auteur reconnu de l'ensemble Dusk, et c'est lui qui choisissait à qui remettre l'équipement dans la ville intérieure de Fairview.</RNMelee_DFDuskBlade_Sword.description>
+  <RNMelee_DFDuskBlade_Sword.tools.0.label>lame dentelée</RNMelee_DFDuskBlade_Sword.tools.0.label>
+  <RNMelee_DFDuskBlade_Sword.tools.1.label>pointe</RNMelee_DFDuskBlade_Sword.tools.1.label>
+  <RNMelee_DFAmputator_Blade.label>amputateur</RNMelee_DFAmputator_Blade.label>
+  <RNMelee_DFAmputator_Blade.description>Une étrange lame en forme de faux. Assez maladroite et peu maniable, mais elle porte bien son nom. Elle l'a gagné au fil d'années d'utilisation, dans le monde d'où elle vient, contre des créatures capables de survivre à la perte de leurs membres.</RNMelee_DFAmputator_Blade.description>
+  <RNMelee_DFAmputator_Blade.tools.0.label>lame</RNMelee_DFAmputator_Blade.tools.0.label>
+  <RNMelee_DFAmputator_Blade.tools.1.label>pointe</RNMelee_DFAmputator_Blade.tools.1.label>
+  <RNMelee_DFDual_Blade.label>double lame</RNMelee_DFDual_Blade.label>
+  <RNMelee_DFDual_Blade.description>La légendaire double lame. Fabriquée à l'origine à partir des lames d'un wakizashi et d'un katana, le nom du mystérieux survivant qui l'a inventée s'est perdu dans l'histoire. Des copies ont été confiées aux forgerons de Fairview et la production en série a commencé. Les survivants d'élite choisissaient cette arme coûteuse pour les sports sanglants, car elle surpassait même le Dusk Razor.</RNMelee_DFDual_Blade.description>
+  <RNMelee_DFDual_Blade.tools.0.label>lame</RNMelee_DFDual_Blade.tools.0.label>
+  <RNMelee_DFDual_Blade.tools.1.label>pointe</RNMelee_DFDual_Blade.tools.1.label>
+</LanguageData>

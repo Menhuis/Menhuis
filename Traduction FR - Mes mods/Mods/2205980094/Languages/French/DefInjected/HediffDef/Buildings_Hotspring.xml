@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <IntheStandaloneHotSpring.label>Eaux curatives</IntheStandaloneHotSpring.label>
+  <IntheStandaloneHotSpring.description>Les eaux thérapeutiques d'une source chaude permettent au corps de guérir plus vite des blessures et des maladies. Les pions ne craignent ni le froid ni la chaud extrêmes tant qu'ils sont immergés dans la source.</IntheStandaloneHotSpring.description>
+  <IntheStandaloneHotSpring.labelNoun>Eaux curatives</IntheStandaloneHotSpring.labelNoun>
+  <BathedInStandaloneHotspring.label>Régénération résiduelle</BathedInStandaloneHotspring.label>
+  <BathedInStandaloneHotspring.description>Un bain récent dans une source chaude accélère la guérison des blessures et des maladies pendant un peu plus de 24 heures après avoir quitté l'eau apaisante.\n\n(Les effets curatifs sont les mêmes que ceux d'« Eaux curatives ». Inutile d'envoyer sans cesse les pions malades ou blessés à la source ; une visite par jour suffit.)</BathedInStandaloneHotspring.description>
+  <BathedInStandaloneHotspring.labelNoun>Régénération résiduelle</BathedInStandaloneHotspring.labelNoun>
+</LanguageData>

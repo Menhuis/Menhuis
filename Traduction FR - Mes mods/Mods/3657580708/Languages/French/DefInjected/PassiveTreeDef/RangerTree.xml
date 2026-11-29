@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PassiveTree_Ranger.label>Rôdeur</PassiveTree_Ranger.label>
+  <PassiveTree_Ranger.nodes.0.label>Éveil du rôdeur</PassiveTree_Ranger.nodes.0.label>
+  <PassiveTree_Ranger.nodes.0.description>La forêt parle à ceux qui écoutent. Aujourd'hui, vous apprenez sa première leçon : la patience tue plus sûrement que n'importe quelle lame.</PassiveTree_Ranger.nodes.0.description>
+  <PassiveTree_Ranger.nodes.1.label>Visée stable</PassiveTree_Ranger.nodes.1.label>
+  <PassiveTree_Ranger.nodes.2.label>Contrôle du souffle</PassiveTree_Ranger.nodes.2.label>
+  <PassiveTree_Ranger.nodes.3.label>Œil d'aigle</PassiveTree_Ranger.nodes.3.label>
+  <PassiveTree_Ranger.nodes.3.description>Votre œil a été entraîné à repérer des cibles vitales à des distances que la plupart des tireurs jugeraient impossibles. Vent, chute et anticipation sont devenus une seconde nature — laissant votre esprit libre de se concentrer sur le timing.</PassiveTree_Ranger.nodes.3.description>
+  <PassiveTree_Ranger.nodes.4.label>Réglage parfait</PassiveTree_Ranger.nodes.4.label>
+  <PassiveTree_Ranger.nodes.5.label>Portée mortelle</PassiveTree_Ranger.nodes.5.label>
+  <PassiveTree_Ranger.nodes.6.label>Tireur d'élite</PassiveTree_Ranger.nodes.6.label>
+  <PassiveTree_Ranger.nodes.6.description>Vous ne visez plus des cibles. Vous visez des points précis d'organes précis. La question n'est jamais de savoir si vous touchez — mais où, et à quel point ça fera mal.</PassiveTree_Ranger.nodes.6.description>
+  <PassiveTree_Ranger.nodes.7.label>Une seule balle</PassiveTree_Ranger.nodes.7.label>
+  <PassiveTree_Ranger.nodes.8.label>Œil de lynx</PassiveTree_Ranger.nodes.8.label>
+  <PassiveTree_Ranger.nodes.8.description>Il n'y a plus d'hésitation entre voir et tirer. Votre corps est devenu un système unifié : œil, main, arme, cible, impact. Le tir part avant même que l'esprit conscient ne perçoive l'occasion.\n\nCONTREPARTIE : la précision réflexe émousse les instincts de combat rapproché.</PassiveTree_Ranger.nodes.8.description>
+  <PassiveTree_Ranger.nodes.9.label>Dégainé rapide</PassiveTree_Ranger.nodes.9.label>
+  <PassiveTree_Ranger.nodes.10.label>Acquisition rapide</PassiveTree_Ranger.nodes.10.label>
+  <PassiveTree_Ranger.nodes.11.label>Nid de sniper</PassiveTree_Ranger.nodes.11.label>
+  <PassiveTree_Ranger.nodes.11.description>La patience affinée en létalité. Vous choisissez votre position avec le soin que d'autres réservent au choix d'une arme. Quand vous tirez, l'issue est déjà décidée.</PassiveTree_Ranger.nodes.11.description>
+  <PassiveTree_Ranger.nodes.12.label>Pas léger</PassiveTree_Ranger.nodes.12.label>
+  <PassiveTree_Ranger.nodes.13.label>Démarche feutrée</PassiveTree_Ranger.nodes.13.label>
+  <PassiveTree_Ranger.nodes.14.label>Ombre rapide</PassiveTree_Ranger.nodes.14.label>
+  <PassiveTree_Ranger.nodes.14.description>Vous traversez les sous-bois sans déranger une feuille. Au combat, les cibles visent le vide là où vous étiez. La vitesse ne consiste pas à courir plus vite — mais à être ailleurs avant que quiconque remarque votre départ.</PassiveTree_Ranger.nodes.14.description>
+  <PassiveTree_Ranger.nodes.15.label>Foulée évasive</PassiveTree_Ranger.nodes.15.label>
+  <PassiveTree_Ranger.nodes.16.label>Flou</PassiveTree_Ranger.nodes.16.label>
+  <PassiveTree_Ranger.nodes.17.label>Fantôme</PassiveTree_Ranger.nodes.17.label>
+  <PassiveTree_Ranger.nodes.17.description>Votre silhouette n'est qu'une suggestion. Les ennemis tirent sur des images rémanentes. Le temps que leurs armes réarment, vous vous êtes déplacé, avez revisé et logé deux balles dans quelque chose de vital.</PassiveTree_Ranger.nodes.17.description>
+  <PassiveTree_Ranger.nodes.18.label>Scintillement</PassiveTree_Ranger.nodes.18.label>
+  <PassiveTree_Ranger.nodes.19.label>Coureur des vents</PassiveTree_Ranger.nodes.19.label>
+  <PassiveTree_Ranger.nodes.19.description>Vous ne marchez pas. Vous coulez. Les terrains qui ralentissent les autres ne vous gênent guère. Au combat, vous vous repositionnez avec une fluidité presque prémonitoire. Le champ de bataille est votre terrain de chasse, et vous dominez toutes les lignes de vue à la fois.</PassiveTree_Ranger.nodes.19.description>
+  <PassiveTree_Ranger.nodes.20.label>Pied léger</PassiveTree_Ranger.nodes.20.label>
+  <PassiveTree_Ranger.nodes.21.label>Maîtrise du terrain</PassiveTree_Ranger.nodes.21.label>
+  <PassiveTree_Ranger.nodes.22.label>Pas fantôme</PassiveTree_Ranger.nodes.22.label>
+  <PassiveTree_Ranger.nodes.22.description>Vous maîtrisez l'art d'être présent sans être remarqué. Sur le terrain, vous traversez le territoire hostile comme l'eau à travers la pierre — silencieusement, inévitablement, parti avant qu'on comprenne que vous étiez là.</PassiveTree_Ranger.nodes.22.description>
+  <PassiveTree_Ranger.nodes.23.label>Mains pratiques</PassiveTree_Ranger.nodes.23.label>
+  <PassiveTree_Ranger.nodes.24.label>Fil et corde</PassiveTree_Ranger.nodes.24.label>
+  <PassiveTree_Ranger.nodes.25.label>Art de la survie</PassiveTree_Ranger.nodes.25.label>
+  <PassiveTree_Ranger.nodes.25.description>Des années en pleine nature vous ont appris que la survie, c'est 90 % de préparation et 10 % d'exécution. Vos pièges sont efficaces, vos campements défendables, vos routines optimisées. Rien n'est gaspillé — ni temps, ni matériaux, ni munitions.</PassiveTree_Ranger.nodes.25.description>
+  <PassiveTree_Ranger.nodes.26.label>Débrouillard</PassiveTree_Ranger.nodes.26.label>
+  <PassiveTree_Ranger.nodes.27.label>Méthodes efficaces</PassiveTree_Ranger.nodes.27.label>
+  <PassiveTree_Ranger.nodes.28.label>Maître du terrain</PassiveTree_Ranger.nodes.28.label>
+  <PassiveTree_Ranger.nodes.28.description>Le terrain est votre arsenal. Vous lisez le sol comme les érudits lisent les livres — chaque butte, chaque ravine, chaque lisière est un avantage potentiel. Vos constructions s'intègrent parfaitement au paysage, et vos zones de tir sont des œuvres d'art.</PassiveTree_Ranger.nodes.28.description>
+  <PassiveTree_Ranger.nodes.29.label>Architecte de zones de tir</PassiveTree_Ranger.nodes.29.label>
+  <PassiveTree_Ranger.nodes.30.label>Maître trappeur</PassiveTree_Ranger.nodes.30.label>
+  <PassiveTree_Ranger.nodes.30.description>Votre territoire est un piège mortel déguisé en terrain dégagé. Chaque chemin canalise, chaque clairière est déjà visée, et chaque piège est placé avec une précision géométrique. Les ennemis n'envahissent pas votre périmètre — ils entrent dans votre zone de tir.\n\nCONTREPARTIE : la préparation obsessionnelle érode la chaleur sociale.</PassiveTree_Ranger.nodes.30.description>
+  <PassiveTree_Ranger.nodes.31.label>Expert en collets</PassiveTree_Ranger.nodes.31.label>
+  <PassiveTree_Ranger.nodes.32.label>Instinct d'embuscade</PassiveTree_Ranger.nodes.32.label>
+  <PassiveTree_Ranger.nodes.33.label>Camouflage naturel</PassiveTree_Ranger.nodes.33.label>
+  <PassiveTree_Ranger.nodes.33.description>Vous ne vous cachez pas. Vous faites partie du paysage. La nuance est importante — n'importe qui peut s'accroupir derrière un rocher. Vous, vous devenez le rocher. Votre immobilité est si totale que les proies passent à portée de bras.</PassiveTree_Ranger.nodes.33.description>
+  <PassiveTree_Ranger.nodes.34.label>Affinité animale</PassiveTree_Ranger.nodes.34.label>
+  <PassiveTree_Ranger.nodes.35.label>Lien avec la nature</PassiveTree_Ranger.nodes.35.label>
+  <PassiveTree_Ranger.nodes.36.label>Chef de meute</PassiveTree_Ranger.nodes.36.label>
+  <PassiveTree_Ranger.nodes.36.description>Les animaux ne vous obéissent pas parce qu'on les a brisés. Ils vous suivent parce qu'ils reconnaissent l'autorité dans votre posture, votre odeur, votre façon de bouger. Vous êtes l'alpha — et ils le savent d'instinct.</PassiveTree_Ranger.nodes.36.description>
+  <PassiveTree_Ranger.nodes.37.label>Élevage</PassiveTree_Ranger.nodes.37.label>
+  <PassiveTree_Ranger.nodes.38.label>Troupeau florissant</PassiveTree_Ranger.nodes.38.label>
+  <PassiveTree_Ranger.nodes.39.label>Cœur sauvage</PassiveTree_Ranger.nodes.39.label>
+  <PassiveTree_Ranger.nodes.39.description>Vous parlez une langue plus ancienne que les mots. Des animaux qui encorneraient n'importe qui d'autre viennent se frotter contre votre paume. Le bétail de la colonie n'a jamais été en meilleure santé, ses rendements jamais aussi élevés. Même les prédateurs hors des murs vous laissent respectueusement passer.</PassiveTree_Ranger.nodes.39.description>
+  <PassiveTree_Ranger.nodes.40.label>Commandement primal</PassiveTree_Ranger.nodes.40.label>
+  <PassiveTree_Ranger.nodes.41.label>Chasseur alpha</PassiveTree_Ranger.nodes.41.label>
+  <PassiveTree_Ranger.nodes.41.description>Chaque animal de la colonie vous reconnaît comme le sommet de la chaîne. Des thrumbos sauvages qui terrifient les chasseurs aguerris baissent la tête à votre approche. Votre meute combat avec une létalité coordonnée, vos troupeaux produisent en abondance, et rien sur quatre pattes ne vous défie.\n\nVous êtes le superprédateur — même sans arme.</PassiveTree_Ranger.nodes.41.description>
+  <PassiveTree_Ranger.nodes.42.label>Dresseur doux</PassiveTree_Ranger.nodes.42.label>
+  <PassiveTree_Ranger.nodes.43.label>Reproducteurs</PassiveTree_Ranger.nodes.43.label>
+  <PassiveTree_Ranger.nodes.44.label>Murmureur des animaux</PassiveTree_Ranger.nodes.44.label>
+  <PassiveTree_Ranger.nodes.44.description>Une conversation sans mots se déroule entre vous et chaque animal à portée de voix. Vous lisez leurs humeurs aussi facilement qu'un livre. Résultat : des troupeaux plus calmes, un dressage plus rapide et des rendements qui dépassent toujours les attentes.</PassiveTree_Ranger.nodes.44.description>
+  <PassiveTree_Ranger.nodes.45.label>Pistage concentré</PassiveTree_Ranger.nodes.45.label>
+  <PassiveTree_Ranger.nodes.46.label>Vision en tunnel</PassiveTree_Ranger.nodes.46.label>
+  <PassiveTree_Ranger.nodes.47.label>Œil perçant</PassiveTree_Ranger.nodes.47.label>
+  <PassiveTree_Ranger.nodes.47.description>Vos yeux se verrouillent sur les cibles avec une intensité de prédateur. Les tirs consécutifs sur la même proie resserrent votre visée tandis que votre corps cartographie distance, mouvement et rythme. Plus vous vous concentrez, plus vous devenez mortel.\n\n[PALIER DE SPÉCIFICITÉ 1] : 3 cumuls max, +4 % de précision par cumul (max +12 %).</PassiveTree_Ranger.nodes.47.description>
+  <PassiveTree_Ranger.nodes.48.label>Visée concentrée</PassiveTree_Ranger.nodes.48.label>
+  <PassiveTree_Ranger.nodes.48.description>[PALIER DE SPÉCIFICITÉ 2] : 4 cumuls max, +5 % de précision chacun (max +20 %).</PassiveTree_Ranger.nodes.48.description>
+  <PassiveTree_Ranger.nodes.49.label>Précision mortelle</PassiveTree_Ranger.nodes.49.label>
+  <PassiveTree_Ranger.nodes.49.description>[PALIER DE SPÉCIFICITÉ 3] : 5 cumuls max, +6 % de précision chacun (max +30 %).</PassiveTree_Ranger.nodes.49.description>
+  <PassiveTree_Ranger.nodes.50.label>Superprédateur</PassiveTree_Ranger.nodes.50.label>
+  <PassiveTree_Ranger.nodes.50.description>La chasse est finie. Vous n'apprenez plus à pister, viser et tuer — vous le faites depuis si longtemps que la proie n'a jamais eu la moindre chance. Chaque tir porte. Chaque cible tombe. Les créatures les plus mortelles du rimworld vous fuient désormais.\n\n[PALIER DE SPÉCIFICITÉ 4] : 7 cumuls max, +7 % de précision chacun (max +49 %). Le tir soutenu fait de vous un cauchemar balistique.</PassiveTree_Ranger.nodes.50.description>
+  <PassiveTree_Ranger.nodes.51.label>Chasseur de précision</PassiveTree_Ranger.nodes.51.label>
+  <PassiveTree_Ranger.nodes.52.label>Prédateur rapide</PassiveTree_Ranger.nodes.52.label>
+  <PassiveTree_Ranger.nodes.53.label>Tireur préparé</PassiveTree_Ranger.nodes.53.label>
+  <PassiveTree_Ranger.nodes.54.label>Coureur sauvage</PassiveTree_Ranger.nodes.54.label>
+  <PassiveTree_Ranger.nodes.55.label>Expert de la nature</PassiveTree_Ranger.nodes.55.label>
+</LanguageData>

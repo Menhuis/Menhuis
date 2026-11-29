@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Void.SettlementIsDefeated>Expansion de V.O.I.D.</Void.SettlementIsDefeated>
+  <Void.SettlementIsDefeatedDesc>{FACTION_name} a été submergé lors d'un raid. {0} a été capturé par V.O.I.D.</Void.SettlementIsDefeatedDesc>
+  <Void.EnableVoidExpansion>Activer l'expansion de V.O.I.D. (prend le contrôle d'autres colonies et envoie des renforts)</Void.EnableVoidExpansion>
+  <Void.tickToSpawnHostiles>Jour d'apparition de la menace :</Void.tickToSpawnHostiles>
+  <Void.EnableVoidContact>Activer le contact avec V.O.I.D.</Void.EnableVoidContact>
+  <Void.MessageMutantAssembled>Un mutant N-4 s'est réveillé de son hibernation.</Void.MessageMutantAssembled>
+  <Void.MessageMutantLeftToAssemble>Mutants restants en hibernation</Void.MessageMutantLeftToAssemble>
+  <Void.MutantAssemblyCompleteIn>L'hibernation de {0} se termine dans {1}.</Void.MutantAssemblyCompleteIn>
+  <Void.MutantAssemblyNextType>Se réveillera</Void.MutantAssemblyNextType>
+  <UseJetPack>Utiliser le jetpack</UseJetPack>
+  <UseJetPackDesc>voler vers une destination avec le jetpack</UseJetPackDesc>
+  <NotEnoughFuelForJetPackDesc>Pas assez de carburant</NotEnoughFuelForJetPackDesc>
+  <CurrentFuelAmount>carburant du jetpack : {0}</CurrentFuelAmount>
+  <RefuelJetPack>Ravitailler le jetpack</RefuelJetPack>
+  <RefuelJetPackDesc>Utiliser du chimicarburant pour ravitailler le jetpack</RefuelJetPackDesc>
+  <EnoughFuelForJetPackDesc>Pas assez de carburant pour le jetpack</EnoughFuelForJetPackDesc>
+  <Void_ResurrectionLabel>Résurrection de {PAWN_nameDef}</Void_ResurrectionLabel>
+  <Void_ResurrectionDesc>{PAWN_nameDef} a été ressuscité, mais tous ses objets ont été perdus pendant l'heure écoulée.</Void_ResurrectionDesc>
+  <Void.EnableSpawnOfNewVoidBasesNearby>Faire apparaître de nouvelles bases V.O.I.D. près de votre colonie (nécessite l'expansion)</Void.EnableSpawnOfNewVoidBasesNearby>
+  <Void.MaxAmountOfNewVoidBasesNearby>Nombre max de nouvelles bases V.O.I.D. près de votre colonie</Void.MaxAmountOfNewVoidBasesNearby>
+  <Void.BunkerPasswordMessage>Veuillez saisir le code d'accès du bunker :</Void.BunkerPasswordMessage>
+  <Void.AccessDenied>ACCÈS REFUSÉ</Void.AccessDenied>
+  <Void.NukeIntercepted>Votre bombe nucléaire a été interceptée en orbite.</Void.NukeIntercepted>
+  <Void.VoidContact>Contact V.O.I.D.</Void.VoidContact>
+  <Void.VoidVisitorsDesc>V.O.I.D. a envoyé un conseiller pour négocier votre reddition.</Void.VoidVisitorsDesc>
+  <Void.Contact>Contact</Void.Contact>
+  <Void.Hostile>V.O.I.D.</Void.Hostile>
+  <Void.HostileDesc>Une voix monocorde, tonitruante et familière, semblant venir du ciel comme le grondement du tonnerre, s'adresse à vous et à votre colonie. Elle ressemble à la voix d'un conseiller de V.O.I.D.\n\n« On vous avait prévenus de quitter ce monde, et pourtant vous restez. Vous avez clairement montré qu'il est impossible de vous raisonner. Considérez ceci comme une déclaration de guerre. »\n\nV.O.I.D. est désormais hostile à votre colonie.</Void.HostileDesc>
+  <Void.CannotEnlist>V.O.I.D. refuse de vous réaccepter.</Void.CannotEnlist>
+  <Void.Hostile_DeclinedBeg>cessez-le-feu refusé</Void.Hostile_DeclinedBeg>
+  <Void.HostileDesc_DeclinedBeg>Les membres du conseil de (*Threat)V.O.I.D.(/Threat) ont voté collectivement et annulé la décision de vous laisser en paix malgré vos supplications. (*Threat)V.O.I.D.(/Threat) est désormais hostile à votre colonie.</Void.HostileDesc_DeclinedBeg>
+  <Void.EnterProtocol>Protocole</Void.EnterProtocol>
+  <Void.EnterProtocolDesc>Soumettre un protocole au dirigeant de V.O.I.D. qui contrôle ce secteur. Les protocoles sont des codes donnés par le conseil qui doivent être respectés dans des circonstances spéciales, même s'ils sont soumis par un membre subalterne.</Void.EnterProtocolDesc>
+  <Void.EnterProtocolText>Saisir le mot de code du protocole</Void.EnterProtocolText>
+  <Void.InvalidProtocol>Code de protocole non reconnu.</Void.InvalidProtocol>
+  <Void.ProjectDefencePactTitle>Protocole de pacte de défense</Void.ProjectDefencePactTitle>
+  <Void.ProjectDefencePactText>Le protocole de pacte de défense sera lancé dans 1 jour</Void.ProjectDefencePactText>
+  <Void.ProjectDefencePactInitiatedTitle>Protocole de pacte de défense lancé</Void.ProjectDefencePactInitiatedTitle>
+  <Void.ProjectDefencePactInitiatedText>À force de beaux discours et de nombreuses réparations, V.O.I.D. a négocié avec succès avec tous les chefs de faction non hostiles. La paix a été déclarée et des traités signés, à la grande confusion et surprise des communautés voisines.\n\nAttention : les chefs de faction naturellement hostiles ont refusé de signer le traité de paix.</Void.ProjectDefencePactInitiatedText>
+  <Void.ProjectFrenemyTitle>Protocole de paix</Void.ProjectFrenemyTitle>
+  <Void.ProjectFrenemyText>Le protocole de paix sera lancé dans 3 jours</Void.ProjectFrenemyText>
+  <Void.ProjectFrenemyInitiatedTitle>Protocole de paix lancé</Void.ProjectFrenemyInitiatedTitle>
+  <Void.ProjectFrenemyInitiatedText>Les factions non hostiles en permanence ont été achetées par les négociateurs de V.O.I.D.</Void.ProjectFrenemyInitiatedText>
+  <Void.IncludeN7MonstersInManhunterEvents>Inclure les monstres N7 dans les événements d'animaux enragés</Void.IncludeN7MonstersInManhunterEvents>
+</LanguageData>

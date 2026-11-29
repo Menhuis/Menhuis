@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BoneItem.label>os</BoneItem.label>
+  <BoneItem.description>Les os d'un être autrefois vivant. Utiles pour construire des structures ou des armes. Un os peut servir d'arme en dépannage.</BoneItem.description>
+  <Bonecrete.label>béton d'os</Bonecrete.label>
+  <Bonecrete.description>Un béton léger formé de microsphères d'hydroxyapatite extraites des os. Peut servir à construire des objets en pierre.</Bonecrete.description>
+  <BonePlastic.label>polymère calcique</BonePlastic.label>
+  <BonePlastic.description>Un plastique extrêmement léger formé d'hydroxyapatite et de stéarate de calcium extraits des os. Peut servir à construire des objets en métal, mais il est plus faible que les métaux.</BonePlastic.description>
+  <BoneChina.label>cendre d'os</BoneChina.label>
+  <BoneChina.description>Cendre obtenue en brûlant des os à très haute température. Peut servir à créer des œuvres d'art en porcelaine d'os.</BoneChina.description>
+  <ROMB_Marrow.label>moelle osseuse</ROMB_Marrow.label>
+  <ROMB_Marrow.description>Un tissu charnu semi-solide extrait des os. Fade, mais pas désagréable. Se conserve très longtemps sans réfrigération.</ROMB_Marrow.description>
+  <ROMB_Gelatin.label>gélatine</ROMB_Gelatin.label>
+  <ROMB_Gelatin.description>En gros, de la gelée. Elle est onctueuse, riche et rend heureux ceux qui en mangent. Grâce à ses propriétés biologiques uniques, elle peut nourrir presque toutes les créatures et ne pourrit jamais.</ROMB_Gelatin.description>
+</LanguageData>

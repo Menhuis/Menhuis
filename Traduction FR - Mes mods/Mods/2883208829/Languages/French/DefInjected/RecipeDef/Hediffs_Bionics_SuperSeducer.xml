@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <InstallRH_AestheticShaper.label>installer un implant super séducteur</InstallRH_AestheticShaper.label>
+  <InstallRH_AestheticShaper.description>Installer un implant super séducteur.</InstallRH_AestheticShaper.description>
+  <InstallRH_AestheticShaper.jobString>Installation du super séducteur.</InstallRH_AestheticShaper.jobString>
+  <RemoveRH_AestheticShaper.label>retirer l'implant super séducteur</RemoveRH_AestheticShaper.label>
+  <RemoveRH_AestheticShaper.description>Retirer l'implant super séducteur.</RemoveRH_AestheticShaper.description>
+  <RemoveRH_AestheticShaper.jobString>Retrait de l'implant super séducteur.</RemoveRH_AestheticShaper.jobString>
+</LanguageData>

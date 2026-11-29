@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <InstallDF_XHyper_Implant.label>installer un implant X-Hyper</InstallDF_XHyper_Implant.label>
+  <InstallDF_XHyper_Implant.description>Installer un implant X-Hyper.</InstallDF_XHyper_Implant.description>
+  <InstallDF_XHyper_Implant.jobString>Installation de l'implant X-Hyper.</InstallDF_XHyper_Implant.jobString>
+  <RemoveDF_XHyper_Implant.label>retirer l'implant X-Hyper</RemoveDF_XHyper_Implant.label>
+  <RemoveDF_XHyper_Implant.description>Retirer l'implant X-Hyper.</RemoveDF_XHyper_Implant.description>
+  <RemoveDF_XHyper_Implant.jobString>Retrait de l'implant X-Hyper.</RemoveDF_XHyper_Implant.jobString>
+  <InstallDF_XPerception_Implant.label>installer un implant X-Perception</InstallDF_XPerception_Implant.label>
+  <InstallDF_XPerception_Implant.description>Installer un implant X-Perception.</InstallDF_XPerception_Implant.description>
+  <InstallDF_XPerception_Implant.jobString>Installation de l'implant X-Perception.</InstallDF_XPerception_Implant.jobString>
+  <RemoveDF_XPerception_Implant.label>retirer l'implant X-Perception</RemoveDF_XPerception_Implant.label>
+  <RemoveDF_XPerception_Implant.description>Retirer l'implant X-Perception.</RemoveDF_XPerception_Implant.description>
+  <RemoveDF_XPerception_Implant.jobString>Retrait de l'implant X-Perception.</RemoveDF_XPerception_Implant.jobString>
+  <InstallDF_XIronskin_Implant.label>installer un implant X-Ironskin</InstallDF_XIronskin_Implant.label>
+  <InstallDF_XIronskin_Implant.description>Installer un implant X-Ironskin.</InstallDF_XIronskin_Implant.description>
+  <InstallDF_XIronskin_Implant.jobString>Installation de l'implant X-Ironskin.</InstallDF_XIronskin_Implant.jobString>
+  <RemoveDF_XIronskin_Implant.label>retirer l'implant X-Ironskin</RemoveDF_XIronskin_Implant.label>
+  <RemoveDF_XIronskin_Implant.description>Retirer l'implant X-Ironskin.</RemoveDF_XIronskin_Implant.description>
+  <RemoveDF_XIronskin_Implant.jobString>Retrait de l'implant X-Ironskin.</RemoveDF_XIronskin_Implant.jobString>
+  <InstallDF_XViolence_Implant.label>installer un implant X-Violence</InstallDF_XViolence_Implant.label>
+  <InstallDF_XViolence_Implant.description>Installer un implant X-Violence.</InstallDF_XViolence_Implant.description>
+  <InstallDF_XViolence_Implant.jobString>Installation de l'implant X-Violence.</InstallDF_XViolence_Implant.jobString>
+  <RemoveDF_XViolence_Implant.label>retirer l'implant X-Violence</RemoveDF_XViolence_Implant.label>
+  <RemoveDF_XViolence_Implant.description>Retirer l'implant X-Violence.</RemoveDF_XViolence_Implant.description>
+  <RemoveDF_XViolence_Implant.jobString>Retrait de l'implant X-Violence.</RemoveDF_XViolence_Implant.jobString>
+</LanguageData>

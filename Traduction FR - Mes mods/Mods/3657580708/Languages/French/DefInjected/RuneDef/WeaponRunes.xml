@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_RuneDef_Fury.label>Rune de furie</Isekai_RuneDef_Fury.label>
+  <Isekai_RuneDef_Fury.description>Une rune ardente qui accélère la main de son porteur, réduisant la recharge des armes de corps à corps.</Isekai_RuneDef_Fury.description>
+  <Isekai_RuneDef_Precision.label>Rune de précision</Isekai_RuneDef_Precision.label>
+  <Isekai_RuneDef_Precision.description>Une rune calme et concentrée qui stabilise la visée et aiguise l'œil à distance.</Isekai_RuneDef_Precision.description>
+  <Isekai_RuneDef_Vampirism.label>Rune de vampirisme</Isekai_RuneDef_Vampirism.label>
+  <Isekai_RuneDef_Vampirism.description>Une rune pourpre sombre qui draine la force vitale des ennemis touchés et soigne son porteur.</Isekai_RuneDef_Vampirism.description>
+  <Isekai_RuneDef_Thunder.label>Rune de tonnerre</Isekai_RuneDef_Thunder.label>
+  <Isekai_RuneDef_Thunder.description>Une rune crépitante d'éclairs qui peut brièvement paralyser l'ennemi touché.</Isekai_RuneDef_Thunder.description>
+  <Isekai_RuneDef_Flame.label>Rune de flamme</Isekai_RuneDef_Flame.label>
+  <Isekai_RuneDef_Flame.description>Une rune incandescente qui enveloppe les coups d'un feu brûlant.</Isekai_RuneDef_Flame.description>
+  <Isekai_RuneDef_Frost.label>Rune de givre</Isekai_RuneDef_Frost.label>
+  <Isekai_RuneDef_Frost.description>Une rune glaciale qui gèle les ennemis touchés jusqu'aux os, ralentissant leurs mouvements.</Isekai_RuneDef_Frost.description>
+  <Isekai_RuneDef_Sharpness.label>Rune de tranchant</Isekai_RuneDef_Sharpness.label>
+  <Isekai_RuneDef_Sharpness.description>Une rune acérée qui affûte le tranchant de toute arme pour trancher les armures les plus résistantes.</Isekai_RuneDef_Sharpness.description>
+  <Isekai_RuneDef_Havoc.label>Rune de ravage</Isekai_RuneDef_Havoc.label>
+  <Isekai_RuneDef_Havoc.description>Une rune violente qui projette une force destructrice vers l'extérieur, blessant les ennemis proches de la cible.</Isekai_RuneDef_Havoc.description>
+  <Isekai_RuneDef_Devastation.label>Rune de dévastation</Isekai_RuneDef_Devastation.label>
+  <Isekai_RuneDef_Devastation.description>Une rune instable qui amplifie la force destructrice des projectiles, augmentant leurs dégâts.</Isekai_RuneDef_Devastation.description>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_ReinforcementCore.label>noyau de renforcement</Isekai_ReinforcementCore.label>
+  <Isekai_ReinforcementCore.description>Un noyau cristallisé dense imprégné d'une énergie magique extraordinaire. Extrait des créatures d'élite les plus puissantes, il stabilise l'équipement lors des affinages de haut niveau. Sans lui, impossible de pousser une arme ou une armure au-delà de +5.\n\nNécessaire pour affiner de +6 à +10 à la forge d'affinage.</Isekai_ReinforcementCore.description>
+  <Isekai_ManaEssence.label>essence de mana</Isekai_ManaEssence.label>
+  <Isekai_ManaEssence.description>Une essence de mana raffinée et purifiée, distillée à partir de noyaux de mana dans une forge d'affinage. Ce liquide chatoyant est l'ingrédient principal pour fabriquer des runes à une station runique.\n\nProduite à la forge d'affinage en distillant des noyaux de mana.</Isekai_ManaEssence.description>
+</LanguageData>

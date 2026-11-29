@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_HerosAwakeningScroll.comps.2.useLabel>Lire le parchemin d'éveil</Isekai_HerosAwakeningScroll.comps.2.useLabel>
+  <Isekai_HerosAwakeningScroll.label>parchemin d'éveil du héros</Isekai_HerosAwakeningScroll.label>
+  <Isekai_HerosAwakeningScroll.description>Un parchemin ancien rayonnant d'une lumière dorée. Une fois utilisé, il éveille le trait Protagoniste chez un pion, lui donnant un gain d'XP x10 au prix de sa réputation sociale.\n\nC'est le pouvoir de l'élu — écrasant, isolant et absolu.</Isekai_HerosAwakeningScroll.description>
+  <Isekai_ReincarnationCrystal.comps.2.useLabel>Absorber le cristal de réincarnation</Isekai_ReincarnationCrystal.comps.2.useLabel>
+  <Isekai_ReincarnationCrystal.label>cristal de réincarnation</Isekai_ReincarnationCrystal.label>
+  <Isekai_ReincarnationCrystal.description>Un cristal chatoyant contenant les souvenirs d'une autre vie. Une fois utilisé, il remet le pion au niveau 1 et toutes ses stats à leur base, puis lui donne le trait Réincarné : une renaissance « nouvelle partie+ » avec un gain d'XP x5, +10 points d'étoile bonus et une croissance de constellation accélérée.\n\nLa progression de l'arbre de constellation est conservée. Le porteur recommence avec les souvenirs de sa vie passée et progresse bien plus vite la seconde fois.</Isekai_ReincarnationCrystal.description>
+  <Isekai_VillainsMask.comps.2.useLabel>Porter le masque du méchant</Isekai_VillainsMask.comps.2.useLabel>
+  <Isekai_VillainsMask.label>masque du méchant</Isekai_VillainsMask.label>
+  <Isekai_VillainsMask.description>Un masque sinistre rayonnant d'énergie malveillante. Une fois porté, il éveille le trait Antagoniste : gain d'XP x8 et puissance de combat dévastatrice, mais son porteur est haï de tous.\n\nCeux qui portent ce masque gagnent une force terrifiante au prix de tous leurs liens.</Isekai_VillainsMask.description>
+  <Isekai_SummoningCircleScroll.comps.2.useLabel>Activer le cercle d'invocation</Isekai_SummoningCircleScroll.comps.2.useLabel>
+  <Isekai_SummoningCircleScroll.label>parchemin de cercle d'invocation</Isekai_SummoningCircleScroll.label>
+  <Isekai_SummoningCircleScroll.description>Un parchemin mystique gravé de runes d'un autre monde. L'activer ouvre une faille entre les mondes et invoque un tout nouveau héros d'une autre dimension, qui rejoint votre colonie.\n\nLe héros invoqué arrive avec le trait Héros invoqué : XP x3, +1 point de stats par niveau, immunité aux crises mentales et un malus d'humeur permanent dû au déracinement dimensionnel.\n\nCe parchemin n'affecte pas l'utilisateur — il crée un nouveau colon.</Isekai_SummoningCircleScroll.description>
+  <Isekai_RegressionOrb.comps.2.useLabel>Activer l'orbe de régression</Isekai_RegressionOrb.comps.2.useLabel>
+  <Isekai_RegressionOrb.label>orbe de régression</Isekai_RegressionOrb.label>
+  <Isekai_RegressionOrb.description>Un orbe temporel qui renvoie la conscience dans le passé. Donne le trait Régresseur : gain d'XP x4 et redistribution de constellation gratuite à volonté.\n\nLe régresseur sait ce qui va arriver — armé des connaissances de lignes temporelles encore à venir.</Isekai_RegressionOrb.description>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_AntagonistPresence.stages.0.label>présence troublante</Isekai_AntagonistPresence.stages.0.label>
+  <Isekai_AntagonistPresence.stages.0.description>Quelque chose chez {0} m'emplit d'effroi. Sa seule présence respire la malveillance.</Isekai_AntagonistPresence.stages.0.description>
+  <Isekai_SummonedHeroDisplacement.stages.0.label>arraché à son foyer</Isekai_SummonedHeroDisplacement.stages.0.label>
+  <Isekai_SummonedHeroDisplacement.stages.0.description>J'ai été arraché à mon monde pour être le héros de quelqu'un d'autre. Je n'ai jamais demandé ça.</Isekai_SummonedHeroDisplacement.stages.0.description>
+  <Isekai_LuckyMood.stages.0.label>se sent chanceux</Isekai_LuckyMood.stages.0.label>
+  <Isekai_LuckyMood.stages.0.description>J'ai un bon pressentiment pour aujourd'hui. Les choses finissent toujours par s'arranger pour moi.</Isekai_LuckyMood.stages.0.description>
+  <Isekai_CursedMood.stages.0.label>maudit par le destin</Isekai_CursedMood.stages.0.label>
+  <Isekai_CursedMood.stages.0.description>La malchance me suit partout. Quelque chose de terrible va forcément arriver bientôt.</Isekai_CursedMood.stages.0.description>
+  <Isekai_TouchedByDeath.stages.0.label>touché par la mort</Isekai_TouchedByDeath.stages.0.label>
+  <Isekai_TouchedByDeath.stages.0.description>J'ai senti l'étreinte glacée de la mort. Le destin ne me laisse pas mourir, mais le souvenir persiste.</Isekai_TouchedByDeath.stages.0.description>
+</LanguageData>

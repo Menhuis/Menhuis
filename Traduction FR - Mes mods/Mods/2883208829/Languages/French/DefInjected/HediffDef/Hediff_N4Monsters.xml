@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Void_RapidHealing.label>guérison Nérotonine-4</Void_RapidHealing.label>
+  <Void_RapidHealing.labelNoun>guérison Nérotonine-4</Void_RapidHealing.labelNoun>
+  <Void_RapidHealing.description>Guérison rapide causée par le virus Nérotonine type 4. Elle s'active après une longue période sans traumatisme physique.</Void_RapidHealing.description>
+  <Void_RapidHealing.stages.0.label>inactif</Void_RapidHealing.stages.0.label>
+  <Void_RapidHealing.stages.1.label>actif</Void_RapidHealing.stages.1.label>
+  <Void_Painstopper.label>antidouleur Nérotonine-4</Void_Painstopper.label>
+  <Void_Painstopper.labelNoun>antidouleur Nérotonine-4</Void_Painstopper.labelNoun>
+  <Void_Painstopper.description>Un effet antidouleur causé par le virus Nérotonine type 4.</Void_Painstopper.description>
+</LanguageData>

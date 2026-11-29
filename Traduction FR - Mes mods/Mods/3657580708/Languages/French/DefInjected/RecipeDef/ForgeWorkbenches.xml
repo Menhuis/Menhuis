@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_DistillSmallManaCores.label>distiller de petits noyaux de mana</Isekai_DistillSmallManaCores.label>
+  <Isekai_DistillSmallManaCores.description>Distiller un petit noyau de mana en 3 fioles d'essence de mana pure.</Isekai_DistillSmallManaCores.description>
+  <Isekai_DistillSmallManaCores.jobString>Distille des noyaux de mana.</Isekai_DistillSmallManaCores.jobString>
+  <Isekai_DistillManaCores.label>distiller des noyaux de mana</Isekai_DistillManaCores.label>
+  <Isekai_DistillManaCores.description>Distiller 1 noyau de mana en 10 fioles d'essence de mana pure.</Isekai_DistillManaCores.description>
+  <Isekai_DistillManaCores.jobString>Distille des noyaux de mana.</Isekai_DistillManaCores.jobString>
+  <Isekai_DistillBigManaCores.label>distiller un gros noyau de mana</Isekai_DistillBigManaCores.label>
+  <Isekai_DistillBigManaCores.description>Distiller 1 gros noyau de mana en 25 fioles d'essence de mana pure. Une bonne partie de l'énergie magique est perdue au passage, mais l'essence obtenue est précieuse pour fabriquer des runes.</Isekai_DistillBigManaCores.description>
+  <Isekai_DistillBigManaCores.jobString>Distille un gros noyau de mana.</Isekai_DistillBigManaCores.jobString>
+  <Isekai_DistillHugeManaCores.label>distiller un énorme noyau de mana</Isekai_DistillHugeManaCores.label>
+  <Isekai_DistillHugeManaCores.description>Distiller 1 énorme noyau de mana en 60 fioles d'essence de mana pure. L'énergie magique écrasante qu'il contient donne un rendement extraordinaire, mais absorber directement le noyau donnerait bien plus de puissance brute.</Isekai_DistillHugeManaCores.description>
+  <Isekai_DistillHugeManaCores.jobString>Distille un énorme noyau de mana.</Isekai_DistillHugeManaCores.jobString>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <InstallDF_Voidtech_Implant.label>installer un implant V.O.I.D.</InstallDF_Voidtech_Implant.label>
+  <InstallDF_Voidtech_Implant.description>Installer un implant V.O.I.D..</InstallDF_Voidtech_Implant.description>
+  <InstallDF_Voidtech_Implant.jobString>Installation de l'implant V.O.I.D..</InstallDF_Voidtech_Implant.jobString>
+  <RemoveDF_Voidtech_Implant.label>retirer l'implant V.O.I.D.</RemoveDF_Voidtech_Implant.label>
+  <RemoveDF_Voidtech_Implant.description>Retirer l'implant V.O.I.D..</RemoveDF_Voidtech_Implant.description>
+  <RemoveDF_Voidtech_Implant.jobString>Retrait de l'implant V.O.I.D..</RemoveDF_Voidtech_Implant.jobString>
+</LanguageData>

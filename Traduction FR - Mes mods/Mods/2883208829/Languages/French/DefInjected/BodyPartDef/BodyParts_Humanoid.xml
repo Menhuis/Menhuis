@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_N4Mutant_Torso.label>torse</RH_N4Mutant_Torso.label>
+  <RH_N4Mutant_Shoulder.label>épaule</RH_N4Mutant_Shoulder.label>
+  <RH_N4Mutant_Arm.label>bras</RH_N4Mutant_Arm.label>
+  <RH_N4Mutant_Hand.label>main</RH_N4Mutant_Hand.label>
+  <RH_N4Mutant_Finger.label>doigt</RH_N4Mutant_Finger.label>
+  <RH_N4Mutant_Waist.label>taille</RH_N4Mutant_Waist.label>
+  <RH_N4Mutant_Toe.label>orteil</RH_N4Mutant_Toe.label>
+  <RH_N4Mutant_Clavicle.label>clavicule</RH_N4Mutant_Clavicle.label>
+  <RH_N4Mutant_Sternum.label>sternum</RH_N4Mutant_Sternum.label>
+  <RH_N4Mutant_Humerus.label>humérus</RH_N4Mutant_Humerus.label>
+  <RH_N4Mutant_Radius.label>radius</RH_N4Mutant_Radius.label>
+  <RH_N4Mutant_Pelvis.label>bassin</RH_N4Mutant_Pelvis.label>
+  <RH_N4Mutant_Femur.label>fémur</RH_N4Mutant_Femur.label>
+  <RH_N4Mutant_Tibia.label>tibia</RH_N4Mutant_Tibia.label>
+</LanguageData>

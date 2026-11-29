@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BoneAmount.label>quantité d'os</BoneAmount.label>
+  <BoneAmount.description>La quantité d'os obtenue en découpant cette créature.</BoneAmount.description>
+</LanguageData>

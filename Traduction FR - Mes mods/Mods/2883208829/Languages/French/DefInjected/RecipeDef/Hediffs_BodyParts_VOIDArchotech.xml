@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <InstallVOIDArchotechEye.label>installer un œil Voidtech</InstallVOIDArchotechEye.label>
+  <InstallVOIDArchotechEye.description>Installer un œil Voidtech.</InstallVOIDArchotechEye.description>
+  <InstallVOIDArchotechEye.jobString>Installation de l'œil Voidtech.</InstallVOIDArchotechEye.jobString>
+  <InstallVOIDArchotechArm.label>installer un bras Voidtech</InstallVOIDArchotechArm.label>
+  <InstallVOIDArchotechArm.description>Installer un bras Voidtech.</InstallVOIDArchotechArm.description>
+  <InstallVOIDArchotechArm.jobString>Installation du bras Voidtech.</InstallVOIDArchotechArm.jobString>
+  <InstallVOIDArchotechLeg.label>installer une jambe Voidtech</InstallVOIDArchotechLeg.label>
+  <InstallVOIDArchotechLeg.description>Installer une jambe Voidtech.</InstallVOIDArchotechLeg.description>
+  <InstallVOIDArchotechLeg.jobString>Installation de la jambe Voidtech.</InstallVOIDArchotechLeg.jobString>
+</LanguageData>

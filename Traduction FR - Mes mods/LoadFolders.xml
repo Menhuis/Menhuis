@@ -5,6 +5,7 @@
     <li IfModActive="grizzlemethis.tradingspot.rw">Mods/2874517333</li> <!-- [GMT] Trading Spot -->
     <li IfModActive="mingtuwuxiang.fishingdecorative">Mods/2981211719</li> <!-- [MUS]捕鱼装饰 FishingDecorative -->
     <li IfModActive="nals.facialanimation">Mods/1635901197</li> <!-- [NL] Facial Animation - WIP -->
+    <li IfModActive="rh2.faction.void">Mods/2883208829</li> <!-- [RH2] Faction: V.O.I.D. -->
     <li IfModActive="sbz.neatstoragefridge">Mods/3486264784</li> <!-- [sbz] Fridge -->
     <li IfModActive="sbz.neatstorage">Mods/3416243474</li> <!-- [sbz] Neat Storage -->
     <li IfModActive="adaptive.storage.framework">Mods/3033901359</li> <!-- Adaptive Storage Framework -->
@@ -26,6 +27,7 @@
     <li IfModActive="zeracronius.dynamictradeinterface">Mods/3020706506</li> <!-- Dynamic Trade Interface -->
     <li IfModActive="uuugggg.everybodygetsone">Mods/1687566130</li> <!-- Everybody Gets One -->
     <li IfModActive="fluffy.followme">Mods/3382255579</li> <!-- Follow Me -->
+    <li IfModActive="argon.cauldronmod">Mods/3183796016</li> <!-- Food Pot: Perpetual stew -->
     <li IfModActive="avilmask.grazinglands">Mods/1770268130</li> <!-- Grazing Lands -->
     <li IfModActive="poupun.guildfactionaddon">Mods/3718568958</li> <!-- GUILD FACTION ADD-ON - Isekai RPG Leveling -->
     <li IfModActive="automatic.gunplay">Mods/2034896549</li> <!-- Gunplay -->
@@ -33,6 +35,7 @@
     <li IfModActive="orion.hospitality">Mods/753498552</li> <!-- Hospitality -->
     <li IfModActive="unlimitedhugs.hugslib">Mods/818773962</li> <!-- HugsLib -->
     <li IfModActive="haecriver.injuredcarry">Mods/2413690575</li> <!-- Injured Carry -->
+    <li IfModActive="jellycreative.isekaileveling">Mods/3657580708</li> <!-- ISEKAI RPG LEVELING -->
     <li IfModActive="jecrell.jecstools">Mods/932008009</li> <!-- JecsTools -->
     <li IfModActive="ubergarm.kanbanstockpile">Mods/2287142613</li> <!-- KanbanStockpile -->
     <li IfModActive="linnun.keepconverting">Mods/3461478214</li> <!-- Keep Converting -->
@@ -49,6 +52,7 @@
     <li IfModActive="mehni.numbers">Mods/1414302321</li> <!-- Numbers -->
     <li IfModActive="ogre.ogrestack">Mods/1447140290</li> <!-- OgreStack -->
     <li IfModActive="taranchuk.performanceoptimizer">Mods/2664723367</li> <!-- Performance Optimizer -->
+    <li IfModActive="ferny.perspectiveshift">Mods/3686618980</li> <!-- Perspective Shift -->
     <li IfModActive="fluffy.pharmacist">Mods/3527418098</li> <!-- Pharmacist: Represcribed -->
     <li IfModActive="mehni.pickupandhaul">Mods/1279012058</li> <!-- Pick Up And Haul -->
     <li IfModActive="primitivecore.velcroboy333">Mods/2877845748</li> <!-- Primitive Core -->
@@ -65,9 +69,12 @@
     <li IfModActive="uuugggg.replacestuff">Mods/1372003680</li> <!-- Replace Stuff -->
     <li IfModActive="petetimessix.researchreinvented">Mods/2868392160</li> <!-- Research Reinvented -->
     <li IfModActive="avilmask.researchwhatever">Mods/2552092060</li> <!-- Research Whatever -->
+    <li IfModActive="ferny.resourcedeliveryhelper">Mods/3696859196</li> <!-- Resource Delivery Helper -->
+    <li IfModActive="sihv.rombones">Mods/1180573408</li> <!-- Rim of Madness - Bones -->
     <li IfModActive="telardo.romanceontherim">Mods/2654432921</li> <!-- Romance On The Rim -->
     <li IfModActive="esvn.rpgdialog">Mods/3547971440</li> <!-- RPG Dialog -->
     <li IfModActive="sandy.rpgstyleinventory.avilmask.revamped">Mods/2478833213</li> <!-- RPG Style Inventory Revamped -->
+    <li IfModActive="roolo.runandgun">Mods/1204108550</li> <!-- RunAndGun -->
     <li IfModActive="memegoddess.runandgun">Mods/3562365100</li> <!-- RunAndGun - Continued -->
     <li IfModActive="memegoddess.searchanddestroy">Mods/3232242247</li> <!-- Search and Destroy (Continued) -->
     <li IfModActive="avilmask.selfdyeing">Mods/2562859859</li> <!-- Self Dyeing -->
@@ -76,6 +83,7 @@
     <li IfModActive="sanguo.giantcreatureframework.valstrax">Mods/3846640934</li> <!-- Sky Render-Valstrax -->
     <li IfModActive="sarg.smartspeed">Mods/1504723424</li> <!-- Smart Speed -->
     <li IfModActive="marvinkosh.sometimesraidsgowrong">Mods/1551336515</li> <!-- Sometimes Raids Go Wrong -->
+    <li IfModActive="balistafreak.standalonehotspring">Mods/2205980094</li> <!-- Standalone Hot Spring -->
     <li IfModActive="scherub.stonecuttingextended">Mods/2571676542</li> <!-- Stonecutting Extended -->
     <li IfModActive="divinorium.taintedrenaming">Mods/2021251001</li> <!-- Tainted Renaming -->
     <li IfModActive="uuugggg.tdfindlib">Mods/2895299310</li> <!-- TD Find Lib -->
@@ -106,6 +114,7 @@
     <li IfModActive="grizzlemethis.tradingspot.rw">Mods/2874517333</li> <!-- [GMT] Trading Spot -->
     <li IfModActive="mingtuwuxiang.fishingdecorative">Mods/2981211719</li> <!-- [MUS]捕鱼装饰 FishingDecorative -->
     <li IfModActive="nals.facialanimation">Mods/1635901197</li> <!-- [NL] Facial Animation - WIP -->
+    <li IfModActive="rh2.faction.void">Mods/2883208829</li> <!-- [RH2] Faction: V.O.I.D. -->
     <li IfModActive="sbz.neatstoragefridge">Mods/3486264784</li> <!-- [sbz] Fridge -->
     <li IfModActive="sbz.neatstorage">Mods/3416243474</li> <!-- [sbz] Neat Storage -->
     <li IfModActive="adaptive.storage.framework">Mods/3033901359</li> <!-- Adaptive Storage Framework -->
@@ -127,6 +136,7 @@
     <li IfModActive="zeracronius.dynamictradeinterface">Mods/3020706506</li> <!-- Dynamic Trade Interface -->
     <li IfModActive="uuugggg.everybodygetsone">Mods/1687566130</li> <!-- Everybody Gets One -->
     <li IfModActive="fluffy.followme">Mods/3382255579</li> <!-- Follow Me -->
+    <li IfModActive="argon.cauldronmod">Mods/3183796016</li> <!-- Food Pot: Perpetual stew -->
     <li IfModActive="avilmask.grazinglands">Mods/1770268130</li> <!-- Grazing Lands -->
     <li IfModActive="poupun.guildfactionaddon">Mods/3718568958</li> <!-- GUILD FACTION ADD-ON - Isekai RPG Leveling -->
     <li IfModActive="automatic.gunplay">Mods/2034896549</li> <!-- Gunplay -->
@@ -134,6 +144,7 @@
     <li IfModActive="orion.hospitality">Mods/753498552</li> <!-- Hospitality -->
     <li IfModActive="unlimitedhugs.hugslib">Mods/818773962</li> <!-- HugsLib -->
     <li IfModActive="haecriver.injuredcarry">Mods/2413690575</li> <!-- Injured Carry -->
+    <li IfModActive="jellycreative.isekaileveling">Mods/3657580708</li> <!-- ISEKAI RPG LEVELING -->
     <li IfModActive="jecrell.jecstools">Mods/932008009</li> <!-- JecsTools -->
     <li IfModActive="ubergarm.kanbanstockpile">Mods/2287142613</li> <!-- KanbanStockpile -->
     <li IfModActive="linnun.keepconverting">Mods/3461478214</li> <!-- Keep Converting -->
@@ -150,6 +161,7 @@
     <li IfModActive="mehni.numbers">Mods/1414302321</li> <!-- Numbers -->
     <li IfModActive="ogre.ogrestack">Mods/1447140290</li> <!-- OgreStack -->
     <li IfModActive="taranchuk.performanceoptimizer">Mods/2664723367</li> <!-- Performance Optimizer -->
+    <li IfModActive="ferny.perspectiveshift">Mods/3686618980</li> <!-- Perspective Shift -->
     <li IfModActive="fluffy.pharmacist">Mods/3527418098</li> <!-- Pharmacist: Represcribed -->
     <li IfModActive="mehni.pickupandhaul">Mods/1279012058</li> <!-- Pick Up And Haul -->
     <li IfModActive="primitivecore.velcroboy333">Mods/2877845748</li> <!-- Primitive Core -->
@@ -166,9 +178,12 @@
     <li IfModActive="uuugggg.replacestuff">Mods/1372003680</li> <!-- Replace Stuff -->
     <li IfModActive="petetimessix.researchreinvented">Mods/2868392160</li> <!-- Research Reinvented -->
     <li IfModActive="avilmask.researchwhatever">Mods/2552092060</li> <!-- Research Whatever -->
+    <li IfModActive="ferny.resourcedeliveryhelper">Mods/3696859196</li> <!-- Resource Delivery Helper -->
+    <li IfModActive="sihv.rombones">Mods/1180573408</li> <!-- Rim of Madness - Bones -->
     <li IfModActive="telardo.romanceontherim">Mods/2654432921</li> <!-- Romance On The Rim -->
     <li IfModActive="esvn.rpgdialog">Mods/3547971440</li> <!-- RPG Dialog -->
     <li IfModActive="sandy.rpgstyleinventory.avilmask.revamped">Mods/2478833213</li> <!-- RPG Style Inventory Revamped -->
+    <li IfModActive="roolo.runandgun">Mods/1204108550</li> <!-- RunAndGun -->
     <li IfModActive="memegoddess.runandgun">Mods/3562365100</li> <!-- RunAndGun - Continued -->
     <li IfModActive="memegoddess.searchanddestroy">Mods/3232242247</li> <!-- Search and Destroy (Continued) -->
     <li IfModActive="avilmask.selfdyeing">Mods/2562859859</li> <!-- Self Dyeing -->
@@ -177,6 +192,7 @@
     <li IfModActive="sanguo.giantcreatureframework.valstrax">Mods/3846640934</li> <!-- Sky Render-Valstrax -->
     <li IfModActive="sarg.smartspeed">Mods/1504723424</li> <!-- Smart Speed -->
     <li IfModActive="marvinkosh.sometimesraidsgowrong">Mods/1551336515</li> <!-- Sometimes Raids Go Wrong -->
+    <li IfModActive="balistafreak.standalonehotspring">Mods/2205980094</li> <!-- Standalone Hot Spring -->
     <li IfModActive="scherub.stonecuttingextended">Mods/2571676542</li> <!-- Stonecutting Extended -->
     <li IfModActive="divinorium.taintedrenaming">Mods/2021251001</li> <!-- Tainted Renaming -->
     <li IfModActive="uuugggg.tdfindlib">Mods/2895299310</li> <!-- TD Find Lib -->
@@ -207,6 +223,7 @@
     <li IfModActive="grizzlemethis.tradingspot.rw">Mods/2874517333</li> <!-- [GMT] Trading Spot -->
     <li IfModActive="mingtuwuxiang.fishingdecorative">Mods/2981211719</li> <!-- [MUS]捕鱼装饰 FishingDecorative -->
     <li IfModActive="nals.facialanimation">Mods/1635901197</li> <!-- [NL] Facial Animation - WIP -->
+    <li IfModActive="rh2.faction.void">Mods/2883208829</li> <!-- [RH2] Faction: V.O.I.D. -->
     <li IfModActive="sbz.neatstoragefridge">Mods/3486264784</li> <!-- [sbz] Fridge -->
     <li IfModActive="sbz.neatstorage">Mods/3416243474</li> <!-- [sbz] Neat Storage -->
     <li IfModActive="adaptive.storage.framework">Mods/3033901359</li> <!-- Adaptive Storage Framework -->
@@ -228,6 +245,7 @@
     <li IfModActive="zeracronius.dynamictradeinterface">Mods/3020706506</li> <!-- Dynamic Trade Interface -->
     <li IfModActive="uuugggg.everybodygetsone">Mods/1687566130</li> <!-- Everybody Gets One -->
     <li IfModActive="fluffy.followme">Mods/3382255579</li> <!-- Follow Me -->
+    <li IfModActive="argon.cauldronmod">Mods/3183796016</li> <!-- Food Pot: Perpetual stew -->
     <li IfModActive="avilmask.grazinglands">Mods/1770268130</li> <!-- Grazing Lands -->
     <li IfModActive="poupun.guildfactionaddon">Mods/3718568958</li> <!-- GUILD FACTION ADD-ON - Isekai RPG Leveling -->
     <li IfModActive="automatic.gunplay">Mods/2034896549</li> <!-- Gunplay -->
@@ -235,6 +253,7 @@
     <li IfModActive="orion.hospitality">Mods/753498552</li> <!-- Hospitality -->
     <li IfModActive="unlimitedhugs.hugslib">Mods/818773962</li> <!-- HugsLib -->
     <li IfModActive="haecriver.injuredcarry">Mods/2413690575</li> <!-- Injured Carry -->
+    <li IfModActive="jellycreative.isekaileveling">Mods/3657580708</li> <!-- ISEKAI RPG LEVELING -->
     <li IfModActive="jecrell.jecstools">Mods/932008009</li> <!-- JecsTools -->
     <li IfModActive="ubergarm.kanbanstockpile">Mods/2287142613</li> <!-- KanbanStockpile -->
     <li IfModActive="linnun.keepconverting">Mods/3461478214</li> <!-- Keep Converting -->
@@ -251,6 +270,7 @@
     <li IfModActive="mehni.numbers">Mods/1414302321</li> <!-- Numbers -->
     <li IfModActive="ogre.ogrestack">Mods/1447140290</li> <!-- OgreStack -->
     <li IfModActive="taranchuk.performanceoptimizer">Mods/2664723367</li> <!-- Performance Optimizer -->
+    <li IfModActive="ferny.perspectiveshift">Mods/3686618980</li> <!-- Perspective Shift -->
     <li IfModActive="fluffy.pharmacist">Mods/3527418098</li> <!-- Pharmacist: Represcribed -->
     <li IfModActive="mehni.pickupandhaul">Mods/1279012058</li> <!-- Pick Up And Haul -->
     <li IfModActive="primitivecore.velcroboy333">Mods/2877845748</li> <!-- Primitive Core -->
@@ -267,9 +287,12 @@
     <li IfModActive="uuugggg.replacestuff">Mods/1372003680</li> <!-- Replace Stuff -->
     <li IfModActive="petetimessix.researchreinvented">Mods/2868392160</li> <!-- Research Reinvented -->
     <li IfModActive="avilmask.researchwhatever">Mods/2552092060</li> <!-- Research Whatever -->
+    <li IfModActive="ferny.resourcedeliveryhelper">Mods/3696859196</li> <!-- Resource Delivery Helper -->
+    <li IfModActive="sihv.rombones">Mods/1180573408</li> <!-- Rim of Madness - Bones -->
     <li IfModActive="telardo.romanceontherim">Mods/2654432921</li> <!-- Romance On The Rim -->
     <li IfModActive="esvn.rpgdialog">Mods/3547971440</li> <!-- RPG Dialog -->
     <li IfModActive="sandy.rpgstyleinventory.avilmask.revamped">Mods/2478833213</li> <!-- RPG Style Inventory Revamped -->
+    <li IfModActive="roolo.runandgun">Mods/1204108550</li> <!-- RunAndGun -->
     <li IfModActive="memegoddess.runandgun">Mods/3562365100</li> <!-- RunAndGun - Continued -->
     <li IfModActive="memegoddess.searchanddestroy">Mods/3232242247</li> <!-- Search and Destroy (Continued) -->
     <li IfModActive="avilmask.selfdyeing">Mods/2562859859</li> <!-- Self Dyeing -->
@@ -278,6 +301,7 @@
     <li IfModActive="sanguo.giantcreatureframework.valstrax">Mods/3846640934</li> <!-- Sky Render-Valstrax -->
     <li IfModActive="sarg.smartspeed">Mods/1504723424</li> <!-- Smart Speed -->
     <li IfModActive="marvinkosh.sometimesraidsgowrong">Mods/1551336515</li> <!-- Sometimes Raids Go Wrong -->
+    <li IfModActive="balistafreak.standalonehotspring">Mods/2205980094</li> <!-- Standalone Hot Spring -->
     <li IfModActive="scherub.stonecuttingextended">Mods/2571676542</li> <!-- Stonecutting Extended -->
     <li IfModActive="divinorium.taintedrenaming">Mods/2021251001</li> <!-- Tainted Renaming -->
     <li IfModActive="uuugggg.tdfindlib">Mods/2895299310</li> <!-- TD Find Lib -->

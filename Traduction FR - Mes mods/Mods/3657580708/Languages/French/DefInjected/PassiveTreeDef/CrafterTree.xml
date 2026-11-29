@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PassiveTree_Crafter.label>Artisan</PassiveTree_Crafter.label>
+  <PassiveTree_Crafter.nodes.0.label>Éveil de l'artisan</PassiveTree_Crafter.nodes.0.label>
+  <PassiveTree_Crafter.nodes.0.description>Vous voyez le potentiel caché de chaque matière première. Là où d'autres voient de la pierre, vous voyez une forteresse. Là où ils voient du minerai, vous voyez une lame d'exception. Aujourd'hui, vos mains commencent à se souvenir de talents d'une autre vie.</PassiveTree_Crafter.nodes.0.description>
+  <PassiveTree_Crafter.nodes.1.label>Mains sûres</PassiveTree_Crafter.nodes.1.label>
+  <PassiveTree_Crafter.nodes.2.label>Gestes rodés</PassiveTree_Crafter.nodes.2.label>
+  <PassiveTree_Crafter.nodes.3.label>Maître artisan</PassiveTree_Crafter.nodes.3.label>
+  <PassiveTree_Crafter.nodes.3.description>Vos mains se meuvent avec une précision presque surnaturelle. Chaque assemblage, chaque coupe, chaque point tombe exactement où il faut. Les matériaux semblent coopérer avec vos intentions — le bois plie sans se fendre, le métal se plie sans se fissurer. Les autres vous regardent travailler en se demandant si vous l'avez déjà fait mille fois.</PassiveTree_Crafter.nodes.3.description>
+  <PassiveTree_Crafter.nodes.4.label>Technique raffinée</PassiveTree_Crafter.nodes.4.label>
+  <PassiveTree_Crafter.nodes.5.label>Assemblage fluide</PassiveTree_Crafter.nodes.5.label>
+  <PassiveTree_Crafter.nodes.6.label>Procédé efficace</PassiveTree_Crafter.nodes.6.label>
+  <PassiveTree_Crafter.nodes.6.description>Vous avez optimisé chaque étape de votre travail au point qu'aucun geste n'est gaspillé. Les matériaux traversent votre établi en un flot continu de création. Ce qui prend une heure aux autres, vous le faites en quelques minutes — avec des résultats toujours supérieurs.</PassiveTree_Crafter.nodes.6.description>
+  <PassiveTree_Crafter.nodes.7.label>Forme inégalée</PassiveTree_Crafter.nodes.7.label>
+  <PassiveTree_Crafter.nodes.8.label>Artisan suprême</PassiveTree_Crafter.nodes.8.label>
+  <PassiveTree_Crafter.nodes.8.description>Vous avez dépassé la frontière entre artisanat et art. Chaque création qui sort de vos mains témoigne d'une maîtrise absolue — fonctionnelle, belle et faite pour durer. Votre atelier est un temple de la productivité, et vous en êtes le grand prêtre.\n\nCONTREPARTIE : le dévouement total à l'artisanat laisse peu d'énergie pour la vitesse.</PassiveTree_Crafter.nodes.8.description>
+  <PassiveTree_Crafter.nodes.9.label>Élève enthousiaste</PassiveTree_Crafter.nodes.9.label>
+  <PassiveTree_Crafter.nodes.10.label>Formation croisée</PassiveTree_Crafter.nodes.10.label>
+  <PassiveTree_Crafter.nodes.11.label>Apprentissage rapide</PassiveTree_Crafter.nodes.11.label>
+  <PassiveTree_Crafter.nodes.11.description>Le savoir s'accroche à vous comme la limaille à un aimant. Des techniques complexes qui bloquent les autres pendant des semaines deviennent claires après une seule démonstration. Votre esprit répertorie chaque méthode, chaque raccourci, chaque astuce — une bibliothèque d'expertise qui ne cesse de grandir.</PassiveTree_Crafter.nodes.11.description>
+  <PassiveTree_Crafter.nodes.12.label>Esprit curieux</PassiveTree_Crafter.nodes.12.label>
+  <PassiveTree_Crafter.nodes.13.label>Pensée analytique</PassiveTree_Crafter.nodes.13.label>
+  <PassiveTree_Crafter.nodes.14.label>Eurêka</PassiveTree_Crafter.nodes.14.label>
+  <PassiveTree_Crafter.nodes.14.description>Les percées ne vous viennent pas par de fastidieux essais, mais par de soudains éclairs de génie. Vous voyez des liens entre des domaines que d'autres ne remarquent pas — la métallurgie éclaire l'électronique, la biologie inspire l'architecture. Chaque découverte en entraîne une autre.</PassiveTree_Crafter.nodes.14.description>
+  <PassiveTree_Crafter.nodes.15.label>Analyse approfondie</PassiveTree_Crafter.nodes.15.label>
+  <PassiveTree_Crafter.nodes.16.label>Maîtrise technique</PassiveTree_Crafter.nodes.16.label>
+  <PassiveTree_Crafter.nodes.17.label>Innovation</PassiveTree_Crafter.nodes.17.label>
+  <PassiveTree_Crafter.nodes.17.description>Vous ne suivez pas seulement les plans — vous les améliorez. Chaque conception qui passe entre vos mains en ressort meilleure, plus efficace, plus élégante. Vos modifications finissent par devenir la norme, vos raccourcis la nouvelle orthodoxie.</PassiveTree_Crafter.nodes.17.description>
+  <PassiveTree_Crafter.nodes.18.label>Changement de paradigme</PassiveTree_Crafter.nodes.18.label>
+  <PassiveTree_Crafter.nodes.19.label>Grand architecte</PassiveTree_Crafter.nodes.19.label>
+  <PassiveTree_Crafter.nodes.19.description>Votre intellect a atteint un niveau où l'invention ne demande aucun effort. Les mécanismes complexes se déplient dans votre esprit comme des origamis — vous voyez la solution avant de comprendre le problème. Ce que vous créez repousse les limites de ce que l'on croyait possible sur ce monde.\n\nCONTREPARTIE : une concentration de génie se paie en conscience sociale.</PassiveTree_Crafter.nodes.19.description>
+  <PassiveTree_Crafter.nodes.20.label>Théorie pratique</PassiveTree_Crafter.nodes.20.label>
+  <PassiveTree_Crafter.nodes.21.label>Optimisation des ressources</PassiveTree_Crafter.nodes.21.label>
+  <PassiveTree_Crafter.nodes.22.label>Théorie appliquée</PassiveTree_Crafter.nodes.22.label>
+  <PassiveTree_Crafter.nodes.22.description>L'écart entre théorie et pratique a disparu pour vous. Chaque percée de recherche se traduit immédiatement en améliorations concrètes à l'établi. Vos prototypes fonctionnent du premier coup, car vous avez déjà résolu chaque problème dans votre tête.</PassiveTree_Crafter.nodes.22.description>
+  <PassiveTree_Crafter.nodes.23.label>Dos solide</PassiveTree_Crafter.nodes.23.label>
+  <PassiveTree_Crafter.nodes.24.label>Rythme régulier</PassiveTree_Crafter.nodes.24.label>
+  <PassiveTree_Crafter.nodes.25.label>Travailleur infatigable</PassiveTree_Crafter.nodes.25.label>
+  <PassiveTree_Crafter.nodes.25.description>La fatigue est devenue pour vous une chose avec laquelle négocier plutôt qu'obéir. Votre corps s'est habitué aux longues heures à la forge et à l'établi — des muscles qui crampaient après une heure vous portent désormais sans broncher pendant des journées entières de fabrication.</PassiveTree_Crafter.nodes.25.description>
+  <PassiveTree_Crafter.nodes.26.label>Concentration endurante</PassiveTree_Crafter.nodes.26.label>
+  <PassiveTree_Crafter.nodes.27.label>Mule de bât</PassiveTree_Crafter.nodes.27.label>
+  <PassiveTree_Crafter.nodes.28.label>Constitution de fer</PassiveTree_Crafter.nodes.28.label>
+  <PassiveTree_Crafter.nodes.28.description>Votre corps est devenu une machine conçue pour une production soutenue. Le sommeil vous restaure en deux fois moins de temps, et vous transportez des charges qui feraient chanceler deux colons ordinaires. La chaleur de la forge, la poussière de l'atelier, l'obscurité de la mine — rien ne vous ralentit.</PassiveTree_Crafter.nodes.28.description>
+  <PassiveTree_Crafter.nodes.29.label>Inépuisable</PassiveTree_Crafter.nodes.29.label>
+  <PassiveTree_Crafter.nodes.30.label>Mouvement perpétuel</PassiveTree_Crafter.nodes.30.label>
+  <PassiveTree_Crafter.nodes.30.description>Vous êtes un moteur vivant de productivité. Là où d'autres s'effondrent d'épuisement, vous passez simplement à une autre tâche. Votre endurance est légendaire — les colons racontent la fois où vous avez travaillé trois jours d'affilée sans dormir et obtenu de meilleurs résultats que quiconque en une semaine.\n\nCONTREPARTIE : votre éthique de travail obsessionnelle laisse peu de place à l'entraînement au combat.</PassiveTree_Crafter.nodes.30.description>
+  <PassiveTree_Crafter.nodes.31.label>Porteur de charges</PassiveTree_Crafter.nodes.31.label>
+  <PassiveTree_Crafter.nodes.32.label>Foulée du coursier</PassiveTree_Crafter.nodes.32.label>
+  <PassiveTree_Crafter.nodes.33.label>Bête de somme</PassiveTree_Crafter.nodes.33.label>
+  <PassiveTree_Crafter.nodes.33.description>Vous portez des charges qui feraient plier un muffalo et vous déplacez assez vite pour rendre jaloux les robots transporteurs. Les matières premières volent presque de la zone de stockage à l'établi quand vous êtes de service — et vous ne semblez jamais vous en lasser.</PassiveTree_Crafter.nodes.33.description>
+  <PassiveTree_Crafter.nodes.34.label>Main verte</PassiveTree_Crafter.nodes.34.label>
+  <PassiveTree_Crafter.nodes.35.label>Récolte soigneuse</PassiveTree_Crafter.nodes.35.label>
+  <PassiveTree_Crafter.nodes.36.label>Générosité de la nature</PassiveTree_Crafter.nodes.36.label>
+  <PassiveTree_Crafter.nodes.36.description>La terre vous livre volontiers ses trésors. Les plantes poussent plus généreusement, les animaux produisent davantage, et les ressources semblent se multiplier sous votre gestion attentive. Vous comprenez le rythme de la croissance et de la récolte — et ne prenez jamais plus que ce que la terre peut donner.</PassiveTree_Crafter.nodes.36.description>
+  <PassiveTree_Crafter.nodes.37.label>Champs abondants</PassiveTree_Crafter.nodes.37.label>
+  <PassiveTree_Crafter.nodes.38.label>Murmureur des animaux</PassiveTree_Crafter.nodes.38.label>
+  <PassiveTree_Crafter.nodes.39.label>Récolte abondante</PassiveTree_Crafter.nodes.39.label>
+  <PassiveTree_Crafter.nodes.39.description>Sous vos soins, chaque champ déborde de récoltes et chaque pâturage regorge de bétail en bonne santé. Vous avez appris à lire des signes subtils dans le sol et la météo que d'autres ignorent, adaptant vos méthodes pour tirer le maximum de chaque saison.</PassiveTree_Crafter.nodes.39.description>
+  <PassiveTree_Crafter.nodes.40.label>Réserves débordantes</PassiveTree_Crafter.nodes.40.label>
+  <PassiveTree_Crafter.nodes.41.label>Corne d'abondance</PassiveTree_Crafter.nodes.41.label>
+  <PassiveTree_Crafter.nodes.41.description>Vous êtes l'incarnation de l'abondance. Chaque animal dont vous prenez soin produit au-delà de ses limites naturelles, chaque plante que vous entretenez pousse comme bénie par un dieu oublié des moissons. Les réserves de la colonie débordent de votre travail — la famine perd tout son sens quand vous êtes là.\n\nCONTREPARTIE : votre lien profond avec la nature laisse moins de place à la recherche pure.</PassiveTree_Crafter.nodes.41.description>
+  <PassiveTree_Crafter.nodes.42.label>Toucher délicat</PassiveTree_Crafter.nodes.42.label>
+  <PassiveTree_Crafter.nodes.43.label>Esprit de troupeau</PassiveTree_Crafter.nodes.43.label>
+  <PassiveTree_Crafter.nodes.44.label>Maître des bêtes</PassiveTree_Crafter.nodes.44.label>
+  <PassiveTree_Crafter.nodes.44.description>Les animaux vous obéissent avec un empressement presque troublant. Des créatures sauvages qui grognent sur les autres s'approchent de vous avec curiosité, et des bêtes dressées accomplissent sous votre direction des exploits que leurs dresseurs croyaient impossibles. Votre lien avec la faune va au-delà du langage.</PassiveTree_Crafter.nodes.44.description>
+  <PassiveTree_Crafter.nodes.45.label>Atelier intérieur</PassiveTree_Crafter.nodes.45.label>
+  <PassiveTree_Crafter.nodes.46.label>Mémoire des matériaux</PassiveTree_Crafter.nodes.46.label>
+  <PassiveTree_Crafter.nodes.47.label>Œil d'apprenti</PassiveTree_Crafter.nodes.47.label>
+  <PassiveTree_Crafter.nodes.47.description>Vous commencez à percevoir le langage caché des matériaux — le grain du bois, la trempe de l'acier, la trame du tissu. Votre expérience en artisanat amplifie directement votre vitesse de travail grâce à une compréhension instinctive qui dépasse la simple technique.\n\n[PALIER DE SPÉCIFICITÉ 1] : jusqu'à +15 % de vitesse de travail à Artisanat 20.</PassiveTree_Crafter.nodes.47.description>
+  <PassiveTree_Crafter.nodes.48.label>Main du compagnon</PassiveTree_Crafter.nodes.48.label>
+  <PassiveTree_Crafter.nodes.48.description>[PALIER DE SPÉCIFICITÉ 2] : jusqu'à +30 % de vitesse de travail à Artisanat 20.</PassiveTree_Crafter.nodes.48.description>
+  <PassiveTree_Crafter.nodes.49.label>Toucher du maître</PassiveTree_Crafter.nodes.49.label>
+  <PassiveTree_Crafter.nodes.49.description>[PALIER DE SPÉCIFICITÉ 3] : jusqu'à +50 % de vitesse de travail à Artisanat 20.</PassiveTree_Crafter.nodes.49.description>
+  <PassiveTree_Crafter.nodes.50.label>Grand maître</PassiveTree_Crafter.nodes.50.label>
+  <PassiveTree_Crafter.nodes.50.description>Vous avez atteint la synthèse ultime du talent et de la clairvoyance. Vos mains bougent avec une intention qui dépasse la pensée consciente — chaque création porte toute la profondeur de votre expérience. À Artisanat 20, le monde se plie à votre ouvrage comme l'argile au tour du potier.\n\n[PALIER DE SPÉCIFICITÉ 4] : jusqu'à +75 % de vitesse de travail à Artisanat 20. Le sommet de l'artisanat.</PassiveTree_Crafter.nodes.50.description>
+  <PassiveTree_Crafter.nodes.51.label>Sagesse de la forge</PassiveTree_Crafter.nodes.51.label>
+  <PassiveTree_Crafter.nodes.52.label>Conception inspirée</PassiveTree_Crafter.nodes.52.label>
+  <PassiveTree_Crafter.nodes.53.label>Artisanat soutenu</PassiveTree_Crafter.nodes.53.label>
+  <PassiveTree_Crafter.nodes.54.label>Recherche de terrain</PassiveTree_Crafter.nodes.54.label>
+  <PassiveTree_Crafter.nodes.55.label>Mains travailleuses</PassiveTree_Crafter.nodes.55.label>
+</LanguageData>

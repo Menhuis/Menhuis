@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MakeBoneChina.label>fabriquer de la cendre d'os</MakeBoneChina.label>
+  <MakeBoneChina.description>Fabriquer un lot de cendre d'os en brûlant des os à haute température.</MakeBoneChina.description>
+  <MakeBoneChina.jobString>Fabrique de la cendre d'os.</MakeBoneChina.jobString>
+  <MakeBonecrete.label>fabriquer du béton d'os</MakeBonecrete.label>
+  <MakeBonecrete.description>Fabriquer un lot de béton d'os en extrayant et raffinant l'hydroxyapatite des os.</MakeBonecrete.description>
+  <MakeBonecrete.jobString>Raffine du béton d'os.</MakeBonecrete.jobString>
+  <MakeBonePlastic.label>fabriquer du polymère calcique</MakeBonePlastic.label>
+  <MakeBonePlastic.description>Fabriquer un lot de polymère calcique en extrayant et raffinant l'hydroxyapatite et le stéarate de calcium des os.</MakeBonePlastic.description>
+  <MakeBonePlastic.jobString>fabrique du polymère calcique.</MakeBonePlastic.jobString>
+  <MakeBonePlasteel.label>fabriquer du plastacier à partir de calcium</MakeBonePlasteel.label>
+  <MakeBonePlasteel.description>Fabriquer du plastacier en raffinant et en alliant de l'acier avec du polymère calcique.</MakeBonePlasteel.description>
+  <MakeBonePlasteel.jobString>fabrique du plastacier.</MakeBonePlasteel.jobString>
+  <MakeMarrowFromBone.label>extraire la moelle osseuse</MakeMarrowFromBone.label>
+  <MakeMarrowFromBone.description>Casser des os pour atteindre la moelle à l'intérieur.</MakeMarrowFromBone.description>
+  <MakeMarrowFromBone.jobString>Extrait la moelle des os.</MakeMarrowFromBone.jobString>
+  <MakeGelatinFromMarrow.label>fabriquer de la gélatine</MakeGelatinFromMarrow.label>
+  <MakeGelatinFromMarrow.description>Faire bouillir de la moelle pour produire une délicieuse gélatine</MakeGelatinFromMarrow.description>
+  <MakeGelatinFromMarrow.jobString>Fabrique de la gélatine.</MakeGelatinFromMarrow.jobString>
+  <Make_ChemfuelFromBone.label>fabriquer du chimicarburant à partir d'os</Make_ChemfuelFromBone.label>
+  <Make_ChemfuelFromBone.description>Fabriquer un lot de chimicarburant en transformant des os en combustible fossile.</Make_ChemfuelFromBone.description>
+  <Make_ChemfuelFromBone.jobString>Raffine du chimicarburant à partir d'os.</Make_ChemfuelFromBone.jobString>
+</LanguageData>

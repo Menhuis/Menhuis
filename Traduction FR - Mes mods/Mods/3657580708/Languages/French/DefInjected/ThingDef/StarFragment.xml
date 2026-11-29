@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_StarFragment.label>fragment d'étoile</Isekai_StarFragment.label>
+  <Isekai_StarFragment.description>Un éclat cristallisé d'énergie stellaire, arraché à une créature puissante au moment de sa mort. Il chatoie d'une lumière froide et éthérée et résonne avec la constellation d'un aventurier isekai.\n\nAbsorber ce fragment donne 1 point d'étoile et 1 déblocage multiclasse, permettant à l'aventurier d'entrer dans un deuxième (ou troisième) arbre de classe de la constellation. Rarement disponible chez les marchands de produits exotiques.</Isekai_StarFragment.description>
+  <Isekai_StarFragment.comps.1.useLabel>Absorber le fragment d'étoile</Isekai_StarFragment.comps.1.useLabel>
+</LanguageData>

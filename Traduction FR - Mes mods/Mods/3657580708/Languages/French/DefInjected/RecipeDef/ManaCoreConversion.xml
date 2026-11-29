@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_SplitManaCore.label>diviser un noyau de mana</Isekai_SplitManaCore.label>
+  <Isekai_SplitManaCore.description>Briser 1 noyau de mana en 3 petits noyaux de mana. L'énergie totale ne change pas.</Isekai_SplitManaCore.description>
+  <Isekai_SplitManaCore.jobString>Divise un noyau de mana.</Isekai_SplitManaCore.jobString>
+  <Isekai_SplitBigManaCore.label>diviser un gros noyau de mana</Isekai_SplitBigManaCore.label>
+  <Isekai_SplitBigManaCore.description>Briser 1 gros noyau de mana en 10 petits noyaux de mana. L'énergie totale ne change pas.</Isekai_SplitBigManaCore.description>
+  <Isekai_SplitBigManaCore.jobString>Divise un gros noyau de mana.</Isekai_SplitBigManaCore.jobString>
+  <Isekai_SplitHugeManaCore.label>diviser un énorme noyau de mana</Isekai_SplitHugeManaCore.label>
+  <Isekai_SplitHugeManaCore.description>Briser 1 énorme noyau de mana en 30 petits noyaux de mana. L'énergie totale ne change pas.</Isekai_SplitHugeManaCore.description>
+  <Isekai_SplitHugeManaCore.jobString>Divise un énorme noyau de mana.</Isekai_SplitHugeManaCore.jobString>
+  <Isekai_SplitHugeToBigManaCore.label>diviser un énorme noyau de mana en gros</Isekai_SplitHugeToBigManaCore.label>
+  <Isekai_SplitHugeToBigManaCore.description>Briser 1 énorme noyau de mana en 3 gros noyaux de mana. L'énergie totale ne change pas.</Isekai_SplitHugeToBigManaCore.description>
+  <Isekai_SplitHugeToBigManaCore.jobString>Divise un énorme noyau de mana.</Isekai_SplitHugeToBigManaCore.jobString>
+  <Isekai_FuseManaCore.label>fusionner un noyau de mana</Isekai_FuseManaCore.label>
+  <Isekai_FuseManaCore.description>Fusionner 3 petits noyaux de mana en 1 noyau de mana. L'énergie totale ne change pas.</Isekai_FuseManaCore.description>
+  <Isekai_FuseManaCore.jobString>Fusionne des noyaux de mana.</Isekai_FuseManaCore.jobString>
+  <Isekai_FuseBigManaCore.label>fusionner un gros noyau de mana</Isekai_FuseBigManaCore.label>
+  <Isekai_FuseBigManaCore.description>Fusionner 10 petits noyaux de mana en 1 gros noyau de mana. L'énergie totale ne change pas.</Isekai_FuseBigManaCore.description>
+  <Isekai_FuseBigManaCore.jobString>Fusionne des noyaux de mana.</Isekai_FuseBigManaCore.jobString>
+  <Isekai_FuseHugeManaCore.label>fusionner un énorme noyau de mana</Isekai_FuseHugeManaCore.label>
+  <Isekai_FuseHugeManaCore.description>Fusionner 30 petits noyaux de mana en 1 énorme noyau de mana. L'énergie totale ne change pas.</Isekai_FuseHugeManaCore.description>
+  <Isekai_FuseHugeManaCore.jobString>Fusionne des noyaux de mana.</Isekai_FuseHugeManaCore.jobString>
+  <Isekai_FuseHugeFromBigManaCore.label>fusionner un énorme noyau de mana à partir de gros</Isekai_FuseHugeFromBigManaCore.label>
+  <Isekai_FuseHugeFromBigManaCore.description>Fusionner 3 gros noyaux de mana en 1 énorme noyau de mana. L'énergie totale ne change pas.</Isekai_FuseHugeFromBigManaCore.description>
+  <Isekai_FuseHugeFromBigManaCore.jobString>Fusionne des noyaux de mana.</Isekai_FuseHugeFromBigManaCore.jobString>
+</LanguageData>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_LevelUp.stages.0.label>de plus en plus fort</Isekai_LevelUp.stages.0.label>
+  <Isekai_LevelUp.stages.0.description>Je le sens. Je suis plus fort qu'hier.</Isekai_LevelUp.stages.0.description>
+  <Isekai_RankUp.stages.0.label>classé</Isekai_RankUp.stages.0.label>
+  <Isekai_RankUp.stages.0.description>J'ai officiellement reçu un rang. C'est un début.</Isekai_RankUp.stages.0.description>
+  <Isekai_RankUp.stages.1.label>passé au rang E</Isekai_RankUp.stages.1.label>
+  <Isekai_RankUp.stages.1.description>Rang E. Pas grand-chose, mais je grimpe.</Isekai_RankUp.stages.1.description>
+  <Isekai_RankUp.stages.2.label>passé au rang D</Isekai_RankUp.stages.2.label>
+  <Isekai_RankUp.stages.2.description>Rang D. Les gens commencent à me prendre au sérieux.</Isekai_RankUp.stages.2.description>
+  <Isekai_RankUp.stages.3.label>passé au rang C</Isekai_RankUp.stages.3.label>
+  <Isekai_RankUp.stages.3.description>Rang C. Je peux désormais tenir tête à la plupart des choses dehors.</Isekai_RankUp.stages.3.description>
+  <Isekai_RankUp.stages.4.label>passé au rang B</Isekai_RankUp.stages.4.label>
+  <Isekai_RankUp.stages.4.description>Rang B. Peu oseront désormais se mettre en travers de mon chemin.</Isekai_RankUp.stages.4.description>
+  <Isekai_RankUp.stages.5.label>passé au rang A</Isekai_RankUp.stages.5.label>
+  <Isekai_RankUp.stages.5.description>Rang A. Je suis parmi les plus forts que quiconque ici ait jamais vus.</Isekai_RankUp.stages.5.description>
+  <Isekai_RankUp.stages.6.label>élevé au rang S</Isekai_RankUp.stages.6.label>
+  <Isekai_RankUp.stages.6.description>Rang S. J'ai franchi un palier que la plupart ne verront même jamais.</Isekai_RankUp.stages.6.description>
+  <Isekai_RankUp.stages.7.label>élevé au rang SS</Isekai_RankUp.stages.7.label>
+  <Isekai_RankUp.stages.7.description>Rang SS. Des royaumes entreraient en guerre pour m'avoir.</Isekai_RankUp.stages.7.description>
+  <Isekai_RankUp.stages.8.label>élevé au rang SSS</Isekai_RankUp.stages.8.label>
+  <Isekai_RankUp.stages.8.description>Rang SSS. Presque rien au-dessus. J'ai atteint ce qu'on disait être le sommet de ce qu'un être vivant peut devenir.</Isekai_RankUp.stages.8.description>
+  <Isekai_RankUp.stages.9.label>devenu une menace mondiale</Isekai_RankUp.stages.9.label>
+  <Isekai_RankUp.stages.9.description>Rang Nation. Je ne suis plus une personne à leurs yeux. Je suis une chose autour de laquelle les nations planifient, et personne de vivant ne se tient là où je me tiens.</Isekai_RankUp.stages.9.description>
+  <Isekai_NodeUnlocked.stages.0.label>nouveau pouvoir éveillé</Isekai_NodeUnlocked.stages.0.label>
+  <Isekai_NodeUnlocked.stages.0.description>Une nouvelle étoile brille dans ma constellation. Je sens la puissance s'installer en moi.</Isekai_NodeUnlocked.stages.0.description>
+  <Isekai_PathFound.stages.0.label>a trouvé sa voie</Isekai_PathFound.stages.0.label>
+  <Isekai_PathFound.stages.0.description>Ma constellation s'est révélée. Pour la première fois, je sais exactement ce que je suis destiné à devenir.</Isekai_PathFound.stages.0.description>
+  <Isekai_StarTouched.stages.0.label>a touché les étoiles</Isekai_StarTouched.stages.0.label>
+  <Isekai_StarTouched.stages.0.description>Un fragment d'étoile tombée s'est dissous en moi. Des voies dont j'ignorais l'existence s'ouvrent désormais.</Isekai_StarTouched.stages.0.description>
+  <Isekai_ApexReached.stages.0.label>sommet de l'existence</Isekai_ApexReached.stages.0.label>
+  <Isekai_ApexReached.stages.0.description>Je me tiens au sommet. Dieux et rois sont désormais en dessous de moi. Rien en ce monde ne peut me menacer.</Isekai_ApexReached.stages.0.description>
+  <Isekai_NationAscended.stages.0.label>nous abritons une menace mondiale</Isekai_NationAscended.stages.0.label>
+  <Isekai_NationAscended.stages.0.description>L'un des nôtres a franchi une limite que personne ici n'avait jamais franchie. Quoi qu'il soit devenu, il est des nôtres, et chaque nation qui entendra son nom y réfléchira à deux fois avant de s'en prendre à cette colonie.</Isekai_NationAscended.stages.0.description>
+  <Isekai_GiantSlayer.stages.0.label>au-dessus de sa catégorie</Isekai_GiantSlayer.stages.0.label>
+  <Isekai_GiantSlayer.stages.0.description>C'était plus fort que moi, et c'est quand même tombé. Je suis capable de plus que je ne le pensais.</Isekai_GiantSlayer.stages.0.description>
+  <Isekai_GiantSlayer.stages.1.label>tueur de géants</Isekai_GiantSlayer.stages.1.label>
+  <Isekai_GiantSlayer.stages.1.description>Cette chose dépassait de loin mon rang et je l'ai tuée quand même. On en parlera longtemps.</Isekai_GiantSlayer.stages.1.description>
+  <Isekai_GiantSlayer.stages.2.label>a tué un monstre légendaire</Isekai_GiantSlayer.stages.2.label>
+  <Isekai_GiantSlayer.stages.2.description>Selon toutes les règles de ce monde, cette chose aurait dû me tuer. Elle ne l'a pas fait. Je suis devenu tout autre chose.</Isekai_GiantSlayer.stages.2.description>
+  <Isekai_SlewElite.stages.0.label>a tué une élite</Isekai_SlewElite.stages.0.label>
+  <Isekai_SlewElite.stages.0.description>Celle-là était un cran au-dessus des autres. L'abattre m'a fait du bien.</Isekai_SlewElite.stages.0.description>
+  <Isekai_BossSlain.stages.0.label>légende de la colonie</Isekai_BossSlain.stages.0.label>
+  <Isekai_BossSlain.stages.0.description>Nous l'avons tuée. La chose qu'on disait impossible à tuer. Nous raconterons cette histoire toute notre vie.</Isekai_BossSlain.stages.0.description>
+  <Isekai_FirstBlood.stages.0.label>premier sang</Isekai_FirstBlood.stages.0.label>
+  <Isekai_FirstBlood.stages.0.description>Ma première vraie victime. Le monde me semble plus net désormais.</Isekai_FirstBlood.stages.0.description>
+  <Isekai_Humiliated.stages.0.label>humilié</Isekai_Humiliated.stages.0.label>
+  <Isekai_Humiliated.stages.0.description>Quelque chose de rang inférieur m'a mis à terre. Je n'arrête pas de revoir la scène.</Isekai_Humiliated.stages.0.description>
+  <Isekai_Outclassed.stages.0.label>surclassé</Isekai_Outclassed.stages.0.label>
+  <Isekai_Outclassed.stages.0.description>Je n'ai jamais eu la moindre chance. Je dois devenir plus fort, sinon la prochaine fois je ne me réveillerai pas.</Isekai_Outclassed.stages.0.description>
+  <Isekai_CrushingPresence.stages.0.label>présence écrasante</Isekai_CrushingPresence.stages.0.label>
+  <Isekai_CrushingPresence.stages.0.description>Ils sont tombés sur place, simplement en étant près de moi. Voilà ce qu'on ressent avec le pouvoir.</Isekai_CrushingPresence.stages.0.description>
+  <Isekai_BrokenWill.stages.0.label>volonté brisée</Isekai_BrokenWill.stages.0.label>
+  <Isekai_BrokenWill.stages.0.description>Sa seule présence m'a écrasé jusqu'à l'inconscience. Je ne pouvais même pas bouger. Je ne me suis jamais senti aussi petit.</Isekai_BrokenWill.stages.0.description>
+  <Isekai_ForgeSuccess.stages.0.label>un bel affinage</Isekai_ForgeSuccess.stages.0.label>
+  <Isekai_ForgeSuccess.stages.0.description>Le métal a pris l'enchantement proprement. Beau travail.</Isekai_ForgeSuccess.stages.0.description>
+  <Isekai_ForgeSuccess.stages.1.label>chef-d'œuvre forgé</Isekai_ForgeSuccess.stages.1.label>
+  <Isekai_ForgeSuccess.stages.1.description>Cette pièce dépasse de loin tout ce que des mains ordinaires pourraient faire.</Isekai_ForgeSuccess.stages.1.description>
+  <Isekai_ForgeSuccess.stages.2.label>a forgé un chef-d'œuvre</Isekai_ForgeSuccess.stages.2.label>
+  <Isekai_ForgeSuccess.stages.2.description>J'ai créé quelque chose de légendaire. On se souviendra de qui l'a façonné.</Isekai_ForgeSuccess.stages.2.description>
+  <Isekai_ForgeDestroyed.stages.0.label>a ruiné mon trésor</Isekai_ForgeDestroyed.stages.0.label>
+  <Isekai_ForgeDestroyed.stages.0.description>Elle s'est brisée dans la forge. Tout ce que j'avais mis dans cette pièce, disparu en un instant.</Isekai_ForgeDestroyed.stages.0.description>
+  <Isekai_ForgeDowngrade.stages.0.label>affinage raté</Isekai_ForgeDowngrade.stages.0.label>
+  <Isekai_ForgeDowngrade.stages.0.description>L'enchantement a dérapé et emporté une partie du travail avec lui. Frustrant.</Isekai_ForgeDowngrade.stages.0.description>
+  <Isekai_RuneSocketed.stages.0.label>harmonie runique</Isekai_RuneSocketed.stages.0.label>
+  <Isekai_RuneSocketed.stages.0.description>La rune s'est logée dans le métal et s'est mise à bourdonner. Mon équipement m'appartient vraiment désormais.</Isekai_RuneSocketed.stages.0.description>
+  <Isekai_RuneShattered.stages.0.label>a brisé une rune</Isekai_RuneShattered.stages.0.label>
+  <Isekai_RuneShattered.stages.0.description>En la retirant, je l'ai détruite. Ce n'est pas facile à trouver.</Isekai_RuneShattered.stages.0.description>
+  <Isekai_WeaponMastery.stages.0.label>maîtrise d'arme</Isekai_WeaponMastery.stages.0.label>
+  <Isekai_WeaponMastery.stages.0.description>Mon arme n'est plus un outil. Elle bouge comme une partie de mon propre corps.</Isekai_WeaponMastery.stages.0.description>
+  <Isekai_QuestComplete.stages.0.label>contrat rempli</Isekai_QuestComplete.stages.0.label>
+  <Isekai_QuestComplete.stages.0.description>Travail terminé et paie correcte. Une bonne journée de travail.</Isekai_QuestComplete.stages.0.description>
+  <Isekai_QuestComplete.stages.1.label>un contrat difficile, rempli</Isekai_QuestComplete.stages.1.label>
+  <Isekai_QuestComplete.stages.1.description>Ce contrat aurait brisé un aventurier moindre. Il ne m'a pas brisé.</Isekai_QuestComplete.stages.1.description>
+  <Isekai_QuestComplete.stages.2.label>contrat légendaire rempli</Isekai_QuestComplete.stages.2.label>
+  <Isekai_QuestComplete.stages.2.description>On publie ce genre de contrats en s'attendant à ce que personne ne revienne. Je suis revenu.</Isekai_QuestComplete.stages.2.description>
+  <Isekai_QuestFailed.stages.0.label>contrat raté</Isekai_QuestFailed.stages.0.label>
+  <Isekai_QuestFailed.stages.0.description>J'ai accepté le travail et je n'ai pas pu le finir. Cette tache suit un aventurier.</Isekai_QuestFailed.stages.0.description>
+  <Isekai_BountyClaimed.stages.0.label>prime encaissée</Isekai_BountyClaimed.stages.0.label>
+  <Isekai_BountyClaimed.stages.0.description>Pisté, trouvé, tué, payé. Exactement comme ça doit se passer.</Isekai_BountyClaimed.stages.0.description>
+  <Isekai_LegendFallen.stages.0.label>l'un des forts est tombé</Isekai_LegendFallen.stages.0.label>
+  <Isekai_LegendFallen.stages.0.description>L'un de nos plus forts est mort. S'il a pu mourir, quelle chance avons-nous, nous autres ?</Isekai_LegendFallen.stages.0.description>
+  <Isekai_LegendFallen.stages.1.label>une légende est tombée</Isekai_LegendFallen.stages.1.label>
+  <Isekai_LegendFallen.stages.1.description>Ils étaient censés être intouchables. Les voir mourir nous a tous vidés de quelque chose.</Isekai_LegendFallen.stages.1.description>
+</LanguageData>

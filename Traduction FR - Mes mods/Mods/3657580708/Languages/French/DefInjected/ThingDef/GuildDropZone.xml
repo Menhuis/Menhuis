@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_GuildDropZone.label>zone de largage de la guilde</Isekai_GuildDropZone.label>
+  <Isekai_GuildDropZone.description>Une case marquée aux couleurs de la Guilde, gardée dégagée pour les livraisons par coursier.\n\nTant qu'une zone de largage existe dans votre colonie, la Guilde y livre directement les récompenses de quête par capsule au lieu de les laisser là où le contrat a été rempli — plus besoin de rapporter le butin à travers la carte du monde.\n\nSans zone de largage, les récompenses restent comme d'habitude à l'emplacement de la quête.</Isekai_GuildDropZone.description>
+</LanguageData>

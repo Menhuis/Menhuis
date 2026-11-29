@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_TitleRenown.stages.0.label>connu pour quelque chose</Isekai_TitleRenown.stages.0.label>
+  <Isekai_TitleRenown.stages.0.description>{0} a un nom pour ce qu'il fait. Moi, pas vraiment.</Isekai_TitleRenown.stages.0.description>
+  <Isekai_TitleRenown.stages.1.label>connu ailleurs</Isekai_TitleRenown.stages.1.label>
+  <Isekai_TitleRenown.stages.1.description>Des gens qui n'ont jamais rencontré {0} connaissent son nom. Ce n'est pas rien.</Isekai_TitleRenown.stages.1.description>
+  <Isekai_TitleRenown.stages.2.label>une légende vivante</Isekai_TitleRenown.stages.2.label>
+  <Isekai_TitleRenown.stages.2.description>{0} est ce que les gens veulent dire quand ils parlent du sommet d'une discipline. Et je me tiens juste à côté.</Isekai_TitleRenown.stages.2.description>
+  <Isekai_TitleRivalry.stages.0.label>rival dans le même art</Isekai_TitleRivalry.stages.0.label>
+  <Isekai_TitleRivalry.stages.0.description>{0} fait ce que je fais, à peu près aussi bien que moi. Un seul de nous deux sera celui qu'on nomme.</Isekai_TitleRivalry.stages.0.description>
+  <Isekai_TitleBearing.stages.0.label>reconnu</Isekai_TitleBearing.stages.0.label>
+  <Isekai_TitleBearing.stages.0.description>Je ne suis plus seulement compétent. Il existe un mot pour ce que je suis.</Isekai_TitleBearing.stages.0.description>
+  <Isekai_TitleBearing.stages.1.label>parmi les plus forts</Isekai_TitleBearing.stages.1.label>
+  <Isekai_TitleBearing.stages.1.description>Très peu de gens en vie peuvent faire ce que je fais. Je sais exactement où je me situe.</Isekai_TitleBearing.stages.1.description>
+  <Isekai_TitleBearing.stages.2.label>une puissance du monde</Isekai_TitleBearing.stages.2.label>
+  <Isekai_TitleBearing.stages.2.description>Ce que je suis devenu transforme tout ce vers quoi je me tourne. Peu de choses me troublent désormais.</Isekai_TitleBearing.stages.2.description>
+  <Isekai_TitleBearing.stages.3.label>le sommet</Isekai_TitleBearing.stages.3.label>
+  <Isekai_TitleBearing.stages.3.description>Il n'y a rien au-dessus. Plus rien à prouver, et plus personne à qui le prouver.</Isekai_TitleBearing.stages.3.description>
+</LanguageData>

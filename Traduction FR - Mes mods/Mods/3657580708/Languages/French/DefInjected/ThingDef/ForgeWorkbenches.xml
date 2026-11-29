@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_Forge.label>forge d'affinage</Isekai_Forge.label>
+  <Isekai_Forge.description>Une forge mystique imprégnée d'une énergie venue d'ailleurs. Elle sert à affiner armes et armures jusqu'à des niveaux de puissance extraordinaires, et à distiller les noyaux de mana en essence de mana pure.\n\nL'affinage renforce l'équipement de +1 à +10, avec un risque croissant aux niveaux élevés. Au-delà de +5, il faut de rares noyaux de renforcement et l'équipement risque d'être détruit en cas d'échec.</Isekai_Forge.description>
+  <Isekai_RunicStation.label>station runique</Isekai_RunicStation.label>
+  <Isekai_RunicStation.description>Un poste de travail arcanique gravé de runes anciennes. Il sert à fabriquer des runes magiques à partir d'essence de mana et à les sertir dans les armes et armures pour leur donner de puissants enchantements.\n\nLes armes peuvent porter jusqu'à 2 runes, les armures jusqu'à 3. Retirer une rune sertie la détruit.</Isekai_RunicStation.description>
+</LanguageData>

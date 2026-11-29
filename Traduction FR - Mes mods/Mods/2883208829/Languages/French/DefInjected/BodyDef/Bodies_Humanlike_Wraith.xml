@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_N4Mutant_Wraith.label>corps de mutant N4</RH_N4Mutant_Wraith.label>
+  <RH_N4Mutant_Wraith.corePart.parts.6.customLabel>poumon gauche</RH_N4Mutant_Wraith.corePart.parts.6.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.7.customLabel>poumon droit</RH_N4Mutant_Wraith.corePart.parts.7.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.8.customLabel>rein gauche</RH_N4Mutant_Wraith.corePart.parts.8.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.9.customLabel>rein droit</RH_N4Mutant_Wraith.corePart.parts.9.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.11.parts.0.parts.1.customLabel>œil gauche</RH_N4Mutant_Wraith.corePart.parts.11.parts.0.parts.1.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.11.parts.0.parts.2.customLabel>œil droit</RH_N4Mutant_Wraith.corePart.parts.11.parts.0.parts.2.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.11.parts.0.parts.3.customLabel>oreille gauche</RH_N4Mutant_Wraith.corePart.parts.11.parts.0.parts.3.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.11.parts.0.parts.4.customLabel>oreille droite</RH_N4Mutant_Wraith.corePart.parts.11.parts.0.parts.4.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.12.customLabel>épaule gauche</RH_N4Mutant_Wraith.corePart.parts.12.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.12.parts.0.customLabel>clavicule gauche</RH_N4Mutant_Wraith.corePart.parts.12.parts.0.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.12.parts.1.customLabel>bras gauche</RH_N4Mutant_Wraith.corePart.parts.12.parts.1.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.0.customLabel>humérus gauche</RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.0.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.1.customLabel>radius gauche</RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.1.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.2.customLabel>main gauche</RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.2.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.2.parts.0.customLabel>auriculaire gauche</RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.2.parts.0.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.2.parts.1.customLabel>annulaire gauche</RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.2.parts.1.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.2.parts.2.customLabel>majeur gauche</RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.2.parts.2.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.2.parts.3.customLabel>index gauche</RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.2.parts.3.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.2.parts.4.customLabel>pouce gauche</RH_N4Mutant_Wraith.corePart.parts.12.parts.1.parts.2.parts.4.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.13.customLabel>épaule droite</RH_N4Mutant_Wraith.corePart.parts.13.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.13.parts.0.customLabel>clavicule droite</RH_N4Mutant_Wraith.corePart.parts.13.parts.0.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.13.parts.1.customLabel>bras droit</RH_N4Mutant_Wraith.corePart.parts.13.parts.1.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.0.customLabel>humérus droit</RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.0.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.1.customLabel>radius droit</RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.1.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.2.customLabel>main droite</RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.2.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.2.parts.0.customLabel>auriculaire droit</RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.2.parts.0.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.2.parts.1.customLabel>annulaire droit</RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.2.parts.1.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.2.parts.2.customLabel>majeur droit</RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.2.parts.2.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.2.parts.3.customLabel>index droit</RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.2.parts.3.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.2.parts.4.customLabel>pouce droit</RH_N4Mutant_Wraith.corePart.parts.13.parts.1.parts.2.parts.4.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.15.customLabel>jambe gauche</RH_N4Mutant_Wraith.corePart.parts.15.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.15.parts.0.customLabel>fémur gauche</RH_N4Mutant_Wraith.corePart.parts.15.parts.0.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.15.parts.1.customLabel>tibia gauche</RH_N4Mutant_Wraith.corePart.parts.15.parts.1.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.15.parts.2.customLabel>pied gauche</RH_N4Mutant_Wraith.corePart.parts.15.parts.2.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.15.parts.2.parts.0.customLabel>petit orteil gauche</RH_N4Mutant_Wraith.corePart.parts.15.parts.2.parts.0.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.15.parts.2.parts.1.customLabel>quatrième orteil gauche</RH_N4Mutant_Wraith.corePart.parts.15.parts.2.parts.1.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.15.parts.2.parts.2.customLabel>orteil médian gauche</RH_N4Mutant_Wraith.corePart.parts.15.parts.2.parts.2.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.15.parts.2.parts.3.customLabel>deuxième orteil gauche</RH_N4Mutant_Wraith.corePart.parts.15.parts.2.parts.3.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.15.parts.2.parts.4.customLabel>gros orteil gauche</RH_N4Mutant_Wraith.corePart.parts.15.parts.2.parts.4.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.16.customLabel>jambe droite</RH_N4Mutant_Wraith.corePart.parts.16.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.16.parts.0.customLabel>fémur droit</RH_N4Mutant_Wraith.corePart.parts.16.parts.0.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.16.parts.1.customLabel>tibia droit</RH_N4Mutant_Wraith.corePart.parts.16.parts.1.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.16.parts.2.customLabel>pied droit</RH_N4Mutant_Wraith.corePart.parts.16.parts.2.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.16.parts.2.parts.0.customLabel>petit orteil droit</RH_N4Mutant_Wraith.corePart.parts.16.parts.2.parts.0.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.16.parts.2.parts.1.customLabel>quatrième orteil droit</RH_N4Mutant_Wraith.corePart.parts.16.parts.2.parts.1.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.16.parts.2.parts.2.customLabel>orteil médian droit</RH_N4Mutant_Wraith.corePart.parts.16.parts.2.parts.2.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.16.parts.2.parts.3.customLabel>deuxième orteil droit</RH_N4Mutant_Wraith.corePart.parts.16.parts.2.parts.3.customLabel>
+  <RH_N4Mutant_Wraith.corePart.parts.16.parts.2.parts.4.customLabel>gros orteil droit</RH_N4Mutant_Wraith.corePart.parts.16.parts.2.parts.4.customLabel>
+</LanguageData>

@@ -13,6 +13,7 @@
 - [GMT] Trading Spot
 - [MUS]捕鱼装饰 FishingDecorative
 - [NL] Facial Animation - WIP
+- [RH2] Faction: V.O.I.D.
 - [sbz] Fridge
 - [sbz] Neat Storage
 - Adaptive Storage Framework
@@ -34,6 +35,7 @@
 - Dynamic Trade Interface
 - Everybody Gets One
 - Follow Me
+- Food Pot: Perpetual stew
 - Grazing Lands
 - GUILD FACTION ADD-ON - Isekai RPG Leveling
 - Gunplay
@@ -41,6 +43,7 @@
 - Hospitality
 - HugsLib
 - Injured Carry
+- ISEKAI RPG LEVELING
 - JecsTools
 - KanbanStockpile
 - Keep Converting
@@ -57,6 +60,7 @@
 - Numbers
 - OgreStack
 - Performance Optimizer
+- Perspective Shift
 - Pharmacist: Represcribed
 - Pick Up And Haul
 - Primitive Core
@@ -73,9 +77,12 @@
 - Replace Stuff
 - Research Reinvented
 - Research Whatever
+- Resource Delivery Helper
+- Rim of Madness - Bones
 - Romance On The Rim
 - RPG Dialog
 - RPG Style Inventory Revamped
+- RunAndGun
 - RunAndGun - Continued
 - Search and Destroy (Continued)
 - Self Dyeing
@@ -84,6 +91,7 @@
 - Sky Render-Valstrax
 - Smart Speed
 - Sometimes Raids Go Wrong
+- Standalone Hot Spring
 - Stonecutting Extended
 - Tainted Renaming
 - TD Find Lib
@@ -112,6 +120,7 @@
     <li>Grizzlemethis.TradingSpot.RW</li>
     <li>mingtuwuxiang.FishingDecorative</li>
     <li>Nals.FacialAnimation</li>
+    <li>RH2.Faction.VOID</li>
     <li>sbz.NeatStorageFridge</li>
     <li>sbz.NeatStorage</li>
     <li>adaptive.storage.framework</li>
@@ -133,6 +142,7 @@
     <li>zeracronius.dynamictradeinterface</li>
     <li>Uuugggg.EverybodyGetsOne</li>
     <li>Fluffy.FollowMe</li>
+    <li>Argon.CauldronMod</li>
     <li>avilmask.GrazingLands</li>
     <li>Poupun.GuildFactionAddon</li>
     <li>automatic.gunplay</li>
@@ -140,6 +150,7 @@
     <li>Orion.Hospitality</li>
     <li>UnlimitedHugs.HugsLib</li>
     <li>Haecriver.InjuredCarry</li>
+    <li>JellyCreative.IsekaiLeveling</li>
     <li>jecrell.jecstools</li>
     <li>ubergarm.kanbanstockpile</li>
     <li>Linnun.KeepConverting</li>
@@ -156,6 +167,7 @@
     <li>Mehni.Numbers</li>
     <li>Ogre.OgreStack</li>
     <li>Taranchuk.PerformanceOptimizer</li>
+    <li>ferny.PerspectiveShift</li>
     <li>Fluffy.Pharmacist</li>
     <li>Mehni.PickUpAndHaul</li>
     <li>PrimitiveCore.velcroboy333</li>
@@ -172,9 +184,12 @@
     <li>Uuugggg.ReplaceStuff</li>
     <li>PeteTimesSix.ResearchReinvented</li>
     <li>avilmask.ResearchWhatever</li>
+    <li>ferny.ResourceDeliveryHelper</li>
+    <li>sihv.rombones</li>
     <li>telardo.RomanceOnTheRim</li>
     <li>esvn.RPGDialog</li>
     <li>Sandy.RPGStyleInventory.avilmask.Revamped</li>
+    <li>roolo.RunAndGun</li>
     <li>MemeGoddess.RunAndGun</li>
     <li>MemeGoddess.SearchAndDestroy</li>
     <li>avilmask.SelfDyeing</li>
@@ -183,6 +198,7 @@
     <li>sanguo.giantcreatureframework.valstrax</li>
     <li>sarg.smartspeed</li>
     <li>marvinkosh.sometimesraidsgowrong</li>
+    <li>balistafreak.StandaloneHotSpring</li>
     <li>Scherub.StonecuttingExtended</li>
     <li>Divinorium.TaintedRenaming</li>
     <li>Uuugggg.TDFindLib</li>

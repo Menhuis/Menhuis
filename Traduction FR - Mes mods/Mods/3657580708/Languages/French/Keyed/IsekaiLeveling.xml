@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TabIsekai>Isekai</TabIsekai>
+  <TabStatus>Statut</TabStatus>
+  <Isekai_Warrior.label>Guerrier</Isekai_Warrior.label>
+  <Isekai_Mage.label>Mage</Isekai_Mage.label>
+  <Isekai_Ranger.label>Rôdeur</Isekai_Ranger.label>
+  <Isekai_Crafter.label>Artisan</Isekai_Crafter.label>
+  <Isekai_Leader.label>Meneur</Isekai_Leader.label>
+  <IsekaiLevel>Niveau</IsekaiLevel>
+  <IsekaiXP>XP</IsekaiXP>
+  <IsekaiSkillPoints>Points de compétence</IsekaiSkillPoints>
+  <IsekaiChooseClass>Choisissez votre classe</IsekaiChooseClass>
+  <IsekaiOpenSkillTree>Ouvrir la constellation</IsekaiOpenSkillTree>
+  <IsekaiLevelUp>{0} a atteint le niveau {1} !</IsekaiLevelUp>
+  <Skill_IronSkin.label>Peau de fer</Skill_IronSkin.label>
+  <Skill_BladeMastery.label>Maîtrise de la lame</Skill_BladeMastery.label>
+  <Skill_Berserker.label>Berserker</Skill_Berserker.label>
+  <Skill_CriticalStrike.label>Coup critique</Skill_CriticalStrike.label>
+  <Skill_Unstoppable.label>Inarrêtable</Skill_Unstoppable.label>
+  <Skill_Meditation.label>Méditation</Skill_Meditation.label>
+  <Skill_ArcaneShield.label>Bouclier arcanique</Skill_ArcaneShield.label>
+  <Skill_Teleport.label>Téléportation</Skill_Teleport.label>
+  <Skill_EagleEye.label>Œil d'aigle</Skill_EagleEye.label>
+  <Skill_QuickDraw.label>Dégainé rapide</Skill_QuickDraw.label>
+  <Skill_Evasion.label>Esquive</Skill_Evasion.label>
+  <Skill_Swiftness.label>Célérité</Skill_Swiftness.label>
+  <Skill_EfficientWork.label>Travail efficace</Skill_EfficientWork.label>
+  <Skill_MasterCrafter.label>Maître artisan</Skill_MasterCrafter.label>
+  <Skill_Charisma.label>Charisme</Skill_Charisma.label>
+  <Skill_Inspiration.label>Inspiration</Skill_Inspiration.label>
+  <Skill_NegotiationMaster.label>Maître négociateur</Skill_NegotiationMaster.label>
+  <Skill_Regeneration.label>Régénération</Skill_Regeneration.label>
+  <Skill_Vitality.label>Vitalité</Skill_Vitality.label>
+  <Ability_Berserk.label>Berserk</Ability_Berserk.label>
+  <Ability_Shield.label>Bouclier arcanique</Ability_Shield.label>
+  <Ability_Regeneration.label>Régénération</Ability_Regeneration.label>
+  <Ability_Haste.label>Hâte</Ability_Haste.label>
+  <Ability_Inspire.label>Inspiration</Ability_Inspire.label>
+  <Ability_Teleport.label>Téléportation</Ability_Teleport.label>
+  <Ability_CriticalStrike.label>Coup critique</Ability_CriticalStrike.label>
+  <Ability_Lifesteal.label>Vol de vie</Ability_Lifesteal.label>
+  <Isekai_Berserk.label>rage berserk</Isekai_Berserk.label>
+  <Isekai_Shield.label>bouclier arcanique</Isekai_Shield.label>
+  <Isekai_Regeneration.label>régénération</Isekai_Regeneration.label>
+  <Isekai_Haste.label>hâte</Isekai_Haste.label>
+  <Isekai_Inspired.label>inspiré</Isekai_Inspired.label>
+  <Isekai_Awakening.label>éveil isekai</Isekai_Awakening.label>
+  <IsekaiXPGained>+{0} XP</IsekaiXPGained>
+  <IsekaiLevelUpTitle>{0} monte de niveau !</IsekaiLevelUpTitle>
+  <IsekaiLevelUpMessage>{0} a atteint le niveau {1} ! Il reste {2} point(s) de compétence à dépenser.</IsekaiLevelUpMessage>
+  <IsekaiClassChosen>{0} s'est éveillé en tant que {1} !</IsekaiClassChosen>
+  <IsekaiSkillUnlocked>{0} a débloqué {1} !</IsekaiSkillUnlocked>
+  <Isekai_Mastery>Maîtrise</Isekai_Mastery>
+  <Isekai_Stats>Stats</Isekai_Stats>
+  <Isekai_SkillTree>Constellation</Isekai_SkillTree>
+  <Isekai_SkillTreeSoon>Constellation — bientôt disponible !</Isekai_SkillTreeSoon>
+  <Isekai_StatPoints>Points de stats</Isekai_StatPoints>
+  <Isekai_StatPointsAvailable>● {0} points de stats disponibles</Isekai_StatPointsAvailable>
+  <Isekai_GlobalRank>Rang global</Isekai_GlobalRank>
+  <Isekai_LevelRankDisplay>Niveau {0} Rang {1}</Isekai_LevelRankDisplay>
+  <Isekai_LevelRankDisplayFull>Niveau {0}  •  Rang {1}</Isekai_LevelRankDisplayFull>
+  <Isekai_Apply>Appliquer</Isekai_Apply>
+  <Isekai_Reset>Réinitialiser</Isekai_Reset>
+  <Isekai_Close>Fermer</Isekai_Close>
+  <Isekai_Points>Points</Isekai_Points>
+  <Isekai_BulkAllocHint>Maj : +5  Ctrl : +20\nCtrl+Maj : +100</Isekai_BulkAllocHint>
+  <Isekai_BulkAllocHintShort>Maj :+5  Ctrl :+20</Isekai_BulkAllocHintShort>
+  <Isekai_StatAllocationHeader>RÉPARTITION DES STATS</Isekai_StatAllocationHeader>
+  <Isekai_AffectedStatsHeader>STATS AFFECTÉES</Isekai_AffectedStatsHeader>
+  <Isekai_AutoAssign>Auto</Isekai_AutoAssign>
+  <Isekai_AutoAssign_Tooltip>Répartit automatiquement tous les points disponibles proportionnellement aux stats actuelles.</Isekai_AutoAssign_Tooltip>
+  <Isekai_StatsUpdated>Les stats de {0} ont été mises à jour !</Isekai_StatsUpdated>
+  <Isekai_Stat_STR>FOR</Isekai_Stat_STR>
+  <Isekai_Stat_DEX>DEX</Isekai_Stat_DEX>
+  <Isekai_Stat_VIT>VIT</Isekai_Stat_VIT>
+  <Isekai_Stat_INT>INT</Isekai_Stat_INT>
+  <Isekai_Stat_WIS>SAG</Isekai_Stat_WIS>
+  <Isekai_Stat_CHA>CHA</Isekai_Stat_CHA>
+  <Isekai_Stat_Strength>Force (FOR)</Isekai_Stat_Strength>
+  <Isekai_Stat_Dexterity>Dextérité (DEX)</Isekai_Stat_Dexterity>
+  <Isekai_Stat_Vitality>Vitalité (VIT)</Isekai_Stat_Vitality>
+  <Isekai_Stat_Intelligence>Intelligence (INT)</Isekai_Stat_Intelligence>
+  <Isekai_Stat_Wisdom>Sagesse (SAG)</Isekai_Stat_Wisdom>
+  <Isekai_Stat_Charisma>Charisme (CHA)</Isekai_Stat_Charisma>
+  <Isekai_Desc_STR>Puissance physique et force brute.\n\nAffecte :\n• Dégâts au corps à corps\n• Capacité de charge\n• Vitesse de minage</Isekai_Desc_STR>
+  <Isekai_Desc_DEX>Agilité et précision.\n\nAffecte :\n• Vitesse de déplacement\n• Vitesse des caravanes\n• Toucher et esquive au corps à corps (en niveaux de compétence)\n• Précision au tir (en niveaux de compétence)\n• Temps de visée\n• Dégâts à distance\n• Portée des armes</Isekai_Desc_DEX>
+  <Isekai_Desc_VIT>Constitution et résistance.\n\nAffecte :\n• Santé max et saignement\n• Seuil de choc de douleur\n• Guérison des blessures\n• Résistance toxique\n• Gain d'immunité\n• Dégâts subis\n• Armure naturelle (tranchant/contondant/chaleur)\n• Vitesse de repos\n• Vieillissement adulte (plus lent)\n• Limite de chaleur neurale (avec SAG, Royalty)</Isekai_Desc_VIT>
+  <Isekai_Desc_INT>Acuité mentale et apprentissage.\n\nAffecte :\n• Vitesse de travail\n• Vitesse de recherche\n• Vitesse d'apprentissage\n• Vitesse de piratage\n• Qualité de fabrication\n• Sensibilité psychique (avec SAG)</Isekai_Desc_INT>
+  <Isekai_Desc_WIS>Discernement et force mentale.\n\nAffecte :\n• Gain d'XP\n• Seuil de crise mentale\n• Gain de concentration en méditation\n• Qualité des soins\n• Réussite chirurgicale\n• Chance de dressage\n• Rendement de récolte animale\n• Récupération de chaleur neurale (Royalty)\n• Coût en psyconcentration (Royalty)\n• Sensibilité psychique (avec INT)\n• Limite de chaleur neurale (avec VIT, Royalty)</Isekai_Desc_WIS>
+  <Isekai_Desc_CHA>Influence sociale et prestance.\n\nAffecte :\n• Impact social\n• Capacité de négociation\n• Prix du commerce\n• Chance d'apprivoisement\n• Chance de lien\n• Chance de réussite d'arrestation</Isekai_Desc_CHA>
+  <Isekai_Desc_DEX_RoM>\n\n[RoM]\n• Régén. d'endurance\n• Recharge de puissance\n• Coût en endurance</Isekai_Desc_DEX_RoM>
+  <Isekai_Desc_VIT_RoM>\n\n[RoM]\n• Endurance max\n• Chi max (moine)</Isekai_Desc_VIT_RoM>
+  <Isekai_Desc_INT_RoM>\n\n[RoM]\n• Mana max\n• Recharge magique\n• Énergie psionique max</Isekai_Desc_INT_RoM>
+  <Isekai_Desc_WIS_RoM>\n\n[RoM]\n• Régén. de mana\n• Coût en mana</Isekai_Desc_WIS_RoM>
+  <Isekai_Desc_CHA_RoM>\n\n[RoM]\n• Durée d'invocation</Isekai_Desc_CHA_RoM>
+  <Isekai_Desc_STR_Short>Dégâts au corps à corps • Capacité de charge</Isekai_Desc_STR_Short>
+  <Isekai_Desc_VIT_Short>Régén. de santé • Résistance aux dégâts • Armure • Vieillissement ralenti</Isekai_Desc_VIT_Short>
+  <Isekai_Desc_DEX_Short>Vitesse de déplacement • Précision • Esquive</Isekai_Desc_DEX_Short>
+  <Isekai_Desc_INT_Short>Recherche • Vitesse de travail • Qualité de fabrication</Isekai_Desc_INT_Short>
+  <Isekai_Desc_WIS_Short>Stabilité mentale • Méditation • Psysorts</Isekai_Desc_WIS_Short>
+  <Isekai_Desc_CHA_Short>Prix du commerce • Social • Apprivoisement</Isekai_Desc_CHA_Short>
+  <Isekai_CoreAttributes>Attributs principaux</Isekai_CoreAttributes>
+  <Isekai_CombatPerformance>Performances de combat</Isekai_CombatPerformance>
+  <Isekai_PassiveBonuses>Bonus passifs</Isekai_PassiveBonuses>
+  <Isekai_ActiveSkills>Compétences actives</Isekai_ActiveSkills>
+  <Isekai_ActiveAbilities>Capacités actives</Isekai_ActiveAbilities>
+  <Isekai_MagicSpells>Sorts magiques</Isekai_MagicSpells>
+  <Isekai_ComingSoon>Bientôt disponible</Isekai_ComingSoon>
+  <Isekai_NoAbilitiesYet>Aucune capacité débloquée pour l'instant</Isekai_NoAbilitiesYet>
+  <Isekai_AbilitiesHint1>Les capacités seront débloquées grâce à</Isekai_AbilitiesHint1>
+  <Isekai_AbilitiesHint2>la progression de la constellation et la maîtrise de classe.</Isekai_AbilitiesHint2>
+  <Isekai_PawnSkills>Compétences de {0}</Isekai_PawnSkills>
+  <Isekai_PawnFullStats>Stats complètes de {0}</Isekai_PawnFullStats>
+  <Isekai_PawnAbilities>Capacités de {0}</Isekai_PawnAbilities>
+  <Isekai_Combat_ATK>ATQ</Isekai_Combat_ATK>
+  <Isekai_Combat_ACC>PRÉ</Isekai_Combat_ACC>
+  <Isekai_Combat_SPD>VIT</Isekai_Combat_SPD>
+  <Isekai_Combat_WRK>TRA</Isekai_Combat_WRK>
+  <Isekai_Passive_MeleePower>Puissance au corps à corps</Isekai_Passive_MeleePower>
+  <Isekai_Passive_MeleePower_Desc>Dérivée de la Force. Augmente les dégâts au corps à corps.</Isekai_Passive_MeleePower_Desc>
+  <Isekai_Passive_Toughness>Robustesse</Isekai_Passive_Toughness>
+  <Isekai_Passive_Toughness_Desc>Dérivée de la Vitalité. Augmente la résistance aux dégâts et la durabilité.</Isekai_Passive_Toughness_Desc>
+  <Isekai_Passive_Evasion>Esquive</Isekai_Passive_Evasion>
+  <Isekai_Passive_Evasion_Desc>Dérivée de la Dextérité. Augmente les chances d'esquive et l'agilité.</Isekai_Passive_Evasion_Desc>
+  <Isekai_Passive_Focus>Concentration</Isekai_Passive_Focus>
+  <Isekai_Passive_Focus_Desc>Dérivée de l'Intelligence. Augmente l'efficacité et la précision au travail.</Isekai_Passive_Focus_Desc>
+  <Isekai_Passive_Insight>Discernement</Isekai_Passive_Insight>
+  <Isekai_Passive_Insight_Desc>Dérivé de la Sagesse. Augmente les soins et la conscience spirituelle.</Isekai_Passive_Insight_Desc>
+  <Isekai_Passive_Presence>Prestance</Isekai_Passive_Presence>
+  <Isekai_Passive_Presence_Desc>Dérivée du Charisme. Augmente l'impact social et le leadership.</Isekai_Passive_Presence_Desc>
+  <Isekai_Effect_MeleeDamage>Dégâts au corps à corps</Isekai_Effect_MeleeDamage>
+  <Isekai_Effect_CarryCapacity>Capacité de charge</Isekai_Effect_CarryCapacity>
+  <Isekai_Effect_MiningSpeed>Vitesse de minage</Isekai_Effect_MiningSpeed>
+  <Isekai_Effect_MaxHealth>Santé max</Isekai_Effect_MaxHealth>
+  <Isekai_Effect_HealthRegen>Régén. de santé</Isekai_Effect_HealthRegen>
+  <Isekai_Effect_MoveSpeed>Vitesse de déplacement</Isekai_Effect_MoveSpeed>
+  <Isekai_Effect_CaravanSpeed>Vitesse des caravanes</Isekai_Effect_CaravanSpeed>
+  <Isekai_Effect_WorkSpeed>Vitesse de travail</Isekai_Effect_WorkSpeed>
+  <Isekai_Effect_ResearchSpeed>Vitesse de recherche</Isekai_Effect_ResearchSpeed>
+  <Isekai_Effect_CraftingQuality>Qualité de fabrication</Isekai_Effect_CraftingQuality>
+  <Isekai_Effect_LearningRate>Vitesse d'apprentissage</Isekai_Effect_LearningRate>
+  <Isekai_Effect_HackingSpeed>Vitesse de piratage</Isekai_Effect_HackingSpeed>
+  <Isekai_Effect_MentalBreakResist>Résistance aux crises mentales</Isekai_Effect_MentalBreakResist>
+  <Isekai_Effect_MeditationGain>Gain en méditation</Isekai_Effect_MeditationGain>
+  <Isekai_Effect_SocialImpact>Impact social</Isekai_Effect_SocialImpact>
+  <Isekai_Effect_TradePriceImprove>Amélioration des prix</Isekai_Effect_TradePriceImprove>
+  <Isekai_Effect_RoM_MaxMana>Mana max</Isekai_Effect_RoM_MaxMana>
+  <Isekai_Effect_RoM_ManaRegen>Régén. de mana</Isekai_Effect_RoM_ManaRegen>
+  <Isekai_Effect_RoM_MaxStamina>Endurance max</Isekai_Effect_RoM_MaxStamina>
+  <Isekai_Effect_RoM_StaminaRegen>Régén. d'endurance</Isekai_Effect_RoM_StaminaRegen>
+  <Isekai_Effect_RoM_MagicDamage>Dégâts magiques (arcanes)</Isekai_Effect_RoM_MagicDamage>
+  <Isekai_Effect_RoM_MightDamage>Dégâts de puissance</Isekai_Effect_RoM_MightDamage>
+  <Isekai_Effect_RoM_MagicCooldown>Recharge magique</Isekai_Effect_RoM_MagicCooldown>
+  <Isekai_Effect_RoM_MightCooldown>Recharge de puissance</Isekai_Effect_RoM_MightCooldown>
+  <Isekai_Effect_RoM_ManaCost>Coût en mana</Isekai_Effect_RoM_ManaCost>
+  <Isekai_Effect_RoM_StaminaCost>Coût en endurance</Isekai_Effect_RoM_StaminaCost>
+  <Isekai_Effect_RoM_ChiMax>Chi max (moine)</Isekai_Effect_RoM_ChiMax>
+  <Isekai_Effect_RoM_PsionicMax>Énergie psionique max</Isekai_Effect_RoM_PsionicMax>
+  <Isekai_Effect_RoM_SummonDuration>Durée d'invocation</Isekai_Effect_RoM_SummonDuration>
+  <Isekai_Effect_RoM_BuffDuration>Durée des bonus</Isekai_Effect_RoM_BuffDuration>
+  <Isekai_Rank_F>F</Isekai_Rank_F>
+  <Isekai_Rank_E>E</Isekai_Rank_E>
+  <Isekai_Rank_D>D</Isekai_Rank_D>
+  <Isekai_Rank_C>C</Isekai_Rank_C>
+  <Isekai_Rank_B>B</Isekai_Rank_B>
+  <Isekai_Rank_A>A</Isekai_Rank_A>
+  <Isekai_Rank_S>S</Isekai_Rank_S>
+  <Isekai_Rank_SS>SS</Isekai_Rank_SS>
+  <Isekai_Rank_SSS>SSS</Isekai_Rank_SSS>
+  <Isekai_Title_Awakened>Éveillé</Isekai_Title_Awakened>
+  <Isekai_Title_Apprentice>Apprenti</Isekai_Title_Apprentice>
+  <Isekai_Title_Adventurer>Aventurier</Isekai_Title_Adventurer>
+  <Isekai_Title_Warrior>Guerrier</Isekai_Title_Warrior>
+  <Isekai_Title_Champion>Champion</Isekai_Title_Champion>
+  <Isekai_Title_Hero>Héros</Isekai_Title_Hero>
+  <Isekai_Title_Legend>Légende</Isekai_Title_Legend>
+  <Isekai_Title_Monarch>Monarque</Isekai_Title_Monarch>
+  <Isekai_Title_Overlord>Suzerain</Isekai_Title_Overlord>
+  <Isekai_Title_Nation>Calamité</Isekai_Title_Nation>
+  <Isekai_Panel_Subtitle>Héros isekai</Isekai_Panel_Subtitle>
+  <Isekai_Panel_Rank>RANG</Isekai_Panel_Rank>
+  <Isekai_Panel_EXP>EXP</Isekai_Panel_EXP>
+  <Isekai_Panel_AllocateStats>Répartir les stats</Isekai_Panel_AllocateStats>
+  <Isekai_Panel_LevelBadge>Nv{0}</Isekai_Panel_LevelBadge>
+  <Isekai_LevelUpMote>NIVEAU SUPÉRIEUR !</Isekai_LevelUpMote>
+  <Isekai_LevelMote>Nv.{0}</Isekai_LevelMote>
+  <Isekai_RankWithSuffix>Rang {0}</Isekai_RankWithSuffix>
+  <Isekai_RimHUD_LevelFormat>Nv.{0}  [{1}] {2}</Isekai_RimHUD_LevelFormat>
+  <Isekai_Settings_Title>Réglages d'Isekai Leveling</Isekai_Settings_Title>
+  <Isekai_Settings_RestartWarning>⚠ Remarque : la plupart des réglages nécessitent un redémarrage du jeu pour s'appliquer pleinement.</Isekai_Settings_RestartWarning>
+  <Isekai_Settings_XPLevelingHeader>XP et niveaux</Isekai_Settings_XPLevelingHeader>
+  <Isekai_Settings_XPMultiplier>Multiplicateur d'XP</Isekai_Settings_XPMultiplier>
+  <Isekai_Settings_SkillPointsPerLevel>Points de compétence par niveau</Isekai_Settings_SkillPointsPerLevel>
+  <Isekai_Settings_EnableXPNotifications>Activer les notifications d'XP</Isekai_Settings_EnableXPNotifications>
+  <Isekai_Settings_EnableXPNotifications_Desc>Afficher un texte flottant quand les pions gagnent de l'XP</Isekai_Settings_EnableXPNotifications_Desc>
+  <Isekai_Settings_EnableLevelUpNotifications>Activer les notifications de niveau</Isekai_Settings_EnableLevelUpNotifications>
+  <Isekai_Settings_EnableLevelUpNotifications_Desc>Afficher une lettre quand les pions montent de niveau</Isekai_Settings_EnableLevelUpNotifications_Desc>
+  <Isekai_Settings_UseLevelUpNotice>Utiliser un avis au lieu d'une lettre</Isekai_Settings_UseLevelUpNotice>
+  <Isekai_Settings_UseLevelUpNotice_Desc>Affiche un petit avis dans le coin au lieu d'une lettre pour les montées de niveau. Moins envahissant pour les montées fréquentes.</Isekai_Settings_UseLevelUpNotice_Desc>
+  <Isekai_Settings_MaxLevel>Niveau max</Isekai_Settings_MaxLevel>
+  <Isekai_Settings_MaxStatCap>Valeur de stat max</Isekai_Settings_MaxStatCap>
+  <Isekai_Settings_MaxStatCap_Desc>Valeur maximale que peut atteindre une stat (FOR, VIT, DEX, etc.). Mettez 9999 pour illimité.</Isekai_Settings_MaxStatCap_Desc>
+  <Isekai_Settings_MaxStatCap_Unlimited>Illimité</Isekai_Settings_MaxStatCap_Unlimited>
+  <Isekai_Settings_StartingLevel>Niveau de départ des colons</Isekai_Settings_StartingLevel>
+  <Isekai_Settings_StartingLevel_Desc>Niveau de départ des nouveaux colons. Mettez 0 pour une génération aléatoire selon le rang (par défaut). Des valeurs plus élevées donnent une longueur d'avance à vos colons. À régler avant de commencer une partie.</Isekai_Settings_StartingLevel_Desc>
+  <Isekai_Settings_StartingLevel_Random>Aléatoire (selon le rang)</Isekai_Settings_StartingLevel_Random>
+  <Isekai_Settings_NewbornsUseRankRolling>Les nouveau-nés utilisent le tirage de rang</Isekai_Settings_NewbornsUseRankRolling>
+  <Isekai_Settings_NewbornsUseRankRolling_Desc>Si activé, les nouveau-nés tirent leur rang au hasard comme les autres pions au lieu de commencer au niveau 1 / rang F. Désactivé par défaut : les bébés commencent vierges et progressent avec l'XP.</Isekai_Settings_NewbornsUseRankRolling_Desc>
+  <Isekai_Settings_MobRankingHeader>Rang des créatures</Isekai_Settings_MobRankingHeader>
+  <Isekai_Settings_ShowMobRanks>Afficher le rang des créatures</Isekai_Settings_ShowMobRanks>
+  <Isekai_Settings_ShowMobRanks_Desc>Afficher le rang dans le panneau d'inspection des créatures</Isekai_Settings_ShowMobRanks_Desc>
+  <Isekai_Settings_ExcludeAnimals>Exclure les animaux du classement</Isekai_Settings_ExcludeAnimals>
+  <Isekai_Settings_ExcludeAnimals_Desc>Si activé, les animaux n'ont ni rang ni bonus de stats liés au rang. Ils se comportent comme en vanilla.</Isekai_Settings_ExcludeAnimals_Desc>
+  <Isekai_Settings_ExcludeMechs>Exclure les mécanoïdes du classement</Isekai_Settings_ExcludeMechs>
+  <Isekai_Settings_ExcludeMechs_Desc>Si activé, les mécanoïdes n'ont ni rang ni bonus de stats liés au rang. Ils se comportent comme en vanilla.</Isekai_Settings_ExcludeMechs_Desc>
+  <Isekai_Settings_ExcludeEntities>Exclure les entités d'Anomaly du classement</Isekai_Settings_ExcludeEntities>
+  <Isekai_Settings_ExcludeEntities_Desc>Si activé, les entités du DLC Anomaly (voleurs de regard, revenants, traînards, chimères, etc.) n'ont ni rang ni bonus de stats liés au rang. Elles se comportent comme en vanilla.</Isekai_Settings_ExcludeEntities_Desc>
+  <Isekai_Settings_TamedBonusRetention>Conservation du rang des animaux apprivoisés</Isekai_Settings_TamedBonusRetention>
+  <Isekai_Settings_TamedBonusRetention_Desc>Part des bonus de rang (PV, armure, vitesse, dégâts, seuil de douleur) conservée par les animaux apprivoisés. 0 % = aucun bonus (stats vanilla), 50 % = moitié des bonus, 100 % = bonus complets comme à l'état sauvage.</Isekai_Settings_TamedBonusRetention_Desc>
+  <Isekai_Settings_TamedBonusRetention_None>Aucun (vanilla)</Isekai_Settings_TamedBonusRetention_None>
+  <Isekai_Settings_MobRankDifficulty>Difficulté des rangs du monde</Isekai_Settings_MobRankDifficulty>
+  <Isekai_Settings_MobRankDifficulty_Default>Par défaut : normal</Isekai_Settings_MobRankDifficulty_Default>
+  <Isekai_Settings_MobRankDifficulty_Desc>Décale le rang de toutes les créatures vers le haut ou le bas. Les rangs sont calibrés sur les animaux vanilla : un mod de bestiaire ou de mégafaune peut donc pousser la plupart de ses créatures en SS. Baissez ce réglage pour les répartir, ou augmentez-le pour un monde plus rude. Le changer reclasse les créatures déjà présentes sur vos cartes, sauf les animaux de compagnie ayant progressé et les boss mondiaux.</Isekai_Settings_MobRankDifficulty_Desc>
+  <Isekai_MobRankDifficulty_SuperEasy>Très facile</Isekai_MobRankDifficulty_SuperEasy>
+  <Isekai_MobRankDifficulty_Easy>Facile</Isekai_MobRankDifficulty_Easy>
+  <Isekai_MobRankDifficulty_Normal>Normal</Isekai_MobRankDifficulty_Normal>
+  <Isekai_MobRankDifficulty_Hard>Difficile</Isekai_MobRankDifficulty_Hard>
+  <Isekai_MobRankDifficulty_Example>thrumbo : {0}</Isekai_MobRankDifficulty_Example>
+  <Isekai_CreatureStats_EliteTooltip>Élite : +{0} % dégâts au corps à corps, toucher, esquive et vitesse, +{1} % armure, +{2} % santé. Conservé une fois apprivoisé.</Isekai_CreatureStats_EliteTooltip>
+  <Isekai_Settings_LegacyCreatureRanking>Utiliser l'ancien classement des créatures (aléatoire)</Isekai_Settings_LegacyCreatureRanking>
+  <Isekai_Settings_LegacyCreatureRanking_Desc>Rétablit le classement aléatoire d'origine, utilisé avant la v1.1.8.</Isekai_Settings_LegacyCreatureRanking_Desc>
+  <Isekai_Settings_LegacyCreatureRanking_Line>Chaque créature tire son rang dans une table fixe (F 35 %, E 28,5 %, jusqu'à SSS 0,02 %) au lieu de le déduire de son espèce : un même oiseau peut donc être E ou S, et un thrumbo est généralement F. La difficulté du monde et la variance par créature sont ignorées tant que cette option est active.</Isekai_Settings_LegacyCreatureRanking_Line>
+  <Isekai_Settings_RequiresRestart>Nécessite un redémarrage du jeu.</Isekai_Settings_RequiresRestart>
+  <Isekai_Settings_MobSpeedMultiplier>Multiplicateur de vitesse des créatures</Isekai_Settings_MobSpeedMultiplier>
+  <Isekai_Settings_MobSpeedMultiplier_Desc>Bonus de vitesse que les créatures classées tirent de leur rang. S'applique uniquement aux créatures qui ne vous appartiennent pas (animaux, insectes, mécanoïdes, entités), jamais aux colons, aux pillards ni à vos créatures apprivoisées et mécas. 0,0 = aucun, 1,0 = par défaut (S = +20 %), 2,0 = double (S = +40 %)</Isekai_Settings_MobSpeedMultiplier_Desc>
+  <Isekai_Settings_MobArmorMultiplier>Multiplicateur d'armure des créatures</Isekai_Settings_MobArmorMultiplier>
+  <Isekai_Settings_MobArmorMultiplier_Desc>Bonus d'armure que les créatures classées tirent de leur rang. S'applique uniquement aux créatures qui ne vous appartiennent pas (animaux, insectes, mécanoïdes, entités), jamais aux colons, aux pillards ni à vos créatures apprivoisées et mécas. 0,0 = aucun, 1,0 = par défaut (S = +30 % d'armure), 2,0 = double (S = +60 %)</Isekai_Settings_MobArmorMultiplier_Desc>
+  <Isekai_Settings_MobHealthMultiplier>Multiplicateur de santé des créatures</Isekai_Settings_MobHealthMultiplier>
+  <Isekai_Settings_MobHealthMultiplier_Desc>Bonus de santé que les créatures classées tirent de leur rang. S'applique uniquement aux créatures qui ne vous appartiennent pas (animaux, insectes, mécanoïdes, entités), jamais aux colons, aux pillards ni à vos créatures apprivoisées et mécas. 0,0 = santé vanilla, 1,0 = par défaut (S = x2,2), 2,0 = double (S = x3,4)</Isekai_Settings_MobHealthMultiplier_Desc>
+  <Isekai_Settings_MobRankValueMultiplier>Multiplicateur de valeur marchande selon le rang des créatures</Isekai_Settings_MobRankValueMultiplier>
+  <Isekai_Settings_MobRankValueMultiplier_Desc>Contrôle le bonus de valeur marchande des créatures classées. 0,0 = aucun bonus, 1,0 = par défaut (SSS = 10x), 2,0 = bonus double (SSS = 19x)</Isekai_Settings_MobRankValueMultiplier_Desc>
+  <Isekai_Settings_PawnLevelValueMultiplier>Multiplicateur de valeur marchande selon le niveau des pions</Isekai_Settings_PawnLevelValueMultiplier>
+  <Isekai_Settings_PawnLevelValueMultiplier_Desc>Contrôle l'effet du niveau des pions sur leur valeur marchande. 0,0 = aucun bonus, 1,0 = par défaut (niveau élevé = 5x), 2,0 = bonus double (niveau élevé = 9x)</Isekai_Settings_PawnLevelValueMultiplier_Desc>
+  <Isekai_Settings_RaidEnemyRanksHeader>Rangs des ennemis en raid</Isekai_Settings_RaidEnemyRanksHeader>
+  <Isekai_Settings_EnableRaidRanking>Activer le classement des raids</Isekai_Settings_EnableRaidRanking>
+  <Isekai_Settings_EnableRaidRanking_Desc>Attribuer des rangs aux ennemis des raids selon la puissance du raid</Isekai_Settings_EnableRaidRanking_Desc>
+  <Isekai_Settings_RaidPointsMultiplier>Multiplicateur de points de raid</Isekai_Settings_RaidPointsMultiplier>
+  <Isekai_Settings_RaidPointsMultiplier_Desc>Plus bas = raids plus faibles. Réduisez-le si les ennemis sont trop forts pour votre colonie.</Isekai_Settings_RaidPointsMultiplier_Desc>
+  <Isekai_Settings_RaidRankCapAtS>Plafonner les raids au rang S</Isekai_Settings_RaidRankCapAtS>
+  <Isekai_Settings_RaidRankCapAtS_Desc>Les raids normaux s'arrêtent au rang S (SS/SSS réservés aux événements spéciaux)</Isekai_Settings_RaidRankCapAtS_Desc>
+  <Isekai_Settings_MaxRaidRank>Rang de raid max</Isekai_Settings_MaxRaidRank>
+  <Isekai_Settings_MaxRaidRank_Desc>Rang maximum pouvant apparaître dans les raids normaux. Baissez-le si les pillards de haut rang vous submergent. SS/SSS sont toujours réservés aux quêtes et événements spéciaux.</Isekai_Settings_MaxRaidRank_Desc>
+  <Isekai_Settings_ClassicRNGRaids>Raids aléatoires classiques</Isekai_Settings_ClassicRNGRaids>
+  <Isekai_Settings_ClassicRNGRaids_Desc>Utiliser la variance chaotique classique : les raids peuvent être bien plus forts ou plus faibles que prévu. Plus excitant, mais peut submerger les jeunes colonies !</Isekai_Settings_ClassicRNGRaids_Desc>
+  <Isekai_Settings_AdaptiveRaidRanks>Rangs de raid adaptatifs</Isekai_Settings_AdaptiveRaidRanks>
+  <Isekai_Settings_AdaptiveRaidRanks_Desc>Limite le rang des ennemis à ±1 par rapport au pion le plus fort de votre colonie. Évite les ennemis de rang S dans une nouvelle colonie et les menaces de rang D en fin de partie. Désactivé par défaut.</Isekai_Settings_AdaptiveRaidRanks_Desc>
+  <Isekai_Settings_MechanitorXPHeader>XP des mécaniciens (Biotech)</Isekai_Settings_MechanitorXPHeader>
+  <Isekai_Settings_EnableMechanitorXP>Le mécanicien gagne de l'XP pour les victimes de ses mécas</Isekai_Settings_EnableMechanitorXP>
+  <Isekai_Settings_EnableMechanitorXP_Desc>Les mécaniciens gagnent de l'XP quand leurs mécas infligent des dégâts ou tuent des ennemis</Isekai_Settings_EnableMechanitorXP_Desc>
+  <Isekai_Settings_EnableMechCreatureXP>Les mécas gagnent de l'XP de créature</Isekai_Settings_EnableMechCreatureXP>
+  <Isekai_Settings_EnableMechCreatureXP_Desc>Si désactivé, les mécanoïdes ne gagnent pas d'XP en combat, en tuant ou par les récompenses de quête. Ils reçoivent toujours un rang mais ne montent pas de niveau.</Isekai_Settings_EnableMechCreatureXP_Desc>
+  <Isekai_AutoAssign_Desc>Répartit automatiquement tous les points de stats disponibles. Si une classe est attribuée, les points privilégient ses stats principales et secondaires. Sinon, ils sont répartis équitablement.</Isekai_AutoAssign_Desc>
+  <Isekai_AutoDistribute>Répartition automatique des stats</Isekai_AutoDistribute>
+  <Isekai_AutoDistribute_Desc>Si activé, les points de stats sont répartis automatiquement à chaque niveau. Si une classe est attribuée, les points privilégient les stats principales et secondaires. Sinon, ils sont répartis équitablement.</Isekai_AutoDistribute_Desc>
+  <Isekai_Settings_CrossMapXPHeader>Partage de l'XP des victimes</Isekai_Settings_CrossMapXPHeader>
+  <Isekai_Settings_ShareKillXPAcrossMaps>Partager l'XP des victimes entre les cartes</Isekai_Settings_ShareKillXPAcrossMaps>
+  <Isekai_Settings_ShareKillXPAcrossMaps_Desc>Si activé, les pions qui ont blessé un ennemi reçoivent l'XP de la victime même s'ils sont sur une autre carte. Sinon, seuls les pions sur la même carte que la victime la reçoivent. L'XP des mécaniciens n'est pas affectée.</Isekai_Settings_ShareKillXPAcrossMaps_Desc>
+  <Isekai_Settings_GuildQuestsHeader>Quêtes de la Guilde</Isekai_Settings_GuildQuestsHeader>
+  <Isekai_Settings_EnableGuildQuests>Activer les quêtes de la Guilde</Isekai_Settings_EnableGuildQuests>
+  <Isekai_Settings_EnableGuildQuests_Desc>Quêtes de chasse quotidiennes avec des créatures classées et des récompenses</Isekai_Settings_EnableGuildQuests_Desc>
+  <Isekai_Settings_GuildQuestFrequency>Fréquence des quêtes</Isekai_Settings_GuildQuestFrequency>
+  <Isekai_Settings_GuildQuestFrequency_Desc>Fréquence d'apparition des nouvelles quêtes de la Guilde</Isekai_Settings_GuildQuestFrequency_Desc>
+  <Isekai_Settings_GuildQuestFrequency_PerDay>{0}x par jour</Isekai_Settings_GuildQuestFrequency_PerDay>
+  <Isekai_Settings_GuildQuestFrequency_Days>Tous les {0} jours</Isekai_Settings_GuildQuestFrequency_Days>
+  <Isekai_Settings_MaxActiveGuildQuests>Quêtes disponibles max</Isekai_Settings_MaxActiveGuildQuests>
+  <Isekai_Settings_MaxActiveGuildQuests_Desc>Nombre maximum de quêtes de la Guilde en attente dans l'onglet Disponibles. De nouvelles quêtes n'apparaîtront pas tant que les anciennes ne sont pas acceptées ou expirées.</Isekai_Settings_MaxActiveGuildQuests_Desc>
+  <Isekai_Settings_MinQuestRank>Rang de quête minimum</Isekai_Settings_MinQuestRank>
+  <Isekai_Settings_MinQuestRank_Desc>Les quêtes sous ce rang n'apparaîtront pas. Utile pour désencombrer l'onglet des quêtes à haut niveau.</Isekai_Settings_MinQuestRank_Desc>
+  <Isekai_Settings_MinQuestRank_All>Tous</Isekai_Settings_MinQuestRank_All>
+  <Isekai_Settings_EliteMobsHeader>Créatures d'élite</Isekai_Settings_EliteMobsHeader>
+  <Isekai_Settings_ShowEliteMobTitles>Afficher l'interface des créatures d'élite</Isekai_Settings_ShowEliteMobTitles>
+  <Isekai_Settings_ShowEliteMobTitles_Desc>Affiche les plaques de nom, barres de vie et effets de survol des créatures d'élite. Désactiver cette option supprime toutes les vérifications d'affichage à chaque image et améliore les performances.</Isekai_Settings_ShowEliteMobTitles_Desc>
+  <Isekai_Settings_EnableTraitColors>Noms de traits colorés</Isekai_Settings_EnableTraitColors>
+  <Isekai_Settings_EnableTraitColors_Desc>Colore les noms des traits isekai selon leur rareté dans la fiche du personnage (or = archétype, violet = rare, vert = peu commun, rouge = malédiction). Désactivez pour des noms en blanc.</Isekai_Settings_EnableTraitColors_Desc>
+  <Isekai_Settings_QuestBlacklistHeader>Liste noire de mods pour les créatures de quête</Isekai_Settings_QuestBlacklistHeader>
+  <Isekai_Settings_QuestBlacklistDesc>Exclut les créatures de certains mods des cibles de quête. Entrez des mots-clés séparés par des virgules correspondant au nom ou à l'ID du mod.</Isekai_Settings_QuestBlacklistDesc>
+  <Isekai_Settings_QuestBlacklistHint>Exemple : « ayameduki, alpha animals » — les correspondances partielles fonctionnent. Consultez votre liste de mods pour le nom exact.</Isekai_Settings_QuestBlacklistHint>
+  <Isekai_Settings_QuestBlacklistBuiltIn>Exclusions intégrées (toujours actives) : entités du DLC Anomaly, invocations/constructions d'A RimWorld of Magic, larves, véhicules.</Isekai_Settings_QuestBlacklistBuiltIn>
+  <Isekai_Settings_QuestWhitelistHeader>Liste blanche de mods pour les créatures de quête</Isekai_Settings_QuestWhitelistHeader>
+  <Isekai_Settings_QuestWhitelistDesc>Si renseignée, SEULES les créatures et cibles de prime des mods listés peuvent apparaître dans les chasses et primes. Entrez des mots-clés séparés par des virgules correspondant au nom ou à l'ID du mod. Laissez vide pour aucune restriction.</Isekai_Settings_QuestWhitelistDesc>
+  <Isekai_Settings_QuestWhitelistHint>Exemple : « alpha animals, megafauna » — les correspondances partielles fonctionnent. Ajoutez « Core » pour autoriser aussi les créatures vanilla. La liste noire et les exclusions intégrées s'appliquent quand même.</Isekai_Settings_QuestWhitelistHint>
+  <Isekai_Settings_ResetStatMultipliers>Réinitialiser tous les multiplicateurs de stats</Isekai_Settings_ResetStatMultipliers>
+  <Isekai_Settings_ResetWindowPosition>Réinitialiser la position de la fenêtre des stats</Isekai_Settings_ResetWindowPosition>
+  <Isekai_Settings_WindowPositionReset>Fenêtre des stats recentrée.</Isekai_Settings_WindowPositionReset>
+  <Isekai_Settings_WindowPositionHeader>Position de la fenêtre des stats</Isekai_Settings_WindowPositionHeader>
+  <Isekai_Settings_WindowPositionDesc>La fenêtre des stats peut être déplacée en cliquant-glissant sa partie haute. Sa position est enregistrée automatiquement. Utilisez le bouton ci-dessous pour la recentrer si besoin.</Isekai_Settings_WindowPositionDesc>
+  <Isekai_Settings_OSTHeader>Bande originale Isekai</Isekai_Settings_OSTHeader>
+  <Isekai_Settings_OSTSubtext>Musique personnalisée qui remplace celle de RimWorld. La musique des rituels et cérémonies n'est jamais remplacée.</Isekai_Settings_OSTSubtext>
+  <Isekai_Settings_EnableIsekaiOST>Activer la BO Isekai</Isekai_Settings_EnableIsekaiOST>
+  <Isekai_Settings_EnableIsekaiOST_Desc>Ajoute la bande originale Isekai à la musique du jeu. Désactivez pour n'entendre que la musique d'origine de RimWorld.</Isekai_Settings_EnableIsekaiOST_Desc>
+  <Isekai_Settings_OSTReplacesVanilla>Remplacer la musique vanilla</Isekai_Settings_OSTReplacesVanilla>
+  <Isekai_Settings_OSTReplacesVanilla_Desc>Activé : toutes les pistes viennent de la BO Isekai, combats compris. Désactivé : les pistes Isekai rejoignent la rotation calme de RimWorld et partagent le temps avec la musique d'origine, tandis que les pistes tendues de RimWorld accompagnent toujours les raids.</Isekai_Settings_OSTReplacesVanilla_Desc>
+  <Isekai_Settings_OSTVolume>Volume de la BO Isekai</Isekai_Settings_OSTVolume>
+  <Isekai_Settings_OSTDlcSubtext>Anomaly et Odyssey remplacent toute la bande son par leur propre musique tant que leurs conditions sont actives. Passez outre pour que la BO Isekai continue.</Isekai_Settings_OSTDlcSubtext>
+  <Isekai_Settings_OSTOverrideAnomaly>Passer outre la musique d'Anomaly</Isekai_Settings_OSTOverrideAnomaly>
+  <Isekai_Settings_OSTOverrideAnomaly_Desc>Anomaly prend le contrôle de la bande son quand un voile gris est présent ou que le monolithe est activé, et tant que c'est le cas. Activez ceci pour que la BO Isekai joue malgré ces conditions. Désactivez pour entendre la musique d'horreur d'Anomaly.</Isekai_Settings_OSTOverrideAnomaly_Desc>
+  <Isekai_Settings_OSTOverrideOdyssey>Passer outre la musique d'Odyssey</Isekai_Settings_OSTOverrideOdyssey>
+  <Isekai_Settings_OSTOverrideOdyssey_Desc>Odyssey prend le contrôle de la bande son quand une carte se trouve sur une case spatiale ou qu'une mécaruche est en jeu. Activez ceci pour que la BO Isekai y joue à la place. Désactivez pour entendre la musique orbitale d'Odyssey.</Isekai_Settings_OSTOverrideOdyssey_Desc>
+  <Isekai_Settings_UIStyleHeader>Style d'interface</Isekai_Settings_UIStyleHeader>
+  <Isekai_Settings_UseIsekaiUI>Interface Isekai personnalisée</Isekai_Settings_UseIsekaiUI>
+  <Isekai_Settings_UseIsekaiUI_Desc>Utiliser l'interface thématique Isekai pour les onglets de statut et les panneaux. Désactivez pour le style d'interface vanilla de RimWorld.</Isekai_Settings_UseIsekaiUI_Desc>
+  <Isekai_Settings_VisualEffectsHeader>Réglages des effets visuels</Isekai_Settings_VisualEffectsHeader>
+  <Isekai_Settings_EnableManaCoreDrops>Activer le butin de noyaux de mana</Isekai_Settings_EnableManaCoreDrops>
+  <Isekai_Settings_EnableManaCoreDrops_Desc>Active ou désactive les cristaux de mana lâchés par toutes les créatures classées (rang D et plus). Décochez pour supprimer tout butin de noyaux de mana.</Isekai_Settings_EnableManaCoreDrops_Desc>
+  <Isekai_Settings_AutoAllowCrystalHauling>Autoriser automatiquement le transport des cristaux</Isekai_Settings_AutoAllowCrystalHauling>
+  <Isekai_Settings_AutoAllowCrystalHauling_Desc>Si activé, les noyaux de mana et fragments d'étoile apparaissent autorisés au transport au lieu d'interdits. Utile pour les styles de jeu paisibles où les pions ne doivent pas courir au danger.</Isekai_Settings_AutoAllowCrystalHauling_Desc>
+  <Isekai_ManaCore_Source>Noyau de mana</Isekai_ManaCore_Source>
+  <Isekai_ManaCore_NoPawn>Ce pion ne peut pas absorber de noyaux de mana.</Isekai_ManaCore_NoPawn>
+  <Isekai_StarFragment_HollowCore>Un noyau creux ne peut pas utiliser de points d'étoile.</Isekai_StarFragment_HollowCore>
+  <Isekai_ManaCore_AbsorbAll>Absorber tous les noyaux de mana ({0}, {1} XP)</Isekai_ManaCore_AbsorbAll>
+  <Isekai_ManaCore_BulkAbsorb>{0} a absorbé {1} noyaux de mana pour {2} XP.</Isekai_ManaCore_BulkAbsorb>
+  <Isekai_Settings_DraftedAuraHeader>Effets d'aura en mobilisation (style DBZ)</Isekai_Settings_DraftedAuraHeader>
+  <Isekai_Settings_DraftedAuraSubtext>Flammes d'énergie verticales avec lueur et particules</Isekai_Settings_DraftedAuraSubtext>
+  <Isekai_Settings_EnableDraftedAura>Activer l'aura en mobilisation</Isekai_Settings_EnableDraftedAura>
+  <Isekai_Settings_EnableDraftedAura_Desc>Afficher une aura d'énergie autour des pions mobilisés (rang B et plus uniquement)</Isekai_Settings_EnableDraftedAura_Desc>
+  <Isekai_Settings_AuraOpacity>Opacité de l'aura</Isekai_Settings_AuraOpacity>
+  <Isekai_Settings_AuraSizeMultiplier>Multiplicateur de taille de l'aura</Isekai_Settings_AuraSizeMultiplier>
+  <Isekai_Settings_EnableAuraPulse>Activer la pulsation de l'aura</Isekai_Settings_EnableAuraPulse>
+  <Isekai_Settings_EnableAuraPulse_Desc>Les flammes pulsent et vacillent dynamiquement</Isekai_Settings_EnableAuraPulse_Desc>
+  <Isekai_Settings_AuraPulseSpeed>Vitesse de pulsation</Isekai_Settings_AuraPulseSpeed>
+  <Isekai_Settings_AuraUseFavoriteColor>Utiliser la couleur favorite du pion</Isekai_Settings_AuraUseFavoriteColor>
+  <Isekai_Settings_AuraUseFavoriteColor_Desc>Si activé, la couleur de l'aura correspond à la couleur favorite du pion au lieu des couleurs selon le rang. Idéal pour une touche personnelle !</Isekai_Settings_AuraUseFavoriteColor_Desc>
+  <Isekai_AuraDisplay_Button>Aura : {0}</Isekai_AuraDisplay_Button>
+  <Isekai_AuraDisplay_Constellation>Constellation</Isekai_AuraDisplay_Constellation>
+  <Isekai_AuraDisplay_DefaultFlame>Flamme par défaut</Isekai_AuraDisplay_DefaultFlame>
+  <Isekai_AuraDisplay_None>Aucun</Isekai_AuraDisplay_None>
+  <Isekai_Settings_EnableConstellationAuraStyle>Auras propres aux constellations</Isekai_Settings_EnableConstellationAuraStyle>
+  <Isekai_Settings_EnableConstellationAuraStyle_Desc>Chaque constellation a sa propre palette d'aura, son comportement de flamme et un effet secondaire unique (pilier du paladin, runes du sage, glyphes du mage, étincelles de l'artisan, etc.). Le rang teinte toujours l'accent aux niveaux élevés. Désactivez pour une aura simple basée uniquement sur le rang.</Isekai_Settings_EnableConstellationAuraStyle_Desc>
+  <Isekai_Settings_StatPointsPerLevel>Points de stats par niveau</Isekai_Settings_StatPointsPerLevel>
+  <Isekai_Settings_STRMultipliers>Multiplicateurs de Force (FOR)</Isekai_Settings_STRMultipliers>
+  <Isekai_Settings_DEXMultipliers>Multiplicateurs de Dextérité (DEX)</Isekai_Settings_DEXMultipliers>
+  <Isekai_Settings_VITMultipliers>Multiplicateurs de Vitalité (VIT)</Isekai_Settings_VITMultipliers>
+  <Isekai_Settings_INTMultipliers>Multiplicateurs d'Intelligence (INT)</Isekai_Settings_INTMultipliers>
+  <Isekai_Settings_WISMultipliers>Multiplicateurs de Sagesse (SAG)</Isekai_Settings_WISMultipliers>
+  <Isekai_Settings_CHAMultipliers>Multiplicateurs de Charisme (CHA)</Isekai_Settings_CHAMultipliers>
+  <Isekai_Settings_BonusPerPoint>Bonus par point au-dessus de la base de 5</Isekai_Settings_BonusPerPoint>
+  <Isekai_Settings_MeleeDamage>Dégâts au corps à corps</Isekai_Settings_MeleeDamage>
+  <Isekai_Settings_CarryCapacity>Capacité de charge</Isekai_Settings_CarryCapacity>
+  <Isekai_Settings_MiningSpeed>Vitesse de minage</Isekai_Settings_MiningSpeed>
+  <Isekai_Settings_MoveSpeed>Vitesse de déplacement</Isekai_Settings_MoveSpeed>
+  <Isekai_Settings_CaravanSpeed>Vitesse des caravanes</Isekai_Settings_CaravanSpeed>
+  <Isekai_Settings_WorkSpeed>Vitesse de travail</Isekai_Settings_WorkSpeed>
+  <Isekai_Settings_RangedAttackSpeed>Réduction du temps de visée</Isekai_Settings_RangedAttackSpeed>
+  <Isekai_Settings_RangedRange>Portée des armes à distance</Isekai_Settings_RangedRange>
+  <Isekai_Settings_VPEPsycastRankBonus>Bonus de psysorts de haut rang (VPE)</Isekai_Settings_VPEPsycastRankBonus>
+  <Isekai_Settings_VPEPsycastRankBonus_Desc>Avec Vanilla Psycasts Expanded, les PNJ de rang B et plus obtiennent un second tirage de psysorts en plus du normal. Les rangs élevés ont bien plus de chances d'être de puissants psylanceurs, et un pion SSS ou Nation peut arriver proche du niveau max de psysort avec plusieurs capacités. N'affecte pas vos colons, les rangs inférieurs à B, ni le tirage déjà fait par VPE.</Isekai_Settings_VPEPsycastRankBonus_Desc>
+  <Isekai_Settings_MaxHealth>Santé max</Isekai_Settings_MaxHealth>
+  <Isekai_Settings_HealthRegen>Régén. de santé</Isekai_Settings_HealthRegen>
+  <Isekai_Settings_ResearchSpeed>Vitesse de recherche</Isekai_Settings_ResearchSpeed>
+  <Isekai_Settings_LearningSpeed>Vitesse d'apprentissage</Isekai_Settings_LearningSpeed>
+  <Isekai_Settings_CraftingQuality>Bonus de qualité de fabrication</Isekai_Settings_CraftingQuality>
+  <Isekai_Settings_ConstructionSpeed>Vitesse de construction</Isekai_Settings_ConstructionSpeed>
+  <Isekai_Settings_MeleeHitChance>Chance de toucher au corps à corps</Isekai_Settings_MeleeHitChance>
+  <Isekai_Settings_MeleeDodgeChance>Chance d'esquive au corps à corps</Isekai_Settings_MeleeDodgeChance>
+  <Isekai_Settings_ShootingAccuracy>Précision au tir</Isekai_Settings_ShootingAccuracy>
+  <Isekai_Settings_HealthRegenFactor>Facteur de régén. de santé</Isekai_Settings_HealthRegenFactor>
+  <Isekai_Settings_ToxicResistance>Résistance toxique</Isekai_Settings_ToxicResistance>
+  <Isekai_Settings_ImmunityGainSpeed>Vitesse de gain d'immunité</Isekai_Settings_ImmunityGainSpeed>
+  <Isekai_Settings_DamageReduction>Réduction des dégâts</Isekai_Settings_DamageReduction>
+  <Isekai_Settings_LifespanFactor>Facteur de durée de vie</Isekai_Settings_LifespanFactor>
+  <Isekai_Settings_RestRate>Vitesse de repos (sommeil)</Isekai_Settings_RestRate>
+  <Isekai_Settings_RefinementComponent>Def de composant d'affinage</Isekai_Settings_RefinementComponent>
+  <Isekai_Settings_RefinementComponentDesc>Nom du ThingDef de composant consommé par l'affinage. Changez-le si un mod (ex. Medieval Overhaul) retire ou désactive les composants industriels : entrez le defName du composant de ce mod. Les noms invalides reviennent à ComponentIndustrial.</Isekai_Settings_RefinementComponentDesc>
+  <Isekai_Settings_GeneralWorkSpeed>Vitesse de travail générale</Isekai_Settings_GeneralWorkSpeed>
+  <Isekai_Settings_MentalBreakThreshold>Réduction du seuil de crise mentale</Isekai_Settings_MentalBreakThreshold>
+  <Isekai_Settings_MeditationFocus>Concentration en méditation</Isekai_Settings_MeditationFocus>
+  <Isekai_Settings_MedicalTendQuality>Qualité des soins</Isekai_Settings_MedicalTendQuality>
+  <Isekai_Settings_SurgerySuccess>Chance de réussite chirurgicale</Isekai_Settings_SurgerySuccess>
+  <Isekai_Settings_TrainAnimal>Chance de dressage</Isekai_Settings_TrainAnimal>
+  <Isekai_Settings_AnimalGatherYield>Rendement de récolte animale</Isekai_Settings_AnimalGatherYield>
+  <Isekai_Settings_PsychicSensitivity>Sensibilité psychique (moyenne INT+SAG)</Isekai_Settings_PsychicSensitivity>
+  <Isekai_Settings_NeuralHeatLimit>Limite de chaleur neurale (moyenne VIT+SAG)</Isekai_Settings_NeuralHeatLimit>
+  <Isekai_Settings_NeuralHeatRecovery>Récupération de chaleur neurale</Isekai_Settings_NeuralHeatRecovery>
+  <Isekai_Settings_PsyfocusCost>Réduction du coût en psyconcentration</Isekai_Settings_PsyfocusCost>
+  <Isekai_Settings_SocialImpact>Impact social</Isekai_Settings_SocialImpact>
+  <Isekai_Settings_NegotiationAbility>Capacité de négociation</Isekai_Settings_NegotiationAbility>
+  <Isekai_Settings_TradePriceBonus>Bonus aux prix du commerce</Isekai_Settings_TradePriceBonus>
+  <Isekai_Settings_ArrestSuccess>Chance de réussite d'arrestation</Isekai_Settings_ArrestSuccess>
+  <Isekai_Settings_ResetDefault>Réinitialiser</Isekai_Settings_ResetDefault>
+  <Isekai_Effect_ToxicResist>Résistance toxique</Isekai_Effect_ToxicResist>
+  <Isekai_Effect_ImmunityGain>Gain d'immunité</Isekai_Effect_ImmunityGain>
+  <Isekai_Effect_DamageReduction>Réduction des dégâts</Isekai_Effect_DamageReduction>
+  <Isekai_Effect_SharpArmor>Armure tranchante</Isekai_Effect_SharpArmor>
+  <Isekai_Effect_BluntArmor>Armure contondante</Isekai_Effect_BluntArmor>
+  <Isekai_Effect_HeatArmor>Armure thermique</Isekai_Effect_HeatArmor>
+  <Isekai_Effect_PainThreshold>Seuil de douleur</Isekai_Effect_PainThreshold>
+  <Isekai_Effect_BleedRate>Taux de saignement</Isekai_Effect_BleedRate>
+  <Isekai_Effect_RestRate>Vitesse de repos</Isekai_Effect_RestRate>
+  <Isekai_Effect_AdultAging>Vitesse de vieillissement adulte</Isekai_Effect_AdultAging>
+  <Isekai_LifeExpectancy_VIT>La VIT ralentit le vieillissement de ce pion une fois adulte : il vieillit à {SPEED} du rythme normal, donc les {BASE} ans prévus pour sa race lui durent environ {YEARS}.</Isekai_LifeExpectancy_VIT>
+  <Isekai_Effect_MeleeHit>Chance de toucher au corps à corps</Isekai_Effect_MeleeHit>
+  <Isekai_Effect_DodgeChance>Chance d'esquive</Isekai_Effect_DodgeChance>
+  <Isekai_Effect_ShootingAccuracy>Précision au tir</Isekai_Effect_ShootingAccuracy>
+  <Isekai_Effect_AimingDelay>Délai de visée</Isekai_Effect_AimingDelay>
+  <Isekai_Effect_PsychicSensitivity>Sensibilité psychique</Isekai_Effect_PsychicSensitivity>
+  <Isekai_Effect_NeuralHeatLimit>Limite de chaleur neurale</Isekai_Effect_NeuralHeatLimit>
+  <Isekai_Effect_NeuralRecovery>Récupération de chaleur neurale</Isekai_Effect_NeuralRecovery>
+  <Isekai_Effect_PsyfocusCost>Coût en psyconcentration</Isekai_Effect_PsyfocusCost>
+  <Isekai_WIS_PsyfocusCostReduction>SAG Isekai : -{0} % de coût en psyconcentration</Isekai_WIS_PsyfocusCostReduction>
+  <Isekai_Effect_TendQuality>Qualité des soins</Isekai_Effect_TendQuality>
+  <Isekai_Effect_SurgerySuccess>Réussite chirurgicale</Isekai_Effect_SurgerySuccess>
+  <Isekai_Effect_TrainAnimal>Dressage</Isekai_Effect_TrainAnimal>
+  <Isekai_Effect_GatherYield>Rendement de récolte animale</Isekai_Effect_GatherYield>
+  <Isekai_Effect_WeaponRange>Portée des armes</Isekai_Effect_WeaponRange>
+  <Isekai_Effect_BondChance>Chance de lien</Isekai_Effect_BondChance>
+  <Isekai_Effect_SkillLevels>{0} niv. de compétence</Isekai_Effect_SkillLevels>
+  <Isekai_Effect_QualityTiers>{0} paliers</Isekai_Effect_QualityTiers>
+  <Isekai_Effect_DamageTaken>Dégâts subis</Isekai_Effect_DamageTaken>
+  <Isekai_Effect_XPGain>Gain d'XP</Isekai_Effect_XPGain>
+  <Isekai_Effect_MentalBreakThreshold>Seuil de crise mentale</Isekai_Effect_MentalBreakThreshold>
+  <Isekai_CreatureDesc_STR>Augmente les dégâts au corps à corps et la capacité de charge.</Isekai_CreatureDesc_STR>
+  <Isekai_CreatureDesc_DEX>Améliore la vitesse de déplacement, le toucher et l'esquive au corps à corps, et les dégâts à distance.</Isekai_CreatureDesc_DEX>
+  <Isekai_CreatureDesc_VIT>Augmente la santé max, la guérison, le gain d'immunité, le repos, la résistance toxique et l'armure naturelle, et ralentit le vieillissement.</Isekai_CreatureDesc_VIT>
+  <Isekai_CreatureDesc_INT>Aucun effet sur les créatures.</Isekai_CreatureDesc_INT>
+  <Isekai_CreatureDesc_WIS>Augmente la vitesse de gain d'XP. Plus la SAG est élevée, plus on monte vite de niveau.</Isekai_CreatureDesc_WIS>
+  <Isekai_CreatureDesc_CHA>Aucun effet sur les créatures.</Isekai_CreatureDesc_CHA>
+  <Isekai_CreatureEffect_None>Aucun effet sur les créatures</Isekai_CreatureEffect_None>
+  <Isekai_CreatureEffect_Mechanitor>Un mécanoïde combat avec les stats de son mécanicien, pas les siennes.</Isekai_CreatureEffect_Mechanitor>
+  <Isekai_CreatureEffect_EliteSTR>Élite : dégâts au corps à corps x1,15</Isekai_CreatureEffect_EliteSTR>
+  <Isekai_CreatureEffect_EliteDEX>Élite : toucher, esquive et vitesse x1,15</Isekai_CreatureEffect_EliteDEX>
+  <Isekai_CreatureEffect_EliteVIT>Élite : armure +10 %, santé x1,2</Isekai_CreatureEffect_EliteVIT>
+  <Isekai_StatNameOnly_STR>Force</Isekai_StatNameOnly_STR>
+  <Isekai_StatNameOnly_DEX>Dextérité</Isekai_StatNameOnly_DEX>
+  <Isekai_StatNameOnly_VIT>Vitalité</Isekai_StatNameOnly_VIT>
+  <Isekai_StatNameOnly_INT>Intelligence</Isekai_StatNameOnly_INT>
+  <Isekai_StatNameOnly_WIS>Sagesse</Isekai_StatNameOnly_WIS>
+  <Isekai_StatNameOnly_CHA>Charisme</Isekai_StatNameOnly_CHA>
+  <Isekai_RankTitle_Nation>Menace mondiale</Isekai_RankTitle_Nation>
+  <Isekai_RankTitle_SSS>Superprédateur</Isekai_RankTitle_SSS>
+  <Isekai_RankTitle_SS>Bête alpha</Isekai_RankTitle_SS>
+  <Isekai_RankTitle_S>Légendaire</Isekai_RankTitle_S>
+  <Isekai_RankTitle_A>Mortel</Isekai_RankTitle_A>
+  <Isekai_RankTitle_B>Dangereux</Isekai_RankTitle_B>
+  <Isekai_RankTitle_C>Menaçant</Isekai_RankTitle_C>
+  <Isekai_RankTitle_D>Commun</Isekai_RankTitle_D>
+  <Isekai_RankTitle_E>Faible</Isekai_RankTitle_E>
+  <Isekai_RankTitle_F>Inoffensif</Isekai_RankTitle_F>
+  <Isekai_Effect_Negotiation>Négociation</Isekai_Effect_Negotiation>
+  <Isekai_Effect_Taming>Apprivoisement</Isekai_Effect_Taming>
+  <Isekai_Effect_ArrestSuccess>Réussite d'arrestation</Isekai_Effect_ArrestSuccess>
+  <Isekai_Effect_GimmickTier>Palier de spécificité de classe</Isekai_Effect_GimmickTier>
+  <Isekai_Effect_ClassPassive>Passif de classe</Isekai_Effect_ClassPassive>
+  <Isekai_Tier>Palier</Isekai_Tier>
+  <Isekai_Confirm>Confirmer</Isekai_Confirm>
+  <Isekai_ValueMultiplier>Multiplicateur de valeur x{0}</Isekai_ValueMultiplier>
+  <Isekai_CharCreate_Title>Stats Isekai</Isekai_CharCreate_Title>
+  <Isekai_CharCreate_Level>Nv.</Isekai_CharCreate_Level>
+  <Isekai_CharCreate_Reroll>Relancer les stats</Isekai_CharCreate_Reroll>
+  <Isekai_QuestType_Hunt>Chasse</Isekai_QuestType_Hunt>
+  <Isekai_QuestType_Expedition>Expédition</Isekai_QuestType_Expedition>
+  <Isekai_QuestType_Raid>Raid</Isekai_QuestType_Raid>
+  <Isekai_QuestType_Bounty>Prime</Isekai_QuestType_Bounty>
+  <Isekai_Difficulty_F>Convient à tout aventurier éveillé.</Isekai_Difficulty_F>
+  <Isekai_Difficulty_E>Recommandé : aventurier de rang E ou plus.</Isekai_Difficulty_E>
+  <Isekai_Difficulty_D>Recommandé : aventurier de rang D ou petit groupe.</Isekai_Difficulty_D>
+  <Isekai_Difficulty_C>Recommandé : aventurier de rang C ou groupe bien équipé.</Isekai_Difficulty_C>
+  <Isekai_Difficulty_B>Recommandé : groupe de rang B correctement équipé.</Isekai_Difficulty_B>
+  <Isekai_Difficulty_A>Recommandé : groupe de rang A ou plusieurs aventuriers de rang B.</Isekai_Difficulty_A>
+  <Isekai_Difficulty_S>Requis : au minimum un groupe complet d'aventuriers de rang A.</Isekai_Difficulty_S>
+  <Isekai_Difficulty_SS>Requis : plusieurs aventuriers de rang S travaillant ensemble.</Isekai_Difficulty_SS>
+  <Isekai_Difficulty_SSS>Requis : équipe d'élite d'aventuriers de rang S. Menace légendaire.</Isekai_Difficulty_SSS>
+  <Isekai_Difficulty_Nation>Requis : une coalition. Le rang Nation est une menace qui se mesure à des armées, pas à des aventuriers.</Isekai_Difficulty_Nation>
+  <Isekai_Quest_Offer_Label_Hunt>[Guilde] Contrat de chasse de rang {0}</Isekai_Quest_Offer_Label_Hunt>
+  <Isekai_Quest_Offer_Text_Hunt>&lt;color=#FFD700&gt;━━━ GUILDE DES AVENTURIERS ━━━&lt;/color&gt;\n\nUn nouveau contrat de chasse a été publié !\n\nCible : {1}\nNiveau de menace : rang {0}\nPrime : {3} pièces d'argent + {2} XP\n\n&lt;color=#888888&gt;Difficulté : convient aux aventuriers débutants à intermédiaires.&lt;/color&gt;\n\n&lt;color=#999999&gt;La Guilde a désigné cette créature pour élimination. Un travail simple pour les chasseurs en herbe.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par la Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Offer_Text_Hunt>
+  <Isekai_Quest_Name_Hunt>[Guilde] Chasse de rang {0} : {1}</Isekai_Quest_Name_Hunt>
+  <Isekai_Quest_Description_Hunt>&lt;color=#FFD700&gt;━━━ CONTRAT DE CHASSE ━━━&lt;/color&gt;\n\nCible : {1} (rang {0})\n\n&lt;color=#888888&gt;⚔ Difficulté : convient aux aventuriers débutants à intermédiaires.\nTout colon ayant une formation de combat de base peut s'en charger.&lt;/color&gt;\n\nBriefing de mission :\nUne créature a été signalée dans la zone. La Guilde offre une prime pour son élimination.\n\nÀ la fin de la mission :\n• {2} XP répartis entre tous les chasseurs\n• {3} pièces d'argent de prime\n• Butin supplémentaire de la créature\n\nAcceptez ce contrat pour faire venir la cible sur votre terrain de chasse.\n\n&lt;color=#666666&gt;— Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Description_Hunt>
+  <Isekai_Hunt_Started_Hunt>[GUILDE] Contrat de chasse activé ! Votre cible {1} (rang {0}) vous attend.</Isekai_Hunt_Started_Hunt>
+  <Isekai_Hunt_Complete_Label_Hunt>[Guilde] Chasse de rang {0} terminée !</Isekai_Hunt_Complete_Label_Hunt>
+  <Isekai_Hunt_Complete_Text_Hunt>&lt;color=#FFD700&gt;━━━ CONTRAT REMPLI ━━━&lt;/color&gt;\n\nBien joué, chasseur !\n\nVous avez éliminé la cible de rang {0}.\n\nRécompenses obtenues :\n• {1} XP &lt;color=#888888&gt;(répartis entre les colons)&lt;/color&gt;\n• {2} pièces d'argent\n\n&lt;color=#999999&gt;La Guilde prend note de vos talents grandissants.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par la Guilde des aventuriers&lt;/color&gt;</Isekai_Hunt_Complete_Text_Hunt>
+  <Isekai_Quest_Offer_Label_Expedition>[Guilde] Contrat d'expédition de rang {0}</Isekai_Quest_Offer_Label_Expedition>
+  <Isekai_Quest_Offer_Text_Expedition>&lt;color=#FFD700&gt;━━━ GUILDE DES AVENTURIERS ━━━&lt;/color&gt;\n\nUn contrat d'expédition a été émis !\n\nCible : {1}\nNiveau de menace : rang {0}\nPrime : {3} pièces d'argent + {2} XP\n\n&lt;color=#FFAA00&gt;⚔ Difficulté : recommandé pour les groupes de rang B ou plusieurs aventuriers expérimentés.&lt;/color&gt;\n\n&lt;color=#999999&gt;Cette créature s'est établie au-delà de vos frontières. La Guilde cherche des chasseurs expérimentés prêts à former une expédition pour éliminer cette menace.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par la Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Offer_Text_Expedition>
+  <Isekai_Quest_Name_Expedition>[Guilde] Expédition de rang {0} : {1}</Isekai_Quest_Name_Expedition>
+  <Isekai_Quest_Description_Expedition>&lt;color=#FFD700&gt;━━━ CONTRAT D'EXPÉDITION ━━━&lt;/color&gt;\n\nCible : {1} (rang {0})\nEmplacement : à ~{4} cases\n\n&lt;color=#FFAA00&gt;⚔ Difficulté : recommandé pour les aventuriers de rang B ou plus.\nEnvoyez un groupe bien équipé — les tentatives en solo sont risquées.&lt;/color&gt;\n\nBriefing de mission :\nUne créature puissante s'est établie dans une région lointaine. La Guilde offre une prime importante aux chasseurs prêts à voyager pour éliminer cette menace.\n\nÀ la fin de la mission :\n• {2} XP répartis entre tous les chasseurs\n• {3} pièces d'argent de prime\n• Butin supplémentaire de la créature\n\nFormez une caravane et rendez-vous à l'emplacement indiqué. L'expédition commence à votre arrivée.\n\n&lt;color=#666666&gt;— Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Description_Expedition>
+  <Isekai_Hunt_Started_Expedition>[GUILDE] Contrat d'expédition activé ! Le {1} (rang {0}) vous attend à l'emplacement indiqué.</Isekai_Hunt_Started_Expedition>
+  <Isekai_Hunt_SiteRevealed_Expedition>[GUILDE] Contrat accepté ! Le {1} (rang {0}) a été localisé. Formez un groupe d'expédition et rendez-vous à l'emplacement indiqué.</Isekai_Hunt_SiteRevealed_Expedition>
+  <Isekai_Hunt_Complete_Label_Expedition>[Guilde] Expédition de rang {0} terminée !</Isekai_Hunt_Complete_Label_Expedition>
+  <Isekai_Hunt_Complete_Text_Expedition>&lt;color=#FFD700&gt;━━━ EXPÉDITION RÉUSSIE ━━━&lt;/color&gt;\n\nExcellent travail, aventurier !\n\nVotre expédition a éliminé la cible de rang {0}.\n\nRécompenses obtenues :\n• {1} XP &lt;color=#888888&gt;(répartis entre les colons)&lt;/color&gt;\n• {2} pièces d'argent\n\n&lt;color=#999999&gt;Votre réputation auprès de la Guilde grandit. Des contrats plus difficiles vous attendent.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par la Guilde des aventuriers&lt;/color&gt;</Isekai_Hunt_Complete_Text_Expedition>
+  <Isekai_Quest_Offer_Label_Raid>[Guilde] Contrat de raid de rang {0}</Isekai_Quest_Offer_Label_Raid>
+  <Isekai_Quest_Offer_Text_Raid>&lt;color=#FFD700&gt;━━━ GUILDE DES AVENTURIERS ━━━&lt;/color&gt;\n\n&lt;color=#FF4444&gt;⚠ URGENT : CONTRAT DE RAID ÉMIS ⚠&lt;/color&gt;\n\nCible : {1}\nNiveau de menace : rang {0} (DANGER EXTRÊME)\nPrime : {3} pièces d'argent + {2} XP\n\n&lt;color=#FF6666&gt;⚔ AVERTISSEMENT DE DIFFICULTÉ ⚔\nRang S : nécessite un groupe complet d'aventuriers de rang A.\nRang SS : nécessite plusieurs aventuriers de rang S.\nRang SSS : nécessite une équipe d'élite d'aventuriers de rang S. Menace légendaire !&lt;/color&gt;\n\n&lt;color=#999999&gt;Une créature légendaire terrorise la région. La Guilde n'émet ce contrat qu'aux chasseurs les plus élites. Rassemblez vos guerriers les plus forts — ce n'est pas une chasse, c'est un raid.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par le Haut Conseil de la Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Offer_Text_Raid>
+  <Isekai_Quest_Name_Raid>[Guilde] Raid de rang {0} : {1}</Isekai_Quest_Name_Raid>
+  <Isekai_Quest_Description_Raid>&lt;color=#FFD700&gt;━━━ CONTRAT DE RAID ━━━&lt;/color&gt;\n\n&lt;color=#FF4444&gt;NIVEAU DE MENACE : EXTRÊME&lt;/color&gt;\n\nCible : {1} (rang {0})\nEmplacement : à ~{4} cases\n\n&lt;color=#FF6666&gt;⚔ EXIGENCES DE DIFFICULTÉ ⚔\n• Raid de rang S : au minimum un groupe complet d'aventuriers de rang A.\n• Raid de rang SS : plusieurs aventuriers de rang S travaillant ensemble.\n• Raid de rang SSS : équipe d'élite d'aventuriers de rang S requise. C'est une menace légendaire — préparez-vous en conséquence !&lt;/color&gt;\n\nBriefing de mission :\nUne créature légendaire d'une puissance immense a été aperçue. Ce n'est pas une simple chasse — c'est un raid contre l'un des êtres les plus dangereux du monde connu. Seuls les chasseurs les plus puissants devraient tenter ce contrat.\n\nÀ la fin de la mission :\n• {2} XP répartis entre tous les chasseurs\n• {3} pièces d'argent de prime\n• Butin légendaire de la créature\n\nRassemblez vos guerriers d'élite. Apportez vos meilleures armes et armures. La victoire gravera votre légende.\n\n&lt;color=#666666&gt;— Haut Conseil de la Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Description_Raid>
+  <Isekai_Hunt_Started_Raid>[GUILDE] ⚔ CONTRAT DE RAID ACTIVÉ ⚔ Le légendaire {1} (rang {0}) attend votre défi !</Isekai_Hunt_Started_Raid>
+  <Isekai_Hunt_SiteRevealed_Raid>[GUILDE] ⚔ EMPLACEMENT DU RAID RÉVÉLÉ ⚔ Le légendaire {1} (rang {0}) vous attend. Rassemblez vos guerriers d'élite de rang S et marchez vers la gloire !</Isekai_Hunt_SiteRevealed_Raid>
+  <Isekai_Hunt_Complete_Label_Raid>[Guilde] Raid de rang {0} victorieux !</Isekai_Hunt_Complete_Label_Raid>
+  <Isekai_Hunt_Complete_Text_Raid>&lt;color=#FFD700&gt;━━━ VICTOIRE LÉGENDAIRE ━━━&lt;/color&gt;\n\n&lt;color=#FFD700&gt;★ GLOIRE AUX CHASSEURS ★&lt;/color&gt;\n\nVotre raid a vaincu la créature légendaire de rang {0} !\n\nRécompenses obtenues :\n• {1} XP &lt;color=#888888&gt;(répartis entre les colons)&lt;/color&gt;\n• {2} pièces d'argent\n\n&lt;color=#999999&gt;Le récit de votre victoire résonnera à travers les âges. La Guilde salue votre bravoure.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par le Haut Conseil de la Guilde des aventuriers&lt;/color&gt;</Isekai_Hunt_Complete_Text_Raid>
+  <Isekai_Quest_Offer_Label_Bounty>[Guilde] Contrat de prime de rang {0}</Isekai_Quest_Offer_Label_Bounty>
+  <Isekai_Quest_Offer_Text_Bounty>&lt;color=#FFD700&gt;━━━ GUILDE DES AVENTURIERS ━━━&lt;/color&gt;\n\n&lt;color=#FF8800&gt;⚔ CONTRAT DE PRIME ÉMIS ⚔&lt;/color&gt;\n\nCible : {1}\nNiveau de menace : rang {0}\nRécompense : {3} pièces d'argent + {2} XP\n\n&lt;color=#FF8800&gt;⚔ C'est un combattant hostile — attendez-vous à une résistance armée.&lt;/color&gt;\n\n&lt;color=#999999&gt;Un individu dangereux a été désigné pour élimination par la Guilde. Cette cible est un combattant hostile, armé et dangereux. Engagez-vous avec prudence.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par la Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Offer_Text_Bounty>
+  <Isekai_Quest_Name_Bounty>[Guilde] Prime de rang {0} : {1}</Isekai_Quest_Name_Bounty>
+  <Isekai_Quest_Description_Bounty>&lt;color=#FFD700&gt;━━━ CONTRAT DE PRIME ━━━&lt;/color&gt;\n\n&lt;color=#FF8800&gt;CIBLE : COMBATTANT HOSTILE&lt;/color&gt;\n\nCible : {1} (rang {0})\n\n&lt;color=#FF8800&gt;⚔ Cette cible est armée et dangereuse. Préparez-vous au combat.&lt;/color&gt;\n\nBriefing de mission :\nUn combattant hostile a été désigné pour élimination. Contrairement aux chasses aux bêtes, cette cible se défendra avec des armes et des tactiques. Approchez avec un groupe bien armé.\n\nÀ la fin de la mission :\n• {2} XP répartis entre tous les chasseurs\n• {3} pièces d'argent de prime\n• Butin supplémentaire de la cible\n\nAcceptez ce contrat pour affronter la cible de la prime.\n\n&lt;color=#666666&gt;— Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Description_Bounty>
+  <Isekai_Hunt_Started_Bounty>[GUILDE] Contrat de prime activé ! Votre cible {1} (rang {0}) a été localisée.</Isekai_Hunt_Started_Bounty>
+  <Isekai_Hunt_SiteRevealed_Bounty>[GUILDE] Contrat de prime accepté ! La cible {1} (rang {0}) a été localisée. Formez un groupe de chasse et rendez-vous à l'emplacement indiqué.</Isekai_Hunt_SiteRevealed_Bounty>
+  <Isekai_Hunt_Complete_Label_Bounty>[Guilde] Prime de rang {0} encaissée !</Isekai_Hunt_Complete_Label_Bounty>
+  <Isekai_Hunt_Complete_Text_Bounty>&lt;color=#FFD700&gt;━━━ PRIME ENCAISSÉE ━━━&lt;/color&gt;\n\nCible éliminée !\n\nVous avez neutralisé la cible de prime de rang {0}.\n\nRécompenses obtenues :\n• {1} XP &lt;color=#888888&gt;(répartis entre les colons)&lt;/color&gt;\n• {2} pièces d'argent\n\n&lt;color=#999999&gt;La Guilde est impressionnée par vos prouesses au combat. D'autres contrats de prime vous attendent.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par la Guilde des aventuriers&lt;/color&gt;</Isekai_Hunt_Complete_Text_Bounty>
+  <Isekai_Quest_Name_BountyPack>[Guilde] Prime de rang {0} : {1} x{2}</Isekai_Quest_Name_BountyPack>
+  <Isekai_Quest_Offer_Label_BountyPack>[Guilde] Contrat de prime de rang {0} (escouade)</Isekai_Quest_Offer_Label_BountyPack>
+  <Isekai_Quest_Offer_Text_BountyPack>&lt;color=#FFD700&gt;━━━ GUILDE DES AVENTURIERS ━━━&lt;/color&gt;\n\n&lt;color=#FF8800&gt;⚔ CONTRAT DE PRIME ÉMIS ⚔&lt;/color&gt;\n\nCible : une escouade de {4} {1}\nNiveau de menace : rang {0}\nRécompense : {3} pièces d'argent + {2} XP\n\n&lt;color=#FF8800&gt;⚔ Ce sont des combattants hostiles — attendez-vous à une forte résistance armée.&lt;/color&gt;\n\n&lt;color=#999999&gt;Un groupe d'individus dangereux a été désigné pour élimination par la Guilde. C'est un contrat d'élimination d'escouade — les {4} cibles doivent toutes être neutralisées. Ils sont armés et dangereux. Venez avec un groupe bien équipé.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par la Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Offer_Text_BountyPack>
+  <Isekai_Quest_Description_BountyPack>&lt;color=#FFD700&gt;━━━ CONTRAT DE PRIME ━━━&lt;/color&gt;\n\n&lt;color=#FF8800&gt;CIBLE : ESCOUADE HOSTILE ({5} COMBATTANTS)&lt;/color&gt;\n\nCible : {5}x {1} (rang {0})\nDistance : ~{4} cases\n\n&lt;color=#FF8800&gt;⚔ C'est un contrat d'élimination d'escouade. Toutes les cibles doivent être neutralisées.&lt;/color&gt;\n\nBriefing de mission :\nUne escouade de {5} combattants hostiles a été désignée pour élimination. Contrairement aux primes en solo, vous affronterez plusieurs ennemis armés combattant en groupe. Approchez avec un groupe bien armé et attendez-vous à une résistance coordonnée.\n\nÀ la fin de la mission :\n• {2} XP répartis entre tous les chasseurs\n• {3} pièces d'argent de prime\n• Butin supplémentaire des cibles\n\nAcceptez ce contrat pour affronter l'escouade.\n\n&lt;color=#666666&gt;— Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Description_BountyPack>
+  <Isekai_Hunt_SiteRevealed_BountyPack>[GUILDE] Contrat de prime accepté ! Une escouade de {2} {1} (rang {0}) a été localisée. Formez un groupe de chasse et rendez-vous à l'emplacement indiqué.</Isekai_Hunt_SiteRevealed_BountyPack>
+  <Isekai_Quest_Name_ExpeditionPack>[Guilde] Expédition de rang {0} : {1} x{2}</Isekai_Quest_Name_ExpeditionPack>
+  <Isekai_Quest_Offer_Label_ExpeditionPack>[Guilde] Contrat d'expédition de rang {0} (meute)</Isekai_Quest_Offer_Label_ExpeditionPack>
+  <Isekai_Quest_Offer_Text_ExpeditionPack>&lt;color=#FFD700&gt;━━━ GUILDE DES AVENTURIERS ━━━&lt;/color&gt;\n\nUn contrat d'expédition a été émis !\n\nCible : une meute de {4} {1}\nNiveau de menace : rang {0}\nPrime : {3} pièces d'argent + {2} XP\n\n&lt;color=#FFAA00&gt;⚔ Difficulté : plusieurs créatures — recommandé pour les groupes de rang B ou plus.&lt;/color&gt;\n\n&lt;color=#999999&gt;Une meute de créatures dangereuses s'est établie au-delà de vos frontières. La Guilde cherche des chasseurs expérimentés prêts à former une expédition pour éliminer tout le groupe.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par la Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Offer_Text_ExpeditionPack>
+  <Isekai_Quest_Description_ExpeditionPack>&lt;color=#FFD700&gt;━━━ CONTRAT D'EXPÉDITION ━━━&lt;/color&gt;\n\n&lt;color=#FFAA00&gt;CIBLE : MEUTE ({5} CRÉATURES)&lt;/color&gt;\n\nCible : {5}x {1} (rang {0})\nEmplacement : à ~{4} cases\n\n&lt;color=#FFAA00&gt;⚔ Difficulté : plusieurs créatures — envoyez un groupe bien équipé.\nLes tentatives en solo sont extrêmement risquées.&lt;/color&gt;\n\nBriefing de mission :\nUne meute de {5} créatures dangereuses s'est établie dans une région lointaine. La Guilde offre une prime importante aux chasseurs prêts à voyager pour éliminer tout le groupe.\n\nÀ la fin de la mission :\n• {2} XP répartis entre tous les chasseurs\n• {3} pièces d'argent de prime\n• Butin supplémentaire des créatures\n\nFormez une caravane et rendez-vous à l'emplacement indiqué. L'expédition commence à votre arrivée.\n\n&lt;color=#666666&gt;— Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Description_ExpeditionPack>
+  <Isekai_Hunt_SiteRevealed_ExpeditionPack>[GUILDE] Contrat d'expédition accepté ! Une meute de {2} {1} (rang {0}) a été localisée. Formez un groupe d'expédition et rendez-vous à l'emplacement indiqué.</Isekai_Hunt_SiteRevealed_ExpeditionPack>
+  <Isekai_Quest_Offer_Label>[Guilde] Contrat de chasse de rang {0}</Isekai_Quest_Offer_Label>
+  <Isekai_Quest_Offer_Text>&lt;color=#FFD700&gt;━━━ GUILDE DES AVENTURIERS ━━━&lt;/color&gt;\n\nUn nouveau contrat de chasse a été publié !\n\nCible : {1}\nNiveau de menace : rang {0}\nPrime : {3} pièces d'argent + {2} XP\n\n&lt;color=#999999&gt;La Guilde a désigné cette créature pour élimination. Acceptez le contrat pour commencer la chasse.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par la Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Offer_Text>
+  <Isekai_Quest_Offer_Desc>Contrat de la Guilde : chasser un {1} de rang {0} contre une prime.</Isekai_Quest_Offer_Desc>
+  <Isekai_Hunt_Accept>Accepter le contrat</Isekai_Hunt_Accept>
+  <Isekai_Hunt_Decline>Refuser</Isekai_Hunt_Decline>
+  <Isekai_Hunt_Postpone>Voir plus tard</Isekai_Hunt_Postpone>
+  <Isekai_Hunt_Started>[GUILDE] Contrat activé ! Votre cible {1} (rang {0}) vous attend.</Isekai_Hunt_Started>
+  <Isekai_Hunt_NoMap>Aucun emplacement valide disponible.</Isekai_Hunt_NoMap>
+  <Isekai_Hunt_Deferred>Contrat de la Guilde accepté. La cible apparaîtra à votre arrivée dans une colonie.</Isekai_Hunt_Deferred>
+  <Isekai_Hunt_SpawnFailed>La créature est introuvable. Contrat annulé.</Isekai_Hunt_SpawnFailed>
+  <Isekai_Hunt_Letter_Label>[Guilde] Cible de rang {0} repérée !</Isekai_Hunt_Letter_Label>
+  <Isekai_Hunt_Letter_Text>&lt;color=#FFD700&gt;━━━ GUILDE DES AVENTURIERS ━━━&lt;/color&gt;\n\nVotre cible a été localisée !\n\nCible : {1}\nNiveau de menace : rang {0}\nPrime : {3} pièces d'argent + {2} XP\n\n&lt;color=#999999&gt;La créature est proche mais pas encore hostile... Vous choisissez quand engager le combat. Frappez quand vous êtes prêt à réclamer votre prime.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par la Guilde des aventuriers&lt;/color&gt;</Isekai_Hunt_Letter_Text>
+  <Isekai_Hunt_Complete_Label>[Guilde] Contrat de rang {0} terminé !</Isekai_Hunt_Complete_Label>
+  <Isekai_Hunt_Complete_Text>&lt;color=#FFD700&gt;━━━ CONTRAT REMPLI ━━━&lt;/color&gt;\n\nExcellent travail, chasseur !\n\nVous avez éliminé la cible de rang {0}.\n\nRécompenses obtenues :\n• {1} XP &lt;color=#888888&gt;(répartis entre les colons)&lt;/color&gt;\n• {2} pièces d'argent\n\n&lt;color=#999999&gt;Votre réputation auprès de la Guilde grandit. Des contrats plus difficiles vous attendent.&lt;/color&gt;\n\n&lt;color=#666666&gt;— Envoyé par la Guilde des aventuriers&lt;/color&gt;</Isekai_Hunt_Complete_Text>
+  <Isekai_Quest_Name>[Guilde] Contrat de rang {0} : {1}</Isekai_Quest_Name>
+  <Isekai_Quest_Description>&lt;color=#FFD700&gt;━━━ CONTRAT DE CHASSE ━━━&lt;/color&gt;\n\nCible : {1} (rang {0})\n\nBriefing de mission :\nUne créature a été signalée dans la zone. La Guilde offre une prime pour son élimination.\n\nÀ la fin de la mission :\n• {2} XP répartis entre tous les chasseurs\n• {3} pièces d'argent de prime\n• Butin supplémentaire de la créature\n\nAcceptez ce contrat pour faire venir la cible sur votre terrain de chasse.\n\n&lt;color=#666666&gt;— Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Description>
+  <Isekai_Quest_Description_World>&lt;color=#FFD700&gt;━━━ CONTRAT D'EXPÉDITION ━━━&lt;/color&gt;\n\nCible : {1} (rang {0})\nEmplacement : à ~{4} cases\n\nBriefing de mission :\nUne créature puissante s'est établie dans une région lointaine. La Guilde offre une prime importante aux chasseurs prêts à voyager pour éliminer cette menace.\n\nÀ la fin de la mission :\n• {2} XP répartis entre tous les chasseurs\n• {3} pièces d'argent de prime\n• Butin supplémentaire de la créature\n\nFormez une caravane et rendez-vous à l'emplacement indiqué. La mission commence à votre arrivée.\n\n&lt;color=#666666&gt;— Guilde des aventuriers&lt;/color&gt;</Isekai_Quest_Description_World>
+  <Isekai_Quest_Local_Pending>En attente d'acceptation... La cible {0} apparaîtra sur votre carte.</Isekai_Quest_Local_Pending>
+  <Isekai_Quest_Local_Deferred>Contrat accepté. {0} apparaîtra à votre arrivée dans une colonie.</Isekai_Quest_Local_Deferred>
+  <Isekai_Quest_World_Pending>En attente d'acceptation... Acceptez pour révéler l'emplacement de {0}.</Isekai_Quest_World_Pending>
+  <Isekai_Quest_World_Travel>Rendez-vous à {0} pour commencer la mission.</Isekai_Quest_World_Travel>
+  <Isekai_Quest_Target_Alive>Cible : {0} (en vie)</Isekai_Quest_Target_Alive>
+  <Isekai_Quest_Target_Dead>Cible : éliminée ✓</Isekai_Quest_Target_Dead>
+  <Isekai_Quest_OfferExpiry>L'offre de contrat expire dans {0}</Isekai_Quest_OfferExpiry>
+  <Isekai_Quest_OfferExpiry_Tip>La Guilde réattribuera ce contrat s'il n'est pas accepté à temps.</Isekai_Quest_OfferExpiry_Tip>
+  <Isekai_Quest_Expiry>Délai d'exécution du contrat de chasse</Isekai_Quest_Expiry>
+  <Isekai_Quest_Expiry_Tip>La Guilde exige que les contrats acceptés soient remplis à temps. Ne pas les terminer dans les délais entraîne l'annulation du contrat.</Isekai_Quest_Expiry_Tip>
+  <Isekai_Quest_RewardDisplay>Prime : {0} pièces d'argent + {1} XP</Isekai_Quest_RewardDisplay>
+  <Isekai_Quest_XPReward>✦ Bonus : {0} XP (répartis entre tous les participants)</Isekai_Quest_XPReward>
+  <Isekai_Quest_LootRewards>Butin supplémentaire :</Isekai_Quest_LootRewards>
+  <Isekai_Hunt_Site_Label>[Guilde] Contrat de rang {0} : {1}</Isekai_Hunt_Site_Label>
+  <Isekai_Hunt_SiteRevealed>[GUILDE] Contrat accepté ! Le {1} (rang {0}) a été localisé. Rendez-vous à l'emplacement indiqué pour commencer.</Isekai_Hunt_SiteRevealed>
+  <Isekai_Hunt_Appeared>⚔ ALERTE COMBAT ⚔\n\nLe {1} de rang {0} a détecté votre présence ! Il est hostile — défendez-vous !</Isekai_Hunt_Appeared>
+  <Isekai_Hunt_Complete_CanLeave>&lt;color=#FFD700&gt;✓ CONTRAT TERMINÉ&lt;/color&gt;\n\nLa cible a été éliminée. Ramassez le butin avant de partir. Votre prime sera livrée à votre retour.\n\n&lt;color=#666666&gt;— Guilde des aventuriers&lt;/color&gt;</Isekai_Hunt_Complete_CanLeave>
+  <Isekai_Reward_XP>{0} XP</Isekai_Reward_XP>
+  <Isekai_Reward_XP_Desc>Expérience répartie entre tous les chasseurs participants</Isekai_Reward_XP_Desc>
+  <Isekai_Hunt_Site_Header>━━ CONTRAT DE LA GUILDE DES AVENTURIERS ━━</Isekai_Hunt_Site_Header>
+  <Isekai_Hunt_Site_Target>Cible : {0}</Isekai_Hunt_Site_Target>
+  <Isekai_Hunt_Site_Rank>Niveau de menace : rang {0}</Isekai_Hunt_Site_Rank>
+  <Isekai_Hunt_Site_Rewards>Prime : {0} pièces d'argent + {1} XP</Isekai_Hunt_Site_Rewards>
+  <Isekai_Hunt_Site_Instructions>Envoyez une caravane pour commencer la chasse.</Isekai_Hunt_Site_Instructions>
+  <Isekai_Hunt_ViewQuest>Voir le contrat</Isekai_Hunt_ViewQuest>
+  <Isekai_Hunt_ViewQuestDesc>Ouvrez l'onglet des quêtes pour voir les détails de ce contrat.</Isekai_Hunt_ViewQuestDesc>
+  <Isekai_Hunt_JumpToTarget>Aller à la cible</Isekai_Hunt_JumpToTarget>
+  <Isekai_Hunt_JumpToTargetDesc>Déplacer la caméra sur {0} sur la carte</Isekai_Hunt_JumpToTargetDesc>
+  <Isekai_Hunt_TargetSpawned>Cible de chasse : {0} est apparu à {1}. Cliquez pour aller à la cible.</Isekai_Hunt_TargetSpawned>
+  <Isekai_Hunt_Unknown>Emplacement inconnu</Isekai_Hunt_Unknown>
+  <Isekai_Hunt_BeginHunt>Commencer la chasse</Isekai_Hunt_BeginHunt>
+  <Isekai_Hunt_PackProgress>[Guilde] Membre de la meute vaincu ! {0} restant(s).</Isekai_Hunt_PackProgress>
+  <Isekai_Hunt_PackStatus>État de la meute : {0}/{1} restant(s)</Isekai_Hunt_PackStatus>
+  <Isekai_Guild_Signature>— Guilde des aventuriers</Isekai_Guild_Signature>
+  <Isekai_Guild_Motto>Lève-toi. Chasse. Conquiers.</Isekai_Guild_Motto>
+  <Isekai_Respec_NoPawn>Ce pion n'a pas de stats Isekai à réinitialiser.</Isekai_Respec_NoPawn>
+  <Isekai_Respec_NoPoints>Ce pion n'a rien à réinitialiser (pas de points de stats ni de nœuds de constellation).</Isekai_Respec_NoPoints>
+  <Isekai_Respec_Success>{0} a utilisé un orbe de redistribution ! {1} points de stats rendus à redistribuer.</Isekai_Respec_Success>
+  <Isekai_Respec_Success_Full>{0} a utilisé un orbe de redistribution ! {1} points de stats et {2} points de constellation rendus. Classe réinitialisée — choisissez une nouvelle constellation.</Isekai_Respec_Success_Full>
+  <Isekai_Respec_Effect>+{0} points rendus !</Isekai_Respec_Effect>
+  <Isekai_Respec_LimitReached>{0} a déjà utilisé ses 3 redistributions de constellation.</Isekai_Respec_LimitReached>
+  <Isekai_TreeRespecRemaining>Redistributions : {0}/3</Isekai_TreeRespecRemaining>
+  <Isekai_TreeRespecNone>Plus de redistribution disponible</Isekai_TreeRespecNone>
+  <Isekai_Settings_MechScalingHeader>Mise à l'échelle des mécas du mécanicien</Isekai_Settings_MechScalingHeader>
+  <Isekai_Settings_MechScalingDesc>Les mécas du joueur héritent des bonus de stats liés au niveau et aux stats Isekai de leur mécanicien, et progressent donc avec vous.</Isekai_Settings_MechScalingDesc>
+  <Isekai_RimHUD_Rank>Isekai</Isekai_RimHUD_Rank>
+  <Isekai_RimHUD_XP>XP</Isekai_RimHUD_XP>
+  <Isekai_RimHUD_StatPoints>Pts de stats</Isekai_RimHUD_StatPoints>
+  <Isekai_RimHUD_Tooltip_Level>Niveau : {0}</Isekai_RimHUD_Tooltip_Level>
+  <Isekai_RimHUD_Tooltip_Rank>Rang : {0} — {1}</Isekai_RimHUD_Tooltip_Rank>
+  <Isekai_RimHUD_Tooltip_XP>XP : {0} / {1}</Isekai_RimHUD_Tooltip_XP>
+  <Isekai_RimHUD_Tooltip_StatPoints>Points de stats non dépensés : {0}</Isekai_RimHUD_Tooltip_StatPoints>
+  <Isekai_RimHUD_Tooltip_Title>Titre actif : {0}</Isekai_RimHUD_Tooltip_Title>
+  <Isekai_RimHUD_Tooltip_XPBar>Progression d'XP : {0} / {1} ({2} %)</Isekai_RimHUD_Tooltip_XPBar>
+  <Isekai_RimHUD_Tooltip_AllocateStats>Ce pion a des points de stats non dépensés ! Ouvrez l'onglet Isekai pour les répartir.</Isekai_RimHUD_Tooltip_AllocateStats>
+  <Isekai_WorldBoss_QuestName>&lt;color=#9933FF&gt;Boss mondial&lt;/color&gt; : {0}</Isekai_WorldBoss_QuestName>
+  <Isekai_WorldBoss_QuestDesc>&lt;color=#FF4444&gt;⚠ ALERTE D'URGENCE DE LA GUILDE ⚠&lt;/color&gt;\n\nUne entité catastrophique a été détectée — un &lt;color=#9933FF&gt;{0}&lt;/color&gt; d'une puissance si immense qu'il a été classé &lt;color=#9933FF&gt;rang Nation&lt;/color&gt;, une menace capable de ravager des colonies entières.\n\nLa Guilde des aventuriers offre une prime astronomique pour son élimination :\n  • &lt;color=#FFD700&gt;{1} XP&lt;/color&gt;\n  • &lt;color=#FFD700&gt;{2} pièces d'argent&lt;/color&gt;\n  • &lt;color=#FFD700&gt;Équipement légendaire, pièces archotechs et matériaux rares&lt;/color&gt;\n\nLa créature a été aperçue à environ {3} cases de votre colonie. Vous avez &lt;color=#FF4444&gt;7 jours&lt;/color&gt; pour atteindre le site avant que la piste ne refroidisse.\n\n&lt;color=#FF4444&gt;ATTENTION&lt;/color&gt; : les créatures de &lt;color=#9933FF&gt;rang Nation&lt;/color&gt; ont une force écrasante. Amenez vos troupes les plus puissantes. D'autres factions affrontent peut-être déjà la cible.\n\n— Guilde des aventuriers, division des urgences</Isekai_WorldBoss_QuestDesc>
+  <Isekai_WorldBoss_LetterLabel>&lt;color=#FF4444&gt;[GUILDE]&lt;/color&gt; &lt;color=#9933FF&gt;Boss mondial&lt;/color&gt; repéré !</Isekai_WorldBoss_LetterLabel>
+  <Isekai_WorldBoss_LetterText>&lt;color=#FF4444&gt;URGENT — DÉPÊCHE D'URGENCE&lt;/color&gt;\n\nÀ tous les aventuriers de &lt;color=#FFD700&gt;rang S&lt;/color&gt; et plus :\n\nUne créature d'une puissance inimaginable a été localisée — un &lt;color=#9933FF&gt;{0}&lt;/color&gt;, désormais classé &lt;color=#9933FF&gt;rang Nation&lt;/color&gt;. Sa seule signature énergétique a déclenché toutes les balises de détection dans un rayon de cent lieues.\n\nLa créature a été aperçue à environ {1} cases de votre position. La Guilde mobilise toutes ses ressources, mais vous êtes notre meilleur espoir.\n\n&lt;color=#FF4444&gt;Ce n'est pas une chasse. C'est une guerre.&lt;/color&gt;\n\nAvancez avec une extrême prudence. D'autres factions ont été alertées et pourraient intervenir de leur côté.\n\nPrime : &lt;color=#FFD700&gt;CLASSIFICATION MAXIMALE&lt;/color&gt;\n\n— Guilde des aventuriers, division des urgences</Isekai_WorldBoss_LetterText>
+  <Isekai_WorldBoss_SiteLabel>Territoire du &lt;color=#9933FF&gt;boss mondial&lt;/color&gt; : {0}</Isekai_WorldBoss_SiteLabel>
+  <Isekai_WorldBoss_SiteRevealed>&lt;color=#FFD700&gt;[Guilde]&lt;/color&gt; Territoire du &lt;color=#9933FF&gt;boss mondial&lt;/color&gt; indiqué sur la carte du monde ! Un &lt;color=#9933FF&gt;{0}&lt;/color&gt; de &lt;color=#9933FF&gt;rang Nation&lt;/color&gt; vous attend. Allez-y avant que la piste ne refroidisse.</Isekai_WorldBoss_SiteRevealed>
+  <Isekai_WorldBoss_Arrived_Label>&lt;color=#9933FF&gt;Le boss mondial s'éveille&lt;/color&gt;</Isekai_WorldBoss_Arrived_Label>
+  <Isekai_WorldBoss_Arrived_Text>Le sol tremble. L'air s'alourdit.\n\n&lt;color=#9933FF&gt;{0}&lt;/color&gt; se dresse devant vous — une entité de &lt;color=#9933FF&gt;rang Nation&lt;/color&gt; d'une puissance terrifiante. Sa seule présence vous hérisse les poils de la nuque.\n\n&lt;color=#FF4444&gt;C'est le combat de votre vie. Il n'y a pas de retraite possible.&lt;/color&gt;\n\nBattez-vous de toutes vos forces.</Isekai_WorldBoss_Arrived_Text>
+  <Isekai_WorldBoss_FactionArrived>{0} a envoyé &lt;color=#FFD700&gt;{1} guerriers&lt;/color&gt; affronter le &lt;color=#9933FF&gt;boss mondial&lt;/color&gt; !</Isekai_WorldBoss_FactionArrived>
+  <Isekai_WorldBoss_FactionAllied>&lt;color=#FFD700&gt;{0}&lt;/color&gt; combat à vos côtés contre le &lt;color=#9933FF&gt;boss mondial&lt;/color&gt;.</Isekai_WorldBoss_FactionAllied>
+  <Isekai_WorldBoss_FactionHostile>&lt;color=#FF4444&gt;{0} est hostile !&lt;/color&gt; Ils vous attaqueront, vous et le &lt;color=#9933FF&gt;boss mondial&lt;/color&gt;.</Isekai_WorldBoss_FactionHostile>
+  <Isekai_WorldBoss_WaveTrigger_Label>&lt;color=#FF4444&gt;Le boss mondial enrage !&lt;/color&gt;</Isekai_WorldBoss_WaveTrigger_Label>
+  <Isekai_WorldBoss_WaveTrigger_Text>Le &lt;color=#9933FF&gt;{0}&lt;/color&gt; pousse un rugissement assourdissant tandis que son corps pulse d'énergie brute !\n\nSa puissance se fracture. Des copies de la créature — plus petites mais encore dévastatrices — se matérialisent à partir de son énergie débordante.\n\n&lt;color=#FF4444&gt;Des créatures de rang S apparaissent ! Tenez bon !&lt;/color&gt;</Isekai_WorldBoss_WaveTrigger_Text>
+  <Isekai_WorldBoss_WaveSpawn>&lt;color=#FF4444&gt;[ALERTE]&lt;/color&gt; Vague {2} : &lt;color=#FF4444&gt;{0}x {1} de rang S&lt;/color&gt; sont apparus de l'énergie du &lt;color=#9933FF&gt;boss mondial&lt;/color&gt; !</Isekai_WorldBoss_WaveSpawn>
+  <Isekai_WorldBoss_Defeated>&lt;color=#FFD700&gt;[GUILDE]&lt;/color&gt; Le &lt;color=#9933FF&gt;boss mondial {0}&lt;/color&gt; a été &lt;color=#FFD700&gt;VAINCU&lt;/color&gt; ! Une victoire extraordinaire ! La Guilde salue votre courage.</Isekai_WorldBoss_Defeated>
+  <Isekai_WorldBoss_Victory_Label>&lt;color=#9933FF&gt;Boss mondial {0}&lt;/color&gt; — &lt;color=#FFD700&gt;VAINCU !&lt;/color&gt;</Isekai_WorldBoss_Victory_Label>
+  <Isekai_WorldBoss_Victory_Text>&lt;color=#FFD700&gt;[URGENCE DE LA GUILDE — RÉSOLUE]&lt;/color&gt;\n\nLa menace de &lt;color=#9933FF&gt;rang Nation&lt;/color&gt; « &lt;color=#9933FF&gt;{0}&lt;/color&gt; » a été éliminée.\n\nLa Guilde des aventuriers rend ses plus grands honneurs à tous ceux qui ont participé à cette chasse légendaire.\n\n&lt;color=#FFD700&gt;Récompenses distribuées :&lt;/color&gt;\n• &lt;color=#FFD700&gt;{1} XP&lt;/color&gt; partagés entre tous les aventuriers participants\n• &lt;color=#FFD700&gt;{2} pièces d'argent&lt;/color&gt; récupérées sur le champ de bataille\n• &lt;color=#FFD700&gt;Butin légendaire et matériaux rares sécurisés&lt;/color&gt;\n\nCette victoire restera dans les mémoires de toutes les nations. La Guilde salue votre courage extraordinaire.</Isekai_WorldBoss_Victory_Text>
+  <Isekai_WorldBoss_Pending>La Guilde des aventuriers a détecté un &lt;color=#9933FF&gt;{0}&lt;/color&gt; de &lt;color=#9933FF&gt;rang Nation&lt;/color&gt;. Acceptez cette quête pour recevoir les coordonnées.</Isekai_WorldBoss_Pending>
+  <Isekai_WorldBoss_Travel>Rendez-vous à {0} et affrontez le &lt;color=#9933FF&gt;boss mondial&lt;/color&gt;. &lt;color=#FF4444&gt;Le temps presse.&lt;/color&gt;</Isekai_WorldBoss_Travel>
+  <Isekai_WorldBoss_Slain>Le &lt;color=#9933FF&gt;{0} de rang Nation&lt;/color&gt; a été tué. &lt;color=#FFD700&gt;Une victoire légendaire.&lt;/color&gt;</Isekai_WorldBoss_Slain>
+  <Isekai_WorldBoss_Fighting>&lt;color=#FF4444&gt;COMBAT EN COURS&lt;/color&gt; : &lt;color=#9933FF&gt;{0}&lt;/color&gt;\nSanté du boss : {1} %</Isekai_WorldBoss_Fighting>
+  <Isekai_Rank_Nation>Nation</Isekai_Rank_Nation>
+  <Isekai_Rank_Nation_Title>Boss mondial</Isekai_Rank_Nation_Title>
+  <Isekai_WorldBoss_Reinforcement_Label>&lt;color=#FFD700&gt;Des renforts arrivent !&lt;/color&gt;</Isekai_WorldBoss_Reinforcement_Label>
+  <Isekai_WorldBoss_Reinforcement_Text>&lt;color=#FFD700&gt;[DIFFUSION DE LA GUILDE]&lt;/color&gt;\n\nUn groupe de {0} est arrivé sur le champ de bataille du &lt;color=#9933FF&gt;boss mondial&lt;/color&gt; pour se joindre au combat contre &lt;color=#9933FF&gt;{1}&lt;/color&gt;.\n\n&lt;color=#FF4444&gt;La bataille fait rage !&lt;/color&gt;</Isekai_WorldBoss_Reinforcement_Text>
+  <Isekai_PassivePoints>{0} points d'étoile</Isekai_PassivePoints>
+  <Isekai_PassiveAllocated>{0} attribués</Isekai_PassiveAllocated>
+  <Isekai_PassiveRespec>Redistribuer</Isekai_PassiveRespec>
+  <Isekai_TreeComingSoon>Bientôt disponible !</Isekai_TreeComingSoon>
+  <Isekai_NoTreeData>Aucune donnée de constellation trouvée</Isekai_NoTreeData>
+  <Isekai_NodeKeystone>CLÉ DE VOÛTE</Isekai_NodeKeystone>
+  <Isekai_NodeNotable>Passif notable</Isekai_NodeNotable>
+  <Isekai_NodeMinor>Passif mineur</Isekai_NodeMinor>
+  <Isekai_NodeStart>Nœud de départ</Isekai_NodeStart>
+  <Isekai_NodeAllocated>Attribué</Isekai_NodeAllocated>
+  <Isekai_NodeCost>Coût : {0} point(s)</Isekai_NodeCost>
+  <Isekai_DetailSelectNode>Sélectionnez un nœud pour voir les détails</Isekai_DetailSelectNode>
+  <Isekai_DetailClickToAllocate>Cliquez pour attribuer</Isekai_DetailClickToAllocate>
+  <Isekai_UnlockNode>Débloquer le nœud</Isekai_UnlockNode>
+  <Isekai_DetailNotEnoughPoints>Pas assez de points</Isekai_DetailNotEnoughPoints>
+  <Isekai_DetailNotConnected>Non relié</Isekai_DetailNotConnected>
+  <Isekai_DetailTreeSummary>Résumé de la constellation</Isekai_DetailTreeSummary>
+  <Isekai_DetailNodes>Nœuds</Isekai_DetailNodes>
+  <Isekai_DetailKeystones>Clés de voûte</Isekai_DetailKeystones>
+  <Isekai_DetailPointsSpent>Points dépensés</Isekai_DetailPointsSpent>
+  <Isekai_DetailPointsAvail>Points disponibles</Isekai_DetailPointsAvail>
+  <Isekai_DetailActiveBonuses>Bonus actifs :</Isekai_DetailActiveBonuses>
+  <Isekai_DetailNoBonuses>Aucun bonus pour l'instant</Isekai_DetailNoBonuses>
+  <Isekai_DetailClassPassive>Passif de classe</Isekai_DetailClassPassive>
+  <Isekai_DetailGimmickLocked>Choisissez cette classe pour l'activer</Isekai_DetailGimmickLocked>
+  <Isekai_StarFragment_RequiresFragment>Nécessite : fragment d'étoile absorbé (multiclasse)</Isekai_StarFragment_RequiresFragment>
+  <Isekai_StarFragment_HasFragment>Déblocage multiclasse : prêt ✓</Isekai_StarFragment_HasFragment>
+  <Isekai_RequiresDRank>Nécessite : rang D (niveau 11)</Isekai_RequiresDRank>
+  <Isekai_Settings_EnableStarFragmentDrops>Activer le butin de fragments d'étoile</Isekai_Settings_EnableStarFragmentDrops>
+  <Isekai_Settings_EnableStarFragmentDrops_Desc>Les fragments d'étoile tombent des créatures d'élite de rang S/SS/SSS et des boss mondiaux. Absorbé par un aventurier, chacun donne 1 point d'étoile et 1 déblocage multiclasse pour l'arbre de constellation.</Isekai_Settings_EnableStarFragmentDrops_Desc>
+  <Isekai_Settings_ConstellationHeader>Constellation</Isekai_Settings_ConstellationHeader>
+  <Isekai_Settings_ConstellationBonusMultiplier>Multiplicateur des bonus de constellation</Isekai_Settings_ConstellationBonusMultiplier>
+  <Isekai_Settings_ConstellationBonusMultiplier_Desc>Modifie tous les bonus de stats des nœuds de constellation. À 0,50x, un nœud de +10 % donne +5 %. À 2,00x, il donne +20 %. ClassGimmickTier n'est pas affecté.</Isekai_Settings_ConstellationBonusMultiplier_Desc>
+  <Isekai_Trait_Protagonist>Protagoniste</Isekai_Trait_Protagonist>
+  <Isekai_Trait_Antagonist>Antagoniste</Isekai_Trait_Antagonist>
+  <Isekai_Trait_Reincarnated>Réincarné</Isekai_Trait_Reincarnated>
+  <Isekai_Trait_Regressor>Régresseur</Isekai_Trait_Regressor>
+  <Isekai_Trait_SummonedHero>Héros invoqué</Isekai_Trait_SummonedHero>
+  <Isekai_Trait_NaturalTalent>Talent naturel</Isekai_Trait_NaturalTalent>
+  <Isekai_Trait_Prodigy>Prodige</Isekai_Trait_Prodigy>
+  <Isekai_Trait_LateBloomer>Éclosion tardive</Isekai_Trait_LateBloomer>
+  <Isekai_Trait_QuickLearner>Apprend vite</Isekai_Trait_QuickLearner>
+  <Isekai_Trait_SlowGrind>Progression lente</Isekai_Trait_SlowGrind>
+  <Isekai_Trait_PowerSpike>Pic de puissance</Isekai_Trait_PowerSpike>
+  <Isekai_Trait_AwakenedPotential>Potentiel éveillé</Isekai_Trait_AwakenedPotential>
+  <Isekai_Trait_Genius>Génie</Isekai_Trait_Genius>
+  <Isekai_Trait_BattleManiac>Maniaque du combat</Isekai_Trait_BattleManiac>
+  <Isekai_Trait_BerserkerBlood>Sang de berserker</Isekai_Trait_BerserkerBlood>
+  <Isekai_Trait_IronWill>Volonté de fer</Isekai_Trait_IronWill>
+  <Isekai_Trait_GlassCannon>Canon de verre</Isekai_Trait_GlassCannon>
+  <Isekai_Trait_Fortress>Forteresse</Isekai_Trait_Fortress>
+  <Isekai_Trait_ShadowStep>Pas de l'ombre</Isekai_Trait_ShadowStep>
+  <Isekai_Trait_PredatorInstinct>Instinct de prédateur</Isekai_Trait_PredatorInstinct>
+  <Isekai_Trait_Undying>Immortel</Isekai_Trait_Undying>
+  <Isekai_Trait_Mighty>Puissant</Isekai_Trait_Mighty>
+  <Isekai_Trait_Agile>Agile</Isekai_Trait_Agile>
+  <Isekai_Trait_Resilient>Résilient</Isekai_Trait_Resilient>
+  <Isekai_Trait_Brilliant>Brillant</Isekai_Trait_Brilliant>
+  <Isekai_Trait_Enlightened>Éclairé</Isekai_Trait_Enlightened>
+  <Isekai_Trait_SilverTongue>Langue d'argent</Isekai_Trait_SilverTongue>
+  <Isekai_Trait_MerchantEye>Œil de marchand</Isekai_Trait_MerchantEye>
+  <Isekai_Trait_CraftsmanSoul>Âme d'artisan</Isekai_Trait_CraftsmanSoul>
+  <Isekai_Trait_BeastWhisperer>Murmureur des bêtes</Isekai_Trait_BeastWhisperer>
+  <Isekai_Trait_HealerTouch>Toucher guérisseur</Isekai_Trait_HealerTouch>
+  <Isekai_Trait_Lucky>Chanceux</Isekai_Trait_Lucky>
+  <Isekai_Trait_CursedLuck>Malchance maudite</Isekai_Trait_CursedLuck>
+  <Isekai_Trait_HollowCore>Noyau creux</Isekai_Trait_HollowCore>
+  <Isekai_Trait_FragileVessel>Réceptacle fragile</Isekai_Trait_FragileVessel>
+  <Isekai_Trait_EchoOfDefeat>Écho de la défaite</Isekai_Trait_EchoOfDefeat>
+  <Isekai_Trait_SealedPower>Pouvoir scellé</Isekai_Trait_SealedPower>
+  <Isekai_Item_HerosAwakening>Parchemin d'éveil du héros</Isekai_Item_HerosAwakening>
+  <Isekai_Item_HerosAwakening_Desc>Un parchemin ancien rayonnant d'une lumière dorée. Une fois utilisé, il éveille le trait Protagoniste chez un pion, lui donnant un gain d'XP x10 au prix de sa réputation sociale.</Isekai_Item_HerosAwakening_Desc>
+  <Isekai_Item_ReincarnationCrystal>Cristal de réincarnation</Isekai_Item_ReincarnationCrystal>
+  <Isekai_Item_ReincarnationCrystal_Desc>Un cristal chatoyant contenant les souvenirs d'une autre vie. Une fois utilisé, il réinitialise le niveau et les stats du pion, puis lui donne le trait Réincarné : gain d'XP x5, +10 points d'étoile et croissance de constellation accélérée. La progression de l'arbre de constellation est conservée.</Isekai_Item_ReincarnationCrystal_Desc>
+  <Isekai_Item_VillainsMask>Masque du méchant</Isekai_Item_VillainsMask>
+  <Isekai_Item_VillainsMask_Desc>Un masque sinistre rayonnant d'énergie malveillante. Une fois porté, il éveille le trait Antagoniste : gain d'XP x8 et puissance de combat dévastatrice, mais son porteur est haï de tous.</Isekai_Item_VillainsMask_Desc>
+  <Isekai_Item_SummoningCircle>Parchemin de cercle d'invocation</Isekai_Item_SummoningCircle>
+  <Isekai_Item_SummoningCircle_Desc>Un parchemin mystique gravé de runes d'un autre monde. L'activer ouvre une faille entre les mondes et invoque un nouveau colon doté du trait Héros invoqué. N'affecte pas l'utilisateur.</Isekai_Item_SummoningCircle_Desc>
+  <Isekai_Item_RegressionOrb>Orbe de régression</Isekai_Item_RegressionOrb>
+  <Isekai_Item_RegressionOrb_Desc>Un orbe temporel qui renvoie la conscience dans le passé. Donne le trait Régresseur : gain d'XP x4 et redistribution de constellation gratuite à volonté.</Isekai_Item_RegressionOrb_Desc>
+  <Isekai_Trait_Awakened>{0} s'est éveillé en tant que {1} !</Isekai_Trait_Awakened>
+  <Isekai_Trait_SealBroken>Le pouvoir scellé de {0} s'est libéré ! Une énergie écrasante déferle en lui !</Isekai_Trait_SealBroken>
+  <Isekai_Trait_Awakening>Le potentiel endormi de {0} s'est enfin éveillé ! Toutes les stats augmentent de 50 % !</Isekai_Trait_Awakening>
+  <Isekai_Trait_UndyingSaved>{0} aurait dû mourir, mais le trait Immortel l'a sauvé !</Isekai_Trait_UndyingSaved>
+  <Isekai_Trait_EchoActive>{0} apprend de sa défaite : XP doublée pendant 3 jours !</Isekai_Trait_EchoActive>
+  <Isekai_SummonHero_Title>Un héros arrive : {0} !</Isekai_SummonHero_Title>
+  <Isekai_SummonHero_Text>Un cercle d'invocation a ouvert une faille entre les mondes !\n\n{0} a été arraché à une autre dimension et rejoint votre colonie en tant que héros invoqué.</Isekai_SummonHero_Text>
+  <Isekai_SummonHero_Mote>Un héros a été invoqué !</Isekai_SummonHero_Mote>
+  <Isekai_Reincarnation_Reset>{0} s'est réincarné ! Niveau et stats remis à zéro — progression de constellation conservée.</Isekai_Reincarnation_Reset>
+  <Isekai_Forge_Title>Forge d'affinage</Isekai_Forge_Title>
+  <Isekai_Forge_Disabled>Le système de forge est désactivé dans les réglages du mod.</Isekai_Forge_Disabled>
+  <Isekai_Forge_SelectEquipment>Choisissez l'équipement à affiner</Isekai_Forge_SelectEquipment>
+  <Isekai_Forge_Refinement>Affinage</Isekai_Forge_Refinement>
+  <Isekai_Forge_RefineButton>Affiner</Isekai_Forge_RefineButton>
+  <Isekai_Forge_ConfirmRisky>Affiner au-delà de +5 risque de détruire l'objet !\n\nRéussite : {0} %\nRégression : {1} %\nDestruction : {2} %\n\nContinuer ?</Isekai_Forge_ConfirmRisky>
+  <Isekai_Forge_Success>Affinage réussi ! {0} est maintenant +{1}.</Isekai_Forge_Success>
+  <Isekai_Forge_Downgrade>{0} a raté l'affinage et redescend à +{1}.</Isekai_Forge_Downgrade>
+  <Isekai_Forge_Destroyed>{0} a été détruit pendant l'affinage !</Isekai_Forge_Destroyed>
+  <Isekai_Forge_Materials>Matériaux requis</Isekai_Forge_Materials>
+  <Isekai_Forge_SuccessRate>Taux de réussite</Isekai_Forge_SuccessRate>
+  <Isekai_Forge_DestroyRisk>Risque de destruction</Isekai_Forge_DestroyRisk>
+  <Isekai_Rune_Title>Station runique</Isekai_Rune_Title>
+  <Isekai_Rune_SelectEquipment>Choisissez un équipement pour voir ses emplacements de runes</Isekai_Rune_SelectEquipment>
+  <Isekai_Rune_Slots>Emplacements de runes</Isekai_Rune_Slots>
+  <Isekai_Rune_EmptySlot>[ Emplacement vide ]</Isekai_Rune_EmptySlot>
+  <Isekai_Rune_Available>Runes disponibles</Isekai_Rune_Available>
+  <Isekai_Rune_Apply>Appliquer</Isekai_Rune_Apply>
+  <Isekai_Rune_Remove>Retirer</Isekai_Rune_Remove>
+  <Isekai_Rune_RemoveConfirm>Retirer {0} de {1} ?\n\nLa rune sera DÉTRUITE définitivement.</Isekai_Rune_RemoveConfirm>
+  <Isekai_Rune_SlotsFull>Emplacements pleins</Isekai_Rune_SlotsFull>
+  <Isekai_Rune_NoRunesAvailable>Aucune rune compatible trouvée sur la carte. Fabriquez des runes dans l'onglet commandes de la station runique.</Isekai_Rune_NoRunesAvailable>
+  <Isekai_Mastery_Header>MAÎTRISE DES ARMES</Isekai_Mastery_Header>
+  <Isekai_Mastery_Novice>Novice</Isekai_Mastery_Novice>
+  <Isekai_Mastery_Apprentice>Apprenti</Isekai_Mastery_Apprentice>
+  <Isekai_Mastery_Journeyman>Compagnon</Isekai_Mastery_Journeyman>
+  <Isekai_Mastery_Expert>Expert</Isekai_Mastery_Expert>
+  <Isekai_Mastery_Master>Maître</Isekai_Mastery_Master>
+  <Isekai_Mastery_Grandmaster>Grand maître</Isekai_Mastery_Grandmaster>
+  <Isekai_Drop_ReinforcementCore>{0} a lâché un noyau de renforcement !</Isekai_Drop_ReinforcementCore>
+  <Isekai_Drop_Rune>{0} a lâché un {1} !</Isekai_Drop_Rune>
+  <Isekai_Gizmo_OpenForge>Ouvrir la forge</Isekai_Gizmo_OpenForge>
+  <Isekai_Gizmo_OpenForge_Desc>Ouvrir la forge d'affinage pour affiner armes et armures.</Isekai_Gizmo_OpenForge_Desc>
+  <Isekai_Gizmo_OpenRunicStation>Station runique</Isekai_Gizmo_OpenRunicStation>
+  <Isekai_Gizmo_OpenRunicStation_Desc>Ouvrir la station runique pour appliquer ou retirer des runes sur l'équipement.</Isekai_Gizmo_OpenRunicStation_Desc>
+  <Isekai_FloatMenu_OpenForge>Ouvrir la forge d'affinage</Isekai_FloatMenu_OpenForge>
+  <Isekai_FloatMenu_OpenRunicStation>Ouvrir la station runique</Isekai_FloatMenu_OpenRunicStation>
+  <Isekai_UI_Search>Rechercher...</Isekai_UI_Search>
+  <Isekai_UI_InStorage>En stock</Isekai_UI_InStorage>
+  <Isekai_Effect_MeleeAttackSpeed>Vitesse d'attaque au corps à corps</Isekai_Effect_MeleeAttackSpeed>
+  <Isekai_Effect_RangedAccuracy>Précision à distance</Isekai_Effect_RangedAccuracy>
+  <Isekai_Effect_Lifesteal>Vol de vie</Isekai_Effect_Lifesteal>
+  <Isekai_Effect_StunChance>Chance d'étourdir</Isekai_Effect_StunChance>
+  <Isekai_Effect_FireDamage>Dégâts de feu</Isekai_Effect_FireDamage>
+  <Isekai_Effect_SlowChance>Chance de ralentir</Isekai_Effect_SlowChance>
+  <Isekai_Effect_ArmorPenetration>Pénétration d'armure</Isekai_Effect_ArmorPenetration>
+  <Isekai_Effect_AoESplash>Éclaboussure de zone</Isekai_Effect_AoESplash>
+  <Isekai_Effect_RangedDamage>Dégâts à distance</Isekai_Effect_RangedDamage>
+  <Isekai_Effect_Resistance>Réduction des dégâts</Isekai_Effect_Resistance>
+  <Isekai_Effect_HealRate>Vitesse de guérison</Isekai_Effect_HealRate>
+  <Isekai_Effect_MentalBreakReduce>Seuil de crise mentale</Isekai_Effect_MentalBreakReduce>
+  <Isekai_Effect_MoveSpeedEffect>Vitesse de déplacement</Isekai_Effect_MoveSpeedEffect>
+  <Isekai_EffectShort_MeleeAttackSpeed>vitesse d'attaque au corps à corps</Isekai_EffectShort_MeleeAttackSpeed>
+  <Isekai_EffectShort_RangedAccuracy>précision à distance</Isekai_EffectShort_RangedAccuracy>
+  <Isekai_EffectShort_Lifesteal>vol de vie</Isekai_EffectShort_Lifesteal>
+  <Isekai_EffectShort_StunChance>chance d'étourdir</Isekai_EffectShort_StunChance>
+  <Isekai_EffectShort_FireDamage>dégâts de feu bonus</Isekai_EffectShort_FireDamage>
+  <Isekai_EffectShort_SlowChance>chance de ralentir</Isekai_EffectShort_SlowChance>
+  <Isekai_EffectShort_ArmorPenetration>pénétration d'armure</Isekai_EffectShort_ArmorPenetration>
+  <Isekai_EffectShort_AoESplash>dégâts d'éclaboussure de zone</Isekai_EffectShort_AoESplash>
+  <Isekai_EffectShort_RangedDamage>dégâts à distance</Isekai_EffectShort_RangedDamage>
+  <Isekai_EffectShort_MaxHealth>santé max</Isekai_EffectShort_MaxHealth>
+  <Isekai_EffectShort_DodgeChance>chance d'esquive</Isekai_EffectShort_DodgeChance>
+  <Isekai_EffectShort_Resistance>réduction des dégâts</Isekai_EffectShort_Resistance>
+  <Isekai_EffectShort_HealRate>vitesse de guérison</Isekai_EffectShort_HealRate>
+  <Isekai_EffectShort_MentalBreakReduce>seuil de crise mentale</Isekai_EffectShort_MentalBreakReduce>
+  <Isekai_EffectShort_ImmunityGain>vitesse de gain d'immunité</Isekai_EffectShort_ImmunityGain>
+  <Isekai_EffectShort_MoveSpeedEffect>vitesse de déplacement</Isekai_EffectShort_MoveSpeedEffect>
+  <Isekai_EffectShort_DamageReduction>réduction des dégâts</Isekai_EffectShort_DamageReduction>
+  <Isekai_Inspect_RefineInfo>Affinage : +{0} ({1})</Isekai_Inspect_RefineInfo>
+  <Isekai_Inspect_MeleeBonus>+{0} % dgt, -{1} % recharge, -{2} % masse</Isekai_Inspect_MeleeBonus>
+  <Isekai_Inspect_RangedBonus>+{0} % dgt, -{1} % recharge, +{2} % précision</Isekai_Inspect_RangedBonus>
+  <Isekai_Inspect_ArmorBonus>+{0} % armure, +{1} % vitesse, -{2} % masse</Isekai_Inspect_ArmorBonus>
+  <Isekai_Inspect_Runes>Runes ({0}/{1}) : {2}</Isekai_Inspect_Runes>
+  <Isekai_Inspect_RuneSlots>Emplacements de runes : {0}/{1}</Isekai_Inspect_RuneSlots>
+  <Isekai_Stat_RefinedDesc>Cet objet a été affiné à la forge d'affinage jusqu'à +{0}.</Isekai_Stat_RefinedDesc>
+  <Isekai_Stat_MeleeDmg>Dégâts au corps à corps : +{0} %</Isekai_Stat_MeleeDmg>
+  <Isekai_Stat_AttackCooldown>Recharge d'attaque : -{0} %</Isekai_Stat_AttackCooldown>
+  <Isekai_Stat_WeaponMass>Masse de l'arme : -{0} %</Isekai_Stat_WeaponMass>
+  <Isekai_Stat_RangedDmg>Dégâts à distance : +{0} %</Isekai_Stat_RangedDmg>
+  <Isekai_Stat_Cooldown>Recharge : -{0} %</Isekai_Stat_Cooldown>
+  <Isekai_Stat_AccuracyStat>Précision : +{0} %</Isekai_Stat_AccuracyStat>
+  <Isekai_Stat_ArmorRating>Indice d'armure : +{0} %</Isekai_Stat_ArmorRating>
+  <Isekai_Stat_MoveSpeedStat>Vitesse de déplacement : +{0} %</Isekai_Stat_MoveSpeedStat>
+  <Isekai_Stat_ArmorMass>Masse de l'armure : -{0} %</Isekai_Stat_ArmorMass>
+  <Isekai_Stat_RefinementMaxHint>L'affinage peut monter jusqu'à +10 à la forge d'affinage.</Isekai_Stat_RefinementMaxHint>
+  <Isekai_Stat_ForgeRefinement>Affinage à la forge</Isekai_Stat_ForgeRefinement>
+  <Isekai_Stat_RuneSlotsDesc>Cet objet a {0} emplacement(s) de rune. {1} utilisé(s).</Isekai_Stat_RuneSlotsDesc>
+  <Isekai_Stat_AppliedRunes>Runes appliquées :</Isekai_Stat_AppliedRunes>
+  <Isekai_Stat_RuneHint>Les runes s'appliquent à une station runique.</Isekai_Stat_RuneHint>
+  <Isekai_Stat_TotalEffect>Total {0} : {1}</Isekai_Stat_TotalEffect>
+  <Isekai_Stat_Sources>Sources :</Isekai_Stat_Sources>
+  <Isekai_Stat_RuneLabel>Rune : {0}</Isekai_Stat_RuneLabel>
+  <Isekai_StatExp_RefineDmg>Affinage +{0} : +{1} %</Isekai_StatExp_RefineDmg>
+  <Isekai_StatExp_RefineCooldown>Affinage +{0} : -{1} % de recharge</Isekai_StatExp_RefineCooldown>
+  <Isekai_StatExp_RefineArmor>Affinage à la forge : +{0} %</Isekai_StatExp_RefineArmor>
+  <Isekai_StatExp_RefineArmorItem>Affinage +{0} : +{1} %</Isekai_StatExp_RefineArmorItem>
+  <Isekai_StatExp_RefineAccuracy>Affinage +{0} : +{1} % de précision</Isekai_StatExp_RefineAccuracy>
+  <Isekai_StatExp_RefineMass>Affinage +{0} : -{1} % de masse</Isekai_StatExp_RefineMass>
+  <Isekai_StatExp_RefineMoveSpeed>Affinage à la forge : +{0} % de vitesse</Isekai_StatExp_RefineMoveSpeed>
+  <Isekai_StatExp_RefineDurability>Affinage +{0} : +{1} % de durabilité</Isekai_StatExp_RefineDurability>
+  <Isekai_StatExp_RefineRangedDmg>Affinage +{0} : +{1} % de dégâts</Isekai_StatExp_RefineRangedDmg>
+  <Isekai_StatExp_Mastery>Maîtrise d'arme : {0}</Isekai_StatExp_Mastery>
+  <Isekai_StatExp_RuneEnchant>Enchantement runique : {0}</Isekai_StatExp_RuneEnchant>
+  <Isekai_StatExp_RefineMarket>Affinage +{0} : +{1} %</Isekai_StatExp_RefineMarket>
+  <Isekai_StatExp_RuneMarket>Enchantements runiques : +{0} %</Isekai_StatExp_RuneMarket>
+  <Isekai_Forge_SelectFromList>Choisissez un équipement\ndans la liste</Isekai_Forge_SelectFromList>
+  <Isekai_Forge_CannotEnhance>Cet objet ne peut pas être amélioré.</Isekai_Forge_CannotEnhance>
+  <Isekai_Forge_Quality>Qualité : {0}</Isekai_Forge_Quality>
+  <Isekai_Forge_RefinementLevel>Affinage : +{0}</Isekai_Forge_RefinementLevel>
+  <Isekai_Forge_RefinementNone>Affinage : aucun</Isekai_Forge_RefinementNone>
+  <Isekai_Forge_MeleeDmgBonus>+{0} % de dégâts au corps à corps</Isekai_Forge_MeleeDmgBonus>
+  <Isekai_Forge_MeleeCdBonus>-{0} % de recharge d'attaque</Isekai_Forge_MeleeCdBonus>
+  <Isekai_Forge_WeaponMassBonus>-{0} % de masse de l'arme</Isekai_Forge_WeaponMassBonus>
+  <Isekai_Forge_RangedDmgBonus>+{0} % de dégâts à distance</Isekai_Forge_RangedDmgBonus>
+  <Isekai_Forge_CooldownBonus>-{0} % de recharge</Isekai_Forge_CooldownBonus>
+  <Isekai_Forge_AccuracyBonus>+{0} % de précision</Isekai_Forge_AccuracyBonus>
+  <Isekai_Forge_WeaponMassBonus2>-{0} % de masse de l'arme</Isekai_Forge_WeaponMassBonus2>
+  <Isekai_Forge_ArmorRatingBonus>+{0} % d'indice d'armure</Isekai_Forge_ArmorRatingBonus>
+  <Isekai_Forge_MoveSpeedBonus>+{0} % de vitesse de déplacement</Isekai_Forge_MoveSpeedBonus>
+  <Isekai_Forge_ArmorMassBonus>-{0} % de masse de l'armure</Isekai_Forge_ArmorMassBonus>
+  <Isekai_Forge_RuneSlotsInfo>Emplacements de runes : {0}/{1}</Isekai_Forge_RuneSlotsInfo>
+  <Isekai_Forge_MaxRefinement>AFFINAGE MAX\n+10</Isekai_Forge_MaxRefinement>
+  <Isekai_Forge_RefineTo>Affiner à +{0}</Isekai_Forge_RefineTo>
+  <Isekai_Forge_MaterialsLabel>Matériaux :</Isekai_Forge_MaterialsLabel>
+  <Isekai_Forge_SuccessLabel>Réussite : {0} %</Isekai_Forge_SuccessLabel>
+  <Isekai_Forge_DowngradeLabel>Régression : {0} %</Isekai_Forge_DowngradeLabel>
+  <Isekai_Forge_NothingLabel>Sans effet : {0} %</Isekai_Forge_NothingLabel>
+  <Isekai_Forge_DestroyLabel>DESTRUCTION : {0} %</Isekai_Forge_DestroyLabel>
+  <Isekai_Forge_MissingMaterials>Matériaux manquants</Isekai_Forge_MissingMaterials>
+  <Isekai_Forge_ConfirmDestroy>Affiner à +{0} a {1} % de chances de DÉTRUIRE l'objet.\n\nContinuer ?</Isekai_Forge_ConfirmDestroy>
+  <Isekai_Forge_ConfirmRefine>Affiner à +{0} réussit {1} % du temps.\n\nEn cas d'échec, l'objet perd un niveau et les matériaux sont perdus. Il ne sera pas détruit.\n\nContinuer ?</Isekai_Forge_ConfirmRefine>
+  <Isekai_Forge_Durability>Durabilité : {0}/{1} ({2} %)</Isekai_Forge_Durability>
+  <Isekai_Forge_NeedEssence>Essence de mana nécessaire</Isekai_Forge_NeedEssence>
+  <Isekai_Forge_Repair>Réparer</Isekai_Forge_Repair>
+  <Isekai_Forge_Repaired>Réparé !</Isekai_Forge_Repaired>
+  <Isekai_Forge_ResultSuccess>RÉUSSITE ! +{0}</Isekai_Forge_ResultSuccess>
+  <Isekai_Forge_ResultDowngrade>Échec... →+{0}</Isekai_Forge_ResultDowngrade>
+  <Isekai_Forge_ResultNothing>Sans effet…</Isekai_Forge_ResultNothing>
+  <Isekai_Forge_ResultDestroyed>DÉTRUIT !</Isekai_Forge_ResultDestroyed>
+  <Isekai_Rune_SelectFromList>Choisissez un équipement\npour voir ses emplacements de runes</Isekai_Rune_SelectFromList>
+  <Isekai_Rune_CannotHoldRunes>Cet objet ne peut pas recevoir de runes.</Isekai_Rune_CannotHoldRunes>
+  <Isekai_Rune_TypeWeapon>Type : arme</Isekai_Rune_TypeWeapon>
+  <Isekai_Rune_TypeArmor>Type : armure</Isekai_Rune_TypeArmor>
+  <Isekai_Rune_SlotsHeader>Emplacements de runes ({0}/{1})</Isekai_Rune_SlotsHeader>
+  <Isekai_Rune_RemoveButton>Retirer</Isekai_Rune_RemoveButton>
+  <Isekai_Rune_RemoveWithName>Retirer {0} (détruite)</Isekai_Rune_RemoveWithName>
+  <Isekai_Rune_SelectFirst>Choisissez d'abord un équipement</Isekai_Rune_SelectFirst>
+  <Isekai_Rune_DevLabel>DÉV</Isekai_Rune_DevLabel>
+  <Isekai_Settings_EnableMoodThoughts>Activer les pensées d'humeur RPG</Isekai_Settings_EnableMoodThoughts>
+  <Isekai_Settings_EnableMoodThoughts_Desc>Les pions réagissent émotionnellement à leur vie d'aventurier : monter de niveau, passer un rang, débloquer des nœuds de constellation, forger des chefs-d'œuvre (ou les détruire), tuer des monstres de rang supérieur, terminer des donjons, et se comparer au reste de la colonie. Désactivez pour un onglet humeur épuré. Les humeurs liées aux traits ne sont pas affectées : désactivez-les une par une ci-dessous.</Isekai_Settings_EnableMoodThoughts_Desc>
+  <Isekai_Settings_EnableRoleBasedStats>Stats des PNJ selon leur rôle</Isekai_Settings_EnableRoleBasedStats>
+  <Isekai_Settings_EnableRoleBasedStats_Desc>Les PNJ générés dépensent leurs points de stats selon leur rôle : les combattants au corps à corps en FOR et VIT, les tireurs en DEX et VIT, et les habitants des colonies en INT, SAG ou CHA selon leur métier. Sans cela, les points sont répartis au hasard, et un pillard de haut rang peut être complètement mal construit et perdre face à un adversaire de rang inférieur mais spécialisé. Vos propres colons ne sont jamais affectés, et environ un PNJ sur sept a quand même une répartition inhabituelle.</Isekai_Settings_EnableRoleBasedStats_Desc>
+  <Isekai_AuraFeel_Label>Pression d'aura</Isekai_AuraFeel_Label>
+  <Isekai_AuraFeel_Desc>Libère une impulsion d'aura écrasante. Les créatures non alliées ayant TROIS rangs ou plus de moins que vous s'effondrent sous la pression — plus elles sont faibles, plus elles restent à terre longtemps. Celles qui n'ont qu'un ou deux rangs de moins chancellent : la pression pèse sur leur conscience en proportion de l'écart de niveau, mais elles restent debout. Les rangs égaux ou supérieurs y résistent totalement, et votre colonie et vos alliés ne sont jamais affectés. La portée augmente fortement avec votre rang.\n\nNécessite le rang S ou plus.</Isekai_AuraFeel_Desc>
+  <Isekai_AuraFeel_RangeLine>Rayon de l'impulsion : {0} cases (augmente avec le rang).</Isekai_AuraFeel_RangeLine>
+  <Isekai_AuraFeel_Cooldown>En recharge : encore {0}.</Isekai_AuraFeel_Cooldown>
+  <Isekai_AuraFeel_Unavailable>Impossible à utiliser pour l'instant.</Isekai_AuraFeel_Unavailable>
+  <Isekai_AuraFeel_Resisted>Résiste</Isekai_AuraFeel_Resisted>
+  <Isekai_AuraFeel_Used>{0} a libéré son aura — {1} effondré(s), {2} chancelant(s), {3} résistant(s).</Isekai_AuraFeel_Used>
+  <Isekai_AuraFeel_EnemyUsedLabel>Aura écrasante</Isekai_AuraFeel_EnemyUsedLabel>
+  <Isekai_AuraFeel_EnemyUsed>{0} a libéré une aura écrasante. Le simple poids de sa présence a fait tomber {1} des vôtres sur place.\n\nSeuls ceux de rang égal ou supérieur peuvent y résister. Plus ils sont faibles, plus ils restent à terre longtemps.</Isekai_AuraFeel_EnemyUsed>
+  <Isekai_AuraFeel_EnemyResisted>{0} a libéré son aura — {1} y a résisté.</Isekai_AuraFeel_EnemyResisted>
+  <Isekai_Settings_EnableNpcAuraPressure>Les ennemis peuvent utiliser la pression d'aura</Isekai_Settings_EnableNpcAuraPressure>
+  <Isekai_Settings_EnableNpcAuraPressure_Desc>Les humanoïdes hostiles de rang S et plus peuvent libérer une pression d'aura sur votre colonie, faisant s'effondrer vos pions de rang inférieur. Faites monter le rang de vos colons pour y résister. Désactivez si vous préférez réserver cette capacité au joueur.</Isekai_Settings_EnableNpcAuraPressure_Desc>
+  <Isekai_Duel_Challenge_Label>Titre défié : {TITLE}</Isekai_Duel_Challenge_Label>
+  <Isekai_Duel_SiteLabel>Duel : {0}</Isekai_Duel_SiteLabel>
+  <Isekai_Duel_ChallengerArrives>{CHALLENGER} entre sur le terrain.</Isekai_Duel_ChallengerArrives>
+  <Isekai_Duel_Intro_ColonyFirst>Rien de tel n'était jamais arrivé à la colonie. Un défi de titres en bonne et due forme, rédigé selon les anciens codes du duel : un nom contre un autre, sur un terrain marqué, jusqu'au bout.</Isekai_Duel_Intro_ColonyFirst>
+  <Isekai_Duel_Intro_PawnFirst>Un défi de titres est arrivé, et cette fois, le nom inscrit est celui de {CHAMPION}.</Isekai_Duel_Intro_PawnFirst>
+  <Isekai_Duel_Intro_Repeat>Un nouveau défi est arrivé pour {CHAMPION}. Ce nom fait ce que font les noms puissants : il attire les lames.</Isekai_Duel_Intro_Repeat>
+  <Isekai_Duel_Intro_FreshTitle>L'encre du titre de {CHAMPION} est à peine sèche, et déjà quelqu'un y voit une invitation.</Isekai_Duel_Intro_FreshTitle>
+  <Isekai_Duel_Why_Saint>{CHALLENGER} a passé des années à se hisser jusqu'au seuil de ce que {CHAMPION} détient déjà. Un nom de Saint est le premier échelon dont on se souvient, et vaincre son détenteur est la seule preuve que le monde accepte. Ce n'est pas de la haine. {CHAMPION} est simplement la porte, et {CHALLENGER} compte bien la franchir.</Isekai_Duel_Why_Saint>
+  <Isekai_Duel_Why_King>Un nom de Roi est une revendication : le plus fort de sa discipline, et il n'est pas censé y en avoir un second. {CHALLENGER} suit la même voie et a entendu le nom de {CHAMPION} prononcé là où le sien aurait dû l'être, une fois de trop. Deux revendications, une couronne. Le duel n'est qu'une affaire d'arithmétique.</Isekai_Duel_Why_King>
+  <Isekai_Duel_Why_Emperor>{CHALLENGER} a déjà battu tous ceux qui en valaient la peine ; la route derrière lui est une liste de noms retraités. Au rang d'Empereur, il n'y a plus d'échelle, seulement un terrain occupé, et {CHAMPION} est le dernier nom entre lui et le sommet qu'il a décidé de faire sien.</Isekai_Duel_Why_Emperor>
+  <Isekai_Duel_Why_God>Celui-ci ne concerne pas le titre. {CHALLENGER} se tient là où se tient {CHAMPION}, au sommet du même art, et croit sincèrement que le monde a commis une erreur administrative en citant le nom de {CHAMPION} avant le sien. Il ne vient rien tester. Il vient avoir raison, et un seul des deux repartira capable de dire où se trouve le sommet de cet art.</Isekai_Duel_Why_God>
+  <Isekai_Duel_Sig_Sword>Le défi est arrivé sous la forme d'une longueur d'épée de tissu rouge, tranchée d'un seul coup. {CHALLENGER} n'a pas jugé utile d'ajouter des mots.</Isekai_Duel_Sig_Sword>
+  <Isekai_Duel_Sig_Iron>{CHALLENGER} n'a envoyé aucune lettre. Seulement un plastron cabossé, dont chaque marque a été laissée par quelqu'un qui n'est plus là pour en discuter.</Isekai_Duel_Sig_Iron>
+  <Isekai_Duel_Sig_Arrow>Une flèche à l'empennage blanc était plantée dans le poteau du portail ce matin. Personne ne l'a entendue arriver, et la distance d'où elle a dû être tirée est franchement insultante.</Isekai_Duel_Sig_Arrow>
+  <Isekai_Duel_Sig_Magic>Le défi s'est écrit sur la table en givre, qui n'a pas fondu depuis. {CHALLENGER} était, vraisemblablement, confortablement installé ailleurs à ce moment-là.</Isekai_Duel_Sig_Magic>
+  <Isekai_Duel_Sig_Spirit>{CHALLENGER} n'a rien envoyé du tout. {CHAMPION} s'est simplement réveillé en connaissant l'heure, le lieu, et le fait que quelqu'un l'attend déjà.</Isekai_Duel_Sig_Spirit>
+  <Isekai_Duel_Sig_Voice>Le défi est arrivé de seconde main : trois marchands différents l'ont répété mot pour mot, et aucun n'a pu dire pourquoi il l'avait mémorisé.</Isekai_Duel_Sig_Voice>
+  <Isekai_Duel_Sig_Titan>La lettre était clouée à un poteau. Le poteau était enfoncé d'une longueur de bras dans le sol gelé. À la main.</Isekai_Duel_Sig_Titan>
+  <Isekai_Duel_Sig_Tempest>L'émissaire qui l'a apportée n'arrêtait pas de trembler. Il dit que {CHALLENGER} a dégainé, salué et rengainé avant qu'il n'ait eu le temps de sursauter.</Isekai_Duel_Sig_Tempest>
+  <Isekai_Duel_Sig_Rune>Le parchemin est brûlé de part en part en forme de lame, et la brûlure elle-même énonce les conditions. Un tour tape-à-l'œil. Qui a quand même fonctionné.</Isekai_Duel_Sig_Rune>
+  <Isekai_Duel_Sig_Fist>Aucune arme ne l'accompagnait, et aucune n'est demandée. {CHALLENGER} compte répondre à tout ce qu'est {CHAMPION} les mains nues.</Isekai_Duel_Sig_Fist>
+  <Isekai_Duel_Sig_War>Cela ressemble moins à un défi qu'à une convocation. {CHALLENGER} a l'habitude d'être obéi et attend de la ponctualité.</Isekai_Duel_Sig_War>
+  <Isekai_Duel_Sig_Wind>Le coursier jure que la même silhouette l'a dépassé trois fois sur la même route le même jour. {CHALLENGER} n'a pas l'intention de rester immobile face à {CHAMPION} non plus.</Isekai_Duel_Sig_Wind>
+  <Isekai_Duel_Sig_Ward>La lettre énumère, dans l'ordre, chaque défense que {CHAMPION} pourrait songer à opposer, et comment chacune échoue. La dernière ligne dit : apporte-les toutes.</Isekai_Duel_Sig_Ward>
+  <Isekai_Duel_Sig_Oath>C'est rédigé comme un serment, témoigné et scellé. {CHALLENGER} ne considère pas cela comme un combat. Plutôt comme un devoir.</Isekai_Duel_Sig_Oath>
+  <Isekai_Duel_Sig_Bastion>Le sceau est une tour. Les conditions sont courtoises, patientes et totalement inébranlables, un peu comme ce que {CHAMPION} va devoir affronter.</Isekai_Duel_Sig_Bastion>
+  <Isekai_Duel_Sig_Bolt>La flèche qui l'a apporté vibrait encore de charge électrique quand on l'a retirée. Le papier a survécu. Le mur, c'est discutable.</Isekai_Duel_Sig_Bolt>
+  <Isekai_Duel_Sig_Hunt>Il n'y avait pas de lettre. Il y avait des traces : un seul ensemble de pas, qui a fait le tour de la colonie à exactement une portée d'arc, puis s'est éloigné tranquillement.</Isekai_Duel_Sig_Hunt>
+  <Isekai_Duel_Sig_Shadow>{CHAMPION} l'a trouvé dans sa propre poche. Personne ne se souvient d'un inconnu. {CHALLENGER} voulait que le premier échange soit terminé avant qu'on sache qu'il avait commencé.</Isekai_Duel_Sig_Shadow>
+  <Isekai_Duel_Sig_Truth>Ce n'est pas tant un défi qu'une démonstration, en étapes numérotées, de la raison pour laquelle {CHAMPION} perdra. La dernière étape l'invite à vérifier les calculs.</Isekai_Duel_Sig_Truth>
+  <Isekai_Duel_Sig_Lore>C'est magnifiquement argumenté et abondamment annoté, et la conclusion est que le titre de {CHAMPION} est une erreur de catégorie que {CHALLENGER} compte désormais corriger en personne.</Isekai_Duel_Sig_Lore>
+  <Isekai_Duel_Sig_Faith>Ce n'est pas adressé à {CHAMPION} mais à tout son entourage, qu'on invite gentiment à prier. {CHALLENGER} a déjà décidé de l'issue.</Isekai_Duel_Sig_Faith>
+  <Isekai_Duel_Sig_Origin>La lettre contient six défis en un : la lame, l'arc, l'esprit, la volonté, la parole et l'endurance. {CHALLENGER} laisse le choix du terrain, car pour lui, cela n'a aucune importance.</Isekai_Duel_Sig_Origin>
+  <Isekai_Duel_Sig_Default>Le défi de {CHALLENGER} est court, formel et impossible à mal interpréter.</Isekai_Duel_Sig_Default>
+  <Isekai_Duel_Rules>Les conditions sont les anciennes. {CHAMPION} vient seul, et en personne : une seule autre âme sur ce terrain, colon ou machine, et le duel est nul et la mise retirée. Le combat s'arrête quand l'un des deux ne peut plus tenir debout. Le challenger a misé {SILVER} pièces d'argent sur sa propre victoire et les porte sur lui. Le terrain reste marqué pendant {DAYS} jours.</Isekai_Duel_Rules>
+  <Isekai_Duel_Void_Label>Duel annulé</Isekai_Duel_Void_Label>
+  <Isekai_Duel_Void_Company>Le terrain était surveillé. Dès que plus d'un membre de la colonie y a mis le pied, les conditions sont devenues caduques. {CHALLENGER} ne s'est jamais montré, la mise n'a jamais été posée, et l'histoire qui circulera dira que les gens de {CHAMPION} sont venus en nombre.</Isekai_Duel_Void_Company>
+  <Isekai_Duel_Void_WrongChampion>{ARRIVED} est venu seul, mais le défi nommait {CHAMPION}, et un duel de titres répond à son nom. {CHALLENGER} a observé depuis un endroit hors de vue, puis est reparti. Le duel est annulé.</Isekai_Duel_Void_WrongChampion>
+  <Isekai_Duel_Void_Reinforced>Dès que des renforts ont touché le terrain, ce n'était plus un duel. {CHALLENGER} a empoché la mise, baissé son arme et est parti. Ce qui peut lui arriver maintenant n'est pas une victoire. C'est juste un meurtre.</Isekai_Duel_Void_Reinforced>
+  <Isekai_Duel_Void_ChallengerLeft>{CHALLENGER} a quitté le terrain avant que quoi que ce soit ne soit décidé, et un duel avec un seul duelliste n'est pas un duel. Le défi est annulé : {CHAMPION} garde son titre, et la mise est repartie avec {CHALLENGER}.</Isekai_Duel_Void_ChallengerLeft>
+  <Isekai_Duel_Victory_Label>Titre défendu</Isekai_Duel_Victory_Label>
+  <Isekai_Duel_Victory_Text>Ça s'est terminé comme ces choses sont censées se terminer : un nom prouvé sur un terrain marqué, sans témoin et sans doute possible. {CHALLENGER} est venu chercher le titre de {CHAMPION} et n'a pas pu le soulever. La mise de {SILVER} pièces d'argent repose avec le corps, avec tout ce sur quoi il comptait pour arriver jusqu'ici.</Isekai_Duel_Victory_Text>
+  <Isekai_Duel_Defeat_Label>Titre brisé</Isekai_Duel_Defeat_Label>
+  <Isekai_Duel_Defeat_Text>{CHAMPION} n'a pas tenu. Une fois le combat fini, {CHALLENGER} a stoppé le pire des saignements, repris sa mise et est parti sans un mot, ce qui en dit plus long que n'importe quelle blessure. Le titre tient toujours, mais tous ceux qui comptent sauront à quelle clémence il doit sa survie.</Isekai_Duel_Defeat_Text>
+  <Isekai_Duel_Forfeit_Text>{CHAMPION} a quitté le terrain marqué sans que le duel soit tranché, et il y a un mot pour ça, que tout le monde connaît. {CHALLENGER} ne l'a pas poursuivi. Il n'en avait pas besoin.</Isekai_Duel_Forfeit_Text>
+  <Isekai_Duel_Slain_Label>Tombé sur le terrain marqué</Isekai_Duel_Slain_Label>
+  <Isekai_Duel_Slain_Text>{CHAMPION} a répondu seul, comme l'exigeaient les conditions, et n'est pas reparti du terrain. {CHALLENGER} a remporté la victoire et s'en est allé. Le corps, et tout ce pour quoi le duel a été livré, restent sur le terrain.</Isekai_Duel_Slain_Text>
+  <Isekai_Duel_Withdrawn_Label>Défi retiré</Isekai_Duel_Withdrawn_Label>
+  <Isekai_Duel_Withdrawn_Text>Les jours marqués se sont écoulés. {CHALLENGER} a repris sa mise et est parti en laissant une seule ligne : « Le nom s'est dérobé. » Ce que cela coûte à {CHAMPION} n'est écrit nulle part. Ce n'est pas nécessaire.</Isekai_Duel_Withdrawn_Text>
+  <Isekai_Settings_TitleDuels>Duels de titres (Saint et plus)</Isekai_Settings_TitleDuels>
+  <Isekai_Settings_TitleDuels_Desc>Des rivaux défient parfois les colons dont le titre de build a atteint Saint ou plus à un duel formel en tête-à-tête sur un site marqué près de la colonie, environ une fois par an et par pion titré. Le pion défié doit s'y rendre seul. Désactiver cette option arrête les nouveaux défis ; un défi déjà en cours se termine normalement.</Isekai_Settings_TitleDuels_Desc>
+  <Isekai_TitleComaResisted>le titre tient : coma évité</Isekai_TitleComaResisted>
+  <Isekai_Duel_FocusResisted>concentration du duel : résiste</Isekai_Duel_FocusResisted>
+  <Isekai_AuraFeel_Weighted>chancelant</Isekai_AuraFeel_Weighted>
+  <Isekai_UnlockPath>Débloquer le chemin : {0} nœuds ({1} pts)</Isekai_UnlockPath>
+  <Isekai_ChainUnlocked>{0} nœuds débloqués pour {1} points.</Isekai_ChainUnlocked>
+  <Isekai_ChainNoPoints>Ce chemin nécessite {0} points sur {1} nœuds ; {2} disponibles.</Isekai_ChainNoPoints>
+  <Isekai_ChainNoRoute>Aucun chemin relié n'atteint ce nœud.</Isekai_ChainNoRoute>
+  <Isekai_TitleFireResisted>la flamme s'éteint</Isekai_TitleFireResisted>
+  <Isekai_Settings_MoodColonistsOnly>Humeurs Isekai : colons uniquement</Isekai_Settings_MoodColonistsOnly>
+  <Isekai_Settings_MoodColonistsOnly_Desc>Limite les pensées d'humeur liées à l'identité Isekai (points non dépensés, stagnation, rang, équipement, adéquation au travail) à vos colons, esclaves et prisonniers. Les visiteurs, marchands et invités de quête arrivent sans opinion préconçue sur une colonie qu'ils ne font que traverser. Désactivez pour les appliquer à tous les pions humanoïdes.</Isekai_Settings_MoodColonistsOnly_Desc>
+  <Isekai_Moods_Header>Humeurs Isekai</Isekai_Moods_Header>
+  <Isekai_Moods_Intro>Choisissez les humeurs Isekai que vos colons peuvent avoir dans cette partie. Les changements s'appliquent à la fermeture de cette fenêtre. Survolez une humeur pour voir quand elle s'applique.</Isekai_Moods_Intro>
+  <Isekai_Moods_GoodStrength>Force des bonnes humeurs</Isekai_Moods_GoodStrength>
+  <Isekai_Moods_GoodStrength_Desc>Modifie toutes les bonnes humeurs et opinions Isekai. 100 % = comme prévu, 0 % = toutes désactivées.</Isekai_Moods_GoodStrength_Desc>
+  <Isekai_Moods_BadStrength>Force des mauvaises humeurs</Isekai_Moods_BadStrength>
+  <Isekai_Moods_BadStrength_Desc>Modifie toutes les mauvaises humeurs et opinions Isekai. 100 % = comme prévu, 0 % = toutes désactivées.</Isekai_Moods_BadStrength_Desc>
+  <Isekai_Moods_AllOn>Activer toutes les humeurs</Isekai_Moods_AllOn>
+  <Isekai_Moods_BadOff>Désactiver toutes les mauvaises humeurs</Isekai_Moods_BadOff>
+  <Isekai_Moods_MasterOffNote>Les humeurs RPG sont désactivées : seules les humeurs liées aux traits s'appliquent encore.</Isekai_Moods_MasterOffNote>
+  <Isekai_Moods_Group_Event>Événements (durent quelques jours)</Isekai_Moods_Group_Event>
+  <Isekai_Moods_Group_Ongoing>Continues (tant que la situation dure)</Isekai_Moods_Group_Ongoing>
+  <Isekai_Moods_Group_Opinion>Opinions sur les autres pions</Isekai_Moods_Group_Opinion>
+  <Isekai_Moods_Group_Trait>Liées aux traits (l'interrupteur principal les laisse actives)</Isekai_Moods_Group_Trait>
+  <Isekai_Moods_Range>{0} à {1}</Isekai_Moods_Range>
+  <Isekai_Moods_OpinionValue>{0} d'opinion</Isekai_Moods_OpinionValue>
+  <Isekai_Moods_Lasts>Dure {0} jours.</Isekai_Moods_Lasts>
+  <Isekai_Moods_Someone>quelqu'un</Isekai_Moods_Someone>
+  <Isekai_MoodWhen_Isekai_UntappedPotential>A des points de stats ou d'étoile non dépensés depuis 2 jours. Les points d'étoile ne comptent que lorsqu'ils sont utilisables (classe choisie, ou niveau 11). Vos colons uniquement.</Isekai_MoodWhen_Isekai_UntappedPotential>
+  <Isekai_MoodWhen_Isekai_Stagnating>Aucun niveau gagné depuis 10 jours (à partir de sa première montée de niveau).</Isekai_MoodWhen_Isekai_Stagnating>
+  <Isekai_MoodWhen_Isekai_WorthyWeapon>Manie une arme affinée à +5 ou plus.</Isekai_MoodWhen_Isekai_WorthyWeapon>
+  <Isekai_MoodWhen_Isekai_BeneathMyRank>De rang A ou plus et manie une arme non affinée qui pourrait l'être.</Isekai_MoodWhen_Isekai_BeneathMyRank>
+  <Isekai_MoodWhen_Isekai_InspiredByLegend>Le colon le plus fort de la carte est de rang S ou plus et le surpasse.</Isekai_MoodWhen_Isekai_InspiredByLegend>
+  <Isekai_MoodWhen_Isekai_Overshadowed>A le rang le plus bas des colons de la carte, deux rangs ou plus sous le plus fort.</Isekai_MoodWhen_Isekai_Overshadowed>
+  <Isekai_MoodWhen_Isekai_PrideOfStrongest>A le rang le plus élevé des colons de la carte, deux rangs ou plus au-dessus du plus faible.</Isekai_MoodWhen_Isekai_PrideOfStrongest>
+  <Isekai_MoodWhen_Isekai_InMyElement>Fait ce pour quoi sa classe existe : combattre pour un chevalier, duelliste, berserker ou paladin ; fabriquer pour un artisan ; rechercher pour un sage ou mage ; chasser pour un rôdeur ; s'occuper des animaux pour un maître des bêtes ; soigner ou cuisiner pour un alchimiste ; garder les prisonniers pour un meneur ; cultiver, miner ou couper des plantes pour un survivant.</Isekai_MoodWhen_Isekai_InMyElement>
+  <Isekai_MoodWhen_Isekai_BeneathMe>Un chevalier, duelliste, berserker ou paladin de rang B ou plus obligé de nettoyer ou transporter.</Isekai_MoodWhen_Isekai_BeneathMe>
+  <Isekai_MoodWhen_Isekai_UnfulfilledCalling>Un chevalier, duelliste, berserker ou paladin qui ne s'est pas battu depuis 15 jours (après avoir combattu au moins une fois).</Isekai_MoodWhen_Isekai_UnfulfilledCalling>
+  <Isekai_MoodWhen_Isekai_AweOfPower>Son opinion d'une connaissance qui a trois rangs ou plus au-dessus de lui.</Isekai_MoodWhen_Isekai_AweOfPower>
+  <Isekai_MoodWhen_Isekai_ContemptForWeak>L'opinion d'un pion de rang A ou plus envers une connaissance qui a trois rangs ou plus en dessous de lui.</Isekai_MoodWhen_Isekai_ContemptForWeak>
+  <Isekai_MoodWhen_Isekai_KindredConstellation>Son opinion d'une connaissance de la même classe.</Isekai_MoodWhen_Isekai_KindredConstellation>
+  <Isekai_MoodWhen_Isekai_RivalConstellation>Son opinion d'une connaissance dont la classe s'oppose à la sienne : paladin et berserker, berserker et sage, meneur et survivant.</Isekai_MoodWhen_Isekai_RivalConstellation>
+  <Isekai_MoodWhen_Isekai_TitleRenown>Son opinion d'une connaissance dont le titre surpasse le sien : un, trois ou cinq paliers au-dessus (ou toute personne titrée s'il n'en a pas).</Isekai_MoodWhen_Isekai_TitleRenown>
+  <Isekai_MoodWhen_Isekai_TitleRivalry>Son opinion d'une connaissance ayant le même type de titre, tous deux Saint ou plus et à un palier d'écart au maximum.</Isekai_MoodWhen_Isekai_TitleRivalry>
+  <Isekai_MoodWhen_Isekai_TitleBearing>Détient un titre de Saint ou plus (davantage pour Roi, Empereur et Dieu).</Isekai_MoodWhen_Isekai_TitleBearing>
+  <Isekai_MoodWhen_Isekai_AntagonistPresence>L'opinion de tout le monde envers un pion ayant le trait Antagoniste, sauf les autres antagonistes.</Isekai_MoodWhen_Isekai_AntagonistPresence>
+  <Isekai_MoodWhen_Isekai_SummonedHeroDisplacement>A le trait Héros invoqué.</Isekai_MoodWhen_Isekai_SummonedHeroDisplacement>
+  <Isekai_MoodWhen_Isekai_LuckyMood>A le trait Chanceux.</Isekai_MoodWhen_Isekai_LuckyMood>
+  <Isekai_MoodWhen_Isekai_CursedMood>A le trait Malchance maudite.</Isekai_MoodWhen_Isekai_CursedMood>
+  <Isekai_MoodWhen_Isekai_TouchedByDeath>A le trait Immortel et a récemment trompé la mort.</Isekai_MoodWhen_Isekai_TouchedByDeath>
+  <Isekai_MoodWhen_IsekaiDungeons_DungeonDread>Dans un donjon non nettoyé (davantage dans les donjons plus mortels). Isekai Dungeons a aussi son propre interrupteur pour cela.</Isekai_MoodWhen_IsekaiDungeons_DungeonDread>
+  <Isekai_MoodWhen_IsekaiDungeons_Angelic>Son opinion de quelqu'un qui a atteint la divinité.</Isekai_MoodWhen_IsekaiDungeons_Angelic>
+  <Isekai_Settings_RangedDamage>Dégâts à distance (créatures et mécas)</Isekai_Settings_RangedDamage>
+  <Isekai_Settings_RangedDamageHuman>Dégâts à distance (humanoïdes)</Isekai_Settings_RangedDamageHuman>
+  <Isekai_Constellation_Label>Constellation {0}</Isekai_Constellation_Label>
+  <Isekai_Constellation_TierShort>palier {0}</Isekai_Constellation_TierShort>
+  <Isekai_Constellation_NodesShort>{0} nœuds</Isekai_Constellation_NodesShort>
+  <Isekai_Constellation_NodesLine>Nœuds pris : {0} sur {1}</Isekai_Constellation_NodesLine>
+  <Isekai_Constellation_GimmickLine>{0} [palier {1} sur 4] : {2}</Isekai_Constellation_GimmickLine>
+  <Isekai_Constellation_GimmickLocked>{0} : pas encore débloqué</Isekai_Constellation_GimmickLocked>
+  <Isekai_Constellation_Inactive>inactif</Isekai_Constellation_Inactive>
+  <Isekai_Constellation_MeleeDamage>dégâts au corps à corps</Isekai_Constellation_MeleeDamage>
+  <Isekai_Constellation_MeleeAndSpeed>dégâts au corps à corps et vitesse de déplacement</Isekai_Constellation_MeleeAndSpeed>
+  <Isekai_Constellation_PsychicSensitivity>sensibilité psychique</Isekai_Constellation_PsychicSensitivity>
+  <Isekai_Constellation_NextStrike>au prochain coup</Isekai_Constellation_NextStrike>
+  <Isekai_Constellation_TendSurgery>qualité des soins et de la chirurgie</Isekai_Constellation_TendSurgery>
+  <Isekai_Constellation_TendQuality>qualité des soins</Isekai_Constellation_TendQuality>
+  <Isekai_Constellation_ShootingAccuracy>précision au tir</Isekai_Constellation_ShootingAccuracy>
+  <Isekai_Constellation_WorkSpeed>vitesse de travail</Isekai_Constellation_WorkSpeed>
+  <Isekai_Constellation_SocialImpact>impact social</Isekai_Constellation_SocialImpact>
+  <Isekai_Constellation_ImmunityRest>gain d'immunité et repos</Isekai_Constellation_ImmunityRest>
+  <Isekai_Constellation_TamingTraining>apprivoisement et dressage</Isekai_Constellation_TamingTraining>
+  <Isekai_Constellation_Stacks>{0} cumuls</Isekai_Constellation_Stacks>
+  <Isekai_Constellation_Charges>{0} charges</Isekai_Constellation_Charges>
+  <Isekai_Constellation_DamageStored>{0} dégâts stockés</Isekai_Constellation_DamageStored>
+  <Isekai_Constellation_BuildingCalm>calme croissant</Isekai_Constellation_BuildingCalm>
+  <Isekai_Constellation_NoColonists>aucun autre colon</Isekai_Constellation_NoColonists>
+  <Isekai_Constellation_MoodTooHigh>humeur trop haute</Isekai_Constellation_MoodTooHigh>
+  <Isekai_Constellation_NoBondedAnimals>aucun animal lié</Isekai_Constellation_NoBondedAnimals>
+  <Isekai_Constellation_State_Alchemist>clairvoyance de l'alchimiste</Isekai_Constellation_State_Alchemist>
+  <Isekai_Constellation_State_Beastmaster>lien du maître des bêtes</Isekai_Constellation_State_Beastmaster>
+  <Isekai_Constellation_State_Berserker>sang du berserker</Isekai_Constellation_State_Berserker>
+  <Isekai_Constellation_State_Crafter>mains de l'artisan</Isekai_Constellation_State_Crafter>
+  <Isekai_Constellation_State_Duelist>aplomb du duelliste</Isekai_Constellation_State_Duelist>
+  <Isekai_Constellation_State_Knight>discipline du chevalier</Isekai_Constellation_State_Knight>
+  <Isekai_Constellation_State_Leader>présence du meneur</Isekai_Constellation_State_Leader>
+  <Isekai_Constellation_State_Mage>harmonie du mage</Isekai_Constellation_State_Mage>
+  <Isekai_Constellation_State_Paladin>vœu du paladin</Isekai_Constellation_State_Paladin>
+  <Isekai_Constellation_State_Ranger>instinct du rôdeur</Isekai_Constellation_State_Ranger>
+  <Isekai_Constellation_State_Sage>sérénité du sage</Isekai_Constellation_State_Sage>
+  <Isekai_Constellation_State_Survivor>ténacité du survivant</Isekai_Constellation_State_Survivor>
+  <Isekai_GuildDropZone_Delivered_Title>Livraison de la Guilde arrivée</Isekai_GuildDropZone_Delivered_Title>
+  <Isekai_GuildDropZone_Delivered_Desc>Une capsule de messagerie de la Guilde a atterri sur votre zone de largage.\n\nLivré : {0}</Isekai_GuildDropZone_Delivered_Desc>
+  <Isekai_GuildDropZone_RewardSilver>{0} pièces d'argent</Isekai_GuildDropZone_RewardSilver>
+  <Isekai_GuildDropZone_RewardLoot>{0} objet(s) de butin de quête</Isekai_GuildDropZone_RewardLoot>
+  <Isekai_GuildDropZone_GenericReward>récompenses de quête</Isekai_GuildDropZone_GenericReward>
+</LanguageData>

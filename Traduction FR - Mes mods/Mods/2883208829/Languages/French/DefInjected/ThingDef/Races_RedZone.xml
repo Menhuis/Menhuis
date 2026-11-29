@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_DF_Tendril.label>tendril</RH_DF_Tendril.label>
+  <RH_DF_Tendril.description>Variante Tendril de Nérotonine type 4. C'est le résultat d'un sujet féminin dont les bras ont muté en sortes de tentacules qu'il utilise comme armes.\n\nOn trouve généralement les Tendrils dans les zones rouges, où les variantes infectées commencent à présenter des mutations spécialisées, contrairement à une horde ordinaire de zombies sans cervelle.\n\nLa souche N-4 rend ce sujet résistant au feu, sans l'y rendre insensible comme la plupart des mutations extrêmes.</RH_DF_Tendril.description>
+  <RH_DF_Tendril.tools.0.label>tentacules</RH_DF_Tendril.tools.0.label>
+  <RH_DF_Tendril.tools.1.label>tentacules</RH_DF_Tendril.tools.1.label>
+  <RH_DF_Tendril.tools.2.label>tête</RH_DF_Tendril.tools.2.label>
+  <RH_DF_Bone.label>os</RH_DF_Bone.label>
+  <RH_DF_Bone.description>Variante Bone de Nérotonine type 4, une souche généralement présente chez les sujets ayant du mal à gérer leur colère. Des os sortent du corps et la masse musculaire du sujet augmente nettement. C'est le prédécesseur connu de la souche Titan.\n\nOn trouve généralement les Bones dans les zones rouges, où les variantes infectées commencent à présenter des mutations spécialisées, contrairement à une horde ordinaire de zombies sans cervelle.\n\nLa souche N-4 rend ce sujet résistant au feu, sans l'y rendre insensible comme la plupart des mutations extrêmes.</RH_DF_Bone.description>
+  <RH_DF_Bone.tools.0.label>poing gauche</RH_DF_Bone.tools.0.label>
+  <RH_DF_Bone.tools.1.label>poing droit</RH_DF_Bone.tools.1.label>
+  <RH_DF_Bone.tools.2.label>tête</RH_DF_Bone.tools.2.label>
+  <RH_DF2_RoidHulk.label>roid hulk</RH_DF2_RoidHulk.label>
+  <RH_DF2_RoidHulk.description>Variante Roid Hulk de Nérotonine type 4 : les sujets porteurs de cette souche évoluée sont généralement ceux dont le corps contenait des stéroïdes anabolisants ou autres lors des premières phases de l'infection.\n\nOn trouve généralement les Roid Hulks dans les zones rouges, où les variantes infectées commencent à présenter des mutations spécialisées, contrairement à une horde ordinaire de zombies sans cervelle. Le virus accélère la croissance musculaire, d'où le surnom de « Roid Hulk » que leur donnent les survivants.\n\nLa souche N-4 rend ce sujet très résistant au feu.</RH_DF2_RoidHulk.description>
+  <RH_DF2_RoidHulk.tools.0.label>griffe gauche</RH_DF2_RoidHulk.tools.0.label>
+  <RH_DF2_RoidHulk.tools.1.label>griffe droite</RH_DF2_RoidHulk.tools.1.label>
+  <RH_DF2_RoidHulk.tools.2.label>tête</RH_DF2_RoidHulk.tools.2.label>
+  <RH_DF_Reaper.label>Faucheur</RH_DF_Reaper.label>
+  <RH_DF_Reaper.description>Variante Reaper de Nérotonine type 4 : les sujets porteurs de cette souche évoluée ont une lame en forme de faux sur le bras, ce qui pousse de nombreux survivants à déconseiller le corps à corps contre eux.\n\nOn trouve généralement les Reapers dans les zones rouges, où les variantes infectées commencent à présenter des mutations spécialisées, contrairement à une horde ordinaire de zombies sans cervelle. Le virus attaque le bras principal du sujet et le transforme en une lame organique grotesque capable de résister aux surfaces métalliques et même de les endommager.\n\nLa souche N-4 rend ce sujet résistant au feu, sans l'y rendre insensible comme la plupart des mutations extrêmes.</RH_DF_Reaper.description>
+  <RH_DF_Reaper.tools.0.label>griffe gauche</RH_DF_Reaper.tools.0.label>
+  <RH_DF_Reaper.tools.1.label>lame de bras</RH_DF_Reaper.tools.1.label>
+  <RH_DF_Reaper.tools.2.label>tête</RH_DF_Reaper.tools.2.label>
+</LanguageData>

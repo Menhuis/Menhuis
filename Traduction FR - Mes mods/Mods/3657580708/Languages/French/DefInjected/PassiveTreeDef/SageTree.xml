@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PassiveTree_Sage.label>Sage</PassiveTree_Sage.label>
+  <PassiveTree_Sage.nodes.0.label>Éveil du sage</PassiveTree_Sage.nodes.0.label>
+  <PassiveTree_Sage.nodes.0.description>L'esprit s'apaise. La main se stabilise. De l'immobilité, tout devient possible.</PassiveTree_Sage.nodes.0.description>
+  <PassiveTree_Sage.nodes.1.label>Étude méthodique</PassiveTree_Sage.nodes.1.label>
+  <PassiveTree_Sage.nodes.2.label>Enquête ciblée</PassiveTree_Sage.nodes.2.label>
+  <PassiveTree_Sage.nodes.3.label>Sagesse profonde</PassiveTree_Sage.nodes.3.label>
+  <PassiveTree_Sage.nodes.3.description>Le savoir n'est pas seulement accumulé — il est intériorisé, recoupé et rendu instinctif. Chaque question résolue en révèle trois autres, chacune plus profonde que la précédente.</PassiveTree_Sage.nodes.3.description>
+  <PassiveTree_Sage.nodes.4.label>Clairvoyance accélérée</PassiveTree_Sage.nodes.4.label>
+  <PassiveTree_Sage.nodes.5.label>Esprit analytique</PassiveTree_Sage.nodes.5.label>
+  <PassiveTree_Sage.nodes.6.label>Savoir vivant</PassiveTree_Sage.nodes.6.label>
+  <PassiveTree_Sage.nodes.6.description>Vous êtes devenu un dépôt de savoir vivant. Vos collègues viennent vous voir avant la bibliothèque. Vos réponses arrivent avant que les questions soient formulées. Le rythme des découvertes de cette colonie s'est accéléré pour de bon.</PassiveTree_Sage.nodes.6.description>
+  <PassiveTree_Sage.nodes.7.label>Curiosité infinie</PassiveTree_Sage.nodes.7.label>
+  <PassiveTree_Sage.nodes.8.label>Esprit-monde</PassiveTree_Sage.nodes.8.label>
+  <PassiveTree_Sage.nodes.8.description>Votre esprit ne se contente plus de traiter l'information — il la génère. Des domaines entiers du savoir ont été catalogués, indexés et maîtrisés. Vous êtes, au sens le plus littéral, l'intellect le plus capable de la colonie.\n\nCONTREPARTIE : la quête obsessionnelle du savoir pèse sur la clarté mentale.</PassiveTree_Sage.nodes.8.description>
+  <PassiveTree_Sage.nodes.9.label>Apprentissage rapide</PassiveTree_Sage.nodes.9.label>
+  <PassiveTree_Sage.nodes.10.label>Maîtrise de la transcription</PassiveTree_Sage.nodes.10.label>
+  <PassiveTree_Sage.nodes.11.label>Polymathe</PassiveTree_Sage.nodes.11.label>
+  <PassiveTree_Sage.nodes.11.description>Aucune discipline ne vous est étrangère. Vous passez d'un domaine du savoir à l'autre avec l'aisance d'un locuteur natif changeant de langue — et l'avantage de vitesse se voit dans tout ce que vous faites.</PassiveTree_Sage.nodes.11.description>
+  <PassiveTree_Sage.nodes.12.label>Respiration centrée</PassiveTree_Sage.nodes.12.label>
+  <PassiveTree_Sage.nodes.13.label>Eaux dormantes</PassiveTree_Sage.nodes.13.label>
+  <PassiveTree_Sage.nodes.14.label>Esprit de fer</PassiveTree_Sage.nodes.14.label>
+  <PassiveTree_Sage.nodes.14.description>Vous avez appris à séparer le soi du chaos environnant. Les catastrophes qui brisent les autres colons sont traitées comme des informations : obstacle, réponse, résolution. La tempête émotionnelle existe toujours — vous avez simplement appris où elle s'arrête et où vous commencez.</PassiveTree_Sage.nodes.14.description>
+  <PassiveTree_Sage.nodes.15.label>Concentration reposante</PassiveTree_Sage.nodes.15.label>
+  <PassiveTree_Sage.nodes.16.label>Force mentale</PassiveTree_Sage.nodes.16.label>
+  <PassiveTree_Sage.nodes.17.label>Esprit vide</PassiveTree_Sage.nodes.17.label>
+  <PassiveTree_Sage.nodes.17.description>Il y a un paradoxe au cœur de la sagesse : plus le récipient est vide, plus il peut contenir. Vous avez cessé de vouloir contrôler vos pensées pour les laisser passer. Le résultat est un esprit à la fois plus calme et bien plus efficace.</PassiveTree_Sage.nodes.17.description>
+  <PassiveTree_Sage.nodes.18.label>Repos méditatif</PassiveTree_Sage.nodes.18.label>
+  <PassiveTree_Sage.nodes.19.label>Inébranlable</PassiveTree_Sage.nodes.19.label>
+  <PassiveTree_Sage.nodes.19.description>Vous avez tout simplement cessé de vous briser. Non parce que le monde est devenu plus doux — il ne l'est pas — mais parce que la part de vous qui pouvait être brisée s'est dissoute au fil d'années de pratique délibérée.\n\nVous êtes présent. Vous êtes lucide. Rien ne vous ébranle.</PassiveTree_Sage.nodes.19.description>
+  <PassiveTree_Sage.nodes.20.label>Calme sous le feu</PassiveTree_Sage.nodes.20.label>
+  <PassiveTree_Sage.nodes.21.label>Endurance lucide</PassiveTree_Sage.nodes.21.label>
+  <PassiveTree_Sage.nodes.22.label>Esprit d'acier</PassiveTree_Sage.nodes.22.label>
+  <PassiveTree_Sage.nodes.22.description>Chaque épreuve surmontée a été forgée en quelque chose de permanent. Vous ne résistez pas seulement à la pression psychologique — vous l'absorbez et en ressortez plus fort. Ce n'est pas un hasard si les autres colons viennent vous voir quand les ténèbres pèsent.</PassiveTree_Sage.nodes.22.description>
+  <PassiveTree_Sage.nodes.23.label>Présence ouverte</PassiveTree_Sage.nodes.23.label>
+  <PassiveTree_Sage.nodes.24.label>Bienveillance</PassiveTree_Sage.nodes.24.label>
+  <PassiveTree_Sage.nodes.25.label>Lecteur d'âmes</PassiveTree_Sage.nodes.25.label>
+  <PassiveTree_Sage.nodes.25.description>Vous comprenez les gens. Non parce que vous les étudiez, mais parce que vous tenez sincèrement à eux — et ils le sentent. Des conversations qui tourneraient à l'hostilité avec quelqu'un d'autre se terminent avec un interlocuteur qui se sent écouté. Compris. En sécurité.</PassiveTree_Sage.nodes.25.description>
+  <PassiveTree_Sage.nodes.26.label>Voix de confiance</PassiveTree_Sage.nodes.26.label>
+  <PassiveTree_Sage.nodes.27.label>Aura apaisante</PassiveTree_Sage.nodes.27.label>
+  <PassiveTree_Sage.nodes.28.label>Pont entre les mondes</PassiveTree_Sage.nodes.28.label>
+  <PassiveTree_Sage.nodes.28.description>Des factions qui se haïssent traitent par votre intermédiaire. Des prisonniers qui refusaient de parler ont parlé. Des animaux qui attaqueraient n'importe qui d'autre vous suivent jusque chez vous. Vous avez le don de trouver un terrain d'entente — même quand il n'en reste plus.</PassiveTree_Sage.nodes.28.description>
+  <PassiveTree_Sage.nodes.29.label>Gardien de la paix</PassiveTree_Sage.nodes.29.label>
+  <PassiveTree_Sage.nodes.30.label>Lien d'âme</PassiveTree_Sage.nodes.30.label>
+  <PassiveTree_Sage.nodes.30.description>Il existe entre vous et les gens de cette colonie un lien qui dépasse le langage. Sans mots, ils savent que vous êtes de leur côté. Avec des mots, vous pouvez déplacer des montagnes — ou arrêter des guerres.\n\nVous n'êtes pas seulement digne de confiance. Vous êtes aimé.</PassiveTree_Sage.nodes.30.description>
+  <PassiveTree_Sage.nodes.31.label>Langue d'argent</PassiveTree_Sage.nodes.31.label>
+  <PassiveTree_Sage.nodes.32.label>Persuasion douce</PassiveTree_Sage.nodes.32.label>
+  <PassiveTree_Sage.nodes.33.label>Le pacificateur</PassiveTree_Sage.nodes.33.label>
+  <PassiveTree_Sage.nodes.33.description>Vous avez fait redescendre plus de gens du bord du gouffre que vous ne pouvez en compter. Votre présence apaise les tensions avant qu'elles n'éclatent. Même vos accords sont étonnamment équitables — car vous faites sentir à l'autre partie qu'elle est respectée.</PassiveTree_Sage.nodes.33.description>
+  <PassiveTree_Sage.nodes.34.label>Mains prudentes</PassiveTree_Sage.nodes.34.label>
+  <PassiveTree_Sage.nodes.35.label>Maîtrise des herbes</PassiveTree_Sage.nodes.35.label>
+  <PassiveTree_Sage.nodes.36.label>Toucher guérisseur</PassiveTree_Sage.nodes.36.label>
+  <PassiveTree_Sage.nodes.36.description>Vos traitements sont plus que médicinaux — ils sont réparateurs. Les patients sous vos soins guérissent plus vite que la physiologie seule ne l'explique. Il y a dans la précision de vos gestes quelque chose auquel le corps répond comme s'il se souvenait de son propre plan.</PassiveTree_Sage.nodes.36.description>
+  <PassiveTree_Sage.nodes.37.label>Précision chirurgicale</PassiveTree_Sage.nodes.37.label>
+  <PassiveTree_Sage.nodes.38.label>Renforcement immunitaire</PassiveTree_Sage.nodes.38.label>
+  <PassiveTree_Sage.nodes.39.label>Chirurgien de terrain</PassiveTree_Sage.nodes.39.label>
+  <PassiveTree_Sage.nodes.39.description>Vous avez opéré dans des conditions qui feraient pâlir un chirurgien d'hôpital. Sous le feu, dans le noir, avec un matériel qui ne remplirait pas une trousse de secours. Et chaque patient a remarché. Certains n'auraient pas dû. Ils ont remarché quand même.</PassiveTree_Sage.nodes.39.description>
+  <PassiveTree_Sage.nodes.40.label>Catalyseur de guérison</PassiveTree_Sage.nodes.40.label>
+  <PassiveTree_Sage.nodes.41.label>Mains miraculeuses</PassiveTree_Sage.nodes.41.label>
+  <PassiveTree_Sage.nodes.41.description>Il y a dans les registres de la colonie des cas dont personne ne parle en contexte professionnel — ceux où le patient aurait statistiquement dû mourir, et ne l'a pas fait, uniquement parce que vous étiez dans la pièce.\n\nVous n'appelez pas ça un miracle. Vous appelez ça de la préparation.</PassiveTree_Sage.nodes.41.description>
+  <PassiveTree_Sage.nodes.42.label>Scalpel sûr</PassiveTree_Sage.nodes.42.label>
+  <PassiveTree_Sage.nodes.43.label>Technique antiseptique</PassiveTree_Sage.nodes.43.label>
+  <PassiveTree_Sage.nodes.44.label>Maître apothicaire</PassiveTree_Sage.nodes.44.label>
+  <PassiveTree_Sage.nodes.44.description>Vous avez oublié plus de pharmacologie que la plupart des médecins n'en apprendront jamais. Vos préparations tirent le maximum des matériaux disponibles. Les patients traités avec vos remèdes guérissent à un rythme qui surprend toujours les marchands de passage.</PassiveTree_Sage.nodes.44.description>
+  <PassiveTree_Sage.nodes.45.label>Silence intérieur</PassiveTree_Sage.nodes.45.label>
+  <PassiveTree_Sage.nodes.46.label>Observation patiente</PassiveTree_Sage.nodes.46.label>
+  <PassiveTree_Sage.nodes.47.label>Esprit tranquille</PassiveTree_Sage.nodes.47.label>
+  <PassiveTree_Sage.nodes.47.description>L'esprit a été apaisé. Pas réprimé — apaisé. En l'absence d'urgence, votre instinct diagnostique fonctionne pleinement. Vos mains sont plus sûres, vos pensées plus claires, vos prescriptions plus précises.\n\n[PALIER DE SPÉCIFICITÉ 1] : sans être dérangé, le calme monte en 4 heures → jusqu'à +20 % de qualité des soins et de réussite chirurgicale, et +10 % de recherche.</PassiveTree_Sage.nodes.47.description>
+  <PassiveTree_Sage.nodes.48.label>Concentration approfondie</PassiveTree_Sage.nodes.48.label>
+  <PassiveTree_Sage.nodes.48.description>[PALIER DE SPÉCIFICITÉ 2] : le calme monte en 3 heures → jusqu'à +35 % de qualité des soins / réussite chirurgicale, +18 % de recherche.</PassiveTree_Sage.nodes.48.description>
+  <PassiveTree_Sage.nodes.49.label>Clarté du sage</PassiveTree_Sage.nodes.49.label>
+  <PassiveTree_Sage.nodes.49.description>[PALIER DE SPÉCIFICITÉ 3] : le calme monte en 2 heures → jusqu'à +55 % de qualité des soins / réussite chirurgicale, +28 % de recherche.</PassiveTree_Sage.nodes.49.description>
+  <PassiveTree_Sage.nodes.50.label>Immobilité parfaite</PassiveTree_Sage.nodes.50.label>
+  <PassiveTree_Sage.nodes.50.description>C'est le bout du chemin. Au-delà de la pensée. Au-delà de l'effort. Tout ce que vous savez, tout ce que vous pouvez faire, fonctionne à son apogée absolue — parce que rien n'interfère.\n\nC'est ce que vous étiez destiné à devenir.\n\n[PALIER DE SPÉCIFICITÉ 4] : le calme monte en 1 heure → jusqu'à +80 % de qualité des soins / réussite chirurgicale, +40 % de recherche. Le sage que rien ne trouble est le guérisseur le plus redoutable qui soit.</PassiveTree_Sage.nodes.50.description>
+  <PassiveTree_Sage.nodes.51.label>Érudit attentif</PassiveTree_Sage.nodes.51.label>
+  <PassiveTree_Sage.nodes.52.label>Gardien concentré</PassiveTree_Sage.nodes.52.label>
+  <PassiveTree_Sage.nodes.53.label>Empathie studieuse</PassiveTree_Sage.nodes.53.label>
+  <PassiveTree_Sage.nodes.54.label>Guérisseur attentif</PassiveTree_Sage.nodes.54.label>
+  <PassiveTree_Sage.nodes.55.label>Soins compatissants</PassiveTree_Sage.nodes.55.label>
+</LanguageData>

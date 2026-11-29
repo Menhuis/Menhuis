@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RNBullet_40SW_Pistol.label>balle .40 SW</RNBullet_40SW_Pistol.label>
+  <RNBullet_45ACP_Pistol.label>balle .45 ACP</RNBullet_45ACP_Pistol.label>
+  <RNBullet_45ACPAP_Pistol.label>balle .45 ACP (perforante)</RNBullet_45ACPAP_Pistol.label>
+  <RNBullet_9MM_Pistol.label>balle 9x19 mm Parabellum</RNBullet_9MM_Pistol.label>
+  <RNBullet_9MMMakarov_Pistol.label>balle 9x18 mm Makarov</RNBullet_9MMMakarov_Pistol.label>
+  <RNBullet_9MMAP_Pistol.label>balle 9x19 mm Parabellum (perforante)</RNBullet_9MMAP_Pistol.label>
+  <RNBullet_46x30_Pistol.label>balle 4,6x30 mm</RNBullet_46x30_Pistol.label>
+  <RNBullet_57_Pistol.label>balle 5,7x28 mm</RNBullet_57_Pistol.label>
+  <RNBullet_50_Pistol.label>balle .50 AE</RNBullet_50_Pistol.label>
+  <RNBullet_762Tokarev_Pistol.label>balle 7,62x25 mm Tokarev</RNBullet_762Tokarev_Pistol.label>
+  <RNBullet_762_Revolver.label>balle 7,62x38 mmR</RNBullet_762_Revolver.label>
+  <RNBullet_454_Revolver.label>balle .454 Casull</RNBullet_454_Revolver.label>
+  <RNBullet_44Magnum_Pistol.label>balle .44 Magnum</RNBullet_44Magnum_Pistol.label>
+  <RNBullet_45Colt_Pistol.label>balle .45 Colt</RNBullet_45Colt_Pistol.label>
+  <RNBullet_38Special_Pistol.label>balle .38 Special</RNBullet_38Special_Pistol.label>
+  <RNBullet_357_Revolver.label>balle .357 Magnum</RNBullet_357_Revolver.label>
+  <RNBullet_545x39_Rifle.label>balle 5,45x39 mm</RNBullet_545x39_Rifle.label>
+  <RNBullet_AACBlackout_PDW.label>balle .300 AAC Blackout</RNBullet_AACBlackout_PDW.label>
+  <RNBullet_380_SMG.label>balle .380</RNBullet_380_SMG.label>
+  <RNBullet_32ACP_Pistol.label>balle .32 ACP</RNBullet_32ACP_Pistol.label>
+  <RNBullet_12Gauge_Shotgun.label>décharge de calibre 12</RNBullet_12Gauge_Shotgun.label>
+  <RNBullet_23x75mmR_Shotgun.label>décharge 23x75 mmR</RNBullet_23x75mmR_Shotgun.label>
+  <RNBullet_762x54_LMG.label>balle 7,62x54 mmR</RNBullet_762x54_LMG.label>
+  <RNBullet_762x51mm_LMG.label>balle 7,62x51 mm OTAN</RNBullet_762x51mm_LMG.label>
+  <RNBullet_762x39_Rifle.label>balle 7,62x39R</RNBullet_762x39_Rifle.label>
+  <RNBullet_223Remington_Rifle.label>balle .223 Remington</RNBullet_223Remington_Rifle.label>
+  <RNBullet_556x45_Rifle.label>balle 5,56x45 mm</RNBullet_556x45_Rifle.label>
+  <RNBullet_303British_Rifle.label>balle .303 British</RNBullet_303British_Rifle.label>
+  <RNBullet_762x54_Rifle.label>balle 7,62x54 mmR</RNBullet_762x54_Rifle.label>
+  <RNBullet_792x57Mauser_Rifle.label>balle 8 mm Mauser</RNBullet_792x57Mauser_Rifle.label>
+  <RNBullet_7x64mmBrenneke_Rifle.label>balle 7x64 mm</RNBullet_7x64mmBrenneke_Rifle.label>
+  <RNBullet_9x39mmSP6_DMR.label>balle 9x39 mm SP-6</RNBullet_9x39mmSP6_DMR.label>
+  <RNBullet_58x42mm_DMR.label>balle 5,8x42 mm</RNBullet_58x42mm_DMR.label>
+  <RNBullet_762x39_DMR.label>balle 7,62x39R</RNBullet_762x39_DMR.label>
+  <RNBullet_762x51mm_DMR.label>balle 7,62 OTAN</RNBullet_762x51mm_DMR.label>
+  <RNBullet_762x54_DMR.label>balle 7,62x54 mmR</RNBullet_762x54_DMR.label>
+  <RNBullet_792x57Mauser_DMR.label>balle 8 mm Mauser</RNBullet_792x57Mauser_DMR.label>
+  <RNBullet_308Winchester_DMR.label>balle .308 Winchester</RNBullet_308Winchester_DMR.label>
+  <RNBullet_762x51mm_Sniper.label>balle 7,62 OTAN</RNBullet_762x51mm_Sniper.label>
+  <RNBullet_308Winchester_Sniper.label>balle .308 Winchester</RNBullet_308Winchester_Sniper.label>
+  <RNBullet_338Lapua_Sniper.label>balle .338 Lapua Magnum</RNBullet_338Lapua_Sniper.label>
+  <RNBullet_762x54_Sniper.label>balle 7,62x54 mmR</RNBullet_762x54_Sniper.label>
+  <RNBullet_408Cheyenne_Sniper.label>balle .408 Cheyenne Tactical</RNBullet_408Cheyenne_Sniper.label>
+  <RNBullet_50BMG_Sniper.label>balle .50 BMG</RNBullet_50BMG_Sniper.label>
+  <RNBullet_127x108_Sniper.label>balle 12,7x108 mm</RNBullet_127x108_Sniper.label>
+</LanguageData>

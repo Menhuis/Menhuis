@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PassiveTree_Leader.label>Meneur</PassiveTree_Leader.label>
+  <PassiveTree_Leader.nodes.0.label>Éveil du meneur</PassiveTree_Leader.nodes.0.label>
+  <PassiveTree_Leader.nodes.0.description>Les autres se tournent vers vous quand il faut décider. Vos paroles ont du poids, votre présence attire l'attention, et même des inconnus ressentent l'attrait de votre autorité. Aujourd'hui, vous commencez à comprendre pourquoi.</PassiveTree_Leader.nodes.0.description>
+  <PassiveTree_Leader.nodes.1.label>Beau parleur</PassiveTree_Leader.nodes.1.label>
+  <PassiveTree_Leader.nodes.2.label>Mots persuasifs</PassiveTree_Leader.nodes.2.label>
+  <PassiveTree_Leader.nodes.3.label>Langue d'argent</PassiveTree_Leader.nodes.3.label>
+  <PassiveTree_Leader.nodes.3.description>Vos paroles se glissent à travers les défenses comme l'eau dans les fissures. Là où d'autres argumentent, vous persuadez. Là où d'autres exigent, vous convainquez. Des négociations qui semblaient impossibles deviennent routinières quand vous êtes à la table — car vous savez toujours exactement ce que l'autre partie a besoin d'entendre.</PassiveTree_Leader.nodes.3.description>
+  <PassiveTree_Leader.nodes.4.label>Argument convaincant</PassiveTree_Leader.nodes.4.label>
+  <PassiveTree_Leader.nodes.5.label>Immunité diplomatique</PassiveTree_Leader.nodes.5.label>
+  <PassiveTree_Leader.nodes.6.label>Maître diplomate</PassiveTree_Leader.nodes.6.label>
+  <PassiveTree_Leader.nodes.6.description>Vous tissez des alliances à partir de rien et transformez des ennemis en amis réticents. Votre présence diplomatique est si écrasante que même les factions les plus hostiles hésitent avant de refuser vos propositions. Des guerres ont été évitées par une seule conversation avec vous.</PassiveTree_Leader.nodes.6.description>
+  <PassiveTree_Leader.nodes.7.label>Offre irrésistible</PassiveTree_Leader.nodes.7.label>
+  <PassiveTree_Leader.nodes.8.label>Émissaire inégalé</PassiveTree_Leader.nodes.8.label>
+  <PassiveTree_Leader.nodes.8.description>Votre réputation vous précède sur toute la planète. Les chefs de faction prononcent votre nom avec un mélange de respect et de méfiance, sachant qu'une conversation avec vous peut redessiner le paysage politique du jour au lendemain. Chacune de vos paroles porte le poids d'une conviction absolue.\n\nCONTREPARTIE : préférer les mots aux armes a émoussé votre tranchant au combat.</PassiveTree_Leader.nodes.8.description>
+  <PassiveTree_Leader.nodes.9.label>Voix de la raison</PassiveTree_Leader.nodes.9.label>
+  <PassiveTree_Leader.nodes.10.label>Autorité calme</PassiveTree_Leader.nodes.10.label>
+  <PassiveTree_Leader.nodes.11.label>Présence inspirante</PassiveTree_Leader.nodes.11.label>
+  <PassiveTree_Leader.nodes.11.description>Les gens ne font pas que vous écouter — ils croient en vous. Votre seule présence élève le moral et renforce la détermination. Les colons qui vous ont parlé travaillent plus dur, se battent plus courageusement et endurent davantage — non parce que vous l'avez ordonné, mais parce qu'ils veulent être dignes de votre confiance.</PassiveTree_Leader.nodes.11.description>
+  <PassiveTree_Leader.nodes.12.label>Marchandeur</PassiveTree_Leader.nodes.12.label>
+  <PassiveTree_Leader.nodes.13.label>Sens du marché</PassiveTree_Leader.nodes.13.label>
+  <PassiveTree_Leader.nodes.14.label>Marchand avisé</PassiveTree_Leader.nodes.14.label>
+  <PassiveTree_Leader.nodes.14.description>Vous savez instinctivement ce que valent les choses — et surtout ce que les gens sont prêts à payer. Chaque échange penche en votre faveur grâce à votre connaissance du marché, un timing parfait et ce je-ne-sais-quoi qui pousse les gens à faire confiance à votre jugement.</PassiveTree_Leader.nodes.14.description>
+  <PassiveTree_Leader.nodes.15.label>Affaire équitable</PassiveTree_Leader.nodes.15.label>
+  <PassiveTree_Leader.nodes.16.label>Prince marchand</PassiveTree_Leader.nodes.16.label>
+  <PassiveTree_Leader.nodes.17.label>Maîtrise du marché</PassiveTree_Leader.nodes.17.label>
+  <PassiveTree_Leader.nodes.17.description>L'économie de la bordure se plie à votre compréhension. Vous anticipez les pénuries, stockez les marchandises quand elles sont au plus bas et vendez au plus haut avec un timing troublant. Les marchands qui ont traité avec vous respectent votre flair ou le jalousent — généralement les deux.</PassiveTree_Leader.nodes.17.description>
+  <PassiveTree_Leader.nodes.18.label>Toucher doré</PassiveTree_Leader.nodes.18.label>
+  <PassiveTree_Leader.nodes.19.label>Baron du commerce</PassiveTree_Leader.nodes.19.label>
+  <PassiveTree_Leader.nodes.19.description>Vous êtes le marchand le plus redoutable de la bordure. Les caravanes modifient leur itinéraire spécialement pour visiter votre colonie, sachant que vous négociez durement mais que vos accords restent assez équitables pour qu'elles reviennent. Votre colonie s'enrichit non par la conquête, mais par le commerce.\n\nCONTREPARTIE : votre obsession marchande se fait au détriment de la productivité manuelle.</PassiveTree_Leader.nodes.19.description>
+  <PassiveTree_Leader.nodes.20.label>Ventes en gros</PassiveTree_Leader.nodes.20.label>
+  <PassiveTree_Leader.nodes.21.label>Réseau logistique</PassiveTree_Leader.nodes.21.label>
+  <PassiveTree_Leader.nodes.22.label>Lignes d'approvisionnement</PassiveTree_Leader.nodes.22.label>
+  <PassiveTree_Leader.nodes.22.description>Votre réseau de contacts commerciaux et de chaînes d'approvisionnement fait l'envie de toutes les colonies de la bordure. Les matériaux vous arrivent à des prix avantageux, les informations sur le marché vous parviennent avant tout le monde, et votre réputation de partenaire fiable ouvre des portes que l'argent seul ne peut ouvrir.</PassiveTree_Leader.nodes.22.description>
+  <PassiveTree_Leader.nodes.23.label>Regard sévère</PassiveTree_Leader.nodes.23.label>
+  <PassiveTree_Leader.nodes.24.label>Discipline de fer</PassiveTree_Leader.nodes.24.label>
+  <PassiveTree_Leader.nodes.25.label>Autorité de fer</PassiveTree_Leader.nodes.25.label>
+  <PassiveTree_Leader.nodes.25.description>Votre parole fait loi — non par cruauté, mais par une certitude inébranlable qui ne souffre aucune discussion. Les prisonniers craquent sous vos interrogatoires car ils sentent qu'ils ne peuvent pas vous mentir. Les colons suivent vos directives car ils savent que vous avez déjà envisagé toutes les alternatives.</PassiveTree_Leader.nodes.25.description>
+  <PassiveTree_Leader.nodes.26.label>Clairvoyance du gardien</PassiveTree_Leader.nodes.26.label>
+  <PassiveTree_Leader.nodes.27.label>Forteresse mentale</PassiveTree_Leader.nodes.27.label>
+  <PassiveTree_Leader.nodes.28.label>Volonté inébranlable</PassiveTree_Leader.nodes.28.label>
+  <PassiveTree_Leader.nodes.28.description>Votre sang-froid est légendaire. Menaces, deuil, épreuves — rien ne fissure votre façade. Cette résilience stoïque rayonne et stabilise votre entourage. Les prisonniers flanchent sous vos interrogatoires, non par la violence, mais sous le poids écrasant de votre certitude.</PassiveTree_Leader.nodes.28.description>
+  <PassiveTree_Leader.nodes.29.label>Ordre absolu</PassiveTree_Leader.nodes.29.label>
+  <PassiveTree_Leader.nodes.30.label>La loi et l'ordre</PassiveTree_Leader.nodes.30.label>
+  <PassiveTree_Leader.nodes.30.description>Vous incarnez l'État de droit. Les prisonniers ne peuvent résister à votre autorité, les colons ne peuvent la défier, et même les pillards hésitent en vous voyant tenir bon. Votre colonie tourne avec la précision d'une machine bien huilée car chacun connaît son rôle — et sait qui commande.\n\nCONTREPARTIE : votre discipline rigide laisse peu de place à l'agilité physique.</PassiveTree_Leader.nodes.30.description>
+  <PassiveTree_Leader.nodes.31.label>Paix intérieure</PassiveTree_Leader.nodes.31.label>
+  <PassiveTree_Leader.nodes.32.label>Inflexible</PassiveTree_Leader.nodes.32.label>
+  <PassiveTree_Leader.nodes.33.label>Résolution stoïque</PassiveTree_Leader.nodes.33.label>
+  <PassiveTree_Leader.nodes.33.description>Rien ne vous fait perdre votre calme. Vous avez affronté des raids, enduré la famine et traversé les lendemains de bataille sans broncher. Cette volonté de fer n'est pas qu'une force personnelle — c'est un bouclier qui protège votre esprit des horreurs qui brisent les volontés plus faibles.</PassiveTree_Leader.nodes.33.description>
+  <PassiveTree_Leader.nodes.34.label>Complicité animale</PassiveTree_Leader.nodes.34.label>
+  <PassiveTree_Leader.nodes.35.label>Main ferme</PassiveTree_Leader.nodes.35.label>
+  <PassiveTree_Leader.nodes.36.label>Présence d'alpha</PassiveTree_Leader.nodes.36.label>
+  <PassiveTree_Leader.nodes.36.description>Les animaux reconnaissent en vous l'allure indéniable d'un chef de meute. Les prédateurs hésitent, les animaux grégaires suivent, et même les bêtes les plus têtues se plient à votre autorité. On vous obéit non par la force, mais par une reconnaissance instinctive de votre domination.</PassiveTree_Leader.nodes.36.description>
+  <PassiveTree_Leader.nodes.37.label>Forgeur de liens</PassiveTree_Leader.nodes.37.label>
+  <PassiveTree_Leader.nodes.38.label>Maître dresseur</PassiveTree_Leader.nodes.38.label>
+  <PassiveTree_Leader.nodes.39.label>Chef de meute</PassiveTree_Leader.nodes.39.label>
+  <PassiveTree_Leader.nodes.39.description>Votre lien avec les animaux dépasse le langage. Vous lisez leur langage corporel comme un livre, anticipez leurs besoins avant qu'ils ne les ressentent, et les dressez à accomplir des exploits qui stupéfient les spectateurs. Entre vos mains, même la bête la plus sauvage devient un compagnon fidèle.</PassiveTree_Leader.nodes.39.description>
+  <PassiveTree_Leader.nodes.40.label>Bête de guerre</PassiveTree_Leader.nodes.40.label>
+  <PassiveTree_Leader.nodes.41.label>Seigneur des bêtes</PassiveTree_Leader.nodes.41.label>
+  <PassiveTree_Leader.nodes.41.description>Vous commandez les animaux comme un général ses soldats. Votre ménagerie est un multiplicateur de force qui transforme une modeste colonie en empire. Les thrumbos s'agenouillent, les ours montent la garde et les wargs chassent sur votre ordre — chacun prolongement de votre volonté indomptable.\n\nCONTREPARTIE : votre lien profond avec les bêtes se paie en finesse sociale humaine.</PassiveTree_Leader.nodes.41.description>
+  <PassiveTree_Leader.nodes.42.label>Obéissance</PassiveTree_Leader.nodes.42.label>
+  <PassiveTree_Leader.nodes.43.label>Gardien des pâturages</PassiveTree_Leader.nodes.43.label>
+  <PassiveTree_Leader.nodes.44.label>Compagnon fidèle</PassiveTree_Leader.nodes.44.label>
+  <PassiveTree_Leader.nodes.44.description>Les animaux dont vous prenez soin ne se contentent pas d'obéir — ils vous adorent. Leur loyauté est absolue, leur dressage impeccable, et leur productivité dépasse de loin ce que l'on croyait possible. Lait, laine, œufs — tout ce que produit votre bétail arrive en abondance.</PassiveTree_Leader.nodes.44.description>
+  <PassiveTree_Leader.nodes.45.label>Voix autoritaire</PassiveTree_Leader.nodes.45.label>
+  <PassiveTree_Leader.nodes.46.label>Charisme naturel</PassiveTree_Leader.nodes.46.label>
+  <PassiveTree_Leader.nodes.47.label>Cri de ralliement</PassiveTree_Leader.nodes.47.label>
+  <PassiveTree_Leader.nodes.47.description>Votre voix perce le chaos. Quand vous parlez, les colons écoutent — non par obligation, mais parce que vos mots portent une conviction sincère. Plus votre colonie grandit, plus votre présence amplifie sa cohésion sociale.\n\n[PALIER DE SPÉCIFICITÉ 1] : +2 % d'impact social par colon, 8 comptés max (max +16 %).</PassiveTree_Leader.nodes.47.description>
+  <PassiveTree_Leader.nodes.48.label>Étendard de bataille</PassiveTree_Leader.nodes.48.label>
+  <PassiveTree_Leader.nodes.48.description>[PALIER DE SPÉCIFICITÉ 2] : +2,5 % par colon, 12 comptés max (max +30 %).</PassiveTree_Leader.nodes.48.description>
+  <PassiveTree_Leader.nodes.49.label>Aura du champion</PassiveTree_Leader.nodes.49.label>
+  <PassiveTree_Leader.nodes.49.description>[PALIER DE SPÉCIFICITÉ 3] : +3 % par colon, 16 comptés max (max +48 %).</PassiveTree_Leader.nodes.49.description>
+  <PassiveTree_Leader.nodes.50.label>Commandant suprême</PassiveTree_Leader.nodes.50.label>
+  <PassiveTree_Leader.nodes.50.description>Vous êtes le cœur battant de votre colonie. Chaque âme sous votre bannière puise sa force dans votre présence, et chaque nouveau visage qui rejoint la cause renforce encore votre autorité. À la tête d'une colonie prospère, votre influence sociale devient une force irrésistible. Au palier 4, chaque colon témoigne de votre leadership.\n\n[PALIER DE SPÉCIFICITÉ 4] : +3,5 % par colon, 20 comptés max (max +70 %). Menez-les tous.</PassiveTree_Leader.nodes.50.description>
+  <PassiveTree_Leader.nodes.51.label>Paroles inspirantes</PassiveTree_Leader.nodes.51.label>
+  <PassiveTree_Leader.nodes.52.label>Aura profitable</PassiveTree_Leader.nodes.52.label>
+  <PassiveTree_Leader.nodes.53.label>Règne bienveillant</PassiveTree_Leader.nodes.53.label>
+  <PassiveTree_Leader.nodes.54.label>Commandement des ressources</PassiveTree_Leader.nodes.54.label>
+  <PassiveTree_Leader.nodes.55.label>Front uni</PassiveTree_Leader.nodes.55.label>
+</LanguageData>

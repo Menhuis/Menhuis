@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_VOIDBionicSpine.label>colonne vertébrale Voidtech</RH_VOIDBionicSpine.label>
+  <RH_VOIDBionicSpine.labelNoun>une colonne vertébrale Voidtech</RH_VOIDBionicSpine.labelNoun>
+  <RH_VOIDBionicSpine.description>Une colonne vertébrale Voidtech installée.</RH_VOIDBionicSpine.description>
+  <RH_VOIDBionicHeart.label>cœur Voidtech</RH_VOIDBionicHeart.label>
+  <RH_VOIDBionicHeart.labelNoun>un cœur Voidtech</RH_VOIDBionicHeart.labelNoun>
+  <RH_VOIDBionicHeart.description>Un cœur Voidtech installé.</RH_VOIDBionicHeart.description>
+  <RH_VOIDBionicStomach.label>estomac Voidtech</RH_VOIDBionicStomach.label>
+  <RH_VOIDBionicStomach.labelNoun>un estomac Voidtech</RH_VOIDBionicStomach.labelNoun>
+  <RH_VOIDBionicStomach.description>Un estomac Voidtech installé.</RH_VOIDBionicStomach.description>
+  <RH_VOIDBionicEar.label>oreille Voidtech</RH_VOIDBionicEar.label>
+  <RH_VOIDBionicEar.labelNoun>une oreille Voidtech</RH_VOIDBionicEar.labelNoun>
+  <RH_VOIDBionicEar.description>Une oreille Voidtech installée.</RH_VOIDBionicEar.description>
+  <RH_VOIDBionicLung.label>poumon Voidtech</RH_VOIDBionicLung.label>
+  <RH_VOIDBionicLung.labelNoun>un poumon Voidtech</RH_VOIDBionicLung.labelNoun>
+  <RH_VOIDBionicLung.description>Un poumon Voidtech installé.</RH_VOIDBionicLung.description>
+  <RH_VOIDBionicKidney.label>rein Voidtech</RH_VOIDBionicKidney.label>
+  <RH_VOIDBionicKidney.labelNoun>un rein Voidtech</RH_VOIDBionicKidney.labelNoun>
+  <RH_VOIDBionicKidney.description>Un rein Voidtech installé.</RH_VOIDBionicKidney.description>
+  <RH_VOIDBionicLiver.label>foie Voidtech</RH_VOIDBionicLiver.label>
+  <RH_VOIDBionicLiver.labelNoun>un foie Voidtech</RH_VOIDBionicLiver.labelNoun>
+  <RH_VOIDBionicLiver.description>Un foie Voidtech installé.</RH_VOIDBionicLiver.description>
+  <RH_VOIDCircadianHalfCycler.label>demi-cycleur Voidtech</RH_VOIDCircadianHalfCycler.label>
+  <RH_VOIDCircadianHalfCycler.labelNoun>un demi-cycleur Voidtech</RH_VOIDCircadianHalfCycler.labelNoun>
+  <RH_VOIDCircadianHalfCycler.description>Un demi-cycleur Voidtech installé.</RH_VOIDCircadianHalfCycler.description>
+  <VOIDBrain_Implant.label>implant IA Voidtech</VOIDBrain_Implant.label>
+  <VOIDBrain_Implant.labelNoun>un implant IA Voidtech</VOIDBrain_Implant.labelNoun>
+  <VOIDBrain_Implant.description>Un implant IA Voidtech installé.</VOIDBrain_Implant.description>
+  <RH_VOIDAestheticNose.label>nez Voidtech</RH_VOIDAestheticNose.label>
+  <RH_VOIDAestheticNose.labelNoun>un nez Voidtech</RH_VOIDAestheticNose.labelNoun>
+  <RH_VOIDAestheticNose.description>Un nez Voidtech installé.</RH_VOIDAestheticNose.description>
+</LanguageData>

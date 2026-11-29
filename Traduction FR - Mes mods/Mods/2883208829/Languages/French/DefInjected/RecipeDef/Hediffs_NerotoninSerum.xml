@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <InstallRH2_NerotoninV_Implant.label>installer un sérum de Nérotonine-V</InstallRH2_NerotoninV_Implant.label>
+  <InstallRH2_NerotoninV_Implant.description>Installer un sérum de Nérotonine-V.</InstallRH2_NerotoninV_Implant.description>
+  <InstallRH2_NerotoninV_Implant.jobString>Installation du sérum de Nérotonine-V.</InstallRH2_NerotoninV_Implant.jobString>
+  <RemoveInstallRH2_NerotoninV_Implant.label>retirer le sérum de Nérotonine-V</RemoveInstallRH2_NerotoninV_Implant.label>
+  <RemoveInstallRH2_NerotoninV_Implant.description>Retirer le sérum de Nérotonine-V.</RemoveInstallRH2_NerotoninV_Implant.description>
+  <RemoveInstallRH2_NerotoninV_Implant.jobString>Retrait du sérum de Nérotonine-V.</RemoveInstallRH2_NerotoninV_Implant.jobString>
+  <InstallRH2_Nerotonin2b_Implant.label>installer un sérum de Nérotonine-2b</InstallRH2_Nerotonin2b_Implant.label>
+  <InstallRH2_Nerotonin2b_Implant.description>Installer un sérum de Nérotonine-2b.</InstallRH2_Nerotonin2b_Implant.description>
+  <InstallRH2_Nerotonin2b_Implant.jobString>Installation du sérum de Nérotonine-2b.</InstallRH2_Nerotonin2b_Implant.jobString>
+  <RemoveInstallRH2_Nerotonin2b_Implant.label>retirer le virus Nérotonine-2b</RemoveInstallRH2_Nerotonin2b_Implant.label>
+  <RemoveInstallRH2_Nerotonin2b_Implant.description>Retirer le virus Nérotonine-2b.</RemoveInstallRH2_Nerotonin2b_Implant.description>
+  <RemoveInstallRH2_Nerotonin2b_Implant.jobString>Retrait du virus Nérotonine-2b.</RemoveInstallRH2_Nerotonin2b_Implant.jobString>
+  <InstallRH2_Nerotonin4b_Implant.label>installer un sérum de Nérotonine-4b</InstallRH2_Nerotonin4b_Implant.label>
+  <InstallRH2_Nerotonin4b_Implant.description>Installer un sérum de Nérotonine-4b.</InstallRH2_Nerotonin4b_Implant.description>
+  <InstallRH2_Nerotonin4b_Implant.jobString>Installation du sérum de Nérotonine-4b.</InstallRH2_Nerotonin4b_Implant.jobString>
+  <RemoveInstallRH2_Nerotonin4b_Implant.label>extraire du sérum de Nérotonine-4b</RemoveInstallRH2_Nerotonin4b_Implant.label>
+  <RemoveInstallRH2_Nerotonin4b_Implant.description>Extraire du sérum de Nérotonine-4b.</RemoveInstallRH2_Nerotonin4b_Implant.description>
+  <RemoveInstallRH2_Nerotonin4b_Implant.jobString>Extraction du sérum de Nérotonine-4b.</RemoveInstallRH2_Nerotonin4b_Implant.jobString>
+</LanguageData>

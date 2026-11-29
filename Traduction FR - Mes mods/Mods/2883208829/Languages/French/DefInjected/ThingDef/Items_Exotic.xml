@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_Nerotonin8B.label>Nérotonine-8B</RH_Nerotonin8B.label>
+  <RH_Nerotonin8B.description>La pilule N-8B (Nérotonine-8B) est une découverte révolutionnaire dans le domaine médical, capable de soigner rapidement de nombreux problèmes de santé. Retrouvée dans un bâtiment abandonné de Secronom des années après la dévastatrice épidémie de N-4, cette mystérieuse pilule n'apparaissait dans aucun dossier de la société. Elle s'est révélée être le remède qu'ils n'avaient pas réussi à diffuser, mais efficace uniquement pour ceux qui n'ont pas encore succombé au virus ou à la mort. Après son retour à Fort Pastor, des recherches intensives ont été lancées pour permettre aux scientifiques survivants de reproduire ce médicament perdu et de le rendre accessible à ceux qui en ont le plus besoin. Pourtant, la rumeur persiste que les véritables origines de cette pilule miraculeuse remontent au savoir interdit d'entités anciennes et malveillantes.</RH_Nerotonin8B.description>
+  <RH_Nerotonin8B.comps.0.useLabel>Utiliser {0_label}</RH_Nerotonin8B.comps.0.useLabel>
+</LanguageData>

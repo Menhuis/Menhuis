@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UseSecronomControlChip.reportString>utilise une puce de contrôle Secronom.</UseSecronomControlChip.reportString>
+  <Void_Contact.reportString>contacte TargetA.</Void_Contact.reportString>
+  <Void_SwallowTarget.reportString>avale TargetA.</Void_SwallowTarget.reportString>
+  <Void_ReleasePrisoner.reportString>relâche TargetA.</Void_ReleasePrisoner.reportString>
+</LanguageData>

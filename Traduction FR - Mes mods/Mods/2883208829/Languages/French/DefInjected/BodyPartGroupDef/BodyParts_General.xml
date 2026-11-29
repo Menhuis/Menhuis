@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_LeaperTongue.label>langue</RH_LeaperTongue.label>
+  <RH_LeaperTongue.labelShort>langue</RH_LeaperTongue.labelShort>
+  <RH_LeftClawAB.label>griffe gauche</RH_LeftClawAB.label>
+  <RH_LeftClawAB.labelShort>griffe</RH_LeftClawAB.labelShort>
+  <RH_RightBlade.label>lame droite</RH_RightBlade.label>
+  <RH_RightBlade.labelShort>lame</RH_RightBlade.labelShort>
+  <RH_LeftArmBlade.label>lame gauche</RH_LeftArmBlade.label>
+  <RH_LeftArmBlade.labelShort>lame</RH_LeftArmBlade.labelShort>
+  <RH_LeftTentacle.label>tentacule gauche</RH_LeftTentacle.label>
+  <RH_LeftTentacle.labelShort>tentacule</RH_LeftTentacle.labelShort>
+  <RH_RightTentacle.label>tentacule droit</RH_RightTentacle.label>
+  <RH_RightTentacle.labelShort>tentacule</RH_RightTentacle.labelShort>
+  <RH_N4LeftHand.label>poing gauche</RH_N4LeftHand.label>
+  <RH_N4LeftHand.labelShort>poing</RH_N4LeftHand.labelShort>
+  <RH_N4RightHand.label>poing droit</RH_N4RightHand.label>
+  <RH_N4RightHand.labelShort>poing</RH_N4RightHand.labelShort>
+  <RH_LeftClaw.label>griffe gauche</RH_LeftClaw.label>
+  <RH_LeftClaw.labelShort>griffe</RH_LeftClaw.labelShort>
+  <RH_RightClaw.label>griffe droite</RH_RightClaw.label>
+  <RH_RightClaw.labelShort>griffe</RH_RightClaw.labelShort>
+  <RH_GSTeeth.label>dents</RH_GSTeeth.label>
+  <RH_GSTeeth.labelShort>dents</RH_GSTeeth.labelShort>
+  <RH_N4Teeth.label>dents</RH_N4Teeth.label>
+  <RH_N4Teeth.labelShort>dents</RH_N4Teeth.labelShort>
+</LanguageData>

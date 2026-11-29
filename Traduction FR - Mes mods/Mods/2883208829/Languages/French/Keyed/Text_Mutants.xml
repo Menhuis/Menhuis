@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Void_N4Infected>{PAWN_nameDef} a mangé de la chair contaminée. Le virus N-4 s'est installé.</Void_N4Infected>
+  <Void_N4InfectionStage>L'infection N-4 de {PAWN_nameDef} a atteint le stade {1}.</Void_N4InfectionStage>
+  <Void_N4TerminalLabel>N-4 terminal</Void_N4TerminalLabel>
+  <Void_N4TerminalText>L'infection N-4 de {PAWN_nameDef} est arrivée à son terme. Le pion est perdu dans la rage et le restera jusqu'à ce que l'infection disparaisse. Seul un sérum de Nérotonine-2b ou de Nérotonine-4b peut le ramener.\n\nS'il meurt dans cet état, le corps se transformera.</Void_N4TerminalText>
+  <Void_N4TerminalTip>Terminal. Les soins n'aident plus ; seul un sérum de Nérotonine peut l'éliminer. Si l'hôte meurt, le corps se transformera.</Void_N4TerminalTip>
+  <Void_N4MutatedLabel>Mutation N-4</Void_N4MutatedLabel>
+  <Void_N4MutatedText>Le corps de {0} a éclaté. Un {1} en est sorti.</Void_N4MutatedText>
+  <Void_TaintedMeatNote>Contaminé par le virus N-4. En manger, cru ou en repas, fait monter une infection N-4.</Void_TaintedMeatNote>
+  <Void_UndyingResurrected>Un infecté N-4b est ressuscité.</Void_UndyingResurrected>
+  <Void_UndyingResurrectedColonist>{PAWN_nameDef} est ressuscité.</Void_UndyingResurrectedColonist>
+  <RH_RegrowingPart>repousse de {0}</RH_RegrowingPart>
+  <RH_RegrowthTip>\nCroissance : {0}. Environ {1} restant.</RH_RegrowthTip>
+  <RH_LimbRegrown>{1} de {PAWN_nameDef} a repoussé.</RH_LimbRegrown>
+</LanguageData>

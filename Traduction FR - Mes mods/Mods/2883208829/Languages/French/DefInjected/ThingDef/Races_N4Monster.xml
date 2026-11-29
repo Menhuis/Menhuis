@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH_DF_Mother.label>mère</RH_DF_Mother.label>
+  <RH_DF_Mother.description>Souche Mère de Nérotonine type 4. Ce sujet était autrefois une femme enceinte ; son enfant à naître a visiblement fusionné avec le ventre de la mère, formant un second visage.\n\nLa Mère est l'un des résultats les plus abominables du virus N4 : un cadavre ambulant portant le rappel permanent de ce qu'aurait pu être la vie d'un enfant. Lente par rapport aux autres variantes de sa catégorie, la Mère possède une attaque à distance : elle vomit un acide volatil qui se dissipe vite et peut faire fondre armures et bâtiments.\n\nLa souche N-4 rend ce sujet très résistant au feu.</RH_DF_Mother.description>
+  <RH_DF_Mother.tools.0.label>griffe gauche</RH_DF_Mother.tools.0.label>
+  <RH_DF_Mother.tools.1.label>griffe droite</RH_DF_Mother.tools.1.label>
+  <RH_DF_Mother.tools.2.label>tête</RH_DF_Mother.tools.2.label>
+  <RH_DF_Mother.verbs.0.label>vomi acide</RH_DF_Mother.verbs.0.label>
+  <RH_DF_Titan.label>titan</RH_DF_Titan.label>
+  <RH_DF_Titan.description>Variante Titan de Nérotonine type 4, un sujet hypertrophié et musculeux dont les os sortent du corps.\n\nLa force du Titan tient à sa capacité à déferler dans les rues, traversant les véhicules sur son chemin en ne perdant presque pas de vitesse pour poursuivre sa proie. La souche N4 a rendu les os de ce sujet aussi solides que le béton, voire plus. Le Titan est donc un char vivant, capable d'encaisser de nombreux coups violents avant de tomber.\n\nLa souche N-4 rend ce sujet très résistant au feu.</RH_DF_Titan.description>
+  <RH_DF_Titan.tools.0.label>poing gauche</RH_DF_Titan.tools.0.label>
+  <RH_DF_Titan.tools.1.label>poing droit</RH_DF_Titan.tools.1.label>
+  <RH_DF_Titan.tools.2.label>tête</RH_DF_Titan.tools.2.label>
+  <RH_DF_Wraith.label>Wraith</RH_DF_Wraith.label>
+  <RH_DF_Wraith.description>Variante Wraith de Nérotonine type 4, aussi appelée « l'Ange destructeur ».\n\nLes tentacules du Wraith peuvent percer le blindage lourd des chars. Ce sont l'archétype de toutes les mutantes N-4. Les Wraiths sont peut-être les moins atteintes mentalement par les mutations de la Nérotonine-4, ce qui leur permet de garder leur acuité mentale d'avant la mort. Dans leur monde, on les voyait comme un rappel inquiétant de ce que l'humanité avait de meilleur.\n\nLa souche N-4 rend ce sujet très résistant au feu.</RH_DF_Wraith.description>
+  <RH_DF_Wraith.tools.0.label>tentacules</RH_DF_Wraith.tools.0.label>
+  <RH_DF_Wraith.tools.1.label>tentacules</RH_DF_Wraith.tools.1.label>
+  <RH_DF_Wraith.tools.2.label>tête</RH_DF_Wraith.tools.2.label>
+  <RH_DF_GiantSpider.label>araignée géante</RH_DF_GiantSpider.label>
+  <RH_DF_GiantSpider.description>Variante Araignée géante de Nérotonine type 4, une souche que l'on trouve généralement chez les sujets de morphologie athlétique.\n\nCette souche est une forme évoluée de la mutation « Araignée », qui fait pousser aux infectés une paire supplémentaire de 4 bras.\n\nOn ne sait pas comment elles ont pu grandir à ce point. L'hypothèse est que le virus N4 a muté l'hypophyse pour lui faire sécréter d'énormes quantités d'hormone de croissance, la même mutation que l'on trouverait chez les Titans et les Wraiths. L'intelligence de cette créature est à peu près celle de son prédécesseur, un défaut qui permet de la piéger facilement.\n\nLa souche N-4 rend ce sujet très résistant au feu.</RH_DF_GiantSpider.description>
+  <RH_DF_GiantSpider.tools.0.label>griffe gauche</RH_DF_GiantSpider.tools.0.label>
+  <RH_DF_GiantSpider.tools.1.label>griffe droite</RH_DF_GiantSpider.tools.1.label>
+  <RH_DF_GiantSpider.tools.2.label>dents</RH_DF_GiantSpider.tools.2.label>
+</LanguageData>

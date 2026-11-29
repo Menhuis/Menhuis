@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PassiveTree_Alchemist.label>Alchimiste</PassiveTree_Alchemist.label>
+  <PassiveTree_Alchemist.nodes.0.label>Éveil de l'alchimiste</PassiveTree_Alchemist.nodes.0.label>
+  <PassiveTree_Alchemist.nodes.0.description>Vous percevez la chimie cachée de tout être vivant. Le savoir est le remède ultime.</PassiveTree_Alchemist.nodes.0.description>
+  <PassiveTree_Alchemist.nodes.1.label>Toucher délicat</PassiveTree_Alchemist.nodes.1.label>
+  <PassiveTree_Alchemist.nodes.2.label>Sutures précises</PassiveTree_Alchemist.nodes.2.label>
+  <PassiveTree_Alchemist.nodes.3.label>Cataplasme d'herbes</PassiveTree_Alchemist.nodes.3.label>
+  <PassiveTree_Alchemist.nodes.4.label>Maître guérisseur</PassiveTree_Alchemist.nodes.4.label>
+  <PassiveTree_Alchemist.nodes.4.description>Vos mains canalisent un pur savoir médical. Les patients se rétablissent plus vite sous vos soins.</PassiveTree_Alchemist.nodes.4.description>
+  <PassiveTree_Alchemist.nodes.5.label>Précision chirurgicale</PassiveTree_Alchemist.nodes.5.label>
+  <PassiveTree_Alchemist.nodes.6.label>Faiseur de miracles</PassiveTree_Alchemist.nodes.6.label>
+  <PassiveTree_Alchemist.nodes.7.label>Main du philosophe</PassiveTree_Alchemist.nodes.7.label>
+  <PassiveTree_Alchemist.nodes.7.description>Votre talent médical frôle le miracle. La réussite chirurgicale s'envole — mais vous négligez l'entraînement au combat.</PassiveTree_Alchemist.nodes.7.description>
+  <PassiveTree_Alchemist.nodes.8.label>Remède naturel</PassiveTree_Alchemist.nodes.8.label>
+  <PassiveTree_Alchemist.nodes.9.label>Détoxification</PassiveTree_Alchemist.nodes.9.label>
+  <PassiveTree_Alchemist.nodes.10.label>Stimulant immunitaire</PassiveTree_Alchemist.nodes.10.label>
+  <PassiveTree_Alchemist.nodes.11.label>Purificateur de sang</PassiveTree_Alchemist.nodes.11.label>
+  <PassiveTree_Alchemist.nodes.11.description>Vous savez purger le corps de ses impuretés. Maladies et poisons n'ont guère de prise sur vous.</PassiveTree_Alchemist.nodes.11.description>
+  <PassiveTree_Alchemist.nodes.12.label>Protection contre le poison</PassiveTree_Alchemist.nodes.12.label>
+  <PassiveTree_Alchemist.nodes.13.label>Immunité virale</PassiveTree_Alchemist.nodes.13.label>
+  <PassiveTree_Alchemist.nodes.14.label>Antidote vivant</PassiveTree_Alchemist.nodes.14.label>
+  <PassiveTree_Alchemist.nodes.14.description>Votre corps s'est adapté à toutes les toxines. Maladies et poisons ne sont que de simples désagréments — mais cette focalisation immunitaire émousse vos réflexes.</PassiveTree_Alchemist.nodes.14.description>
+  <PassiveTree_Alchemist.nodes.15.label>Mains agiles</PassiveTree_Alchemist.nodes.15.label>
+  <PassiveTree_Alchemist.nodes.16.label>Procédé efficace</PassiveTree_Alchemist.nodes.16.label>
+  <PassiveTree_Alchemist.nodes.17.label>Action catalytique</PassiveTree_Alchemist.nodes.17.label>
+  <PassiveTree_Alchemist.nodes.18.label>Transmutateur</PassiveTree_Alchemist.nodes.18.label>
+  <PassiveTree_Alchemist.nodes.18.description>Vous transformez les matières premières avec une efficacité éprouvée. Chaque geste est optimisé.</PassiveTree_Alchemist.nodes.18.description>
+  <PassiveTree_Alchemist.nodes.19.label>Production de masse</PassiveTree_Alchemist.nodes.19.label>
+  <PassiveTree_Alchemist.nodes.20.label>Chaîne de montage</PassiveTree_Alchemist.nodes.20.label>
+  <PassiveTree_Alchemist.nodes.21.label>Grand synthétiste</PassiveTree_Alchemist.nodes.21.label>
+  <PassiveTree_Alchemist.nodes.21.description>Votre vitesse de fabrication est inégalée. Potions et médicaments coulent de vos mains — mais votre obsession du travail érode vos manières sociales.</PassiveTree_Alchemist.nodes.21.description>
+  <PassiveTree_Alchemist.nodes.22.label>Étude assidue</PassiveTree_Alchemist.nodes.22.label>
+  <PassiveTree_Alchemist.nodes.23.label>Analyse approfondie</PassiveTree_Alchemist.nodes.23.label>
+  <PassiveTree_Alchemist.nodes.24.label>Reconnaissance des motifs</PassiveTree_Alchemist.nodes.24.label>
+  <PassiveTree_Alchemist.nodes.25.label>Érudit arcanique</PassiveTree_Alchemist.nodes.25.label>
+  <PassiveTree_Alchemist.nodes.25.description>Des heures d'étude des textes alchimiques vous donnent une compréhension profonde. Votre savoir accélère tout apprentissage.</PassiveTree_Alchemist.nodes.25.description>
+  <PassiveTree_Alchemist.nodes.26.label>Percée</PassiveTree_Alchemist.nodes.26.label>
+  <PassiveTree_Alchemist.nodes.27.label>Moment eurêka</PassiveTree_Alchemist.nodes.27.label>
+  <PassiveTree_Alchemist.nodes.28.label>Esprit omniscient</PassiveTree_Alchemist.nodes.28.label>
+  <PassiveTree_Alchemist.nodes.28.description>Votre intellect frôle le surnaturel. La recherche et l'apprentissage s'épanouissent — mais votre corps s'atrophie à force d'étudier.</PassiveTree_Alchemist.nodes.28.description>
+  <PassiveTree_Alchemist.nodes.29.label>Premiers secours</PassiveTree_Alchemist.nodes.29.label>
+  <PassiveTree_Alchemist.nodes.30.label>Œil clinique</PassiveTree_Alchemist.nodes.30.label>
+  <PassiveTree_Alchemist.nodes.31.label>Synthèse eurêka I</PassiveTree_Alchemist.nodes.31.label>
+  <PassiveTree_Alchemist.nodes.31.description>Votre première percée ! Les soins réussis accumulent désormais des cumuls de clairvoyance.</PassiveTree_Alchemist.nodes.31.description>
+  <PassiveTree_Alchemist.nodes.32.label>Savoir composé</PassiveTree_Alchemist.nodes.32.label>
+  <PassiveTree_Alchemist.nodes.33.label>Synthèse eurêka II</PassiveTree_Alchemist.nodes.33.label>
+  <PassiveTree_Alchemist.nodes.33.description>Une compréhension plus profonde accélère votre travail. Chaque patient vous apprend quelque chose.</PassiveTree_Alchemist.nodes.33.description>
+  <PassiveTree_Alchemist.nodes.34.label>Formule raffinée</PassiveTree_Alchemist.nodes.34.label>
+  <PassiveTree_Alchemist.nodes.35.label>Synthèse eurêka III</PassiveTree_Alchemist.nodes.35.label>
+  <PassiveTree_Alchemist.nodes.35.description>Votre compréhension du corps s'approfondit. La clairvoyance médicale imprègne chacune de vos créations.</PassiveTree_Alchemist.nodes.35.description>
+  <PassiveTree_Alchemist.nodes.36.label>Art perfectionné</PassiveTree_Alchemist.nodes.36.label>
+  <PassiveTree_Alchemist.nodes.37.label>Synthèse eurêka IV</PassiveTree_Alchemist.nodes.37.label>
+  <PassiveTree_Alchemist.nodes.37.description>Vous avez atteint le sommet de la clairvoyance alchimique. Guérir et créer ne font plus qu'un.</PassiveTree_Alchemist.nodes.37.description>
+  <PassiveTree_Alchemist.nodes.38.label>Pont des soins</PassiveTree_Alchemist.nodes.38.label>
+  <PassiveTree_Alchemist.nodes.39.label>Pont du laboratoire</PassiveTree_Alchemist.nodes.39.label>
+  <PassiveTree_Alchemist.nodes.40.label>Pont des remèdes</PassiveTree_Alchemist.nodes.40.label>
+  <PassiveTree_Alchemist.nodes.41.label>Pont de l'étude</PassiveTree_Alchemist.nodes.41.label>
+  <PassiveTree_Alchemist.nodes.42.label>Pont des profondeurs</PassiveTree_Alchemist.nodes.42.label>
+</LanguageData>

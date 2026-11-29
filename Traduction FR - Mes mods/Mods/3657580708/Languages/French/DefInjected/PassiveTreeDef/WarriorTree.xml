@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PassiveTree_Knight.label>Chevalier</PassiveTree_Knight.label>
+  <PassiveTree_Knight.nodes.0.label>Éveil du chevalier</PassiveTree_Knight.nodes.0.label>
+  <PassiveTree_Knight.nodes.0.description>L'étincelle d'un chevalier s'allume en vous. Tous les grands voyages commencent par un premier pas.</PassiveTree_Knight.nodes.0.description>
+  <PassiveTree_Knight.nodes.1.label>Fil aiguisé</PassiveTree_Knight.nodes.1.label>
+  <PassiveTree_Knight.nodes.2.label>Fureur implacable</PassiveTree_Knight.nodes.2.label>
+  <PassiveTree_Knight.nodes.3.label>Frénésie sanglante</PassiveTree_Knight.nodes.3.label>
+  <PassiveTree_Knight.nodes.3.description>Le combat nourrit une soif de sang insatiable. Chaque coup porte le poids d'une rage primale.</PassiveTree_Knight.nodes.3.description>
+  <PassiveTree_Knight.nodes.4.label>Entailles vicieuses</PassiveTree_Knight.nodes.4.label>
+  <PassiveTree_Knight.nodes.5.label>Brutalité</PassiveTree_Knight.nodes.5.label>
+  <PassiveTree_Knight.nodes.6.label>Frappes sauvages</PassiveTree_Knight.nodes.6.label>
+  <PassiveTree_Knight.nodes.6.description>Vos coups frappent avec une précision à briser les os. Chacun trouve le point le plus faible de la garde ennemie.</PassiveTree_Knight.nodes.6.description>
+  <PassiveTree_Knight.nodes.7.label>Force écrasante</PassiveTree_Knight.nodes.7.label>
+  <PassiveTree_Knight.nodes.8.label>Rage sanguinaire</PassiveTree_Knight.nodes.8.label>
+  <PassiveTree_Knight.nodes.8.description>Abandonnez toute défense. Laissez la marée pourpre de la bataille vous consumer. Vos coups deviennent dévastateurs — mais votre garde est grande ouverte.\n\nCONTREPARTIE : sacrifie l'armure au profit d'une puissance meurtrière brute.</PassiveTree_Knight.nodes.8.description>
+  <PassiveTree_Knight.nodes.9.label>Coups frénétiques</PassiveTree_Knight.nodes.9.label>
+  <PassiveTree_Knight.nodes.10.label>Abandon téméraire</PassiveTree_Knight.nodes.10.label>
+  <PassiveTree_Knight.nodes.11.label>Carnage</PassiveTree_Knight.nodes.11.label>
+  <PassiveTree_Knight.nodes.11.description>Au milieu du massacre, chaque fibre musculaire agit de concert. Vous frappez plus fort et portez facilement le butin de guerre.</PassiveTree_Knight.nodes.11.description>
+  <PassiveTree_Knight.nodes.12.label>Peau épaisse</PassiveTree_Knight.nodes.12.label>
+  <PassiveTree_Knight.nodes.13.label>Constitution robuste</PassiveTree_Knight.nodes.13.label>
+  <PassiveTree_Knight.nodes.14.label>Peau de fer</PassiveTree_Knight.nodes.14.label>
+  <PassiveTree_Knight.nodes.14.description>La peau durcit jusqu'à la consistance du fer forgé. Les lames glissent là où elles tranchaient profondément.</PassiveTree_Knight.nodes.14.description>
+  <PassiveTree_Knight.nodes.15.label>Absorption des dégâts</PassiveTree_Knight.nodes.15.label>
+  <PassiveTree_Knight.nodes.16.label>Corps renforcé</PassiveTree_Knight.nodes.16.label>
+  <PassiveTree_Knight.nodes.17.label>Indestructible</PassiveTree_Knight.nodes.17.label>
+  <PassiveTree_Knight.nodes.17.description>Un mur inébranlable de chair et de volonté. Des attaques qui terrasseraient des guerriers moindres se font à peine sentir.</PassiveTree_Knight.nodes.17.description>
+  <PassiveTree_Knight.nodes.18.label>Vitalité de titan</PassiveTree_Knight.nodes.18.label>
+  <PassiveTree_Knight.nodes.19.label>Forteresse</PassiveTree_Knight.nodes.19.label>
+  <PassiveTree_Knight.nodes.19.description>Devenez un bastion inébranlable. Votre corps est une forteresse vivante — presque invulnérable, mais lourd comme les montagnes elles-mêmes.\n\nCONTREPARTIE : robustesse massive au prix de la mobilité.</PassiveTree_Knight.nodes.19.description>
+  <PassiveTree_Knight.nodes.20.label>Tolérance à la douleur</PassiveTree_Knight.nodes.20.label>
+  <PassiveTree_Knight.nodes.21.label>Volonté de fer</PassiveTree_Knight.nodes.21.label>
+  <PassiveTree_Knight.nodes.22.label>Endurance</PassiveTree_Knight.nodes.22.label>
+  <PassiveTree_Knight.nodes.22.description>Le corps récupère à une vitesse surnaturelle. Les plaies se referment, les maladies reculent et l'épuisement disparaît comme par magie.</PassiveTree_Knight.nodes.22.description>
+  <PassiveTree_Knight.nodes.23.label>Pieds agiles</PassiveTree_Knight.nodes.23.label>
+  <PassiveTree_Knight.nodes.24.label>Pas vif</PassiveTree_Knight.nodes.24.label>
+  <PassiveTree_Knight.nodes.25.label>Jeu de jambes évasif</PassiveTree_Knight.nodes.25.label>
+  <PassiveTree_Knight.nodes.25.description>Chaque pas est une feinte, chaque mouvement une diversion. Les ennemis frappent des images rémanentes pendant que vous êtes déjà derrière eux.</PassiveTree_Knight.nodes.25.description>
+  <PassiveTree_Knight.nodes.26.label>Esquive précise</PassiveTree_Knight.nodes.26.label>
+  <PassiveTree_Knight.nodes.27.label>Marcheur du vent</PassiveTree_Knight.nodes.27.label>
+  <PassiveTree_Knight.nodes.28.label>Riposte</PassiveTree_Knight.nodes.28.label>
+  <PassiveTree_Knight.nodes.28.description>Transformez la défense en attaque. Chaque esquive crée une ouverture, chaque parade prépare une contre-attaque dévastatrice.</PassiveTree_Knight.nodes.28.description>
+  <PassiveTree_Knight.nodes.29.label>Pas fantômes</PassiveTree_Knight.nodes.29.label>
+  <PassiveTree_Knight.nodes.30.label>Danseur d'ombre</PassiveTree_Knight.nodes.30.label>
+  <PassiveTree_Knight.nodes.30.description>Bougez comme une ombre, frappez comme l'éclair. Vous devenez presque impossible à toucher — un tourbillon d'acier et de mouvement. Mais un corps entraîné à l'esquive sacrifie sa masse.\n\nCONTREPARTIE : agilité suprême au prix de la santé max.</PassiveTree_Knight.nodes.30.description>
+  <PassiveTree_Knight.nodes.31.label>Pied léger</PassiveTree_Knight.nodes.31.label>
+  <PassiveTree_Knight.nodes.32.label>Tranchant acéré</PassiveTree_Knight.nodes.32.label>
+  <PassiveTree_Knight.nodes.33.label>Tempête de lames</PassiveTree_Knight.nodes.33.label>
+  <PassiveTree_Knight.nodes.33.description>Un tourbillon de coups calculés. Chaque angle couvert, chaque ouverture exploitée — même l'entraînement au tir bénéficie de cette précision.</PassiveTree_Knight.nodes.33.description>
+  <PassiveTree_Knight.nodes.34.label>Voix autoritaire</PassiveTree_Knight.nodes.34.label>
+  <PassiveTree_Knight.nodes.35.label>Langue d'argent</PassiveTree_Knight.nodes.35.label>
+  <PassiveTree_Knight.nodes.36.label>Présence imposante</PassiveTree_Knight.nodes.36.label>
+  <PassiveTree_Knight.nodes.36.description>Votre seule présence impose le respect. Les marchands proposent de meilleurs prix, et les ennemis y réfléchissent à deux fois avant de vous défier.</PassiveTree_Knight.nodes.36.description>
+  <PassiveTree_Knight.nodes.37.label>Résolution d'acier</PassiveTree_Knight.nodes.37.label>
+  <PassiveTree_Knight.nodes.38.label>Autorité</PassiveTree_Knight.nodes.38.label>
+  <PassiveTree_Knight.nodes.39.label>Meneur inspirant</PassiveTree_Knight.nodes.39.label>
+  <PassiveTree_Knight.nodes.39.description>Vos paroles rallient les brisés, votre courage fortifie les craintifs. Sous votre bannière, personne ne flanche.</PassiveTree_Knight.nodes.39.description>
+  <PassiveTree_Knight.nodes.40.label>Aura inébranlable</PassiveTree_Knight.nodes.40.label>
+  <PassiveTree_Knight.nodes.41.label>Vrai champion</PassiveTree_Knight.nodes.41.label>
+  <PassiveTree_Knight.nodes.41.description>Un vrai champion mène non par la lame mais par l'âme. Votre maîtrise diplomatique est inégalée — mais la plume émousse l'épée.\n\nCONTREPARTIE : pouvoir social suprême au prix des dégâts au corps à corps.</PassiveTree_Knight.nodes.41.description>
+  <PassiveTree_Knight.nodes.42.label>Murmureur des bêtes</PassiveTree_Knight.nodes.42.label>
+  <PassiveTree_Knight.nodes.43.label>Poigne de fer</PassiveTree_Knight.nodes.43.label>
+  <PassiveTree_Knight.nodes.44.label>Esprit tactique</PassiveTree_Knight.nodes.44.label>
+  <PassiveTree_Knight.nodes.44.description>La discipline d'un guerrier va au-delà du champ de bataille. La réflexion stratégique accélère la recherche et protège l'esprit contre les intrusions mentales.</PassiveTree_Knight.nodes.44.description>
+  <PassiveTree_Knight.nodes.45.label>Prêt au combat</PassiveTree_Knight.nodes.45.label>
+  <PassiveTree_Knight.nodes.46.label>Trempé par la guerre</PassiveTree_Knight.nodes.46.label>
+  <PassiveTree_Knight.nodes.47.label>Résolution du chevalier</PassiveTree_Knight.nodes.47.label>
+  <PassiveTree_Knight.nodes.47.description>La vraie force vient de l'équilibre. Un chevalier qui maîtrise la lame et le corps ne craint rien sur le champ de bataille.\n\nDébloque COURROUX DES TOMBÉS (palier 1) : sous 30 % de PV, les dégâts au corps à corps augmentent — jusqu'à +25 %.</PassiveTree_Knight.nodes.47.description>
+  <PassiveTree_Knight.nodes.48.label>Vétéran endurci</PassiveTree_Knight.nodes.48.label>
+  <PassiveTree_Knight.nodes.48.description>Endurci par des années de combat, votre corps s'adapte pour encaisser davantage tout en combattant à pleine intensité.\n\nAméliore COURROUX DES TOMBÉS (palier 2) : le seuil passe à 40 % de PV, bonus max +35 %.</PassiveTree_Knight.nodes.48.description>
+  <PassiveTree_Knight.nodes.49.label>Volonté du conquérant</PassiveTree_Knight.nodes.49.label>
+  <PassiveTree_Knight.nodes.49.description>La volonté d'un vrai conquérant ne connaît pas de limites. La douleur devient carburant, l'adversité devient force.\n\nAméliore COURROUX DES TOMBÉS (palier 3) : le seuil passe à 50 % de PV, bonus max +50 %.</PassiveTree_Knight.nodes.49.description>
+  <PassiveTree_Knight.nodes.50.label>Domaine du seigneur de guerre</PassiveTree_Knight.nodes.50.label>
+  <PassiveTree_Knight.nodes.50.description>Vous avez dépassé les limites d'un simple combattant. Dans votre domaine, la lame et le corps ne font qu'un — chaque coup porte, chaque blessure guérit plus vite. L'équilibre parfait entre attaque et défense.\n\nComplète COURROUX DES TOMBÉS (palier 4) : seuil à 50 % de PV, bonus max +75 %.</PassiveTree_Knight.nodes.50.description>
+  <PassiveTree_Knight.nodes.51.label>Vitalité enragée</PassiveTree_Knight.nodes.51.label>
+  <PassiveTree_Knight.nodes.52.label>Garde vaillante</PassiveTree_Knight.nodes.52.label>
+  <PassiveTree_Knight.nodes.53.label>Agilité féroce</PassiveTree_Knight.nodes.53.label>
+  <PassiveTree_Knight.nodes.54.label>Présence protectrice</PassiveTree_Knight.nodes.54.label>
+  <PassiveTree_Knight.nodes.55.label>Autorité gracieuse</PassiveTree_Knight.nodes.55.label>
+</LanguageData>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <InstallDF_UltraBoost_Implant.label>installer un implant Ultra Boost</InstallDF_UltraBoost_Implant.label>
+  <InstallDF_UltraBoost_Implant.description>Installer un implant Ultra Boost.</InstallDF_UltraBoost_Implant.description>
+  <InstallDF_UltraBoost_Implant.jobString>Installation de l'implant Ultra Boost.</InstallDF_UltraBoost_Implant.jobString>
+  <RemoveDF_UltraBoost_Implant.label>retirer l'implant Ultra Boost</RemoveDF_UltraBoost_Implant.label>
+  <RemoveDF_UltraBoost_Implant.description>Retirer l'implant Ultra Boost.</RemoveDF_UltraBoost_Implant.description>
+  <RemoveDF_UltraBoost_Implant.jobString>Retrait de l'implant Ultra Boost.</RemoveDF_UltraBoost_Implant.jobString>
+  <InstallDF_Devils_Implant.label>installer un implant du diable</InstallDF_Devils_Implant.label>
+  <InstallDF_Devils_Implant.description>Installer un implant du diable.</InstallDF_Devils_Implant.description>
+  <InstallDF_Devils_Implant.jobString>Installation de l'implant du diable.</InstallDF_Devils_Implant.jobString>
+  <RemoveDF_Devils_Implant.label>retirer l'implant du diable</RemoveDF_Devils_Implant.label>
+  <RemoveDF_Devils_Implant.description>Retirer l'implant du diable.</RemoveDF_Devils_Implant.description>
+  <RemoveDF_Devils_Implant.jobString>Retrait de l'implant du diable.</RemoveDF_Devils_Implant.jobString>
+  <InstallDF_Volatile_Implant.label>installer un implant volatil</InstallDF_Volatile_Implant.label>
+  <InstallDF_Volatile_Implant.description>Installer un implant volatil.</InstallDF_Volatile_Implant.description>
+  <InstallDF_Volatile_Implant.jobString>Installation de l'implant volatil.</InstallDF_Volatile_Implant.jobString>
+  <RemoveDF_Volatile_Implant.label>retirer l'implant volatil</RemoveDF_Volatile_Implant.label>
+  <RemoveDF_Volatile_Implant.description>Retirer l'implant volatil.</RemoveDF_Volatile_Implant.description>
+  <RemoveDF_Volatile_Implant.jobString>Retrait de l'implant volatil.</RemoveDF_Volatile_Implant.jobString>
+  <InstallDF_XDusk_Implant.label>installer un implant X-Dusk</InstallDF_XDusk_Implant.label>
+  <InstallDF_XDusk_Implant.description>Installer un implant X-Dusk.</InstallDF_XDusk_Implant.description>
+  <InstallDF_XDusk_Implant.jobString>Installation de l'implant X-Dusk.</InstallDF_XDusk_Implant.jobString>
+  <RemoveDF_XDusk_Implant.label>retirer l'implant X-Dusk</RemoveDF_XDusk_Implant.label>
+  <RemoveDF_XDusk_Implant.description>Retirer l'implant X-Dusk.</RemoveDF_XDusk_Implant.description>
+  <RemoveDF_XDusk_Implant.jobString>Retrait de l'implant X-Dusk.</RemoveDF_XDusk_Implant.jobString>
+  <InstallDF_Dawn_Implant.label>installer un implant Dawn</InstallDF_Dawn_Implant.label>
+  <InstallDF_Dawn_Implant.description>Installer un implant Dawn.</InstallDF_Dawn_Implant.description>
+  <InstallDF_Dawn_Implant.jobString>Installation de l'implant Dawn.</InstallDF_Dawn_Implant.jobString>
+  <RemoveDF_Dawn_Implant.label>retirer l'implant Dawn</RemoveDF_Dawn_Implant.label>
+  <RemoveDF_Dawn_Implant.description>Retirer l'implant Dawn.</RemoveDF_Dawn_Implant.description>
+  <RemoveDF_Dawn_Implant.jobString>Retrait de l'implant Dawn.</RemoveDF_Dawn_Implant.jobString>
+</LanguageData>

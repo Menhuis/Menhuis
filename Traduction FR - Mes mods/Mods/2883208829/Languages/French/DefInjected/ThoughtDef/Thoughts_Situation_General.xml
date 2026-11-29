@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NVG_CanSeeInDarkness.stages.0.label>Je vois dans le noir</NVG_CanSeeInDarkness.stages.0.label>
+  <NVG_CanSeeInDarkness.stages.0.description>Je vois dans le noir</NVG_CanSeeInDarkness.stages.0.description>
+  <NVG_TooBright.stages.0.label>Trop lumineux</NVG_TooBright.stages.0.label>
+  <NVG_TooBright.stages.0.description>Trop lumineux</NVG_TooBright.stages.0.description>
+</LanguageData>

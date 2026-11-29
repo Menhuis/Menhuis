@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Void_Util_Raid.root.nodes.1.customLetterLabel>Raid : V.O.I.D.</Void_Util_Raid.root.nodes.1.customLetterLabel>
+  <Void_Util_Raid.root.nodes.1.customLetterText>$customLetterText</Void_Util_Raid.root.nodes.1.customLetterText>
+  <Void_Util_JoinerWalkIn.root.nodes.1.customLetterLabel>$customLetterLabel</Void_Util_JoinerWalkIn.root.nodes.1.customLetterLabel>
+  <Void_Util_JoinerWalkIn.root.nodes.1.customLetterText>$customLetterText</Void_Util_JoinerWalkIn.root.nodes.1.customLetterText>
+  <Void_ThreatReward_Raid_Joiner.root.nodes.6.node.parms.customLetterLabel>{BASELABEL} à la poursuite de [../joiner_nameDef]</Void_ThreatReward_Raid_Joiner.root.nodes.6.node.parms.customLetterLabel>
+  <Void_ThreatReward_Raid_Joiner.root.nodes.6.node.parms.customLetterText>{BASETEXT}\n              \nLes [enemyFaction_pawnsPlural] sont venus chercher [../joiner_nameDef].</Void_ThreatReward_Raid_Joiner.root.nodes.6.node.parms.customLetterText>
+</LanguageData>

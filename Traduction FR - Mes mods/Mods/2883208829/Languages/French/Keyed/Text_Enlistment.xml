@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH.VOIDEnlistLetterTitle>{FACTION_name} : invité</RH.VOIDEnlistLetterTitle>
+  <RH.VOIDEnlistLetterLabel>Nous vous attendions. Bienvenue à {FACTION_name}.\n\nAssurez-vous d'être correctement équipé et amélioré pour accomplir vos fonctions. Nous estimons que vous n'avez pas besoin d'être surveillé comme un enfant : tout échec de votre part à survivre aux attaques des habitants de ce monde relève donc de votre responsabilité. Cela dit, profitez de nos installations ; nous ne refuserons jamais de nous occuper de l'un des nôtres.\n\nVous n'êtes pas encore officiellement associé à nous, alors profitez peut-être de cet avantage auprès des autres factions. Souvenez-vous de pourquoi nous sommes ici et pourquoi nous faisons ce que nous faisons : ne causez pas de souffrances inutiles à ces gens, même s'ils sont nos ennemis.\n\nMéfiez-vous des variantes de Nérotonine-4 : une fuite dans l'une de nos installations a provoqué la propagation du virus dans certaines communautés locales. Je suis sûr que ce ne sera pas un problème pour vous, sinon vous ne seriez pas des nôtres.\n\nCordialement, je sais que vous ne nous décevrez pas.\n{LEADER_nameDef}, dirigeant de {FACTION_name}</RH.VOIDEnlistLetterLabel>
+  <RH.VOIDEnlistButtonLabel>saisir le code</RH.VOIDEnlistButtonLabel>
+  <RH.VOIDEnlistButtonDesc>saisir un code sur un mystérieux clavier.</RH.VOIDEnlistButtonDesc>
+  <RH.VOIDEnlistRequrementsNotSatisfied>Vous n'êtes pas invité.</RH.VOIDEnlistRequrementsNotSatisfied>
+  <RH.VOIDEnlistedWithKey>Membre de : {FACTION_name}</RH.VOIDEnlistedWithKey>
+  <RH.VOIDMissionsLabel>Missions</RH.VOIDMissionsLabel>
+  <RH.VOIDMissionsDesc>Description des missions</RH.VOIDMissionsDesc>
+  <RH.VOIDMenuMissionsDesc>Vous traversez une pièce où un projecteur solitaire affiche des statistiques et des renseignements sur le monde actuel.</RH.VOIDMenuMissionsDesc>
+  <RH.VOIDMenuMissionsSelectQuest>Choisissez une mission :</RH.VOIDMenuMissionsSelectQuest>
+  <RH.VOIDMenuMissionsStartQuest>Lancer la quête ({0})</RH.VOIDMenuMissionsStartQuest>
+  <RH.Cancel>Annuler</RH.Cancel>
+  <RH.VOIDNoEnoughMoney>Pas assez d'argent</RH.VOIDNoEnoughMoney>
+  <RH.VOIDStorageLabel>Stockage</RH.VOIDStorageLabel>
+  <RH.VOIDStorageDesc>Déposez les objets de votre caravane dans la réserve de votre faction. Les réserves de faction sont partagées entre tous les avant-postes de la faction et conservent leur contenu même si vous n'êtes plus engagé.</RH.VOIDStorageDesc>
+  <RH.VOIDDropPodServiceLabel>Service de capsules de largage</RH.VOIDDropPodServiceLabel>
+  <RH.VOIDDropPodServiceDesc>Utilisez le service de capsules de largage de cette faction pour voyager par les airs ! Gratuit.</RH.VOIDDropPodServiceDesc>
+  <RH.VOIDDropPodServiceRequirementDesc>Cette faction prend en charge vos frais de voyage.</RH.VOIDDropPodServiceRequirementDesc>
+  <RH.StorageInventory>Inventaire du stockage</RH.StorageInventory>
+  <RH.CaravanInventory>Inventaire de la caravane</RH.CaravanInventory>
+  <RH.UltraMechSerumLabelKey>Stimulant Nérotonine-2</RH.UltraMechSerumLabelKey>
+  <RH.UltraMechSerumCostRequirementKey>Vous n'avez pas les moyens de payer ce service.</RH.UltraMechSerumCostRequirementKey>
+  <RH.UltraMechSerumDescKey>Injection de Nérotonine-2 qui soigne instantanément tous les problèmes médicaux de votre caravane. Gratuit.</RH.UltraMechSerumDescKey>
+  <RH.ActiveEnlistOptions>Options d'engagement actives</RH.ActiveEnlistOptions>
+  <RH.VOIDSalaryLabel>Salaire</RH.VOIDSalaryLabel>
+  <RH.VOIDSalaryDesc>Vous pouvez réclamer un paiement à cette faction tous les 7 jours.</RH.VOIDSalaryDesc>
+  <RH.VOIDProvisionsLabel>Provisions</RH.VOIDProvisionsLabel>
+  <RH.VOIDProvisionsDesc>Les provisions ajoutent à l'inventaire de votre caravane toutes les 24 heures :\n\n- ×30 caviar\n- ×5 vin rouge\n- ×10 médicaments de monde-joyau\n- ×4 pilules de Nérotonine-8B</RH.VOIDProvisionsDesc>
+  <RH.VOIDProvisionsLabelVoidIssue>Dotation V.O.I.D.</RH.VOIDProvisionsLabelVoidIssue>
+  <RH.VOIDProvisionsDescVoidIssue>La dotation V.O.I.D. ajoute à l'inventaire de votre caravane tous les 30 jours :\n\n- ×1 Dusk Razor\n- ×1 Dusk Enforcer\n- ×1 Dusk Striker\n- ×3 casques V.O.I.D.\n- ×3 V.O.I.D. Reactive\n- ×3 peaux Voidtech</RH.VOIDProvisionsDescVoidIssue>
+  <RH.VOIDProvisionsLabelVoidtech>Dotation Voidtech</RH.VOIDProvisionsLabelVoidtech>
+  <RH.VOIDProvisionsDescVoidtech>La dotation Voidtech ajoute à l'inventaire de votre caravane tous les 14 jours :\n\n- ×1 ensemble complet d'organes Voidtech\n- ×1 ensemble complet de membres Voidtech\n- ×1 ensemble complet d'implants série X\n- ×1 implant du diable\n- ×1 implant volatil\n- ×1 implant de calamité\n- ×1 implant de célérité\n- ×1 implant de polyvalence\n- ×1 implant de maîtrise\n- ×1 sérum super séducteur\n- ×1 antidouleur\n- ×2 cellules d'énergie Voidtech</RH.VOIDProvisionsDescVoidtech>
+  <RH.VOIDShootingTrainingLabel>Entraînement : survie avancée</RH.VOIDShootingTrainingLabel>
+  <RH.VOIDShootingTrainingDesc>Entraînez votre caravane avec une réalité virtuelle très avancée et une stimulation cérébrale renforcée qui plonge vos pions dans un scénario post-apocalyptique.\n\nCette option entraîne toutes les compétences des membres de votre caravane.\n\nLe gain d'expérience horaire s'arrête quand cette faction se repose la nuit.</RH.VOIDShootingTrainingDesc>
+  <RH.VOIDTurnInLabel>Livrer</RH.VOIDTurnInLabel>
+  <RH.VOIDTurnInDesc>Livrer des criminels au Conseil de V.O.I.D. pour qu'ils soient traités.</RH.VOIDTurnInDesc>
+  <RH_VOIDTurnInTraderName>Vaisseau-mère</RH_VOIDTurnInTraderName>
+  <RH.VOIDReinforcementsButtonLabel>Renforts</RH.VOIDReinforcementsButtonLabel>
+  <RH.VOIDReinforcementsButtonDesc>Demander des renforts à la faction où vous êtes engagé. Le nombre de troupes envoyées dépend de vos relations actuelles.</RH.VOIDReinforcementsButtonDesc>
+  <RH.VOIDResignMenuText>Vous allez partir et dénoncer V.O.I.D.\n\n(-100 de relations)</RH.VOIDResignMenuText>
+  <RH.VOIDResignLetterTitle>Démissionnaire</RH.VOIDResignLetterTitle>
+  <RH.VOIDResignButtonLabel>Démissionner</RH.VOIDResignButtonLabel>
+  <RH.VOIDResignLetterLabel>Vous avez quitté {FACTION_name}\n\nIl y aura des conséquences. (-100 de relations)</RH.VOIDResignLetterLabel>
+  <RH.VOIDResignButtonDesc>quitter cette faction</RH.VOIDResignButtonDesc>
+  <RH.PlayerSettlementRequired>Colonie du joueur requise</RH.PlayerSettlementRequired>
+  <RH.VOIDEnlistedToHostileFaction>impossible d'entrer car vous êtes engagé auprès de leur ennemi, {HOSTILEFACTION_name}</RH.VOIDEnlistedToHostileFaction>
+  <RH.VOIDEnlistRequiredForTrading>Vous ne pouvez pas commercer avec cette faction. Vous n'avez rien à faire ici.</RH.VOIDEnlistRequiredForTrading>
+  <RH.VOIDEnlistRequiredForGifting>Vous n'avez rien à offrir à cette faction. Vous n'avez rien à faire ici.</RH.VOIDEnlistRequiredForGifting>
+  <RH.VOIDKickOutLetterTitle>Exilé</RH.VOIDKickOutLetterTitle>
+  <RH.VOIDKickOutLabelTitle>Un ordre d'excommunication de {FACTION_name} a été autorisé par le Conseil. Vous avez été exilé. Vous ne pourrez jamais revenir.</RH.VOIDKickOutLabelTitle>
+  <RH.VoidPromoteButtonLabel>Promouvoir</RH.VoidPromoteButtonLabel>
+  <RH.VoidPromoteButtonDesc>Promouvoir l'un de vos pions au rôle de conseiller</RH.VoidPromoteButtonDesc>
+  <RH.VoidPromoteSkillsNotSatisfied>Pour être promu, l'un de vos colons doit satisfaire les exigences de compétences suivantes :\n{0}</RH.VoidPromoteSkillsNotSatisfied>
+  <RH.VOIDProvisionsPromotedLabel>Dotation de conseiller</RH.VOIDProvisionsPromotedLabel>
+  <RH.VOIDProvisionsPromotedDesc>La dotation de conseiller ajoute à l'inventaire de votre caravane tous les 30 jours :\n\n- ×1 Dusk MAG\n- ×1 casque V.O.I.D.\n- ×1 V.O.I.D. Reactive\n- ×1 peau Voidtech\n- ×1 combinaison Voidtech\n- ×1 ensemble complet d'implants d'élite (sauf Dawn)\n- ×1 ensemble complet d'implants épiques\n- ×1 implant œil de chat\n- ×1 implant de destruction\n- ×1 implant ambre\n- ×1 implant de génie\n- ×1 implant de données\n- ×1 implant de ravage\n- ×1 implant Nérotonine-V\n- ×1 implant Nérotonine-2B\n- ×75 000 pièces d'argent\n- ×3 cellules d'énergie Voidtech\n- ×2 chimioréacteurs infinis</RH.VOIDProvisionsPromotedDesc>
+</LanguageData>

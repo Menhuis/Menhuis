@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_RuneDef_Fortitude.label>Rune de robustesse</Isekai_RuneDef_Fortitude.label>
+  <Isekai_RuneDef_Fortitude.description>Une rune solide qui renforce la structure de toute armure, augmentant fortement sa durabilité.</Isekai_RuneDef_Fortitude.description>
+  <Isekai_RuneDef_Evasion.label>Rune de esquive</Isekai_RuneDef_Evasion.label>
+  <Isekai_RuneDef_Evasion.description>Une rune vive qui rend son porteur plus léger sur ses pieds, améliorant l'esquive au corps à corps.</Isekai_RuneDef_Evasion.description>
+  <Isekai_RuneDef_Resistance.label>Rune de résistance</Isekai_RuneDef_Resistance.label>
+  <Isekai_RuneDef_Resistance.description>Une rune dense qui durcit l'armure portée et absorbe une partie de tous les dégâts reçus.</Isekai_RuneDef_Resistance.description>
+  <Isekai_RuneDef_Regeneration.label>Rune de régénération</Isekai_RuneDef_Regeneration.label>
+  <Isekai_RuneDef_Regeneration.description>Une rune verte et pulsante qui accélère la guérison naturelle des blessures.</Isekai_RuneDef_Regeneration.description>
+  <Isekai_RuneDef_Warding.label>Rune de protection</Isekai_RuneDef_Warding.label>
+  <Isekai_RuneDef_Warding.description>Une rune apaisante qui protège l'esprit de son porteur, abaissant son seuil de crise mentale.</Isekai_RuneDef_Warding.description>
+  <Isekai_RuneDef_Vitality.label>Rune de vitalité</Isekai_RuneDef_Vitality.label>
+  <Isekai_RuneDef_Vitality.description>Une rune chaude qui renforce les défenses du corps, accélérant le développement de l'immunité contre les maladies.</Isekai_RuneDef_Vitality.description>
+  <Isekai_RuneDef_Swiftness.label>Rune de célérité</Isekai_RuneDef_Swiftness.label>
+  <Isekai_RuneDef_Swiftness.description>Une rune légère qui améliore l'agilité de son porteur, lui donnant une plus grande vitesse de déplacement.</Isekai_RuneDef_Swiftness.description>
+  <Isekai_RuneDef_Bulwark.label>Rune de rempart</Isekai_RuneDef_Bulwark.label>
+  <Isekai_RuneDef_Bulwark.description>Une rune protectrice massive qui réduit fortement tous les dégâts subis. Se cumule avec Résistance.</Isekai_RuneDef_Bulwark.description>
+</LanguageData>

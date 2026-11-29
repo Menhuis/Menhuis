@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <InstallRH_VOIDBionicSpine.label>installer une colonne vertébrale Voidtech</InstallRH_VOIDBionicSpine.label>
+  <InstallRH_VOIDBionicSpine.description>Installer une colonne vertébrale Voidtech.</InstallRH_VOIDBionicSpine.description>
+  <InstallRH_VOIDBionicSpine.jobString>Installation de la colonne vertébrale Voidtech.</InstallRH_VOIDBionicSpine.jobString>
+  <InstallRH_VOIDBionicHeart.label>installer un cœur Voidtech</InstallRH_VOIDBionicHeart.label>
+  <InstallRH_VOIDBionicHeart.description>Installer un cœur Voidtech.</InstallRH_VOIDBionicHeart.description>
+  <InstallRH_VOIDBionicHeart.jobString>Installation du cœur Voidtech.</InstallRH_VOIDBionicHeart.jobString>
+  <InstallRH_VOIDBionicStomach.label>installer un estomac Voidtech</InstallRH_VOIDBionicStomach.label>
+  <InstallRH_VOIDBionicStomach.description>Installer un estomac Voidtech.</InstallRH_VOIDBionicStomach.description>
+  <InstallRH_VOIDBionicStomach.jobString>Installation de l'estomac Voidtech.</InstallRH_VOIDBionicStomach.jobString>
+  <InstallRH_VOIDBionicEar.label>installer une oreille Voidtech</InstallRH_VOIDBionicEar.label>
+  <InstallRH_VOIDBionicEar.description>Installer une oreille Voidtech.</InstallRH_VOIDBionicEar.description>
+  <InstallRH_VOIDBionicEar.jobString>Installation de l'oreille Voidtech.</InstallRH_VOIDBionicEar.jobString>
+  <InstallRH_VOIDBionicLung.label>installer un poumon Voidtech</InstallRH_VOIDBionicLung.label>
+  <InstallRH_VOIDBionicLung.description>Installer un poumon Voidtech.</InstallRH_VOIDBionicLung.description>
+  <InstallRH_VOIDBionicLung.jobString>Installation du poumon Voidtech.</InstallRH_VOIDBionicLung.jobString>
+  <InstallRH_VOIDBionicKidney.label>installer un rein Voidtech</InstallRH_VOIDBionicKidney.label>
+  <InstallRH_VOIDBionicKidney.description>Installer un rein Voidtech.</InstallRH_VOIDBionicKidney.description>
+  <InstallRH_VOIDBionicKidney.jobString>Installation du rein Voidtech.</InstallRH_VOIDBionicKidney.jobString>
+  <InstallRH_VOIDBionicLiver.label>installer un foie Voidtech</InstallRH_VOIDBionicLiver.label>
+  <InstallRH_VOIDBionicLiver.description>Installer un foie Voidtech.</InstallRH_VOIDBionicLiver.description>
+  <InstallRH_VOIDBionicLiver.jobString>Installation du foie Voidtech.</InstallRH_VOIDBionicLiver.jobString>
+  <InstallRH_VOIDCircadianHalfCycler.label>installer un demi-cycleur Voidtech</InstallRH_VOIDCircadianHalfCycler.label>
+  <InstallRH_VOIDCircadianHalfCycler.description>Installer un demi-cycleur Voidtech.</InstallRH_VOIDCircadianHalfCycler.description>
+  <InstallRH_VOIDCircadianHalfCycler.jobString>Installation du demi-cycleur Voidtech.</InstallRH_VOIDCircadianHalfCycler.jobString>
+  <RemoveRH_VOIDCircadianHalfCycler.label>retirer le demi-cycleur Voidtech</RemoveRH_VOIDCircadianHalfCycler.label>
+  <RemoveRH_VOIDCircadianHalfCycler.description>Retirer le demi-cycleur Voidtech.</RemoveRH_VOIDCircadianHalfCycler.description>
+  <RemoveRH_VOIDCircadianHalfCycler.jobString>Retrait du demi-cycleur Voidtech.</RemoveRH_VOIDCircadianHalfCycler.jobString>
+  <InstallVOIDBrain_Implant.label>installer un implant IA Voidtech</InstallVOIDBrain_Implant.label>
+  <InstallVOIDBrain_Implant.description>Installer un implant IA Voidtech.</InstallVOIDBrain_Implant.description>
+  <InstallVOIDBrain_Implant.jobString>Installation de l'implant IA Voidtech.</InstallVOIDBrain_Implant.jobString>
+  <RemoveVOIDBrain_Implant.label>retirer l'implant IA Voidtech</RemoveVOIDBrain_Implant.label>
+  <RemoveVOIDBrain_Implant.description>Retirer l'implant IA Voidtech.</RemoveVOIDBrain_Implant.description>
+  <RemoveVOIDBrain_Implant.jobString>Retrait de l'implant IA Voidtech.</RemoveVOIDBrain_Implant.jobString>
+  <InstallRH_VOIDAestheticNose.label>installer un nez Voidtech</InstallRH_VOIDAestheticNose.label>
+  <InstallRH_VOIDAestheticNose.description>Installer un nez Voidtech.</InstallRH_VOIDAestheticNose.description>
+  <InstallRH_VOIDAestheticNose.jobString>Installation du nez Voidtech.</InstallRH_VOIDAestheticNose.jobString>
+  <RemoveRH_VOIDAestheticNose.label>retirer le nez Voidtech</RemoveRH_VOIDAestheticNose.label>
+  <RemoveRH_VOIDAestheticNose.description>Retirer le nez Voidtech.</RemoveRH_VOIDAestheticNose.description>
+  <RemoveRH_VOIDAestheticNose.jobString>Retrait du nez Voidtech.</RemoveRH_VOIDAestheticNose.jobString>
+</LanguageData>

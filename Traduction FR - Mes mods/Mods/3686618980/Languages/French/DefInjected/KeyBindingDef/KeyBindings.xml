@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PS_MoveForward.label>Avancer</PS_MoveForward.label>
+  <PS_MoveBack.label>Reculer</PS_MoveBack.label>
+  <PS_MoveLeft.label>Aller à gauche</PS_MoveLeft.label>
+  <PS_MoveRight.label>Aller à droite</PS_MoveRight.label>
+  <PS_Sprint.label>Sprinter</PS_Sprint.label>
+  <PS_Walk.label>Marcher</PS_Walk.label>
+  <PS_OpenGearTab.label>Ouvrir l'onglet équipement</PS_OpenGearTab.label>
+  <PS_HealthTab.label>Ouvrir l'onglet santé</PS_HealthTab.label>
+  <PS_NeedsTab.label>Ouvrir l'onglet besoins</PS_NeedsTab.label>
+  <PS_EatFood.label>Manger</PS_EatFood.label>
+  <PS_ToggleDirectorView.label>Basculer la vue réalisateur</PS_ToggleDirectorView.label>
+  <PS_DoRecreation.label>Se divertir</PS_DoRecreation.label>
+</LanguageData>

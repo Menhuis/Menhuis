@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Void_EerieNoises.stages.0.label>bruits inquiétants</Void_EerieNoises.stages.0.label>
+  <Void_EerieNoises.stages.0.description>bruits inquiétants.</Void_EerieNoises.stages.0.description>
+  <Void_AteMutantMeat.stages.0.label>a mangé de la viande de mutant</Void_AteMutantMeat.stages.0.label>
+  <Void_AteMutantMeat.stages.0.description>Je viens de manger un être muté ! Je crois que je vais être malade.</Void_AteMutantMeat.stages.0.description>
+  <Void_AteMutantCorpse.stages.0.label>a mangé un mutant</Void_AteMutantCorpse.stages.0.label>
+  <Void_AteMutantCorpse.stages.0.description>J'ai dû manger la chair d'une créature mutée morte sans même la découper ni la cuire !</Void_AteMutantCorpse.stages.0.description>
+</LanguageData>

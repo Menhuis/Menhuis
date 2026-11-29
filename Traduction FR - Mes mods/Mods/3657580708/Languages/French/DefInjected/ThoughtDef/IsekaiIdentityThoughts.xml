@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_UntappedPotential.stages.0.label>potentiel inexploité</Isekai_UntappedPotential.stages.0.label>
+  <Isekai_UntappedPotential.stages.0.description>Il y a en moi une puissance que personne n'a pris la peine de façonner. Ça me démange.</Isekai_UntappedPotential.stages.0.description>
+  <Isekai_Stagnating.stages.0.label>stagnation</Isekai_Stagnating.stages.0.label>
+  <Isekai_Stagnating.stages.0.description>Je n'ai pas progressé depuis une éternité. Chaque jour où je reste immobile, le monde prend de l'avance.</Isekai_Stagnating.stages.0.description>
+  <Isekai_WorthyWeapon.stages.0.label>digne de ma force</Isekai_WorthyWeapon.stages.0.label>
+  <Isekai_WorthyWeapon.stages.0.description>Cette arme arrive vraiment à suivre mon rythme. Elle est parfaite entre mes mains.</Isekai_WorthyWeapon.stages.0.description>
+  <Isekai_BeneathMyRank.stages.0.label>armé en dessous de mon rang</Isekai_BeneathMyRank.stages.0.label>
+  <Isekai_BeneathMyRank.stages.0.description>Quelqu'un de mon rang ne devrait pas manier une camelote pareille. C'est gênant.</Isekai_BeneathMyRank.stages.0.description>
+  <Isekai_InspiredByLegend.stages.0.label>inspiré par une légende</Isekai_InspiredByLegend.stages.0.label>
+  <Isekai_InspiredByLegend.stages.0.description>Une vraie légende vit sous ce toit. Un peu de sa grandeur finira bien par déteindre sur nous.</Isekai_InspiredByLegend.stages.0.description>
+  <Isekai_Overshadowed.stages.0.label>éclipsé</Isekai_Overshadowed.stages.0.label>
+  <Isekai_Overshadowed.stages.0.description>Tout le monde ici est tellement au-dessus de moi. C'est moi qu'il faut protéger, et on le sait tous.</Isekai_Overshadowed.stages.0.description>
+  <Isekai_PrideOfStrongest.stages.0.label>le plus fort de nous tous</Isekai_PrideOfStrongest.stages.0.label>
+  <Isekai_PrideOfStrongest.stages.0.description>Personne ici ne m'arrive à la cheville. Leur sécurité repose sur mes épaules, et je la porte bien.</Isekai_PrideOfStrongest.stages.0.description>
+  <Isekai_InMyElement.stages.0.label>dans mon élément</Isekai_InMyElement.stages.0.label>
+  <Isekai_InMyElement.stages.0.description>C'est pour ça que ma constellation m'a fait. Tout semble facile en ce moment.</Isekai_InMyElement.stages.0.description>
+  <Isekai_BeneathMe.stages.0.label>c'est indigne de moi</Isekai_BeneathMe.stages.0.label>
+  <Isekai_BeneathMe.stages.0.description>J'ai été forgé pour la bataille, et me voilà à faire des corvées comme un domestique.</Isekai_BeneathMe.stages.0.description>
+  <Isekai_UnfulfilledCalling.stages.0.label>vocation inassouvie</Isekai_UnfulfilledCalling.stages.0.label>
+  <Isekai_UnfulfilledCalling.stages.0.description>Ma lame n'a rien goûté depuis bien trop longtemps. Je sens que je me ramollis.</Isekai_UnfulfilledCalling.stages.0.description>
+  <Isekai_AweOfPower.stages.0.label>impressionnant</Isekai_AweOfPower.stages.0.label>
+  <Isekai_AweOfPower.stages.0.description>{0} est à un tout autre niveau que moi. Je ne peux pas m'empêcher de l'admirer.</Isekai_AweOfPower.stages.0.description>
+  <Isekai_ContemptForWeak.stages.0.label>indigne de mon attention</Isekai_ContemptForWeak.stages.0.label>
+  <Isekai_ContemptForWeak.stages.0.description>{0} est tellement en dessous de moi qu'il existe à peine. Pourquoi dois-je partager une table avec ça ?</Isekai_ContemptForWeak.stages.0.description>
+  <Isekai_KindredConstellation.stages.0.label>constellation sœur</Isekai_KindredConstellation.stages.0.label>
+  <Isekai_KindredConstellation.stages.0.description>{0} suit la même voie que moi. Personne d'autre ne la comprend vraiment comme nous.</Isekai_KindredConstellation.stages.0.description>
+  <Isekai_RivalConstellation.stages.0.label>constellation opposée</Isekai_RivalConstellation.stages.0.label>
+  <Isekai_RivalConstellation.stages.0.description>Tout ce que défend {0} est l'opposé de ce que je crois. Nous ne serons jamais d'accord.</Isekai_RivalConstellation.stages.0.description>
+</LanguageData>

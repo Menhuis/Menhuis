@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RH2_N2bRegrowth.label>partie en repousse</RH2_N2bRegrowth.label>
+  <RH2_N2bRegrowth.description>Une partie du corps perdue repousse, nourrie par le sérum de Nérotonine-2b. Elle compte comme manquante jusqu'à la fin de la croissance, et le corps puise dans ses réserves de nourriture pendant tout ce temps. La croissance s'arrête si l'hôte est affamé.</RH2_N2bRegrowth.description>
+  <RH2_N2bTenderTissue.label>nouveaux tissus fragiles</RH2_N2bTenderTissue.label>
+  <RH2_N2bTenderTissue.description>Chair fraîchement repoussée. Douloureuse et encore faible, elle se renforce en quelques jours.</RH2_N2bTenderTissue.description>
+</LanguageData>

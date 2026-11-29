@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Title_Newcomer.label>Nouveau venu</Title_Newcomer.label>
+  <Title_Adventurer.label>Aventurier</Title_Adventurer.label>
+  <Title_Veteran.label>Vétéran</Title_Veteran.label>
+  <Title_Elite.label>Élite</Title_Elite.label>
+  <Title_Champion.label>Champion</Title_Champion.label>
+  <Title_Hero.label>Héros</Title_Hero.label>
+  <Title_WarriorInitiate.label>Initié guerrier</Title_WarriorInitiate.label>
+  <Title_MageInitiate.label>Initié mage</Title_MageInitiate.label>
+  <Title_RangerInitiate.label>Initié rôdeur</Title_RangerInitiate.label>
+  <Title_ArtisanInitiate.label>Initié artisan</Title_ArtisanInitiate.label>
+  <Title_LeaderInitiate.label>Initié meneur</Title_LeaderInitiate.label>
+</LanguageData>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PassiveTree_Beastmaster.label>Maître des bêtes</PassiveTree_Beastmaster.label>
+  <PassiveTree_Beastmaster.nodes.0.label>Appel du maître des bêtes</PassiveTree_Beastmaster.nodes.0.label>
+  <PassiveTree_Beastmaster.nodes.0.description>La nature répond à votre voix. Chaque créature sent votre autorité et votre parenté.</PassiveTree_Beastmaster.nodes.0.description>
+  <PassiveTree_Beastmaster.nodes.1.label>Voix apaisante</PassiveTree_Beastmaster.nodes.1.label>
+  <PassiveTree_Beastmaster.nodes.2.label>Empathie animale</PassiveTree_Beastmaster.nodes.2.label>
+  <PassiveTree_Beastmaster.nodes.3.label>Bâtisseur de confiance</PassiveTree_Beastmaster.nodes.3.label>
+  <PassiveTree_Beastmaster.nodes.4.label>Murmureur des bêtes</PassiveTree_Beastmaster.nodes.4.label>
+  <PassiveTree_Beastmaster.nodes.4.description>Même les prédateurs les plus dangereux perçoivent vos intentions. Les créatures sauvages approchent sans crainte.</PassiveTree_Beastmaster.nodes.4.description>
+  <PassiveTree_Beastmaster.nodes.5.label>Commandement sauvage</PassiveTree_Beastmaster.nodes.5.label>
+  <PassiveTree_Beastmaster.nodes.6.label>Lien primal</PassiveTree_Beastmaster.nodes.6.label>
+  <PassiveTree_Beastmaster.nodes.7.label>Seigneur de la nature</PassiveTree_Beastmaster.nodes.7.label>
+  <PassiveTree_Beastmaster.nodes.7.description>Aucune créature ne résiste à votre appel. Votre talent d'apprivoisement est inégalé — mais le temps passé parmi les bêtes émousse votre artisanat.</PassiveTree_Beastmaster.nodes.7.description>
+  <PassiveTree_Beastmaster.nodes.8.label>Main ferme</PassiveTree_Beastmaster.nodes.8.label>
+  <PassiveTree_Beastmaster.nodes.9.label>Dressage par récompense</PassiveTree_Beastmaster.nodes.9.label>
+  <PassiveTree_Beastmaster.nodes.10.label>Exercices de meute</PassiveTree_Beastmaster.nodes.10.label>
+  <PassiveTree_Beastmaster.nodes.11.label>Maître d'ouvrage</PassiveTree_Beastmaster.nodes.11.label>
+  <PassiveTree_Beastmaster.nodes.11.description>Vos animaux dressés obéissent sans peine à des ordres complexes. Ils dépassent leurs capacités naturelles.</PassiveTree_Beastmaster.nodes.11.description>
+  <PassiveTree_Beastmaster.nodes.12.label>Entraînement au combat</PassiveTree_Beastmaster.nodes.12.label>
+  <PassiveTree_Beastmaster.nodes.13.label>Bête de guerre</PassiveTree_Beastmaster.nodes.13.label>
+  <PassiveTree_Beastmaster.nodes.14.label>Commandant alpha</PassiveTree_Beastmaster.nodes.14.label>
+  <PassiveTree_Beastmaster.nodes.14.description>Vos animaux sont le prolongement de votre volonté. Le dressage atteint la perfection — mais votre obsession affaiblit vos capacités de recherche.</PassiveTree_Beastmaster.nodes.14.description>
+  <PassiveTree_Beastmaster.nodes.15.label>Œil du cueilleur</PassiveTree_Beastmaster.nodes.15.label>
+  <PassiveTree_Beastmaster.nodes.16.label>Récolte efficace</PassiveTree_Beastmaster.nodes.16.label>
+  <PassiveTree_Beastmaster.nodes.17.label>Chercheur d'abondance</PassiveTree_Beastmaster.nodes.17.label>
+  <PassiveTree_Beastmaster.nodes.18.label>Pourvoyeur</PassiveTree_Beastmaster.nodes.18.label>
+  <PassiveTree_Beastmaster.nodes.18.description>Vos troupeaux produisent plus que leurs propriétaires n'oseraient rêver. Lait, laine et œufs débordent.</PassiveTree_Beastmaster.nodes.18.description>
+  <PassiveTree_Beastmaster.nodes.19.label>Stock excédentaire</PassiveTree_Beastmaster.nodes.19.label>
+  <PassiveTree_Beastmaster.nodes.20.label>Récolte débordante</PassiveTree_Beastmaster.nodes.20.label>
+  <PassiveTree_Beastmaster.nodes.21.label>Générosité de la nature</PassiveTree_Beastmaster.nodes.21.label>
+  <PassiveTree_Beastmaster.nodes.21.description>Vos animaux ont des rendements légendaires. Aucun troupeau n'a jamais été aussi productif — mais votre dévouement exclusif vous rend vulnérable au combat.</PassiveTree_Beastmaster.nodes.21.description>
+  <PassiveTree_Beastmaster.nodes.22.label>Pas du pisteur</PassiveTree_Beastmaster.nodes.22.label>
+  <PassiveTree_Beastmaster.nodes.23.label>Constitution robuste</PassiveTree_Beastmaster.nodes.23.label>
+  <PassiveTree_Beastmaster.nodes.24.label>Endurance sauvage</PassiveTree_Beastmaster.nodes.24.label>
+  <PassiveTree_Beastmaster.nodes.25.label>Traqueur</PassiveTree_Beastmaster.nodes.25.label>
+  <PassiveTree_Beastmaster.nodes.25.description>Des heures à pister le gibier en terrain accidenté ont endurci votre corps et aiguisé vos instincts.</PassiveTree_Beastmaster.nodes.25.description>
+  <PassiveTree_Beastmaster.nodes.26.label>Cuir épais</PassiveTree_Beastmaster.nodes.26.label>
+  <PassiveTree_Beastmaster.nodes.27.label>Superprédateur</PassiveTree_Beastmaster.nodes.27.label>
+  <PassiveTree_Beastmaster.nodes.28.label>Instinct sauvage</PassiveTree_Beastmaster.nodes.28.label>
+  <PassiveTree_Beastmaster.nodes.28.description>Vous vous déplacez comme un prédateur, sentant le danger avant qu'il frappe. Rien n'échappe à votre vigilance — mais vos instincts érodent la pensée civilisée.</PassiveTree_Beastmaster.nodes.28.description>
+  <PassiveTree_Beastmaster.nodes.29.label>Premier lien</PassiveTree_Beastmaster.nodes.29.label>
+  <PassiveTree_Beastmaster.nodes.30.label>Instinct de meute</PassiveTree_Beastmaster.nodes.30.label>
+  <PassiveTree_Beastmaster.nodes.31.label>Alpha de la meute I</PassiveTree_Beastmaster.nodes.31.label>
+  <PassiveTree_Beastmaster.nodes.31.description>Vos premiers animaux liés renforcent vos capacités. La meute renforce l'alpha.</PassiveTree_Beastmaster.nodes.31.description>
+  <PassiveTree_Beastmaster.nodes.32.label>Sens partagés</PassiveTree_Beastmaster.nodes.32.label>
+  <PassiveTree_Beastmaster.nodes.33.label>Alpha de la meute II</PassiveTree_Beastmaster.nodes.33.label>
+  <PassiveTree_Beastmaster.nodes.33.description>Votre meute grandissante amplifie votre autorité naturelle. Plus d'animaux, plus de puissance.</PassiveTree_Beastmaster.nodes.33.description>
+  <PassiveTree_Beastmaster.nodes.34.label>Lien harmonieux</PassiveTree_Beastmaster.nodes.34.label>
+  <PassiveTree_Beastmaster.nodes.35.label>Alpha de la meute III</PassiveTree_Beastmaster.nodes.35.label>
+  <PassiveTree_Beastmaster.nodes.35.description>Votre meute est redoutable. Chaque lien renforce toutes vos capacités liées aux animaux.</PassiveTree_Beastmaster.nodes.35.description>
+  <PassiveTree_Beastmaster.nodes.36.label>Meute indestructible</PassiveTree_Beastmaster.nodes.36.label>
+  <PassiveTree_Beastmaster.nodes.37.label>Alpha de la meute IV</PassiveTree_Beastmaster.nodes.37.label>
+  <PassiveTree_Beastmaster.nodes.37.description>Vous êtes l'alpha incontesté. La loyauté de votre meute est absolue, vous donnant une domination inégalée sur le règne animal.</PassiveTree_Beastmaster.nodes.37.description>
+  <PassiveTree_Beastmaster.nodes.38.label>Pont du lien</PassiveTree_Beastmaster.nodes.38.label>
+  <PassiveTree_Beastmaster.nodes.39.label>Pont sauvage</PassiveTree_Beastmaster.nodes.39.label>
+  <PassiveTree_Beastmaster.nodes.40.label>Pont de la récolte</PassiveTree_Beastmaster.nodes.40.label>
+  <PassiveTree_Beastmaster.nodes.41.label>Pont de la patrouille</PassiveTree_Beastmaster.nodes.41.label>
+  <PassiveTree_Beastmaster.nodes.42.label>Pont primal</PassiveTree_Beastmaster.nodes.42.label>
+</LanguageData>

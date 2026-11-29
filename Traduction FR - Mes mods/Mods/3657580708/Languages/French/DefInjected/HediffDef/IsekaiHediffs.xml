@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Isekai_Berserk.label>rage berserk</Isekai_Berserk.label>
+  <Isekai_Berserk.description>En furie berserk : dégâts accrus mais défense réduite.</Isekai_Berserk.description>
+  <Isekai_Berserk.stages.0.label>enragé</Isekai_Berserk.stages.0.label>
+  <Isekai_Shield.label>bouclier arcanique</Isekai_Shield.label>
+  <Isekai_Shield.description>Protégé par une barrière magique qui absorbe les dégâts.</Isekai_Shield.description>
+  <Isekai_Shield.stages.0.label>protégé</Isekai_Shield.stages.0.label>
+  <Isekai_Regeneration.label>régénération</Isekai_Regeneration.label>
+  <Isekai_Regeneration.description>Guérit rapidement de ses blessures.</Isekai_Regeneration.description>
+  <Isekai_Regeneration.stages.0.label>en guérison</Isekai_Regeneration.stages.0.label>
+  <Isekai_Haste.label>hâte</Isekai_Haste.label>
+  <Isekai_Haste.description>Se déplace à une vitesse surnaturelle.</Isekai_Haste.description>
+  <Isekai_Haste.stages.0.label>accéléré</Isekai_Haste.stages.0.label>
+  <Isekai_Inspired.label>inspiré</Isekai_Inspired.label>
+  <Isekai_Inspired.description>Plein d'une vigueur et d'une détermination nouvelles grâce à un meneur inspirant.</Isekai_Inspired.description>
+  <Isekai_Inspired.stages.0.label>inspiré</Isekai_Inspired.stages.0.label>
+  <Isekai_Awakening.label>éveil isekai</Isekai_Awakening.label>
+  <Isekai_Awakening.description>Ce pion a éveillé son potentiel isekai et peut devenir plus fort grâce à l'expérience.</Isekai_Awakening.description>
+  <Isekai_Awakening.stages.0.label>éveillé</Isekai_Awakening.stages.0.label>
+  <Isekai_StoneSkin.label>peau de pierre</Isekai_StoneSkin.label>
+  <Isekai_StoneSkin.description>La peau a pris la dureté de la pierre, augmentant fortement l'armure.</Isekai_StoneSkin.description>
+  <Isekai_StoneSkin.stages.0.label>endurci</Isekai_StoneSkin.stages.0.label>
+  <Isekai_EarthSense.label>sens de la terre</Isekai_EarthSense.label>
+  <Isekai_EarthSense.description>En harmonie avec les vibrations du sol, il perçoit les mouvements proches.</Isekai_EarthSense.description>
+  <Isekai_EarthSense.stages.0.label>perception</Isekai_EarthSense.stages.0.label>
+  <Isekai_KnockedDown.label>renversé</Isekai_KnockedDown.label>
+  <Isekai_KnockedDown.description>Projeté au sol par une puissante secousse.</Isekai_KnockedDown.description>
+  <Isekai_KnockedDown.stages.0.label>à terre</Isekai_KnockedDown.stages.0.label>
+  <Isekai_MountainsEmbrace.label>étreinte de la montagne</Isekai_MountainsEmbrace.label>
+  <Isekai_MountainsEmbrace.description>Protégé par l'esprit de la montagne, il gagne une immense robustesse.</Isekai_MountainsEmbrace.description>
+  <Isekai_MountainsEmbrace.stages.0.label>étreint</Isekai_MountainsEmbrace.stages.0.label>
+  <Isekai_AvatarOfStone.label>avatar de pierre</Isekai_AvatarOfStone.label>
+  <Isekai_AvatarOfStone.description>Transformé en avatar de pierre vivant d'une puissance immense.</Isekai_AvatarOfStone.description>
+  <Isekai_AvatarOfStone.stages.0.label>avatar</Isekai_AvatarOfStone.stages.0.label>
+  <Isekai_GlacialArmor.label>armure glaciaire</Isekai_GlacialArmor.label>
+  <Isekai_GlacialArmor.description>Enveloppé d'une armure de glace protectrice.</Isekai_GlacialArmor.description>
+  <Isekai_GlacialArmor.stages.0.label>cuirassé</Isekai_GlacialArmor.stages.0.label>
+  <Isekai_Chilled.label>refroidi</Isekai_Chilled.label>
+  <Isekai_Chilled.description>Température corporelle abaissée, ce qui ralentit les mouvements.</Isekai_Chilled.description>
+  <Isekai_Chilled.stages.0.label>froid</Isekai_Chilled.stages.0.label>
+  <Isekai_Frostbitten.label>gelures</Isekai_Frostbitten.label>
+  <Isekai_Frostbitten.description>Souffre de gelures magiques, fortement ralenti.</Isekai_Frostbitten.description>
+  <Isekai_Frostbitten.stages.0.label>gelé</Isekai_Frostbitten.stages.0.label>
+  <Isekai_IcePrison.label>prison de glace</Isekai_IcePrison.label>
+  <Isekai_IcePrison.description>Piégé dans une prison de glace, incapable de bouger.</Isekai_IcePrison.description>
+  <Isekai_IcePrison.stages.0.label>emprisonné</Isekai_IcePrison.stages.0.label>
+  <Isekai_DeepFreeze.label>gel profond</Isekai_DeepFreeze.label>
+  <Isekai_DeepFreeze.description>Gelé jusqu'au cœur par un froid magique intense.</Isekai_DeepFreeze.description>
+  <Isekai_DeepFreeze.stages.0.label>gelé</Isekai_DeepFreeze.stages.0.label>
+  <Isekai_IceShield.label>bouclier de glace</Isekai_IceShield.label>
+  <Isekai_IceShield.description>Protégé par une barrière de glace magique.</Isekai_IceShield.description>
+  <Isekai_IceShield.stages.0.label>protégé</Isekai_IceShield.stages.0.label>
+  <Isekai_SoothingBreeze.label>brise apaisante</Isekai_SoothingBreeze.label>
+  <Isekai_SoothingBreeze.description>Entouré d'une brise rafraîchissante qui soigne et revigore.</Isekai_SoothingBreeze.description>
+  <Isekai_SoothingBreeze.stages.0.label>revigoré</Isekai_SoothingBreeze.stages.0.label>
+  <Isekai_AbsoluteZero.label>zéro absolu</Isekai_AbsoluteZero.label>
+  <Isekai_AbsoluteZero.description>Gelé au zéro absolu, totalement immobilisé.</Isekai_AbsoluteZero.description>
+  <Isekai_AbsoluteZero.stages.0.label>gelé</Isekai_AbsoluteZero.stages.0.label>
+  <Isekai_InnerFire.label>feu intérieur</Isekai_InnerFire.label>
+  <Isekai_InnerFire.description>Brûle d'une flamme intérieure qui accroît ses prouesses au combat.</Isekai_InnerFire.description>
+  <Isekai_InnerFire.stages.0.label>en flammes</Isekai_InnerFire.stages.0.label>
+  <Isekai_BurningInferno.label>brasier infernal</Isekai_BurningInferno.label>
+  <Isekai_BurningInferno.description>Enveloppé de flammes magiques qui renforcent ses attaques.</Isekai_BurningInferno.description>
+  <Isekai_BurningInferno.stages.0.label>infernal</Isekai_BurningInferno.stages.0.label>
+  <Isekai_FlameShield.label>bouclier de flammes</Isekai_FlameShield.label>
+  <Isekai_FlameShield.description>Entouré d'une barrière de flammes protectrice.</Isekai_FlameShield.description>
+  <Isekai_FlameShield.stages.0.label>protégé</Isekai_FlameShield.stages.0.label>
+  <Isekai_BlazingSpeed.label>vitesse ardente</Isekai_BlazingSpeed.label>
+  <Isekai_BlazingSpeed.description>Se déplace à la vitesse d'un incendie déchaîné.</Isekai_BlazingSpeed.description>
+  <Isekai_BlazingSpeed.stages.0.label>ardent</Isekai_BlazingSpeed.stages.0.label>
+  <Isekai_PhoenixBlessing.label>bénédiction du phénix</Isekai_PhoenixBlessing.label>
+  <Isekai_PhoenixBlessing.description>Béni par le phénix, il ressuscitera à sa mort.</Isekai_PhoenixBlessing.description>
+  <Isekai_PhoenixBlessing.stages.0.label>béni</Isekai_PhoenixBlessing.stages.0.label>
+  <Isekai_Shocked.label>électrocuté</Isekai_Shocked.label>
+  <Isekai_Shocked.description>Muscles secoués de spasmes à cause d'un choc électrique.</Isekai_Shocked.description>
+  <Isekai_Shocked.stages.0.label>spasmes</Isekai_Shocked.stages.0.label>
+  <Isekai_AMP.label>amplifié</Isekai_AMP.label>
+  <Isekai_AMP.description>De l'énergie électrique parcourt le corps et amplifie sa puissance.</Isekai_AMP.description>
+  <Isekai_AMP.stages.0.label>amplifié</Isekai_AMP.stages.0.label>
+  <Isekai_Electrified.label>électrifié</Isekai_Electrified.label>
+  <Isekai_Electrified.description>Chargé d'énergie électrique.</Isekai_Electrified.description>
+  <Isekai_Electrified.stages.0.label>chargé</Isekai_Electrified.stages.0.label>
+  <Isekai_Overcharged.label>surchargé</Isekai_Overcharged.label>
+  <Isekai_Overcharged.description>Suralimenté en énergie électrique.</Isekai_Overcharged.description>
+  <Isekai_Overcharged.stages.0.label>suralimenté</Isekai_Overcharged.stages.0.label>
+  <Isekai_Stunned.label>étourdi</Isekai_Stunned.label>
+  <Isekai_Stunned.description>Temporairement neutralisé par un choc puissant.</Isekai_Stunned.description>
+  <Isekai_Stunned.stages.0.label>neutralisé</Isekai_Stunned.stages.0.label>
+  <Isekai_ElectricField.label>champ électrique</Isekai_ElectricField.label>
+  <Isekai_ElectricField.description>Entouré d'un champ électrique crépitant.</Isekai_ElectricField.description>
+  <Isekai_ElectricField.stages.0.label>électrifié</Isekai_ElectricField.stages.0.label>
+  <Isekai_StormAvatar.label>avatar de la tempête</Isekai_StormAvatar.label>
+  <Isekai_StormAvatar.description>Transformé en tempête vivante d'une puissance incroyable.</Isekai_StormAvatar.description>
+  <Isekai_StormAvatar.stages.0.label>avatar</Isekai_StormAvatar.stages.0.label>
+  <Isekai_Blessed.label>béni</Isekai_Blessed.label>
+  <Isekai_Blessed.description>Béni par la lumière divine, il gagne protection et soins.</Isekai_Blessed.description>
+  <Isekai_Blessed.stages.0.label>béni</Isekai_Blessed.stages.0.label>
+  <Isekai_ShieldOfLight.label>bouclier de lumière</Isekai_ShieldOfLight.label>
+  <Isekai_ShieldOfLight.description>Protégé par un bouclier radieux de lumière divine.</Isekai_ShieldOfLight.description>
+  <Isekai_ShieldOfLight.stages.0.label>protégé</Isekai_ShieldOfLight.stages.0.label>
+  <Isekai_DivineProtection.label>protection divine</Isekai_DivineProtection.label>
+  <Isekai_DivineProtection.description>Sous la protection d'une puissance divine.</Isekai_DivineProtection.description>
+  <Isekai_DivineProtection.stages.0.label>protégé</Isekai_DivineProtection.stages.0.label>
+  <Isekai_AvatarOfLight.label>avatar de lumière</Isekai_AvatarOfLight.label>
+  <Isekai_AvatarOfLight.description>Transformé en avatar radieux de lumière divine.</Isekai_AvatarOfLight.description>
+  <Isekai_AvatarOfLight.stages.0.label>avatar</Isekai_AvatarOfLight.stages.0.label>
+  <Isekai_CloakedInShadows.label>drapé d'ombres</Isekai_CloakedInShadows.label>
+  <Isekai_CloakedInShadows.description>Caché dans les ombres, difficile à repérer.</Isekai_CloakedInShadows.description>
+  <Isekai_CloakedInShadows.stages.0.label>drapé</Isekai_CloakedInShadows.stages.0.label>
+  <Isekai_Cursed.label>maudit</Isekai_Cursed.label>
+  <Isekai_Cursed.description>Frappé d'une malédiction sombre qui affaiblit le corps.</Isekai_Cursed.description>
+  <Isekai_Cursed.stages.0.label>affligé</Isekai_Cursed.stages.0.label>
+  <Isekai_Nightshade.label>belladone</Isekai_Nightshade.label>
+  <Isekai_Nightshade.description>Enveloppé d'une énergie sombre qui améliore la discrétion.</Isekai_Nightshade.description>
+  <Isekai_Nightshade.stages.0.label>enveloppé</Isekai_Nightshade.stages.0.label>
+  <Isekai_VeiledInShadows.label>voilé d'ombres</Isekai_VeiledInShadows.label>
+  <Isekai_VeiledInShadows.description>Entièrement caché dans l'ombre, presque invisible.</Isekai_VeiledInShadows.description>
+  <Isekai_VeiledInShadows.stages.0.label>invisible</Isekai_VeiledInShadows.stages.0.label>
+  <Isekai_MarkedForDeath.label>marqué pour la mort</Isekai_MarkedForDeath.label>
+  <Isekai_MarkedForDeath.description>Marqué par la magie noire, il subit plus de dégâts.</Isekai_MarkedForDeath.description>
+  <Isekai_MarkedForDeath.stages.0.label>marqué</Isekai_MarkedForDeath.stages.0.label>
+  <Isekai_AvatarOfShadow.label>avatar de l'ombre</Isekai_AvatarOfShadow.label>
+  <Isekai_AvatarOfShadow.description>Transformé en ombre vivante d'une puissance terrifiante.</Isekai_AvatarOfShadow.description>
+  <Isekai_AvatarOfShadow.stages.0.label>avatar</Isekai_AvatarOfShadow.stages.0.label>
+  <Isekai_AuraFeelDown.label>submergé</Isekai_AuraFeelDown.label>
+  <Isekai_AuraFeelDown.description>Cloué au sol par une aura écrasante. Le corps est figé, incapable de bouger ou de combattre jusqu'à ce que la pression retombe.</Isekai_AuraFeelDown.description>
+  <Isekai_AuraFeelDown.stages.0.label>cloué</Isekai_AuraFeelDown.stages.0.label>
+  <Isekai_AuraPressureWeight.label>pression d'aura</Isekai_AuraPressureWeight.label>
+  <Isekai_AuraPressureWeight.description>Écrasé par une aura accablante. Le corps continue de bouger, mais chaque pensée devient plus lente et plus lourde à mesure que l'écart de puissance grandit.</Isekai_AuraPressureWeight.description>
+  <Isekai_AuraPressureWeight.stages.0.label>troublé</Isekai_AuraPressureWeight.stages.0.label>
+  <Isekai_AuraPressureWeight.stages.1.label>oppressé</Isekai_AuraPressureWeight.stages.1.label>
+  <Isekai_AuraPressureWeight.stages.2.label>accablé</Isekai_AuraPressureWeight.stages.2.label>
+  <Isekai_AuraPressureWeight.stages.3.label>écrasé</Isekai_AuraPressureWeight.stages.3.label>
+  <Isekai_AuraPressureWeight.stages.4.label>étouffé</Isekai_AuraPressureWeight.stages.4.label>
+</LanguageData>
