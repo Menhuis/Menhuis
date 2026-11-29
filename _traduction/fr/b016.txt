@@ -1,0 +1,200 @@
+11206	Vous encaissez les coups comme un mur de pierre encaisse la pluie — régulièrement, sans vous plaindre et sans effet visible. Les assaillants s'épuisent contre vos défenses pendant que vous restez immobile, attendant le moment parfait pour finir le combat à vos conditions.
+11207	Estomac solide
+11208	Terrain accidenté
+11209	Immunité naturelle
+11210	La nature sauvage ne vous fait pas peur. Des zones de déversement toxique qui tuent les autres en quelques jours sont pour vous simplement inconfortables. Votre corps s'est adapté à l'environnement hostile de la bordure — métabolisant les poisons, résistant aux radiations et traversant des terrains qui piégeraient n'importe qui.
+11211	Coureur d'endurance
+11212	Coureur des tempêtes
+11213	Pluie, neige, retombées toxiques — rien ne vous ralentit. Vous traversez les pires conditions du monde avec l'aisance d'une promenade. Votre corps est devenu une machine à filtrer, et vos jambes ne se fatiguent jamais, quel que soit l'environnement.
+11214	Survivant ultime
+11215	Vous êtes le survivant ultime — adapté à chaque biome, résistant à chaque toxine et plus rapide que tout ce qui tente de vous rattraper. L'hostilité de la bordure est votre élément. Pendant que d'autres se cachent derrière des murs, vous prospérez à découvert, puisant votre force dans les dangers mêmes qui tuent les imprévoyants.\n\nCONTREPARTIE : votre indépendance sauvage érode vos manières sociales.
+11216	Pied agile
+11217	Cueilleur
+11218	Éclaireur
+11219	Vous traversez la nature sauvage avec une vitesse et une efficacité surnaturelles, trouvant des passages dans des terrains qui arrêteraient net une caravane. Chaque pas est posé avec l'assurance de quelqu'un qui a cartographié chaque centimètre du monde dans sa tête.
+11220	Sommeil léger
+11221	Siestes rapides
+11222	Récupération rapide
+11223	Le sommeil est un outil, pas un luxe. Vous avez appris à tirer un maximum de repos d'un minimum de sommeil — un talent né d'innombrables nuits passées dans des endroits dangereux où chaque heure d'inconscience était un risque inabordable.
+11224	Sommeil réparateur
+11225	Guérisseur naturel
+11226	Second souffle
+11227	Quand les autres vous croient fini, vous revenez avec une énergie nouvelle. Votre corps possède une réserve inépuisable de récupération — les blessures se referment plus vite, la fatigue s'évapore plus tôt, et vous revenez du bord du gouffre avec une régularité alarmante.
+11228	Renaissance du phénix
+11229	La mort a essayé et échoué tant de fois que votre corps a appris ses tours. Vous récupérez de blessures qui devraient être permanentes, revenez du seuil de la mort comme d'un simple contretemps, et votre repos est si efficace qu'une courte sieste vous laisse frais et prêt au combat.\n\nCONTREPARTIE : votre focalisation sur la récupération se paie en précision à distance.
+11230	Soin des plaies
+11231	Conscience corporelle
+11232	Afflux vital
+11233	Votre corps se régénère avec une vitalité qui frôle le miracle. Les plaies légères se referment en quelques minutes, les os cassés se ressoudent en jours au lieu de semaines, et votre guérison naturelle rend l'intervention médicale presque inutile hors blessures catastrophiques.
+11234	Entêtement
+11235	Résolution farouche
+11236	Ne jamais céder
+11237	Quand les conditions empirent — quand le moral s'effondre et que le désespoir s'installe — vos instincts de survie s'aiguisent au lieu de s'émousser. Plus votre humeur baisse, plus votre corps se bat pour vous garder en vie. L'immunité et l'efficacité du repos grimpent tandis que votre volonté refuse de capituler.\n\n[PALIER DE SPÉCIFICITÉ 1] : sous 50 % d'humeur, jusqu'à +20 % d'immunité/repos à 0 % d'humeur.
+11238	Résistance défiante
+11239	[PALIER DE SPÉCIFICITÉ 2] : sous 50 % d'humeur, jusqu'à +35 % d'immunité/repos à 0 % d'humeur.
+11240	Dernier rempart
+11241	[PALIER DE SPÉCIFICITÉ 3] : sous 50 % d'humeur, jusqu'à +55 % d'immunité/repos à 0 % d'humeur.
+11242	Volonté indomptable
+11243	Vous êtes l'incarnation de la survie obstinée. Quand le monde vous jette le pire — peste, famine, désespoir — votre corps répond non par l'effondrement, mais par un refus de fer de mourir. À puissance maximale, un survivant au plus bas de son humeur gagne jusqu'à +80 % d'immunité et d'efficacité du repos. Les ténèbres ne vous affaiblissent pas. Elles vous rendent plus fort.\n\n[PALIER DE SPÉCIFICITÉ 4] : sous 50 % d'humeur, jusqu'à +80 % d'immunité/repos à 0 % d'humeur. Incassable.
+11244	Sang défiant
+11245	Volonté endurcie
+11246	Sang toxique
+11247	Repos de combat
+11248	Tout endurer
+11249	Chevalier
+11250	Éveil du chevalier
+11251	L'étincelle d'un chevalier s'allume en vous. Tous les grands voyages commencent par un premier pas.
+11252	Fil aiguisé
+11253	Fureur implacable
+11254	Frénésie sanglante
+11255	Le combat nourrit une soif de sang insatiable. Chaque coup porte le poids d'une rage primale.
+11256	Entailles vicieuses
+11257	Brutalité
+11258	Frappes sauvages
+11259	Vos coups frappent avec une précision à briser les os. Chacun trouve le point le plus faible de la garde ennemie.
+11260	Force écrasante
+11261	Rage sanguinaire
+11262	Abandonnez toute défense. Laissez la marée pourpre de la bataille vous consumer. Vos coups deviennent dévastateurs — mais votre garde est grande ouverte.\n\nCONTREPARTIE : sacrifie l'armure au profit d'une puissance meurtrière brute.
+11263	Coups frénétiques
+11264	Abandon téméraire
+11265	Carnage
+11266	Au milieu du massacre, chaque fibre musculaire agit de concert. Vous frappez plus fort et portez facilement le butin de guerre.
+11267	La peau durcit jusqu'à la consistance du fer forgé. Les lames glissent là où elles tranchaient profondément.
+11268	Absorption des dégâts
+11269	Corps renforcé
+11270	Un mur inébranlable de chair et de volonté. Des attaques qui terrasseraient des guerriers moindres se font à peine sentir.
+11271	Vitalité de titan
+11272	Devenez un bastion inébranlable. Votre corps est une forteresse vivante — presque invulnérable, mais lourd comme les montagnes elles-mêmes.\n\nCONTREPARTIE : robustesse massive au prix de la mobilité.
+11273	Tolérance à la douleur
+11274	Endurance
+11275	Le corps récupère à une vitesse surnaturelle. Les plaies se referment, les maladies reculent et l'épuisement disparaît comme par magie.
+11276	Pieds agiles
+11277	Pas vif
+11278	Jeu de jambes évasif
+11279	Chaque pas est une feinte, chaque mouvement une diversion. Les ennemis frappent des images rémanentes pendant que vous êtes déjà derrière eux.
+11280	Esquive précise
+11281	Marcheur du vent
+11282	Riposte
+11283	Transformez la défense en attaque. Chaque esquive crée une ouverture, chaque parade prépare une contre-attaque dévastatrice.
+11284	Pas fantômes
+11285	Danseur d'ombre
+11286	Bougez comme une ombre, frappez comme l'éclair. Vous devenez presque impossible à toucher — un tourbillon d'acier et de mouvement. Mais un corps entraîné à l'esquive sacrifie sa masse.\n\nCONTREPARTIE : agilité suprême au prix de la santé max.
+11287	Tranchant acéré
+11288	Tempête de lames
+11289	Un tourbillon de coups calculés. Chaque angle couvert, chaque ouverture exploitée — même l'entraînement au tir bénéficie de cette précision.
+11290	Présence imposante
+11291	Votre seule présence impose le respect. Les marchands proposent de meilleurs prix, et les ennemis y réfléchissent à deux fois avant de vous défier.
+11292	Résolution d'acier
+11293	Autorité
+11294	Meneur inspirant
+11295	Vos paroles rallient les brisés, votre courage fortifie les craintifs. Sous votre bannière, personne ne flanche.
+11296	Aura inébranlable
+11297	Vrai champion
+11298	Un vrai champion mène non par la lame mais par l'âme. Votre maîtrise diplomatique est inégalée — mais la plume émousse l'épée.\n\nCONTREPARTIE : pouvoir social suprême au prix des dégâts au corps à corps.
+11299	Poigne de fer
+11300	Esprit tactique
+11301	La discipline d'un guerrier va au-delà du champ de bataille. La réflexion stratégique accélère la recherche et protège l'esprit contre les intrusions mentales.
+11302	Prêt au combat
+11303	Trempé par la guerre
+11304	Résolution du chevalier
+11305	La vraie force vient de l'équilibre. Un chevalier qui maîtrise la lame et le corps ne craint rien sur le champ de bataille.\n\nDébloque COURROUX DES TOMBÉS (palier 1) : sous 30 % de PV, les dégâts au corps à corps augmentent — jusqu'à +25 %.
+11306	Vétéran endurci
+11307	Endurci par des années de combat, votre corps s'adapte pour encaisser davantage tout en combattant à pleine intensité.\n\nAméliore COURROUX DES TOMBÉS (palier 2) : le seuil passe à 40 % de PV, bonus max +35 %.
+11308	Volonté du conquérant
+11309	La volonté d'un vrai conquérant ne connaît pas de limites. La douleur devient carburant, l'adversité devient force.\n\nAméliore COURROUX DES TOMBÉS (palier 3) : le seuil passe à 50 % de PV, bonus max +50 %.
+11310	Domaine du seigneur de guerre
+11311	Vous avez dépassé les limites d'un simple combattant. Dans votre domaine, la lame et le corps ne font qu'un — chaque coup porte, chaque blessure guérit plus vite. L'équilibre parfait entre attaque et défense.\n\nComplète COURROUX DES TOMBÉS (palier 4) : seuil à 50 % de PV, bonus max +75 %.
+11312	Vitalité enragée
+11313	Garde vaillante
+11314	Agilité féroce
+11315	Autorité gracieuse
+11316	a défendu son titre
+11317	Quelqu'un a traversé le monde pour me prendre mon nom, seul, lame contre lame. Il a découvert pourquoi il m'appartient. Je ne me suis jamais autant senti digne de ce qu'on m'appelle.
+11318	battu aux yeux du monde
+11319	J'ai répondu à un défi lancé à mon propre nom et je n'ai pas tenu. On m'a laissé vivre, ce qui est pire, d'une certaine façon. Chaque fois qu'on prononce mon titre, j'entends le sien.
+11320	a laissé le défi sans réponse
+11321	Quelqu'un est venu chercher mon nom et a attendu. Je n'y suis jamais allé. On ne m'a rien pris, et c'est pourtant ce à quoi je ne cesse de repenser.
+11322	Il a attendu quinze jours à un endroit marqué, pour moi, puis il est rentré chez lui. Un roi qui ne répond pas n'est roi que jusqu'à ce que quelqu'un le dise à voix haute.
+11323	Un empereur a été défié et n'est pas venu. Quelle qu'en soit la raison, ce n'est pas la version que l'on racontera.
+11324	Il est resté quinze jours sur ce terrain à attendre un dieu, et le dieu n'est pas venu. Je dois désormais porter ce titre en sachant exactement ce qu'il vaut.
+11325	potentiel inexploité
+11326	Il y a en moi une puissance que personne n'a pris la peine de façonner. Ça me démange.
+11327	stagnation
+11328	Je n'ai pas progressé depuis une éternité. Chaque jour où je reste immobile, le monde prend de l'avance.
+11329	digne de ma force
+11330	Cette arme arrive vraiment à suivre mon rythme. Elle est parfaite entre mes mains.
+11331	armé en dessous de mon rang
+11332	Quelqu'un de mon rang ne devrait pas manier une camelote pareille. C'est gênant.
+11333	inspiré par une légende
+11334	Une vraie légende vit sous ce toit. Un peu de sa grandeur finira bien par déteindre sur nous.
+11335	éclipsé
+11336	Tout le monde ici est tellement au-dessus de moi. C'est moi qu'il faut protéger, et on le sait tous.
+11337	le plus fort de nous tous
+11338	Personne ici ne m'arrive à la cheville. Leur sécurité repose sur mes épaules, et je la porte bien.
+11339	dans mon élément
+11340	C'est pour ça que ma constellation m'a fait. Tout semble facile en ce moment.
+11341	c'est indigne de moi
+11342	J'ai été forgé pour la bataille, et me voilà à faire des corvées comme un domestique.
+11343	vocation inassouvie
+11344	Ma lame n'a rien goûté depuis bien trop longtemps. Je sens que je me ramollis.
+11345	impressionnant
+11346	{0} est à un tout autre niveau que moi. Je ne peux pas m'empêcher de l'admirer.
+11347	indigne de mon attention
+11348	{0} est tellement en dessous de moi qu'il existe à peine. Pourquoi dois-je partager une table avec ça ?
+11349	constellation sœur
+11350	{0} suit la même voie que moi. Personne d'autre ne la comprend vraiment comme nous.
+11351	constellation opposée
+11352	Tout ce que défend {0} est l'opposé de ce que je crois. Nous ne serons jamais d'accord.
+11353	de plus en plus fort
+11354	Je le sens. Je suis plus fort qu'hier.
+11355	classé
+11356	J'ai officiellement reçu un rang. C'est un début.
+11357	passé au rang E
+11358	Rang E. Pas grand-chose, mais je grimpe.
+11359	passé au rang D
+11360	Rang D. Les gens commencent à me prendre au sérieux.
+11361	passé au rang C
+11362	Rang C. Je peux désormais tenir tête à la plupart des choses dehors.
+11363	passé au rang B
+11364	Rang B. Peu oseront désormais se mettre en travers de mon chemin.
+11365	passé au rang A
+11366	Rang A. Je suis parmi les plus forts que quiconque ici ait jamais vus.
+11367	élevé au rang S
+11368	Rang S. J'ai franchi un palier que la plupart ne verront même jamais.
+11369	élevé au rang SS
+11370	Rang SS. Des royaumes entreraient en guerre pour m'avoir.
+11371	élevé au rang SSS
+11372	Rang SSS. Presque rien au-dessus. J'ai atteint ce qu'on disait être le sommet de ce qu'un être vivant peut devenir.
+11373	devenu une menace mondiale
+11374	Rang Nation. Je ne suis plus une personne à leurs yeux. Je suis une chose autour de laquelle les nations planifient, et personne de vivant ne se tient là où je me tiens.
+11375	nouveau pouvoir éveillé
+11376	Une nouvelle étoile brille dans ma constellation. Je sens la puissance s'installer en moi.
+11377	a trouvé sa voie
+11378	Ma constellation s'est révélée. Pour la première fois, je sais exactement ce que je suis destiné à devenir.
+11379	a touché les étoiles
+11380	Un fragment d'étoile tombée s'est dissous en moi. Des voies dont j'ignorais l'existence s'ouvrent désormais.
+11381	sommet de l'existence
+11382	Je me tiens au sommet. Dieux et rois sont désormais en dessous de moi. Rien en ce monde ne peut me menacer.
+11383	nous abritons une menace mondiale
+11384	L'un des nôtres a franchi une limite que personne ici n'avait jamais franchie. Quoi qu'il soit devenu, il est des nôtres, et chaque nation qui entendra son nom y réfléchira à deux fois avant de s'en prendre à cette colonie.
+11385	au-dessus de sa catégorie
+11386	C'était plus fort que moi, et c'est quand même tombé. Je suis capable de plus que je ne le pensais.
+11387	tueur de géants
+11388	Cette chose dépassait de loin mon rang et je l'ai tuée quand même. On en parlera longtemps.
+11389	a tué un monstre légendaire
+11390	Selon toutes les règles de ce monde, cette chose aurait dû me tuer. Elle ne l'a pas fait. Je suis devenu tout autre chose.
+11391	a tué une élite
+11392	Celle-là était un cran au-dessus des autres. L'abattre m'a fait du bien.
+11393	légende de la colonie
+11394	Nous l'avons tuée. La chose qu'on disait impossible à tuer. Nous raconterons cette histoire toute notre vie.
+11395	premier sang
+11396	Ma première vraie victime. Le monde me semble plus net désormais.
+11397	humilié
+11398	Quelque chose de rang inférieur m'a mis à terre. Je n'arrête pas de revoir la scène.
+11399	surclassé
+11400	Je n'ai jamais eu la moindre chance. Je dois devenir plus fort, sinon la prochaine fois je ne me réveillerai pas.
+11401	présence écrasante
+11402	Ils sont tombés sur place, simplement en étant près de moi. Voilà ce qu'on ressent avec le pouvoir.
+11403	volonté brisée
+11404	Sa seule présence m'a écrasé jusqu'à l'inconscience. Je ne pouvais même pas bouger. Je ne me suis jamais senti aussi petit.
+11405	un bel affinage
