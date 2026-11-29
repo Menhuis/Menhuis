@@ -1,0 +1,107 @@
+2040	Map Component Update
+2041	La méthode Update des composants de carte
+2042	Méthodes transpilées par Harmony
+2043	Profile les méthodes entières qui ont des patchs de transpileur. N'affiche pas l'impact de chaque modification, seulement la méthode entière. Un transpileur peut changer la fréquence d'exécution de certains codes, pas seulement ajouter des appels. À utiliser pour comparer une méthode avant et après l'ajout d'un mod qui la patche
+2044	Draw Printed Things
+2045	Profile le temps d'impression de chaque objet
+2046	Sections
+2047	Affiche la méthode de régénération des SectionLayers (couches comme la neige, les ombres solaires, les zones)
+2048	Pawn Renderer
+2049	Affiche la fonction pawnrenderer, responsable de l'affichage des pions et des vêtements
+2050	Racine
+2051	Diverses méthodes racines
+2052	Section Layer Things
+2053	Profilage plus détaillé des SectionLayers, dont la création de maillages et la fonction TakePrintFrom
+2054	MapDrawer
+2055	Méthode d'affichage de chaque couche de section de la carte
+2056	Tir et combat
+2057	Affiche diverses méthodes liées au combat et au tir : verbes, tourelles, projectiles, etc.
+2058	UI Root Update
+2059	Diverses méthodes de mise à jour liées à l'interface, comme AlertsReadout, Messages, Tutor
+2060	Thought Workers
+2061	Les Thought Workers, qui mettent à jour les pensées des pions
+2062	Temps d'image
+2063	Affiche les entrées liées aux temps d'image de votre jeu (temps nécessaire pour terminer chaque image)
+2064	Update personnalisé
+2065	Méthodes profilées personnalisées de la catégorie update
+2066	Tick personnalisé
+2067	Méthodes profilées personnalisées de la catégorie tick
+2068	Tout corriger
+2069	Désactiver les alertes individuellement
+2070	Choisir de désactiver les alertes coûteuses
+2071	Désactiver toutes les alertes
+2072	Désactiver toutes les alertes
+2073	Accélérer l'affichage de la neige
+2074	Remplace un Mathf.Lerp par une multiplication d'octets dans le calcul de la couleur de la neige
+2075	Supprimer certains à-coups de l'IA des raids
+2076	Retire une vérification redondante de notification de dégâts dans les toils de Lord « LordToil_AssaultColony » et « LordToil_AssaultColonySappers »
+2077	Désactiver la musique en jeu
+2078	Évite les bugs du lecteur de musique en préfixant de façon destructive la fonction « MusicManagerPlay:MusicUpdate »
+2079	Optimiser la tâche de réparation
+2080	Retire les objets non réparables ou sans points de vie (que le type « ListerBuildingsRepairable » ne filtre pas)
+2081	Optimiser le donneur de tâches des toits
+2082	Met en cache les retraits / remplacements de toits nécessaires et empêche le donneur de tâches de s'exécuter si rien n'a changé
+2083	Optimiser l'affichage des murs et conduits
+2084	Règle le type d'affichage des murs et conduits sur « MapMeshOnly »
+2085	Optimiser les foreuses profondes
+2086	Saute la vérification de la « bonne » pierre sous une foreuse, améliore les performances des foreuses avec des pions très bons en minage
+2087	Mettre en cache ComfortableTemperatureRange
+2088	Met en cache la plage de températures sûres une fois par tick, réduisant la charge CPU due aux appels répétés, par exemple pour la recherche de chemin
+2089	Réduire les à-coups lors du défilement
+2090	Baisse le tps visé pendant le défilement de la caméra pour réduire les à-coups
+2091	Optimiser les noms des pions
+2092	Optimise l'affichage des noms des pions et des animaux sur la carte
+2093	Optimiser le chargement des cartes
+2094	Met en cache les types dans le constructeur de « Section » ; devrait être corrigé dans une future mise à jour de RW
+2095	Corriger le retrait de mods, peut résoudre le problème d'écran gris
+2096	Empêche le gestionnaire de zones de parcourir des classes de zones nulles provenant de mods manquants
+2097	Corriger les factions de mods manquants
+2098	Retire toutes les références aux factions supprimées dans les objets du monde. Résout les problèmes lors du retrait de factions en cours de partie
+2099	Profileur d'images
+2100	Ouvrir le profileur d'images
+2101	Ouvre le profileur d'images intégré au jeu. Activez « Mirror timings to the vanilla Frame Profiler » dans les réglages pour y voir aussi les temps d'Analyzer.
+2102	Patchs
+2103	Patchs Harmony de tous les mods. Ils peuvent s'exécuter n'importe où ; chaque ligne indique s'ils ont tourné dans les ticks, les mises à jour d'image ou l'interface, et les pourcentages sont calculés sur l'image entière
+2104	Pics
+2105	Nombre d'exécutions qui ont été des pics dans les échantillons affichés en haut : plus de 1 ms et plus de 5 fois l'exécution habituelle de la méthode. Survolez le nombre d'une ligne pour les détails, y compris les méthodes qui s'exécutent à intervalle régulier.
+2106	Les lignes affichées utilisent {0} de la racine, en comptant une seule fois le temps propre de chaque ligne.
+2107	Les lignes affichées totalisent {0} ms.
+2108	Les lignes affichées totalisent {0} ms au maximum.
+2109	Trié par cette colonne. Cliquez à nouveau pour l'ordre par défaut.
+2110	Cliquez pour trier par cette colonne.
+2111	Plein : {0} ms de temps propre ({1} de la racine). Estompé : {2} ms en incluant les méthodes profilées appelées ({3}). Moyennes sur {4} échantillons, à la même échelle que la barre du haut.
+2112	tick
+2113	update
+2114	interface
+2115	autres threads
+2116	hors de la boucle de jeu
+2117	ticks
+2118	image
+2119	images
+2120	Image entière
+2121	Tick de jeu (TickManager.DoSingleTick)
+2122	tick de jeu
+2123	Mise à jour d'image (Root_Play.Update)
+2124	mise à jour d'image
+2125	{0} : {1} ms par {2}, moyenne des {3} derniers {4}. Lignes : {5} ms ({6})
+2126	Chaque nombre de cet onglet est une moyenne sur les {0} derniers {1} (jusqu'à 2 000), mesurée uniquement dans {2}. Les appels faits en dehors ne sont pas comptés ici.\n\nLes lignes ci-dessous en utilisent {3} ms, en comptant une seule fois le temps propre de chaque ligne.
+2127	{0}\n{1} ms par {2} de temps propre, {3} de {4}
+2128	{0} autres lignes
+2129	La barre entière représente {0}. Chaque partie colorée est le temps propre d'une ligne, sans compter les autres lignes qu'elle contient, donc les lignes imbriquées ne sont comptées qu'une fois. La barre sous chaque ligne utilise la même couleur et la même échelle. Cette partie sombre est du temps non couvert par cette liste.
+2130	PollEvents : le moteur lit les événements de fenêtre, de souris et de clavier.
+2131	GameUpdate : la mise à jour du jeu. Root_Play.Update et chaque tick de jeu s'exécutent ici.
+2132	CaptureFrame : construction de l'image à afficher, y compris la carte, le monde et l'interface (OnGUI).
+2133	Autre travail du moteur : tout le reste de ce que fait le moteur à chaque image, comme la mémoire GPU et la file de rendu.
+2134	Attente de la prochaine image : le thread principal est inactif, retenu par la synchro verticale ou la limite d'images. Ce n'est pas un coût, c'est la marge restante avant que le jeu ne passe sous cette cadence.
+2135	attente de la prochaine image
+2136	{0}\n{1} ms par image, {2} de l'image
+2137	x {0} ticks par image
+2138	Carte d'image : où le travail de cet onglet a lieu dans une image moyenne de {0} ms ({1} fps, {2} dernières images)
+2139	Un graphique en flammes d'une image moyenne, tout à la même échelle. La barre du haut est le découpage du moteur : PollEvents, GameUpdate, CaptureFrame, autre travail du moteur et attente de la prochaine image. Sous la partie où s'exécute la racine de cet onglet se trouve la racine elle-même, et en dessous les lignes de cette liste, chacune selon son temps propre. Les largeurs montrent donc ce que coûte réellement ce que vous regardez par rapport à l'image entière.
+2140	Ticks de jeu
+2141	Mise à jour d'image
+2142	Cet onglet
+2143	{0} : {1} ms par {2}{3} = {4} ms par image, {5} de l'image. S'exécute dans GameUpdate.
+2144	{0}\n{1} ms par {2} de temps propre{3} = {4} ms par image.\n{5} de {6}, {7} de l'image entière.
+2145	Cet onglet : {0}, {1} ms par {2}, moyenne des {3} derniers {4}. Lignes : {5} ms ({6})
+2146	Chaque nombre de cet onglet est une moyenne sur les {0} derniers {1} (jusqu'à 2 000), mesurée uniquement dans {2}. Les appels faits en dehors ne sont pas comptés ici.\n\nLes lignes ci-dessous en utilisent {3} ms, en comptant une seule fois le temps propre de chaque ligne. La barre sous chaque ligne utilise la même couleur que sa partie du graphique en flammes ci-dessus.

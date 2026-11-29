@@ -1,0 +1,140 @@
+1900	mur de sable dense
+1901	Un mur fait de sable compacté. Il demande plus de sable mais résiste mieux que sa version plus friable.
+1902	bloc de sable
+1903	Un bloc de sable fin. Il est rêche, rugueux, irritant, et il s'infiltre partout.
+1904	glace construite
+1905	Un mur de glace ultra-froide et ultra-dense. Sa structure moléculaire spéciale l'empêche de fondre.
+1906	Un terrain lisse de glace qui ne fond pas, aussi froid que les profondeurs d'un glacier.
+1907	glace glaciaire
+1908	Un terrain lisse de glace qui ne fond pas, aussi froid que les profondeurs d'un glacier, construit à partir de blocs de glace taillée.
+1909	lave
+1910	magma
+1911	pierre de magma
+1912	sable
+1913	cendre
+1914	glace
+1915	Réglages
+1916	Tick
+1917	Update
+1918	Interface
+1919	Moddeur
+1920	Activer et désactiver des réglages optionnels qui changent les informations affichées
+1921	Méthodes basées sur les ticks
+1922	Méthodes basées sur les updates
+1923	Méthodes exécutées dans l'interface
+1924	Méthodes ajoutées par les moddeurs via Analyzer.xml
+1925	Remplacements
+1926	Désactivation
+1927	Optimisations
+1928	Options de performance
+1929	Options développeur
+1930	Wiki d'Analyzer
+1931	Discord de Dubs
+1932	Chemin vers Dnspy (exe inclus)
+1933	Mises à jour des stats par seconde
+1934	Journalisation détaillée
+1935	Désactiver le compteur FPS et TPS
+1936	Désactiver le nettoyage automatique
+1937	Ne faites PAS cela si vous ne savez pas ce que vous faites. Cela empêche Analyzer de nettoyer automatiquement derrière lui. Vous pouvez forcer un nettoyage immédiat en faisant un clic droit sur le bouton de l'onglet et en choisissant « Nettoyer »
+1938	Activer le journal sans le mode débogage
+1939	Afficher l'icône de l'onglet principal dans la barre du bas
+1940	Afficher les méthodes avec leur nom complet (paramètres inclus)
+1941	Désactiver le patch multithread, peut éviter des problèmes de patch d'assemblies.
+1942	Profiler
+1943	Méthode
+1944	Internes de la méthode
+1945	Harmony de la méthode
+1946	Type
+1947	Sous-classe du type
+1948	Harmony du type
+1949	Assembly
+1950	Mettre en pause/reprendre le profilage d'Analyzer ; ce n'est pas équivalent à retirer les patchs
+1951	Actualiser la liste des journaux
+1952	Rechercher par nom ou par temps pour filtrer les entrées affichées
+1953	Affiche une estimation de la mémoire consommée et libérée à un instant donné
+1954	Affiche vos images par seconde calculées
+1955	Affiche vos ticks par seconde. Les ticks sont l'unité de temps du jeu ; plusieurs ticks peuvent avoir lieu par seconde, le jeu vise 60 tps en vitesse 1
+1956	Max
+1957	Moyenne
+1958	Moy
+1959	Pourcentage
+1960	Par appel
+1961	Appels totaux
+1962	Nom
+1963	Total
+1964	Appels
+1965	Image
+1966	Le temps maximal pris par la méthode en un seul tick ou une seule image, en millisecondes, sur les échantillons affichés en haut.
+1967	Temps moyen par tick ou par image, en millisecondes, sur les échantillons affichés en haut. Inclut les méthodes profilées qu'elle appelle.
+1968	La part de la méthode dans la racine affichée en haut, en moyenne sur les mêmes échantillons. Inclut les méthodes profilées qu'elle appelle. La barre sous chaque ligne montre son propre temps en plein et le reste estompé, de la même couleur que la barre du haut.
+1969	Temps moyen d'un seul appel, en microsecondes (us).
+1970	Nombre total d'appels sur les échantillons affichés en haut.
+1971	La méthode profilée. Un petit carré devant le nom signale un pic ; survolez le nom pour voir ce qu'il signifie.
+1972	Temps total sur tous les échantillons affichés en haut, en millisecondes.
+1973	Nombre moyen d'appels par {0}.
+1974	Nom du mod
+1975	Type de patch
+1976	Ouvrir dans GitHub
+1977	Ouvrir dans Dnspy (le chemin local doit être défini)
+1978	Colonist Bar OnGUI
+1979	La barre des colons en haut de l'écran
+1980	Do Tabs
+1981	Le panneau d'inspection qui s'ouvre quand on sélectionne un objet
+1982	Game Component OnGUI
+1983	Les méthodes d'interface de chaque gamecomponent
+1984	Resource Readout OnGUI
+1985	La fonction d'interface de la liste des ressources à gauche de l'écran
+1986	UI Root OnGUI
+1987	Diverses méthodes OnGUI de plusieurs types, dont UIRoot_Play, WindowStack, AlertsReadout, MainButtonsRoot
+1988	Window Stack OnGUI
+1989	La méthode OnGUI de la pile de fenêtres ; devrait afficher le profilage de toutes les fenêtres actives
+1990	ThingOverlayONGUI
+1991	Thing overlay ONGUI
+1992	Job Drivers
+1993	Le détail de ce qui se passe dans chaque tâche pendant son exécution par un pion
+1994	Single Tick
+1995	Diverses méthodes de tick, dont World, History, FilthMonitor, Storyteller
+1996	Thing Comps
+1997	Les comps d'objets, qui peuvent être ajoutés à n'importe quel ThingWithComp ; cette catégorie les regroupe tous
+1998	Recherche de chemin
+1999	Affiche diverses méthodes utilisées pour la recherche de chemin
+2000	Game Component Tick
+2001	Les méthodes Tick de chaque gamecomponent
+2002	Lords
+2003	Les Lords servent à l'IA de groupe : mariages, raids, marchands, etc.
+2004	Statistiques
+2005	Diverses méthodes servant à calculer et rechercher des valeurs de statistiques
+2006	Map Component Tick
+2007	La méthode Tick des composants de carte
+2008	Besoins
+2009	Affiche diverses méthodes utilisées pour le calcul des besoins
+2010	Génération de pions
+2011	Affiche les méthodes de PawnGen et de génération de pions pour les raids
+2012	Pawn Tick
+2013	Les diverses méthodes appelées par Pawn:Tick, dont plusieurs trackers
+2014	Pièces
+2015	La méthode responsable de la mise à jour des statistiques des pièces
+2016	Conteur et incidents
+2017	Diverses méthodes liées à la génération d'incidents et de quêtes
+2018	ThinkNodes
+2019	Les ThinkNodes sont des ensembles de donneurs de tâches filtrés dans un arbre d'IA : satisfaire les besoins, optimiser les vêtements, fuir... Le travail est regroupé dans un seul JobGiver_Work, que l'on peut profiler en détail dans l'onglet Work Giver
+2020	Tick Things
+2021	Profile les méthodes de tick des divers objets de la carte
+2022	Job Giver
+2023	Toutes les tâches recherchées manuellement dans l'arbre de réflexion des pions, y compris satisfaire les besoins, fuir le danger, améliorer les vêtements portés, etc.
+2024	Work Giver
+2025	Work Giver ne concerne que les tâches de travail, c'est-à-dire toutes celles de l'onglet Travail. Il n'inclut pas les tâches lancées par l'IA pour satisfaire les besoins ou optimiser les vêtements, qui se trouvent dans l'onglet ThinkNodes
+2026	World Tick
+2027	Méthodes de tick de divers éléments du monde, comme WorldPawns, Factions, Caravans
+2028	Alertes
+2029	Les méthodes de recalcul et d'affichage des alertes
+2030	Draw Dynamic Things
+2031	La méthode d'affichage des objets dessinés via le DynamicDrawManager
+2032	Game Component Update
+2033	La méthode Update de chaque gamecomponent
+2034	Patchs Harmony
+2035	Patchs Harmony ajoutés par les mods (préfixes et postfixes uniquement)
+2036	Transpileurs Harmony
+2037	Profilage semi-précis de tous les transpileurs Harmony ; un article détaillé se trouve sur le wiki
+2038	Fiche d'info
+2039	Diverses méthodes liées aux panneaux d'information, dont les stats et les méthodes d'interface
