@@ -1,0 +1,87 @@
+9115	Part des bonus de rang (PV, armure, vitesse, dégâts, seuil de douleur) conservée par les animaux apprivoisés. 0 % = aucun bonus (stats vanilla), 50 % = moitié des bonus, 100 % = bonus complets comme à l'état sauvage.
+9116	Aucun (vanilla)
+9117	Difficulté des rangs du monde
+9118	Par défaut : normal
+9119	Décale le rang de toutes les créatures vers le haut ou le bas. Les rangs sont calibrés sur les animaux vanilla : un mod de bestiaire ou de mégafaune peut donc pousser la plupart de ses créatures en SS. Baissez ce réglage pour les répartir, ou augmentez-le pour un monde plus rude. Le changer reclasse les créatures déjà présentes sur vos cartes, sauf les animaux de compagnie ayant progressé et les boss mondiaux.
+9120	Très facile
+9121	Facile
+9122	Difficile
+9123	thrumbo : {0}
+9124	Élite : +{0} % dégâts au corps à corps, toucher, esquive et vitesse, +{1} % armure, +{2} % santé. Conservé une fois apprivoisé.
+9125	Utiliser l'ancien classement des créatures (aléatoire)
+9126	Rétablit le classement aléatoire d'origine, utilisé avant la v1.1.8.
+9127	Chaque créature tire son rang dans une table fixe (F 35 %, E 28,5 %, jusqu'à SSS 0,02 %) au lieu de le déduire de son espèce : un même oiseau peut donc être E ou S, et un thrumbo est généralement F. La difficulté du monde et la variance par créature sont ignorées tant que cette option est active.
+9128	Nécessite un redémarrage du jeu.
+9129	Multiplicateur de vitesse des créatures
+9130	Bonus de vitesse que les créatures classées tirent de leur rang. S'applique uniquement aux créatures qui ne vous appartiennent pas (animaux, insectes, mécanoïdes, entités), jamais aux colons, aux pillards ni à vos créatures apprivoisées et mécas. 0,0 = aucun, 1,0 = par défaut (S = +20 %), 2,0 = double (S = +40 %)
+9131	Multiplicateur d'armure des créatures
+9132	Bonus d'armure que les créatures classées tirent de leur rang. S'applique uniquement aux créatures qui ne vous appartiennent pas (animaux, insectes, mécanoïdes, entités), jamais aux colons, aux pillards ni à vos créatures apprivoisées et mécas. 0,0 = aucun, 1,0 = par défaut (S = +30 % d'armure), 2,0 = double (S = +60 %)
+9133	Multiplicateur de santé des créatures
+9134	Bonus de santé que les créatures classées tirent de leur rang. S'applique uniquement aux créatures qui ne vous appartiennent pas (animaux, insectes, mécanoïdes, entités), jamais aux colons, aux pillards ni à vos créatures apprivoisées et mécas. 0,0 = santé vanilla, 1,0 = par défaut (S = x2,2), 2,0 = double (S = x3,4)
+9135	Multiplicateur de valeur marchande selon le rang des créatures
+9136	Contrôle le bonus de valeur marchande des créatures classées. 0,0 = aucun bonus, 1,0 = par défaut (SSS = 10x), 2,0 = bonus double (SSS = 19x)
+9137	Multiplicateur de valeur marchande selon le niveau des pions
+9138	Contrôle l'effet du niveau des pions sur leur valeur marchande. 0,0 = aucun bonus, 1,0 = par défaut (niveau élevé = 5x), 2,0 = bonus double (niveau élevé = 9x)
+9139	Rangs des ennemis en raid
+9140	Activer le classement des raids
+9141	Attribuer des rangs aux ennemis des raids selon la puissance du raid
+9142	Multiplicateur de points de raid
+9143	Plus bas = raids plus faibles. Réduisez-le si les ennemis sont trop forts pour votre colonie.
+9144	Plafonner les raids au rang S
+9145	Les raids normaux s'arrêtent au rang S (SS/SSS réservés aux événements spéciaux)
+9146	Rang de raid max
+9147	Rang maximum pouvant apparaître dans les raids normaux. Baissez-le si les pillards de haut rang vous submergent. SS/SSS sont toujours réservés aux quêtes et événements spéciaux.
+9148	Raids aléatoires classiques
+9149	Utiliser la variance chaotique classique : les raids peuvent être bien plus forts ou plus faibles que prévu. Plus excitant, mais peut submerger les jeunes colonies !
+9150	Rangs de raid adaptatifs
+9151	Limite le rang des ennemis à ±1 par rapport au pion le plus fort de votre colonie. Évite les ennemis de rang S dans une nouvelle colonie et les menaces de rang D en fin de partie. Désactivé par défaut.
+9152	XP des mécaniciens (Biotech)
+9153	Le mécanicien gagne de l'XP pour les victimes de ses mécas
+9154	Les mécaniciens gagnent de l'XP quand leurs mécas infligent des dégâts ou tuent des ennemis
+9155	Les mécas gagnent de l'XP de créature
+9156	Si désactivé, les mécanoïdes ne gagnent pas d'XP en combat, en tuant ou par les récompenses de quête. Ils reçoivent toujours un rang mais ne montent pas de niveau.
+9157	Répartit automatiquement tous les points de stats disponibles. Si une classe est attribuée, les points privilégient ses stats principales et secondaires. Sinon, ils sont répartis équitablement.
+9158	Répartition automatique des stats
+9159	Si activé, les points de stats sont répartis automatiquement à chaque niveau. Si une classe est attribuée, les points privilégient les stats principales et secondaires. Sinon, ils sont répartis équitablement.
+9160	Partage de l'XP des victimes
+9161	Partager l'XP des victimes entre les cartes
+9162	Si activé, les pions qui ont blessé un ennemi reçoivent l'XP de la victime même s'ils sont sur une autre carte. Sinon, seuls les pions sur la même carte que la victime la reçoivent. L'XP des mécaniciens n'est pas affectée.
+9163	Quêtes de la Guilde
+9164	Activer les quêtes de la Guilde
+9165	Quêtes de chasse quotidiennes avec des créatures classées et des récompenses
+9166	Fréquence des quêtes
+9167	Fréquence d'apparition des nouvelles quêtes de la Guilde
+9168	{0}x par jour
+9169	Tous les {0} jours
+9170	Quêtes disponibles max
+9171	Nombre maximum de quêtes de la Guilde en attente dans l'onglet Disponibles. De nouvelles quêtes n'apparaîtront pas tant que les anciennes ne sont pas acceptées ou expirées.
+9172	Rang de quête minimum
+9173	Les quêtes sous ce rang n'apparaîtront pas. Utile pour désencombrer l'onglet des quêtes à haut niveau.
+9174	Créatures d'élite
+9175	Afficher l'interface des créatures d'élite
+9176	Affiche les plaques de nom, barres de vie et effets de survol des créatures d'élite. Désactiver cette option supprime toutes les vérifications d'affichage à chaque image et améliore les performances.
+9177	Noms de traits colorés
+9178	Colore les noms des traits isekai selon leur rareté dans la fiche du personnage (or = archétype, violet = rare, vert = peu commun, rouge = malédiction). Désactivez pour des noms en blanc.
+9179	Liste noire de mods pour les créatures de quête
+9180	Exclut les créatures de certains mods des cibles de quête. Entrez des mots-clés séparés par des virgules correspondant au nom ou à l'ID du mod.
+9181	Exemple : « ayameduki, alpha animals » — les correspondances partielles fonctionnent. Consultez votre liste de mods pour le nom exact.
+9182	Exclusions intégrées (toujours actives) : entités du DLC Anomaly, invocations/constructions d'A RimWorld of Magic, larves, véhicules.
+9183	Liste blanche de mods pour les créatures de quête
+9184	Si renseignée, SEULES les créatures et cibles de prime des mods listés peuvent apparaître dans les chasses et primes. Entrez des mots-clés séparés par des virgules correspondant au nom ou à l'ID du mod. Laissez vide pour aucune restriction.
+9185	Exemple : « alpha animals, megafauna » — les correspondances partielles fonctionnent. Ajoutez « Core » pour autoriser aussi les créatures vanilla. La liste noire et les exclusions intégrées s'appliquent quand même.
+9186	Réinitialiser tous les multiplicateurs de stats
+9187	Réinitialiser la position de la fenêtre des stats
+9188	Fenêtre des stats recentrée.
+9189	Position de la fenêtre des stats
+9190	La fenêtre des stats peut être déplacée en cliquant-glissant sa partie haute. Sa position est enregistrée automatiquement. Utilisez le bouton ci-dessous pour la recentrer si besoin.
+9191	Bande originale Isekai
+9192	Musique personnalisée qui remplace celle de RimWorld. La musique des rituels et cérémonies n'est jamais remplacée.
+9193	Activer la BO Isekai
+9194	Ajoute la bande originale Isekai à la musique du jeu. Désactivez pour n'entendre que la musique d'origine de RimWorld.
+9195	Remplacer la musique vanilla
+9196	Activé : toutes les pistes viennent de la BO Isekai, combats compris. Désactivé : les pistes Isekai rejoignent la rotation calme de RimWorld et partagent le temps avec la musique d'origine, tandis que les pistes tendues de RimWorld accompagnent toujours les raids.
+9197	Volume de la BO Isekai
+9198	Anomaly et Odyssey remplacent toute la bande son par leur propre musique tant que leurs conditions sont actives. Passez outre pour que la BO Isekai continue.
+9199	Passer outre la musique d'Anomaly
+9200	Anomaly prend le contrôle de la bande son quand un voile gris est présent ou que le monolithe est activé, et tant que c'est le cas. Activez ceci pour que la BO Isekai joue malgré ces conditions. Désactivez pour entendre la musique d'horreur d'Anomaly.
+9201	Passer outre la musique d'Odyssey

@@ -1,0 +1,202 @@
+8913	Isekai
+8914	Statut
+8915	Guerrier
+8916	Mage
+8917	Rôdeur
+8918	Artisan
+8919	Meneur
+8920	Niveau
+8921	XP
+8922	Points de compétence
+8923	Choisissez votre classe
+8924	Ouvrir la constellation
+8925	{0} a atteint le niveau {1} !
+8926	Peau de fer
+8927	Maîtrise de la lame
+8928	Berserker
+8929	Coup critique
+8930	Inarrêtable
+8931	Méditation
+8932	Bouclier arcanique
+8933	Téléportation
+8934	Œil d'aigle
+8935	Dégainé rapide
+8936	Esquive
+8937	Célérité
+8938	Travail efficace
+8939	Maître artisan
+8940	Charisme
+8941	Maître négociateur
+8942	Régénération
+8943	Vitalité
+8944	Berserk
+8945	Hâte
+8946	Inspiration
+8947	Vol de vie
+8948	rage berserk
+8949	bouclier arcanique
+8950	hâte
+8951	inspiré
+8952	éveil isekai
+8953	+{0} XP
+8954	{0} monte de niveau !
+8955	{0} a atteint le niveau {1} ! Il reste {2} point(s) de compétence à dépenser.
+8956	{0} s'est éveillé en tant que {1} !
+8957	{0} a débloqué {1} !
+8958	Maîtrise
+8959	Stats
+8960	Constellation
+8961	Constellation — bientôt disponible !
+8962	Points de stats
+8963	● {0} points de stats disponibles
+8964	Rang global
+8965	Niveau {0} Rang {1}
+8966	Niveau {0}  •  Rang {1}
+8967	Points
+8968	Maj : +5  Ctrl : +20\nCtrl+Maj : +100
+8969	Maj :+5  Ctrl :+20
+8970	RÉPARTITION DES STATS
+8971	STATS AFFECTÉES
+8972	Répartit automatiquement tous les points disponibles proportionnellement aux stats actuelles.
+8973	Les stats de {0} ont été mises à jour !
+8974	FOR
+8975	DEX
+8976	VIT
+8977	INT
+8978	SAG
+8979	CHA
+8980	Force (FOR)
+8981	Dextérité (DEX)
+8982	Vitalité (VIT)
+8983	Intelligence (INT)
+8984	Sagesse (SAG)
+8985	Charisme (CHA)
+8986	Puissance physique et force brute.\n\nAffecte :\n• Dégâts au corps à corps\n• Capacité de charge\n• Vitesse de minage
+8987	Agilité et précision.\n\nAffecte :\n• Vitesse de déplacement\n• Vitesse des caravanes\n• Toucher et esquive au corps à corps (en niveaux de compétence)\n• Précision au tir (en niveaux de compétence)\n• Temps de visée\n• Dégâts à distance\n• Portée des armes
+8988	Constitution et résistance.\n\nAffecte :\n• Santé max et saignement\n• Seuil de choc de douleur\n• Guérison des blessures\n• Résistance toxique\n• Gain d'immunité\n• Dégâts subis\n• Armure naturelle (tranchant/contondant/chaleur)\n• Vitesse de repos\n• Vieillissement adulte (plus lent)\n• Limite de chaleur neurale (avec SAG, Royalty)
+8989	Acuité mentale et apprentissage.\n\nAffecte :\n• Vitesse de travail\n• Vitesse de recherche\n• Vitesse d'apprentissage\n• Vitesse de piratage\n• Qualité de fabrication\n• Sensibilité psychique (avec SAG)
+8990	Discernement et force mentale.\n\nAffecte :\n• Gain d'XP\n• Seuil de crise mentale\n• Gain de concentration en méditation\n• Qualité des soins\n• Réussite chirurgicale\n• Chance de dressage\n• Rendement de récolte animale\n• Récupération de chaleur neurale (Royalty)\n• Coût en psyconcentration (Royalty)\n• Sensibilité psychique (avec INT)\n• Limite de chaleur neurale (avec VIT, Royalty)
+8991	Influence sociale et prestance.\n\nAffecte :\n• Impact social\n• Capacité de négociation\n• Prix du commerce\n• Chance d'apprivoisement\n• Chance de lien\n• Chance de réussite d'arrestation
+8992	\n\n[RoM]\n• Régén. d'endurance\n• Recharge de puissance\n• Coût en endurance
+8993	\n\n[RoM]\n• Endurance max\n• Chi max (moine)
+8994	\n\n[RoM]\n• Mana max\n• Recharge magique\n• Énergie psionique max
+8995	\n\n[RoM]\n• Régén. de mana\n• Coût en mana
+8996	\n\n[RoM]\n• Durée d'invocation
+8997	Dégâts au corps à corps • Capacité de charge
+8998	Régén. de santé • Résistance aux dégâts • Armure • Vieillissement ralenti
+8999	Vitesse de déplacement • Précision • Esquive
+9000	Recherche • Vitesse de travail • Qualité de fabrication
+9001	Stabilité mentale • Méditation • Psysorts
+9002	Prix du commerce • Social • Apprivoisement
+9003	Attributs principaux
+9004	Performances de combat
+9005	Bonus passifs
+9006	Compétences actives
+9007	Capacités actives
+9008	Sorts magiques
+9009	Bientôt disponible
+9010	Aucune capacité débloquée pour l'instant
+9011	Les capacités seront débloquées grâce à
+9012	la progression de la constellation et la maîtrise de classe.
+9013	Compétences de {0}
+9014	Stats complètes de {0}
+9015	Capacités de {0}
+9016	ATQ
+9017	PRÉ
+9018	VIT
+9019	TRA
+9020	Puissance au corps à corps
+9021	Dérivée de la Force. Augmente les dégâts au corps à corps.
+9022	Robustesse
+9023	Dérivée de la Vitalité. Augmente la résistance aux dégâts et la durabilité.
+9024	Dérivée de la Dextérité. Augmente les chances d'esquive et l'agilité.
+9025	Dérivée de l'Intelligence. Augmente l'efficacité et la précision au travail.
+9026	Discernement
+9027	Dérivé de la Sagesse. Augmente les soins et la conscience spirituelle.
+9028	Prestance
+9029	Dérivée du Charisme. Augmente l'impact social et le leadership.
+9030	Dégâts au corps à corps
+9031	Capacité de charge
+9032	Vitesse de minage
+9033	Santé max
+9034	Régén. de santé
+9035	Vitesse de déplacement
+9036	Vitesse des caravanes
+9037	Vitesse de travail
+9038	Vitesse de recherche
+9039	Qualité de fabrication
+9040	Vitesse d'apprentissage
+9041	Vitesse de piratage
+9042	Résistance aux crises mentales
+9043	Gain en méditation
+9044	Impact social
+9045	Amélioration des prix
+9046	Mana max
+9047	Régén. de mana
+9048	Endurance max
+9049	Régén. d'endurance
+9050	Dégâts magiques (arcanes)
+9051	Dégâts de puissance
+9052	Recharge magique
+9053	Recharge de puissance
+9054	Coût en mana
+9055	Coût en endurance
+9056	Chi max (moine)
+9057	Énergie psionique max
+9058	Durée d'invocation
+9059	Durée des bonus
+9060	F
+9061	E
+9062	D
+9063	C
+9064	B
+9065	A
+9066	S
+9067	SS
+9068	SSS
+9069	Éveillé
+9070	Apprenti
+9071	Aventurier
+9072	Champion
+9073	Légende
+9074	Monarque
+9075	Suzerain
+9076	Calamité
+9077	Héros isekai
+9078	RANG
+9079	EXP
+9080	Répartir les stats
+9081	Nv{0}
+9082	NIVEAU SUPÉRIEUR !
+9083	Nv.{0}
+9084	Rang {0}
+9085	Nv.{0}  [{1}] {2}
+9086	Réglages d'Isekai Leveling
+9087	⚠ Remarque : la plupart des réglages nécessitent un redémarrage du jeu pour s'appliquer pleinement.
+9088	XP et niveaux
+9089	Multiplicateur d'XP
+9090	Points de compétence par niveau
+9091	Activer les notifications d'XP
+9092	Afficher un texte flottant quand les pions gagnent de l'XP
+9093	Activer les notifications de niveau
+9094	Afficher une lettre quand les pions montent de niveau
+9095	Utiliser un avis au lieu d'une lettre
+9096	Affiche un petit avis dans le coin au lieu d'une lettre pour les montées de niveau. Moins envahissant pour les montées fréquentes.
+9097	Niveau max
+9098	Valeur de stat max
+9099	Valeur maximale que peut atteindre une stat (FOR, VIT, DEX, etc.). Mettez 9999 pour illimité.
+9100	Niveau de départ des colons
+9101	Niveau de départ des nouveaux colons. Mettez 0 pour une génération aléatoire selon le rang (par défaut). Des valeurs plus élevées donnent une longueur d'avance à vos colons. À régler avant de commencer une partie.
+9102	Aléatoire (selon le rang)
+9103	Les nouveau-nés utilisent le tirage de rang
+9104	Si activé, les nouveau-nés tirent leur rang au hasard comme les autres pions au lieu de commencer au niveau 1 / rang F. Désactivé par défaut : les bébés commencent vierges et progressent avec l'XP.
+9105	Rang des créatures
+9106	Afficher le rang des créatures
+9107	Afficher le rang dans le panneau d'inspection des créatures
+9108	Exclure les animaux du classement
+9109	Si activé, les animaux n'ont ni rang ni bonus de stats liés au rang. Ils se comportent comme en vanilla.
+9110	Exclure les mécanoïdes du classement
+9111	Si activé, les mécanoïdes n'ont ni rang ni bonus de stats liés au rang. Ils se comportent comme en vanilla.
+9112	Exclure les entités d'Anomaly du classement
+9113	Si activé, les entités du DLC Anomaly (voleurs de regard, revenants, traînards, chimères, etc.) n'ont ni rang ni bonus de stats liés au rang. Elles se comportent comme en vanilla.
+9114	Conservation du rang des animaux apprivoisés
