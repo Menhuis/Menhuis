@@ -1,0 +1,159 @@
+1741	Vérification des trajets
+1742	Notre réglage par défaut est performant, mais les murs infranchissables et les portes verrouillées sont ignorés jusqu'à une vérification finale : si elle échoue, pas d'opportunité. Ces cas sont moins fréquents dans une base ouverte.\n\n« Recherche de chemin pendant la recherche » est lent, mais trouve forcément une opportunité s'il en existe une. Recommandé pour les petites colonies, les machines rapides, ou ceux qui veulent absolument des transports dans une base en montagne.
+1743	Selon distances et nombre de régions (vanilla)\nFPS : ★★★★  Opportunités : ★☆☆☆
+1744	Recherche de chemin une fois après la recherche (par défaut)\nFPS : ★★★☆  Opportunités : ★★★☆
+1745	Recherche de chemin pendant la recherche\nFPS : ★☆☆☆  Opportunités : ★★★★
+1746	Afficher l'onglet des réglages avancés d'opportunité...
+1747	<color=#dcffaf>départ</color>➡<color=#87f6f6>objet</color>
+1748	Si (<color=#dcffaf>départ</color>➡<color=#87f6f6>objet</color>) dépasse cette valeur, le transport est exclu.\n\n« Départ » est la position de départ du pion.\nSi un objet transportable est plus loin que cette valeur de la position de départ du pion, le transport est exclu.
+1749	<color=#d09b61>stockage</color>➡<color=#d46f68>tâche</color>
+1750	Si (<color=#d09b61>stockage</color>➡<color=#d46f68>tâche</color>) dépasse cette valeur, le transport est exclu.\n\nSi le stockage d'un objet transportable est plus loin que cette valeur de la position finale du pion, le transport est exclu.
+1751	<color=#dcffaf>départ</color>➡<color=#87f6f6>objet</color> : <color=#dcffaf>départ</color>➡<color=#d46f68>tâche</color>
+1752	Si (<color=#dcffaf>départ</color>➡<color=#87f6f6>objet</color> / <color=#dcffaf>départ</color>➡<color=#d46f68>tâche</color>) dépasse ce pourcentage, le transport est exclu.
+1753	<color=#d09b61>stockage</color>➡<color=#d46f68>tâche</color> : <color=#dcffaf>départ</color>➡<color=#d46f68>tâche</color>
+1754	Si (<color=#d09b61>stockage</color>➡<color=#d46f68>tâche</color> / <color=#dcffaf>départ</color>➡<color=#d46f68>tâche</color>) dépasse ce pourcentage, le transport est exclu.
+1755	<color=#dcffaf>départ</color>➡<color=#87f6f6>objet</color> + <color=#d09b61>stockage</color>➡<color=#d46f68>tâche</color> : <color=#dcffaf>départ</color>➡<color=#d46f68>tâche</color>
+1756	Ratio entre les « étapes supplémentaires » du nouveau trajet et le trajet d'origine.
+1757	<color=#dcffaf>départ</color>➡<color=#87f6f6>objet</color>➡<color=#d09b61>stockage</color>➡<color=#d46f68>tâche</color> : <color=#dcffaf>départ</color>➡<color=#d46f68>tâche</color>
+1758	Ratio entre le nouveau trajet et le trajet d'origine.
+1759	Pour comprendre ceci, activez <i>Mode développeur → icône d'inspection → Visibilité → Draw Regions</i>.\n\nL'exploration part de la région de départ et s'étend à toutes les régions voisines jusqu'à atteindre la région de destination. Ce réglage plafonne le nombre total de régions explorées, même celles dans la mauvaise direction.\n\nIl ne peut pas être calculé parfaitement à partir de la distance, car les régions varient en taille et en voisins. (Un couloir n'a qu'un avant et un arrière, donc on l'explore plus loin.)\nMais en terrain totalement dégagé, si un pion doit parcourir n=3 régions complètes de 12x12 (~36 cases), l'algorithme explorera 2(n^2+n)+1, soit 25 régions.
+1760	Zones de stockage
+1761	Modifier manuellement (ne sera pas mis à jour avec le mod)
+1762	Rapprocher les fournitures de construction supplémentaires
+1763	Rapprocher les ingrédients de commandes supplémentaires
+1764	Rapprocher les ressources supplémentaires depuis un stockage de même priorité
+1765	Nauséeux
+1766	Je me sens soudain si malade et fatigué... J'ai besoin de repos.
+1767	A fait un AVC
+1768	Je me suis soudain effondré et j'ai perdu le contrôle. J'ai mal partout, que s'est-il passé ?
+1769	Trou noir
+1770	J'ai soudain tout oublié, ce n'est pas bon signe.
+1771	poing gauche
+1772	poing droit
+1773	dard toxique
+1774	dard brûlant
+1775	venin paralysant
+1776	dard toxique supérieur
+1777	{0} a été poignardé à mort par un dard.
+1778	{0} a été poignardé à mort avec un dard.
+1779	extraire du sable
+1780	Extraire des morceaux de sable.
+1781	extraire de la glace
+1782	Extraire des morceaux de glace.
+1783	thalassophobie
+1784	Je ne veux pas savoir ce qui rôde en dessous.
+1785	a mangé du poisson cru
+1786	J'ai dû manger du poisson cru. On devrait cuisiner ce genre de nourriture avant de la manger, ou au moins ajouter du riz.
+1787	a mangé un gastéropode cru
+1788	J'ai dû manger un gastéropode cru. On devrait cuisiner ce genre de nourriture avant de la manger, ou au moins ajouter du sel.
+1789	jolie eau
+1790	La belle eau bleue me détend.
+1791	Délice de crabe
+1792	Je n'arrive pas à croire qu'on puisse avoir du vrai crabe sur cette planète. Ça a illuminé ma journée.
+1793	A mangé du gras
+1794	Des morceaux de gras dans mon assiette au lieu de vraie viande... Au moins, c'était savoureux.
+1795	Retourne à l'eau.
+1796	Dépérit.
+1797	pinces
+1798	patte
+1799	nageoire avant gauche
+1800	nageoire
+1801	nageoire avant droite
+1802	nageoire arrière gauche
+1803	nageoire arrière droite
+1804	antenne gauche
+1805	antenne droite
+1806	patte médiane gauche
+1807	patte médiane droite
+1808	essaim central
+1809	essaim extérieur
+1810	première griffe de la patte avant gauche
+1811	deuxième griffe de la patte avant gauche
+1812	troisième griffe de la patte avant gauche
+1813	quatrième griffe de la patte avant gauche
+1814	cinquième griffe de la patte avant gauche
+1815	première griffe de la patte avant droite
+1816	deuxième griffe de la patte avant droite
+1817	troisième griffe de la patte avant droite
+1818	quatrième griffe de la patte avant droite
+1819	cinquième griffe de la patte avant droite
+1820	première griffe de la patte arrière gauche
+1821	deuxième griffe de la patte arrière gauche
+1822	troisième griffe de la patte arrière gauche
+1823	quatrième griffe de la patte arrière gauche
+1824	cinquième griffe de la patte arrière gauche
+1825	première griffe de la patte arrière droite
+1826	deuxième griffe de la patte arrière droite
+1827	troisième griffe de la patte arrière droite
+1828	quatrième griffe de la patte arrière droite
+1829	cinquième griffe de la patte arrière droite
+1830	nageoire caudale
+1831	branchie gauche
+1832	branchie droite
+1833	nageoire pectorale gauche
+1834	nageoire pectorale droite
+1835	nageoire pelvienne gauche
+1836	nageoire pelvienne droite
+1837	nageoire dorsale
+1838	nageoire anale
+1839	aile gauche
+1840	aile droite
+1841	trompe
+1842	œil latéral antérieur gauche
+1843	œil latéral antérieur droit
+1844	œil médian antérieur gauche
+1845	œil médian antérieur droit
+1846	œil latéral postérieur gauche
+1847	œil latéral postérieur droit
+1848	œil médian postérieur gauche
+1849	œil médian postérieur droit
+1850	deuxième patte médiane gauche
+1851	deuxième patte médiane droite
+1852	raie manta
+1853	nageoire gauche
+1854	nageoire droite
+1855	élytre gauche
+1856	élytre droit
+1857	faux avant gauche
+1858	faux avant droite
+1859	premier tentacule
+1860	deuxième tentacule
+1861	troisième tentacule
+1862	quatrième tentacule
+1863	cinquième tentacule
+1864	sixième tentacule
+1865	septième tentacule
+1866	huitième tentacule
+1867	poisson
+1868	nageoire caudale droite
+1869	nageoire caudale gauche
+1870	aileron gauche
+1871	aileron droit
+1872	oreille gauche
+1873	oreille droite
+1874	patte avant gauche
+1875	patte avant droite
+1876	patte arrière gauche
+1877	patte arrière droite
+1878	griffe avant gauche
+1879	griffe avant droite
+1880	première nageoire dorsale
+1881	seconde nageoire dorsale
+1882	centre de l'essaim
+1883	fabriquer des blocs de sable
+1884	Casser des morceaux de sable en blocs de sable.
+1885	zone d'extraction de sable
+1886	Un endroit pour extraire des morceaux de sable du terrain.
+1887	zone d'extraction de glace
+1888	Un endroit pour extraire des morceaux de glace du terrain.
+1889	pompe à magma
+1890	Refroidit très lentement la lave et le magma voisins en leur prenant leur chaleur, les transformant en pierre utilisable. N'affecte pas la lave ou le magma profonds.
+1891	peau de requin
+1892	Peau de requin. Résistante, mais isole mal.
+1893	peau de baleine
+1894	Cuir de baleine. Résistant au combat, mais isole peu.
+1895	nourriture pour poissons
+1896	Nourriture pour poissons faite d'un mélange de viande et de végétaux. Moins efficace que les croquettes, mais ne se détériore pas dans l'eau. Les humains peuvent en manger, mais ils détestent vraiment, vraiment ça.
+1897	fabriquer de la nourriture pour poissons
+1898	Fabriquer de la nourriture pour poissons en mélangeant viande crue et végétaux.
+1899	Fabrique de la nourriture pour poissons.

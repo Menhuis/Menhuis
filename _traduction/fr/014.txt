@@ -1,0 +1,155 @@
+1586	amas de cyllen fané
+1587	Un groupe dense de feuillage extraterrestre bulbeux qui pulsait lentement, comme un battement de cœur. Désormais mort et flétri.
+1588	arbre phorax fané
+1589	Une formation étrange et imposante qui ressemble vaguement à un champignon géant. Désormais morte et flétrie.
+1590	arbre xyril fané
+1591	Une structure arborescente fanée qui réfractait la lumière en couleurs impossibles. Désormais morte et flétrie.
+1592	arbre myrlox fané
+1593	Une excroissance robuste et tordue qui ressemble davantage à du muscle pétrifié qu'à du bois. Désormais morte et flétrie.
+1594	Le point de largage a été déplacé.
+1595	Point de largage
+1596	Désigne un endroit où les vaisseaux marchands larguent leurs marchandises
+1597	Arrêter le travail des pions dans la carrière au-delà du pourcentage défini.
+1598	Arrêter à {0} % de capacité
+1599	Ticks de minage de base
+1600	Variance maximale en ticks
+1601	Temps de base (en ticks) par opération de minage
+1602	Plus ce nombre est élevé, plus la compétence de minage du pion influe sur le temps de minage
+1603	Pierre exploitable en carrière
+1604	Fertilité du sol récupéré
+1605	Contrôle la fertilité du sol récupéré.
+1606	Placer n'importe où
+1607	Permet de placer des carrières sans tenir compte des ressources exploitables.
+1608	Limité à
+1609	carrière moyenne
+1610	Une fosse de taille moyenne pour extraire des ressources enfouies depuis longtemps.
+1611	sol de carrière
+1612	terre
+1613	Vanilla Textures Expanded
+1614	Mode d'affichage des boutons de menu
+1615	Icônes et texte (nouveau)
+1616	Icônes si possible (vanilla)
+1617	Texte uniquement (classique)
+1618	Général
+1619	Tainted Renaming
+1620	Empêcher l'abattage
+1621	Empêche cet animal d'être abattu via la désignation d'abattage et le système d'abattage automatique.
+1622	multiplicateur de santé de base
+1623	Multiplicateur de santé de base de cet animal dû à ses gènes.
+1624	étincelle
+1625	étouffe les flammes.
+1626	éteint les incendies voisins.
+1627	s'éteint.
+1628	Cette fonctionnalité optionnelle ajoute tous les patchs nécessaires au fonctionnement du système de gènes animaux.
+1629	brûlure permanente
+1630	mineur, brûlures en cours
+1631	modéré, brûlures en cours
+1632	grave, brûlures en cours
+1633	bandé
+1634	soigné
+1635	cicatrice de brûlure acide
+1636	Corrodé
+1637	lumière suffisante
+1638	faible luminosité
+1639	très faible luminosité
+1640	manque de soleil
+1641	manque extrême de nourriture
+1642	initial-caché
+1643	critique
+1644	combattre les incendies
+1645	éteindre
+1646	Compact Hediffs
+1647	Sélectionnez un pion en jeu pour voir un aperçu.
+1648	Activé
+1649	Augmentations en ligne
+1650	Les augmentations qui remplacent une partie du corps sont affichées dans son nom
+1651	Mettre en italique les parties du corps manquantes
+1652	Surlignage des lignes
+1653	Surligner une ligne sur deux (comme en vanilla)
+1654	Séparateur (vertical)
+1655	Tracer un séparateur vertical entre les parties du corps et leurs affections
+1656	Séparateur (horizontal)
+1657	Tracer un séparateur horizontal entre les parties du corps
+1658	Séparateur (interne)
+1659	Tracer un séparateur horizontal entre chaque affection
+1660	Séparateurs mode nuit
+1661	Les séparateurs sont noirs au lieu de gris
+1662	Barres de santé
+1663	Afficher des barres de santé pour les parties du corps
+1664	Position des barres de santé
+1665	Positionnement des barres de santé
+1666	Trier par priorité de soins
+1667	Trier les affections d'une partie du corps par priorité de soins
+1668	Icônes de saignement personnalisées
+1669	Des icônes de saignement adaptées à la gravité remplacent celle de vanilla
+1670	Icônes de qualité de soins personnalisées
+1671	Des icônes adaptées à la qualité des soins remplacent celle de vanilla
+1672	Gestion personnalisée de la perte de sang
+1673	Affichage spécial de la perte de sang (couleur selon la gravité, clignotement selon la vitesse)
+1674	Augmenter la largeur de l'onglet santé de
+1675	Augmenter la hauteur de l'onglet santé de
+1676	Barres de gravité/immunité
+1677	Afficher une barre de progression pour la gravité/l'immunité des affections
+1678	Désactivé
+1679	De gauche à droite
+1680	Des bords vers le centre
+1681	Du centre vers les bords
+1682	Une seule barre qui progresse de gauche à droite
+1683	Deux barres partant des bords qui se rejoignent au centre à 100 %
+1684	Deux barres partant du centre qui atteignent les bords à 100 %
+1685	Position des barres de gravité
+1686	Positionnement des barres de gravité
+1687	Textures des barres
+1688	Les barres sélectionnées utilisent une texture.
+1689	Barres de gravité à contraste élevé
+1690	Les barres de gravité/immunité utilisent des couleurs contrastées (vert = bien, rouge = mal)
+1691	Afficher les barres de soins cumulés
+1692	Afficher des barres de progression pour les affections qui nécessitent une certaine qualité de soins cumulée pour guérir
+1693	Afficher les barres de progression cachées
+1694	Afficher des barres de progression pour les affections dont la progression est cachée dans RimWorld vanilla
+1695	Au-dessus
+1696	Derrière
+1697	En dessous
+1698	La barre sera au-dessus du texte
+1699	La barre sera derrière le texte
+1700	La barre sera en dessous du texte
+1701	Gunplay
+1702	Activer les traînées
+1703	Afficher de longues traînées derrière les projectiles.
+1704	Activer les sons
+1705	Change les sons de tir et d'impact de certaines armes. Peut nécessiter un redémarrage.
+1706	Activer les animations d'armes
+1707	Anime les armes comme les miniguns et les arcs, ainsi que le mouvement des armes quand les pions ratent leur cible.
+1708	Activer les effets
+1709	Affiche des effets visuels quand les projectiles touchent leur cible.
+1710	Vitesse des projectiles
+1711	Modifie la vitesse de tous les projectiles selon le pourcentage indiqué.
+1712	traînée de projectile
+1713	Pick Up And Haul n'est pas installé
+1714	PUAH est facultatif, mais améliore ce mod s'il est installé.
+1715	{ORIGINAL} en allant vers {DESTINATION}.
+1716	{ORIGINAL} efficacement, en allant vers {DESTINATION}.
+1717	{ORIGINAL}, en se rapprochant de {DESTINATION}.
+1718	{ORIGINAL} efficacement, plus près de {DESTINATION}.
+1719	{ORIGINAL}.
+1720	{ORIGINAL} efficacement.
+1721	Transports opportunistes
+1722	<color=#999999>« </color><color=#87f6f6>... en allant vers ...</color><color=#999999> »\n\nTransporter en allant vers une tâche est une fonction vanilla, donc généralement compatible avec tous les mods. Certains mods de stockage utilisent des délais et sont donc exclus par défaut.\n\nNous ignorons les opportunités en cas de saignement ou de formation de caravane.</color>
+1723	Réglages avancés
+1724	Vanilla, Par défaut, Recherche de chemin<color=#999999> : ratios de distance maximum (voir infobulles).</color>
+1725	Vanilla<color=#999999> : distances/ratios maximum pour limiter les opportunités au profit des performances.</color>\nPar défaut, Recherche de chemin<color=#999999> : limites souples servant d'heuristique de performance.</color>
+1726	Vanilla uniquement<color=#999999> : nombre maximum de régions explorées (plus rapide que la recherche de chemin, mais distance variable ; voir infobulle).</color>
+1727	Fournitures et ingrédients
+1728	<color=#999999>« </color><color=#87f6f6>... plus près de ...</color><color=#999999> »\n\nUn pion trouve la ressource la plus proche, qui attend parfois d'être livrée à un stockage près du lieu de travail. En s'en occupant d'abord, le pion peut prendre du surplus.</color>
+1729	<color=#999999>Si une ressource est déjà stockée, le pion n'économise pas de trajet à un transporteur dédié, mais peut quand même prendre du surplus qui accélérera son travail futur.</color>
+1730	Pick Up And Haul+
+1731	Améliorations et intégrations
+1732	Pick Up And Haul\n\n<color=#999999>Les pions déchargent une fois à chaque destination, de la plus proche à la plus lointaine.\n\nLes destinations de transport sont mises en cache pour améliorer les performances.</color>\n\nTransports opportunistes\n\n<color=#999999>Ramasser et décharger tout l'inventaire d'un pion ne dépassera jamais les critères « opportunistes ».</color>\n\nFournitures et ingrédients\n\n<color=#999999>Les pions qui transportent des fournitures ou ingrédients supplémentaires vers un stockage plus proche prendront aussi d'autres objets, sauf en cas de saignement.</color>
+1733	Case occupée
+1734	Trop loin
+1735	Dépose
+1736	Activer/désactiver tout le mod sans redémarrer.\nUtile pour diagnostiquer les problèmes.
+1737	Utiliser et améliorer Pick Up And Haul
+1738	Détails dans l'onglet si activé.
+1739	Afficher les détours en couleur
+1740	Les trajets d'origine sont en rouge, les nouveaux trajets opportunistes en vert.\n\nLes trajets d'origine vers les ingrédients/fournitures sont en magenta, les nouveaux trajets optimaux en cyan.\n\nLes trajets jaunes sont des alternatives de déchargement rejetées quand la case d'origine est devenue occupée.\n\n(Synchronisé avec l'option vanilla <i>Mode développeur → icône d'inspection → Visibilité → Draw Opportunistic Jobs</i>.)
