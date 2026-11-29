@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MHParalisisBite.label>morsure paralysante</MHParalisisBite.label>
+  <MHPoisonCut.label>entaille empoisonnée</MHPoisonCut.label>
+  <MHPoisonStab.label>estoc</MHPoisonStab.label>
+  <MHPoisonStab.deathMessage>{0} a été poignardé à mort.</MHPoisonStab.deathMessage>
+  <MHPoisonBlunt.label>coup empoisonné</MHPoisonBlunt.label>
+  <MHPoisonBullet.label>balle</MHPoisonBullet.label>
+  <MHPoisonBullet.deathMessage>{0} a été abattu.</MHPoisonBullet.deathMessage>
+  <MHParalisisCut.label>entaille paralysante</MHParalisisCut.label>
+  <MHParalisisBlunt.label>coup paralysant</MHParalisisBlunt.label>
+  <MHParalisisBullet.label>balle</MHParalisisBullet.label>
+  <MHParalisisBullet.deathMessage>{0} a été abattu.</MHParalisisBullet.deathMessage>
+  <MHWaterCut.label>entaille</MHWaterCut.label>
+  <MHWaterBlunt.label>coup</MHWaterBlunt.label>
+  <MHWaterBullet.label>balle</MHWaterBullet.label>
+  <MHWaterBullet.deathMessage>{0} a été abattu.</MHWaterBullet.deathMessage>
+  <MHIceCut.label>entaille</MHIceCut.label>
+  <MHIceBlunt.label>coup</MHIceBlunt.label>
+  <MHIceBullet.label>balle</MHIceBullet.label>
+  <MHIceBullet.deathMessage>{0} a été abattu.</MHIceBullet.deathMessage>
+  <MHPoisonBurst.label>explosion de poison</MHPoisonBurst.label>
+  <MHParaBurst.label>explosion paralysante</MHParaBurst.label>
+  <MHIceBurst.label>explosion de glace</MHIceBurst.label>
+  <MHMudBurst.label>explosion de boue</MHMudBurst.label>
+  <MHSilentExplosion.label>bouffée</MHSilentExplosion.label>
+  <MHFlashStun.label>flash</MHFlashStun.label>
+  <MHFlashStun.deathMessage>{0} est mort dans une explosion.</MHFlashStun.deathMessage>
+</LanguageData>

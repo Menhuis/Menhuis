@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Ability_Valstrax_JetSpinSlash.label>Balayage d'ailes tournoyant</GCF_Ability_Valstrax_JetSpinSlash.label>
+  <GCF_Ability_Valstrax_JetSpinSlash.description>Allume les tuyères des ailes pour faire tournoyer le corps à pleine vitesse sur un cercle complet, balayant tout ce qui est à portée de l'aile-lance déployée.</GCF_Ability_Valstrax_JetSpinSlash.description>
+  <GCF_Ability_Valstrax_JetSpinSlash.verbProperties.label>Balayage d'ailes tournoyant</GCF_Ability_Valstrax_JetSpinSlash.verbProperties.label>
+  <GCF_Ability_Valstrax_DragonCannon.label>Canon d'énergie draconique</GCF_Ability_Valstrax_DragonCannon.label>
+  <GCF_Ability_Valstrax_DragonCannon.description>Retourne les deux ailes vers l'avant et ouvre tous les évents des ailes-lances vers la proie, libérant un barrage brûlant d'énergie draconique écarlate condensée.</GCF_Ability_Valstrax_DragonCannon.description>
+  <GCF_Ability_Valstrax_DragonCannon.verbProperties.label>Canon d'énergie draconique</GCF_Ability_Valstrax_DragonCannon.verbProperties.label>
+  <GCF_Ability_Valstrax_JetWingThrust.label>Ruée propulsée</GCF_Ability_Valstrax_JetWingThrust.label>
+  <GCF_Ability_Valstrax_JetWingThrust.description>Replie les deux ailes-lances vers l'arrière en un cône effilé et allume les six évents, fusant droit devant à vitesse supersonique comme une traînée écarlate.</GCF_Ability_Valstrax_JetWingThrust.description>
+  <GCF_Ability_Valstrax_JetWingThrust.verbProperties.label>Ruée propulsée</GCF_Ability_Valstrax_JetWingThrust.verbProperties.label>
+  <GCF_Ability_Valstrax_CometAmbush.label>Comète</GCF_Ability_Valstrax_CometAmbush.label>
+  <GCF_Ability_Valstrax_CometAmbush.description>S'élève dans la haute atmosphère sur deux traînées flamboyantes, tourne en cercle très haut comme un présage de calamité, puis pique droit vers le sol comme une comète écarlate.</GCF_Ability_Valstrax_CometAmbush.description>
+  <GCF_Ability_Valstrax_CometAmbush.verbProperties.label>Comète</GCF_Ability_Valstrax_CometAmbush.verbProperties.label>
+  <GCF_Ability_Valstrax_SkyDiveSlam.label>Plongeon fracassant</GCF_Ability_Valstrax_SkyDiveSlam.label>
+  <GCF_Ability_Valstrax_SkyDiveSlam.description>En vol, oriente ses deux ailes-lances flamboyantes en un coin delta supersonique et fond en diagonale sur une proie au sol, fendant la terre d'une onde de choc des deux ailes-lances à l'impact.</GCF_Ability_Valstrax_SkyDiveSlam.description>
+  <GCF_Ability_Valstrax_SkyDiveSlam.verbProperties.label>Plongeon fracassant</GCF_Ability_Valstrax_SkyDiveSlam.verbProperties.label>
+</LanguageData>

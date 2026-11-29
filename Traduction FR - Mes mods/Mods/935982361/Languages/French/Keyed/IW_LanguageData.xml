@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <IW.ClickToDropTip>Le produit est actuellement apporté en zone de stockage. Cliquez pour le déposer au sol.</IW.ClickToDropTip>
+  <IW.ClickToTakeToStockpileTip>Le produit est actuellement déposé au sol. Cliquez pour l'apporter en zone de stockage.</IW.ClickToTakeToStockpileTip>
+  <IW.CopyJustBillsTip>Copier seulement cette commande</IW.CopyJustBillsTip>
+  <IW.BreakLinkToOtherBillsTip>Rompre le lien avec les autres commandes</IW.BreakLinkToOtherBillsTip>
+  <IW.TakeToLabel>Apporter à</IW.TakeToLabel>
+  <IW.BestLabel>Meilleure</IW.BestLabel>
+  <IW.NullLabel>null</IW.NullLabel>
+  <IW.RenameBillTip>Renommer la commande (laisser vide pour réinitialiser)</IW.RenameBillTip>
+  <IW.BillsLabel>Commandes</IW.BillsLabel>
+  <IW.NoColRestrictionLabel>Aucune restriction de colon</IW.NoColRestrictionLabel>
+  <IW.RestrictToLabel>Réserver à</IW.RestrictToLabel>
+  <IW.RestrictJobToSpecificColonistTip>Réserver la tâche à un colon précis</IW.RestrictJobToSpecificColonistTip>
+  <IW.CrafterWillToSpecificStockpileTip>L'artisan apportera le produit final à la zone de stockage indiquée</IW.CrafterWillToSpecificStockpileTip>
+  <IW.CopyFilterButton>Copier le filtre</IW.CopyFilterButton>
+  <IW.CopyFilterTip>Copier les réglages du filtre d'ingrédients, pour les coller dans un filtre correspondant</IW.CopyFilterTip>
+  <IW.PasteFilterButton>Coller le filtre</IW.PasteFilterButton>
+  <IW.RenameTip>Cliquez pour saisir une valeur au clavier</IW.RenameTip>
+  <IW.CountOnStockpilesText>Compter dans toutes les zones de stockage</IW.CountOnStockpilesText>
+  <IW.CountInText>Compter dans</IW.CountInText>
+  <IW.WillCountTowardsTargetTip>Seuls les objets de la zone de stockage indiquée comptent pour l'objectif.</IW.WillCountTowardsTargetTip>
+  <IW.CountedItemsFilter>Filtre des objets comptés :</IW.CountedItemsFilter>
+  <IW.HitPointsTip>Seuls les objets dans la plage de points de vie indiquée comptent pour l'objectif</IW.HitPointsTip>
+  <IW.QualityTip>Seuls les objets dans la plage de qualité indiquée comptent pour l'objectif</IW.QualityTip>
+  <IW.MatchInputIngredientsText>Correspondre aux ingrédients</IW.MatchInputIngredientsText>
+  <IW.IngredientsTip>Seuls les objets faits d'ingrédients du filtre d'ingrédients (colonne de droite) comptent pour l'objectif</IW.IngredientsTip>
+  <IW.CountCorpseClothesLabel>Compter les vêtements des cadavres</IW.CountCorpseClothesLabel>
+  <IW.CountCorpseClothesDesc>Inclure les vêtements portés par les cadavres dans le décompte</IW.CountCorpseClothesDesc>
+  <IW.CountAwayLabel>Compter les absents</IW.CountAwayLabel>
+  <IW.CountAwayDesc>Compter aussi les objets des colons ou animaux partis en caravane, dans des capsules de transport, des caissons de cryosommeil ou autrement indisponibles</IW.CountAwayDesc>
+  <IW.OutputFilterLabel>Compter des objets supplémentaires</IW.OutputFilterLabel>
+  <IW.OutputFilterTitle>Compter aussi ces produits :</IW.OutputFilterTitle>
+  <IW.CountInstalledLabel>Compter les objets installés</IW.CountInstalledLabel>
+  <IW.CountInstalledDesc>Compter aussi les objets installés comme bâtiments</IW.CountInstalledDesc>
+  <IW.OpenPreviousBillTip>Ouvrir la commande précédente de l'établi</IW.OpenPreviousBillTip>
+  <IW.OpenNextBillTip>Ouvrir la commande suivante de l'établi</IW.OpenNextBillTip>
+  <IW.DoUntilXText>Faire jusqu'à X</IW.DoUntilXText>
+  <IW.ChangeLinkedBillModeText>Utilisez Détails pour changer le mode de commande liée</IW.ChangeLinkedBillModeText>
+  <IW.CopyAllLabel>Tout copier</IW.CopyAllLabel>
+  <IW.CopyAllTip>Copier toutes les commandes de cet établi</IW.CopyAllTip>
+  <IW.PasteAllLabel>Tout coller</IW.PasteAllLabel>
+  <IW.Paste>Coller</IW.Paste>
+  <IW.PasteAllTip>Coller ici la ou les commandes copiées comme nouvelles commandes.</IW.PasteAllTip>
+  <IW.PasteLinkLabel>Coller avec lien</IW.PasteLinkLabel>
+  <IW.PasteLinkTip>Coller la ou les commandes copiées et les lier aux originales. Les changements seront répercutés sur toutes les commandes liées.</IW.PasteLinkTip>
+  <IW.FoundOldBillText>Ancienne commande trouvée</IW.FoundOldBillText>
+  <IW.MigratingToNewFormat>migration vers le nouveau format</IW.MigratingToNewFormat>
+  <IW.AutoOpenBillTabLabel>Ouvrir automatiquement les onglets commandes et stockage</IW.AutoOpenBillTabLabel>
+  <IW.AutoOpenBillTabDesc>Quand un établi (ou une zone de stockage) est sélectionné, son onglet commandes (ou stockage) s'ouvre immédiatement</IW.AutoOpenBillTabDesc>
+  <IW.ShowItemCountInFilterLabel>Afficher le nombre d'objets dans le filtre</IW.ShowItemCountInFilterLabel>
+  <IW.ShowItemCountInFilterDesc>Affiche le nombre d'objets dans l'onglet ingrédients des détails de commande</IW.ShowItemCountInFilterDesc>
+  <IW.EnableDragToReorder>Glisser pour réordonner les commandes</IW.EnableDragToReorder>
+  <IW.EnableDragToReorderDesc>Si cela entre en conflit avec d'autres mods, vous pouvez désactiver le réordonnancement par glisser dans l'aperçu de l'établi</IW.EnableDragToReorderDesc>
+  <IW.PasteBillSettings>Coller tous les réglages (sauf le produit) de la commande copiée dans celle-ci</IW.PasteBillSettings>
+  <IW.MirrorSuspendedStatus>Synchroniser la suspension</IW.MirrorSuspendedStatus>
+  <IW.MirrorSuspendedStatusDesc>Si activé, quand une commande liée est suspendue ou reprise, toutes les commandes liées prennent le même statut. (Remarque : activer ce réglage déclenche la synchronisation de toutes les tâches liées)</IW.MirrorSuspendedStatusDesc>
+  <IW.DropOnFloorByDefault>Déposer au sol par défaut</IW.DropOnFloorByDefault>
+  <IW.DropOnFloorByDefaultDesc>Les nouvelles commandes seront réglées sur « Déposer au sol » au lieu de « Apporter à la meilleure zone de stockage ».</IW.DropOnFloorByDefaultDesc>
+  <IW.ShowExtraUIButtons>Afficher des boutons d'interface supplémentaires</IW.ShowExtraUIButtons>
+  <IW.ShowExtraUIButtonsDesc>Affiche des boutons pour saisir au clavier les valeurs « quantité visée » et « niveau de reprise » dans les détails de commande. Désactivez si un mod ou une langue décale ces boutons.</IW.ShowExtraUIButtonsDesc>
+  <IW.CountOutsideStockpiles>Compter les ressources hors des zones de stockage</IW.CountOutsideStockpiles>
+  <IW.CountOutsideStockpilesDesc>Un bug du jeu vanilla empêche de compter les « ressources » (repas, médicaments...) hors des zones de stockage. Activez cette option pour le corriger, ou désactivez-la si un autre mod s'en charge.</IW.CountOutsideStockpilesDesc>
+  <IW.CountCarriedByNonHumans>Compter les ressources portées par des non-humains</IW.CountCarriedByNonHumans>
+  <IW.CountCarriedByNonHumansDesc>Un bug du jeu vanilla empêche de compter les « ressources » (repas, médicaments...) portées par des non-humains, comme les animaux ou mécas de transport, ou les animaux partis en caravane. Activez cette option pour le corriger.</IW.CountCarriedByNonHumansDesc>
+  <IW.WorkbenchRestrictionLabel>Restreindre l'établi</IW.WorkbenchRestrictionLabel>
+  <IW.WorkbenchRestrictionDesc>Appliquer la restriction de cette commande à toutes les commandes de l'établi</IW.WorkbenchRestrictionDesc>
+  <IW.CountInventory>Compter l'inventaire (compatibilité Pick Up And Haul)</IW.CountInventory>
+  <IW.CountInventoryDesc>Compter les objets dans l'inventaire des pions ou portés par eux. Option de compatibilité avec Pick Up And Haul.</IW.CountInventoryDesc>
+</LanguageData>

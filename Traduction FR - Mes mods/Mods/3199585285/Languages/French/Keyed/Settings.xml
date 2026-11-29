@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BetterAutocastVPE.AutocastIntervalDrafted.Description>Intervalle de lancement automatique en mobilisation (psysorts patchés uniquement)</BetterAutocastVPE.AutocastIntervalDrafted.Description>
+  <BetterAutocastVPE.AutocastIntervalDrafted>Intervalle de lancement automatique en mobilisation : {0} ticks</BetterAutocastVPE.AutocastIntervalDrafted>
+  <BetterAutocastVPE.AutocastIntervalUndrafted.Description>Intervalle de lancement automatique hors mobilisation (psysorts patchés uniquement)</BetterAutocastVPE.AutocastIntervalUndrafted.Description>
+  <BetterAutocastVPE.AutocastIntervalUndrafted>Intervalle de lancement automatique hors mobilisation : {0} ticks</BetterAutocastVPE.AutocastIntervalUndrafted>
+  <BetterAutocastVPE.BlockedJobs.defNameExplanation>Le defName du JobDef</BetterAutocastVPE.BlockedJobs.defNameExplanation>
+  <BetterAutocastVPE.BlockedJobs.DisableAll.Confirmation>&lt;b&gt;Vraiment tout décocher ?&lt;/b&gt;</BetterAutocastVPE.BlockedJobs.DisableAll.Confirmation>
+  <BetterAutocastVPE.BlockedJobs.DisableAll>Tout décocher</BetterAutocastVPE.BlockedJobs.DisableAll>
+  <BetterAutocastVPE.BlockedJobs.EnableAll.Confirmation>&lt;b&gt;Vraiment tout cocher ?&lt;/b&gt;</BetterAutocastVPE.BlockedJobs.EnableAll.Confirmation>
+  <BetterAutocastVPE.BlockedJobs.EnableAll>Tout cocher</BetterAutocastVPE.BlockedJobs.EnableAll>
+  <BetterAutocastVPE.BlockedJobs.Explanation>Gérer les tâches qui ne doivent pas être interrompues par le lancement automatique.</BetterAutocastVPE.BlockedJobs.Explanation>
+  <BetterAutocastVPE.BlockedJobs.Manager.Explanation>Une liste de tous les JobDefs, avec une option pour indiquer s'ils ne doivent &lt;b&gt;&lt;i&gt;pas&lt;/i&gt;&lt;/b&gt; être interrompus par le lancement automatique.</BetterAutocastVPE.BlockedJobs.Manager.Explanation>
+  <BetterAutocastVPE.BlockedJobs.Nonexistent.Explanation>JobDefs qui n'existent plus mais sont toujours configurés.\nParce qu'ils viennent de mods désinstallés, ont été retirés par des mises à jour, etc.\nIls peuvent être conservés sans problème ou nettoyés ici.</BetterAutocastVPE.BlockedJobs.Nonexistent.Explanation>
+  <BetterAutocastVPE.BlockedJobs.reportStringExplanation>Le reportString du JobDef</BetterAutocastVPE.BlockedJobs.reportStringExplanation>
+  <BetterAutocastVPE.BlockedJobs>Tâches bloquées</BetterAutocastVPE.BlockedJobs>
+  <BetterAutocastVPE.CastDrafted>Lancer en mobilisation</BetterAutocastVPE.CastDrafted>
+  <BetterAutocastVPE.CastUndrafted>Lancer hors mobilisation</BetterAutocastVPE.CastUndrafted>
+  <BetterAutocastVPE.Clarification>« À portée » ci-dessous tient compte des zones autorisées hors mobilisation, mais les ignore en mobilisation.\n\nLes cibles interdites sont ignorées sauf en mobilisation.\nCela inclut la vérification qu'elles sont dans les zones autorisées ou réservées par un pion.\n\nTous les psysorts vérifient que la cible est valide selon les règles normales avant le lancement.\n\nTous les psysorts qui ciblent des pions sans hediffs précis vérifient aussi que le lancement ne sera pas considéré comme une action hostile.</BetterAutocastVPE.Clarification>
+  <BetterAutocastVPE.DebugLog>Journaliser les messages de débogage du lancement automatique.</BetterAutocastVPE.DebugLog>
+  <BetterAutocastVPE.IgnoredMentalStates.defNameExplanation>Le defName des MentalStateDefs</BetterAutocastVPE.IgnoredMentalStates.defNameExplanation>
+  <BetterAutocastVPE.IgnoredMentalStates.Explanation>Gérer les états mentaux qui ne doivent &lt;b&gt;&lt;i&gt;pas&lt;/i&gt;&lt;/b&gt; être ciblés par les pions lançant automatiquement Parole de sérénité.</BetterAutocastVPE.IgnoredMentalStates.Explanation>
+  <BetterAutocastVPE.IgnoredMentalStates.labelExplanation>Le nom des MentalStateDefs</BetterAutocastVPE.IgnoredMentalStates.labelExplanation>
+  <BetterAutocastVPE.IgnoredMentalStates.Manager.Explanation>Une liste de tous les MentalStateDefs, avec une option pour indiquer s'ils ne doivent &lt;b&gt;&lt;i&gt;pas&lt;/i&gt;&lt;/b&gt; être ciblés par les pions lançant automatiquement Parole de sérénité.</BetterAutocastVPE.IgnoredMentalStates.Manager.Explanation>
+  <BetterAutocastVPE.IgnoredMentalStates.Nonexistent.Explanation>MentalStateDefs qui n'existent plus mais sont toujours configurés.\nParce qu'ils viennent de mods désinstallés, ont été retirés par des mises à jour, etc.\nIls peuvent être conservés sans problème ou nettoyés ici.</BetterAutocastVPE.IgnoredMentalStates.Nonexistent.Explanation>
+  <BetterAutocastVPE.IgnoredMentalStates>États mentaux ignorés</BetterAutocastVPE.IgnoredMentalStates>
+  <BetterAutocastVPE.MinFocusThreshold.Description>Psyconcentration minimale pour qu'un colon lance automatiquement</BetterAutocastVPE.MinFocusThreshold.Description>
+  <BetterAutocastVPE.MinFocusThreshold>Seuil de psyconcentration minimal : {0}</BetterAutocastVPE.MinFocusThreshold>
+  <BetterAutocastVPE.NoNonexistentDefs>&lt;b&gt;Aucun def inexistant configuré, rien à faire ici.&lt;/b&gt;</BetterAutocastVPE.NoNonexistentDefs>
+  <BetterAutocastVPE.ResetSettings.Confirmation>&lt;b&gt;Vraiment réinitialiser les réglages ?&lt;/b&gt;</BetterAutocastVPE.ResetSettings.Confirmation>
+  <BetterAutocastVPE.ResetSettings>Réinitialiser les réglages</BetterAutocastVPE.ResetSettings>
+  <BetterAutocastVPE.SettingsCategory>Better Autocasting pour VPE</BetterAutocastVPE.SettingsCategory>
+  <BetterAutocastVPE.ShowValidationMessages>Afficher les messages de validation de cible (pour le débogage)</BetterAutocastVPE.ShowValidationMessages>
+  <BetterAutocastVPE.TargetColonists>Cibler les colons</BetterAutocastVPE.TargetColonists>
+  <BetterAutocastVPE.TargetColonyAnimals>Cibler les animaux de la colonie</BetterAutocastVPE.TargetColonyAnimals>
+  <BetterAutocastVPE.TargetEnemies>Cibler les ennemis</BetterAutocastVPE.TargetEnemies>
+  <BetterAutocastVPE.TargetPrisoners>Cibler les prisonniers</BetterAutocastVPE.TargetPrisoners>
+  <BetterAutocastVPE.TargetSelf>Se cibler soi-même</BetterAutocastVPE.TargetSelf>
+  <BetterAutocastVPE.TargetSlaves>Cibler les esclaves</BetterAutocastVPE.TargetSlaves>
+  <BetterAutocastVPE.TargetVisitors>Cibler les visiteurs</BetterAutocastVPE.TargetVisitors>
+  <BetterAutocastVPE.TargetWildAnimals>Cibler les animaux sauvages</BetterAutocastVPE.TargetWildAnimals>
+  <BetterAutocastVPE.Uninstall.Confirmation>Voulez-vous vraiment désinstaller le mod de la partie en cours ?</BetterAutocastVPE.Uninstall.Confirmation>
+  <BetterAutocastVPE.Uninstall.Disabled>Chargez une sauvegarde pour en désinstaller ce mod</BetterAutocastVPE.Uninstall.Disabled>
+  <BetterAutocastVPE.Uninstall.Explanation>Retire tous les éléments de ce mod de la partie chargée pour pouvoir le désinstaller sans risque.\nCrée une sauvegarde de secours avant et après le retrait, puis vous ramène au menu principal.\n\nDésactive aussi le lancement automatique de tous les psysorts patchés. Pour des raisons techniques, cela ne vérifie pas s'ils peuvent être lancés automatiquement sans le mod ; il faudra peut-être le réactiver au rechargement.\n\nNe fonctionne que si une sauvegarde est chargée.</BetterAutocastVPE.Uninstall.Explanation>
+  <BetterAutocastVPE.Uninstall>Désinstaller le mod de la partie en cours</BetterAutocastVPE.Uninstall>
+</LanguageData>

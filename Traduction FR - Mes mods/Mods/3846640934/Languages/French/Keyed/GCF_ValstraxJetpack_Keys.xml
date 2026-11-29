@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxJetpack_FailEmpty>Chimicarburant insuffisant dans le jetpack cœur-de-dragon (il faut au moins {0} de chimicarburant pour décoller).</GCF_ValstraxJetpack_FailEmpty>
+  <GCF_ValstraxJetpack_FailJumpFuel>Chimicarburant insuffisant : le saut propulsé du dragon nécessite {0} de chimicarburant ({1} restant).</GCF_ValstraxJetpack_FailJumpFuel>
+  <GCF_ValstraxJetpack_FailThickRoof>Bloqué par la roche de montagne au-dessus.</GCF_ValstraxJetpack_FailThickRoof>
+  <GCF_ValstraxJetpack_FailSameTile>Impossible de lancer un vol mondial vers la case actuelle.</GCF_ValstraxJetpack_FailSameTile>
+  <GCF_ValstraxJetpack_BeyondRange>Au-delà de la portée actuelle en chimicarburant (max {0} cases)</GCF_ValstraxJetpack_BeyondRange>
+  <GCF_ValstraxJetpack_TargetReadout>{0} cases ({1} / {2} chimicarburant)</GCF_ValstraxJetpack_TargetReadout>
+  <GCF_ValstraxJetpack_FailInvalidDest>Case de destination invalide.</GCF_ValstraxJetpack_FailInvalidDest>
+  <GCF_ValstraxJetpack_FailImpassable>La case de destination est infranchissable et n'a aucun site accessible.</GCF_ValstraxJetpack_FailImpassable>
+  <GCF_ValstraxJetpack_FailNoFuel>Chimicarburant insuffisant : le vol nécessite {0} de chimicarburant, il n'en reste que {1}.</GCF_ValstraxJetpack_FailNoFuel>
+  <GCF_ValstraxJetpack_Launched>{0} a allumé le jetpack cœur-de-dragon et s'est élancé dans le ciel comme une comète écarlate ! ({1} de chimicarburant utilisé)</GCF_ValstraxJetpack_Launched>
+  <GCF_ValstraxJetpack_Landed>Le pilote du jetpack cœur-de-dragon a atterri.</GCF_ValstraxJetpack_Landed>
+  <GCF_ValstraxJetpack_ArrivedWaiting>Arrivé au-dessus de la destination.</GCF_ValstraxJetpack_ArrivedWaiting>
+  <GCF_ValstraxJetpack_ArrivedCaravan>Le pilote du jetpack cœur-de-dragon a atterri et formé une caravane.</GCF_ValstraxJetpack_ArrivedCaravan>
+  <GCF_ValstraxJetpack_EnterMap>Entrer sur la carte et atterrir</GCF_ValstraxJetpack_EnterMap>
+  <GCF_ValstraxJetpack_EnterMapDesc>Descendre sur la carte locale à cette case.</GCF_ValstraxJetpack_EnterMapDesc>
+  <GCF_ValstraxJetpack_FormCaravan>Former une caravane</GCF_ValstraxJetpack_FormCaravan>
+  <GCF_ValstraxJetpack_FormCaravanDesc>Former une caravane à cette case.</GCF_ValstraxJetpack_FormCaravanDesc>
+  <GCF_ValstraxJetpack_LandingSpotBlocked>Le point d'atterrissage est bloqué ou sous de la roche de montagne.</GCF_ValstraxJetpack_LandingSpotBlocked>
+</LanguageData>

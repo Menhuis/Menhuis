@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Anomalocaris.label>anomalocaris</BMT_Anomalocaris.label>
+  <BMT_Anomalocaris.description>L'anomalocaris est l'un des premiers exemples de superprédateur ; il se nourrissait de pratiquement tous les animaux de son époque, souvent des trilobites car ils étaient très répandus. Il exploitait probablement les points faibles des exosquelettes pour tuer ses proies, plutôt que de les broyer comme on le pensait à l'origine.\n\nNom scientifique : Anomalocaris canadensis</BMT_Anomalocaris.description>
+  <BMT_Anomalocaris.tools.0.label>mandibules</BMT_Anomalocaris.tools.0.label>
+  <BMT_Anomalocaris.tools.1.label>griffe céphalique</BMT_Anomalocaris.tools.1.label>
+  <BMT_Anomalocaris.tools.2.label>tête</BMT_Anomalocaris.tools.2.label>
+  <BMT_EggAnomalocarisFertilized.label>œuf d'anomalocaris (féc.)</BMT_EggAnomalocarisFertilized.label>
+  <BMT_EggAnomalocarisFertilized.description>Un œuf d'anomalocaris fécondé. Si tout se passe bien, il devrait éclore et donner un bébé anomalocaris. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_EggAnomalocarisFertilized.description>
+  <BMT_EggAnomalocarisUnfertilized.label>œuf d'anomalocaris (non féc.)</BMT_EggAnomalocarisUnfertilized.label>
+  <BMT_EggAnomalocarisUnfertilized.description>Un œuf d'anomalocaris non fécondé. Il peut être mangé cru, mais il est bien, bien meilleur cuit.</BMT_EggAnomalocarisUnfertilized.description>
+</LanguageData>

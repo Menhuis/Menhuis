@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <sbz_CorpseSpot.label>dépôt de cadavres</sbz_CorpseSpot.label>
+  <sbz_CorpseSpot.description>Un emplacement pour empiler jusqu'à 12 cadavres.</sbz_CorpseSpot.description>
+  <sbz_OpenShelf.label>étagère ouverte</sbz_OpenShelf.label>
+  <sbz_OpenShelf.description>Une étagère ouverte pouvant contenir jusqu'à 12 piles d'objets divers.</sbz_OpenShelf.description>
+  <sbz_TwoTierDisplayShelf.label>présentoir à 2 niveaux</sbz_TwoTierDisplayShelf.label>
+  <sbz_TwoTierDisplayShelf.description>Un présentoir à 2 niveaux pouvant contenir jusqu'à 12 piles d'objets divers.</sbz_TwoTierDisplayShelf.description>
+  <sbz_DisplayShelf.label>présentoir</sbz_DisplayShelf.label>
+  <sbz_DisplayShelf.description>Un présentoir pouvant contenir jusqu'à 6 piles d'objets divers.</sbz_DisplayShelf.description>
+  <sbz_SmallDisplayShelf.label>petit présentoir</sbz_SmallDisplayShelf.label>
+  <sbz_SmallDisplayShelf.description>Un petit présentoir pouvant contenir jusqu'à 3 piles d'objets divers.</sbz_SmallDisplayShelf.description>
+  <sbz_TallDisplayShelf.label>grande étagère</sbz_TallDisplayShelf.label>
+  <sbz_TallDisplayShelf.description>Une grande étagère pouvant contenir jusqu'à 12 piles d'objets divers.</sbz_TallDisplayShelf.description>
+  <sbz_NarrowTallDisplayShelf.label>grande étagère étroite</sbz_NarrowTallDisplayShelf.label>
+  <sbz_NarrowTallDisplayShelf.description>Une étagère haute et étroite pouvant contenir jusqu'à 6 piles d'objets divers.</sbz_NarrowTallDisplayShelf.description>
+  <sbz_WideHangerShelf.label>armoire</sbz_WideHangerShelf.label>
+  <sbz_WideHangerShelf.description>Une armoire pouvant contenir jusqu'à 8 vêtements.</sbz_WideHangerShelf.description>
+  <sbz_HangerShelf.label>armoire étroite</sbz_HangerShelf.label>
+  <sbz_HangerShelf.description>Une armoire étroite pouvant contenir jusqu'à 4 vêtements.</sbz_HangerShelf.description>
+  <sbz_DisplayCabinet.label>vitrine</sbz_DisplayCabinet.label>
+  <sbz_DisplayCabinet.description>Une vitrine pouvant contenir jusqu'à 8 piles d'objets divers.</sbz_DisplayCabinet.description>
+  <sbz_NarrowDisplayCabinet.label>vitrine étroite</sbz_NarrowDisplayCabinet.label>
+  <sbz_NarrowDisplayCabinet.description>Une vitrine étroite pouvant contenir jusqu'à 4 piles d'objets divers.</sbz_NarrowDisplayCabinet.description>
+  <sbz_TallCrate.label>caisse haute</sbz_TallCrate.label>
+  <sbz_TallCrate.description>Une caisse haute pouvant contenir jusqu'à 24 piles d'objets divers.</sbz_TallCrate.description>
+  <sbz_Crate.label>grande caisse</sbz_Crate.label>
+  <sbz_Crate.description>Une grande caisse pouvant contenir jusqu'à 24 piles d'objets divers.</sbz_Crate.description>
+  <sbz_MidCrate.label>caisse</sbz_MidCrate.label>
+  <sbz_MidCrate.description>Une caisse pouvant contenir jusqu'à 12 piles d'objets divers.</sbz_MidCrate.description>
+  <sbz_SmallCrate.label>petite caisse</sbz_SmallCrate.label>
+  <sbz_SmallCrate.description>Une petite caisse pouvant contenir jusqu'à 6 piles d'objets divers.</sbz_SmallCrate.description>
+  <sbz_Pallet.label>palette</sbz_Pallet.label>
+  <sbz_Pallet.description>Une palette pouvant contenir jusqu'à 24 piles d'objets divers.</sbz_Pallet.description>
+  <sbz_HalfPallet.label>demi-palette</sbz_HalfPallet.label>
+  <sbz_HalfPallet.description>Une demi-palette pouvant contenir jusqu'à 12 piles d'objets divers.</sbz_HalfPallet.description>
+  <sbz_MiniPallet.label>mini-palette</sbz_MiniPallet.label>
+  <sbz_MiniPallet.description>Une mini-palette pouvant contenir jusqu'à 6 piles d'objets divers.</sbz_MiniPallet.description>
+  <sbz_WeaponRack.label>râtelier d'armes</sbz_WeaponRack.label>
+  <sbz_WeaponRack.description>Un râtelier pouvant exposer jusqu'à 6 armes.</sbz_WeaponRack.description>
+  <sbz_HorizontalWeaponRack.label>râtelier d'armes horizontal</sbz_HorizontalWeaponRack.label>
+  <sbz_HorizontalWeaponRack.description>Un râtelier horizontal pouvant exposer jusqu'à 12 armes.</sbz_HorizontalWeaponRack.description>
+  <sbz_VerticalWeaponRack.label>râtelier d'armes vertical</sbz_VerticalWeaponRack.label>
+  <sbz_VerticalWeaponRack.description>Un râtelier vertical pouvant exposer jusqu'à 12 armes.</sbz_VerticalWeaponRack.description>
+  <sbz_DisplayTable.label>vitrine d'exposition</sbz_DisplayTable.label>
+  <sbz_DisplayTable.description>Une vitrine pouvant mettre en valeur un seul objet. Les colons peuvent l'admirer comme une œuvre d'art.</sbz_DisplayTable.description>
+  <sbz_RoundPedestal.label>piédestal rond</sbz_RoundPedestal.label>
+  <sbz_RoundPedestal.description>Un piédestal rond pouvant mettre en valeur un seul objet. Les colons peuvent l'admirer comme une œuvre d'art.</sbz_RoundPedestal.description>
+  <sbz_TextileRack.label>étagère à textiles</sbz_TextileRack.label>
+  <sbz_TextileRack.description>Une étagère pouvant contenir jusqu'à 6 piles de textiles divers.</sbz_TextileRack.description>
+  <sbz_MeatHook.label>crochet à viande</sbz_MeatHook.label>
+  <sbz_MeatHook.description>Un crochet à viande pouvant suspendre jusqu'à 12 piles de cadavres ou de viande.</sbz_MeatHook.description>
+  <sbz_Safe.label>coffre-fort</sbz_Safe.label>
+  <sbz_Safe.description>Un coffre-fort pouvant stocker jusqu'à 6 piles d'objets divers.</sbz_Safe.description>
+  <sbz_Drum.label>tonneau</sbz_Drum.label>
+  <sbz_Drum.description>Un tonneau pouvant contenir jusqu'à 6 piles d'objets divers.</sbz_Drum.description>
+</LanguageData>

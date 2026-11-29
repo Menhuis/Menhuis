@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <multiplierLabel>Valeur nutritive de l'herbe : {0} %</multiplierLabel>
+  <consumeChanceLabel>Chance de détruire une touffe d'herbe en la mangeant : {0} %</consumeChanceLabel>
+  <yieldDamageLabel>Dégâts infligés à une culture selon la part consommée par rapport au rendement : {0} %</yieldDamageLabel>
+</LanguageData>

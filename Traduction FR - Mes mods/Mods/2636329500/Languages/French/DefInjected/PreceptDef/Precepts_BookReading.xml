@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_BookReadingSpeed_Increased.label>augmentée</VME_BookReadingSpeed_Increased.label>
+  <VME_BookReadingSpeed_Increased.description>Les livres sont une fenêtre ouverte sur un monde rempli de merveilles ; nous lirons rapidement tous les textes que nous trouverons.</VME_BookReadingSpeed_Increased.description>
+  <VME_BookReadingSpeed_Decreased.label>réduite</VME_BookReadingSpeed_Decreased.label>
+  <VME_BookReadingSpeed_Decreased.description>La lecture ne se précipite pas. Il est important de passer beaucoup de temps sur chaque page pour en absorber tous les détails.</VME_BookReadingSpeed_Decreased.description>
+</LanguageData>

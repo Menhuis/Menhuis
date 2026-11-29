@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_Bow_Crossbow.label>arbalète</VWE_Bow_Crossbow.label>
+  <VWE_Bow_Crossbow.description>Une arbalète simple. Elle tire un carreau standard avec une précision et une cadence correctes, ce qui en fait une arme à distance anti-armure fiable de milieu de gamme.</VWE_Bow_Crossbow.description>
+  <VWE_Bow_Crossbow.tools.0.label>branche</VWE_Bow_Crossbow.tools.0.label>
+  <VWE_Bow_Crossbow.tools.1.label>coup</VWE_Bow_Crossbow.tools.1.label>
+  <VWE_Arrow_Bolt.label>carreau d'arbalète</VWE_Arrow_Bolt.label>
+  <VWE_Throwing_Knives.label>couteaux de lancer</VWE_Throwing_Knives.label>
+  <VWE_Throwing_Knives.description>Un petit lot de couteaux légers et équilibrés, conçus pour être lancés rapidement. Inefficaces contre les armures, mais capables d'infliger de gros dégâts à courte portée.</VWE_Throwing_Knives.description>
+  <VWE_Throwing_Knives.tools.0.label>manche</VWE_Throwing_Knives.tools.0.label>
+  <VWE_Throwing_Knives.tools.1.label>lame</VWE_Throwing_Knives.tools.1.label>
+  <VWE_FlyingBlade.label>petit couteau</VWE_FlyingBlade.label>
+  <VWE_Bow_Long.label>arc long</VWE_Bow_Long.label>
+  <VWE_Bow_Long.description>Un grand arc puissant qui demande beaucoup de force pour être bandé. Il lance des flèches à grande vitesse à très longue portée.</VWE_Bow_Long.description>
+  <VWE_Bow_Long.tools.0.label>branche</VWE_Bow_Long.tools.0.label>
+  <VWE_Arrow_Long.label>flèche d'arc long</VWE_Arrow_Long.label>
+</LanguageData>

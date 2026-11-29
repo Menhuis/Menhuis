@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Royalty_Exalted.stages.0.label>royauté : franc-tenancier</VME_Royalty_Exalted.stages.0.label>
+  <VME_Royalty_Exalted.stages.1.label>royauté : acolyte</VME_Royalty_Exalted.stages.1.label>
+  <VME_Royalty_Exalted.stages.2.label>royauté : chevalier</VME_Royalty_Exalted.stages.2.label>
+  <VME_Royalty_Exalted.stages.3.label>royauté : préteur</VME_Royalty_Exalted.stages.3.label>
+  <VME_Royalty_Exalted.stages.4.label>royauté : baron</VME_Royalty_Exalted.stages.4.label>
+  <VME_Royalty_Exalted.stages.5.label>royauté : comte</VME_Royalty_Exalted.stages.5.label>
+  <VME_Royalty_Exalted.stages.6.label>royauté : archicomte</VME_Royalty_Exalted.stages.6.label>
+  <VME_Royalty_Exalted.stages.7.label>royauté : marquis</VME_Royalty_Exalted.stages.7.label>
+  <VME_Royalty_Exalted.stages.8.label>royauté : duc</VME_Royalty_Exalted.stages.8.label>
+  <VME_Royalty_Exalted.stages.9.label>royauté : archiduc</VME_Royalty_Exalted.stages.9.label>
+  <VME_Royalty_Exalted.stages.10.label>royauté : consul</VME_Royalty_Exalted.stages.10.label>
+  <VME_Royalty_Exalted.stages.11.label>royauté : magister</VME_Royalty_Exalted.stages.11.label>
+  <VME_Royalty_Exalted.stages.12.label>royauté : despote</VME_Royalty_Exalted.stages.12.label>
+  <VME_Royalty_Exalted.stages.13.label>royauté : stellarque</VME_Royalty_Exalted.stages.13.label>
+  <VME_Royalty_Exalted.stages.14.label>royauté : haut stellarque</VME_Royalty_Exalted.stages.14.label>
+  <VME_Royalty_Respected.stages.0.label>royauté</VME_Royalty_Respected.stages.0.label>
+  <VME_Royalty_Disliked.stages.0.label>royauté</VME_Royalty_Disliked.stages.0.label>
+  <VME_Royalty_Hated.stages.0.label>royauté : franc-tenancier</VME_Royalty_Hated.stages.0.label>
+  <VME_Royalty_Hated.stages.1.label>royauté : acolyte</VME_Royalty_Hated.stages.1.label>
+  <VME_Royalty_Hated.stages.2.label>royauté : chevalier</VME_Royalty_Hated.stages.2.label>
+  <VME_Royalty_Hated.stages.3.label>royauté : préteur</VME_Royalty_Hated.stages.3.label>
+  <VME_Royalty_Hated.stages.4.label>royauté : baron</VME_Royalty_Hated.stages.4.label>
+  <VME_Royalty_Hated.stages.5.label>royauté : comte</VME_Royalty_Hated.stages.5.label>
+  <VME_Royalty_Hated.stages.6.label>royauté : archicomte</VME_Royalty_Hated.stages.6.label>
+  <VME_Royalty_Hated.stages.7.label>royauté : marquis</VME_Royalty_Hated.stages.7.label>
+  <VME_Royalty_Hated.stages.8.label>royauté : duc</VME_Royalty_Hated.stages.8.label>
+  <VME_Royalty_Hated.stages.9.label>royauté : archiduc</VME_Royalty_Hated.stages.9.label>
+  <VME_Royalty_Hated.stages.10.label>royauté : consul</VME_Royalty_Hated.stages.10.label>
+  <VME_Royalty_Hated.stages.11.label>royauté : magister</VME_Royalty_Hated.stages.11.label>
+  <VME_Royalty_Hated.stages.12.label>royauté : despote</VME_Royalty_Hated.stages.12.label>
+  <VME_Royalty_Hated.stages.13.label>royauté : stellarque</VME_Royalty_Hated.stages.13.label>
+  <VME_Royalty_Hated.stages.14.label>royauté : haut stellarque</VME_Royalty_Hated.stages.14.label>
+</LanguageData>

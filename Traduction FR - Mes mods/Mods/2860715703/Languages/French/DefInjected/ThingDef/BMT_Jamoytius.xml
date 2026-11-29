@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Jamoytius.label>jamoytius</BMT_Jamoytius.label>
+  <BMT_Jamoytius.description>Primitif et semblable à une anguille, ce poisson sans mâchoire se nourrissait surtout de détritus.\n\nNom scientifique : Jamoytius kerwoodi</BMT_Jamoytius.description>
+  <BMT_Jamoytius.tools.0.label>tête</BMT_Jamoytius.tools.0.label>
+  <BMT_EggJamoytiusFertilized.label>œuf de jamoytius (féc.)</BMT_EggJamoytiusFertilized.label>
+  <BMT_EggJamoytiusFertilized.description>Un œuf de jamoytius fécondé. Si tout se passe bien, il devrait éclore et donner un bébé jamoytius. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_EggJamoytiusFertilized.description>
+  <BMT_EggJamoytiusUnfertilized.label>œuf de jamoytius (non féc.)</BMT_EggJamoytiusUnfertilized.label>
+  <BMT_EggJamoytiusUnfertilized.description>Un œuf de jamoytius non fécondé. Il peut être mangé cru, mais il est bien, bien meilleur cuit.</BMT_EggJamoytiusUnfertilized.description>
+</LanguageData>

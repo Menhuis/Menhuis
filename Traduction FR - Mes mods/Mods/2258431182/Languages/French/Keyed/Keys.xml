@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WTM_RequireRestart>Vous devez redémarrer le jeu pour appliquer les changements.</WTM_RequireRestart>
+  <WTM_FlagVanilla>Marquer vanilla :</WTM_FlagVanilla>
+  <WTM_FlagVanilla_Desc>Si activé, les objets vanilla seront aussi étiquetés avec le nom personnalisé « {0} ».</WTM_FlagVanilla_Desc>
+  <WTM_VanillaName>Nom vanilla :</WTM_VanillaName>
+  <WTM_VisualOptions>Options visuelles</WTM_VisualOptions>
+  <WTM_Format>Format de l'étiquette du mod :</WTM_Format>
+  <WTM_Format_Desc>Permet de personnaliser l'affichage du nom du mod. Dans cette étiquette, {0} sera remplacé par le nom du mod.\nPar exemple, taper ({0}) affichera les noms de mods ainsi : (NomDuMod), et taper xX{0}Xx donnera : xXNomDuModXx.</WTM_Format_Desc>
+  <WTM_Format_MissingTag>Invalide ! Vous devez inclure « {0} » dans le format.</WTM_Format_MissingTag>
+  <WTM_Format_FormatError>Invalide ! Le format de balise est invalide.</WTM_Format_FormatError>
+  <WTM_Italics>Italique :</WTM_Italics>
+  <WTM_Italics_Desc>Si activé, le nom du mod sera affiché en italique.</WTM_Italics_Desc>
+  <WTM_Bold>Gras :</WTM_Bold>
+  <WTM_Bold_Desc>Si activé, le nom du mod sera affiché en gras.</WTM_Bold_Desc>
+  <WTM_CustomSize>Taille de police personnalisée : {0}</WTM_CustomSize>
+  <WTM_CustomSize_Desc>Taille de police personnalisée facultative. Une valeur de 0 utilise la taille de police par défaut de RimWorld.</WTM_CustomSize_Desc>
+  <WTM_SelectFontColor>Couleur de police :</WTM_SelectFontColor>
+  <WTM_SelectFontColor_Desc>Change la couleur de la police. Permet aussi de changer sa transparence.</WTM_SelectFontColor_Desc>
+  <WTM_BlankLines>Lignes vides : {0}</WTM_BlankLines>
+  <WTM_BlankLines_Desc>Nombre de lignes vides à insérer avant le nom du mod. Permet de mieux voir où finit la description et où commence le nom du mod.</WTM_BlankLines_Desc>
+  <WTM_ExampleDescription>Ceci est un exemple de définition d'objet.\nCeci est une nouvelle ligne de la description, qui pourrait vous renseigner sur l'objet. Bla bla bla !</WTM_ExampleDescription>
+  <WTM_Show>Afficher</WTM_Show>
+  <WTM_Hide>Masquer</WTM_Hide>
+  <WTM_AdvancedSettings>réglages avancés</WTM_AdvancedSettings>
+  <WTM_AddNew>Ajouter</WTM_AddNew>
+  <WTM_RemoveBlank>Retirer les entrées vides</WTM_RemoveBlank>
+  <WTM_ExcludedMods>Mods exclus</WTM_ExcludedMods>
+  <WTM_ExcludedMods_Desc>Vous pouvez indiquer ici les mods qui ne seront pas étiquetés. Vous devez taper l'ID du mod, pas son nom.</WTM_ExcludedMods_Desc>
+  <WTM_ExcludedDefTypes>Mods exclus</WTM_ExcludedDefTypes>
+  <WTM_ModFound>Mod : {0}</WTM_ModFound>
+  <WTM_ModNotFound>Mod installé introuvable. Il faut taper l'ID, pas le nom !</WTM_ModNotFound>
+  <WTM_DetectPatched>Détecter les defs patchés</WTM_DetectPatched>
+  <WTM_DetectPatched_Desc>Si activé, les patchs de tous les mods actifs sont analysés pour détecter les defs patchés. Cela peut corriger certains cas où des objets patchés ne sont pas étiquetés correctement.\nCependant, analyser tous les patchs peut être assez lent, surtout avec de gros packs de mods.\nVous pouvez consulter le journal de débogage pour voir combien de temps l'analyse a pris ; si vous préférez que le jeu charge plus vite plutôt que d'avoir chaque objet étiqueté, désactivez cette option.</WTM_DetectPatched_Desc>
+  <WTM_UltraDeepMode>Analyse approfondie des patchs</WTM_UltraDeepMode>
+  <WTM_UltraDeepMode_Desc>Par défaut, ce mod analyse les patchs pour repérer les objets ajoutés, mais seulement leur « niveau supérieur » pour accélérer le chargement.\nActiver cette option analyse l'intégralité de tous les patchs, ce qui peut être bien plus lent mais peut détecter des defs patchés qui seraient sinon manqués.\nIl est recommandé de la laisser désactivée : elle a peu de chances d'avoir un effet mais ralentira toujours le chargement.</WTM_UltraDeepMode_Desc>
+  <WTM_CECompat>Compatibilité Combat Extended</WTM_CECompat>
+  <WTM_CECompat_Desc>Si activé, les stats des munitions sont ajoutées à la description de toutes les munitions de Combat Extended, pour les consulter d'un coup d'œil.</WTM_CECompat_Desc>
+  <WTM_AmmoStats>Stats des munitions :</WTM_AmmoStats>
+  <WTM_LoadingMsg>(ノಠ益ಠ)ノ彡┻━┻ C'EST QUOI CE MOD ?!?</WTM_LoadingMsg>
+  <WTM_LoadingMsgZoo>C'EST QUOI CET ANIMAL !? ლ(ಠ益ಠლ)</WTM_LoadingMsgZoo>
+  <WTM_ZooLabel>Mode zoo</WTM_ZooLabel>
+  <WTM_ZooDesc>Créé pour la série Jorassic Park et le défi communautaire de M. Samuel Streamer.\nAffiche un « score de zoo » selon les animaux apprivoisés de votre colonie. Nécessite EdB Prepare Carefully.</WTM_ZooDesc>
+  <WTM_ZooMultiLabel>Compteur de zoo multithread</WTM_ZooMultiLabel>
+  <WTM_ZooMultiDesc>Si activé, le calcul du score de zoo s'exécute en arrière-plan, ce qui réduit fortement les chutes de framerate. Cela peut cependant provoquer des erreurs.\nSi le score ne fonctionne pas comme prévu, si des avertissements apparaissent dans le journal de débogage ou si le score ne se met plus à jour, désactivez cette option.</WTM_ZooMultiDesc>
+</LanguageData>

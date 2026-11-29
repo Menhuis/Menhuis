@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RotR_ACAcceptedMood_Child.stages.0.label>un foyer trouvé</RotR_ACAcceptedMood_Child.stages.0.label>
+  <RotR_ACAcceptedMood_Child.stages.0.description>J'ai trouvé ma famille pour toujours. Je me sens aimé et en sécurité.</RotR_ACAcceptedMood_Child.stages.0.description>
+  <RotR_ACAcceptedMood_Parent.stages.0.label>notre famille s'agrandit</RotR_ACAcceptedMood_Parent.stages.0.label>
+  <RotR_ACAcceptedMood_Parent.stages.0.description>Fier d'être le parent d'un enfant si courageux et aimant.</RotR_ACAcceptedMood_Parent.stages.0.description>
+  <RotR_ACRejectedMood_Child.stages.0.label>chagrin</RotR_ACRejectedMood_Child.stages.0.label>
+  <RotR_ACRejectedMood_Child.stages.0.description>Je pensais avoir trouvé ma place, mais je suis de nouveau à la dérive. Suis-je trop exigeant ?</RotR_ACRejectedMood_Child.stages.0.description>
+  <RotR_ACRejectedMood_Parent.stages.0.label>décision difficile</RotR_ACRejectedMood_Parent.stages.0.label>
+  <RotR_ACRejectedMood_Parent.stages.0.description>J'espère que cette décision est la bonne, mais le doute obscurcit mes pensées.</RotR_ACRejectedMood_Parent.stages.0.description>
+</LanguageData>

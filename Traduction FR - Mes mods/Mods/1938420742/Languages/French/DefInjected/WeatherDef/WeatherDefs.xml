@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_Whiteout.label>blizzard</VEE_Whiteout.label>
+  <VEE_Whiteout.description>Une neige lourde et glaciale qui réduit fortement la précision des armes à distance, éteint les incendies et ralentit les gens.</VEE_Whiteout.description>
+  <VEE_Swelter.label>canicule</VEE_Swelter.label>
+  <VEE_Swelter.description>Une chaleur oppressante et contre nature.</VEE_Swelter.description>
+  <VEE_Inferno.label>fournaise infernale</VEE_Inferno.label>
+  <VEE_Inferno.description>Une chaleur oppressante, catastrophique et contre nature.</VEE_Inferno.description>
+  <VEE_PsychicRain.label>pluie psychique</VEE_PsychicRain.label>
+  <VEE_PsychicRain.description>Une pluie apparemment surnaturelle qui altère la composition même du temps. Toute personne ou créature qui n'est pas sous un toit vieillit beaucoup plus vite.</VEE_PsychicRain.description>
+  <VEE_LongNight.label>longue nuit</VEE_LongNight.label>
+  <VEE_LongNight.description>Une éclipse céleste catastrophique qui plonge le monde dans un crépuscule glacial et sans fin, l'obligeant à s'adapter à la lumière artificielle et à une sensibilité psychique accrue, tandis que prédateurs nocturnes et menaces souterraines émergent de l'obscurité.</VEE_LongNight.description>
+</LanguageData>

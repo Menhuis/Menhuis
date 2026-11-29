@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OgreStack.ModName>OgreStack</OgreStack.ModName>
+  <OgreStack.Settings.Mode.Scalar>Multiplicateur</OgreStack.Settings.Mode.Scalar>
+  <OgreStack.Settings.Mode.Fixed>Fixe</OgreStack.Settings.Mode.Fixed>
+  <OgreStack.SectionHeader.Settings>Réglages des piles</OgreStack.SectionHeader.Settings>
+  <OgreStack.SectionHeader.Presets>Préréglages</OgreStack.SectionHeader.Presets>
+  <OgreStack.Presets.Section.Ogre>Modes d'Ogre</OgreStack.Presets.Section.Ogre>
+  <OgreStack.Presets.Section.Scalar>Multiplicateur</OgreStack.Presets.Section.Scalar>
+  <OgreStack.Presets.OgreDefault>Ogre (par défaut)</OgreStack.Presets.OgreDefault>
+  <OgreStack.Presets.OgreMid>Ogre moyen</OgreStack.Presets.OgreMid>
+  <OgreStack.Presets.OgreLow>Ogre bas</OgreStack.Presets.OgreLow>
+  <OgreStack.Presets.Scalar.1x>Vanilla</OgreStack.Presets.Scalar.1x>
+  <OgreStack.Presets.Scalar.2x>Double</OgreStack.Presets.Scalar.2x>
+  <OgreStack.Presets.Scalar.3x>Triple</OgreStack.Presets.Scalar.3x>
+  <OgreStack.Presets.Scalar.4x>4x</OgreStack.Presets.Scalar.4x>
+  <OgreStack.Presets.Scalar.5x>5x</OgreStack.Presets.Scalar.5x>
+  <OgreStack.Presets.Scalar.6x>6x</OgreStack.Presets.Scalar.6x>
+  <OgreStack.Presets.Scalar.7x>7x</OgreStack.Presets.Scalar.7x>
+  <OgreStack.Presets.Scalar.8x>8x</OgreStack.Presets.Scalar.8x>
+  <OgreStack.Presets.Scalar.9x>9x</OgreStack.Presets.Scalar.9x>
+  <OgreStack.Presets.Scalar.10x>10x</OgreStack.Presets.Scalar.10x>
+  <OgreStack.Settings.Category>Catégorie</OgreStack.Settings.Category>
+  <OgreStack.Settings.Mode>Mode</OgreStack.Settings.Mode>
+  <OgreStack.Settings.Mode.Desc>Fixe : chaque objet de la catégorie aura une taille de pile égale à la valeur.\n(Idéal pour les objets similaires aux tailles de pile de base proches, comme le tissu et le cuir.)\n\nMultiplicateur : la taille de pile de base de chaque objet de la catégorie est multipliée par la valeur.\n(Idéal pour les objets différents ou aux tailles de pile de base très variées, comme les produits manufacturés.)</OgreStack.Settings.Mode.Desc>
+  <OgreStack.Settings.Value>Valeur</OgreStack.Settings.Value>
+  <OgreStack.Settings.SmallVolumeResource.Title>Ressources de petit volume</OgreStack.Settings.SmallVolumeResource.Title>
+  <OgreStack.Settings.SmallVolumeResource.Desc>Or, uranium...</OgreStack.Settings.SmallVolumeResource.Desc>
+  <OgreStack.Settings.Resource.Title>Ressources</OgreStack.Settings.Resource.Title>
+  <OgreStack.Settings.Resource.Desc>Acier, plastacier, bois, jade...</OgreStack.Settings.Resource.Desc>
+  <OgreStack.Settings.RawFoodMeat.Title>Viande crue</OgreStack.Settings.RawFoodMeat.Title>
+  <OgreStack.Settings.RawFoodMeat.Desc>Viande, lait, œufs...</OgreStack.Settings.RawFoodMeat.Desc>
+  <OgreStack.Settings.RawFoodPlant.Title>Légumes crus</OgreStack.Settings.RawFoodPlant.Title>
+  <OgreStack.Settings.RawFoodPlant.Desc>Maïs, baies, riz...</OgreStack.Settings.RawFoodPlant.Desc>
+  <OgreStack.Settings.PlantMatter.Title>Plantes brutes</OgreStack.Settings.PlantMatter.Title>
+  <OgreStack.Settings.PlantMatter.Desc>Houblon, feuilles de psychoïde, feuilles de fumeuille...</OgreStack.Settings.PlantMatter.Desc>
+  <OgreStack.Settings.Meal.Title>Repas</OgreStack.Settings.Meal.Title>
+  <OgreStack.Settings.Meal.Desc>Repas raffiné, repas fastueux...</OgreStack.Settings.Meal.Desc>
+  <OgreStack.Settings.FoodForAnimal.Title>Nourriture animale</OgreStack.Settings.FoodForAnimal.Title>
+  <OgreStack.Settings.FoodForAnimal.Desc>Foin, croquettes...</OgreStack.Settings.FoodForAnimal.Desc>
+  <OgreStack.Settings.Food.Title>Aliments</OgreStack.Settings.Food.Title>
+  <OgreStack.Settings.Food.Desc>Pemmican, chocolat...</OgreStack.Settings.Food.Desc>
+  <OgreStack.Settings.Item.Title>Objets</OgreStack.Settings.Item.Title>
+  <OgreStack.Settings.Item.Desc>Cornes, sérums mécaniques...</OgreStack.Settings.Item.Desc>
+  <OgreStack.Settings.BodyPartOrImplant.Title>Parties du corps et implants</OgreStack.Settings.BodyPartOrImplant.Title>
+  <OgreStack.Settings.BodyPartOrImplant.Desc>Organes, bras, bioniques, implants...</OgreStack.Settings.BodyPartOrImplant.Desc>
+  <OgreStack.Settings.Leather.Title>Cuirs</OgreStack.Settings.Leather.Title>
+  <OgreStack.Settings.Leather.Desc>Cuirs...</OgreStack.Settings.Leather.Desc>
+  <OgreStack.Settings.Textile.Title>Textiles</OgreStack.Settings.Textile.Title>
+  <OgreStack.Settings.Textile.Desc>Tissus, laine...</OgreStack.Settings.Textile.Desc>
+  <OgreStack.Settings.StoneBlock.Title>Blocs de pierre</OgreStack.Settings.StoneBlock.Title>
+  <OgreStack.Settings.StoneBlock.Desc>Granite, marbre...</OgreStack.Settings.StoneBlock.Desc>
+  <OgreStack.Settings.Manufactured.Title>Produits manufacturés</OgreStack.Settings.Manufactured.Title>
+  <OgreStack.Settings.Manufactured.Desc>Moût, composants, neutroamine, chimicarburant...</OgreStack.Settings.Manufactured.Desc>
+  <OgreStack.Settings.Drug.Title>Drogues</OgreStack.Settings.Drug.Title>
+  <OgreStack.Settings.Drug.Desc>Bière, ambroisie, yayo...</OgreStack.Settings.Drug.Desc>
+  <OgreStack.Settings.Medicine.Title>Médicaments</OgreStack.Settings.Medicine.Title>
+  <OgreStack.Settings.Medicine.Desc>Médicaments, plantes médicinales, médicaments de monde-joyau...</OgreStack.Settings.Medicine.Desc>
+  <OgreStack.Settings.MortarShell.Title>Obus de mortier</OgreStack.Settings.MortarShell.Title>
+  <OgreStack.Settings.MortarShell.Desc>Explosif, antigrain, IEM...</OgreStack.Settings.MortarShell.Desc>
+  <OgreStack.Settings.Artifact.Title>Artefacts</OgreStack.Settings.Artifact.Title>
+  <OgreStack.Settings.Artifact.Desc>Lance psychique de folie, pulseur psychique animal...</OgreStack.Settings.Artifact.Desc>
+  <OgreStack.Settings.Other.Title>Autre</OgreStack.Settings.Other.Title>
+  <OgreStack.Settings.Other.Desc>Tout autre objet empilable</OgreStack.Settings.Other.Desc>
+  <OgreStack.SectionHeader.SingleThingDefTargeting>&lt;color=#ffa500ff&gt;(Avancé)&lt;/color&gt; Ciblage d'objets individuels</OgreStack.SectionHeader.SingleThingDefTargeting>
+  <OgreStack.Settings.DefName>defName</OgreStack.Settings.DefName>
+  <OgreStack.Settings.StackLimit>stackLimit</OgreStack.Settings.StackLimit>
+  <OgreStack.Settings.SingleThingDefTargeting.Desc>Cette section s'adresse uniquement à ceux qui savent modifier un fichier XML hors de RimWorld et veulent définir des stackLimits par &lt;color=#ffa500ff&gt;ThingDef individuel&lt;/color&gt;, qui remplacent les stackLimits généraux configurés ci-dessus. Le fichier Overrides.xml se trouve ici : &lt;color=#ffa500ff&gt;&lt;size=13&gt;{0}&lt;/size&gt;&lt;/color&gt;</OgreStack.Settings.SingleThingDefTargeting.Desc>
+  <OgreStack.SectionHeader.Debug>Débogage</OgreStack.SectionHeader.Debug>
+  <OgreStack.Settings.CSV.Title>Écrire la liste CSV des defs traités</OgreStack.Settings.CSV.Title>
+  <OgreStack.Settings.CSV.Desc>Écrit tous les ThingDefs empilables, leurs tailles de pile d'origine, le fichier de mod qui les a modifiés et leurs tailles finales (informations de débogage).\n\nRemarque : cela ne se produit que lorsque les piles sont modifiées, pas simplement en cochant cette case.\n\nLe fichier s'appelle OgreStack_DefsList.csv et se trouve dans le dossier OgreStack des données de sauvegarde de RimWorld.\n\nEmplacement : {0}</OgreStack.Settings.CSV.Desc>
+</LanguageData>

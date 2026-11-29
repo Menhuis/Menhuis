@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SCE_UsedSkill_Label>Compétence utilisée</SCE_UsedSkill_Label>
+  <SCE_UsedSkill_Description>La compétence utilisée pour tailler les morceaux de roche en blocs.</SCE_UsedSkill_Description>
+  <SCE_WorkingAndLearningSpeed_Label>Vitesse de travail et d'apprentissage</SCE_WorkingAndLearningSpeed_Label>
+  <SCE_WorkingAndLearningSpeed_Description>Définir les multiplicateurs de vitesse de travail et d'apprentissage.</SCE_WorkingAndLearningSpeed_Description>
+  <SCE_WorkAmountMultiplier>Multiplicateur de quantité de travail</SCE_WorkAmountMultiplier>
+  <SCE_BulkWorkAmountMultiplier>Multiplicateur de quantité de travail en lot x3</SCE_BulkWorkAmountMultiplier>
+  <SCE_SkillLearnFactor>Facteur d'apprentissage de la compétence</SCE_SkillLearnFactor>
+</LanguageData>

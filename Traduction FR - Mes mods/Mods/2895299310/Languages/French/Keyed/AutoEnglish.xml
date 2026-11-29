@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TD.TDFindLib>TD Find Lib</TD.TDFindLib>
+  <TD.Delete0>Supprimer {0} ?</TD.Delete0>
+  <TD.StopRefresh0>Arrêter l'actualisation de {0} ?</TD.StopRefresh0>
+  <TD.AllMaps>Toutes les cartes</TD.AllMaps>
+  <TD.CurrentMap>Carte actuelle</TD.CurrentMap>
+  <TD.ChosenMaps>Cartes choisies</TD.ChosenMaps>
+  <TD.IncludeShort>Inc</TD.IncludeShort>
+  <TD.ExcludeShort>Exc</TD.ExcludeShort>
+  <TD.DeleteThisQuery>Supprimer ce filtre</TD.DeleteThisQuery>
+  <TD.EnableThisQuery>Activer ce filtre</TD.EnableThisQuery>
+  <TD.IncludeOrExcludeThingsMatchingThisQuery>Inclure ou exclure les objets correspondant à ce filtre</TD.IncludeOrExcludeThingsMatchingThisQuery>
+  <TD.SearchTriedToLoad>Problème TDFindLib ! La recherche « {0} » a tenté de charger le filtre « {1} » nommé « {2} », introuvable</TD.SearchTriedToLoad>
+  <TD.SearchTriedToLoadOnMap>La recherche « {0} » a tenté de charger le filtre « {1} » nommé « {2} » sur {3}, introuvable</TD.SearchTriedToLoadOnMap>
+  <TD.Spoils>Périssable</TD.Spoils>
+  <TD.Refrigerated>Réfrigéré</TD.Refrigerated>
+  <TD.Frozen>Congelé</TD.Frozen>
+  <TD.Player>Joueur</TD.Player>
+  <TD.Mechanoid>Mécanoïde</TD.Mechanoid>
+  <TD.Insectoid>Insectoïde</TD.Insectoid>
+  <TD.NoFaction>Sans faction</TD.NoFaction>
+  <TD.NotMadeFromStuff>Pas fait d'un matériau</TD.NotMadeFromStuff>
+  <TD.AnyStockpile>N'importe quelle zone de stockage</TD.AnyStockpile>
+  <TD.AnyGrowingZone>N'importe quelle zone de culture</TD.AnyGrowingZone>
+  <TD.Opened>Ouverte</TD.Opened>
+  <TD.BlockedOpen>Bloquée ouverte</TD.BlockedOpen>
+  <TD.IncludeThingsThatMatch>Inclure les objets qui correspondent à</TD.IncludeThingsThatMatch>
+  <TD.ExcludeThingsThatMatch>Exclure les objets qui correspondent à</TD.ExcludeThingsThatMatch>
+  <TD.OfTheseQueries>de ces filtres :</TD.OfTheseQueries>
+  <TD.TheThingHoldingThis>L'objet qui contient ceci</TD.TheThingHoldingThis>
+  <TD.AnythingThisIsHolding>Tout ce que ceci contient</TD.AnythingThisIsHolding>
+  <TD.Matches>correspond à</TD.Matches>
+  <TD.Of>de :</TD.Of>
+  <TD.AnythingXStepsNearbyMatchesPre>N'importe quoi</TD.AnythingXStepsNearbyMatchesPre>
+  <TD.AnythingXStepsNearbyMatchesPost>pas à proximité correspond à</TD.AnythingXStepsNearbyMatchesPost>
+  <TD.From>De</TD.From>
+  <TD.Invisible>(invisible)</TD.Invisible>
+  <TD.Cold>Froid</TD.Cold>
+  <TD.ALittleCold>Un peu froid</TD.ALittleCold>
+  <TD.Comfortable>Confortable</TD.Comfortable>
+  <TD.ALittleHot>Un peu chaud</TD.ALittleHot>
+  <TD.Hot>Chaud</TD.Hot>
+  <TD.IsPrisoner>Est prisonnier</TD.IsPrisoner>
+  <TD.InCell>En cellule</TD.InCell>
+  <TD.ThereAreNoOptionsAvailablePerhapsYouShouldUncheckOnlyAvailableThings>Aucune option disponible (maintenez peut-être Maj en cliquant pour afficher toutes les options)</TD.ThereAreNoOptionsAvailablePerhapsYouShouldUncheckOnlyAvailableThings>
+  <TD.LockEditing>Verrouiller la modification</TD.LockEditing>
+  <TD.Listing>Recherche dans :</TD.Listing>
+  <TD.Name>Nom :</TD.Name>
+  <TD.OnlyShowQueryOptionsForAvailableThings>N'afficher que les objets existants en option (Maj pour inverser)</TD.OnlyShowQueryOptionsForAvailableThings>
+  <TD.ForExampleDontShowTheOptionMadeFromPlasteelIfNothingIsMadeFromPlasteel>Par exemple, lors du choix des options de filtre, ne pas afficher l'option « Fait de plastacier » si rien n'est fait de plastacier.\n\nMaj+clic sur l'option pour inverser ce réglage pour ce clic.</TD.ForExampleDontShowTheOptionMadeFromPlasteelIfNothingIsMadeFromPlasteel>
+  <TD.AddNewQuery...>Ajouter un filtre...</TD.AddNewQuery...>
+  <TD.AnyOption>N'importe lequel</TD.AnyOption>
+  <TD.AllOptions>Tous</TD.AllOptions>
+  <TD.AnyValue>N'importe lequel</TD.AnyValue>
+  <TD.LabelCountThings>{0} objet(s)</TD.LabelCountThings>
+  <TD.SelectAllGameAllowsUpTo>Tout sélectionner (le jeu en autorise jusqu'à {0})</TD.SelectAllGameAllowsUpTo>
+  <TD.Refresh>Actualiser</TD.Refresh>
+  <TD.ContinuousRefreshAboutEverySecond>Actualisation continue (environ chaque seconde)</TD.ContinuousRefreshAboutEverySecond>
+  <TD.SavedSearches>Recherches enregistrées</TD.SavedSearches>
+  <TD.CopyNameSuffix>(Copie)</TD.CopyNameSuffix>
+  <TD.Settings>Réglages :</TD.Settings>
+  <TD.ViewQuerySearchLibrary>Ouvrir la bibliothèque de recherches enregistrées</TD.ViewQuerySearchLibrary>
+  <TD.View>Voir</TD.View>
+  <TD.SaveSearches>Enregistrer dans la bibliothèque</TD.SaveSearches>
+  <TD.LoadSearches>Charger depuis la bibliothèque</TD.LoadSearches>
+  <TD.SaveTo0>Enregistrer dans {0}</TD.SaveTo0>
+  <TD.TDFindLibrary>Bibliothèque TD Find</TD.TDFindLibrary>
+  <TD.SaveChangesTo0>Enregistrer les modifications dans {0} ?</TD.SaveChangesTo0>
+  <TD.OverwriteSearch>Écraser la recherche</TD.OverwriteSearch>
+  <TD.SaveAsCopy>Enregistrer une copie</TD.SaveAsCopy>
+  <TD.OpenTheLibraryOfSearches>Ouvrir la bibliothèque de recherches</TD.OpenTheLibraryOfSearches>
+  <TD.ImportSearchFrom>Importer une recherche depuis...</TD.ImportSearchFrom>
+  <TD.ExportSearchTo>Exporter la recherche vers...</TD.ExportSearchTo>
+  <TD.ImportGroupFrom>Importer un groupe depuis...</TD.ImportGroupFrom>
+  <TD.ExportGroupTo>Exporter le groupe vers...</TD.ExportGroupTo>
+  <TD.ImportLibraryFrom>Importer une bibliothèque depuis...</TD.ImportLibraryFrom>
+  <TD.ExportLibraryTo>Exporter la bibliothèque vers...</TD.ExportLibraryTo>
+  <TD.CopyToClipboard>Copier dans le presse-papiers</TD.CopyToClipboard>
+  <TD.PasteFromClipboard>Coller depuis le presse-papiers</TD.PasteFromClipboard>
+  <TD.AND>ET</TD.AND>
+  <TD.OR>OU</TD.OR>
+  <TD.NOT>NON</TD.NOT>
+  <TD.HeyManWeHaveToSearchSomewhere>Hé, il faut bien chercher quelque part</TD.HeyManWeHaveToSearchSomewhere>
+  <TD.Searching>Recherche :</TD.Searching>
+  <TD.Named>Nommé :</TD.Named>
+  <TD.HostIs>L'hôte est</TD.HostIs>
+  <TD.FactionIs>Est</TD.FactionIs>
+  <TD.InstallingCategory>(En installation)</TD.InstallingCategory>
+  <TD.BlueprintCategory>(Plan)</TD.BlueprintCategory>
+  <TD.FrameCategory>(Charpente)</TD.FrameCategory>
+  <TD.BlueprintCategoryTerrain>(Plan de terrain)</TD.BlueprintCategoryTerrain>
+  <TD.FrameCategoryTerrain>(Charpente de terrain)</TD.FrameCategoryTerrain>
+  <TD.MiscCategory>Divers</TD.MiscCategory>
+  <TD.LivingCategory>Vivant</TD.LivingCategory>
+  <TD.MineableCategory>Minable</TD.MineableCategory>
+  <TD.OtherCategory>(Autre)</TD.OtherCategory>
+  <TD.TDFindLibSearchLibrary>TD Find Lib : bibliothèque de recherches</TD.TDFindLibSearchLibrary>
+  <TD.NewGroup>Nouveau groupe</TD.NewGroup>
+  <TD.NameForNewGroup>Nom du nouveau groupe</TD.NameForNewGroup>
+  <TD.AddNewGroup>Ajouter un groupe...</TD.AddNewGroup>
+  <TD.NewSearch>Nouvelle recherche</TD.NewSearch>
+  <TD.NameForNewSearch>Nom de la nouvelle recherche</TD.NameForNewSearch>
+  <TD.EditThisSearch>Modifier cette recherche</TD.EditThisSearch>
+  <TD.ActiveSearches>Recherches actives</TD.ActiveSearches>
+  <TD.ViewThisSearch>Voir cette recherche</TD.ViewThisSearch>
+  <TD.OpenTheModControllingThisSearch>Ouvrir le mod qui contrôle cette recherche</TD.OpenTheModControllingThisSearch>
+  <TD.StopThisSearchFromRunningITrustYouKnowWhatYoureDoing>Arrêter cette recherche (j'espère que vous savez ce que vous faites)</TD.StopThisSearchFromRunningITrustYouKnowWhatYoureDoing>
+  <TD.Every0Ticks>Tous les {0} ticks</TD.Every0Ticks>
+  <TD.SetRefreshPeriodInTicks>Définir la période d'actualisation en ticks</TD.SetRefreshPeriodInTicks>
+  <TD.GodModeIsAllowingYouToSeeThingsInFoggedAreasThingsYouCantNormallyKnowAndVariousOtherWeirdThings>Le mode Dieu vous permet de voir les objets dans les zones couvertes par le brouillard, des choses que vous ne pouvez normalement pas savoir, et diverses autres choses étranges</TD.GodModeIsAllowingYouToSeeThingsInFoggedAreasThingsYouCantNormallyKnowAndVariousOtherWeirdThings>
+  <TD.Editing>Modification</TD.Editing>
+  <TD.ListThingsMatchingThisSearch>Lister les objets correspondant à cette recherche</TD.ListThingsMatchingThisSearch>
+  <TD.Viewing>Affichage</TD.Viewing>
+  <TD.MatchingAllFilters>Correspondant à tous les filtres</TD.MatchingAllFilters>
+  <TD.MatchingAnyFilter>Correspondant à n'importe quel filtre</TD.MatchingAnyFilter>
+  <TD.SearchCurrentMapOnly>Rechercher sur la carte actuelle uniquement</TD.SearchCurrentMapOnly>
+  <TD.SearchAllMaps>Rechercher sur toutes les cartes</TD.SearchAllMaps>
+  <TD.SearchChosenMapsOnceLoaded>Rechercher sur les cartes choisies (une fois chargées)</TD.SearchChosenMapsOnceLoaded>
+  <TD.AFilterIsForcingThisSearchToRunOnTheCurrentMapOnly>Un filtre force cette recherche à s'exécuter sur la carte actuelle uniquement</TD.AFilterIsForcingThisSearchToRunOnTheCurrentMapOnly>
+  <TD.Rename0>Renommer {0}</TD.Rename0>
+  <TD.Missing01>{0} manquant : {1} ?</TD.Missing01>
+  <TD.Filter01NeedsAMap>Le filtre {0} : {1} nécessite une carte ; carte nulle fournie ?</TD.Filter01NeedsAMap>
+  <TD.Missing01On2>{0} manquant : {1} dans {2} ?</TD.Missing01On2>
+  <TD.Search0TriedToLoad1FilterButNoMapToFind2>La recherche {0} a tenté de charger le filtre {1}, mais aucune carte n'a été fournie pour trouver {2}</TD.Search0TriedToLoad1FilterButNoMapToFind2>
+  <TD.NoMap>Aucune carte</TD.NoMap>
+  <TD.AnyAggresive>N'importe quel agressif</TD.AnyAggresive>
+  <TD.IsHelper>Est assistant</TD.IsHelper>
+  <TD.IsLodger>Est pensionnaire</TD.IsLodger>
+  <TD.SecurePrisoner>Prisonnier sous surveillance</TD.SecurePrisoner>
+  <TD.SecureSlave>Esclave sous surveillance</TD.SecureSlave>
+  <TD.AnyBleeding>N'importe quel saignement</TD.AnyBleeding>
+  <TD.KeepChanges>Conserver les modifications ?</TD.KeepChanges>
+  <TD.AnyPassion>N'importe quelle passion</TD.AnyPassion>
+  <TD.IgnorePassion>Ignorer la passion</TD.IgnorePassion>
+  <TD.Resource>Ressource</TD.Resource>
+  <TD.Rock>Roche</TD.Rock>
+  <TD.Mineable>Minable</TD.Mineable>
+  <TD.PermitIsReady>Permis prêt</TD.PermitIsReady>
+  <TD.HoldsPermit>Détient un permis</TD.HoldsPermit>
+  <TD.ContainerBuildings>Conteneurs</TD.ContainerBuildings>
+  <TD.Structures>Structures</TD.Structures>
+  <TD.AbilityLevel01>Niveau {0} : {1}</TD.AbilityLevel01>
+  <TD.DefLabel.RemovePaintBuilding>Retirer la peinture du bâtiment</TD.DefLabel.RemovePaintBuilding>
+  <TD.DefLabel.RemovePaintFloor>Retirer la peinture du sol</TD.DefLabel.RemovePaintFloor>
+  <TD.PlayersIdeoligion>Idéoreligion du joueur</TD.PlayersIdeoligion>
+  <TD.OtherIdeoligion>Autre idéoreligion</TD.OtherIdeoligion>
+  <TD.PersonsIdeoligion>Leur idéoreligion</TD.PersonsIdeoligion>
+  <TD.CanBe>Peut être</TD.CanBe>
+  <TD.HasRole>A un rôle</TD.HasRole>
+  <TD.WantsApparelForRole>Veut des vêtements pour son rôle</TD.WantsApparelForRole>
+  <TD.AnyNonLeaderRole>N'importe quel rôle hors chef</TD.AnyNonLeaderRole>
+  <TD.AnyLeaderRole>N'importe quel rôle de chef</TD.AnyLeaderRole>
+  <TD.OwnersIdeoligion>Idéoreligion du propriétaire</TD.OwnersIdeoligion>
+  <TD.Mood>humeur</TD.Mood>
+  <TD.Opinion>opinion</TD.Opinion>
+  <TD.Level01>Niveau {0} : {1}</TD.Level01>
+  <TD.Chronological>Chronologique</TD.Chronological>
+  <TD.Biological>Biologique</TD.Biological>
+  <TD.MechsOverseer>Superviseur du méca</TD.MechsOverseer>
+  <TD.MechanitorsMechs>Mécas du mécanicien</TD.MechanitorsMechs>
+  <TD.AnyCommon>N'importe quel commun</TD.AnyCommon>
+  <TD.NoGene>Aucun gène</TD.NoGene>
+  <TD.AnyGene>N'importe quel gène</TD.AnyGene>
+  <TD.Is>est</TD.Is>
+  <TD.As>comme</TD.As>
+  <TD.WorkMechanoid>Mécanoïde de travail</TD.WorkMechanoid>
+  <TD.ReserverMatches>Le réservateur correspond</TD.ReserverMatches>
+  <TD.IsReserved>Est réservé</TD.IsReserved>
+  <TD.Addiction>Addiction</TD.Addiction>
+  <TD.Implant>Implant</TD.Implant>
+  <TD.Injury>Blessure</TD.Injury>
+  <TD.High>Élevé</TD.High>
+  <TD.Sickness>Maladie</TD.Sickness>
+  <TD.WarnCustom>Ce filtre personnalisé est avancé et nécessite une connaissance du code du jeu. Il permet à la recherche d'accéder à n'importe quel champ ou propriété C# pour en comparer la valeur. Presque tout est accessible, même le contenu des mods.\n\nJe ne fournis pas de guide pour naviguer dans le code du jeu, parce que, mince alors, il est bien trop vaste pour être expliqué. Bref, vous devriez savoir ce que vous cherchez plutôt que de parcourir les possibilités infinies. Beaucoup d'options sont tout simplement inutiles, certaines sont lentes, et d'autres sont censées être cachées en jeu. C'est une liste exhaustive, non filtrée pour faciliter l'utilisation.</TD.WarnCustom>
+  <TD.WarnExtension>Écoutez, le filtre personnalisé est déjà bien avancé, mais ceci est une méthode d'extension.\n\nN'utilisez ceci que si vous savez ce que fait le code. Normalement, le filtre personnalisé ne donne accès qu'aux champs et propriétés, du code qui ne modifie rien. Les méthodes d'extension peuvent modifier des choses. Vous ne voulez pas qu'une recherche modifie des choses. Vous devez donc savoir quelle méthode vous utilisez, et qu'elle ne fait qu'accéder à des données.</TD.WarnExtension>
+  <TD.AnyXWhereX>.Any x =&gt; x</TD.AnyXWhereX>
+  <TD.CouldNotFindDef0For123>Impossible de trouver le def {0} pour ({1}) {2}.{3}</TD.CouldNotFindDef0For123>
+  <TD.CouldntFindType0>Impossible de trouver le type {0}</TD.CouldntFindType0>
+  <TD.CouldntFindHowToHandle0>Impossible de savoir comment gérer {0}</TD.CouldntFindHowToHandle0>
+  <TD.0Options>{0} options</TD.0Options>
+  <TD.NoOptions>Aucune option !</TD.NoOptions>
+  <TD.UnknownModHediff>Mod inconnu</TD.UnknownModHediff>
+  <TD.DropwdownAllOptions>TOUTES LES OPTIONS</TD.DropwdownAllOptions>
+</LanguageData>

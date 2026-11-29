@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Make_ValstraxIntel.label>fabriquer des renseignements sur le Valstrax</GCF_Make_ValstraxIntel.label>
+  <GCF_Make_ValstraxIntel.description>Compiler les traces de haute altitude présentes sur les matériaux de Valstrax en un dossier d'observation de dragon ancien.</GCF_Make_ValstraxIntel.description>
+  <GCF_Make_ValstraxIntel.jobString>Compile des renseignements écologiques sur le Valstrax.</GCF_Make_ValstraxIntel.jobString>
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RR_PrototypePrefix>[Prototype]</RR_PrototypePrefix>
+  <RR_PrototypeLabel>Prototype</RR_PrototypeLabel>
+  <RR_ExperimentalSurgeryPrefix>[Expérimental]</RR_ExperimentalSurgeryPrefix>
+  <RR_ExperimentalSurgeryLabel>Expérimental</RR_ExperimentalSurgeryLabel>
+  <RR_EquivalentResearchBench>Établi de recherche équivalent</RR_EquivalentResearchBench>
+  <RR_EquivalentResearchBench_desc>Ce kit fournit des versions portables des outils disponibles sur ce type d'établi de recherche.</RR_EquivalentResearchBench_desc>
+  <RR_EquivalentResearchFacilities>Installations de recherche équivalentes</RR_EquivalentResearchFacilities>
+  <RR_EquivalentResearchFacilities_desc>Ce kit fournit des versions portables de ces installations de recherche.</RR_EquivalentResearchFacilities_desc>
+  <RR_RemoteConnectionFacility>Installation de connexion à distance</RR_RemoteConnectionFacility>
+  <RR_RemoteConnectionFacility_desc>Établit une connexion avec les établis de recherche (et leurs installations en réseau) via cette installation.</RR_RemoteConnectionFacility_desc>
+  <RR_UplinkResearchSpeedFactor>Facteur de vitesse de recherche (par liaison)</RR_UplinkResearchSpeedFactor>
+  <RR_UplinkResearchSpeedFactor_desc>Multiplicateur de vitesse de recherche fourni par la connexion à distance à l'installation de recherche.</RR_UplinkResearchSpeedFactor_desc>
+  <RR_CategoryFinishedBook>Catégorie terminée</RR_CategoryFinishedBook>
+</LanguageData>

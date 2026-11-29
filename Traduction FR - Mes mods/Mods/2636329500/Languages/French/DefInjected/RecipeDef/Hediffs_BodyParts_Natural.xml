@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_InstallFleshcraftedArm.label>installer un bras façonné</VME_InstallFleshcraftedArm.label>
+  <VME_InstallFleshcraftedArm.description>Installer un bras façonné. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedArm.description>
+  <VME_InstallFleshcraftedArm.jobString>Installe un bras façonné.</VME_InstallFleshcraftedArm.jobString>
+  <VME_InstallFleshcraftedHand.label>installer une main façonnée</VME_InstallFleshcraftedHand.label>
+  <VME_InstallFleshcraftedHand.description>Installer une main façonnée. Elle peut être installée sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedHand.description>
+  <VME_InstallFleshcraftedHand.jobString>Installe une main façonnée.</VME_InstallFleshcraftedHand.jobString>
+  <VME_InstallFleshcraftedFinger.label>installer un doigt façonné</VME_InstallFleshcraftedFinger.label>
+  <VME_InstallFleshcraftedFinger.description>Installer un doigt façonné. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedFinger.description>
+  <VME_InstallFleshcraftedFinger.jobString>Installe un doigt façonné.</VME_InstallFleshcraftedFinger.jobString>
+  <VME_InstallFleshcraftedToe.label>installer un orteil façonné</VME_InstallFleshcraftedToe.label>
+  <VME_InstallFleshcraftedToe.description>Installer un orteil façonné. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedToe.description>
+  <VME_InstallFleshcraftedToe.jobString>Installe un orteil façonné.</VME_InstallFleshcraftedToe.jobString>
+  <VME_InstallFleshcraftedFoot.label>installer un pied façonné</VME_InstallFleshcraftedFoot.label>
+  <VME_InstallFleshcraftedFoot.description>Installer un pied façonné. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedFoot.description>
+  <VME_InstallFleshcraftedFoot.jobString>Installe un pied façonné.</VME_InstallFleshcraftedFoot.jobString>
+  <VME_InstallFleshcraftedLeg.label>installer une jambe façonnée</VME_InstallFleshcraftedLeg.label>
+  <VME_InstallFleshcraftedLeg.description>Installer une jambe façonnée. Elle peut être installée sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedLeg.description>
+  <VME_InstallFleshcraftedLeg.jobString>Installe une jambe façonnée.</VME_InstallFleshcraftedLeg.jobString>
+  <VME_InstallFleshcraftedHeart.label>installer un cœur façonné</VME_InstallFleshcraftedHeart.label>
+  <VME_InstallFleshcraftedHeart.description>Installer un cœur façonné. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedHeart.description>
+  <VME_InstallFleshcraftedHeart.jobString>Installe un cœur façonné.</VME_InstallFleshcraftedHeart.jobString>
+  <VME_InstallFleshcraftedLung.label>installer un poumon façonné</VME_InstallFleshcraftedLung.label>
+  <VME_InstallFleshcraftedLung.description>Installer un poumon façonné. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedLung.description>
+  <VME_InstallFleshcraftedLung.jobString>Installe un poumon façonné.</VME_InstallFleshcraftedLung.jobString>
+  <VME_InstallFleshcraftedKidney.label>installer un rein façonné</VME_InstallFleshcraftedKidney.label>
+  <VME_InstallFleshcraftedKidney.description>Installer un rein façonné. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedKidney.description>
+  <VME_InstallFleshcraftedKidney.jobString>Installe un rein façonné.</VME_InstallFleshcraftedKidney.jobString>
+  <VME_InstallFleshcraftedLiver.label>installer un foie façonné</VME_InstallFleshcraftedLiver.label>
+  <VME_InstallFleshcraftedLiver.description>Installer un foie façonné. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedLiver.description>
+  <VME_InstallFleshcraftedLiver.jobString>Installe un foie façonné.</VME_InstallFleshcraftedLiver.jobString>
+  <VME_InstallFleshcraftedEye.label>installer un œil façonné</VME_InstallFleshcraftedEye.label>
+  <VME_InstallFleshcraftedEye.description>Installer un œil façonné. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedEye.description>
+  <VME_InstallFleshcraftedEye.jobString>Installe un œil façonné.</VME_InstallFleshcraftedEye.jobString>
+  <VME_InstallFleshcraftedEar.label>installer une oreille façonnée</VME_InstallFleshcraftedEar.label>
+  <VME_InstallFleshcraftedEar.description>Installer une oreille façonnée. Elle peut être installée sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedEar.description>
+  <VME_InstallFleshcraftedEar.jobString>Installe une oreille façonnée.</VME_InstallFleshcraftedEar.jobString>
+  <VME_InstallFleshcraftedNose.label>installer un nez façonné</VME_InstallFleshcraftedNose.label>
+  <VME_InstallFleshcraftedNose.description>Installer un nez façonné. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedNose.description>
+  <VME_InstallFleshcraftedNose.jobString>Installe un nez façonné.</VME_InstallFleshcraftedNose.jobString>
+  <VME_InstallFleshcraftedJaw.label>installer une mâchoire façonnée</VME_InstallFleshcraftedJaw.label>
+  <VME_InstallFleshcraftedJaw.description>Installer une mâchoire façonnée. Elle peut être installée sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedJaw.description>
+  <VME_InstallFleshcraftedJaw.jobString>Installe une mâchoire façonnée.</VME_InstallFleshcraftedJaw.jobString>
+  <VME_InstallFleshcraftedStomach.label>installer un estomac façonné</VME_InstallFleshcraftedStomach.label>
+  <VME_InstallFleshcraftedStomach.description>Installer un estomac façonné. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedStomach.description>
+  <VME_InstallFleshcraftedStomach.jobString>Installe un estomac façonné.</VME_InstallFleshcraftedStomach.jobString>
+  <VME_InstallFleshcraftedTongue.label>installer une langue façonnée</VME_InstallFleshcraftedTongue.label>
+  <VME_InstallFleshcraftedTongue.description>Installer une langue façonnée. Elle peut être installée sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedTongue.description>
+  <VME_InstallFleshcraftedTongue.jobString>Installe une langue façonnée.</VME_InstallFleshcraftedTongue.jobString>
+  <VME_InstallFleshcraftedSpine.label>installer une colonne vertébrale façonnée</VME_InstallFleshcraftedSpine.label>
+  <VME_InstallFleshcraftedSpine.description>Installer une colonne vertébrale façonnée. Elle peut être installée sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_InstallFleshcraftedSpine.description>
+  <VME_InstallFleshcraftedSpine.jobString>Installe une colonne vertébrale façonnée.</VME_InstallFleshcraftedSpine.jobString>
+</LanguageData>

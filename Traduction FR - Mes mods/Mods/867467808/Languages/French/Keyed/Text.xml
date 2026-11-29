@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SuppressFloatingText>Masquer le texte flottant en dézoomant</SuppressFloatingText>
+  <SettingsNote_ShortcutDisabled>Désactivé : choisissez au moins un modificateur.</SettingsNote_ShortcutDisabled>
+  <SettingsNote_LoadSaveShortcutConflict>Le chargement et l'enregistrement utilisent les mêmes modificateurs.</SettingsNote_LoadSaveShortcutConflict>
+  <SettingsHelp_SuppressFloatingText>Masque le texte flottant général de la carte en dehors du zoom le plus rapproché de RimWorld. Cela inclut les retours temporaires comme les dégâts et les textes d'événement, pas seulement les étiquettes statiques.\n\nL'option « La souris révèle les étiquettes » révèle aussi le texte flottant proche quand le masquage est activé. Désactivez-la pour garder tout le texte flottant visible.</SettingsHelp_SuppressFloatingText>
+</LanguageData>

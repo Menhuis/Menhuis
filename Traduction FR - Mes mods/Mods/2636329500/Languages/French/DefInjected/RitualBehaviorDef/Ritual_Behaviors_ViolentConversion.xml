@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_ViolentConversionRitualBehaviour.spectatorFilter.description>Les spectateurs doivent accepter d'assister à la conversion violente.</VME_ViolentConversionRitualBehaviour.spectatorFilter.description>
+  <VME_ViolentConversionRitualBehaviour.roles.0.label>inquisiteur</VME_ViolentConversionRitualBehaviour.roles.0.label>
+  <VME_ViolentConversionRitualBehaviour.roles.1.label>prisonnier</VME_ViolentConversionRitualBehaviour.roles.1.label>
+  <VME_ViolentConversionRitualBehaviour.roles.1.missingDesc>un prisonnier</VME_ViolentConversionRitualBehaviour.roles.1.missingDesc>
+</LanguageData>

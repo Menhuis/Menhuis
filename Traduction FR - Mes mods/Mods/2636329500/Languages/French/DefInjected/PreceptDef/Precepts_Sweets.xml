@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Sweets_Craved.label>désirées</VME_Sweets_Craved.label>
+  <VME_Sweets_Craved.description>Les desserts et les friandises ne doivent pas être refusés ; il faut manger des douceurs au moins tous les deux jours.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Ce précepte nécessite un minimum d'attentes. Des attentes modérées ou plus sont nécessaires pour que le besoin « Desserts » apparaisse.\n\n - Desserts qui remplissent le besoin : chocolat (15 %), dessert simple (30 %), dessert raffiné (40 %), dessert fastueux (50 %), dessert gastronomique (75 %)</VME_Sweets_Craved.description>
+  <VME_Sweets_Impartial.label>impartial</VME_Sweets_Impartial.label>
+  <VME_Sweets_Impartial.description>Les sucreries ne sont pas si géniales, on peut facilement s'en passer.</VME_Sweets_Impartial.description>
+</LanguageData>

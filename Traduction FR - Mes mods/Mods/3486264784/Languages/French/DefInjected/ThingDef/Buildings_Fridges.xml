@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <sbz_Fridge.label>réfrigérateur</sbz_Fridge.label>
+  <sbz_Fridge.description>Un réfrigérateur pouvant garder congelées jusqu'à 2 piles d'objets divers.\n\nIl fonctionne mal au-delà de 100 °C.</sbz_Fridge.description>
+  <sbz_LargeFridge.label>grand réfrigérateur</sbz_LargeFridge.label>
+  <sbz_LargeFridge.description>Un grand réfrigérateur pouvant garder congelées jusqu'à 10 piles d'objets divers.\n\nIl fonctionne mal au-delà de 100 °C.</sbz_LargeFridge.description>
+  <sbz_SingleChestFridge.label>congélateur coffre simple</sbz_SingleChestFridge.label>
+  <sbz_SingleChestFridge.description>Un congélateur coffre simple pouvant garder congelées jusqu'à 3 piles d'objets divers.\n\nIl fonctionne mal au-delà de 100 °C.</sbz_SingleChestFridge.description>
+  <sbz_DoubleChestFridge.label>congélateur coffre double</sbz_DoubleChestFridge.label>
+  <sbz_DoubleChestFridge.description>Un congélateur coffre double pouvant garder congelées jusqu'à 6 piles d'objets divers.\n\nIl fonctionne mal au-delà de 100 °C.</sbz_DoubleChestFridge.description>
+  <sbz_SingleWallFridge.label>réfrigérateur mural simple</sbz_SingleWallFridge.label>
+  <sbz_SingleWallFridge.description>Un réfrigérateur mural simple pouvant garder congelées jusqu'à 3 piles d'objets divers. Il ne peut pas soutenir de toit.\n\nIl fonctionne mal au-delà de 100 °C.</sbz_SingleWallFridge.description>
+  <sbz_DoubleWallFridge.label>réfrigérateur mural double</sbz_DoubleWallFridge.label>
+  <sbz_DoubleWallFridge.description>Un réfrigérateur mural double pouvant garder congelées jusqu'à 6 piles d'objets divers. Il ne peut pas soutenir de toit.\n\nIl fonctionne mal au-delà de 100 °C.</sbz_DoubleWallFridge.description>
+  <sbz_CorpseFridge.label>réfrigérateur à cadavres</sbz_CorpseFridge.label>
+  <sbz_CorpseFridge.description>Un réfrigérateur à cadavres pouvant garder congelés jusqu'à 20 cadavres.\n\nIl fonctionne mal au-delà de 100 °C.</sbz_CorpseFridge.description>
+</LanguageData>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_ViolentConversion.label>conversion violente</VME_ViolentConversion.label>
+  <VME_ViolentConversion.description>Il est de notre devoir de répandre nos croyances, même par la force.</VME_ViolentConversion.description>
+  <VME_ViolentConversion.symbolPacks.0.adjective>stricte</VME_ViolentConversion.symbolPacks.0.adjective>
+  <VME_ViolentConversion.symbolPacks.1.adjective>croisé</VME_ViolentConversion.symbolPacks.1.adjective>
+  <VME_ViolentConversion.symbolPacks.2.adjective>inquisitorial</VME_ViolentConversion.symbolPacks.2.adjective>
+  <VME_Astrology.label>astrologie</VME_Astrology.label>
+  <VME_Astrology.description>Nous sommes guidés par les étoiles.</VME_Astrology.description>
+  <VME_Astrology.symbolPacks.0.adjective>astrologique</VME_Astrology.symbolPacks.0.adjective>
+  <VME_Astrology.symbolPacks.1.adjective>tarot</VME_Astrology.symbolPacks.1.adjective>
+  <VME_Astrology.symbolPacks.2.adjective>divinatoire</VME_Astrology.symbolPacks.2.adjective>
+  <VME_GodEmperor.label>dieu-empereur</VME_GodEmperor.label>
+  <VME_GodEmperor.description>Notre chef doit être vénéré comme un dieu vivant.</VME_GodEmperor.description>
+  <VME_GodEmperor.symbolPacks.0.adjective>divin</VME_GodEmperor.symbolPacks.0.adjective>
+  <VME_HardcoreIndustrialism.label>industrialisme</VME_HardcoreIndustrialism.label>
+  <VME_HardcoreIndustrialism.description>Le travail donne sa dignité à l'homme, être productif est notre devoir.</VME_HardcoreIndustrialism.description>
+  <VME_HardcoreIndustrialism.symbolPacks.0.adjective>productif</VME_HardcoreIndustrialism.symbolPacks.0.adjective>
+  <VME_Gestalt.label>gestalt</VME_Gestalt.label>
+  <VME_Gestalt.description>Chaque personne doit être en parfaite synchronie. Les gens doivent parvenir au consensus et se mettre d'accord.</VME_Gestalt.description>
+  <VME_Gestalt.symbolPacks.0.adjective>gestalt</VME_Gestalt.symbolPacks.0.adjective>
+  <VME_Fleshcrafters.label>façonnage de chair</VME_Fleshcrafters.label>
+  <VME_Fleshcrafters.description>Ce n'est que par l'expérimentation biologique extrême que nous libérerons notre potentiel caché.</VME_Fleshcrafters.description>
+  <VME_Fleshcrafters.symbolPacks.0.adjective>biotechnologiste</VME_Fleshcrafters.symbolPacks.0.adjective>
+  <VME_Fleshcrafters.symbolPacks.1.adjective>façonneur de chair</VME_Fleshcrafters.symbolPacks.1.adjective>
+  <VME_Fleshcrafters.symbolPacks.2.adjective>façonnage</VME_Fleshcrafters.symbolPacks.2.adjective>
+  <VME_HolyDiseases.label>maladies sacrées</VME_HolyDiseases.label>
+  <VME_HolyDiseases.description>La maladie est une bénédiction et doit être considérée comme un cadeau.</VME_HolyDiseases.description>
+  <VME_HolyDiseases.symbolPacks.0.adjective>porte-peste</VME_HolyDiseases.symbolPacks.0.adjective>
+  <VME_HolyDiseases.symbolPacks.1.adjective>malade</VME_HolyDiseases.symbolPacks.1.adjective>
+  <VME_CraftCulture.label>culture artisanale</VME_CraftCulture.label>
+  <VME_CraftCulture.description>L'artisanat est au cœur de notre culture et nous le traitons avec beaucoup de respect.</VME_CraftCulture.description>
+  <VME_CraftCulture.symbolPacks.0.adjective>artisanat</VME_CraftCulture.symbolPacks.0.adjective>
+  <VME_CraftCulture.symbolPacks.1.adjective>fabrication</VME_CraftCulture.symbolPacks.1.adjective>
+  <VME_CraftCulture.symbolPacks.2.adjective>artificiel</VME_CraftCulture.symbolPacks.2.adjective>
+  <VME_CraftCulture.symbolPacks.3.adjective>bricolage</VME_CraftCulture.symbolPacks.3.adjective>
+  <VME_Progressive.label>progressiste</VME_Progressive.label>
+  <VME_Progressive.description>Nous devrions utiliser l'automatisation pour faire notre travail ; les gens ne devraient pas faire le travail destiné aux machines.</VME_Progressive.description>
+  <VME_Progressive.symbolPacks.0.adjective>automatique</VME_Progressive.symbolPacks.0.adjective>
+  <VME_Aristocratic.label>aristocratique</VME_Aristocratic.label>
+  <VME_Aristocratic.description>Les rois et les reines sont la vraie voie vers la prospérité ; l'esprit de l'homme du commun est inapte à gouverner.</VME_Aristocratic.description>
+  <VME_Aristocratic.symbolPacks.0.adjective>noble</VME_Aristocratic.symbolPacks.0.adjective>
+  <VME_Aristocratic.symbolPacks.1.adjective>aristocratique</VME_Aristocratic.symbolPacks.1.adjective>
+  <VME_Republic.label>république</VME_Republic.label>
+  <VME_Republic.description>Aucune personne seule ne doit gouverner ; le pouvoir doit être réparti entre quelques élus.</VME_Republic.description>
+  <VME_Republic.symbolPacks.0.adjective>républicain</VME_Republic.symbolPacks.0.adjective>
+  <VME_Republic.symbolPacks.1.adjective>triumviral</VME_Republic.symbolPacks.1.adjective>
+  <VME_ExaltedPriesthood.label>clergé exalté</VME_ExaltedPriesthood.label>
+  <VME_ExaltedPriesthood.description>Notre chef doit aussi être notre prophète, et il est important de l'honorer.</VME_ExaltedPriesthood.description>
+  <VME_ExaltedPriesthood.symbolPacks.0.adjective>papal</VME_ExaltedPriesthood.symbolPacks.0.adjective>
+  <VME_ExaltedPriesthood.symbolPacks.1.adjective>théocratique</VME_ExaltedPriesthood.symbolPacks.1.adjective>
+  <VME_Scrapper.label>ferrailleur</VME_Scrapper.label>
+  <VME_Scrapper.description>Les matériaux ne doivent pas être gaspillés, il est important de récupérer et de fouiller avec soin.</VME_Scrapper.description>
+  <VME_Scrapper.symbolPacks.0.adjective>récupération</VME_Scrapper.symbolPacks.0.adjective>
+  <VME_Scrapper.symbolPacks.1.adjective>ferrailleur</VME_Scrapper.symbolPacks.1.adjective>
+  <VME_Scrapper.symbolPacks.2.adjective>fouille</VME_Scrapper.symbolPacks.2.adjective>
+  <VME_Trader.label>marchand</VME_Trader.label>
+  <VME_Trader.description>La richesse apporte le pouvoir, faire du profit est une part importante de la vie.</VME_Trader.description>
+  <VME_Trader.symbolPacks.0.adjective>commerce</VME_Trader.symbolPacks.0.adjective>
+  <VME_Trader.symbolPacks.1.adjective>économique</VME_Trader.symbolPacks.1.adjective>
+  <VME_Trader.symbolPacks.2.adjective>riche</VME_Trader.symbolPacks.2.adjective>
+  <VME_Elders.label>aînés</VME_Elders.label>
+  <VME_Elders.description>Les aînés doivent être respectés et nous devons tenir compte de leur sagesse.</VME_Elders.description>
+  <VME_Elders.symbolPacks.0.adjective>aînés</VME_Elders.symbolPacks.0.adjective>
+  <VME_Vegan.label>végan</VME_Vegan.label>
+  <VME_Vegan.description>Manger des plantes est la bonne voie ; élever des animaux pour les manger ne l'est pas.</VME_Vegan.description>
+  <VME_Vegan.symbolPacks.0.adjective>végan</VME_Vegan.symbolPacks.0.adjective>
+  <VME_Vegan.symbolPacks.1.adjective>végétarien</VME_Vegan.symbolPacks.1.adjective>
+  <VME_Egalitarian.label>égalitaire</VME_Egalitarian.label>
+  <VME_Egalitarian.description>Notre peuple et les autres méritent l'égalité et le respect.</VME_Egalitarian.description>
+  <VME_Egalitarian.symbolPacks.0.adjective>égalitaire</VME_Egalitarian.symbolPacks.0.adjective>
+  <VME_Pacifist.label>pacifiste</VME_Pacifist.label>
+  <VME_Pacifist.description>La violence doit être découragée, le pacifisme est la bonne voie.</VME_Pacifist.description>
+  <VME_Pacifist.symbolPacks.0.adjective>pacifiste</VME_Pacifist.symbolPacks.0.adjective>
+  <VME_FireWorship.label>culte du feu</VME_FireWorship.label>
+  <VME_FireWorship.description>La flamme doit être vénérée.</VME_FireWorship.description>
+  <VME_FireWorship.symbolPacks.0.adjective>adorateur du feu</VME_FireWorship.symbolPacks.0.adjective>
+  <VME_Bushido.label>bushido</VME_Bushido.label>
+  <VME_Bushido.description>L'honneur se trouve dans le combat et les démonstrations de courage.</VME_Bushido.description>
+  <VME_Bushido.symbolPacks.0.adjective>bushido</VME_Bushido.symbolPacks.0.adjective>
+  <VME_Light.label>lumière</VME_Light.label>
+  <VME_Light.description>Nous devons être guidés par la lumière ; la lumière noire est une chose malfaisante.</VME_Light.description>
+  <VME_Light.symbolPacks.0.adjective>lumière</VME_Light.symbolPacks.0.adjective>
+  <VME_Nomad.label>nomade</VME_Nomad.label>
+  <VME_Nomad.description>Le voyage est important pour les nôtres, il est imprudent de rester immobile.</VME_Nomad.description>
+  <VME_Nomad.symbolPacks.0.adjective>nomade</VME_Nomad.symbolPacks.0.adjective>
+  <VME_BloodCourt.label>cour de sang</VME_BloodCourt.label>
+  <VME_BloodCourt.description>Le combat est une pratique honorable et brutale.</VME_BloodCourt.description>
+  <VME_BloodCourt.symbolPacks.0.adjective>violent</VME_BloodCourt.symbolPacks.0.adjective>
+  <VME_CityBuilders.label>bâtisseurs de cités</VME_CityBuilders.label>
+  <VME_CityBuilders.description>La construction est importante pour les nôtres, il est imprudent de voyager. Nous devons bâtir notre foyer comme une cité.</VME_CityBuilders.description>
+  <VME_CityBuilders.symbolPacks.0.adjective>bâtisseur</VME_CityBuilders.symbolPacks.0.adjective>
+  <VME_MechanoidSupremacy.label>suprématie mécanoïde</VME_MechanoidSupremacy.label>
+  <VME_MechanoidSupremacy.description>Les mécanoïdes sont supérieurs à l'humanité en tout point et doivent être considérés comme nos maîtres.</VME_MechanoidSupremacy.description>
+  <VME_MechanoidSupremacy.symbolPacks.0.adjective>mécanoïde</VME_MechanoidSupremacy.symbolPacks.0.adjective>
+  <VME_InsectoidSupremacy.label>suprématie insectoïde</VME_InsectoidSupremacy.label>
+  <VME_InsectoidSupremacy.description>Les insectoïdes sont supérieurs à l'humanité en tout point et doivent être considérés comme nos maîtres.</VME_InsectoidSupremacy.description>
+  <VME_InsectoidSupremacy.symbolPacks.0.adjective>insectoïde</VME_InsectoidSupremacy.symbolPacks.0.adjective>
+  <VME_PartyLife.label>vie de fête</VME_PartyLife.label>
+  <VME_PartyLife.description>La vie est trop courte pour ne pas profiter de chaque célébration.</VME_PartyLife.description>
+  <VME_PartyLife.symbolPacks.0.adjective>fêtard</VME_PartyLife.symbolPacks.0.adjective>
+  <VME_Anonymity.label>anonymat</VME_Anonymity.label>
+  <VME_Anonymity.description>Mieux vaut ne pas connaître les siens et rester distant.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - L'anonymat affecte gravement les interactions avec les prisonniers et les esclaves : les gardiens ayant le mème Anonymat s'énervent quand ils doivent interagir avec des prisonniers. Les esclaves ayant le mème Anonymat ne peuvent pas être réprimés par les gardiens, car ils ignorent l'interaction sociale. Bref, n'utilisez pas une idéologie avec ce mème si vous comptez avoir beaucoup de prisonniers ou d'esclaves !</VME_Anonymity.description>
+  <VME_Anonymity.symbolPacks.0.adjective>anonyme</VME_Anonymity.symbolPacks.0.adjective>
+  <VME_Emancipation.label>émancipation</VME_Emancipation.label>
+  <VME_Emancipation.description>Personne ne devrait jamais être réduit en esclavage, et tous les esclaves doivent être libérés.</VME_Emancipation.description>
+  <VME_Emancipation.symbolPacks.0.adjective>émancipateur</VME_Emancipation.symbolPacks.0.adjective>
+  <VME_Nationalist.label>nationaliste</VME_Nationalist.label>
+  <VME_Nationalist.description>Notre peuple a un fort sentiment patriotique ; nous avons le devoir de corriger les dissidents et de rendre la justice.</VME_Nationalist.description>
+  <VME_Nationalist.symbolPacks.0.adjective>nationaliste</VME_Nationalist.symbolPacks.0.adjective>
+  <VME_Healthcare.label>santé</VME_Healthcare.label>
+  <VME_Healthcare.description>Le bien-être du corps et de l'esprit est une chose que notre peuple prend très au sérieux.</VME_Healthcare.description>
+  <VME_Healthcare.symbolPacks.0.adjective>médical</VME_Healthcare.symbolPacks.0.adjective>
+  <VFEA_Isolationist.label>isolationniste</VFEA_Isolationist.label>
+  <VFEA_Isolationist.description>La confiance est une ressource rare ; toute personne que notre peuple rencontre est un ennemi.</VFEA_Isolationist.description>
+  <VFEA_Isolationist.symbolPacks.0.adjective>isolé</VFEA_Isolationist.symbolPacks.0.adjective>
+  <VFEA_Isolationist.symbolPacks.1.adjective>retiré</VFEA_Isolationist.symbolPacks.1.adjective>
+  <VFEA_Isolationist.symbolPacks.2.adjective>secret</VFEA_Isolationist.symbolPacks.2.adjective>
+</LanguageData>

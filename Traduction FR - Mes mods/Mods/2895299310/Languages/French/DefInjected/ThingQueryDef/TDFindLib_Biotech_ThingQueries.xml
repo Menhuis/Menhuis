@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Query_MechanitorBandwidth.label>Bande passante du mécanicien</Query_MechanitorBandwidth.label>
+  <Query_MechOverseer.label>Méca contrôlé/Superviseur</Query_MechOverseer.label>
+  <Query_MechWeightClass.label>classe de poids du mécanoïde</Query_MechWeightClass.label>
+  <Query_MechBandwidthCost.label>coût en bande passante du mécanoïde</Query_MechBandwidthCost.label>
+  <Query_MechWorkMode.label>mode de travail du mécanoïde</Query_MechWorkMode.label>
+  <Query_MechUncontrolled.label>mécanoïde incontrôlé</Query_MechUncontrolled.label>
+  <Query_Xenotype.label>xénotype</Query_Xenotype.label>
+  <Query_Gene.label>gène</Query_Gene.label>
+</LanguageData>

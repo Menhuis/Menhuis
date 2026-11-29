@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VHE_Annointed.label>oint</VHE_Annointed.label>
+  <VHE_Chosen.label>élu</VHE_Chosen.label>
+  <VHE_Distinguished.label>distingué</VHE_Distinguished.label>
+  <VHE_Hardened.label>endurci</VHE_Hardened.label>
+  <VHE_Monk.label>moine</VHE_Monk.label>
+  <VHE_Mother.label>mère</VHE_Mother.label>
+  <VHE_Princess.label>princesse</VHE_Princess.label>
+  <VHE_Queen.label>reine</VHE_Queen.label>
+  <VHE_Unkept.label>négligé</VHE_Unkept.label>
+  <VHE_Widow.label>veuve</VHE_Widow.label>
+</LanguageData>

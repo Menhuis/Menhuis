@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Rig_Valstrax.label>Squelette de dragon ancien comète Valstrax à 46 os</GCF_Rig_Valstrax.label>
+  <GCF_Rig_Valstrax.nodes.0.label>noyau thoracique</GCF_Rig_Valstrax.nodes.0.label>
+  <GCF_Rig_Valstrax.nodes.1.label>base du cou</GCF_Rig_Valstrax.nodes.1.label>
+  <GCF_Rig_Valstrax.nodes.2.label>milieu du cou</GCF_Rig_Valstrax.nodes.2.label>
+  <GCF_Rig_Valstrax.nodes.3.label>haut du cou</GCF_Rig_Valstrax.nodes.3.label>
+  <GCF_Rig_Valstrax.nodes.4.label>crâne de faucon</GCF_Rig_Valstrax.nodes.4.label>
+  <GCF_Rig_Valstrax.nodes.4.partAttacks.0.label>morsure</GCF_Rig_Valstrax.nodes.4.partAttacks.0.label>
+  <GCF_Rig_Valstrax.nodes.5.label>crête crânienne gauche</GCF_Rig_Valstrax.nodes.5.label>
+  <GCF_Rig_Valstrax.nodes.6.label>crête crânienne droite</GCF_Rig_Valstrax.nodes.6.label>
+  <GCF_Rig_Valstrax.nodes.7.label>thorax arrière</GCF_Rig_Valstrax.nodes.7.label>
+  <GCF_Rig_Valstrax.nodes.8.label>colonne lombaire</GCF_Rig_Valstrax.nodes.8.label>
+  <GCF_Rig_Valstrax.nodes.9.label>ceinture pelvienne</GCF_Rig_Valstrax.nodes.9.label>
+  <GCF_Rig_Valstrax.nodes.10.label>plaque sacrée</GCF_Rig_Valstrax.nodes.10.label>
+  <GCF_Rig_Valstrax.nodes.11.label>segment de queue 1</GCF_Rig_Valstrax.nodes.11.label>
+  <GCF_Rig_Valstrax.nodes.12.label>segment de queue 2</GCF_Rig_Valstrax.nodes.12.label>
+  <GCF_Rig_Valstrax.nodes.13.label>segment de queue 3</GCF_Rig_Valstrax.nodes.13.label>
+  <GCF_Rig_Valstrax.nodes.14.label>segment de queue 4</GCF_Rig_Valstrax.nodes.14.label>
+  <GCF_Rig_Valstrax.nodes.15.label>segment de queue 5</GCF_Rig_Valstrax.nodes.15.label>
+  <GCF_Rig_Valstrax.nodes.16.label>base de la queue-lance</GCF_Rig_Valstrax.nodes.16.label>
+  <GCF_Rig_Valstrax.nodes.17.label>queue-lance en trident</GCF_Rig_Valstrax.nodes.17.label>
+  <GCF_Rig_Valstrax.nodes.17.partAttacks.0.label>balayage de queue</GCF_Rig_Valstrax.nodes.17.partAttacks.0.label>
+  <GCF_Rig_Valstrax.nodes.18.label>haut de la patte avant gauche</GCF_Rig_Valstrax.nodes.18.label>
+  <GCF_Rig_Valstrax.nodes.19.label>avant-bras gauche</GCF_Rig_Valstrax.nodes.19.label>
+  <GCF_Rig_Valstrax.nodes.20.label>patte avant gauche</GCF_Rig_Valstrax.nodes.20.label>
+  <GCF_Rig_Valstrax.nodes.20.partAttacks.0.label>griffe de la patte avant gauche</GCF_Rig_Valstrax.nodes.20.partAttacks.0.label>
+  <GCF_Rig_Valstrax.nodes.21.label>haut de la patte avant droite</GCF_Rig_Valstrax.nodes.21.label>
+  <GCF_Rig_Valstrax.nodes.22.label>avant-bras droit</GCF_Rig_Valstrax.nodes.22.label>
+  <GCF_Rig_Valstrax.nodes.23.label>patte avant droite</GCF_Rig_Valstrax.nodes.23.label>
+  <GCF_Rig_Valstrax.nodes.23.partAttacks.0.label>griffe de la patte avant droite</GCF_Rig_Valstrax.nodes.23.partAttacks.0.label>
+  <GCF_Rig_Valstrax.nodes.24.label>cuisse gauche</GCF_Rig_Valstrax.nodes.24.label>
+  <GCF_Rig_Valstrax.nodes.25.label>tibia gauche</GCF_Rig_Valstrax.nodes.25.label>
+  <GCF_Rig_Valstrax.nodes.26.label>cheville gauche</GCF_Rig_Valstrax.nodes.26.label>
+  <GCF_Rig_Valstrax.nodes.27.label>patte arrière gauche</GCF_Rig_Valstrax.nodes.27.label>
+  <GCF_Rig_Valstrax.nodes.28.label>cuisse droite</GCF_Rig_Valstrax.nodes.28.label>
+  <GCF_Rig_Valstrax.nodes.29.label>tibia droit</GCF_Rig_Valstrax.nodes.29.label>
+  <GCF_Rig_Valstrax.nodes.30.label>cheville droite</GCF_Rig_Valstrax.nodes.30.label>
+  <GCF_Rig_Valstrax.nodes.31.label>patte arrière droite</GCF_Rig_Valstrax.nodes.31.label>
+  <GCF_Rig_Valstrax.nodes.32.label>épaule de l'aile gauche</GCF_Rig_Valstrax.nodes.32.label>
+  <GCF_Rig_Valstrax.nodes.33.label>humérus de l'aile gauche</GCF_Rig_Valstrax.nodes.33.label>
+  <GCF_Rig_Valstrax.nodes.34.label>avant-bras de l'aile gauche</GCF_Rig_Valstrax.nodes.34.label>
+  <GCF_Rig_Valstrax.nodes.35.label>capot de poignet en fer de lance gauche</GCF_Rig_Valstrax.nodes.35.label>
+  <GCF_Rig_Valstrax.nodes.35.partAttacks.0.label>balayage d'aile-lance gauche</GCF_Rig_Valstrax.nodes.35.partAttacks.0.label>
+  <GCF_Rig_Valstrax.nodes.36.label>lance à réaction extérieure gauche</GCF_Rig_Valstrax.nodes.36.label>
+  <GCF_Rig_Valstrax.nodes.37.label>lance à réaction médiane gauche</GCF_Rig_Valstrax.nodes.37.label>
+  <GCF_Rig_Valstrax.nodes.38.label>lance à réaction intérieure gauche</GCF_Rig_Valstrax.nodes.38.label>
+  <GCF_Rig_Valstrax.nodes.39.label>épaule de l'aile droite</GCF_Rig_Valstrax.nodes.39.label>
+  <GCF_Rig_Valstrax.nodes.40.label>humérus de l'aile droite</GCF_Rig_Valstrax.nodes.40.label>
+  <GCF_Rig_Valstrax.nodes.41.label>avant-bras de l'aile droite</GCF_Rig_Valstrax.nodes.41.label>
+  <GCF_Rig_Valstrax.nodes.42.label>capot de poignet en fer de lance droit</GCF_Rig_Valstrax.nodes.42.label>
+  <GCF_Rig_Valstrax.nodes.42.partAttacks.0.label>balayage d'aile-lance droite</GCF_Rig_Valstrax.nodes.42.partAttacks.0.label>
+  <GCF_Rig_Valstrax.nodes.43.label>lance à réaction extérieure droite</GCF_Rig_Valstrax.nodes.43.label>
+  <GCF_Rig_Valstrax.nodes.44.label>lance à réaction médiane droite</GCF_Rig_Valstrax.nodes.44.label>
+  <GCF_Rig_Valstrax.nodes.45.label>lance à réaction intérieure droite</GCF_Rig_Valstrax.nodes.45.label>
+</LanguageData>

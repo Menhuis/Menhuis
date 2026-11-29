@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TyrannosaurusRex.label>tyrannosaure</TyrannosaurusRex.label>
+  <Yutyrannus.label>yutyrannus</Yutyrannus.label>
+  <Carnotaurus.label>carnotaure</Carnotaurus.label>
+  <Allosaurus.label>allosaure</Allosaurus.label>
+  <Spinosaurus.label>spinosaure</Spinosaurus.label>
+  <Baryonyx.label>baryonyx</Baryonyx.label>
+  <Ankylosaurus.label>ankylosaure</Ankylosaurus.label>
+  <Minmi.label>minmi</Minmi.label>
+  <Brachiosaurus.label>brachiosaure</Brachiosaurus.label>
+  <Brontosaurus.label>brontosaure</Brontosaurus.label>
+  <Diplodocus.label>diplodocus</Diplodocus.label>
+  <Magyarosaurus.label>magyarosaure</Magyarosaurus.label>
+  <Utahraptor.label>utahraptor</Utahraptor.label>
+  <Dakotaraptor.label>dakotaraptor</Dakotaraptor.label>
+  <Dilophosaurus.label>dilophosaure</Dilophosaurus.label>
+  <Velociraptor.label>vélociraptor</Velociraptor.label>
+  <Compsognathus.label>compsognathus</Compsognathus.label>
+  <Gallimimus.label>gallimimus</Gallimimus.label>
+  <Gigantoraptor.label>gigantoraptor</Gigantoraptor.label>
+  <Iguanodon.label>iguanodon</Iguanodon.label>
+  <Parasaur.label>parasaurolophus</Parasaur.label>
+  <Corythosaurus.label>corythosaure</Corythosaurus.label>
+  <Deinocheirus.label>deinocheirus</Deinocheirus.label>
+  <Therizinosaurus.label>thérizinosaure</Therizinosaurus.label>
+  <Pachycephalosaurus.label>pachycéphalosaure</Pachycephalosaurus.label>
+  <Stygimoloch.label>stygimoloch</Stygimoloch.label>
+  <Dryosaurus.label>dryosaure</Dryosaurus.label>
+  <Stegosaurus.label>stégosaure</Stegosaurus.label>
+  <Triceratops.label>tricératops</Triceratops.label>
+  <Protoceratops.label>protocératops</Protoceratops.label>
+  <Quetzalcoatlus.label>quetzalcoatlus</Quetzalcoatlus.label>
+  <Pteranodon.label>ptéranodon</Pteranodon.label>
+</LanguageData>

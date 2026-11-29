@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_HeatPearls.label>perles de chaleur</VPE_HeatPearls.label>
+  <VPE_HeatPearls.description>Des perles de chaleur mystiques créées par un technomancien en condensant la chaleur psychique sous forme physique. On peut les lancer sur d'autres psylanceurs pour libérer une quantité folle de chaleur psychique, désactivant brièvement leur capacité à lancer des psysorts.</VPE_HeatPearls.description>
+  <VPE_HeatPearls.verbs.0.label>lancer une perle de chaleur</VPE_HeatPearls.verbs.0.label>
+  <VPE_HeatPearls.comps.0.chargeNoun>utilisation</VPE_HeatPearls.comps.0.chargeNoun>
+</LanguageData>

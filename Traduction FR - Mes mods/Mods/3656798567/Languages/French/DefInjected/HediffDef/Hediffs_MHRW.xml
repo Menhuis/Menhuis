@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AteHunterMeal.label>renforcé par un repas de chasseur</AteHunterMeal.label>
+  <AteHunterMeal.description>Un bonus obtenu en mangeant un repas de chasseur. Améliore diverses capacités.</AteHunterMeal.description>
+  <AteHunterMeal.labelNoun>bonus de repas de chasseur</AteHunterMeal.labelNoun>
+  <MHParalisis.label>paralysie</MHParalisis.label>
+  <MHParalisis.labelNoun>paralysie</MHParalisis.labelNoun>
+  <MHParalisis.description>Paralysie causée par du venin.</MHParalisis.description>
+  <MHParalisis.stages.0.label>mineur</MHParalisis.stages.0.label>
+  <KulveMantle.label>manteau doré</KulveMantle.label>
+  <KulveMantle.labelNoun>manteau doré</KulveMantle.labelNoun>
+  <KulveMantle.description>Un énorme manteau d'or semi-solide. Il protège excellemment la créature, mais la ralentit fortement. Kulve Taroth abandonne son manteau si elle est assez enragée.</KulveMantle.description>
+  <DelexSand.label>glisse-sable</DelexSand.label>
+  <DelexSand.labelNoun>glisse-sable</DelexSand.labelNoun>
+  <DelexSand.description>Cette créature « nage » dans le sable meuble, ce qui lui permet de se déplacer bien plus vite que d'habitude.</DelexSand.description>
+  <Waterblight.label>altération aquatique</Waterblight.label>
+  <Waterblight.labelNoun>altération aquatique</Waterblight.labelNoun>
+  <Waterblight.description>L'altération aquatique ralentit la cible.</Waterblight.description>
+  <MHHealthRecovery.label>récupération de santé</MHHealthRecovery.label>
+  <MHHealthRecovery.labelNoun>récupération de santé</MHHealthRecovery.labelNoun>
+  <MHHealthRecovery.description>Chant de récupération de santé, qui restaure un peu de points de vie aux parties du corps.</MHHealthRecovery.description>
+  <MHDefenseUp.label>défense augmentée</MHDefenseUp.label>
+  <MHDefenseUp.labelNoun>défense augmentée</MHDefenseUp.labelNoun>
+  <MHDefenseUp.description>Chant de défense, qui réduit la douleur subie et augmente la résistance.</MHDefenseUp.description>
+  <MHPoisonNegated.label>poison annulé</MHPoisonNegated.label>
+  <MHPoisonNegated.labelNoun>poison annulé</MHPoisonNegated.labelNoun>
+  <MHPoisonNegated.description>Chant d'annulation du poison, qui élimine l'accumulation de toxines dans le sang.</MHPoisonNegated.description>
+  <MHBlightNegated.label>altérations annulées</MHBlightNegated.label>
+  <MHBlightNegated.labelNoun>altérations annulées</MHBlightNegated.labelNoun>
+  <MHBlightNegated.description>Chant d'annulation des altérations, qui immunise contre l'embrasement et augmente la résistance au chaud et au froid.</MHBlightNegated.description>
+  <MHSpeedUp.label>vitesse augmentée</MHSpeedUp.label>
+  <MHSpeedUp.labelNoun>augmentation de vitesse</MHSpeedUp.labelNoun>
+  <MHSpeedUp.description>Chant de vitesse, qui augmente la vitesse de déplacement.</MHSpeedUp.description>
+  <MHStaminaUp.label>endurance augmentée</MHStaminaUp.label>
+  <MHStaminaUp.labelNoun>augmentation d'endurance</MHStaminaUp.labelNoun>
+  <MHStaminaUp.description>Chant d'endurance, qui restaure une partie de la force et réduit le besoin de sommeil.</MHStaminaUp.description>
+  <MHStunNegated.label>étourdissement annulé</MHStunNegated.label>
+  <MHStunNegated.labelNoun>étourdissement annulé</MHStunNegated.labelNoun>
+  <MHStunNegated.description>Chant d'annulation d'étourdissement, qui immunise contre les effets d'étourdissement.</MHStunNegated.description>
+</LanguageData>

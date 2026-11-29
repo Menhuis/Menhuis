@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Theory.label>théorie</Theory.label>
+  <Theory.description>Recherche théorique ou abstraite.</Theory.description>
+  <Books.label>familiarisation avec le corpus</Books.label>
+  <Books.description>Étude des connaissances déjà consignées, comme les schémas ou les techprints.</Books.description>
+  <Prototyping.label>prototypage</Prototyping.label>
+  <Prototyping.description>Construction de prototypes. Les prototypes sont bien plus longs à produire et généralement de moindre qualité à cause de leur nature expérimentale. Le chercheur a besoin à la fois de la compétence de recherche et de la compétence de travail adaptée au produit.</Prototyping.description>
+  <Clinical.label>clinique</Clinical.label>
+  <Clinical.description>Traitements et médicaments expérimentaux. Les traitements expérimentaux sont plus risqués et nécessitent des chirurgiens compétents également capables de recherche.</Clinical.description>
+  <Tooling.label>outillage</Tooling.label>
+  <Tooling.description>Analyse des outils utilisés pour produire les produits recherchés.</Tooling.description>
+  <ReverseEngineering.label>rétro-ingénierie</ReverseEngineering.label>
+  <ReverseEngineering.description>Rétro-ingénierie d'échantillons de produits existants.</ReverseEngineering.description>
+  <ForwardEngineering.label>expérience de production</ForwardEngineering.label>
+  <ForwardEngineering.description>Acquérir de l'expérience à partir de produits dont le procédé de fabrication est déjà connu.</ForwardEngineering.description>
+  <Logistics.label>logistique</Logistics.label>
+  <Logistics.description>Déterminer des moyens de ravitaillement efficaces.</Logistics.description>
+  <Geology.label>géologie</Geology.label>
+  <Geology.description>Analyse d'échantillons géologiques.</Geology.description>
+  <Biology.label>biologie</Biology.label>
+  <Biology.description>Analyse d'échantillons biologiques, comme des boutures ou des graines.</Biology.description>
+  <Chemistry.label>chimie</Chemistry.label>
+  <Chemistry.description>Analyse d'échantillons chimiques, comme des produits pharmaceutiques ou d'autres drogues.</Chemistry.description>
+  <Gastronomy.label>gastronomie</Gastronomy.label>
+  <Gastronomy.description>Analyse d'ingrédients comestibles ou de repas.</Gastronomy.description>
+  <Material.label>étude des matériaux</Material.label>
+  <Material.description>Étude de la viabilité des matières premières possibles pour la construction ou la production.</Material.description>
+  <Social.label>échange d'informations</Social.label>
+  <Social.description>Connaissances acquises lors d'interactions sociales entre les membres de votre faction et ceux d'autres factions.</Social.description>
+</LanguageData>

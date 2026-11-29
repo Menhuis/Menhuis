@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_BodyMod_OnlyBiological.label>uniquement biologique</VME_BodyMod_OnlyBiological.label>
+  <VME_BodyMod_OnlyBiological.description>La chair ne doit être remplacée que par de la chair ; remplacer un corps par une machine est interdit.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Cela couvre les membres façonnés dans la chair, les membres naturels, les membres mutants d'Anomaly, les implants de Vanilla Genetics Expanded et les implants « oculaires » d'Alpha Animals.</VME_BodyMod_OnlyBiological.description>
+</LanguageData>

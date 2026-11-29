@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AdamantSeed.label>sous l'effet d'une graine d'armure</AdamantSeed.label>
+  <AdamantSeed.labelNoun>graine d'armure</AdamantSeed.labelNoun>
+  <AdamantSeed.description>Défense augmentée par l'ingestion d'une graine d'armure.</AdamantSeed.description>
+  <MightSeed.label>sous l'effet d'une graine de puissance</MightSeed.label>
+  <MightSeed.labelNoun>graine de puissance</MightSeed.labelNoun>
+  <MightSeed.description>Attaque augmentée par l'ingestion d'une graine de puissance.</MightSeed.description>
+  <Nullberry.label>sous l'effet d'une baie nulle</Nullberry.label>
+  <Nullberry.labelNoun>baie nulle</Nullberry.labelNoun>
+  <Nullberry.description>Altérations retirées par l'ingestion d'une baie nulle.</Nullberry.description>
+</LanguageData>

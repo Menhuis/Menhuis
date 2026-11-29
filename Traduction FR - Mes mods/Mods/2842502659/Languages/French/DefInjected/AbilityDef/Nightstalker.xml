@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_Darkvision.label>vision nocturne</VPE_Darkvision.label>
+  <VPE_Darkvision.description>Donne au pion ciblé une membrane nictitante qui lui permet de voir aussi bien dans l'obscurité qu'en plein jour. La durée dépend de la sensibilité psychique de la cible.</VPE_Darkvision.description>
+  <VPE_Darkness.label>ténèbres</VPE_Darkness.label>
+  <VPE_Darkness.description>Choisissez une zone ciblée pour générer un orbe d'obscurité totalement opaque, dont la durée dépend de la sensibilité psychique du lanceur. Toute vision est bloquée, et toute attaque à l'intérieur ou le traversant manque complètement.</VPE_Darkness.description>
+  <VPE_Obscure.label>dissimuler</VPE_Obscure.label>
+  <VPE_Obscure.description>Crée autour du lanceur un champ de dysharmonie optique qui rend totalement invisibles les alliés affectés se tenant dans l'obscurité. Attaquer brise l'illusion.</VPE_Obscure.description>
+  <VPE_Eclipse.label>éclipse</VPE_Eclipse.label>
+  <VPE_Eclipse.description>En plaçant stratégiquement un orbe d'obscurité opaque haut dans le ciel, le lanceur peut provoquer une éclipse spontanée.</VPE_Eclipse.description>
+  <VPE_Shadowskip.label>saut d'ombre</VPE_Shadowskip.label>
+  <VPE_Shadowskip.description>Lier le lanceur à sa propre ombre lui permet de se téléporter dans une zone d'obscurité, même s'il ne peut pas voir l'endroit.</VPE_Shadowskip.description>
+  <VPE_Decoy.label>leurre</VPE_Decoy.label>
+  <VPE_Decoy.description>Crée un champ localisé de dysharmonie optique qui se déplace et reste à l'endroit voulu, avec une durée qui dépend de la sensibilité psychique. L'illusion attire la colère de tous les ennemis.</VPE_Decoy.description>
+  <VPE_ShadowFocus.label>focus d'ombre</VPE_ShadowFocus.label>
+  <VPE_ShadowFocus.description>Émettre des particules d'obscurité absorbante permet au lanceur d'augmenter sa sensibilité psychique, en proportion inverse de la luminosité locale.</VPE_ShadowFocus.description>
+  <VPE_IntensifyShadows.label>intensifier les ombres</VPE_IntensifyShadows.label>
+  <VPE_IntensifyShadows.description>Lie l'ombre du lanceur à l'obscurité et l'imprègne de ténèbres opaques, plongeant toutes les zones de la carte à moins de 50 % de luminosité dans l'obscurité totale. La durée dépend de la sensibilité psychique du lanceur.</VPE_IntensifyShadows.description>
+  <VPE_Assassinate.label>assassiner</VPE_Assassinate.label>
+  <VPE_Assassinate.description>Lie l'ombre du lanceur à une cible dans une zone sombre, lui permettant de sauter plusieurs fois d'avant en arrière pour attaquer au corps à corps. Le nombre de coups dépend de la sensibilité psychique du lanceur.</VPE_Assassinate.description>
+  <VPE_Nightstep.label>pas nocturne</VPE_Nightstep.label>
+  <VPE_Nightstep.description>Lie brièvement les alliés proches à l'ombre d'un colon lointain pour les téléporter instantanément, même à l'autre bout de la planète, tant qu'ils ne sont pas surchargés. Ne peut être lancé que la nuit et étourdit temporairement le lanceur.</VPE_Nightstep.description>
+</LanguageData>

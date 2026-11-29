@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BleachedBamboo.label>Sol en bambou</BleachedBamboo.label>
+  <BleachedBamboo.description>Sol en bambou peignable</BleachedBamboo.description>
+  <TikiFloorBamboo.label>Sol tiki (bambou)</TikiFloorBamboo.label>
+  <TikiFloorBamboo.description>Un joli sol tiki</TikiFloorBamboo.description>
+  <GreenBamboo.label>Bambou vert</GreenBamboo.label>
+  <GreenBamboo.description>Un joli sol en bambou</GreenBamboo.description>
+  <LightBamboo.label>Bambou clair</LightBamboo.label>
+  <LightBamboo.description>Un joli sol en bambou clair</LightBamboo.description>
+  <MediumBamboo.label>Bambou moyen</MediumBamboo.label>
+  <MediumBamboo.description>Un joli sol en bambou moyen</MediumBamboo.description>
+  <RedBamboo.label>Bambou rouge</RedBamboo.label>
+  <RedBamboo.description>Un joli sol en bambou rouge</RedBamboo.description>
+  <BambooLeaf.label>Feuille de bambou</BambooLeaf.label>
+  <BambooLeaf.description>Un joli sol en feuilles de bambou</BambooLeaf.description>
+  <TikiFloorBleached.label>Sol tiki</TikiFloorBleached.label>
+  <TikiFloorBleached.description>Un sol tiki peignable.</TikiFloorBleached.description>
+  <TikiFloorDark.label>Sol tiki (sombre)</TikiFloorDark.label>
+  <TikiFloorDark.description>Un joli sol tiki sombre</TikiFloorDark.description>
+  <TikiFloorLight.label>Sol tiki (clair)</TikiFloorLight.label>
+  <TikiFloorLight.description>Un joli sol tiki clair</TikiFloorLight.description>
+  <TikiFloorFancy.label>Sol tiki (élégant)</TikiFloorFancy.label>
+  <TikiFloorFancy.description>Un joli sol tiki élégant</TikiFloorFancy.description>
+  <LogFloor.label>Sol en rondins</LogFloor.label>
+  <LogFloor.description>Un joli sol en rondins</LogFloor.description>
+  <RusticLogFloor.label>Sol en rondins rustique moyen</RusticLogFloor.label>
+  <RusticLogFloor.description>Un joli sol en rondins rustique</RusticLogFloor.description>
+  <RusticLogFloorA.label>Sol en rondins rustique clair</RusticLogFloorA.label>
+  <RusticLogFloorA.description>Un autre joli sol en rondins rustique</RusticLogFloorA.description>
+  <ThatchFloor.label>Sol en chaume</ThatchFloor.label>
+  <ThatchFloor.description>Un joli sol en chaume</ThatchFloor.description>
+  <BorderThatchFloor.label>Sol en chaume bordé</BorderThatchFloor.label>
+  <BorderThatchFloor.description>Un joli sol en chaume avec une bordure</BorderThatchFloor.description>
+  <BleachedWeaveFloor.label>Sol tressé</BleachedWeaveFloor.label>
+  <BleachedWeaveFloor.description>Un sol tressé peignable.</BleachedWeaveFloor.description>
+  <ThickWeaveFloor.label>Sol tressé épais</ThickWeaveFloor.label>
+  <ThickWeaveFloor.description>Un joli sol tressé.</ThickWeaveFloor.description>
+  <LightWeaveFloor.label>Sol tressé clair</LightWeaveFloor.label>
+  <LightWeaveFloor.description>Un joli sol tressé de couleur claire.</LightWeaveFloor.description>
+  <MediumWeaveFloor.label>Sol tressé moyen</MediumWeaveFloor.label>
+  <MediumWeaveFloor.description>Un joli sol tressé de couleur moyenne</MediumWeaveFloor.description>
+  <DarkWeaveFloor.label>Sol tressé sombre</DarkWeaveFloor.label>
+  <DarkWeaveFloor.description>Un joli sol tressé de couleur sombre.</DarkWeaveFloor.description>
+  <WovenLeafFloor.label>Sol en feuilles tressées</WovenLeafFloor.label>
+  <WovenLeafFloor.description>Un joli sol en feuilles tressées.</WovenLeafFloor.description>
+</LanguageData>

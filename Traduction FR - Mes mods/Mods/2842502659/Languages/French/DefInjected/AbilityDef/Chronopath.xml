@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_PlantTimeskip.label>saut temporel végétal</VPE_PlantTimeskip.label>
+  <VPE_PlantTimeskip.description>Fait pousser toutes les plantes dans un rayon autour du lanceur, avançant leur maturité de l'équivalent de 7 jours. Vieillit biologiquement le lanceur d'un an.</VPE_PlantTimeskip.description>
+  <VPE_TimeskipMeditation.label>méditation de saut temporel</VPE_TimeskipMeditation.label>
+  <VPE_TimeskipMeditation.description>Plonge le lanceur dans un coma volontaire pendant lequel il gagne beaucoup d'expérience pour son prochain niveau de psysort et récupère toute sa psyconcentration. Vieillit biologiquement le lanceur de cinq ans.</VPE_TimeskipMeditation.description>
+  <VPE_WordofForetelling.label>parole de prédiction</VPE_WordofForetelling.label>
+  <VPE_WordofForetelling.description>Des murmures psychiques sur l'avenir. Les pions de la colonie sont inspirés, les neutres et alliés améliorent leurs relations, les prisonniers perdent leur résistance et les ennemis fuient leur funeste destin. Vieillit biologiquement le lanceur d'un an.</VPE_WordofForetelling.description>
+  <VPE_CraftTimeskip.label>saut temporel d'artisanat</VPE_CraftTimeskip.label>
+  <VPE_CraftTimeskip.description>Grâce à un saut temporel très précis, amène l'objet voulu à son état terminé, comme si son créateur avait continué à y travailler. Vieillit biologiquement le lanceur d'un an.</VPE_CraftTimeskip.description>
+  <VPE_Age.label>vieillissement</VPE_Age.label>
+  <VPE_Age.description>Siphonne très inefficacement la force vitale d'une cible vivante, rajeunissant le lanceur de 2 ans et vieillissant la cible de 10 ans. Séquelles très invalidantes pour la victime ; considéré comme une action hostile par les alliés.</VPE_Age.description>
+  <VPE_RaidPause.label>pause de raid</VPE_RaidPause.label>
+  <VPE_RaidPause.description>Selon la sensibilité psychique du lanceur, ralentit tous les pillards de la carte jusqu'à l'arrêt complet pendant jusqu'à cinq minutes. Attaquer un seul pillard affecté les remet tous en action.</VPE_RaidPause.description>
+  <VPE_SeasonTimeskip.label>saut temporel saisonnier</VPE_SeasonTimeskip.label>
+  <VPE_SeasonTimeskip.description>Plonge toute la planète dans un ralentissement psychique d'une saison, ce qui revient à sauter une saison. Effet quasi instantané, très éprouvant : le lanceur tombe dans le coma et vieillit biologiquement d'un an.</VPE_SeasonTimeskip.description>
+  <VPE_TimeSphere.label>sphère temporelle</VPE_TimeSphere.label>
+  <VPE_TimeSphere.description>Comprime psychiquement l'écoulement du temps dans une zone. Les créatures vivantes vieillissent rapidement, les plantes s'épanouissent puis fanent, et les structures commencent à se désagréger sous cette contrainte étrange.</VPE_TimeSphere.description>
+  <VPE_TimeReversal.label>inversion temporelle</VPE_TimeReversal.label>
+  <VPE_TimeReversal.description>Transfère inefficacement de la force vitale à une cible vivante, vieillissant le lanceur de 5 ans et rajeunissant la cible de 10 ans. A un âge minimum, retire les malus liés à l'âge et plonge le lanceur dans le coma.</VPE_TimeReversal.description>
+  <VPE_Timequake.label>séisme temporel</VPE_Timequake.label>
+  <VPE_Timequake.description>Trouve une discontinuité dans le champ psychique et la comprime, libérant une énorme perturbation temporelle. Toutes les créatures à portée mais hors du cercle intérieur de sécurité vieillissent rapidement et les structures se déforment. Le lancement nécessite 20 secondes de méditation, après quoi le lanceur tombe dans un coma psychique. Les échos troublants du séisme temporel infligeront de la douleur à tous à des kilomètres à la ronde, avec des conséquences diplomatiques auprès de toutes les factions.</VPE_Timequake.description>
+</LanguageData>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VBY_BoneNeedle.tools.0.label>pointe en os</VBY_BoneNeedle.tools.0.label>
+  <VBY_BoneShovel.tools.0.label>manche</VBY_BoneShovel.tools.0.label>
+  <VBY_BoneShovel.tools.1.label>tête</VBY_BoneShovel.tools.1.label>
+  <VBY_BoneKnife.tools.0.label>manche</VBY_BoneKnife.tools.0.label>
+  <VBY_BoneKnife.tools.1.label>lame</VBY_BoneKnife.tools.1.label>
+  <VBY_BoneKnife.tools.2.label>pointe</VBY_BoneKnife.tools.2.label>
+  <VBY_BoneWhistle.tools.0.label>estoc</VBY_BoneWhistle.tools.0.label>
+  <VBY_BoneHarpoon.tools.0.label>hampe</VBY_BoneHarpoon.tools.0.label>
+  <VBY_BoneHarpoon.tools.1.label>pointe</VBY_BoneHarpoon.tools.1.label>
+  <VBY_BoneHarpoon.tools.2.label>crochets</VBY_BoneHarpoon.tools.2.label>
+  <VBY_BambooBoneHarpoon.label>harpon en bambou et os</VBY_BambooBoneHarpoon.label>
+  <VBY_BambooBoneHarpoon.description>Un os affûté fixé à un morceau de bambou, semblable à une lance mais doté de crochets barbelés conçus pour se loger dans la proie afin que le chasseur puisse la tirer vers lui et l'achever de près. Le harpon peut bien sûr aussi servir d'arme.</VBY_BambooBoneHarpoon.description>
+  <VBY_BambooBoneHarpoon.tools.0.label>hampe</VBY_BambooBoneHarpoon.tools.0.label>
+  <VBY_BambooBoneHarpoon.tools.1.label>pointe</VBY_BambooBoneHarpoon.tools.1.label>
+  <VBY_BambooBoneHarpoon.tools.2.label>crochets</VBY_BambooBoneHarpoon.tools.2.label>
+  <VBY_BoneSaw.tools.0.label>manche</VBY_BoneSaw.tools.0.label>
+  <VBY_BoneSaw.tools.1.label>tranchant</VBY_BoneSaw.tools.1.label>
+</LanguageData>

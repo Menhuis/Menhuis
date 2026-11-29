@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Apostasy_Accepted.label>accepté</VME_Apostasy_Accepted.label>
+  <VME_Apostasy_Accepted.description>Nous ne devrions pas nous sentir liés à notre idéologie actuelle.</VME_Apostasy_Accepted.description>
+  <Apostasy_Despicable.label>méprisable</Apostasy_Despicable.label>
+  <Apostasy_Despicable.description>Être contraint ou manipulé pour suivre une autre croyance est un acte méprisable.</Apostasy_Despicable.description>
+  <Apostasy_Despicable.comps.0.description>A changé d'idéoreligion</Apostasy_Despicable.comps.0.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_DenseSandWall.label>mur de sable dense</BMT_DenseSandWall.label>
+  <BMT_DenseSandWall.description>Un mur fait de sable compacté. Il demande plus de sable mais résiste mieux que sa version plus friable.</BMT_DenseSandWall.description>
+  <BMT_SandBlock.label>bloc de sable</BMT_SandBlock.label>
+  <BMT_SandBlock.description>Un bloc de sable fin. Il est rêche, rugueux, irritant, et il s'infiltre partout.</BMT_SandBlock.description>
+  <BMT_IceWallBuildable.label>glace construite</BMT_IceWallBuildable.label>
+  <BMT_IceWallBuildable.description>Un mur de glace ultra-froide et ultra-dense. Sa structure moléculaire spéciale l'empêche de fondre.</BMT_IceWallBuildable.description>
+</LanguageData>

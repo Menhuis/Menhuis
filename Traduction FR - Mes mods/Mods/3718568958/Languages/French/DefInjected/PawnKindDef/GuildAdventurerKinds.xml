@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GuildFaction_Adventurer_F.label>aventurier</GuildFaction_Adventurer_F.label>
+  <GuildFaction_Adventurer_E.label>aventurier</GuildFaction_Adventurer_E.label>
+  <GuildFaction_Adventurer_D.label>aventurier</GuildFaction_Adventurer_D.label>
+  <GuildFaction_Adventurer_C.label>aventurier</GuildFaction_Adventurer_C.label>
+  <GuildFaction_Adventurer_Trader.label>marchand de la guilde</GuildFaction_Adventurer_Trader.label>
+  <GuildFaction_Adventurer_B.label>aventurier</GuildFaction_Adventurer_B.label>
+  <GuildFaction_Adventurer_A.label>aventurier</GuildFaction_Adventurer_A.label>
+  <GuildFaction_Adventurer_S.label>aventurier</GuildFaction_Adventurer_S.label>
+  <GuildFaction_Adventurer_SS.label>maître de la guilde</GuildFaction_Adventurer_SS.label>
+  <GuildFaction_Adventurer_SSS.label>héros</GuildFaction_Adventurer_SSS.label>
+</LanguageData>

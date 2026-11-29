@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Paralysis.stages.0.label>initial</BMT_Paralysis.stages.0.label>
+  <BMT_Paralysis.stages.1.label>initial</BMT_Paralysis.stages.1.label>
+  <BMT_Paralysis.stages.2.label>mineur</BMT_Paralysis.stages.2.label>
+  <BMT_Paralysis.stages.3.label>modéré</BMT_Paralysis.stages.3.label>
+  <BMT_Paralysis.stages.4.label>grave</BMT_Paralysis.stages.4.label>
+  <BMT_Paralysis.stages.5.label>extrême</BMT_Paralysis.stages.5.label>
+</LanguageData>

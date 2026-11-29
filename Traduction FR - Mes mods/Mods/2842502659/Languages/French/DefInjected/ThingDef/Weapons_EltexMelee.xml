@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_MeleeWeapon_EltexDagger.label>dague en eltex</VPE_MeleeWeapon_EltexDagger.label>
+  <VPE_MeleeWeapon_EltexDagger.description>Une dague médiévale parcourue de matériaux de concentration psychique. Elle augmente la sensibilité psychique et la dissipation de la chaleur neurale de son porteur, tout en étant une excellente arme de corps à corps, sur le même principe que tout couteau : un manche pour la tenir et un tranchant pour couper.</VPE_MeleeWeapon_EltexDagger.description>
+  <VPE_MeleeWeapon_EltexDagger.tools.0.label>manche</VPE_MeleeWeapon_EltexDagger.tools.0.label>
+  <VPE_MeleeWeapon_EltexDagger.tools.1.label>lame</VPE_MeleeWeapon_EltexDagger.tools.1.label>
+  <VPE_MeleeWeapon_EltexDagger.tools.2.label>pointe</VPE_MeleeWeapon_EltexDagger.tools.2.label>
+  <VPE_MeleeWeapon_EltexMace.label>masse en eltex</VPE_MeleeWeapon_EltexMace.label>
+  <VPE_MeleeWeapon_EltexMace.description>Une masse médiévale parcourue de matériaux de concentration psychique. Elle augmente la sensibilité psychique et la dissipation de la chaleur neurale de son porteur, tout en étant une excellente arme de corps à corps, conçue pour des coups efficaces et des impacts mortels.</VPE_MeleeWeapon_EltexMace.description>
+  <VPE_MeleeWeapon_EltexMace.tools.0.label>manche</VPE_MeleeWeapon_EltexMace.tools.0.label>
+  <VPE_MeleeWeapon_EltexMace.tools.1.label>tête</VPE_MeleeWeapon_EltexMace.tools.1.label>
+  <VPE_MeleeWeapon_EltexSword.label>épée en eltex</VPE_MeleeWeapon_EltexSword.label>
+  <VPE_MeleeWeapon_EltexSword.description>Une épée médiévale parcourue de matériaux de concentration psychique. Elle augmente la sensibilité psychique et la dissipation de la chaleur neurale de son porteur, tout en étant une excellente arme de corps à corps. Idéale pour percer ou trancher. Légère et agile, elle peut parfois battre des armes plus grandes et plus lourdes.</VPE_MeleeWeapon_EltexSword.description>
+  <VPE_MeleeWeapon_EltexSword.tools.0.label>manche</VPE_MeleeWeapon_EltexSword.tools.0.label>
+  <VPE_MeleeWeapon_EltexSword.tools.1.label>pointe</VPE_MeleeWeapon_EltexSword.tools.1.label>
+  <VPE_MeleeWeapon_EltexSword.tools.2.label>tranchant</VPE_MeleeWeapon_EltexSword.tools.2.label>
+</LanguageData>

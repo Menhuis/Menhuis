@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <KuluYaKu.label>kulu ya-ku</KuluYaKu.label>
+  <KuluYaKu.description>Une étrange wyverne-oiseau qui a développé des membres capables de porter des armes. On l'a vue voler des œufs dans les nids d'autres animaux.</KuluYaKu.description>
+  <KuluYaKu.tools.0.label>griffe gauche</KuluYaKu.tools.0.label>
+  <KuluYaKu.tools.1.label>griffe droite</KuluYaKu.tools.1.label>
+  <KuluYaKu.tools.3.label>tête</KuluYaKu.tools.3.label>
+  <Genprey.label>genprey</Genprey.label>
+  <Genprey.description>Une espèce de petits carnivores à rayures orange et vertes, surtout présente dans les déserts. Ils chassent en meute, et leurs grands crocs et griffes contiennent une neurotoxine qui paralyse leurs proies.</Genprey.description>
+  <Genprey.comps.1.verbProps.0.label>Crachat paralysant</Genprey.comps.1.verbProps.0.label>
+  <Genprey.comps.1.verbProps.0.description>Crache une boule de venin paralysant.</Genprey.comps.1.verbProps.0.description>
+  <Genprey.tools.0.label>griffe gauche</Genprey.tools.0.label>
+  <Genprey.tools.1.label>griffe droite</Genprey.tools.1.label>
+  <Genprey.tools.3.label>tête</Genprey.tools.3.label>
+  <Genprey.verbs.0.label>Crachat paralysant</Genprey.verbs.0.label>
+  <Velociprey.label>Velociprey</Velociprey.label>
+  <Velociprey.description>Ces monstres ressemblent à des dinosaures dromaeosauridés. Ils ont des écailles bleues rayées de noir, une crête rouge terne sur la tête, des yeux jaunes et un ventre blanc. Ces carnivores chassent en meute et vivent dans de nombreux environnements.</Velociprey.description>
+  <Velociprey.tools.0.label>griffe gauche</Velociprey.tools.0.label>
+  <Velociprey.tools.1.label>griffe droite</Velociprey.tools.1.label>
+  <Velociprey.tools.3.label>tête</Velociprey.tools.3.label>
+  <Giaprey.label>giaprey</Giaprey.label>
+  <Giaprey.description>Une espèce de petits carnivores ressemblant à des oiseaux, qui vit dans les montagnes enneigées. Leur peau blanche est magnifique, mais leur caractère beaucoup moins. Ils crachent de la glace sur les chasseurs et attaquent en meutes mortelles.</Giaprey.description>
+  <Giaprey.comps.1.verbProps.0.label>Crachat de glace</Giaprey.comps.1.verbProps.0.label>
+  <Giaprey.comps.1.verbProps.0.description>Crache une boule de salive glaciale.</Giaprey.comps.1.verbProps.0.description>
+  <Giaprey.tools.0.label>griffe gauche</Giaprey.tools.0.label>
+  <Giaprey.tools.1.label>griffe droite</Giaprey.tools.1.label>
+  <Giaprey.tools.3.label>tête</Giaprey.tools.3.label>
+  <Giaprey.verbs.0.label>Crachat de glace</Giaprey.verbs.0.label>
+  <TzitziYaKu.label>tzitzi ya-ku</TzitziYaKu.label>
+  <TzitziYaKu.description>Ce monstre étrange aveugle proies et ennemis grâce à un organe pulsant spécial près de sa tête, puis utilise ses pattes puissantes pour porter le coup de grâce.</TzitziYaKu.description>
+  <TzitziYaKu.comps.1.verbProps.0.label>Flash</TzitziYaKu.comps.1.verbProps.0.label>
+  <TzitziYaKu.comps.1.verbProps.0.description>Souriez !</TzitziYaKu.comps.1.verbProps.0.description>
+  <TzitziYaKu.tools.0.label>griffe gauche</TzitziYaKu.tools.0.label>
+  <TzitziYaKu.tools.1.label>griffe droite</TzitziYaKu.tools.1.label>
+  <TzitziYaKu.tools.3.label>tête</TzitziYaKu.tools.3.label>
+  <TzitziYaKu.verbs.0.label>Flash</TzitziYaKu.verbs.0.label>
+  <PukeiPukei.label>pukei-pukei</PukeiPukei.label>
+  <PukeiPukei.description>Une wyverne-oiseau connue pour posséder des toxines dans son corps. On l'a vue stocker des noix dans sa bouche ou sa queue, les enduire de poison et les cracher sur les menaces.</PukeiPukei.description>
+  <PukeiPukei.comps.1.verbProps.0.label>Crachat de poison</PukeiPukei.comps.1.verbProps.0.label>
+  <PukeiPukei.comps.1.verbProps.0.description>Crache une boule de venin toxique.</PukeiPukei.comps.1.verbProps.0.description>
+  <PukeiPukei.tools.0.label>griffe gauche</PukeiPukei.tools.0.label>
+  <PukeiPukei.tools.1.label>griffe droite</PukeiPukei.tools.1.label>
+  <PukeiPukei.tools.3.label>tête</PukeiPukei.tools.3.label>
+  <PukeiPukei.tools.4.label>queue</PukeiPukei.tools.4.label>
+  <PukeiPukei.verbs.0.label>Crachat de poison</PukeiPukei.verbs.0.label>
+  <YianKutKu.label>Yian Kut-Ku</YianKutKu.label>
+  <YianKutKu.description>Une wyverne-oiseau au bec énorme et aux grandes oreilles qui se déploient quand elle est en colère. Agile et territoriale, elle adore les Konchu et a été observée en train de les déterrer pour les avaler tout rond.</YianKutKu.description>
+  <YianKutKu.comps.1.verbProps.0.label>Boule de feu</YianKutKu.comps.1.verbProps.0.label>
+  <YianKutKu.comps.1.verbProps.0.description>Une boule de feu enflammée.</YianKutKu.comps.1.verbProps.0.description>
+  <YianKutKu.tools.0.label>griffe gauche</YianKutKu.tools.0.label>
+  <YianKutKu.tools.1.label>griffe droite</YianKutKu.tools.1.label>
+  <YianKutKu.tools.2.label>bec</YianKutKu.tools.2.label>
+  <YianKutKu.tools.3.label>queue</YianKutKu.tools.3.label>
+  <YianKutKu.verbs.0.label>Boule de feu</YianKutKu.verbs.0.label>
+</LanguageData>

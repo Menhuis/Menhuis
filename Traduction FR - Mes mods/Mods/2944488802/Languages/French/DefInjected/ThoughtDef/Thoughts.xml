@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AM_FriendlyDuel_Win.stages.0.label>a gagné un duel amical</AM_FriendlyDuel_Win.stages.0.label>
+  <AM_FriendlyDuel_Win.stages.0.description>J'ai gagné un duel amical contre {OTHERPAWN} !\nC'était un combat détendu, mais ça fait quand même du bien de gagner.</AM_FriendlyDuel_Win.stages.0.description>
+  <AM_FriendlyDuel_Lose.stages.0.label>a perdu un duel amical</AM_FriendlyDuel_Lose.stages.0.label>
+  <AM_FriendlyDuel_Lose.stages.0.description>J'ai perdu un duel amical contre {OTHERPAWN}.\nC'est décevant de perdre, mais c'était un bon entraînement. Je l'aurai la prochaine fois !</AM_FriendlyDuel_Lose.stages.0.description>
+</LanguageData>

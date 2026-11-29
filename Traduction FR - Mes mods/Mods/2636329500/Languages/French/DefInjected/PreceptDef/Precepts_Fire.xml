@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Fire_Desired.label>désiré</VME_Fire_Desired.label>
+  <VME_Fire_Desired.description>Les flammes sont un spectacle impressionnant.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Les colons ont des bonus d'humeur selon le nombre de feux actifs sur la carte. Les feux de camp, torches, autres sources de feu vanilla et feux de camp en pierre de Vanilla Furniture Expanded - Core comptent aussi.</VME_Fire_Desired.description>
+  <VME_Fire_Despised.label>méprisé</VME_Fire_Despised.label>
+  <VME_Fire_Despised.description>Rien n'est aussi dangereux qu'un incendie incontrôlé. Les incendies doivent être évités par tous les moyens.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Les colons ont des malus d'humeur selon le nombre de feux actifs sur la carte. Les feux de camp, torches, autres sources de feu vanilla et feux de camp en pierre de Vanilla Furniture Expanded - Core comptent aussi.</VME_Fire_Despised.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Query_Royalty_Title.label>a un titre royal</Query_Royalty_Title.label>
+  <Query_Royalty_TitleRange.label>plage de titre royal</Query_Royalty_TitleRange.label>
+  <Query_Royalty_TitleRequirement.label>exigence royale non satisfaite</Query_Royalty_TitleRequirement.label>
+  <Query_Royalty_Honor.label>honneur</Query_Royalty_Honor.label>
+  <Query_Royalty_Permit.label>permis</Query_Royalty_Permit.label>
+  <Query_Royalty_PermitPoints.label>points de permis</Query_Royalty_PermitPoints.label>
+  <Query_Royalty_Psyfocus.label>psyconcentration</Query_Royalty_Psyfocus.label>
+  <Query_Royalty_Entropy.label>chaleur neurale</Query_Royalty_Entropy.label>
+</LanguageData>

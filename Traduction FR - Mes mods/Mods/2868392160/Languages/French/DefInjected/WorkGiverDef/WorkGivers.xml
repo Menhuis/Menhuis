@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RR_Analyse.label>analyser</RR_Analyse.label>
+  <RR_Analyse.verb>analyser</RR_Analyse.verb>
+  <RR_AnalyseInPlace.label>analyser sur place</RR_AnalyseInPlace.label>
+  <RR_AnalyseInPlace.verb>analyser</RR_AnalyseInPlace.verb>
+  <RR_AnalyseTerrain.label>analyser le terrain</RR_AnalyseTerrain.label>
+  <RR_AnalyseTerrain.verb>analyser</RR_AnalyseTerrain.verb>
+  <RR_LearnRemotely.label>apprendre des alliés</RR_LearnRemotely.label>
+  <RR_LearnRemotely.verb>apprendre</RR_LearnRemotely.verb>
+  <RR_ResearchRR.label>faire de la recherche</RR_ResearchRR.label>
+  <RR_ResearchRR.verb>recherche</RR_ResearchRR.verb>
+  <RR_InterrogatePrisoner.label>faire de la recherche</RR_InterrogatePrisoner.label>
+  <RR_InterrogatePrisoner.verb>interroger</RR_InterrogatePrisoner.verb>
+</LanguageData>

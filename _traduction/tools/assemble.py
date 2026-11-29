@@ -9,14 +9,12 @@ for f in sorted(glob.glob(os.path.join(FR,'*.txt'))):
         line=line.rstrip('\n')
         if not line or line.startswith('#') or '\t' not in line: continue
         i,t=line.split('\t',1)
-        if i.strip().isdigit(): tr[uniq[int(i)]]=t.replace('\\n','\n')
+        if i.strip().isdigit(): tr[uniq[int(i)]]=t
 PH=re.compile(r'\{[^}]*\}|\[[A-Za-z_]+\]|<[^>]+>|&\w+;|%\w')
 bad=[]
 for e,f in tr.items():
     if sorted(PH.findall(e))!=sorted(PH.findall(f)): bad.append((e,f))
 def val(s):
-    # keep inline markup that came from xml children; escape bare & and <
-    if '<' in s and re.search(r'</?\w', s): return s.replace('&','&amp;').replace('&amp;amp;','&amp;')
     return escape(s)
 if os.path.isdir(OUT): shutil.rmtree(OUT)
 os.makedirs(os.path.join(OUT,'About'))

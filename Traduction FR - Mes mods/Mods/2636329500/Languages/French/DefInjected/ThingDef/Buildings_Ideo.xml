@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_WickerMan.label>homme d'osier</VME_WickerMan.label>
+  <VME_WickerMan.description>Une grande figure humanoïde faite de broussailles sèches, de chaume et de chutes de bois. Les prisonniers doivent y être attachés puis brûlés vifs dans le cadre d'une épreuve ou d'un rituel.</VME_WickerMan.description>
+  <VME_Bonfire.label>feu de joie</VME_Bonfire.label>
+  <VME_Bonfire.description>Un feu de joie incroyablement grand et lumineux, fait d'un tas de bûches soigneusement agencé sur une base en pierre. Très utilisé lors des rituels du feu, il ne peut être placé qu'en extérieur.</VME_Bonfire.description>
+  <VME_BonfireAfterRitual.label>feu de joie</VME_BonfireAfterRitual.label>
+  <VME_BonfireAfterRitual.description>Un feu de joie incroyablement grand et lumineux, fait d'un tas de bûches soigneusement agencé sur une base en pierre. Très utilisé lors des rituels du feu, il ne peut être placé qu'en extérieur. Il dure au moins deux quadrimestres, apporte de la beauté aux alentours et compte pour le précepte Feu : désiré.</VME_BonfireAfterRitual.description>
+  <VME_MechanoidEffigy.label>effigie mécanoïde</VME_MechanoidEffigy.label>
+  <VME_MechanoidEffigy.description>Une structure assemblée à partir de pièces de mécanoïdes récupérées. Elle émet un signal de programmation IFF capable de tromper les récepteurs des anciens mécanoïdes. S'il y en a deux par colon, le bruit du signal suffit à réinitialiser la programmation des anciens mécanoïdes, provoquant leur retraite immédiate. Ne fonctionne que sur les mécanoïdes en raid ; les grappes et les mécanoïdes « boss » ne sont pas affectés.</VME_MechanoidEffigy.description>
+  <VME_Obelisk.label>obélisque inquiétant</VME_Obelisk.label>
+  <VME_Obelisk.description>Un obélisque d'aspect inquiétant en pierre taillée. Il semble dégager une aura de désespoir et d'abattement.\n\nLe besoin de corruption des colons dans le rayon d'effet d'un obélisque ne diminue pas.</VME_Obelisk.description>
+  <VME_InsectNest.label>nid d'insectes</VME_InsectNest.label>
+  <VME_InsectNest.description>Une grande ruche gonflée qui semble suinter beaucoup de gelée d'insecte bouillonnante sans pour autant incuber d'insectoïdes.\n\nLe nid doit être entretenu par un colon ayant le rôle d'éleveur d'insectoïdes. Si l'entretien atteint 0 %, le nid sera détruit.\n\nL'entretien du nid d'insectes est un travail de dressage mis automatiquement en file si l'entretien de la ruche passe sous 50 %.</VME_InsectNest.description>
+</LanguageData>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_AncientShoppingCart.label>ancien caddie</VME_AncientShoppingCart.label>
+  <VME_AncientShoppingCart.description>Un ancien caddie rouillé. Comment il est arrivé ici reste un mystère, mais l'histoire est longue et sans doute assez triste.</VME_AncientShoppingCart.description>
+  <VME_AncientPostbox.label>ancienne boîte aux lettres</VME_AncientPostbox.label>
+  <VME_AncientPostbox.description>Une ancienne boîte aux lettres, défoncée et dégradée au point d'être inutile. Elle semble avoir été déplacée ici il y a longtemps, pour une raison inconnue.</VME_AncientPostbox.description>
+  <VME_AncientVendingMachine.label>ancien distributeur automatique</VME_AncientVendingMachine.label>
+  <VME_AncientVendingMachine.description>Un ancien distributeur automatique. Il a été défoncé il y a des lustres, et des générations de pillards ont emporté toutes les pièces imaginables. Comment il a atterri ici reste un mystère.</VME_AncientVendingMachine.description>
+  <VME_AncientAirConditioner.label>ancien climatiseur</VME_AncientAirConditioner.label>
+  <VME_AncientAirConditioner.description>Un ancien climatiseur. Ses composants internes ont été détruits il y a longtemps, et ce qui n'a pas été pillé a rouillé depuis.</VME_AncientAirConditioner.description>
+  <VME_AncientKitchenSink.label>ancien évier de cuisine</VME_AncientKitchenSink.label>
+  <VME_AncientKitchenSink.description>Un ancien évier de cuisine fait d'un matériau fibreux non métallique. Il est très dégradé et rien ne peut en être récupéré.\n\nComment il est arrivé ici doit être une longue histoire.</VME_AncientKitchenSink.description>
+  <VME_AncientStove.label>ancienne cuisinière</VME_AncientStove.label>
+  <VME_AncientStove.description>Une ancienne cuisinière. Défoncée et rouillée, elle est désormais totalement inutile.\n\nDifficile de dire comment elle est arrivée ici.</VME_AncientStove.description>
+  <VME_AncientOven.label>ancien four</VME_AncientOven.label>
+  <VME_AncientOven.description>Un ancien four. Défoncé et rouillé, il est désormais totalement inutile.\n\nDifficile de dire comment il est arrivé ici.</VME_AncientOven.description>
+  <VME_AncientATM.label>ancien distributeur de billets</VME_AncientATM.label>
+  <VME_AncientATM.description>Un ancien distributeur de billets. Défoncé et rouillé, il est désormais totalement inutile.\n\nDifficile de dire comment il est arrivé ici.</VME_AncientATM.description>
+  <VME_AncientWashingMachine.label>ancienne machine à laver</VME_AncientWashingMachine.label>
+  <VME_AncientWashingMachine.description>Un ancien appareil servant à laver le linge. Défoncé et rouillé, il est désormais totalement inutile.\n\nDifficile de dire comment il est arrivé ici.</VME_AncientWashingMachine.description>
+  <VME_AncientHydrant.label>ancienne bouche d'incendie</VME_AncientHydrant.label>
+  <VME_AncientHydrant.description>Une ancienne bouche d'incendie. Très rouillée, elle est désormais totalement inutile.\n\nDifficile de dire comment elle est arrivée ici.</VME_AncientHydrant.description>
+  <VME_AncientMicrowave.label>ancien micro-ondes</VME_AncientMicrowave.label>
+  <VME_AncientMicrowave.description>Un ancien appareil servant à réchauffer la nourriture. Défoncé et rouillé, il est désormais totalement inutile.\n\nDifficile de dire comment il est arrivé ici.</VME_AncientMicrowave.description>
+  <VME_AncientToilet.label>anciennes toilettes</VME_AncientToilet.label>
+  <VME_AncientToilet.description>Des toilettes anciennes. Défoncées il y a longtemps, elles sont désormais totalement inutiles.\n\nDifficile de dire comment elles sont arrivées ici.</VME_AncientToilet.description>
+  <VME_AncientRefrigerator.label>ancien réfrigérateur</VME_AncientRefrigerator.label>
+  <VME_AncientRefrigerator.description>Un ancien réfrigérateur. Il a été dépouillé de ses pièces intéressantes il y a longtemps.</VME_AncientRefrigerator.description>
+  <VME_AncientSmallCrate.label>ancienne petite caisse</VME_AncientSmallCrate.label>
+  <VME_AncientSmallCrate.description>Une petite caisse vide abandonnée il y a des lustres. Elle est trop rouillée pour stocker quoi que ce soit.</VME_AncientSmallCrate.description>
+  <VME_AncientLongCrate.label>ancienne caisse longue</VME_AncientLongCrate.label>
+  <VME_AncientLongCrate.description>Une longue caisse vide abandonnée il y a des lustres. Elle est trop rouillée pour stocker quoi que ce soit.</VME_AncientLongCrate.description>
+  <VME_AncientLargeCrate.label>ancienne grande caisse</VME_AncientLargeCrate.label>
+  <VME_AncientLargeCrate.description>Une grande caisse abandonnée il y a des lustres. Elle est trop rouillée pour stocker quoi que ce soit.</VME_AncientLargeCrate.description>
+  <VME_AncientWheel.label>ancienne roue</VME_AncientWheel.label>
+  <VME_AncientWheel.description>Une ancienne roue de véhicule. Le caoutchouc s'est désagrégé et le métal est tordu et rouillé.</VME_AncientWheel.description>
+  <VME_AncientGiantWheel.label>ancienne roue géante</VME_AncientGiantWheel.label>
+  <VME_AncientGiantWheel.description>Une roue géante tombée d'un gros véhicule il y a très longtemps. Le caoutchouc s'est désintégré et le métal est tordu et rouillé.</VME_AncientGiantWheel.description>
+  <VME_AncientRustedCar.label>ancienne voiture</VME_AncientRustedCar.label>
+  <VME_AncientRustedCar.description>Une ancienne voiture en panne. Tout ce qui n'a pas rouillé a été pillé il y a longtemps.</VME_AncientRustedCar.description>
+  <VME_AncientRustedTruck.label>ancien camion</VME_AncientRustedTruck.label>
+  <VME_AncientRustedTruck.description>Un ancien camion en panne. Tout ce qui était utile a rouillé ou a été pillé il y a longtemps.</VME_AncientRustedTruck.description>
+  <VME_AncientRustedJeep.label>ancien transport de troupes</VME_AncientRustedJeep.label>
+  <VME_AncientRustedJeep.description>Un ancien transport de troupes en panne. Tout ce qui n'a pas rouillé a été pillé il y a longtemps.</VME_AncientRustedJeep.description>
+  <VME_AncientRustedCarFrame.label>ancien châssis de voiture</VME_AncientRustedCarFrame.label>
+  <VME_AncientRustedCarFrame.description>Un ancien châssis de voiture rouillé. La carrosserie a depuis longtemps complètement rouillé.</VME_AncientRustedCarFrame.description>
+  <VME_AncientWarwalkerTorso.label>ancien torse de marcheur de guerre</VME_AncientWarwalkerTorso.label>
+  <VME_AncientWarwalkerTorso.description>Le torse d'un marcheur de guerre de taille moyenne tombé ici il y a très longtemps. Les pièces de valeur ont été pillées il y a longtemps.</VME_AncientWarwalkerTorso.description>
+  <VME_AncientRustedDropship.label>ancien vaisseau de débarquement</VME_AncientRustedDropship.label>
+  <VME_AncientRustedDropship.description>Les restes d'un ancien vaisseau de débarquement. Les pièces de valeur ont été pillées il y a longtemps et le reste s'est dégradé au point d'être inutile.</VME_AncientRustedDropship.description>
+  <VME_AncientWarwalkerClaw.label>ancienne pince de marcheur de guerre</VME_AncientWarwalkerClaw.label>
+  <VME_AncientWarwalkerClaw.description>La pince d'assaut d'un ancien marcheur de guerre de taille moyenne. Cette arme était spécialisée dans la destruction des armures lourdes en plastacier à courte portée. Ses composants de valeur ont été pillés il y a longtemps.</VME_AncientWarwalkerClaw.description>
+  <VME_AncientWarwalkerLeg.label>ancienne jambe de marcheur de guerre</VME_AncientWarwalkerLeg.label>
+  <VME_AncientWarwalkerLeg.description>La jambe brisée d'un marcheur de guerre de taille moyenne tombé ici il y a longtemps. Elle a été entièrement dépouillée par les pillards et il ne reste aucun composant de valeur.</VME_AncientWarwalkerLeg.description>
+  <VME_AncientMiniWarwalkerRemains.label>restes d'un ancien sprinteur de guerre</VME_AncientMiniWarwalkerRemains.label>
+  <VME_AncientMiniWarwalkerRemains.description>Les restes brisés d'un ancien sprinteur de guerre de petite taille. Les pièces qui n'ont pas été détruites ont été pillées il y a longtemps.</VME_AncientMiniWarwalkerRemains.description>
+  <VME_AncientWarspiderRemains.label>restes d'une ancienne araignée de guerre</VME_AncientWarspiderRemains.label>
+  <VME_AncientWarspiderRemains.description>Les restes en ruine d'une ancienne araignée de guerre de taille moyenne. Elle a été fouillée de nombreuses fois et il ne reste rien de valeur à piller.</VME_AncientWarspiderRemains.description>
+  <VME_AncientPipelineSection.label>ancienne section de pipeline</VME_AncientPipelineSection.label>
+  <VME_AncientPipelineSection.description>Une section d'un ancien pipeline. Elle transportait autrefois un fluide précieux sur de longues distances. Elle a depuis été pillée et s'est dégradée au point d'être inutile.</VME_AncientPipelineSection.description>
+  <VME_AncientWarwalkerFoot.label>ancien pied de marcheur de guerre</VME_AncientWarwalkerFoot.label>
+  <VME_AncientWarwalkerFoot.description>Un pied massif d'un ancien marcheur de guerre. Il semble avoir été arraché par une arme lourde. Tous les composants utiles ont été pillés ou se sont dégradés il y a longtemps.</VME_AncientWarwalkerFoot.description>
+  <VME_AncientTank.label>ancien char détruit</VME_AncientTank.label>
+  <VME_AncientTank.description>Les restes d'un ancien char détruit par une arme lourde. Tous les composants utiles ont été pillés ou se sont dégradés il y a longtemps.</VME_AncientTank.description>
+  <VME_AncientAPC.label>ancien VBTT détruit</VME_AncientAPC.label>
+  <VME_AncientAPC.description>Les restes d'un ancien véhicule blindé de transport de troupes détruit par une arme lourde. Tous les composants utiles ont été pillés ou se sont dégradés il y a longtemps.</VME_AncientAPC.description>
+  <VME_AncientWarwalkerShell.label>ancienne coque de marcheur de guerre</VME_AncientWarwalkerShell.label>
+  <VME_AncientWarwalkerShell.description>La majeure partie de la coque blindée d'un marcheur de guerre. Elle semble avoir été arrachée par un système d'armes colossal. Toutes les pièces de valeur ont été pillées et le reste est très dégradé.</VME_AncientWarwalkerShell.description>
+  <VME_AncientJetEngine.label>ancien réacteur</VME_AncientJetEngine.label>
+  <VME_AncientJetEngine.description>Un ancien réacteur, sans doute détaché d'un gros avion. Ses composants internes délicats ont rouillé au point d'être inutiles, et les pièces de valeur ont été pillées il y a longtemps.</VME_AncientJetEngine.description>
+  <VME_AncientDropshipEngine.label>ancien moteur de vaisseau de débarquement</VME_AncientDropshipEngine.label>
+  <VME_AncientDropshipEngine.description>Un ancien moteur de vaisseau de débarquement, sans doute arraché à un transport de troupes militaire. Ses composants internes délicats ont rouillé au point d'être inutiles, et les pièces de valeur ont été pillées il y a longtemps.</VME_AncientDropshipEngine.description>
+  <VME_AncientPodCar.label>ancienne capsule-voiture</VME_AncientPodCar.label>
+  <VME_AncientPodCar.description>Une ancienne capsule-voiture autrefois capable de vol automatisé. Ses pièces de valeur ont été pillées il y a longtemps et le reste est très dégradé.</VME_AncientPodCar.description>
+  <VME_AncientTankTrap.label>ancien hérisson antichar</VME_AncientTankTrap.label>
+  <VME_AncientTankTrap.description>Une fortification défensive servant à arrêter les véhicules. Elle se dégrade depuis de nombreuses années.</VME_AncientTankTrap.description>
+  <VME_AncientLargeRustedEngineBlock.label>ancien macro-bloc moteur</VME_AncientLargeRustedEngineBlock.label>
+  <VME_AncientLargeRustedEngineBlock.description>Un grand bloc moteur ancien provenant d'un véhicule géant ou d'une source d'énergie. Il est rouillé de part en part et tous les composants utiles ont disparu. Aucune réparation ne pourrait le sauver.</VME_AncientLargeRustedEngineBlock.description>
+  <VME_AncientFence.label>ancienne clôture</VME_AncientFence.label>
+  <VME_AncientFence.description>Une ancienne clôture faite de poteaux en béton armé reliés par des panneaux de béton.</VME_AncientFence.description>
+  <VME_AncientRazorWire.label>ancien barbelé</VME_AncientRazorWire.label>
+  <VME_AncientRazorWire.description>Un morceau d'ancien fil barbelé. Il se dégrade depuis de nombreuses années et ne représente plus aucun danger.</VME_AncientRazorWire.description>
+  <VME_AncientPipes.label>anciens tuyaux</VME_AncientPipes.label>
+  <VME_AncientPipes.description>Un tas de vieux tuyaux rouillés. Difficile de dire comment ils ont atterri ici.</VME_AncientPipes.description>
+  <VME_AncientMegaCannonTripod.label>ancienne plateforme de méga-canon</VME_AncientMegaCannonTripod.label>
+  <VME_AncientMegaCannonTripod.description>Une plateforme de montage qui supportait autrefois une sorte de canon. Elle est cassée depuis de nombreuses années et tous les composants utiles ont été pillés il y a longtemps.</VME_AncientMegaCannonTripod.description>
+  <VME_AncientMegaCannonBarrel.label>ancien canon de méga-canon</VME_AncientMegaCannonBarrel.label>
+  <VME_AncientMegaCannonBarrel.description>Le tube d'un canon à longue portée destiné à l'artillerie ou à la lutte anti-vaisseaux. Neuf, il devait être d'une puissance terrifiante. Il est désormais irréparable et tous ses composants utiles ont été pillés.</VME_AncientMegaCannonBarrel.description>
+  <VME_AncientContainer.label>ancien conteneur</VME_AncientContainer.label>
+  <VME_AncientContainer.description>Un grand conteneur provenant d'un ancien véhicule de fret. Il a été pillé il y a longtemps et s'est dégradé au point d'être inutile.</VME_AncientContainer.description>
+  <VME_AncientMechanoidShell.label>anciens débris mécanoïdes</VME_AncientMechanoidShell.label>
+  <VME_AncientMechanoidShell.description>Les restes d'un mécanoïde détruit. Tous les composants et matériaux utiles sont détruits ou manquants.</VME_AncientMechanoidShell.description>
+  <VME_AncientMechDropBeacon.label>ancienne balise de largage mécanoïde</VME_AncientMechDropBeacon.label>
+  <VME_AncientMechDropBeacon.description>La coque brisée d'une balise de largage mécanoïde. Ses composants utiles ont disparu et la coque s'est dégradée au fil des années.</VME_AncientMechDropBeacon.description>
+  <VME_AncientSecurityTurret.label>ancienne tourelle de sécurité</VME_AncientSecurityTurret.label>
+  <VME_AncientSecurityTurret.description>Une ancienne tourelle de sécurité cassée. Toutes les pièces de valeur ont été pillées ou détruites.</VME_AncientSecurityTurret.description>
+  <VME_AncientRustedEngineBlock.label>ancien bloc moteur</VME_AncientRustedEngineBlock.label>
+  <VME_AncientRustedEngineBlock.description>Un ancien bloc moteur rouillé de part en part. Aucune réparation ne pourrait le sauver.</VME_AncientRustedEngineBlock.description>
+  <VME_AncientShipBeacon.label>ancienne balise de navigation</VME_AncientShipBeacon.label>
+  <VME_AncientShipBeacon.description>Une ancienne balise de navigation spatiale cassée. Tous les composants utiles ont été pillés il y a longtemps.</VME_AncientShipBeacon.description>
+  <VME_AncientSpaceJunk.label>anciens débris spatiaux</VME_AncientSpaceJunk.label>
+  <VME_AncientSpaceJunk.description>D'anciens morceaux de débris spatiaux tombés de l'orbite. Peut-être une relique d'une ancienne bataille spatiale.</VME_AncientSpaceJunk.description>
+</LanguageData>

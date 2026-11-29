@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_MedicalEmergencyHediff.label>urgence médicale</VME_MedicalEmergencyHediff.label>
+  <VME_MedicalEmergencyHediff.description>Empêche le repos, les loisirs et la faim de l'infirmier de baisser pendant 12 heures. Pendant ce temps, l'infirmier ne peut correctement effectuer que des tâches médicales.</VME_MedicalEmergencyHediff.description>
+  <VME_Naked.label>nu</VME_Naked.label>
+  <VME_Naked.description>Cette personne est nue.</VME_Naked.description>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_FireShield.label>bouclier de feu</VPE_FireShield.label>
+  <VPE_FireShield.description>Un bouclier de feu qui enflamme les attaquants au corps à corps</VPE_FireShield.description>
+  <VPE_StaticAura.label>aura statique</VPE_StaticAura.label>
+  <VPE_StaticAura.description>Une aura d'électricité statique qui inflige des dégâts IEM à tout ce qui l'entoure</VPE_StaticAura.description>
+</LanguageData>

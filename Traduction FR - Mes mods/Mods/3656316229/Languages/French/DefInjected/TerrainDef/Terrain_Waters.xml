@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_SulfuricWaterDeep.label>eau profonde sulfureuse</VEE_SulfuricWaterDeep.label>
+  <VEE_SulfuricWaterDeepMovingChestDeep.label>eau courante sulfureuse (jusqu'à la poitrine)</VEE_SulfuricWaterDeepMovingChestDeep.label>
+  <VEE_SulfuricWaterMovingShallow.label>eau courante sulfureuse peu profonde</VEE_SulfuricWaterMovingShallow.label>
+  <VEE_SulfuricWaterFlood.label>eau de crue sulfureuse peu profonde</VEE_SulfuricWaterFlood.label>
+  <VEE_SulfuricWaterShallow.label>eau sulfureuse peu profonde</VEE_SulfuricWaterShallow.label>
+  <VEE_IrradiatedWaterDeep.label>eau profonde irradiée</VEE_IrradiatedWaterDeep.label>
+  <VEE_IrradiatedOceanWaterDeep.label>eau océanique profonde irradiée</VEE_IrradiatedOceanWaterDeep.label>
+  <VEE_IrradiatedWaterDeepMovingChestDeep.label>eau courante irradiée (jusqu'à la poitrine)</VEE_IrradiatedWaterDeepMovingChestDeep.label>
+  <VEE_IrradiatedWaterFlood.label>eau de crue irradiée peu profonde</VEE_IrradiatedWaterFlood.label>
+  <VEE_IrradiatedWaterShallow.label>eau irradiée peu profonde</VEE_IrradiatedWaterShallow.label>
+  <VEE_IrradiatedWaterMovingShallow.label>eau courante irradiée peu profonde</VEE_IrradiatedWaterMovingShallow.label>
+  <VEE_IrradiatedWaterOceanShallow.label>eau océanique irradiée peu profonde</VEE_IrradiatedWaterOceanShallow.label>
+  <VEE_SwampyWaterMovingChestDeep.label>eau courante marécageuse (jusqu'à la poitrine)</VEE_SwampyWaterMovingChestDeep.label>
+  <VEE_SwampyWaterMovingShallow.label>eau courante marécageuse peu profonde</VEE_SwampyWaterMovingShallow.label>
+  <VEE_StagnantRiverWater.label>eau de rivière stagnante</VEE_StagnantRiverWater.label>
+  <VEE_AnimaWaterDeep.label>eau d'anima profonde</VEE_AnimaWaterDeep.label>
+  <VEE_AnimaWaterOceanDeep.label>eau océanique d'anima profonde</VEE_AnimaWaterOceanDeep.label>
+  <VEE_AnimaWaterMovingChestDeep.label>eau courante d'anima (jusqu'à la poitrine)</VEE_AnimaWaterMovingChestDeep.label>
+  <VEE_AnimaWaterShallow.label>eau d'anima peu profonde</VEE_AnimaWaterShallow.label>
+  <VEE_AnimaWaterOceanShallow.label>eau océanique d'anima peu profonde</VEE_AnimaWaterOceanShallow.label>
+  <VEE_AnimaWaterMovingShallow.label>eau courante d'anima peu profonde</VEE_AnimaWaterMovingShallow.label>
+</LanguageData>

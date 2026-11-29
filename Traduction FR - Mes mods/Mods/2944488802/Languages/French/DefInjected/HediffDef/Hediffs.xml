@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AM_KnockedOut.label>assommé</AM_KnockedOut.label>
+  <AM_KnockedOut.labelNoun>en train d'être assommé</AM_KnockedOut.labelNoun>
+  <AM_KnockedOut.description>Résultat d'un assommage lors d'un combat au corps à corps.\nLa guérison se fait automatiquement avec le temps, ou un autre pion peut le soigner, même sans médicament.</AM_KnockedOut.description>
+</LanguageData>

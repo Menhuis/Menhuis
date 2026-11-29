@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GuestCantAffordBed.stages.0.label>ne peut pas se payer de lit</GuestCantAffordBed.stages.0.label>
+  <GuestCantAffordBed.stages.0.description>Je n'ai pas les moyens de payer un lit.</GuestCantAffordBed.stages.0.description>
+  <GuestHasNoFood.stages.0.label>pas de nourriture</GuestHasNoFood.stages.0.label>
+  <GuestHasNoFood.stages.0.description>Je n'ai rien à manger.</GuestHasNoFood.stages.0.description>
+  <GuestBedCount.stages.0.label>pas de lits pour invités</GuestBedCount.stages.0.label>
+  <GuestBedCount.stages.0.description>Ils n'ont même pas de lits ici.</GuestBedCount.stages.0.description>
+  <GuestBedCount.stages.1.label>pas assez de lits pour invités</GuestBedCount.stages.1.label>
+  <GuestBedCount.stages.1.description>Il devrait y avoir plus de lits pour les invités.</GuestBedCount.stages.1.description>
+  <GuestBedCount.stages.2.label>assez de lits</GuestBedCount.stages.2.label>
+  <GuestBedCount.stages.2.description>Il y a assez de lits dans notre chambre pour nous tous.</GuestBedCount.stages.2.description>
+  <GuestBedCount.stages.3.label>beaucoup de lits</GuestBedCount.stages.3.label>
+  <GuestBedCount.stages.3.description>Waouh, que de lits !</GuestBedCount.stages.3.description>
+</LanguageData>

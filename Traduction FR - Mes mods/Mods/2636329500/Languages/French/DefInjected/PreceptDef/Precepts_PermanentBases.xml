@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_PermanentBases_Despised.label>méprisé</VME_PermanentBases_Despised.label>
+  <VME_PermanentBases_Despised.description>Notre foyer n'est que temporaire, il est important de continuer à bouger.\n\n&lt;color=#E5E54C&gt;Stats :&lt;/color&gt;\n - Rendement agricole : -10 %.\n - Rendement de cueillette : +40 %.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Ce précepte ne fonctionne qu'avec le système de monde vanilla. Les véhicules, par exemple, n'interagissent pas avec lui. Quitter la carte avec d'autres mods comme Caravan Adventure ne fonctionne pas non plus. Il faut utiliser les systèmes vanilla.</VME_PermanentBases_Despised.description>
+  <VME_PermanentBases_Desired.label>désiré</VME_PermanentBases_Desired.label>
+  <VME_PermanentBases_Desired.description>Notre foyer doit avoir de nombreuses pièces et installations, et nous ne devrions jamais l'abandonner.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Les colons ont des malus / bonus d'humeur selon le nombre de bâtiments sur la carte. Un « bâtiment » est une structure entièrement fermée d'au moins 25 cases.</VME_PermanentBases_Desired.description>
+</LanguageData>

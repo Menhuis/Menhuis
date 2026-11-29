@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_WeaponDeterioratedMessage>{0}, équipé par {1}, s'est entièrement détérioré.</VWE_WeaponDeterioratedMessage>
+  <VWE_WeaponDeteriorationInfo>Cette arme se détériore après un certain nombre de tirs.</VWE_WeaponDeteriorationInfo>
+  <VWE_ShotRemaining>Tirs restants : {0}</VWE_ShotRemaining>
+</LanguageData>

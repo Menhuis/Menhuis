@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EggTyrannosaurusRexFertilized.label>œuf de tyrannosaure (féc.)</EggTyrannosaurusRexFertilized.label>
+  <EggTyrannosaurusRexFertilized.description>Œuf de tyrannosaure fécondé. Si tout se passe bien, il devrait éclore et donner un bébé T-Rex. Maman ne sera pas contente si vous le lui volez.</EggTyrannosaurusRexFertilized.description>
+  <EggTyrannosaurusRexUnfertilized.label>œuf de tyrannosaure (non féc.)</EggTyrannosaurusRexUnfertilized.label>
+  <EggTyrannosaurusRexUnfertilized.description>Œuf de tyrannosaure non fécondé. Miam ?</EggTyrannosaurusRexUnfertilized.description>
+  <EggYutyrannusFertilized.label>œuf de yutyrannus (féc.)</EggYutyrannusFertilized.label>
+  <EggYutyrannusFertilized.description>Œuf de yutyrannus fécondé. Si tout se passe bien, il devrait éclore et donner un bébé yutyrannus. Ils naissent généralement avec des plumes.</EggYutyrannusFertilized.description>
+  <EggYutyrannusUnfertilized.label>œuf de yutyrannus (non féc.)</EggYutyrannusUnfertilized.label>
+  <EggYutyrannusUnfertilized.description>Œuf de yutyrannus non fécondé. Miam ?</EggYutyrannusUnfertilized.description>
+  <EggCarnotaurusFertilized.label>œuf de carnotaure (féc.)</EggCarnotaurusFertilized.label>
+  <EggCarnotaurusFertilized.description>Œuf de carnotaure fécondé. Non, il n'a pas de cornes à l'éclosion.</EggCarnotaurusFertilized.description>
+  <EggCarnotaurusUnfertilized.label>œuf de carnotaure (non féc.)</EggCarnotaurusUnfertilized.label>
+  <EggCarnotaurusUnfertilized.description>Œuf de carnotaure non fécondé.</EggCarnotaurusUnfertilized.description>
+  <EggAllosaurusFertilized.label>œuf d'allosaure (féc.)</EggAllosaurusFertilized.label>
+  <EggAllosaurusFertilized.description>Œuf d'allosaure fécondé. Peut mordre après l'éclosion.</EggAllosaurusFertilized.description>
+  <EggAllosaurusUnfertilized.label>œuf d'allosaure (non féc.)</EggAllosaurusUnfertilized.label>
+  <EggAllosaurusUnfertilized.description>Œuf d'allosaure non fécondé.</EggAllosaurusUnfertilized.description>
+  <EggSpinosaurusFertilized.label>œuf de spinosaure (féc.)</EggSpinosaurusFertilized.label>
+  <EggSpinosaurusFertilized.description>Œuf de spinosaure fécondé. À garder au chaud en permanence pour obtenir un adorable petit spinosaure. Vraiment adorable.</EggSpinosaurusFertilized.description>
+  <EggSpinosaurusUnfertilized.label>œuf de spinosaure (non féc.)</EggSpinosaurusUnfertilized.label>
+  <EggSpinosaurusUnfertilized.description>Œuf de spinosaure fécondé.</EggSpinosaurusUnfertilized.description>
+  <EggBaryonyxFertilized.label>œuf de baryonyx (féc.)</EggBaryonyxFertilized.label>
+  <EggBaryonyxFertilized.description>Œuf de baryonyx fécondé. À garder au chaud en permanence pour obtenir un adorable petit baryonyx. Vraiment adorable.</EggBaryonyxFertilized.description>
+  <EggBaryonyxUnfertilized.label>œuf de baryonyx (non féc.)</EggBaryonyxUnfertilized.label>
+  <EggBaryonyxUnfertilized.description>Œuf de baryonyx non fécondé.</EggBaryonyxUnfertilized.description>
+  <EggAnkylosaurusFertilized.label>œuf d'ankylosaure (féc.)</EggAnkylosaurusFertilized.label>
+  <EggAnkylosaurusFertilized.description>Œuf d'ankylosaure fécondé. Plus si bien protégé par ton armure, hein ?</EggAnkylosaurusFertilized.description>
+  <EggAnkylosaurusUnfertilized.label>œuf d'ankylosaure (non féc.)</EggAnkylosaurusUnfertilized.label>
+  <EggAnkylosaurusUnfertilized.description>Œuf d'ankylosaure non fécondé.</EggAnkylosaurusUnfertilized.description>
+  <EggMinmiFertilized.label>œuf de minmi (féc.)</EggMinmiFertilized.label>
+  <EggMinmiFertilized.description>Œuf de minmi fécondé. Non, l'œuf n'est pas couvert d'armure.</EggMinmiFertilized.description>
+  <EggMinmiUnfertilized.label>œuf de minmi (non féc.)</EggMinmiUnfertilized.label>
+  <EggMinmiUnfertilized.description>Œuf de minmi non fécondé. Non, l'œuf n'est pas couvert d'armure.</EggMinmiUnfertilized.description>
+  <EggBrachiosaurusFertilized.label>œuf de brachiosaure (féc.)</EggBrachiosaurusFertilized.label>
+  <EggBrachiosaurusFertilized.description>Œuf de brachiosaure fécondé. Qu'une bête aussi énorme sorte d'une chose aussi petite est fascinant.</EggBrachiosaurusFertilized.description>
+  <EggBrachiosaurusUnfertilized.label>œuf de brachiosaure (non féc.)</EggBrachiosaurusUnfertilized.label>
+  <EggBrachiosaurusUnfertilized.description>Œuf de brachiosaure non fécondé.</EggBrachiosaurusUnfertilized.description>
+  <EggBrontosaurusFertilized.label>œuf de brontosaure (féc.)</EggBrontosaurusFertilized.label>
+  <EggBrontosaurusFertilized.description>Œuf de brontosaure fécondé. Qu'une bête aussi énorme sorte d'une chose aussi petite est fascinant.</EggBrontosaurusFertilized.description>
+  <EggBrontosaurusUnfertilized.label>œuf de brontosaure (non féc.)</EggBrontosaurusUnfertilized.label>
+  <EggBrontosaurusUnfertilized.description>Œuf de brontosaure non fécondé.</EggBrontosaurusUnfertilized.description>
+  <EggDiplodocusFertilized.label>œuf de diplodocus (féc.)</EggDiplodocusFertilized.label>
+  <EggDiplodocusFertilized.description>Œuf de diplodocus fécondé. Qu'une bête aussi énorme sorte d'une chose aussi petite est fascinant.</EggDiplodocusFertilized.description>
+  <EggDiplodocusUnfertilized.label>œuf de diplodocus (non féc.)</EggDiplodocusUnfertilized.label>
+  <EggDiplodocusUnfertilized.description>Œuf de diplodocus non fécondé.</EggDiplodocusUnfertilized.description>
+  <EggMagyarosaurusFertilized.label>œuf de magyarosaure (féc.)</EggMagyarosaurusFertilized.label>
+  <EggMagyarosaurusFertilized.description>Œuf de magyarosaure fécondé. Qu'une bête aussi énorme sorte d'une chose aussi petite est fascinant.</EggMagyarosaurusFertilized.description>
+  <EggMagyarosaurusUnfertilized.label>œuf de magyarosaure (non féc.)</EggMagyarosaurusUnfertilized.label>
+  <EggMagyarosaurusUnfertilized.description>Œuf de magyarosaure non fécondé.</EggMagyarosaurusUnfertilized.description>
+  <EggUtahraptorFertilized.label>œuf d'utahraptor (féc.)</EggUtahraptorFertilized.label>
+  <EggUtahraptorFertilized.description>Œuf d'utahraptor fécondé. Là où il y en a un, la mère n'est jamais très loin.</EggUtahraptorFertilized.description>
+  <EggUtahraptorUnfertilized.label>œuf d'utahraptor (non féc.)</EggUtahraptorUnfertilized.label>
+  <EggUtahraptorUnfertilized.description>Œuf d'utahraptor non fécondé.</EggUtahraptorUnfertilized.description>
+  <EggDakotaraptorFertilized.label>œuf de dakotaraptor (féc.)</EggDakotaraptorFertilized.label>
+  <EggDakotaraptorFertilized.description>Œuf de dakotaraptor fécondé. Là où il y en a un, la mère n'est jamais très loin.</EggDakotaraptorFertilized.description>
+  <EggDakotaraptorUnfertilized.label>œuf de dakotaraptor (non féc.)</EggDakotaraptorUnfertilized.label>
+  <EggDakotaraptorUnfertilized.description>Œuf de dakotaraptor non fécondé.</EggDakotaraptorUnfertilized.description>
+  <EggDilophosaurusFertilized.label>œuf de dilophosaure (féc.)</EggDilophosaurusFertilized.label>
+  <EggDilophosaurusFertilized.description>Œuf de dilophosaure fécondé. Là où il y en a un, la mère n'est jamais très loin.</EggDilophosaurusFertilized.description>
+  <EggDilophosaurusUnfertilized.label>œuf de dilophosaure (non féc.)</EggDilophosaurusUnfertilized.label>
+  <EggDilophosaurusUnfertilized.description>Œuf de dilophosaure non fécondé.</EggDilophosaurusUnfertilized.description>
+  <EggVelociraptorFertilized.label>œuf de vélociraptor (féc.)</EggVelociraptorFertilized.label>
+  <EggVelociraptorFertilized.description>Œuf de vélociraptor fécondé. Là où il y en a un, la mère n'est jamais très loin.</EggVelociraptorFertilized.description>
+  <EggVelociraptorUnfertilized.label>œuf de vélociraptor (non féc.)</EggVelociraptorUnfertilized.label>
+  <EggVelociraptorUnfertilized.description>Œuf de vélociraptor non fécondé.</EggVelociraptorUnfertilized.description>
+  <EggCompsognathusFertilized.label>œuf de compsognathus (féc.)</EggCompsognathusFertilized.label>
+  <EggCompsognathusFertilized.description>Œuf de compsognathus fécondé. Là où il y en a un, la mère n'est jamais très loin. Correction : la MEUTE n'est jamais très loin.</EggCompsognathusFertilized.description>
+  <EggCompsognathusUnfertilized.label>œuf de compsognathus (non féc.)</EggCompsognathusUnfertilized.label>
+  <EggCompsognathusUnfertilized.description>Œuf de compsognathus non fécondé.</EggCompsognathusUnfertilized.description>
+  <EggGallimimusFertilized.label>œuf de gallimimus (féc.)</EggGallimimusFertilized.label>
+  <EggGallimimusFertilized.description>Œuf de gallimimus fécondé. À casser sur une dalle de pierre restée trop longtemps au soleil, et bon appétit.</EggGallimimusFertilized.description>
+  <EggGallimimusUnfertilized.label>œuf de gallimimus (non féc.)</EggGallimimusUnfertilized.label>
+  <EggGallimimusUnfertilized.description>Œuf de gallimimus non fécondé.</EggGallimimusUnfertilized.description>
+  <EggGigantoraptorFertilized.label>œuf de gigantoraptor (féc.)</EggGigantoraptorFertilized.label>
+  <EggGigantoraptorFertilized.description>Œuf de gigantoraptor fécondé. À casser sur une dalle de pierre restée trop longtemps au soleil, et bon appétit.</EggGigantoraptorFertilized.description>
+  <EggGigantoraptorUnfertilized.label>œuf de gigantoraptor (non féc.)</EggGigantoraptorUnfertilized.label>
+  <EggGigantoraptorUnfertilized.description>Œuf de gigantoraptor non fécondé.</EggGigantoraptorUnfertilized.description>
+  <EggIguanodonFertilized.label>œuf d'iguanodon (féc.)</EggIguanodonFertilized.label>
+  <EggIguanodonFertilized.description>Œuf d'iguanodon fécondé. On le trouve généralement près des lits de rivière.</EggIguanodonFertilized.description>
+  <EggIguanodonUnfertilized.label>œuf d'iguanodon (non féc.)</EggIguanodonUnfertilized.label>
+  <EggIguanodonUnfertilized.description>Œuf d'iguanodon non fécondé.</EggIguanodonUnfertilized.description>
+  <EggPachycephalosaurusFertilized.label>œuf de pachycéphalosaure (féc.)</EggPachycephalosaurusFertilized.label>
+  <EggPachycephalosaurusFertilized.description>Œuf de pachycéphalosaure fécondé. Contrairement à une idée reçue, les bébés n'ont pas le crâne en dôme de leurs parents et ressemblent plutôt à de petits dragons.</EggPachycephalosaurusFertilized.description>
+  <EggPachycephalosaurusUnfertilized.label>œuf de pachycéphalosaure (non féc.)</EggPachycephalosaurusUnfertilized.label>
+  <EggPachycephalosaurusUnfertilized.description>Œuf de pachycéphalosaure non fécondé.</EggPachycephalosaurusUnfertilized.description>
+  <EggStygimolochFertilized.label>œuf de stygimoloch (féc.)</EggStygimolochFertilized.label>
+  <EggStygimolochFertilized.description>Œuf de stygimoloch fécondé. Contrairement à une idée reçue, les bébés n'ont pas le crâne en dôme de leurs parents et ressemblent plutôt à de petits dragons.</EggStygimolochFertilized.description>
+  <EggStygimolochUnfertilized.label>œuf de stygimoloch (non féc.)</EggStygimolochUnfertilized.label>
+  <EggStygimolochUnfertilized.description>Œuf de stygimoloch non fécondé.</EggStygimolochUnfertilized.description>
+  <EggDryosaurusFertilized.label>œuf de dryosaure (féc.)</EggDryosaurusFertilized.label>
+  <EggDryosaurusFertilized.description>Œuf de dryosaure fécondé. Délicieux, avec une petite saveur d'embryon.</EggDryosaurusFertilized.description>
+  <EggDryosaurusUnfertilized.label>œuf de dryosaure (non féc.)</EggDryosaurusUnfertilized.label>
+  <EggDryosaurusUnfertilized.description>Œuf de dryosaure non fécondé. Délicieux.</EggDryosaurusUnfertilized.description>
+  <EggParasaurFertilized.label>œuf de parasaurolophus (féc.)</EggParasaurFertilized.label>
+  <EggParasaurFertilized.description>Œuf de parasaurolophus fécondé. On le trouve généralement près des lits de rivière.</EggParasaurFertilized.description>
+  <EggParasaurUnfertilized.label>œuf de parasaurolophus (non féc.)</EggParasaurUnfertilized.label>
+  <EggParasaurUnfertilized.description>Œuf de parasaurolophus non fécondé. On le trouve généralement près des lits de rivière.</EggParasaurUnfertilized.description>
+  <EggCorythosaurusFertilized.label>œuf de corythosaure (féc.)</EggCorythosaurusFertilized.label>
+  <EggCorythosaurusFertilized.description>Œuf de corythosaure fécondé. On le trouve généralement près des lits de rivière.</EggCorythosaurusFertilized.description>
+  <EggCorythosaurusUnfertilized.label>œuf de corythosaure (non féc.)</EggCorythosaurusUnfertilized.label>
+  <EggCorythosaurusUnfertilized.description>Œuf de corythosaure non fécondé. On le trouve généralement près des lits de rivière.</EggCorythosaurusUnfertilized.description>
+  <EggDeinocheirusFertilized.label>œuf de deinocheirus (féc.)</EggDeinocheirusFertilized.label>
+  <EggDeinocheirusFertilized.description>Œuf de deinocheirus fécondé. On le trouve généralement près des lits de rivière.</EggDeinocheirusFertilized.description>
+  <EggDeinocheirusUnfertilized.label>œuf de deinocheirus (non féc.)</EggDeinocheirusUnfertilized.label>
+  <EggDeinocheirusUnfertilized.description>Œuf de deinocheirus non fécondé. On le trouve généralement près des lits de rivière.</EggDeinocheirusUnfertilized.description>
+  <EggTherizinosaurusFertilized.label>œuf de thérizinosaure (féc.)</EggTherizinosaurusFertilized.label>
+  <EggTherizinosaurusFertilized.description>Œuf de thérizinosaure fécondé. On le trouve généralement près des lits de rivière.</EggTherizinosaurusFertilized.description>
+  <EggTherizinosaurusUnfertilized.label>œuf de thérizinosaure (non féc.)</EggTherizinosaurusUnfertilized.label>
+  <EggTherizinosaurusUnfertilized.description>Œuf de thérizinosaure non fécondé. On le trouve généralement près des lits de rivière.</EggTherizinosaurusUnfertilized.description>
+  <EggStegosaurusFertilized.label>œuf de stégosaure (féc.)</EggStegosaurusFertilized.label>
+  <EggStegosaurusFertilized.description>Œuf de stégosaure fécondé. Toujours plus gros que leur cerveau.</EggStegosaurusFertilized.description>
+  <EggStegosaurusUnfertilized.label>œuf de stégosaure (non féc.)</EggStegosaurusUnfertilized.label>
+  <EggStegosaurusUnfertilized.description>Œuf de stégosaure non fécondé. Toujours plus gros que leur cerveau.</EggStegosaurusUnfertilized.description>
+  <EggTriceratopsFertilized.label>œuf de tricératops (féc.)</EggTriceratopsFertilized.label>
+  <EggTriceratopsFertilized.description>Œuf de tricératops fécondé. L'un des œufs de dinosaure les plus savoureux.</EggTriceratopsFertilized.description>
+  <EggTriceratopsUnfertilized.label>œuf de tricératops (non féc.)</EggTriceratopsUnfertilized.label>
+  <EggTriceratopsUnfertilized.description>Œuf de tricératops non fécondé. L'un des œufs de dinosaure les plus savoureux.</EggTriceratopsUnfertilized.description>
+  <EggProtoceratopsFertilized.label>œuf de protocératops (féc.)</EggProtoceratopsFertilized.label>
+  <EggProtoceratopsFertilized.description>Œuf de protocératops fécondé. Attente : tricératops. Réalité : protocératops...</EggProtoceratopsFertilized.description>
+  <EggProtoceratopsUnfertilized.label>œuf de protocératops (non féc.)</EggProtoceratopsUnfertilized.label>
+  <EggProtoceratopsUnfertilized.description>Œuf de protocératops non fécondé.</EggProtoceratopsUnfertilized.description>
+  <EggQuetzalcoatlusFertilized.label>œuf de quetzalcoatlus (féc.)</EggQuetzalcoatlusFertilized.label>
+  <EggQuetzalcoatlusFertilized.description>Œuf de quetzalcoatlus fécondé. Attente : tricératops. Réalité : quetzalcoatlus...</EggQuetzalcoatlusFertilized.description>
+  <EggQuetzalcoatlusUnfertilized.label>œuf de quetzalcoatlus (non féc.)</EggQuetzalcoatlusUnfertilized.label>
+  <EggQuetzalcoatlusUnfertilized.description>Œuf de quetzalcoatlus non fécondé.</EggQuetzalcoatlusUnfertilized.description>
+  <EggPteranodonFertilized.label>œuf de ptéranodon (féc.)</EggPteranodonFertilized.label>
+  <EggPteranodonFertilized.description>Œuf de ptéranodon fécondé. Attente : tricératops. Réalité : ptéranodon...</EggPteranodonFertilized.description>
+  <EggPteranodonUnfertilized.label>œuf de ptéranodon (non féc.)</EggPteranodonUnfertilized.label>
+  <EggPteranodonUnfertilized.description>Œuf de ptéranodon non fécondé. Miam.</EggPteranodonUnfertilized.description>
+  <TriceratopsHorn.label>corne de tricératops</TriceratopsHorn.label>
+  <TriceratopsHorn.description>Une corne de tricératops. Si elle suffit à repousser un T-Rex, elle suffira à repousser vos ennemis. Vendue au moins par paire, elle vaut donc moins que d'autres cornes.</TriceratopsHorn.description>
+  <TriceratopsHorn.tools.0.label>pointe</TriceratopsHorn.tools.0.label>
+  <TriceratopsHorn.tools.1.label>base</TriceratopsHorn.tools.1.label>
+  <TyrannosaurusRexSkull.label>crâne de tyrannosaure</TyrannosaurusRexSkull.label>
+  <TyrannosaurusRexSkull.description>Un crâne de tyrannosaure. À la fois intimidant et magnifique, il en dit long.</TyrannosaurusRexSkull.description>
+</LanguageData>

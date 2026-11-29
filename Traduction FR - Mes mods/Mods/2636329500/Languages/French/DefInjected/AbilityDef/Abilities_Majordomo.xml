@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_WorkCommand.label>ordre de travail</VME_WorkCommand.label>
+  <VME_WorkCommand.description>Ordonne à tout l'entourage de travailler plus dur et avec plus d'application, ce qui augmente la vitesse de travail globale mais épuise les loisirs. L'effet reste attaché au lanceur pendant 24 heures.</VME_WorkCommand.description>
+</LanguageData>

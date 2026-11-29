@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ASF_SettingContentsTabDescription>C'est l'onglet « Contenu » du panneau en bas à gauche quand un bâtiment est sélectionné. « Aucun » affiche le contenu à la manière vanilla, via les gizmos « Sélectionner x » de la barre de droite, au lieu d'un onglet.</ASF_SettingContentsTabDescription>
+  <ASF_DropSpecificCount>Lâcher une quantité précise</ASF_DropSpecificCount>
+  <ASF_TotalStorageCapacity>capacité de stockage totale</ASF_TotalStorageCapacity>
+  <ASF_StorageCapacityDescriptionCustomized>Le nombre maximum de piles que peut contenir ce bâtiment de stockage, toutes cases confondues.\n\n{sizeX} * {sizeZ} cases avec des capacités définies individuellement.</ASF_StorageCapacityDescriptionCustomized>
+  <ASF_StorageCapacityDescriptionStacksPerCell>Le nombre maximum de piles que peut contenir ce bâtiment de stockage, toutes cases confondues.\n\n{sizeX} * {sizeZ} cases avec une capacité maximale de {maxItemsInCell} piles par case.</ASF_StorageCapacityDescriptionStacksPerCell>
+  <ASF_AutomaticallyOpenContentsTab>Ouvrir automatiquement l'onglet Contenu</ASF_AutomaticallyOpenContentsTab>
+  <ASF_AutomaticallyOpenContentsTabDescription>Si activé, sélectionner un bâtiment de stockage ouvre automatiquement son onglet Contenu, ou les réglages de stockage s'il est vide.</ASF_AutomaticallyOpenContentsTabDescription>
+  <ASF_HideLabelsZoomSetting>Masquer les étiquettes en dézoomant</ASF_HideLabelsZoomSetting>
+  <ASF_HideLabelsZoomDescription>Affecte les étiquettes affichées sur la carte, comme [ nombre ] ou Objet xY. Si activé, elles ne s'affichent qu'en zoom rapproché.</ASF_HideLabelsZoomDescription>
+  <ASF_HideLabelsMouseOverSetting>Masquer les étiquettes jusqu'au survol</ASF_HideLabelsMouseOverSetting>
+  <ASF_HideLabelsMouseOverDescription>Affecte les étiquettes affichées sur la carte, comme [ nombre ] ou Objet xY. Si activé, elles ne s'affichent qu'au survol de la souris. Remplacé par le mod Toggleable Overlays s'il est activé.</ASF_HideLabelsMouseOverDescription>
+  <ASF_DefaultLabelStyleSetting>Style d'étiquette par défaut</ASF_DefaultLabelStyleSetting>
+  <ASF_DefaultLabelStyleDescription>Ce qu'il faut afficher sur les étiquettes de stockage sur la carte. Chaque bâtiment peut le remplacer dans sa configuration.</ASF_DefaultLabelStyleDescription>
+  <ASF_MaxZoomLevelSetting>Niveau de zoom maximum</ASF_MaxZoomLevelSetting>
+  <ASF_MaxZoomLevelDescription>Le niveau de zoom maximum auquel les étiquettes sont affichées. Au-delà, elles sont masquées.</ASF_MaxZoomLevelDescription>
+  <ASF_OtherItems>Autres objets</ASF_OtherItems>
+</LanguageData>

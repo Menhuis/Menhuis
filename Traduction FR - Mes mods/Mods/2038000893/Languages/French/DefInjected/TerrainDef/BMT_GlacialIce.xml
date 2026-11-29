@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_GlacialIce.description>Un terrain lisse de glace qui ne fond pas, aussi froid que les profondeurs d'un glacier.</BMT_GlacialIce.description>
+  <BMT_GlacialIceBuildable.label>glace glaciaire</BMT_GlacialIceBuildable.label>
+  <BMT_GlacialIceBuildable.description>Un terrain lisse de glace qui ne fond pas, aussi froid que les profondeurs d'un glacier, construit à partir de blocs de glace taillée.</BMT_GlacialIceBuildable.description>
+</LanguageData>

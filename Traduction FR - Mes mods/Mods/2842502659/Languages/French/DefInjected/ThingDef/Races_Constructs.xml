@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_SteelConstruct.label>construction d'acier</VPE_SteelConstruct.label>
+  <VPE_SteelConstruct.description>Un morceau de scories d'acier animé par une puissante énergie psychique. Il engage les menaces proches et protège son maître de tout danger.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; les constructions génèrent une chaleur constante pour le lanceur qui les a invoquées. En garder trop en vie peut empêcher le psylanceur de lancer d'autres capacités.</VPE_SteelConstruct.description>
+  <VPE_SteelConstruct.tools.0.label>tête</VPE_SteelConstruct.tools.0.label>
+  <VPE_SteelConstruct.comps.2.gizmoLabel>VPE_BreakLink</VPE_SteelConstruct.comps.2.gizmoLabel>
+  <VPE_SteelConstruct.comps.2.gizmoDesc>VPE_BreakLinkDesc</VPE_SteelConstruct.comps.2.gizmoDesc>
+  <VPE_RockConstruct.label>construction de roche</VPE_RockConstruct.label>
+  <VPE_RockConstruct.description>Un morceau de roche animé par une puissante énergie psychique. Il effectue des tâches simples dans la colonie, sans relâche et avec un dévouement total.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; les constructions génèrent une chaleur constante pour le lanceur qui les a invoquées. En garder trop en vie peut empêcher le psylanceur de lancer d'autres capacités.</VPE_RockConstruct.description>
+  <VPE_RockConstruct.comps.1.gizmoLabel>VPE_BreakLink</VPE_RockConstruct.comps.1.gizmoLabel>
+  <VPE_RockConstruct.comps.1.gizmoDesc>VPE_BreakLinkDesc</VPE_RockConstruct.comps.1.gizmoDesc>
+  <VPE_RockConstruct.tools.0.label>tête</VPE_RockConstruct.tools.0.label>
+</LanguageData>

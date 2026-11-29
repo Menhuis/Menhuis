@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_MedicalEmergency.label>urgence médicale</VME_MedicalEmergency.label>
+  <VME_MedicalEmergency.description>Empêche le repos, les loisirs et la faim de l'infirmier de baisser pendant 12 heures. Pendant ce temps, l'infirmier ne peut correctement effectuer que des tâches médicales.</VME_MedicalEmergency.description>
+</LanguageData>

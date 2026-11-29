@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Tail.label>queue</Tail.label>
+  <RearLeftClaws.label>griffes de la patte arrière gauche</RearLeftClaws.label>
+  <RearLeftClaws.labelShort>griffes arrière</RearLeftClaws.labelShort>
+  <RearRightClaws.label>griffes de la patte arrière droite</RearRightClaws.label>
+  <RearRightClaws.labelShort>griffes arrière</RearRightClaws.labelShort>
+  <FrontLeftClaws.label>griffes du bras avant gauche</FrontLeftClaws.label>
+  <FrontLeftClaws.labelShort>griffes avant</FrontLeftClaws.labelShort>
+  <FrontRightClaws.label>griffes du bras avant droit</FrontRightClaws.label>
+  <FrontRightClaws.labelShort>griffes avant</FrontRightClaws.labelShort>
+  <Horns.label>cornes</Horns.label>
+  <Beak.label>bec</Beak.label>
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_ResetSettings>Réinitialiser les réglages</VEE_ResetSettings>
+  <VEE_NeedToBeIngame>Vous devez être en jeu pour mettre fin aux conditions de jeu</VEE_NeedToBeIngame>
+  <VEE_StopWorldCondition>Arrêter une condition mondiale...</VEE_StopWorldCondition>
+  <VEE_StopMapCondition>Arrêter une condition de carte...</VEE_StopMapCondition>
+  <VEE_DaysBetweenPurpleEvents>Nombre de jours entre les événements violets :</VEE_DaysBetweenPurpleEvents>
+  <VEE_HideHazeVisualEffects>Masquer les effets visuels de brume</VEE_HideHazeVisualEffects>
+  <VEE_HideHazeVisualEffectsDesc>Retire l'effet visuel de brume qui apparaît avec l'événement violet « Fournaise ». Cela n'affecte que l'effet visuel.</VEE_HideHazeVisualEffectsDesc>
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BloodAnimations_Title>Blood Animations</BloodAnimations_Title>
+  <BloodAnimations_Warning>*Des valeurs élevées peuvent affecter les performances</BloodAnimations_Warning>
+  <BloodAnimations_BloodMultiplier>Quantité de particules de sang (particules projetées par les dégâts directs sur les pions)</BloodAnimations_BloodMultiplier>
+  <BloodAnimations_DebrisMultiplier>Quantité de débris (particules projetées par les dégâts directs sur les structures)</BloodAnimations_DebrisMultiplier>
+  <BloodAnimations_BleedRate>Quantité de particules de saignement (saignement animé selon le taux de saignement du pion)</BloodAnimations_BleedRate>
+  <BloodAnimations_BloodTime>Temps avant disparition des particules</BloodAnimations_BloodTime>
+  <BloodAnimations_FilthMultiplier>Saleté laissée par les particules (pourcentage de particules qui laissent du sang/des débris à nettoyer par les colons)</BloodAnimations_FilthMultiplier>
+  <BloodAnimations_BulletCasingToggle>Activer les douilles (animation d'éjection des douilles lors des tirs)</BloodAnimations_BulletCasingToggle>
+  <BloodAnimations_BulletCasingFilthToggle>Activer la saleté des balles (chance que les tirs laissent des douilles à nettoyer par les colons)</BloodAnimations_BulletCasingFilthToggle>
+  <BloodAnimations_GroundImpactToggle>Activer les particules d'impact au sol (les balles qui touchent le sol projettent des mottes de terre)</BloodAnimations_GroundImpactToggle>
+  <BloodAnimations_ResetAll>Tout réinitialiser</BloodAnimations_ResetAll>
+</LanguageData>

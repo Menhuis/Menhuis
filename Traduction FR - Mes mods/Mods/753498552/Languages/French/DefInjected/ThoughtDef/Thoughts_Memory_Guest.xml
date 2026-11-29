@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GuestClaimedBed.stages.0.label>lit gratuit</GuestClaimedBed.stages.0.label>
+  <GuestClaimedBed.stages.0.description>Mon lit était gratuit, je ne peux pas me plaindre.</GuestClaimedBed.stages.0.description>
+  <GuestClaimedBed.stages.1.label>lit extrêmement surfacturé</GuestClaimedBed.stages.1.label>
+  <GuestClaimedBed.stages.1.description>Mon lit était absurdement plus cher que ce qu'il vaut.</GuestClaimedBed.stages.1.description>
+  <GuestClaimedBed.stages.2.label>lit surfacturé</GuestClaimedBed.stages.2.label>
+  <GuestClaimedBed.stages.2.description>Mon lit était bien trop cher pour ce qu'il vaut.</GuestClaimedBed.stages.2.description>
+  <GuestClaimedBed.stages.3.label>lit minable</GuestClaimedBed.stages.3.label>
+  <GuestClaimedBed.stages.3.description>Mon lit ne valait pas son prix.</GuestClaimedBed.stages.3.description>
+  <GuestClaimedBed.stages.4.label>lit au prix correct</GuestClaimedBed.stages.4.label>
+  <GuestClaimedBed.stages.4.description>Le prix des lits est correct ici.</GuestClaimedBed.stages.4.description>
+  <GuestClaimedBed.stages.5.label>lit avantageux</GuestClaimedBed.stages.5.label>
+  <GuestClaimedBed.stages.5.description>Mon lit était une bonne affaire.</GuestClaimedBed.stages.5.description>
+  <GuestClaimedBed.stages.6.label>lit très avantageux</GuestClaimedBed.stages.6.label>
+  <GuestClaimedBed.stages.6.description>Mon lit était une excellente affaire !</GuestClaimedBed.stages.6.description>
+  <GuestAngered.stages.0.label>en colère contre le recrutement</GuestAngered.stages.0.label>
+  <GuestAngered.stages.0.description>Ces gens essaient de voler nos membres !</GuestAngered.stages.0.description>
+  <GuestRecruitmentForced.stages.0.label>recruté contre son gré</GuestRecruitmentForced.stages.0.label>
+  <GuestRecruitmentForced.stages.0.description>Je ne suis pas sûr de devoir être ici.</GuestRecruitmentForced.stages.0.description>
+  <GuestOffendedRelationship.stages.0.label>insulté par un colon</GuestOffendedRelationship.stages.0.label>
+  <GuestOffendedRelationship.stages.0.labelSocial>m'a insulté</GuestOffendedRelationship.stages.0.labelSocial>
+  <GuestOffendedRelationship.stages.0.description>Ces gens sont des minables !</GuestOffendedRelationship.stages.0.description>
+  <GuestPleasedRelationship.stages.0.label>charmé par un colon</GuestPleasedRelationship.stages.0.label>
+  <GuestPleasedRelationship.stages.0.labelSocial>m'a charmé</GuestPleasedRelationship.stages.0.labelSocial>
+  <GuestPleasedRelationship.stages.0.description>Quelles gens charmants !</GuestPleasedRelationship.stages.0.description>
+  <EndorsedByRecruiter.stages.0.label>recommandé par le recruteur</EndorsedByRecruiter.stages.0.label>
+  <EndorsedByRecruiter.stages.0.labelSocial>m'a été recommandé</EndorsedByRecruiter.stages.0.labelSocial>
+  <EndorsedByRecruiter.stages.0.description>On m'a recommandé cette personne.</EndorsedByRecruiter.stages.0.description>
+  <GuestDismissiveAttitude.stages.0.label>fatigué de parler</GuestDismissiveAttitude.stages.0.label>
+  <GuestDismissiveAttitude.stages.0.description>J'ai fini de parler pour l'instant. Laissez-moi tranquille.</GuestDismissiveAttitude.stages.0.description>
+  <GuestExpensiveFood.stages.0.label>nourriture chère</GuestExpensiveFood.stages.0.label>
+  <GuestExpensiveFood.stages.0.description>J'ai dû payer de la nourriture chère à un distributeur.</GuestExpensiveFood.stages.0.description>
+  <GuestCheapFood.stages.0.label>nourriture bon marché</GuestCheapFood.stages.0.label>
+  <GuestCheapFood.stages.0.description>J'ai pu acheter de la nourriture bon marché à un distributeur.</GuestCheapFood.stages.0.description>
+</LanguageData>

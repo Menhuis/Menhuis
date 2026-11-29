@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_LargerRegion.label>région plus grande</VEE_LargerRegion.label>
+  <VEE_LargerRegion.description>Cette région est 30 % plus grande que d'habitude.</VEE_LargerRegion.description>
+  <VEE_SmallerRegion.label>région plus petite</VEE_SmallerRegion.label>
+  <VEE_SmallerRegion.description>Cette région est 30 % plus petite que d'habitude.</VEE_SmallerRegion.description>
+</LanguageData>

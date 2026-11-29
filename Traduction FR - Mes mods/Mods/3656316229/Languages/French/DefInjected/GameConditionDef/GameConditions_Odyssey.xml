@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_ColossalFauna.label>faune colossale</VEE_ColossalFauna.label>
+  <VEE_ColossalFauna.description>Toute la faune de cette zone est bien plus grande que d'habitude.</VEE_ColossalFauna.description>
+  <VEE_Microfauna.label>microfaune</VEE_Microfauna.label>
+  <VEE_Microfauna.description>Toute la faune de cette zone est bien plus petite que d'habitude.</VEE_Microfauna.description>
+  <VEE_NoWind.label>pas de vent</VEE_NoWind.label>
+  <VEE_NoWind.description>Le vent est presque totalement absent de cette zone.</VEE_NoWind.description>
+  <VEE_RagingWind.label>vents déchaînés</VEE_RagingWind.label>
+  <VEE_RagingWind.description>Les vents sont extraordinairement plus forts dans cette zone.</VEE_RagingWind.description>
+  <VEE_GeomagneticStorm.label>tempête géomagnétique</VEE_GeomagneticStorm.label>
+  <VEE_GeomagneticStorm.description>Un intense événement géomagnétique recouvre la région, désactivant complètement tous les appareils électriques.</VEE_GeomagneticStorm.description>
+  <VEE_SkygazingSpot.label>lieu d'observation du ciel</VEE_SkygazingSpot.label>
+  <VEE_SkygazingSpot.description>Un phénomène atmosphérique serein incite les colons à passer plus de temps à contempler le ciel. Augmente les chances de contempler le ciel et la joie que cela procure.</VEE_SkygazingSpot.description>
+  <VEE_RottenStench.label>puanteur putride</VEE_RottenStench.label>
+  <VEE_RottenStench.description>Des vapeurs âcres s'échappent du sol, recouvrant la zone d'une odeur infecte qui brûle les poumons et gâche l'humeur.</VEE_RottenStench.description>
+  <VEE_FertileRainsGameCondition.label>pluie fertile</VEE_FertileRainsGameCondition.label>
+  <VEE_FertileRainsGameCondition.description>Une pluie exceptionnellement riche en nutriments balaie la région, stimulant la croissance des plantes pendant sa durée.</VEE_FertileRainsGameCondition.description>
+  <VEE_TidalFlooding.label>inondations de marée</VEE_TidalFlooding.label>
+  <VEE_TidalFlooding.description>Dans cette plaine côtière extrêmement plate, les marées remontent loin dans les terres et submergent régulièrement de grandes étendues.</VEE_TidalFlooding.description>
+</LanguageData>

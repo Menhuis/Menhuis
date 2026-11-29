@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Merthsoft_DesignatorShapes_Settings_HideCompletelyOnAltToggle>Masquer complètement l'interface lorsqu'activé.</Merthsoft_DesignatorShapes_Settings_HideCompletelyOnAltToggle>
+  <Merthsoft_DesignatorShapes_Settings_EnableRotation>Activer les touches de rotation.</Merthsoft_DesignatorShapes_Settings_EnableRotation>
+  <Merthsoft_DesignatorShapes_BoundingBoxBasedOnShapeToggleTooltip>Activer/désactiver la zone de sélection basée sur la forme de Designator Shapes.</Merthsoft_DesignatorShapes_BoundingBoxBasedOnShapeToggleTooltip>
+  <Merthsoft_DesignatorShapes_BoundingBoxBasedOnShapeMode>Comportement de la zone de sélection :</Merthsoft_DesignatorShapes_BoundingBoxBasedOnShapeMode>
+  <Merthsoft_DesignatorShapes_BoundingBoxBasedOnShapeMode_Vanilla>Entrée de la souris (comportement vanilla).</Merthsoft_DesignatorShapes_BoundingBoxBasedOnShapeMode_Vanilla>
+  <Merthsoft_DesignatorShapes_BoundingBoxBasedOnShapeMode_Shape>Baser la zone de sélection sur la forme plutôt que sur la souris.</Merthsoft_DesignatorShapes_BoundingBoxBasedOnShapeMode_Shape>
+  <Merthsoft_DesignatorShapes_BoundingBoxBasedOnShapeMode_Toggle>Ajouter le bouton aux réglages de jeu.</Merthsoft_DesignatorShapes_BoundingBoxBasedOnShapeMode_Toggle>
+  <Merthsoft_DesignatorShapes_Settings_RestrictFloodFillToRevealedCells>Limiter le remplissage aux cases révélées</Merthsoft_DesignatorShapes_Settings_RestrictFloodFillToRevealedCells>
+  <Merthsoft_DesignatorShapes_Settings_RestrictFloodFillToRevealedCellsTooltip>Si activé, le remplissage ne peut ni commencer ni passer dans les cases couvertes par le brouillard ou la roche naturelle cachée. La roche naturelle et le minerai doivent avoir une face exposée à une case sans brouillard qui n'est ni reliée à de la roche ni entièrement bloquée par une construction ; l'intérieur caché des filons est exclu tant qu'il n'est pas dégagé par le minage. Désactivé par défaut pour conserver le comportement actuel de repérage du minerai.</Merthsoft_DesignatorShapes_Settings_RestrictFloodFillToRevealedCellsTooltip>
+  <Merthsoft_DesignatorShapes_ConfirmApply>Appliquer le remplissage</Merthsoft_DesignatorShapes_ConfirmApply>
+  <Merthsoft_DesignatorShapes_ConfirmDestructiveText>Appliquer {0} à {1} cases ? Annuler garde l'outil sélectionné et ne change rien.</Merthsoft_DesignatorShapes_ConfirmDestructiveText>
+  <Merthsoft_DesignatorShapes_ConfirmKeep>Ne pas modifier la carte</Merthsoft_DesignatorShapes_ConfirmKeep>
+  <Merthsoft_DesignatorShapes_Settings_AdditionalBarriers>Activer des barrières de remplissage supplémentaires</Merthsoft_DesignatorShapes_Settings_AdditionalBarriers>
+  <Merthsoft_DesignatorShapes_Settings_AdditionalBarriersTooltip>Les bâtiments sélectionnés, ainsi que leurs plans et charpentes, arrêtent aussi le remplissage de zone ordinaire. Les barrières existantes restent. Commencer sur un mur ou un minerai correspondant remplit toujours ce même type. Désactivé par défaut.</Merthsoft_DesignatorShapes_Settings_AdditionalBarriersTooltip>
+  <Merthsoft_DesignatorShapes_Settings_CancelStroke>Échap ou clic droit annule le tracé en cours tout en gardant l'outil</Merthsoft_DesignatorShapes_Settings_CancelStroke>
+  <Merthsoft_DesignatorShapes_Settings_ConfirmDestructive>Confirmer les remplissages destructeurs</Merthsoft_DesignatorShapes_Settings_ConfirmDestructive>
+  <Merthsoft_DesignatorShapes_Settings_ConfirmDestructiveTooltip>Demander une fois avant un remplissage qui mine, déconstruit, coupe des plantes, retire des sols, annule des désignations ou supprime des plans. L'aperçu ne change rien. Désactivé par défaut.</Merthsoft_DesignatorShapes_Settings_ConfirmDestructiveTooltip>
+  <Merthsoft_DesignatorShapes_Settings_RememberPerDesignator>Mémoriser une forme pour chaque désignateur</Merthsoft_DesignatorShapes_Settings_RememberPerDesignator>
+  <Merthsoft_DesignatorShapes_Settings_RememberPerDesignatorTooltip>Mémoriser les formes choisies par type de désignateur et par bâtiment ou sol dans cette sauvegarde (jusqu'à 512 entrées). Un choix mémorisé passe avant la sélection automatique ; les outils jamais utilisés utilisent la sélection automatique ou la forme globale. « Réinitialiser la forme à la reprise » efface aussi cette mémoire.</Merthsoft_DesignatorShapes_Settings_RememberPerDesignatorTooltip>
+  <Merthsoft_DesignatorShapes_Settings_SearchBuildings>Rechercher des noms de bâtiments pour choisir des barrières supplémentaires :</Merthsoft_DesignatorShapes_Settings_SearchBuildings>
+  <Merthsoft_DesignatorShapes_Settings_ShapeShortcuts>Raccourcis de formes (Ctrl+Alt plus une touche). Rechercher par nom de forme :</Merthsoft_DesignatorShapes_Settings_ShapeShortcuts>
+  <Merthsoft_DesignatorShapes_Settings_ShortcutCapture>Appuyez sur Ctrl+Alt plus une touche pour le raccourci de cette forme. Échap annule ; Retour arrière efface.</Merthsoft_DesignatorShapes_Settings_ShortcutCapture>
+  <Merthsoft_DesignatorShapes_Settings_ToggleShortcutCapture>Appuyez sur une touche ou une combinaison pour afficher/masquer l'interface. Pour assigner Alt, Ctrl ou Maj seul, appuyez puis relâchez. Échap annule ; Retour arrière efface.</Merthsoft_DesignatorShapes_Settings_ToggleShortcutCapture>
+  <Merthsoft_DesignatorShapes_Settings_ShortcutConflict>Cette combinaison est déjà assignée à une autre commande. Choisissez-en une autre.</Merthsoft_DesignatorShapes_Settings_ShortcutConflict>
+  <Merthsoft_DesignatorShapes_Settings_ToggleBinding>Raccourci d'affichage de l'interface</Merthsoft_DesignatorShapes_Settings_ToggleBinding>
+  <Merthsoft_DesignatorShapes_Settings_ToggleShortcut>Activer le raccourci d'affichage de l'interface</Merthsoft_DesignatorShapes_Settings_ToggleShortcut>
+  <Merthsoft_DesignatorShapes_KeyLabel_PreviousShape>Forme précédente</Merthsoft_DesignatorShapes_KeyLabel_PreviousShape>
+  <Merthsoft_DesignatorShapes_ParallelThickness>Épaisseur</Merthsoft_DesignatorShapes_ParallelThickness>
+  <Merthsoft_DesignatorShapes_ParallelSkip>Espacement</Merthsoft_DesignatorShapes_ParallelSkip>
+  <Merthsoft_DesignatorShapes_CornerRadius>Rayon</Merthsoft_DesignatorShapes_CornerRadius>
+  <Merthsoft_DesignatorShapes_PolygonControls>{0} coins. Cliquez pour ajouter ; Entrée ou premier coin pour terminer.\nRetour arrière : retirer un coin. Échap/clic droit : annuler.</Merthsoft_DesignatorShapes_PolygonControls>
+  <Merthsoft_DesignatorShapes_PolygonNeedCorners>Ajoutez au moins trois coins non alignés avant de terminer.</Merthsoft_DesignatorShapes_PolygonNeedCorners>
+  <Merthsoft_DesignatorShapes_PolygonLimit>Les polygones acceptent jusqu'à 128 coins et 512 cases par axe.</Merthsoft_DesignatorShapes_PolygonLimit>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Belemnite.label>bélemnite</BMT_Belemnite.label>
+  <BMT_Belemnite.description>Une bélemnite.</BMT_Belemnite.description>
+  <BMT_Belemnite.tools.0.label>tentacules</BMT_Belemnite.tools.0.label>
+  <BMT_Belemnite.tools.1.label>tête</BMT_Belemnite.tools.1.label>
+  <BMT_EggBelemniteFertilized.label>œuf de bélemnite (féc.)</BMT_EggBelemniteFertilized.label>
+  <BMT_EggBelemniteFertilized.description>Un œuf de bélemnite fécondé. Si tout se passe bien, il devrait éclore et donner un bébé bélemnite. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_EggBelemniteFertilized.description>
+  <BMT_EggBelemniteUnfertilized.label>œuf de bélemnite (non féc.)</BMT_EggBelemniteUnfertilized.label>
+  <BMT_EggBelemniteUnfertilized.description>Un œuf de bélemnite non fécondé. Il peut être mangé cru, mais il est bien, bien meilleur cuit.</BMT_EggBelemniteUnfertilized.description>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_MeleeWeapon_Axe.label>hachette</VWE_MeleeWeapon_Axe.label>
+  <VWE_MeleeWeapon_Axe.description>Une petite hache à une main conçue pour des coups rapides et répétés. Sa légèreté et son manche court permettent de frapper vite. Utiliser une hachette augmente légèrement le rendement des récoltes.</VWE_MeleeWeapon_Axe.description>
+  <VWE_MeleeWeapon_Axe.tools.0.label>manche</VWE_MeleeWeapon_Axe.tools.0.label>
+  <VWE_MeleeWeapon_Axe.tools.1.label>tranchant</VWE_MeleeWeapon_Axe.tools.1.label>
+</LanguageData>

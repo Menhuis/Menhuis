@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_TrenchWarfare.label>guerre de tranchées</VWE_TrenchWarfare.label>
+  <VWE_TrenchWarfare.description>Adopter une doctrine de guerre de tranchées avec une sélection d'armes pour le combat rapproché.</VWE_TrenchWarfare.description>
+  <VWE_HeavyWeapons.label>armes lourdes</VWE_HeavyWeapons.label>
+  <VWE_HeavyWeapons.description>Construire des armes lourdes offrant une puissance de feu supérieure, au prix d'une forte exigence physique.</VWE_HeavyWeapons.description>
+  <VWE_LaserTargetingSystems.label>systèmes de ciblage laser</VWE_LaserTargetingSystems.label>
+  <VWE_LaserTargetingSystems.description>Adapter des systèmes de ciblage laser pour délivrer des charges avec rapidité et précision.</VWE_LaserTargetingSystems.description>
+</LanguageData>

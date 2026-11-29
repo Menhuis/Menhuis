@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VBY_Boomerang.verbs.0.label>lancer le boomerang</VBY_Boomerang.verbs.0.label>
+  <VBY_Boomerang.tools.0.label>boomerang</VBY_Boomerang.tools.0.label>
+  <VBY_RabbitStick.verbs.0.label>lancer le boomerang</VBY_RabbitStick.verbs.0.label>
+  <VBY_RabbitStick.tools.0.label>boomerang</VBY_RabbitStick.tools.0.label>
+  <VBY_ThrowingRocks.verbs.0.label>lancer une pierre</VBY_ThrowingRocks.verbs.0.label>
+  <VBY_ThrowingRocks.tools.0.label>pierre</VBY_ThrowingRocks.tools.0.label>
+  <VBY_Atlatl.verbs.0.label>lancer une flèche</VBY_Atlatl.verbs.0.label>
+  <VBY_Atlatl.tools.0.label>manche</VBY_Atlatl.tools.0.label>
+</LanguageData>

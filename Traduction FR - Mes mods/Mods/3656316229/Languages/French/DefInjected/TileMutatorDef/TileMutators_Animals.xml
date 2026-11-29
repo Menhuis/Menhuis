@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_AbundantPredators.label>prédateurs abondants</VEE_AbundantPredators.label>
+  <VEE_AbundantPredators.description>Les animaux prédateurs sont plus nombreux ici.</VEE_AbundantPredators.description>
+  <VEE_ReducedPredators.label>prédateurs réduits</VEE_ReducedPredators.label>
+  <VEE_ReducedPredators.description>Les animaux prédateurs sont moins nombreux ici.</VEE_ReducedPredators.description>
+  <VEE_AbundantPrey.label>proies abondantes</VEE_AbundantPrey.label>
+  <VEE_AbundantPrey.description>Les animaux proies sont plus nombreux ici.</VEE_AbundantPrey.description>
+  <VEE_ReducedPrey.label>proies réduites</VEE_ReducedPrey.label>
+  <VEE_ReducedPrey.description>Les animaux proies sont moins nombreux ici.</VEE_ReducedPrey.description>
+  <VEE_NaturalAerie.label>aire naturelle</VEE_NaturalAerie.label>
+  <VEE_NaturalAerie.description>Les animaux volants sont plus nombreux ici.</VEE_NaturalAerie.description>
+  <VEE_MarineSanctuary.label>sanctuaire marin</VEE_MarineSanctuary.label>
+  <VEE_MarineSanctuary.description>Les animaux côtiers sont plus nombreux ici.</VEE_MarineSanctuary.description>
+  <VEE_NocturnalFauna.label>faune nocturne</VEE_NocturnalFauna.label>
+  <VEE_NocturnalFauna.description>Les animaux nocturnes et crépusculaires sont plus nombreux ici.</VEE_NocturnalFauna.description>
+  <VEE_RodentPlagues.label>pullulation de rongeurs</VEE_RodentPlagues.label>
+  <VEE_RodentPlagues.description>Cette zone est infestée de rats.</VEE_RodentPlagues.description>
+  <VEE_VenomousEcosystem.label>écosystème venimeux</VEE_VenomousEcosystem.label>
+  <VEE_VenomousEcosystem.description>Les animaux venimeux sont plus nombreux ici.</VEE_VenomousEcosystem.description>
+  <VEE_ColossalFauna.label>faune colossale</VEE_ColossalFauna.label>
+  <VEE_ColossalFauna.description>Toute la faune de cette zone est bien plus grande que d'habitude.</VEE_ColossalFauna.description>
+  <VEE_Microfauna.label>microfaune</VEE_Microfauna.label>
+  <VEE_Microfauna.description>Toute la faune de cette zone est bien plus petite que d'habitude.</VEE_Microfauna.description>
+  <VEE_Alphabeavers.label>alphacastors</VEE_Alphabeavers.label>
+  <VEE_Alphabeavers.description>Des alphacastors ont été repérés dans cette région.</VEE_Alphabeavers.description>
+  <VEE_MigratoryHerds.label>troupeaux migrateurs</VEE_MigratoryHerds.label>
+  <VEE_MigratoryHerds.description>Des groupes d'animaux grégaires traversent régulièrement cette région.</VEE_MigratoryHerds.description>
+  <VEE_FeralKinship.label>parenté sauvage</VEE_FeralKinship.label>
+  <VEE_FeralKinship.description>Tous les animaux de cette région sont moins sauvages.</VEE_FeralKinship.description>
+  <VEE_DistressedWildlife.label>faune perturbée</VEE_DistressedWildlife.label>
+  <VEE_DistressedWildlife.description>Tous les animaux de cette région sont plus sauvages.</VEE_DistressedWildlife.description>
+  <VEE_AggressiveHerds.label>troupeaux agressifs</VEE_AggressiveHerds.label>
+  <VEE_AggressiveHerds.description>Les animaux de cette région ont plus de chances de devenir enragés quand ils sont blessés.</VEE_AggressiveHerds.description>
+  <VEE_DomesticatedEscapees.label>animaux domestiques échappés</VEE_DomesticatedEscapees.label>
+  <VEE_DomesticatedEscapees.description>Des animaux de ferme comme les poules, cochons et vaches apparaissent à l'état sauvage en petits troupeaux, vestiges de colonies ou de fermes disparues.</VEE_DomesticatedEscapees.description>
+  <VEE_NobleSteeds.label>nobles destriers</VEE_NobleSteeds.label>
+  <VEE_NobleSteeds.description>Des chevaux et des ânes apparaissent dans cette zone.</VEE_NobleSteeds.description>
+  <VEE_WanderingCompanions.label>compagnons errants</VEE_WanderingCompanions.label>
+  <VEE_WanderingCompanions.description>Les animaux de cette région sont plus habitués aux humains, ce qui facilite les liens avec les colons.</VEE_WanderingCompanions.description>
+  <VEE_WastelandFauna.label>faune des terres désolées</VEE_WastelandFauna.label>
+  <VEE_WastelandFauna.description>Les animaux des terres désolées sont plus nombreux ici.</VEE_WastelandFauna.description>
+  <VEE_IncreasedInfestations.label>infestations accrues</VEE_IncreasedInfestations.label>
+  <VEE_IncreasedInfestations.description>Les infestations d'insectoïdes sont plus fréquentes dans cette région.</VEE_IncreasedInfestations.description>
+  <VEE_Megafauna.label>mégafaune abondante</VEE_Megafauna.label>
+  <VEE_Megafauna.description>Cette région abonde en mégafaune, ramenée à la vie par génie génétique.</VEE_Megafauna.description>
+</LanguageData>

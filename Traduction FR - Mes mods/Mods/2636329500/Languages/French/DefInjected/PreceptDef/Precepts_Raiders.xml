@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Raiding_Honorable.label>honorable</VME_Raiding_Honorable.label>
+  <VME_Raiding_Honorable.description>La force et l'honneur s'obtiennent en attaquant d'autres colonies.</VME_Raiding_Honorable.description>
+  <VME_Raiding_Abhorrent.label>abominable</VME_Raiding_Abhorrent.label>
+  <VME_Raiding_Abhorrent.description>Il est honteux d'attaquer ou de dépouiller plus faible que soi.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Tout raid déclenche ce précepte, même ceux à but défensif comme contre des fauteurs de troubles. Oui, c'est dur.</VME_Raiding_Abhorrent.description>
+</LanguageData>

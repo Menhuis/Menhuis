@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_BookWriting_Exalted.label>exalté</VME_BookWriting_Exalted.label>
+  <VME_BookWriting_Exalted.description>Transmettre son savoir est un acte respectable. Les auteurs de ce monde et leurs héritiers seront ceux qui en hériteront, avec tous ses fruits.</VME_BookWriting_Exalted.description>
+  <VME_BookWriting_Exalted.comps.1.description>A écrit un nouveau livre incroyable</VME_BookWriting_Exalted.comps.1.description>
+  <VME_BookWriting_Disliked.label>détesté</VME_BookWriting_Disliked.label>
+  <VME_BookWriting_Disliked.description>Pourquoi écrire ce qui s'enseigne bien plus vite à l'oral ou par essais et erreurs ? Quelle perte de temps absolue.</VME_BookWriting_Disliked.description>
+  <VME_BookWriting_Disliked.comps.1.description>A couché des mots impies sur le papier</VME_BookWriting_Disliked.comps.1.description>
+  <VME_BookWritingSpeed_Increased.label>augmentée</VME_BookWritingSpeed_Increased.label>
+  <VME_BookWritingSpeed_Increased.description>L'écriture nous vient naturellement, nous écrivons vite et efficacement.</VME_BookWritingSpeed_Increased.description>
+  <VME_BookWritingSpeed_Decreased.label>réduite</VME_BookWritingSpeed_Decreased.label>
+  <VME_BookWritingSpeed_Decreased.description>L'écriture est une corvée qui fait perdre du temps et demande un énorme effort.</VME_BookWritingSpeed_Decreased.description>
+</LanguageData>

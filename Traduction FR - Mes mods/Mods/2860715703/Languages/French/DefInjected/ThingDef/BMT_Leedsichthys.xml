@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Leedsichthys.label>leedsichthys</BMT_Leedsichthys.label>
+  <BMT_Leedsichthys.description>Le plus grand poisson à nageoires rayonnées et l'un des plus grands poissons de tous les temps. C'était en fait une sorte de doux géant, qui filtrait l'eau pour se nourrir au lieu de chasser.\n\nNom scientifique : Leedsichthys problematicus</BMT_Leedsichthys.description>
+  <BMT_Leedsichthys.tools.0.label>dents</BMT_Leedsichthys.tools.0.label>
+  <BMT_Leedsichthys.tools.1.label>tête</BMT_Leedsichthys.tools.1.label>
+  <BMT_EggLeedsichthysFertilized.label>œuf de leedsichthys (féc.)</BMT_EggLeedsichthysFertilized.label>
+  <BMT_EggLeedsichthysFertilized.description>Un œuf de leedsichthys fécondé. Si tout se passe bien, il devrait éclore et donner un bébé leedsichthys. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_EggLeedsichthysFertilized.description>
+  <BMT_EggLeedsichthysUnfertilized.label>œuf de leedsichthys (non féc.)</BMT_EggLeedsichthysUnfertilized.label>
+  <BMT_EggLeedsichthysUnfertilized.description>Un œuf de leedsichthys non fécondé. Il peut être mangé cru, mais il est bien, bien meilleur cuit.</BMT_EggLeedsichthysUnfertilized.description>
+</LanguageData>

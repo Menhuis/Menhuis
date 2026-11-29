@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_MeleeWeapon_Shovel.label>pelle</VWE_MeleeWeapon_Shovel.label>
+  <VWE_MeleeWeapon_Shovel.description>L'un des outils les plus polyvalents du soldat, la pelle de tranchée est une arme simple mais efficace. Avec son manche solide et sa lame lourde et affûtée, elle sert aussi bien à creuser une tranchée qu'à assommer un ennemi.</VWE_MeleeWeapon_Shovel.description>
+  <VWE_MeleeWeapon_Shovel.tools.0.label>manche</VWE_MeleeWeapon_Shovel.tools.0.label>
+  <VWE_MeleeWeapon_Shovel.tools.1.label>tranchant</VWE_MeleeWeapon_Shovel.tools.1.label>
+  <VWE_MeleeWeapon_Baton.label>matraque</VWE_MeleeWeapon_Baton.label>
+  <VWE_MeleeWeapon_Baton.description>Une matraque robuste et lestée servant à neutraliser et à contrôler les foules. Sa construction dense inflige de violents traumatismes contondants. Elle est appréciée des forces de police et de sécurité pour les interventions non létales (et parfois létales).</VWE_MeleeWeapon_Baton.description>
+  <VWE_MeleeWeapon_Baton.tools.0.label>manche</VWE_MeleeWeapon_Baton.tools.0.label>
+  <VWE_MeleeWeapon_Baton.tools.1.label>tête</VWE_MeleeWeapon_Baton.tools.1.label>
+  <VWE_MeleeWeapon_CombatKnife.label>couteau de combat</VWE_MeleeWeapon_CombatKnife.label>
+  <VWE_MeleeWeapon_CombatKnife.description>Outil raffiné et mortel, le couteau de combat militaire a pris de nombreuses formes, mais le principe est toujours le même : un manche pour une prise sûre et un tranchant pour couper et percer, optimisé pour le champ de bataille.</VWE_MeleeWeapon_CombatKnife.description>
+  <VWE_MeleeWeapon_CombatKnife.tools.0.label>manche</VWE_MeleeWeapon_CombatKnife.tools.0.label>
+  <VWE_MeleeWeapon_CombatKnife.tools.1.label>lame</VWE_MeleeWeapon_CombatKnife.tools.1.label>
+  <VWE_MeleeWeapon_CombatKnife.tools.2.label>pointe</VWE_MeleeWeapon_CombatKnife.tools.2.label>
+</LanguageData>

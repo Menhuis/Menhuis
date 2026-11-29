@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_PermitCooldown_Lowered.label>réduit</VME_PermitCooldown_Lowered.label>
+  <VME_PermitCooldown_Lowered.description>La royauté exige une action rapide ; le temps de recharge des permis est donc réduit, permettant de répondre plus vite aux caprices changeants des nobles.</VME_PermitCooldown_Lowered.description>
+  <VME_PermitCooldown_Increased.label>augmentée</VME_PermitCooldown_Increased.label>
+  <VME_PermitCooldown_Increased.description>La patience est une vertu, et désormais une nécessité, car le temps de recharge des permis est doublé. Le temps s'étire tandis que la cour attend la prochaine invocation d'un privilège royal.</VME_PermitCooldown_Increased.description>
+</LanguageData>

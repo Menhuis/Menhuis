@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_ParticipatedInRaid_Honorable.stages.0.label>a participé à un raid</VME_ParticipatedInRaid_Honorable.stages.0.label>
+  <VME_ParticipatedInRaid_Honorable.stages.0.description>J'ai participé à un raid. Par la conquête, nous apportons l'honneur à notre colonie.</VME_ParticipatedInRaid_Honorable.stages.0.description>
+  <VME_RecentConquest_Honorable.stages.0.label>conquête récente</VME_RecentConquest_Honorable.stages.0.label>
+  <VME_RecentConquest_Honorable.stages.0.description>Nous avons récemment attaqué une autre faction. Par la conquête, nous apportons l'honneur à notre colonie.</VME_RecentConquest_Honorable.stages.0.description>
+  <VME_RecentConquest_Honorable.stages.1.label>pas de conquête récente</VME_RecentConquest_Honorable.stages.1.label>
+  <VME_RecentConquest_Honorable.stages.1.description>Ça fait bien trop longtemps que nous n'avons attaqué personne, nous devrions bientôt attaquer une colonie.</VME_RecentConquest_Honorable.stages.1.description>
+  <VME_ParticipatedInRaid_Abhorrent.stages.0.label>a participé à un raid</VME_ParticipatedInRaid_Abhorrent.stages.0.label>
+  <VME_ParticipatedInRaid_Abhorrent.stages.0.description>J'ai participé à un raid. Comment ai-je pu faire ça ? J'ai honte.</VME_ParticipatedInRaid_Abhorrent.stages.0.description>
+  <VME_RecentConquest_Abhorrent.stages.0.label>conquête récente</VME_RecentConquest_Abhorrent.stages.0.label>
+  <VME_RecentConquest_Abhorrent.stages.0.description>Nous avons récemment attaqué une autre faction. C'est horrible et cela fait honte à notre colonie.</VME_RecentConquest_Abhorrent.stages.0.description>
+  <VME_RecentConquest_Abhorrent.stages.1.label>pas de conquête récente</VME_RecentConquest_Abhorrent.stages.1.label>
+  <VME_RecentConquest_Abhorrent.stages.1.description>Ça fait longtemps que nous n'avons attaqué personne. C'est très bien ainsi, nous ne sommes pas des brutes.</VME_RecentConquest_Abhorrent.stages.1.description>
+</LanguageData>

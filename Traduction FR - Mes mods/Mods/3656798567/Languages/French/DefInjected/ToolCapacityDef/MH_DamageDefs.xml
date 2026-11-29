@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MHParalisisBite.label>morsure paralysante</MHParalisisBite.label>
+  <MHPoisonCut.label>entaille empoisonnée</MHPoisonCut.label>
+  <MHPoisonStab.label>estoc empoisonné</MHPoisonStab.label>
+  <MHPoisonBlunt.label>frappe empoisonnée</MHPoisonBlunt.label>
+  <MHParalisisCut.label>entaille paralysante</MHParalisisCut.label>
+  <MHParalisisBlunt.label>frappe paralysante</MHParalisisBlunt.label>
+  <MHWaterCut.label>entaille</MHWaterCut.label>
+  <MHWaterBlunt.label>frappe</MHWaterBlunt.label>
+  <MHIceCut.label>entaille</MHIceCut.label>
+  <MHIceBlunt.label>frappe</MHIceBlunt.label>
+  <MHBurnBlunt.label>frappe de feu</MHBurnBlunt.label>
+  <MHFlameBlunt.label>frappe de feu</MHFlameBlunt.label>
+  <MHBurnCut.label>entaille</MHBurnCut.label>
+  <MHFlameCut.label>entaille</MHFlameCut.label>
+</LanguageData>

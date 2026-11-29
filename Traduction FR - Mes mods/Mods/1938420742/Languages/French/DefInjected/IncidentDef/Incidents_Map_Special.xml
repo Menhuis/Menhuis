@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RaidEnemyPurple.label>raid ennemi pendant un blizzard</RaidEnemyPurple.label>
+  <ManhunterPackPurple.label>meute d'animaux enragés</ManhunterPackPurple.label>
+  <InfestationPurple.label>infestation</InfestationPurple.label>
+  <InfestationPurple.letterLabel>Infestation</InfestationPurple.letterLabel>
+  <InfestationPurple.letterText>Des insectes géants creusent des tunnels vers vous ! Ils vont percer dans quelques secondes et installer des ruches.\n\nLes ruches produiront d'autres insectes et d'autres ruches.\n\nSi vous ne voulez pas que les insectes infestent toute la zone, détruisez les ruches. Mais attention : les insectes défendront leur nid.</InfestationPurple.letterText>
+  <AnimalInsanityMassPurple.label>folie animale de masse</AnimalInsanityMassPurple.label>
+  <VEE_WhiteoutRefugees.label>réfugiés désespérés</VEE_WhiteoutRefugees.label>
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_Flameball.label>boule de feu</VPE_Flameball.label>
+  <VPE_Flameball.description>Lance un orbe de flammes condensées, semblable à une grenade, qui explose à l'impact. La portée dépend de la sensibilité psychique du lanceur.</VPE_Flameball.description>
+  <VPE_SelfExplosion.label>auto-explosion</VPE_SelfExplosion.label>
+  <VPE_SelfExplosion.description>Expulse du lanceur un gaz inflammable sous pression qui s'enflamme immédiatement. Fortes chances d'enflammer ceux qui sont dans la zone d'explosion, mais peu de dégâts, sans blesser le lanceur.</VPE_SelfExplosion.description>
+  <VPE_Explosion.label>explosion</VPE_Explosion.label>
+  <VPE_Explosion.description>Enflamme une petite quantité de chimiprofond sous la zone ciblée, qui jaillit à la surface en explosant. Brûle la zone et répand le liquide en excès.</VPE_Explosion.description>
+  <VPE_FireShield.label>bouclier de feu</VPE_FireShield.label>
+  <VPE_FireShield.description>Crée pour un temps une aura de flammes ardentes autour de la cible, l'empêchant de brûler et enflammant quiconque tente de l'attaquer au corps à corps. La durée dépend de la sensibilité psychique du lanceur.</VPE_FireShield.description>
+  <VPE_BreatheFlame.label>cracher des flammes</VPE_BreatheFlame.label>
+  <VPE_BreatheFlame.description>Crache un liquide inflammable qui s'enflamme immédiatement, ainsi que tout ce que les flammes touchent.</VPE_BreatheFlame.description>
+  <VPE_EyeBlast.label>rayon oculaire</VPE_EyeBlast.label>
+  <VPE_EyeBlast.description>Imitant une étoile, le lanceur comprime un gaz très énergétique qui s'échappe dans la direction voulue, avec des dégâts dépendant de la sensibilité psychique. Enflamme une zone petite mais lointaine.</VPE_EyeBlast.description>
+  <VPE_QuenchFlames.label>éteindre les flammes</VPE_QuenchFlames.label>
+  <VPE_QuenchFlames.description>Convertit un gisement local de chimiprofond en mousse ignifuge que l'utilisateur projette sur une grande zone.</VPE_QuenchFlames.description>
+  <VPE_MeteorShower.label>pluie de météores</VPE_MeteorShower.label>
+  <VPE_MeteorShower.description>Fait sauter des météoroïdes en orbite et les enflamme pour frapper une zone désignée. Le nombre d'impacts dépend de la sensibilité psychique.</VPE_MeteorShower.description>
+  <VPE_FireBeam.label>rayon de feu</VPE_FireBeam.label>
+  <VPE_FireBeam.description>Tente de recréer la puissance d'une étoile dans une colonne concentrée d'oxygène presque liquéfié. L'émission de plasma qui en résulte est si puissante que seuls les systèmes d'armes les plus avancés peuvent rivaliser. La longue et intense concentration se termine par la chute du lanceur dans le coma.</VPE_FireBeam.description>
+  <VPE_FlameTornado.label>tornade de feu</VPE_FlameTornado.label>
+  <VPE_FlameTornado.description>Tente de recréer la puissance d'une étoile dans un vortex d'oxygène concentré. Le chaos de réactions qui s'ensuit laisse des sous-produits inflammables dans son sillage et rend sa trajectoire totalement imprévisible.</VPE_FlameTornado.description>
+</LanguageData>

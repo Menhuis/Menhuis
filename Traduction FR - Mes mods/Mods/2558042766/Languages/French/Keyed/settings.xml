@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RealisticRoomsSettingsCategoryLabel>Realistic Rooms</RealisticRoomsSettingsCategoryLabel>
+  <SettingsLabelTip>Les paliers inférieurs doivent être inférieurs ou égaux aux paliers supérieurs. Il est conseillé de finir par ,5 à cause de la façon dont le jeu arrondit</SettingsLabelTip>
+  <SettingsRTLabel>Taille minimum pour « plutôt étroit »</SettingsRTLabel>
+  <SettingsASLabel>Taille minimum pour « de taille moyenne »</SettingsASLabel>
+  <SettingsSSLabel>Taille minimum pour « assez spacieux »</SettingsSSLabel>
+  <SettingsQSLabel>Taille minimum pour « plutôt spacieux »</SettingsQSLabel>
+  <SettingsVSLabel>Taille minimum pour « très spacieux »</SettingsVSLabel>
+  <SettingsESLabel>Taille minimum pour « extrêmement spacieux »</SettingsESLabel>
+  <SettingsResetButton>Réinitialiser</SettingsResetButton>
+  <SettingsExtraTweaksLabel>Ajustements supplémentaires</SettingsExtraTweaksLabel>
+  <SettingsFilthLabel>La saleté (terre et sable) vaut -4 de beauté en intérieur au lieu de -12</SettingsFilthLabel>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Anim_Valstrax_Idle.label>Valstrax au repos</GCF_Anim_Valstrax_Idle.label>
+  <GCF_Anim_Valstrax_Walk.label>Valstrax marche</GCF_Anim_Valstrax_Walk.label>
+  <GCF_Anim_Valstrax_Run.label>Valstrax court</GCF_Anim_Valstrax_Run.label>
+  <GCF_Anim_Valstrax_TurnLeft.label>Valstrax tourne à gauche</GCF_Anim_Valstrax_TurnLeft.label>
+  <GCF_Anim_Valstrax_TurnRight.label>Valstrax tourne à droite</GCF_Anim_Valstrax_TurnRight.label>
+  <GCF_Anim_Valstrax_FlyMove.label>Valstrax en vol supersonique</GCF_Anim_Valstrax_FlyMove.label>
+  <GCF_Anim_Valstrax_Takeoff.label>Valstrax décollage propulsé</GCF_Anim_Valstrax_Takeoff.label>
+  <GCF_Anim_Valstrax_Land.label>Valstrax atterrissage propulsé</GCF_Anim_Valstrax_Land.label>
+  <GCF_Anim_Valstrax_DragonIntake.label>Valstrax absorption draconique</GCF_Anim_Valstrax_DragonIntake.label>
+  <GCF_Anim_Valstrax_JetSpinSlash.label>Valstrax balayage d'ailes tournoyant</GCF_Anim_Valstrax_JetSpinSlash.label>
+  <GCF_Anim_Valstrax_DragonCannon.label>Valstrax canon d'énergie draconique</GCF_Anim_Valstrax_DragonCannon.label>
+  <GCF_Anim_Valstrax_JetWingThrust.label>Valstrax ruée propulsée</GCF_Anim_Valstrax_JetWingThrust.label>
+  <GCF_Anim_Valstrax_CometAmbush.label>Valstrax Comète</GCF_Anim_Valstrax_CometAmbush.label>
+  <GCF_Anim_Valstrax_SkyDiveSlam.label>Valstrax plongeon fracassant</GCF_Anim_Valstrax_SkyDiveSlam.label>
+  <GCF_Anim_Valstrax_FierceBite.label>Valstrax morsure</GCF_Anim_Valstrax_FierceBite.label>
+  <GCF_Anim_Valstrax_ClawSlashLeft.label>Valstrax griffe de la patte avant gauche</GCF_Anim_Valstrax_ClawSlashLeft.label>
+  <GCF_Anim_Valstrax_ClawSlashRight.label>Valstrax griffe de la patte avant droite</GCF_Anim_Valstrax_ClawSlashRight.label>
+  <GCF_Anim_Valstrax_WingClawSlashLeft.label>Valstrax balayage d'aile-lance gauche</GCF_Anim_Valstrax_WingClawSlashLeft.label>
+  <GCF_Anim_Valstrax_WingClawSlashRight.label>Valstrax balayage d'aile-lance droite</GCF_Anim_Valstrax_WingClawSlashRight.label>
+  <GCF_Anim_Valstrax_TailSpearSweep.label>Valstrax balayage de queue</GCF_Anim_Valstrax_TailSpearSweep.label>
+  <GCF_Anim_Valstrax_Downed.label>Valstrax à terre</GCF_Anim_Valstrax_Downed.label>
+  <GCF_Anim_Valstrax_Death.label>Valstrax effondrement mortel</GCF_Anim_Valstrax_Death.label>
+</LanguageData>

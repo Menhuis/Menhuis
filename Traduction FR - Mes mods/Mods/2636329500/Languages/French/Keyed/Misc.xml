@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Automation>Efficacité de l'automatisation : augmentée (précepte)</VME_Automation>
+  <VME_AutomationDecreased>Efficacité de l'automatisation : réduite (précepte)</VME_AutomationDecreased>
+  <VME_AutomationManual>Vitesse de fabrication : plus lente pour le manuel (précepte)</VME_AutomationManual>
+  <VME_AutomationManualFaster>Vitesse de fabrication : plus rapide pour le manuel (précepte)</VME_AutomationManualFaster>
+  <VME_MeditationSpotExtra>Méditation : exquise (précepte)</VME_MeditationSpotExtra>
+  <VME_ExtraJoyGain>Loisirs : adorés (précepte)</VME_ExtraJoyGain>
+  <VME_ExtraPatissierCooking>Rôle de pâtissier</VME_ExtraPatissierCooking>
+  <VME_ExtraCertaintyLoss>Corruption occulte trop basse</VME_ExtraCertaintyLoss>
+  <VME_NullCertaintyLoss>Corruption occulte</VME_NullCertaintyLoss>
+  <VME_PawnMustBeSuicidal>{0} n'a pas de pensées suicidaires !</VME_PawnMustBeSuicidal>
+  <VME_PawnMustBeBestMelee>{0} doit être le meilleur combattant au corps à corps de la colonie !</VME_PawnMustBeBestMelee>
+  <VME_RitualTargetDivineTheStarsInfo>Un emplacement rituel à ciel ouvert, de nuit. L'emplacement doit être sans toit avec au moins 25 cases sans toit autour.</VME_RitualTargetDivineTheStarsInfo>
+  <VME_WickerManInfo>Un homme d'osier construit.</VME_WickerManInfo>
+  <VME_CantStartWickerManRitual>Il vous faut un prisonnier pour lancer le rituel de l'homme d'osier.</VME_CantStartWickerManRitual>
+  <VME_MessageRitualRoleMustBeSlave>Le participant doit être un esclave.</VME_MessageRitualRoleMustBeSlave>
+  <VME_NeedsAdults>L'organisateur et les participants doivent être des adultes consentants.</VME_NeedsAdults>
+  <VME_AbilityDisabledNoWickerMan>Aucun homme d'osier accessible.</VME_AbilityDisabledNoWickerMan>
+  <VME_AbilityNeedsATurret>Cette capacité doit cibler une tourelle ou un mécanoïde.</VME_AbilityNeedsATurret>
+  <VME_AbilityNeedsInsect>Cette capacité doit cibler un insectoïde sauvage ou hostile.</VME_AbilityNeedsInsect>
+  <VME_AbilityNeedsRoof>Cette capacité doit cibler un emplacement vide sous un toit de montagne.</VME_AbilityNeedsRoof>
+  <VME_AbilityNeedsSpotEmpty>Cette capacité doit cibler un emplacement vide.</VME_AbilityNeedsSpotEmpty>
+  <VME_AbilityNeedsMeal>Cette capacité doit cibler une nourriture de la catégorie repas.</VME_AbilityNeedsMeal>
+  <VME_AbilityCaravanWillArrive>Une caravane marchande a été attirée par votre colonie et arrivera dans environ une journée.</VME_AbilityCaravanWillArrive>
+  <VME_AbilityAlreadyADessert>Ce repas est déjà un dessert. Cette capacité doit cibler un repas qui n'est pas un dessert.</VME_AbilityAlreadyADessert>
+  <VME_AbilityNeedsAColonist>Cette capacité doit cibler un colon libre.</VME_AbilityNeedsAColonist>
+  <VME_AbilityNeedsCorpse>Cette capacité doit cibler un cadavre humanoïde frais.</VME_AbilityNeedsCorpse>
+  <VME_AbilityNeedsOrganPostMortemPrecept>L'idéologie de {0} n'a pas le précepte « Usage des organes : post-mortem ». La capacité ne peut pas être utilisée sans lui</VME_AbilityNeedsOrganPostMortemPrecept>
+  <VME_DeconstructBuildingLabel>Désinstaller le bâtiment</VME_DeconstructBuildingLabel>
+  <VME_DeconstructBuildingDesc>Désinstaller le bâtiment de ferraille pour pouvoir le déplacer et le réinstaller. Il peut être emporté en caravane hors de la carte, ce qui rend possibles les « expéditions de ferraille »</VME_DeconstructBuildingDesc>
+  <VME_CancelDeconstructBuildingLabel>Annuler la désinstallation du bâtiment</VME_CancelDeconstructBuildingLabel>
+  <VME_CancelDeconstructBuildingDesc>Annuler la désinstallation du bâtiment</VME_CancelDeconstructBuildingDesc>
+  <VME_BreakCorruption>Goutte d'eau : horreur cosmique</VME_BreakCorruption>
+  <VME_NeedsWater>Doit être construit sur de l'eau franchissable.</VME_NeedsWater>
+  <VME_NeedsDistance>Les nasses doivent être construites à au moins 10 cases les unes des autres.</VME_NeedsDistance>
+  <VME_SmallFishTrapDescriptionInspect>Cette nasse peut attraper de petits poissons :</VME_SmallFishTrapDescriptionInspect>
+  <VME_SmallFishCaughtIn>Prochain petit poisson attrapé dans</VME_SmallFishCaughtIn>
+  <VME_MediumFishTrapDescriptionInspect>Cette nasse peut attraper des poissons moyens :</VME_MediumFishTrapDescriptionInspect>
+  <VME_MediumFishCaughtIn>Prochain poisson moyen attrapé dans</VME_MediumFishCaughtIn>
+  <VME_LargeFishTrapDescriptionInspect>Cette nasse peut attraper de gros poissons :</VME_LargeFishTrapDescriptionInspect>
+  <VME_LargeFishCaughtIn>Prochain gros poisson attrapé dans</VME_LargeFishCaughtIn>
+  <VME_UsesLeftUntilItBreaks>Prises avant de casser : {0}</VME_UsesLeftUntilItBreaks>
+  <VME_PawnMustBeAnAdult>Seuls les adultes peuvent participer à ce rituel</VME_PawnMustBeAnAdult>
+  <VME_Maintenance>Entretien du nid d'insectes : {0} %</VME_Maintenance>
+  <VME_MaintenanceNeeded>Entretien nécessaire. S'il atteint 0 %, le nid sera détruit.</VME_MaintenanceNeeded>
+  <VME_NotTheQueen>Cet insectoïde gigantesque est immunisé contre cette capacité</VME_NotTheQueen>
+  <VME_NoValidPartySpot>Impossible de trouver un emplacement de fête valide, ou l'organisateur n'était pas disponible.</VME_NoValidPartySpot>
+  <VME_CantStartRitualNoConvertee>Il vous faut un prisonnier en assez bonne santé pour lancer le rituel</VME_CantStartRitualNoConvertee>
+  <VME_ViolentOutcome>Malheureusement, {0} a refusé de voir la sagesse de nos voies et a été sacrifié.</VME_ViolentOutcome>
+  <VME_NonViolentOutcome>{0} a vu la sagesse de nos voies et s'est converti à notre idéoreligion.</VME_NonViolentOutcome>
+  <VME_RitualNeedsNightOrDarkness>Le rituel doit avoir lieu de nuit, ou dans toute condition qui fait baisser la lumière sous 50 % partout (les éclipses ne comptent pas).</VME_RitualNeedsNightOrDarkness>
+  <VME_RitualNeedsClearWeather>Le rituel doit avoir lieu de nuit, par temps clair.</VME_RitualNeedsClearWeather>
+  <VME_BonfireDyingIn>Feu de joie à {0} % de puissance</VME_BonfireDyingIn>
+  <VEM_HighCorruption>Corruption élevée</VEM_HighCorruption>
+  <VEM_HighCorruptionDesc>Ces personnes ont un besoin de corruption trop élevé (plus de 90 %). S'il atteint 100 %, elles feront une crise mentale de niveau extrême :\n\n{0}</VEM_HighCorruptionDesc>
+  <VEM_LowCorruption>Corruption basse</VEM_LowCorruption>
+  <VEM_LowCorruptionDesc>Ces personnes ont un besoin de corruption trop bas (moins de 10 %). S'il atteint 0 %, elles se laisseront facilement convertir à une autre idéoreligion. Construisez des obélisques pour maintenir leur besoin de corruption ou faites des rituels d'incantation pour l'augmenter de 10 % :\n\n{0}</VEM_LowCorruptionDesc>
+  <VME_MessageJunkChunkDrop>Des morceaux d'anciens débris spatiaux sont tombés à proximité. Vous pouvez les désinstaller et les déplacer pour construire votre décharge.\n\nCet événement se produit si l'un de vos colons a une idéologie avec le mème Ferrailleur.</VME_MessageJunkChunkDrop>
+  <VME_MessageRitualRoleMustBeCapableOfSocial>Le colon doit être capable de parler</VME_MessageRitualRoleMustBeCapableOfSocial>
+  <VME_NeedsExaltedPriesthood>Le rituel nécessite le mème Clergé exalté</VME_NeedsExaltedPriesthood>
+  <VME_HeirChange>L'héritier a changé</VME_HeirChange>
+  <VME_HeirChangeDesc>Par héritage royal, {1} a été automatiquement désigné héritier de {0}</VME_HeirChangeDesc>
+  <VME_CheapTradingFair>200 pièces d'argent doivent se trouver dans des zones de stockage près d'une balise commerciale pour que la foire ne soit pas considérée comme « bon marché »</VME_CheapTradingFair>
+  <VME_Reset>Réinitialiser</VME_Reset>
+  <VME_Meme>mèmes max</VME_Meme>
+  <VME_Ritual>rituels max</VME_Ritual>
+  <VME_Styles>styles max</VME_Styles>
+  <VME_Relics>reliques max</VME_Relics>
+  <VME_Buildings>bâtiments max</VME_Buildings>
+  <VME_MemeAmount>Nombre maximum de mèmes autorisés (4 par défaut)</VME_MemeAmount>
+  <VME_MemeAmountTooltip>Nombre maximum de mèmes autorisés. Ne s'applique qu'aux idéoreligions du joueur.</VME_MemeAmountTooltip>
+  <VME_RitualAmount>Nombre maximum de rituels non liés à un mème (6 par défaut)</VME_RitualAmount>
+  <VME_RitualAmountTooltip>Nombre maximum de rituels non liés à un mème. Les rituels imposés par un mème ne comptent GÉNÉRALEMENT pas dans cette limite, avec quelques exceptions.</VME_RitualAmountTooltip>
+  <VME_StylesAmount>Nombre maximum de styles visuels d'idéologie (3 par défaut)</VME_StylesAmount>
+  <VME_StylesAmountTooltip>Nombre maximum de styles visuels d'idéologie. Le mod le règle à 5 par défaut, au lieu de 3 dans le jeu de base, car nous en ajoutons beaucoup.</VME_StylesAmountTooltip>
+  <VME_RelicsAmount>Nombre maximum de reliques d'idéologie (3 par défaut)</VME_RelicsAmount>
+  <VME_RelicsAmountTooltip>Nombre maximum de reliques d'idéologie</VME_RelicsAmountTooltip>
+  <VME_BuildingsAmount>Nombre maximum de bâtiments d'idéologie (2 par défaut)</VME_BuildingsAmount>
+  <VME_BuildingsAmountTooltip>Nombre maximum de bâtiments d'idéologie. Inclut les autels, pictogrammes, etc., mais pas les bâtiments ajoutés par les mèmes.</VME_BuildingsAmountTooltip>
+  <VME_AllowHighImpactMemesForFluidIdeos>Autoriser les mèmes à fort impact pour les idéologies fluides</VME_AllowHighImpactMemesForFluidIdeos>
+  <VME_AllowHighImpactMemesForFluidIdeos_Tooltip>Par défaut, les idéologies fluides ne permettent de choisir qu'un mème d'impact 1 ou 2, ce qui bloque les mèmes d'impact 3. Avec cette option, les mèmes d'impact 3 sont aussi disponibles.</VME_AllowHighImpactMemesForFluidIdeos_Tooltip>
+  <VFEAncients.MessageNoWardenCapableOfRecruitment>Aucun gardien n'est capable de ce recrutement.</VFEAncients.MessageNoWardenCapableOfRecruitment>
+  <VFEAncients.InterrogationSuccess>Interrogatoire réussi</VFEAncients.InterrogationSuccess>
+  <VFEAncients.InterrogationSuccessDetail>{0} a interrogé {1} avec succès, qui a révélé l'emplacement de {2}.</VFEAncients.InterrogationSuccessDetail>
+  <VFEAncients.InterrogationFailure>Interrogatoire échoué !</VFEAncients.InterrogationFailure>
+</LanguageData>

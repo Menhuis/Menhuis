@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_SpeedBoost.label>agilité psychique</VPE_SpeedBoost.label>
+  <VPE_SpeedBoost.description>Augmentation de l'agilité d'origine psychique, qui accroît fortement la vitesse de déplacement.</VPE_SpeedBoost.description>
+  <VPE_BladeFocus.label>focus de lame</VPE_BladeFocus.label>
+  <VPE_BladeFocus.description>Concentration au combat d'origine psychique, qui améliore fortement les capacités au corps à corps.</VPE_BladeFocus.description>
+  <VPE_FiringFocus.label>focus de tir</VPE_FiringFocus.label>
+  <VPE_FiringFocus.description>Concentration au combat d'origine psychique, qui améliore fortement les capacités de tir.</VPE_FiringFocus.description>
+  <VPE_AdrenalineRush.label>montée psychique</VPE_AdrenalineRush.label>
+  <VPE_AdrenalineRush.description>Montée d'adrénaline d'origine psychique, qui améliore la vue, l'ouïe et les déplacements.</VPE_AdrenalineRush.description>
+  <VPE_ControlledFrenzy.label>frénésie psychique</VPE_ControlledFrenzy.label>
+  <VPE_ControlledFrenzy.description>Frénésie temporaire d'origine psychique. L'énergie se restaure à chaque victime successive.</VPE_ControlledFrenzy.description>
+  <VPE_GuidedShot.label>tir guidé</VPE_GuidedShot.label>
+  <VPE_GuidedShot.description>Précision démentielle d'origine psychique.</VPE_GuidedShot.description>
+</LanguageData>

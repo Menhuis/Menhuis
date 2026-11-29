@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TD.RecipeCannotHaveSurplus>(Cette recette ne peut pas avoir de surplus car elle a plusieurs ingrédients.)</TD.RecipeCannotHaveSurplus>
+  <TD.PeopleForBill>Personnes pour la commande :</TD.PeopleForBill>
+  <TD.EditWhoCountsAsAPerson>Modifier qui compte comme personne</TD.EditWhoCountsAsAPerson>
+  <TD.UseAsPersonCounter>Utiliser comme compteur de personnes</TD.UseAsPersonCounter>
+</LanguageData>

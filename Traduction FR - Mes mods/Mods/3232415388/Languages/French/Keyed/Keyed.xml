@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SimpleCameraSetting>&lt;Label&gt;Simple Camera Setting&lt;/Label&gt;</SimpleCameraSetting>
+  <ZoomRange>Plage de zoom</ZoomRange>
+  <ZoomSpeed>Vitesse du zoom</ZoomSpeed>
+  <SilhouetteDistance>Distance de silhouette</SilhouetteDistance>
+  <HidePawnName>Masquer le nom du pion</HidePawnName>
+  <HidePawnNameTooltip>Masquer le nom du pion quand sa silhouette est affichée.</HidePawnNameTooltip>
+  <DisplayDistance>Distance d'affichage</DisplayDistance>
+  <SmoothZoom>Zoom fluide</SmoothZoom>
+  <HideBracket>Masquer le contour du pion</HideBracket>
+  <ZoomDebugMessage>Message de débogage du zoom</ZoomDebugMessage>
+  <ZoomDebugMessageTooltip>Affiche le zoom actuel sous forme de message.</ZoomDebugMessageTooltip>
+  <DefaultValue>Valeur par défaut</DefaultValue>
+  <followCameraKey>Touche de suivi caméra</followCameraKey>
+  <AutoOffFollow>Arrêt automatique du suivi</AutoOffFollow>
+  <AutoOffFollowTooltip>Si vous ne sélectionnez pas votre pion, le suivi s'arrête automatiquement.</AutoOffFollowTooltip>
+  <FollowMessage>Message de suivi</FollowMessage>
+  <FollowMessageTooltip>Affiche un message quand le suivi caméra est activé ou désactivé.</FollowMessageTooltip>
+  <FollowSmoothTime>Suivi fluide</FollowSmoothTime>
+  <FollowSmoothTimeTooltip>Contrôle la fluidité avec laquelle la caméra suit le pion sélectionné. À 0, le pion reste au centre de l'écran ; des valeurs plus élevées suivent plus en douceur mais le pion prend un léger retard. À 0, l'écran peut trembler légèrement.</FollowSmoothTimeTooltip>
+  <CameraSpeedSettingsTitle>Réglages de vitesse de la caméra</CameraSpeedSettingsTitle>
+  <CameraSpeedSettingsTooltip>Règle la vitesse de déplacement de la caméra pour chaque niveau de zoom.\nCela contrôle la vitesse de déplacement de la caméra, pas celle du zoom.\nVous pouvez voir le niveau de zoom actuel avec l'option « Message de débogage du zoom ».</CameraSpeedSettingsTooltip>
+  <CameraSpeed1>Vitesse de la caméra (zoom &lt; 1)</CameraSpeed1>
+  <CameraSpeed3>Vitesse de la caméra (zoom &lt; 3)</CameraSpeed3>
+  <CameraSpeed5>Vitesse de la caméra (zoom &lt; 5)</CameraSpeed5>
+  <CameraSpeed10>Vitesse de la caméra (zoom &lt; 10)</CameraSpeed10>
+  <CameraSpeed20>Vitesse de la caméra (zoom &lt; 20)</CameraSpeed20>
+  <CameraSpeed40>Vitesse de la caméra (zoom &lt; 40)</CameraSpeed40>
+  <CameraSpeed60>Vitesse de la caméra (zoom &lt; 60)</CameraSpeed60>
+  <CameraSpeed100>Vitesse de la caméra (zoom &lt; 100)</CameraSpeed100>
+  <CameraSpeed200>Vitesse de la caméra (zoom &lt; 200)</CameraSpeed200>
+  <ZoomSpeed1>Vitesse du zoom (zoom &lt; 1)</ZoomSpeed1>
+  <ZoomSpeed3>Vitesse du zoom (zoom &lt; 3)</ZoomSpeed3>
+  <ZoomSpeed5>Vitesse du zoom (zoom &lt; 5)</ZoomSpeed5>
+  <ZoomSpeed10>Vitesse du zoom (zoom &lt; 10)</ZoomSpeed10>
+  <ZoomSpeed20>Vitesse du zoom (zoom &lt; 20)</ZoomSpeed20>
+  <ZoomSpeed40>Vitesse du zoom (zoom &lt; 40)</ZoomSpeed40>
+  <ZoomSpeed60>Vitesse du zoom (zoom &lt; 60)</ZoomSpeed60>
+  <ZoomSpeed100>Vitesse du zoom (zoom &lt; 100)</ZoomSpeed100>
+  <ZoomSpeed200>Vitesse du zoom (zoom &lt; 200)</ZoomSpeed200>
+  <SCS_BracketHideMode_Title>Crochets de sélection</SCS_BracketHideMode_Title>
+  <SCS_BracketHideMode_Tooltip>Choisir quand masquer les crochets de sélection.</SCS_BracketHideMode_Tooltip>
+  <SCS_BracketHideMode_Never>Toujours afficher</SCS_BracketHideMode_Never>
+  <SCS_BracketHideMode_Always>Toujours masquer</SCS_BracketHideMode_Always>
+  <SCS_BracketHideMode_WhenFollowing>Masquer pendant le suivi</SCS_BracketHideMode_WhenFollowing>
+  <SilhouetteDistanceTooltip>Mettre à 100 pour désactiver</SilhouetteDistanceTooltip>
+  <DisplayDistanceTooltip>Distance d'affichage des quantités d'objets et barres de progression</DisplayDistanceTooltip>
+</LanguageData>

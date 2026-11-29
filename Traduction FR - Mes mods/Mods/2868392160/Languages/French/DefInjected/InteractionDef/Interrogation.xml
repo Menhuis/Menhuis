@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RR_ScienceInterrogation_Demand.label>extraire des connaissances</RR_ScienceInterrogation_Demand.label>
+  <RR_ScienceInterrogation_Reply_Cooperative.label>partager des connaissances</RR_ScienceInterrogation_Reply_Cooperative.label>
+  <RR_ScienceInterrogation_Reply_Reluctant.label>partager des connaissances</RR_ScienceInterrogation_Reply_Reluctant.label>
+  <RR_ScienceInterrogation_Reply_Resistant.label>partager des connaissances</RR_ScienceInterrogation_Reply_Resistant.label>
+  <RR_ScienceInterrogationFinalize.label>noter des connaissances</RR_ScienceInterrogationFinalize.label>
+</LanguageData>

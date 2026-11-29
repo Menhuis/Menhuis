@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_AutomationEfficiency_Increased.label>augmentée</VME_AutomationEfficiency_Increased.label>
+  <VME_AutomationEfficiency_Increased.description>Nous devrions adopter l'automatisation, travailler à la main est primitif.\n\n&lt;color=#E5E54C&gt;Stats :&lt;/color&gt;\n - Vitesse des établis électriques : x150 %.</VME_AutomationEfficiency_Increased.description>
+  <VME_AutomationEfficiency_Decreased.label>réduite</VME_AutomationEfficiency_Decreased.label>
+  <VME_AutomationEfficiency_Decreased.description>L'automatisation est méprisable. Le travail à la main est le véritable artisanat.\n\n&lt;color=#E5E54C&gt;Stats :&lt;/color&gt;\n - Vitesse des établis électriques : x50 %.</VME_AutomationEfficiency_Decreased.description>
+</LanguageData>

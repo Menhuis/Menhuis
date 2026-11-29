@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <YayoAnim_OnlyPlayerPawns>Animations des pions du joueur uniquement</YayoAnim_OnlyPlayerPawns>
+  <YayoAnim_OnlyPlayerPawnsTooltip>Empêche tout pion (humain, animal ou mécanoïde) d'avoir des animations s'il n'appartient pas à la faction du joueur.</YayoAnim_OnlyPlayerPawnsTooltip>
+  <YayoAnim_UpdateFrequency>Fréquence de mise à jour (en ticks)</YayoAnim_UpdateFrequency>
+  <YayoAnim_MaximumZoomLevel>Niveau de zoom maximum : {0}</YayoAnim_MaximumZoomLevel>
+  <YayoAnim_MaximumZoomLevelTooltip>Détermine le niveau de zoom maximum auquel les animations sont jouées. Au-delà, elles s'arrêtent.</YayoAnim_MaximumZoomLevelTooltip>
+  <YayoAnim_MaximumZoomLevel_Closest>Le plus proche</YayoAnim_MaximumZoomLevel_Closest>
+  <YayoAnim_MaximumZoomLevel_Close>Fermer</YayoAnim_MaximumZoomLevel_Close>
+  <YayoAnim_MaximumZoomLevel_Middle>Moyen</YayoAnim_MaximumZoomLevel_Middle>
+  <YayoAnim_MaximumZoomLevel_Far>Loin</YayoAnim_MaximumZoomLevel_Far>
+  <YayoAnim_MaximumZoomLevel_Furthest>N'importe quel zoom</YayoAnim_MaximumZoomLevel_Furthest>
+  <YayoAnim_Walk>Animations de marche</YayoAnim_Walk>
+  <YayoAnim_WalkAnimSpeed>Vitesse du mouvement de marche</YayoAnim_WalkAnimSpeed>
+  <YayoAnim_WalkAnimAngle>Angle du mouvement de marche</YayoAnim_WalkAnimAngle>
+  <YayoAnim_Combat>Animations de combat</YayoAnim_Combat>
+  <YayoAnim_TwirlWeapon>Moulinets d'arme</YayoAnim_TwirlWeapon>
+  <YayoAnim_TwirlWeaponMaxMassEnabled>Désactiver les moulinets pour les armes au-delà d'une certaine masse</YayoAnim_TwirlWeaponMaxMassEnabled>
+  <YayoAnim_TwirlWeaponMaxMass>Masse d'arme maximale pour les moulinets</YayoAnim_TwirlWeaponMaxMass>
+  <YayoAnim_AllJobs>Toutes les animations de travail</YayoAnim_AllJobs>
+  <YayoAnim_Sleep>Animations de sommeil</YayoAnim_Sleep>
+  <YayoAnim_LovinBed>Animations d'amour</YayoAnim_LovinBed>
+  <YayoAnim_MechanoidWalk>Animations de marche des mécanoïdes</YayoAnim_MechanoidWalk>
+  <YayoAnim_MechanoidJob>Animations de travail des mécanoïdes</YayoAnim_MechanoidJob>
+  <YayoAnim_MechanoidCombat>Animations de combat des mécanoïdes</YayoAnim_MechanoidCombat>
+  <YayoAnim_AnimalWalk>Animations de marche des animaux</YayoAnim_AnimalWalk>
+  <YayoAnim_AnimalJob>Animations de travail des animaux</YayoAnim_AnimalJob>
+  <YayoAnim_AnimalCombat>Animations de combat des animaux</YayoAnim_AnimalCombat>
+  <YayoAnim_RequiresWalkTooltip>Nécessite aussi les animations de marche</YayoAnim_RequiresWalkTooltip>
+  <YayoAnim_RequiresJobTooltip>Nécessite aussi toutes les animations de travail</YayoAnim_RequiresJobTooltip>
+  <YayoAnim_RequiresCombatTooltip>Nécessite aussi les animations de combat</YayoAnim_RequiresCombatTooltip>
+  <YayoAnim_DebugMode>Mode débogage</YayoAnim_DebugMode>
+  <YayoAnim_ResetToDefault>Réinitialiser</YayoAnim_ResetToDefault>
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Rath.label>Rath</Rath.label>
+  <Rath.lifeStages.0.labelMale>Rathalos</Rath.lifeStages.0.labelMale>
+  <Rath.lifeStages.0.labelFemale>Rathian</Rath.lifeStages.0.labelFemale>
+  <Rath.lifeStages.1.labelMale>Rathalos</Rath.lifeStages.1.labelMale>
+  <Rath.lifeStages.1.labelFemale>Rathian</Rath.lifeStages.1.labelFemale>
+  <Rath.lifeStages.2.labelMale>Rathalos</Rath.lifeStages.2.labelMale>
+  <Rath.lifeStages.2.labelFemale>Rathian</Rath.lifeStages.2.labelFemale>
+  <Bazelgeuse.label>Bazelgeuse</Bazelgeuse.label>
+  <Legiana.label>Legiana</Legiana.label>
+  <Diablos.label>Diablos</Diablos.label>
+  <Paolumu.label>Paolumu</Paolumu.label>
+  <Nargacuga.label>Nargacuga</Nargacuga.label>
+  <Tigrex.label>Tigrex</Tigrex.label>
+</LanguageData>

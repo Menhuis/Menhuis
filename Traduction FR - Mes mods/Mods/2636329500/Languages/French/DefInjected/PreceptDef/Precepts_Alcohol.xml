@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Alcohol_Demanded.label>exigé</VME_Alcohol_Demanded.label>
+  <VME_Alcohol_Demanded.description>L'ivresse est au cœur d'une vie réussie.</VME_Alcohol_Demanded.description>
+  <VME_Alcohol_Desired.label>désiré</VME_Alcohol_Desired.label>
+  <VME_Alcohol_Desired.description>Boire, c'est tout simplement amusant, mais sans excès.</VME_Alcohol_Desired.description>
+  <VME_Alcohol_MildAbstinence.label>abstinence modérée</VME_Alcohol_MildAbstinence.label>
+  <VME_Alcohol_MildAbstinence.description>L'alcool est acceptable en petites doses, mais mieux vaut s'en tenir éloigné le plus possible.</VME_Alcohol_MildAbstinence.description>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RotR_AHRAcceptedMood_Partner.stages.0.label>accepté</RotR_AHRAcceptedMood_Partner.stages.0.label>
+  <RotR_AHRAcceptedMood_Partner.stages.0.description>Enfin arrivé après un si long voyage. J'espère qu'il y a encore une chance pour nous.</RotR_AHRAcceptedMood_Partner.stages.0.description>
+  <RotR_AHRRejectedMood_Colonist.stages.0.label>l'être aimé a été refoulé</RotR_AHRRejectedMood_Colonist.stages.0.label>
+  <RotR_AHRRejectedMood_Colonist.stages.0.description>Ce n'était simplement pas le bon moment ni le bon endroit pour des retrouvailles.</RotR_AHRRejectedMood_Colonist.stages.0.description>
+  <RotR_AHRRejectedMood_Colonist.stages.1.label>l'être aimé a été refoulé</RotR_AHRRejectedMood_Colonist.stages.1.label>
+  <RotR_AHRRejectedMood_Colonist.stages.1.description>Ça fait mal de voir l'être aimé obligé de partir.</RotR_AHRRejectedMood_Colonist.stages.1.description>
+  <RotR_AHRRejectedMood_Partner.stages.0.label>refoulé</RotR_AHRRejectedMood_Partner.stages.0.label>
+  <RotR_AHRRejectedMood_Partner.stages.0.description>C'est la vie. L'engagement ne paie pas toujours.</RotR_AHRRejectedMood_Partner.stages.0.description>
+  <RotR_AHRLeavedMood_Colonist.stages.0.label>triste adieu</RotR_AHRLeavedMood_Colonist.stages.0.label>
+  <RotR_AHRLeavedMood_Colonist.stages.0.description>L'être aimé a choisi de partir après son séjour. J'aurais aimé que les choses soient différentes.</RotR_AHRLeavedMood_Colonist.stages.0.description>
+  <RotR_AHRLeavedMood_Partner.stages.0.label>départ doux-amer</RotR_AHRLeavedMood_Partner.stages.0.label>
+  <RotR_AHRLeavedMood_Partner.stages.0.description>Je pars. Cet endroit a changé, ou peut-être est-ce moi. C'est triste de partir, mais c'est le bon moment pour tourner la page.</RotR_AHRLeavedMood_Partner.stages.0.description>
+  <RotR_AHRJoinedMood_Colonist.stages.0.label>à nouveau réunis</RotR_AHRJoinedMood_Colonist.stages.0.label>
+  <RotR_AHRJoinedMood_Colonist.stages.0.description>L'être aimé reste pour de bon ! On dirait un rêve devenu réalité. J'ai hâte de commencer ce nouveau chapitre ensemble.</RotR_AHRJoinedMood_Colonist.stages.0.description>
+  <RotR_AHRJoinedMood_Partner.stages.0.label>nouveau chapitre</RotR_AHRJoinedMood_Partner.stages.0.label>
+  <RotR_AHRJoinedMood_Partner.stages.0.description>J'ai décidé de rester. C'est mon nouveau foyer, et je suis prêt à y construire une vie en repartant de zéro.</RotR_AHRJoinedMood_Partner.stages.0.description>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_ParalyzingVenom.label>venin paralysant</BMT_ParalyzingVenom.label>
+  <BMT_SuperiorToxicSting.label>dard toxique supérieur</BMT_SuperiorToxicSting.label>
+  <BMT_SuperiorToxicSting.deathMessage>{0} a été poignardé à mort par un dard.</BMT_SuperiorToxicSting.deathMessage>
+  <BMT_BurningSting.label>dard brûlant</BMT_BurningSting.label>
+  <BMT_BurningSting.deathMessage>{0} a été poignardé à mort avec un dard.</BMT_BurningSting.deathMessage>
+</LanguageData>

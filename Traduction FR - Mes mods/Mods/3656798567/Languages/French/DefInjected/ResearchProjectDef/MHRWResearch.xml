@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MHIntro.label>rechercher l'histoire wyverienne</MHIntro.label>
+  <MHIntro.description>Étudier d'anciens textes wyveriens pour trouver des informations sur l'histoire de la chasse aux monstres.</MHIntro.description>
+  <MHSmithy.label>forge de chasseur</MHSmithy.label>
+  <MHSmithy.description>Rechercher comment construire une forge pour fabriquer des armes de chasseur.</MHSmithy.description>
+  <MHSiegeTier1.label>Armes de siège légères</MHSiegeTier1.label>
+  <MHSiegeTier1.description>Rechercher comment construire des armes de siège légères.</MHSiegeTier1.description>
+</LanguageData>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE.Psycasts>Psysorts</VPE.Psycasts>
+  <VPE.PsyLevel>Niveau de psylanceur : {0}</VPE.PsyLevel>
+  <VPE.EarnXP>Gagnez de l'expérience de psylanceur en méditant.</VPE.EarnXP>
+  <VPE.Points>Points disponibles : {0}</VPE.Points>
+  <VPE.SpendPoints>Dépensez des points pour débloquer de nouvelles voies, des psysorts, des focus de méditation, améliorer vos stats, etc.</VPE.SpendPoints>
+  <VPE.PsycasterStats>Stats de psylanceur</VPE.PsycasterStats>
+  <VPE.Upgrade>Améliorer</VPE.Upgrade>
+  <VPE.FocusTypes>Types de focus :</VPE.FocusTypes>
+  <VPE.PsysetCustomize>Personnaliser les psysets</VPE.PsysetCustomize>
+  <VPE.PsysetDesc>Glissez-déposez les psysorts appris dans des psysets entre lesquels vous pourrez alterner en jeu.</VPE.PsysetDesc>
+  <VPE.CreatePsyset>Créer un psyset</VPE.CreatePsyset>
+  <VPE.Unlock>Débloquer</VPE.Unlock>
+  <VPE.ClickToUnlock>Cliquez pour débloquer</VPE.ClickToUnlock>
+  <VPE.UseAltBackground>Utiliser des fonds alternatifs</VPE.UseAltBackground>
+  <VPE.DestroySkipdoor>Détruire</VPE.DestroySkipdoor>
+  <VPE.DestroySkipdoor.Desc>Détruire cette porte de saut. Elle ne sera plus utilisable, mais n'affectera plus la chaleur maximale de {0}.</VPE.DestroySkipdoor.Desc>
+  <VPE.RenameSkipdoor>Renommer</VPE.RenameSkipdoor>
+  <VPE.RenameSkipdoor.Desc>Renommer cette porte de saut.</VPE.RenameSkipdoor.Desc>
+  <VPE.TeleportTo>Se téléporter vers {0}</VPE.TeleportTo>
+  <VPE.CancelSkipbarrier>Annuler la barrière de saut</VPE.CancelSkipbarrier>
+  <VPE.CancelSkipbarrierDesc>Cliquez pour annuler la barrière de saut sur le lanceur.</VPE.CancelSkipbarrierDesc>
+  <VPE.Edit>Modifier</VPE.Edit>
+  <VPE.Rename>Renommer</VPE.Rename>
+  <VPE.Untitled>Sans titre</VPE.Untitled>
+  <VPE.Remove>Retirer</VPE.Remove>
+  <VPE.Contents>Contenu :</VPE.Contents>
+  <VPE.ClickRemove>Cliquez pour retirer</VPE.ClickRemove>
+  <VPE.SellingEltexWarning>Vendre de l'eltex est contraire à la loi impériale. Cela pourrait affecter vos relations futures avec l'Empire.</VPE.SellingEltexWarning>
+  <VPE.GiftingEltexWarning>Offrir de l'eltex est contraire à la loi impériale. Cela pourrait affecter vos relations futures avec l'Empire.</VPE.GiftingEltexWarning>
+  <VPE.EmpireAngeredTitle>Empire en colère</VPE.EmpireAngeredTitle>
+  <VPE.EmpireAngeredDesc>L'Empire a appris que vous faisiez du {0} d'eltex dans son dos. Il considère cela comme contraire à la loi impériale, et vos relations se sont dégradées.</VPE.EmpireAngeredDesc>
+  <VPE.Gifting>don</VPE.Gifting>
+  <VPE.Trading>commerce</VPE.Trading>
+  <VPE.FactionRelationReducedInfo>La bonne volonté de {FACTION_name} est maintenant de {1}. (Réduite de {2})</VPE.FactionRelationReducedInfo>
+  <VPE.CreatePsyringTitle>Choisir un psysort :</VPE.CreatePsyringTitle>
+  <VPE.CreatePsyringButton>Créer un psyanneau</VPE.CreatePsyringButton>
+  <VPE.Locked>Verrouillé</VPE.Locked>
+  <VPE.StatsReport_BodiesConsumed>Corps consommés : +{0}</VPE.StatsReport_BodiesConsumed>
+  <VPE.DevMode>Mode développeur</VPE.DevMode>
+  <VPE.NotEnoughPoints>Pas assez de points disponibles</VPE.NotEnoughPoints>
+  <VPE.AbilitiesList>Psysorts inclus :</VPE.AbilitiesList>
+  <VPE.Hover>survol</VPE.Hover>
+  <VPE.PsycasterRaidDescription>{0}\n\nCapturer des psylanceurs est une stratégie viable et peut être avantageux.</VPE.PsycasterRaidDescription>
+  <VPE.LockedTitle>Verrouillé : nécessite un titre royal</VPE.LockedTitle>
+  <VPE.LockedLocked>Verrouillé : ne peut pas être débloqué avec des points</VPE.LockedLocked>
+  <VPE.SuccessChance>Chance de succès</VPE.SuccessChance>
+  <VPE.PsychicComaDuration>Coma psychique pendant</VPE.PsychicComaDuration>
+</LanguageData>

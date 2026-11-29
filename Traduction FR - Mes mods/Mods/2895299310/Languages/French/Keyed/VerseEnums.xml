@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TD.Intelligence.Animal>Animal</TD.Intelligence.Animal>
+  <TD.Intelligence.ToolUser>Utilise des outils</TD.Intelligence.ToolUser>
+  <TD.Intelligence.Humanlike>Humanoïde</TD.Intelligence.Humanlike>
+  <TD.Gender.Male>Homme</TD.Gender.Male>
+  <TD.Gender.Female>Femme</TD.Gender.Female>
+  <TD.Gender.None>Sans genre</TD.Gender.None>
+</LanguageData>

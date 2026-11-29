@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VRE_HealthFromGenesScale.label>multiplicateur de santé de base</VRE_HealthFromGenesScale.label>
+  <VRE_HealthFromGenesScale.description>Multiplicateur de santé de base de cet animal dû à ses gènes.</VRE_HealthFromGenesScale.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_StoneBlocksBulkHighlandRN.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkHighlandRN.jobString>
+  <Make_StoneBlocksBulkHighlandRN.label>fabriquer des blocs de hauts plateaux lunaires x3</Make_StoneBlocksBulkHighlandRN.label>
+  <Make_StoneBlocksBulkHighlandRN.description>Taille des morceaux de hauts plateaux lunaires en blocs utilisables, en lot.</Make_StoneBlocksBulkHighlandRN.description>
+  <Make_StoneBlocksBulkMariaRN.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkMariaRN.jobString>
+  <Make_StoneBlocksBulkMariaRN.label>fabriquer des blocs de mers lunaires x3</Make_StoneBlocksBulkMariaRN.label>
+  <Make_StoneBlocksBulkMariaRN.description>Taille des morceaux de mers lunaires en blocs utilisables, en lot.</Make_StoneBlocksBulkMariaRN.description>
+</LanguageData>

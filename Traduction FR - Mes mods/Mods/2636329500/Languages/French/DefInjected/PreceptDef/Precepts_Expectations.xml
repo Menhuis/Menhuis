@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Expectations_High.label>élevées</VME_Expectations_High.label>
+  <VME_Expectations_High.description>Il est important de bien vivre sur les rimworlds et de se détendre de temps en temps.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Attentes augmentées de 1 pour toute la colonie, sauf élite et suprême, inchangées pour des raisons d'équilibre.</VME_Expectations_High.description>
+  <VME_Expectations_Low.label>basses</VME_Expectations_Low.label>
+  <VME_Expectations_Low.description>Les rimworlds sont inhospitaliers. Nous ne devrions pas espérer une vie confortable.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Attentes réduites de 1 pour toute la colonie, sauf élite et suprême, inchangées pour des raisons d'équilibre.</VME_Expectations_Low.description>
+</LanguageData>

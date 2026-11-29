@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AM_InAnimation.reportString>en animation</AM_InAnimation.reportString>
+  <AM_ChannelAnimation.reportString>lance une animation</AM_ChannelAnimation.reportString>
+  <AM_WalkToExecution.reportString>se dirige vers TargetA pour l'exécuter.</AM_WalkToExecution.reportString>
+  <AM_DoFriendlyDuel.reportString>fait un duel amical avec TargetA</AM_DoFriendlyDuel.reportString>
+  <AM_SpectateFriendlyDuel.reportString>regarde un duel : encourage TargetC</AM_SpectateFriendlyDuel.reportString>
+  <AM_GrapplePawn.reportString>prend un pion au lasso</AM_GrapplePawn.reportString>
+</LanguageData>

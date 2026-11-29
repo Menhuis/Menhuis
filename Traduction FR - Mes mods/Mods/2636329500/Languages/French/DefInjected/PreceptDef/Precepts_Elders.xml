@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Elders_Despised.label>méprisé</VME_Elders_Despised.label>
+  <VME_Elders_Despised.description>C'est quoi ici, une maison de retraite ?</VME_Elders_Despised.description>
+  <VME_Elders_Respected.label>respectés</VME_Elders_Respected.label>
+  <VME_Elders_Respected.description>Nos aînés doivent être respectés.</VME_Elders_Respected.description>
+  <VME_Elders_Holy.label>sacrés</VME_Elders_Holy.label>
+  <VME_Elders_Holy.description>Nos aînés doivent être respectés et vénérés, et jamais nous ne leur demanderons de travailler dur.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Les colons de plus de 65 ans ne font pas de travail manuel bête.</VME_Elders_Holy.description>
+</LanguageData>

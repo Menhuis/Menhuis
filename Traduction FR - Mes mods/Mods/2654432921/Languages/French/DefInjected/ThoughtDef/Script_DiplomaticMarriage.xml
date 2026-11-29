@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RotR_DMBetrothedMood.stages.0.label>mariage plein d'espoir</RotR_DMBetrothedMood.stages.0.label>
+  <RotR_DMBetrothedMood.stages.0.description>Cela pourrait être le début d'un beau partenariat, personnel comme entre nos communautés.</RotR_DMBetrothedMood.stages.0.description>
+  <RotR_DMBetrothedMood.stages.1.label>mariage diplomatique</RotR_DMBetrothedMood.stages.1.label>
+  <RotR_DMBetrothedMood.stages.1.description>Je sais que ce mariage relève plus de la diplomatie que de l'amour. C'est une responsabilité que je suis prêt à assumer.</RotR_DMBetrothedMood.stages.1.description>
+  <RotR_DMBetrothedMood.stages.2.label>mariage doux-amer</RotR_DMBetrothedMood.stages.2.label>
+  <RotR_DMBetrothedMood.stages.2.description>C'est étrange de penser que mon mariage pourrait signifier bien plus que mon simple bonheur personnel.</RotR_DMBetrothedMood.stages.2.description>
+  <RotR_DMBetrothedMood.stages.3.label>mariage écrasant</RotR_DMBetrothedMood.stages.3.label>
+  <RotR_DMBetrothedMood.stages.3.description>Ce mariage ressemble à un sacrifice de mon bonheur personnel au profit de la colonie. Le poids des attentes de la colonie sur mes épaules est écrasant.</RotR_DMBetrothedMood.stages.3.description>
+  <RotR_DMBetrothedMood.stages.4.label>mariage terrifiant</RotR_DMBetrothedMood.stages.4.label>
+  <RotR_DMBetrothedMood.stages.4.description>Et si nous étions totalement incompatibles ? L'idée de passer ma vie avec quelqu'un que je n'aimerai peut-être même pas apprécier, encore moins aimer, est terrifiante.</RotR_DMBetrothedMood.stages.4.description>
+  <RotR_DMSuitorMood.stages.0.label>mariage plein d'espoir</RotR_DMSuitorMood.stages.0.label>
+  <RotR_DMSuitorMood.stages.0.description>J'espère que ma présence ici sera un pont entre nos peuples.</RotR_DMSuitorMood.stages.0.description>
+  <RotR_DMSuitorMood.stages.1.label>mariage diplomatique</RotR_DMSuitorMood.stages.1.label>
+  <RotR_DMSuitorMood.stages.1.description>J'ai laissé derrière moi tout ce que je connaissais, mais je suis déterminé à faire en sorte que ça marche. Ce mariage ne me concerne pas que moi ; il concerne notre avenir commun.</RotR_DMSuitorMood.stages.1.description>
+  <RotR_DMSuitorMood.stages.2.label>poids des attentes</RotR_DMSuitorMood.stages.2.label>
+  <RotR_DMSuitorMood.stages.2.description>Je sens les regards de ma nouvelle communauté sur moi, qui me jaugent à l'aune de leurs attentes. C'est lourd à porter, mais je suis déterminé à prouver que je mérite leur confiance.</RotR_DMSuitorMood.stages.2.description>
+  <RotR_DMSuitorMood.stages.3.label>mariage isolant</RotR_DMSuitorMood.stages.3.label>
+  <RotR_DMSuitorMood.stages.3.description>Arriver dans cette colonie sans connaître personne, lié à quelqu'un par le mariage, est isolant. J'ai peur d'être toujours vu comme un étranger, sans jamais vraiment appartenir à ce lieu.</RotR_DMSuitorMood.stages.3.description>
+  <RotR_DMSuitorMood.stages.4.label>mariage terrifiant</RotR_DMSuitorMood.stages.4.label>
+  <RotR_DMSuitorMood.stages.4.description>Je me surprends parfois à me demander si tout cela n'était pas une erreur. Ce mariage a déraciné ma vie.</RotR_DMSuitorMood.stages.4.description>
+</LanguageData>

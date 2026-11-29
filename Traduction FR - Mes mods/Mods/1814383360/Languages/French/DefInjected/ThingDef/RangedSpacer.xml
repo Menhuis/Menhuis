@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_Bullet_ChargePistol.label>tir de pistolet à charge</VWE_Bullet_ChargePistol.label>
+  <VWE_Gun_ChargePistol.label>pistolet à charge</VWE_Gun_ChargePistol.label>
+  <VWE_Gun_ChargePistol.description>Ce pistolet semi-automatique de haute technologie utilise la technologie de charge pulsée pour canaliser une énergie instable dans chaque tir. L'énergie est libérée à l'impact, offrant des dégâts et une pénétration supérieurs. Compact et fiable, c'est une arme de secours idéale pour les combats de haute technologie.</VWE_Gun_ChargePistol.description>
+  <VWE_Gun_ChargePistol.tools.0.label>crosse</VWE_Gun_ChargePistol.tools.0.label>
+  <VWE_Gun_ChargePistol.tools.1.label>canon</VWE_Gun_ChargePistol.tools.1.label>
+  <VWE_Bullet_ChargeShotgun.label>décharge de fusil à pompe à charge</VWE_Bullet_ChargeShotgun.label>
+  <VWE_Gun_ChargeShotgun.label>fusil à pompe à charge</VWE_Gun_ChargeShotgun.label>
+  <VWE_Gun_ChargeShotgun.description>Un fusil sophistiqué de haute technologie utilisant la charge pulsée. L'énergie est canalisée dans une seule balle à fort impact, infligeant des dégâts dévastateurs et une pénétration supérieure à courte portée. Son mécanisme à pompe intégré enchaîne rapidement les tirs, ce qui en fait l'outil ultime pour les opérations d'assaut en espace clos.</VWE_Gun_ChargeShotgun.description>
+  <VWE_Gun_ChargeShotgun.tools.0.label>crosse</VWE_Gun_ChargeShotgun.tools.0.label>
+  <VWE_Gun_ChargeShotgun.tools.1.label>canon</VWE_Gun_ChargeShotgun.tools.1.label>
+  <VWE_Bullet_ChargeSMG.label>tir de pistolet-mitrailleur à charge</VWE_Bullet_ChargeSMG.label>
+  <VWE_Gun_ChargeSMG.label>pistolet-mitrailleur à charge</VWE_Gun_ChargeSMG.label>
+  <VWE_Gun_ChargeSMG.description>Un pistolet-mitrailleur compact utilisant la technologie avancée de charge pulsée. Il tire des rafales rapides de projectiles cinétiques chargés d'énergie instable, sacrifiant la précision à longue portée pour une puissance de feu dévastatrice et perforante à courte distance. Sa vitesse et sa taille en font une arme exceptionnelle pour nettoyer les espaces clos.</VWE_Gun_ChargeSMG.description>
+  <VWE_Gun_ChargeSMG.tools.0.label>crosse</VWE_Gun_ChargeSMG.tools.0.label>
+  <VWE_Gun_ChargeSMG.tools.1.label>canon</VWE_Gun_ChargeSMG.tools.1.label>
+  <VWE_Bullet_ChargeLMG.label>tir de blaster à charge</VWE_Bullet_ChargeLMG.label>
+  <VWE_Gun_ChargeLMG.label>blaster à charge</VWE_Gun_ChargeLMG.label>
+  <VWE_Gun_ChargeLMG.description>Une arme à charge massive et portable, conçue pour un feu de suppression soutenu. Elle utilise la technologie avancée de charge pulsée pour canaliser et libérer à travers son canon renforcé des tirs dévastateurs chargés d'énergie instable. Elle sacrifie la dispersion au profit d'une puissance concentrée, capable de pulvériser plusieurs ennemis ou structures en une seule rafale prolongée.</VWE_Gun_ChargeLMG.description>
+  <VWE_Gun_ChargeLMG.tools.0.label>canon</VWE_Gun_ChargeLMG.tools.0.label>
+  <VWE_Bullet_ChargeMinigun.label>tir de blaster à charge lourd</VWE_Bullet_ChargeMinigun.label>
+  <VWE_Gun_ChargeMinigun.label>blaster à charge lourd</VWE_Gun_ChargeMinigun.label>
+  <VWE_Gun_ChargeMinigun.description>Une arme à charge colossale adaptée pour être portée. Elle canalise une immense énergie de charge pulsée dans des projectiles de gros calibre, tirés en rafales soutenues dévastatrices. Sa masse la rend difficile à manier, mais elle est sans égale pour percer les cibles renforcées et les colonnes blindées.</VWE_Gun_ChargeMinigun.description>
+  <VWE_Gun_ChargeMinigun.tools.0.label>canon</VWE_Gun_ChargeMinigun.tools.0.label>
+  <VWE_Gun_ChargeRocketLauncher.label>lance-missiles à charge</VWE_Gun_ChargeRocketLauncher.label>
+  <VWE_Gun_ChargeRocketLauncher.description>Un lanceur portatif à l'épaule qui utilise un ciblage laser pour tirer un missile explosif chargé très haut dans les airs. Le projectile suit une trajectoire balistique, ce qui lui permet de contourner les abris et de frapper sans ligne de vue directe. Doit être utilisé dans une zone sans toit.</VWE_Gun_ChargeRocketLauncher.description>
+  <VWE_Gun_ChargeRocketLauncher.tools.0.label>crosse</VWE_Gun_ChargeRocketLauncher.tools.0.label>
+  <VWE_Gun_ChargeRocketLauncher.tools.1.label>canon</VWE_Gun_ChargeRocketLauncher.tools.1.label>
+  <VWE_Rocket_AntiGrain.label>roquette antigrain</VWE_Rocket_AntiGrain.label>
+  <Bullet_ChargeSniperRifle.label>projectile de fusil de sniper à charge</Bullet_ChargeSniperRifle.label>
+  <VWE_Gun_ChargeSniperRifle.label>fusil de sniper à charge</VWE_Gun_ChargeSniperRifle.label>
+  <VWE_Gun_ChargeSniperRifle.description>Un fusil à charge spécialisé à grande vitesse, conçu pour les tirs à très longue portée avec des capacités anti-armure. Il canalise une immense énergie de charge pulsée dans un seul projectile cinétique, infligeant des dégâts et une pénétration très élevés avec une précision chirurgicale à distance maximale. Son encombrement exige une position de tir stable.</VWE_Gun_ChargeSniperRifle.description>
+  <VWE_Gun_ChargeSniperRifle.tools.0.label>crosse</VWE_Gun_ChargeSniperRifle.tools.0.label>
+  <VWE_Gun_ChargeSniperRifle.tools.1.label>canon</VWE_Gun_ChargeSniperRifle.tools.1.label>
+</LanguageData>

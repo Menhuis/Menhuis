@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MUS_Fishing_DecorativeA.label>Tas de poissons</MUS_Fishing_DecorativeA.label>
+  <MUS_Fishing_DecorativeA.description>Depuis le néolithique, la pêche a toujours joué un rôle important dans la production alimentaire humaine.</MUS_Fishing_DecorativeA.description>
+  <MUS_Fishing_DecorativeB.label>Étagère à poissons</MUS_Fishing_DecorativeB.label>
+  <MUS_Fishing_DecorativeB.description>Les anciens fabriquaient des filets de pêche en nouant de la toile grossière et du chanvre, ce qui a beaucoup amélioré leur efficacité.</MUS_Fishing_DecorativeB.description>
+  <MUS_Fishing_DecorativeC.label>Rames de bateau</MUS_Fishing_DecorativeC.label>
+  <MUS_Fishing_DecorativeC.description>Les rames sont apparues avec les canoës dès le néolithique.</MUS_Fishing_DecorativeC.description>
+  <MUS_Fishing_DecorativeD.label>Canoë</MUS_Fishing_DecorativeD.label>
+  <MUS_Fishing_DecorativeD.description>L'humanité a commencé avec les canoës, puis a créé les bateaux en bois et tous les types de navires actuels.</MUS_Fishing_DecorativeD.description>
+  <MUS_Fishing_DecorativeE.label>Poissons suspendus</MUS_Fishing_DecorativeE.label>
+  <MUS_Fishing_DecorativeE.description>Sur Terre, il existait au moins 12 000 espèces de poissons dans l'océan.</MUS_Fishing_DecorativeE.description>
+  <MUS_Fishing_DecorativeF.label>Bateau en bois</MUS_Fishing_DecorativeF.label>
+  <MUS_Fishing_DecorativeF.description>En ajoutant des planches de chaque côté du canoë et des renforts latéraux dans la coque, on obtient la forme initiale du bateau en bois.</MUS_Fishing_DecorativeF.description>
+  <MUS_Fishing_DecorativeG.label>Fruits de mer</MUS_Fishing_DecorativeG.label>
+  <MUS_Fishing_DecorativeG.description>Les fruits de mer comprennent les poissons, crevettes, crabes, coquillages, mollusques et d'autres catégories.</MUS_Fishing_DecorativeG.description>
+  <MUS_Fishing_DecorativeH.label>Caisse de poissons</MUS_Fishing_DecorativeH.label>
+  <MUS_Fishing_DecorativeH.description>La plupart des poissons contiennent 18 à 20 % de protéines, plus que la viande, la volaille, les œufs et le lait.</MUS_Fishing_DecorativeH.description>
+  <MUS_Fishing_DecorativeI.label>Spécimen de poisson : tête de requin</MUS_Fishing_DecorativeI.label>
+  <MUS_Fishing_DecorativeI.description>Les requins vivent sur Terre depuis environ 180 millions d'années, et leurs ancêtres existaient il y a plus de 300 millions d'années.</MUS_Fishing_DecorativeI.description>
+  <MUS_Fishing_DecorativeJ.label>Spécimen de poisson : ordinaire</MUS_Fishing_DecorativeJ.label>
+  <MUS_Fishing_DecorativeJ.description>Les poissons sont les plus anciens vertébrés ; ils respirent par des branchies, se déplacent grâce à leurs nageoires et gardent ainsi leur équilibre.</MUS_Fishing_DecorativeJ.description>
+  <MUS_Fishing_DecorativeK.label>Spécimen de poisson : grand</MUS_Fishing_DecorativeK.label>
+  <MUS_Fishing_DecorativeK.description>Les grandes espèces de poissons jouent un rôle important dans les écosystèmes marins : elles se nourrissent de petits poissons et d'autres organismes aquatiques et sont un élément important de l'océan.</MUS_Fishing_DecorativeK.description>
+  <MUS_Fishing_DecorativeL.label>Spécimen de poisson : tropical</MUS_Fishing_DecorativeL.label>
+  <MUS_Fishing_DecorativeL.description>Les poissons tropicaux sont des espèces nées dans les eaux tropicales et ayant une valeur ornementale.</MUS_Fishing_DecorativeL.description>
+  <MUS_Fishing_DecorativeM.label>Spécimen de poisson : rare</MUS_Fishing_DecorativeM.label>
+  <MUS_Fishing_DecorativeM.description>Des eaux chaudes aux fonds marins glacés, il existe de nombreuses espèces de poissons à l'aspect étrange.</MUS_Fishing_DecorativeM.description>
+  <MUS_Fishing_DecorativeN.label>Spécimen de poisson : spécial</MUS_Fishing_DecorativeN.label>
+  <MUS_Fishing_DecorativeN.description>Bien qu'ils vivent tous dans l'océan, les nautiles sont des mollusques, les crabes et homards des arthropodes, et les hippocampes des poissons.</MUS_Fishing_DecorativeN.description>
+  <MUS_Fishingstyle_wall.label>Mur de style tropical</MUS_Fishingstyle_wall.label>
+  <MUS_Fishingstyle_wall.description>Murs de style tropical, plus esthétiques mais aussi plus fragiles que les murs normaux.</MUS_Fishingstyle_wall.description>
+  <MUS_Fishingstyle_Column.label>Colonne de style tropical</MUS_Fishingstyle_Column.label>
+  <MUS_Fishingstyle_Column.description>Les colonnes de style tropical consomment moins de matériaux mais sont aussi plus fragiles que les colonnes normales.</MUS_Fishingstyle_Column.description>
+  <MUS_Fishingstyle_DecorativeColumn.label>Colonne décorative de style tropical</MUS_Fishingstyle_DecorativeColumn.label>
+  <MUS_Fishingstyle_DecorativeColumn.description>Un pilier mural sculpté en forme de poisson.</MUS_Fishingstyle_DecorativeColumn.description>
+  <MUS_Fishingstyle_FishTankDecorativeColumn.label>Colonne décorative aquarium</MUS_Fishingstyle_FishTankDecorativeColumn.label>
+  <MUS_Fishingstyle_FishTankDecorativeColumn.description>Combinaison d'un aquarium et d'une colonne décorative, éclairée par des algues fluorescentes.</MUS_Fishingstyle_FishTankDecorativeColumn.description>
+  <MUS_Fishing_CaneChair.label>Chaise en rotin</MUS_Fishing_CaneChair.label>
+  <MUS_Fishing_CaneChair.description>Une chaise en rotin, confortable et écologique.</MUS_Fishing_CaneChair.description>
+  <MUS_Fishing_CaneBench.label>Canapé en rotin</MUS_Fishing_CaneBench.label>
+  <MUS_Fishing_CaneBench.description>Un canapé deux places en rotin, idéal sur un balcon pour profiter de la brise marine.</MUS_Fishing_CaneBench.description>
+  <MUS_Fishing_RattanTable.label>Table en rotin</MUS_Fishing_RattanTable.label>
+  <MUS_Fishing_RattanTable.description>Une table décorée d'une natte en rotin, facile à nettoyer.</MUS_Fishing_RattanTable.description>
+  <MUS_Fishing_RattanLowTable.label>Meuble en rotin</MUS_Fishing_RattanLowTable.label>
+  <MUS_Fishing_RattanLowTable.description>Des meubles tressés en rotin sous diverses formes.</MUS_Fishing_RattanLowTable.description>
+  <MUS_Fishing_RattanCabinet.label>Armoire en rotin</MUS_Fishing_RattanCabinet.label>
+  <MUS_Fishing_RattanCabinet.description>Cette armoire tressée en lanières de rotin dégage un parfum végétal qui aide à dormir.</MUS_Fishing_RattanCabinet.description>
+  <MUS_Fishing_RattanBed.label>Lit en rotin</MUS_Fishing_RattanBed.label>
+  <MUS_Fishing_RattanBed.description>Un lit couvert de nattes en rotin, même s'il est un peu froid au toucher.</MUS_Fishing_RattanBed.description>
+  <MUS_Fishing_RattanDoubleBed.label>Lit double en rotin</MUS_Fishing_RattanDoubleBed.label>
+  <MUS_Fishing_RattanDoubleBed.description>Un lit double avec une natte en rotin et une couverture pour plus de confort.</MUS_Fishing_RattanDoubleBed.description>
+  <MUS_Fishing_Trinketry.label>Petite décoration tropicale</MUS_Fishing_Trinketry.label>
+  <MUS_Fishing_Trinketry.description>Quelques pots de fleurs tropicales, des paniers d'ananas et du jus de coco : voilà votre programme de vacances.</MUS_Fishing_Trinketry.description>
+  <MUS_Fishing_Potting.label>Grande décoration tropicale</MUS_Fishing_Potting.label>
+  <MUS_Fishing_Potting.description>Plantes tropicales en pot, composées notamment d'hibiscus et d'ananas.</MUS_Fishing_Potting.description>
+  <MUS_Fishing_RattanCarpet.label>Tapis en rotin</MUS_Fishing_RattanCarpet.label>
+  <MUS_Fishing_RattanCarpet.description>Un tapis en rotin frais et confortable, frangé sur les bords.</MUS_Fishing_RattanCarpet.description>
+  <MUS_Fishingstyle_FishTank.label>Aquarium</MUS_Fishingstyle_FishTank.label>
+  <MUS_Fishingstyle_FishTank.description>Grand aquarium décoratif, éclairé par des algues fluorescentes.</MUS_Fishingstyle_FishTank.description>
+  <MUS_Fishingstyle_SmallFishTank.label>Petit aquarium</MUS_Fishingstyle_SmallFishTank.label>
+  <MUS_Fishingstyle_SmallFishTank.description>Petit aquarium décoratif, éclairé par des algues fluorescentes.</MUS_Fishingstyle_SmallFishTank.description>
+</LanguageData>

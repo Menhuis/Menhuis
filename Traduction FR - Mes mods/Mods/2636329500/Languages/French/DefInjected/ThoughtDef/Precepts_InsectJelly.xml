@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_AteInsectJellyDirect.stages.0.label>a mangé de la gelée d'insecte</VME_AteInsectJellyDirect.stages.0.label>
+  <VME_AteInsectJellyDirect.stages.0.description>J'ai mangé de la gelée d'insecte. Pas mal.</VME_AteInsectJellyDirect.stages.0.description>
+  <VME_AteInsectJellyDirect_Loved.stages.0.label>a mangé de la gelée d'insecte</VME_AteInsectJellyDirect_Loved.stages.0.label>
+  <VME_AteInsectJellyDirect_Loved.stages.0.description>La gelée d'insecte est une ambroisie divine, un cadeau de créatures parfaites.</VME_AteInsectJellyDirect_Loved.stages.0.description>
+  <VME_AteInsectJellyDirect_Despised.stages.0.label>a mangé de la gelée d'insecte</VME_AteInsectJellyDirect_Despised.stages.0.label>
+  <VME_AteInsectJellyDirect_Despised.stages.0.description>La gelée d'insecte est répugnante.</VME_AteInsectJellyDirect_Despised.stages.0.description>
+</LanguageData>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_FleshcraftedArm.label>bras façonné</VME_FleshcraftedArm.label>
+  <VME_FleshcraftedArm.description>Un bras humain biologique, façonné à partir d'un cadavre. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedArm.description>
+  <VME_FleshcraftedHand.label>main façonnée</VME_FleshcraftedHand.label>
+  <VME_FleshcraftedHand.description>Une main humaine biologique, façonnée à partir d'un cadavre. Elle peut être installée sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedHand.description>
+  <VME_FleshcraftedFinger.label>doigt façonné</VME_FleshcraftedFinger.label>
+  <VME_FleshcraftedFinger.description>Un doigt humain biologique, façonné à partir d'un cadavre. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedFinger.description>
+  <VME_FleshcraftedToe.label>orteil façonné</VME_FleshcraftedToe.label>
+  <VME_FleshcraftedToe.description>Un orteil humain biologique, façonné à partir d'un cadavre. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedToe.description>
+  <VME_FleshcraftedFoot.label>pied façonné</VME_FleshcraftedFoot.label>
+  <VME_FleshcraftedFoot.description>Un pied humain biologique, façonné à partir d'un cadavre. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedFoot.description>
+  <VME_FleshcraftedLeg.label>jambe façonnée</VME_FleshcraftedLeg.label>
+  <VME_FleshcraftedLeg.description>Une jambe humaine biologique, façonnée à partir d'un cadavre. Elle peut être installée sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedLeg.description>
+  <VME_FleshcraftedHeart.label>cœur façonné</VME_FleshcraftedHeart.label>
+  <VME_FleshcraftedHeart.description>Un cœur humain biologique, façonné à partir d'un cadavre. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedHeart.description>
+  <VME_FleshcraftedLung.label>poumon façonné</VME_FleshcraftedLung.label>
+  <VME_FleshcraftedLung.description>Un poumon humain biologique, façonné à partir d'un cadavre. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedLung.description>
+  <VME_FleshcraftedKidney.label>rein façonné</VME_FleshcraftedKidney.label>
+  <VME_FleshcraftedKidney.description>Un rein humain biologique, façonné à partir d'un cadavre. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedKidney.description>
+  <VME_FleshcraftedLiver.label>foie façonné</VME_FleshcraftedLiver.label>
+  <VME_FleshcraftedLiver.description>Un foie humain biologique, façonné à partir d'un cadavre. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedLiver.description>
+  <VME_FleshcraftedEye.label>œil façonné</VME_FleshcraftedEye.label>
+  <VME_FleshcraftedEye.description>Un œil humain biologique, façonné à partir d'un cadavre. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedEye.description>
+  <VME_FleshcraftedEar.label>oreille façonnée</VME_FleshcraftedEar.label>
+  <VME_FleshcraftedEar.description>Une oreille humaine biologique, façonnée à partir d'un cadavre. Elle peut être installée sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedEar.description>
+  <VME_FleshcraftedNose.label>nez façonné</VME_FleshcraftedNose.label>
+  <VME_FleshcraftedNose.description>Un nez humain biologique, façonné à partir d'un cadavre. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedNose.description>
+  <VME_FleshcraftedJaw.label>mâchoire façonnée</VME_FleshcraftedJaw.label>
+  <VME_FleshcraftedJaw.description>Une mâchoire humaine biologique, façonnée à partir d'un cadavre. Elle peut être installée sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedJaw.description>
+  <VME_FleshcraftedStomach.label>estomac façonné</VME_FleshcraftedStomach.label>
+  <VME_FleshcraftedStomach.description>Un estomac humain biologique, façonné à partir d'un cadavre. Il peut être installé sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedStomach.description>
+  <VME_FleshcraftedTongue.label>langue façonnée</VME_FleshcraftedTongue.label>
+  <VME_FleshcraftedTongue.description>Une langue humaine biologique, façonnée à partir d'un cadavre. Elle peut être installée sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedTongue.description>
+  <VME_FleshcraftedSpine.label>colonne vertébrale façonnée</VME_FleshcraftedSpine.label>
+  <VME_FleshcraftedSpine.description>Une colonne vertébrale humaine biologique, façonnée à partir d'un cadavre. Elle peut être installée sans danger chez les colons suivant une idéoreligion de façonnage de chair, mais provoquera des infections par rejet chez les autres.</VME_FleshcraftedSpine.description>
+</LanguageData>

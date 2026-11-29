@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_Bow_Compound.label>arc à poulies</VWE_Bow_Compound.label>
+  <VWE_Bow_Compound.description>Un arc de chasse à poulies compact et sophistiqué. Son système de cames emmagasine beaucoup d'énergie, ce qui offre une précision supérieure et lance des flèches perforantes à grande vitesse. Sa discrétion sonore le rend idéal pour la chasse furtive.</VWE_Bow_Compound.description>
+  <VWE_Bow_Compound.tools.0.label>branche</VWE_Bow_Compound.tools.0.label>
+  <VWE_Arrow_Compound.label>flèche d'arc à poulies</VWE_Arrow_Compound.label>
+  <VWE_Bullet_HandCannon.label>balle de revolver lourd</VWE_Bullet_HandCannon.label>
+  <VWE_Gun_HandCannon.label>revolver lourd</VWE_Gun_HandCannon.label>
+  <VWE_Gun_HandCannon.description>Un revolver massif de gros calibre, conçu pour porter un seul coup dévastateur. Sa carcasse lourde et son long canon absorbent l'énorme recul, ce qui le rend lent à dégainer mais très efficace pour abattre des cibles grâce à ses munitions puissantes et perforantes.</VWE_Gun_HandCannon.description>
+  <VWE_Gun_HandCannon.tools.0.label>poignée</VWE_Gun_HandCannon.tools.0.label>
+  <VWE_Gun_HandCannon.tools.1.label>canon</VWE_Gun_HandCannon.tools.1.label>
+  <VWE_Bullet_CombatHandgun.label>balle de pistolet de combat</VWE_Bullet_CombatHandgun.label>
+  <VWE_CombatHandgun.label>pistolet de combat</VWE_CombatHandgun.label>
+  <VWE_CombatHandgun.description>Un pistolet semi-automatique moderne à culasse non calée, conçu pour le combat rapproché. Il peut tirer rapidement pour une létalité supérieure à courte portée et il est un peu plus précis que les pistolets automatiques standards.</VWE_CombatHandgun.description>
+  <VWE_CombatHandgun.tools.0.label>poignée</VWE_CombatHandgun.tools.0.label>
+  <VWE_CombatHandgun.tools.1.label>canon</VWE_CombatHandgun.tools.1.label>
+  <VWE_Bullet_SawedOffShotgun.label>décharge de fusil à pompe</VWE_Bullet_SawedOffShotgun.label>
+  <VWE_SawedOffShotgun.label>fusil à canon scié</VWE_SawedOffShotgun.label>
+  <VWE_SawedOffShotgun.description>Un fusil à double canon compact, à crosse et canons raccourcis. Conçu pour le combat rapproché, il tire une décharge dévastatrice très dispersée à très courte portée, ce qui en fait une terrifiante arme d'embuscade.</VWE_SawedOffShotgun.description>
+  <VWE_SawedOffShotgun.tools.0.label>crosse</VWE_SawedOffShotgun.tools.0.label>
+  <VWE_SawedOffShotgun.tools.1.label>canon</VWE_SawedOffShotgun.tools.1.label>
+  <VWE_Bullet_GrenadeLauncher.label>grenade à fragmentation</VWE_Bullet_GrenadeLauncher.label>
+  <VWE_Gun_GrenadeLauncher.label>lance-grenades</VWE_Gun_GrenadeLauncher.label>
+  <VWE_Gun_GrenadeLauncher.description>Un lance-grenades léger à chargement par la culasse qui tire des grenades à fragmentation à moyenne distance, infligeant des dégâts dans un petit rayon d'explosion.</VWE_Gun_GrenadeLauncher.description>
+  <VWE_Gun_GrenadeLauncher.tools.0.label>crosse</VWE_Gun_GrenadeLauncher.tools.0.label>
+  <VWE_Gun_GrenadeLauncher.tools.1.label>canon</VWE_Gun_GrenadeLauncher.tools.1.label>
+  <VWE_Gun_Flamethrower.label>lance-flammes</VWE_Gun_Flamethrower.label>
+  <VWE_Gun_Flamethrower.description>Une arme incendiaire portative spécialisée. Elle projette un jet de carburant brûlant qui s'enflamme au contact, propageant rapidement les flammes à courte et moyenne portée. Très efficace contre les cibles sans armure, idéale pour nettoyer les espaces clos ou brûler les abris inflammables.</VWE_Gun_Flamethrower.description>
+  <VWE_Gun_Flamethrower.tools.0.label>crosse</VWE_Gun_Flamethrower.tools.0.label>
+  <VWE_Gun_Flamethrower.tools.1.label>canon</VWE_Gun_Flamethrower.tools.1.label>
+  <VWE_Bullet_SemiAutomaticRifle.label>balle de fusil semi-automatique</VWE_Bullet_SemiAutomaticRifle.label>
+  <VWE_Gun_SemiAutomaticRifle.label>fusil semi-automatique</VWE_Gun_SemiAutomaticRifle.label>
+  <VWE_Gun_SemiAutomaticRifle.description>Un fusil semi-automatique robuste conçu pour un tir rapide et contrôlé à moyenne et longue portée. Son mécanisme permet une cadence bien supérieure à celle des fusils à verrou, ce qui le rend idéal pour maintenir une pression constante sur l'ennemi.</VWE_Gun_SemiAutomaticRifle.description>
+  <VWE_Gun_SemiAutomaticRifle.tools.0.label>crosse</VWE_Gun_SemiAutomaticRifle.tools.0.label>
+  <VWE_Gun_SemiAutomaticRifle.tools.1.label>canon</VWE_Gun_SemiAutomaticRifle.tools.1.label>
+  <VWE_Bullet_LeverActionRifle.label>balle de carabine à levier</VWE_Bullet_LeverActionRifle.label>
+  <VWE_Gun_LeverActionRifle.label>carabine à levier</VWE_Gun_LeverActionRifle.label>
+  <VWE_Gun_LeverActionRifle.description>Un fusil de chasse traditionnel à mécanisme à levier. Il offre une puissance de feu modérée, une précision correcte et un second tir plus rapide qu'un fusil à verrou, ce qui en fait une arme fiable à moyenne portée.</VWE_Gun_LeverActionRifle.description>
+  <VWE_Gun_LeverActionRifle.tools.0.label>crosse</VWE_Gun_LeverActionRifle.tools.0.label>
+  <VWE_Gun_LeverActionRifle.tools.1.label>canon</VWE_Gun_LeverActionRifle.tools.1.label>
+  <VWE_Bullet_LightSMG.label>balle de pistolet-mitrailleur léger</VWE_Bullet_LightSMG.label>
+  <VWE_Gun_LightSMG.label>pistolet-mitrailleur léger</VWE_Gun_LightSMG.label>
+  <VWE_Gun_LightSMG.description>Un petit pistolet-mitrailleur léger conçu pour la maniabilité en combat rapproché. Il tire des rafales rapides de petit calibre, très efficaces à courte portée, mais perd vite en précision avec la distance.</VWE_Gun_LightSMG.description>
+  <VWE_Gun_LightSMG.tools.0.label>poignée</VWE_Gun_LightSMG.tools.0.label>
+  <VWE_Gun_LightSMG.tools.1.label>canon</VWE_Gun_LightSMG.tools.1.label>
+  <VWE_Bullet_SMG.label>balle de pistolet-mitrailleur</VWE_Bullet_SMG.label>
+  <VWE_Gun_SMG.label>pistolet-mitrailleur</VWE_Gun_SMG.label>
+  <VWE_Gun_SMG.description>Un pistolet-mitrailleur moderne à chargeur, conçu pour un feu écrasant en combat rapproché. Il tire de longues rafales de petit calibre, sacrifiant la précision à longue portée au profit d'une puissance de feu brute à bout portant.</VWE_Gun_SMG.description>
+  <VWE_Gun_SMG.tools.0.label>poignée</VWE_Gun_SMG.tools.0.label>
+  <VWE_Gun_SMG.tools.1.label>canon</VWE_Gun_SMG.tools.1.label>
+  <VWE_Bullet_HMG.label>balle de mitrailleuse lourde</VWE_Bullet_HMG.label>
+  <VWE_Gun_HMG.label>mitrailleuse lourde</VWE_Gun_HMG.label>
+  <VWE_Gun_HMG.description>Une mitrailleuse lourde à emprunt de gaz. Sa carcasse massive et son long canon la rendent extrêmement lourde et lente à manier, mais elle tire de longues rafales dévastatrices de gros calibre, conçues pour neutraliser et déchiqueter les cibles blindées et les groupes d'ennemis.</VWE_Gun_HMG.description>
+  <VWE_Gun_HMG.tools.0.label>crosse</VWE_Gun_HMG.tools.0.label>
+  <VWE_Gun_HMG.tools.1.label>canon</VWE_Gun_HMG.tools.1.label>
+  <VWE_Bullet_ServiceRifle.label>balle de fusil réglementaire</VWE_Bullet_ServiceRifle.label>
+  <VWE_Gun_ServiceRifle.label>fusil réglementaire</VWE_Gun_ServiceRifle.label>
+  <VWE_Gun_ServiceRifle.description>Un fusil d'assaut polyvalent et robuste, très utilisé dans la galaxie par les milices et les mercenaires.\n\nMoins puissant qu'un fusil d'assaut, mais tire des rafales de 4 coups.</VWE_Gun_ServiceRifle.description>
+  <VWE_Gun_ServiceRifle.tools.0.label>crosse</VWE_Gun_ServiceRifle.tools.0.label>
+  <VWE_Gun_ServiceRifle.tools.1.label>canon</VWE_Gun_ServiceRifle.tools.1.label>
+  <VWE_Bullet_BattleRifle.label>balle de fusil de combat</VWE_Bullet_BattleRifle.label>
+  <VWE_Gun_BattleRifle.label>fusil de combat</VWE_Gun_BattleRifle.label>
+  <VWE_Gun_BattleRifle.description>Un fusil à emprunt de gaz conçu pour des tirs puissants et précis à moyenne et longue portée. Il utilise un calibre plus lourd qu'un fusil d'assaut standard, sacrifiant la taille des rafales au profit de dégâts et d'une pénétration supérieurs.</VWE_Gun_BattleRifle.description>
+  <VWE_Gun_BattleRifle.tools.0.label>crosse</VWE_Gun_BattleRifle.tools.0.label>
+  <VWE_Gun_BattleRifle.tools.1.label>canon</VWE_Gun_BattleRifle.tools.1.label>
+  <VWE_Bullet_Carbine.label>balle de carabine</VWE_Bullet_Carbine.label>
+  <VWE_Gun_Carbine.label>carabine</VWE_Gun_Carbine.label>
+  <VWE_Gun_Carbine.description>Un fusil d'assaut polyvalent à emprunt de gaz, légèrement raccourci et allégé pour une meilleure maniabilité. Il tire de longues rafales de calibre intermédiaire, avec une bonne précision à courte et moyenne portée mais une précision moindre à longue distance.</VWE_Gun_Carbine.description>
+  <VWE_Gun_Carbine.tools.0.label>crosse</VWE_Gun_Carbine.tools.0.label>
+  <VWE_Gun_Carbine.tools.1.label>canon</VWE_Gun_Carbine.tools.1.label>
+  <Bullet_MarksmanRifle.label>balle de fusil de précision</Bullet_MarksmanRifle.label>
+  <VWE_Gun_MarksmanRifle.label>fusil de précision</VWE_Gun_MarksmanRifle.label>
+  <VWE_Gun_MarksmanRifle.description>Un fusil semi-automatique spécialisé. Il tire une munition puissante plus rapide que celle d'un fusil d'assaut standard, offrant un excellent équilibre entre précision à longue portée et cadence de tir.</VWE_Gun_MarksmanRifle.description>
+  <VWE_Gun_MarksmanRifle.tools.0.label>crosse</VWE_Gun_MarksmanRifle.tools.0.label>
+  <VWE_Gun_MarksmanRifle.tools.1.label>canon</VWE_Gun_MarksmanRifle.tools.1.label>
+  <Bullet_AntiMaterialRifle.label>obus à impact antimatériel</Bullet_AntiMaterialRifle.label>
+  <VWE_Gun_AntiMaterialRifle.label>fusil antimatériel</VWE_Gun_AntiMaterialRifle.label>
+  <VWE_Gun_AntiMaterialRifle.description>Un fusil à verrou dévastateur de gros calibre, conçu pour attaquer les positions fortifiées et les cibles blindées. Il tire une munition exceptionnellement grosse, aux dégâts et à la pénétration supérieurs à très longue portée. À cause de son poids et de son recul, il est physiquement exigeant et demande une longue visée avant de pouvoir tirer avec précision.</VWE_Gun_AntiMaterialRifle.description>
+  <VWE_Gun_AntiMaterialRifle.tools.0.label>crosse</VWE_Gun_AntiMaterialRifle.tools.0.label>
+  <VWE_Gun_AntiMaterialRifle.tools.1.label>canon</VWE_Gun_AntiMaterialRifle.tools.1.label>
+  <VWE_TrenchGun.label>fusil de tranchée</VWE_TrenchGun.label>
+  <VWE_TrenchGun.description>Un fusil à pompe modernisé pour le combat rapproché en tranchée. Sa construction solide et son canon court permettent de tirer et de manœuvrer rapidement, avec une décharge de chevrotine dévastatrice à courte portée.</VWE_TrenchGun.description>
+  <VWE_TrenchGun.tools.0.label>crosse</VWE_TrenchGun.tools.0.label>
+  <VWE_TrenchGun.tools.1.label>canon</VWE_TrenchGun.tools.1.label>
+  <VWE_Bullet_TrenchGun.label>décharge de fusil de tranchée</VWE_Bullet_TrenchGun.label>
+</LanguageData>

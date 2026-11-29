@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_PlantLife_Overgrown.label>luxuriante</VEE_PlantLife_Overgrown.label>
+  <VEE_PlantLife_Overgrown.description>La vie végétale est extrêmement abondante ici.</VEE_PlantLife_Overgrown.description>
+  <VEE_PlantLife_Decimated.label>décimée</VEE_PlantLife_Decimated.label>
+  <VEE_PlantLife_Decimated.description>La vie végétale est extrêmement rare ici.</VEE_PlantLife_Decimated.description>
+  <VEE_WildRice.label>riz sauvage</VEE_WildRice.label>
+  <VEE_WildRice.description>Cette zone peut faire pousser beaucoup de {0} sauvage.</VEE_WildRice.description>
+  <VEE_WildWheat.label>blé sauvage</VEE_WildWheat.label>
+  <VEE_WildWheat.description>Cette zone peut faire pousser beaucoup de {0} sauvage.</VEE_WildWheat.description>
+  <VEE_WildCereals.label>céréales sauvages</VEE_WildCereals.label>
+  <VEE_WildCereals.description>Cette zone peut faire pousser beaucoup de céréales sauvages.</VEE_WildCereals.description>
+  <VEE_NoTrees.label>manque d'arbres</VEE_NoTrees.label>
+  <VEE_NoTrees.description>Aucun arbre ne pousse naturellement ici.</VEE_NoTrees.description>
+  <VEE_PoisonousFlora.label>flore toxique</VEE_PoisonousFlora.label>
+  <VEE_PoisonousFlora.description>Récolter la flore de cette zone provoque une accumulation toxique. Les cultures plantées par les colons ne sont pas affectées.</VEE_PoisonousFlora.description>
+  <VEE_MangroveTrees.label>palétuviers</VEE_MangroveTrees.label>
+  <VEE_MangroveTrees.description>Cette zone est remplie de palétuviers dont les racines prospèrent dans l'eau saumâtre.</VEE_MangroveTrees.description>
+  <VEE_WildFruitTrees.label>arbres fruitiers sauvages</VEE_WildFruitTrees.label>
+  <VEE_WildFruitTrees.description>Cette zone peut faire pousser beaucoup de {0} sauvage.</VEE_WildFruitTrees.description>
+  <VEE_Blooming_Buttercup.label>boutons-d'or en fleurs</VEE_Blooming_Buttercup.label>
+  <VEE_Blooming_Buttercup.description>Cette zone peut faire pousser beaucoup de boutons-d'or sauvages colorés.</VEE_Blooming_Buttercup.description>
+  <VEE_Blooming_ForgetMeNot.label>myosotis en fleurs</VEE_Blooming_ForgetMeNot.label>
+  <VEE_Blooming_ForgetMeNot.description>Cette zone peut faire pousser beaucoup de myosotis sauvages colorés.</VEE_Blooming_ForgetMeNot.description>
+  <VEE_Blooming_Knapweed.label>centaurées en fleurs</VEE_Blooming_Knapweed.label>
+  <VEE_Blooming_Knapweed.description>Cette zone peut faire pousser beaucoup de centaurées sauvages colorées.</VEE_Blooming_Knapweed.description>
+  <VEE_Blooming_Loosestrife.label>salicaires en fleurs</VEE_Blooming_Loosestrife.label>
+  <VEE_Blooming_Loosestrife.description>Cette zone peut faire pousser beaucoup de salicaires sauvages colorées.</VEE_Blooming_Loosestrife.description>
+  <VEE_Cactus_Barrel.label>cactus tonneaux</VEE_Cactus_Barrel.label>
+  <VEE_Cactus_Barrel.description>Cette zone peut faire pousser beaucoup de cactus tonneaux sauvages.</VEE_Cactus_Barrel.description>
+  <VEE_Cactus_Beavertail.label>cactus queue-de-castor</VEE_Cactus_Beavertail.label>
+  <VEE_Cactus_Beavertail.description>Cette zone peut faire pousser beaucoup de cactus queue-de-castor sauvages.</VEE_Cactus_Beavertail.description>
+  <VEE_Cactus_Hedgehog.label>cactus hérissons</VEE_Cactus_Hedgehog.label>
+  <VEE_Cactus_Hedgehog.description>Cette zone peut faire pousser beaucoup de cactus hérissons sauvages.</VEE_Cactus_Hedgehog.description>
+  <VEE_Cactus_OrganPipe.label>cactus tuyaux d'orgue</VEE_Cactus_OrganPipe.label>
+  <VEE_Cactus_OrganPipe.description>Cette zone peut faire pousser beaucoup de cactus tuyaux d'orgue sauvages.</VEE_Cactus_OrganPipe.description>
+  <VEE_WildSucculents.label>succulentes sauvages</VEE_WildSucculents.label>
+  <VEE_WildSucculents.description>Cette zone peut faire pousser beaucoup de {0} sauvage.</VEE_WildSucculents.description>
+  <VEE_AuburnTree_Oaks.label>chênes auburn</VEE_AuburnTree_Oaks.label>
+  <VEE_AuburnTree_Oaks.description>Dans cette zone boisée, de nombreux arbres restent figés dans des tons rouges et dorés, comme si l'automne ne finissait jamais.</VEE_AuburnTree_Oaks.description>
+  <VEE_AuburnTree_Poplars.label>peupliers auburn</VEE_AuburnTree_Poplars.label>
+  <VEE_AuburnTree_Poplars.description>Dans cette zone boisée, de nombreux arbres restent figés dans des tons rouges et dorés, comme si l'automne ne finissait jamais.</VEE_AuburnTree_Poplars.description>
+  <VEE_AuburnTree_Maples.label>érables auburn</VEE_AuburnTree_Maples.label>
+  <VEE_AuburnTree_Maples.description>Dans cette zone boisée, de nombreux arbres restent figés dans des tons rouges et dorés, comme si l'automne ne finissait jamais.</VEE_AuburnTree_Maples.description>
+  <VEE_AuburnTree_Birches.label>bouleaux auburn</VEE_AuburnTree_Birches.label>
+  <VEE_AuburnTree_Birches.description>Dans cette zone boisée, de nombreux arbres restent figés dans des tons rouges et dorés, comme si l'automne ne finissait jamais.</VEE_AuburnTree_Birches.description>
+  <VEE_Mycelium.label>mycélium</VEE_Mycelium.label>
+  <VEE_Mycelium.description>Divers champignons résistants à la lumière, semblables à ceux des forêts luminescentes, sont fréquents dans cette zone.</VEE_Mycelium.description>
+  <VEE_PlentifulGrass.label>herbe abondante</VEE_PlentifulGrass.label>
+  <VEE_PlentifulGrass.description>L'herbe est très fréquente dans cette région.</VEE_PlentifulGrass.description>
+</LanguageData>

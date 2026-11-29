@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SRGW_ModName>Sometimes Raids Go Wrong</SRGW_ModName>
+  <SRGW_Low>Nombre minimum sur le dé</SRGW_Low>
+  <SRGW_High>Nombre maximum sur le dé</SRGW_High>
+  <SRGW_Debug>Activer/désactiver le mode débogage</SRGW_Debug>
+  <SRGW_Time>Option inutilisée</SRGW_Time>
+  <SRGW_OfficialSites>Pour rester à jour avec la dernière version de ce mod, visitez Ryder's Mods ou ajoutez-le sur le Steam Workshop.</SRGW_OfficialSites>
+  <SRGW_OverallWeightLabel>Poids global</SRGW_OverallWeightLabel>
+  <SRGW_EventListingTitle>Événements activés</SRGW_EventListingTitle>
+  <SRGW_Event_1>1 : les pillards sont infectés par des mécanites. Ils peuvent sembler vieillir rapidement.</SRGW_Event_1>
+  <SRGW_Event_2>2 : les pillards sont attaqués par des animaux enragés</SRGW_Event_2>
+  <SRGW_Event_2_Alt>ou les capsules de largage des pillards dysfonctionnent et s'écrasent au lieu d'atterrir.</SRGW_Event_2_Alt>
+  <SRGW_Event_3>3 : des météorites tombent du ciel près des pillards</SRGW_Event_3>
+  <SRGW_Event_3_Alt>ou les pillards sont plus ou moins ivres à l'atterrissage.</SRGW_Event_3_Alt>
+  <SRGW_Event_4>4 : les pillards sont poursuivis par des mécanoïdes, certains en feu</SRGW_Event_4>
+  <SRGW_Event_4_Alt>ou certains pillards décident de se déchaîner.</SRGW_Event_4_Alt>
+  <SRGW_Event_RapidAgeing>Les pillards sont infectés par des mécanites. Ils peuvent sembler vieillir rapidement.</SRGW_Event_RapidAgeing>
+  <SRGW_Event_Manhunters>Les pillards sont attaqués par des animaux enragés</SRGW_Event_Manhunters>
+  <SRGW_Event_PodMalfunction>Les capsules de largage des pillards dysfonctionnent et s'écrasent au lieu d'atterrir.</SRGW_Event_PodMalfunction>
+  <SRGW_Event_Meteorites>Des météorites tombent du ciel près des pillards</SRGW_Event_Meteorites>
+  <SRGW_Event_DrunkDrop>Les pillards sont plus ou moins ivres à l'atterrissage.</SRGW_Event_DrunkDrop>
+  <SRGW_Event_BurningMen>Les pillards sont poursuivis par des mécanoïdes, certains en feu</SRGW_Event_BurningMen>
+  <SRGW_Event_RunWild>Certains pillards décident de se déchaîner.</SRGW_Event_RunWild>
+  <SRGW_Debug_Can_Choose>Choisir ce qui tourne mal</SRGW_Debug_Can_Choose>
+  <SRGW_Debug_Choice>Événement choisi</SRGW_Debug_Choice>
+  <SRGW_Show_Weights>Modifier le poids des événements</SRGW_Show_Weights>
+  <SRGW_Weight_This>Poids pour</SRGW_Weight_This>
+  <SRGW_Weight_Test>Tester les poids</SRGW_Weight_Test>
+  <SRGW_WeightGoWrong>Poids global des raids qui tournent mal</SRGW_WeightGoWrong>
+  <SRGW_Toggle>Activer/désactiver</SRGW_Toggle>
+  <SRGW_ShortName_RapidAgeing>Vieillissement rapide</SRGW_ShortName_RapidAgeing>
+  <SRGW_ShortName_Manhunters>Animaux enragés</SRGW_ShortName_Manhunters>
+  <SRGW_ShortName_PodMalfunction>Capsule défaillante</SRGW_ShortName_PodMalfunction>
+  <SRGW_ShortName_Meteorites>Météorites</SRGW_ShortName_Meteorites>
+  <SRGW_ShortName_DrunkDrop>Largage ivre</SRGW_ShortName_DrunkDrop>
+  <SRGW_ShortName_BurningMen>Hommes en feu</SRGW_ShortName_BurningMen>
+  <SRGW_ShortName_RunWild>Déchaînement</SRGW_ShortName_RunWild>
+  <SRGW_VEEIsActive>Vanilla Events Expanded est actif : le curseur de poids intégré est désactivé. Réglez-le dans les réglages de VEE.</SRGW_VEEIsActive>
+  <SRGW_Reset>Réinitialiser les réglages</SRGW_Reset>
+</LanguageData>

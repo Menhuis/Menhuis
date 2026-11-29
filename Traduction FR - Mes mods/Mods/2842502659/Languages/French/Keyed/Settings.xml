@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VanillaPsycastsExpanded>Vanilla Psycasts Expanded</VanillaPsycastsExpanded>
+  <VPE.XPPerPercent>XP de psylanceur par % de psyconcentration gagné</VPE.XPPerPercent>
+  <VPE.PsycasterSpawnBaseChance>Chance d'apparition d'un Basilicus Bestower psylanceur</VPE.PsycasterSpawnBaseChance>
+  <VPE.PsycasterSpawnAdditional>Facteur de puissance d'un Basilicus Bestower psylanceur</VPE.PsycasterSpawnAdditional>
+  <VPE.AllowShrink>Autoriser la réduction ?</VPE.AllowShrink>
+  <VPE.AllowShrink.Desc>Autorise la réduction de moitié des gizmos de psysorts lorsqu'il y en a beaucoup.</VPE.AllowShrink.Desc>
+  <VPE.SmallMode>Petit mode d'interface</VPE.SmallMode>
+  <VPE.SmallMode.Desc>En petit mode, les stats sont déplacées dans une infobulle et les psysets dans une fenêtre séparée. Coché : force le petit mode. Croix : interdit le petit mode. Partiel (trait jaune) : comportement par défaut (petit mode actif si votre résolution verticale est inférieure à 1080).</VPE.SmallMode.Desc>
+  <VPE.MuteSkipdoor>Couper le son des portes de saut</VPE.MuteSkipdoor>
+  <VPE.MaxLevel>Niveau maximum de psylanceur</VPE.MaxLevel>
+  <VPE.ChangeFocusGain>Augmenter le gain de psyconcentration de base avec les points de stats ?</VPE.ChangeFocusGain>
+  <VPE.ChangeFocusGain.Desc>Si activé, le gain de psyconcentration de base, avant tout focus, peut être augmenté en dépensant des points de stats.</VPE.ChangeFocusGain.Desc>
+</LanguageData>

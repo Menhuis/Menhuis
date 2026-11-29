@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VBY_SmashRocksObsidian.jobString>casse des pierres.</VBY_SmashRocksObsidian.jobString>
+  <VBY_SmashRocksObsidian.label>casser des pierres d'obsidienne</VBY_SmashRocksObsidian.label>
+  <VBY_SmashRocksObsidian.description>Frapper deux pierres d'obsidienne l'une contre l'autre pour les briser en petits éclats de silex.</VBY_SmashRocksObsidian.description>
+  <VBY_MakeObsidianBlocksPlusFlint.label>fabriquer des blocs d'obsidienne avec du silex en sous-produit</VBY_MakeObsidianBlocksPlusFlint.label>
+  <VBY_MakeObsidianBlocksPlusFlint.description>Une façon moins soignée de tailler des blocs d'obsidienne, qui produit des blocs et du silex en sous-produit.</VBY_MakeObsidianBlocksPlusFlint.description>
+  <VBY_SmashRocksChalk.jobString>casse des pierres.</VBY_SmashRocksChalk.jobString>
+  <VBY_SmashRocksChalk.label>casser des pierres de craie</VBY_SmashRocksChalk.label>
+  <VBY_SmashRocksChalk.description>Frapper deux pierres de craie l'une contre l'autre pour les briser en petits éclats de silex.</VBY_SmashRocksChalk.description>
+  <VBY_MakeChalkBlocksPlusFlint.label>fabriquer des blocs de craie avec du silex en sous-produit</VBY_MakeChalkBlocksPlusFlint.label>
+  <VBY_MakeChalkBlocksPlusFlint.description>Une façon moins soignée de tailler des blocs de craie, qui produit des blocs et du silex en sous-produit.</VBY_MakeChalkBlocksPlusFlint.description>
+  <VBY_SmashRocksObsidianAlpha.jobString>casse des pierres.</VBY_SmashRocksObsidianAlpha.jobString>
+  <VBY_SmashRocksObsidianAlpha.label>casser des pierres d'obsidienne</VBY_SmashRocksObsidianAlpha.label>
+  <VBY_SmashRocksObsidianAlpha.description>Frapper deux pierres d'obsidienne l'une contre l'autre pour les briser en petits éclats de silex.</VBY_SmashRocksObsidianAlpha.description>
+  <VBY_MakeObsidianBlocksPlusFlintAlpha.label>fabriquer des blocs d'obsidienne avec du silex en sous-produit</VBY_MakeObsidianBlocksPlusFlintAlpha.label>
+  <VBY_MakeObsidianBlocksPlusFlintAlpha.description>Une façon moins soignée de tailler des blocs d'obsidienne, qui produit des blocs et du silex en sous-produit.</VBY_MakeObsidianBlocksPlusFlintAlpha.description>
+  <VBY_SmashRocksQuartz.jobString>casse des pierres.</VBY_SmashRocksQuartz.jobString>
+  <VBY_SmashRocksQuartz.label>casser des pierres de quartz rose</VBY_SmashRocksQuartz.label>
+  <VBY_SmashRocksQuartz.description>Frapper deux pierres de quartz rose l'une contre l'autre pour les briser en petits éclats de silex.</VBY_SmashRocksQuartz.description>
+  <VBY_MakeRoseQuartzBlocksPlusFlintAlpha.label>fabriquer des blocs de quartz rose avec du silex en sous-produit</VBY_MakeRoseQuartzBlocksPlusFlintAlpha.label>
+  <VBY_MakeRoseQuartzBlocksPlusFlintAlpha.description>Une façon moins soignée de tailler des blocs de quartz rose, qui produit des blocs et du silex en sous-produit.</VBY_MakeRoseQuartzBlocksPlusFlintAlpha.description>
+  <VBY_SmashRocksObsidianSZ.jobString>casse des pierres.</VBY_SmashRocksObsidianSZ.jobString>
+  <VBY_SmashRocksObsidianSZ.label>casser des pierres d'obsidienne</VBY_SmashRocksObsidianSZ.label>
+  <VBY_SmashRocksObsidianSZ.description>Frapper deux pierres d'obsidienne l'une contre l'autre pour les briser en petits éclats de silex.</VBY_SmashRocksObsidianSZ.description>
+  <VBY_MakeObsidianBlocksPlusFlintSZ.label>fabriquer des blocs d'obsidienne avec du silex en sous-produit</VBY_MakeObsidianBlocksPlusFlintSZ.label>
+  <VBY_MakeObsidianBlocksPlusFlintSZ.description>Une façon moins soignée de tailler des blocs d'obsidienne, qui produit des blocs et du silex en sous-produit.</VBY_MakeObsidianBlocksPlusFlintSZ.description>
+  <VBY_SmashRocksLimestoneSZ.jobString>casse des pierres.</VBY_SmashRocksLimestoneSZ.jobString>
+  <VBY_SmashRocksLimestoneSZ.label>casser des pierres de calcaire blanc</VBY_SmashRocksLimestoneSZ.label>
+  <VBY_SmashRocksLimestoneSZ.description>Frapper deux pierres de calcaire blanc l'une contre l'autre pour les briser en petits éclats de silex.</VBY_SmashRocksLimestoneSZ.description>
+  <VBY_MakeWhiteLimestoneBlocksPlusFlintSZ.label>fabriquer des blocs de calcaire blanc avec du silex en sous-produit</VBY_MakeWhiteLimestoneBlocksPlusFlintSZ.label>
+  <VBY_MakeWhiteLimestoneBlocksPlusFlintSZ.description>Une façon moins soignée de tailler des blocs de calcaire blanc, qui produit des blocs et du silex en sous-produit.</VBY_MakeWhiteLimestoneBlocksPlusFlintSZ.description>
+  <VBY_SmashRocksObsidianOE.jobString>casse des pierres.</VBY_SmashRocksObsidianOE.jobString>
+  <VBY_SmashRocksObsidianOE.label>casser des pierres d'obsidienne</VBY_SmashRocksObsidianOE.label>
+  <VBY_SmashRocksObsidianOE.description>Frapper deux pierres d'obsidienne l'une contre l'autre pour les briser en petits éclats de silex.</VBY_SmashRocksObsidianOE.description>
+  <VBY_MakeLimestoneBlocksPlusFlintBulk.label>fabriquer des blocs de calcaire avec du silex en sous-produit, en lot</VBY_MakeLimestoneBlocksPlusFlintBulk.label>
+  <VBY_MakeLimestoneBlocksPlusFlintBulk.description>Une façon moins soignée de tailler des blocs de calcaire, qui produit des blocs et du silex en sous-produit.</VBY_MakeLimestoneBlocksPlusFlintBulk.description>
+  <VBY_MakeObsidianBlocksPlusFlintBulk.label>fabriquer des blocs d'obsidienne avec du silex en sous-produit, en lot</VBY_MakeObsidianBlocksPlusFlintBulk.label>
+  <VBY_MakeObsidianBlocksPlusFlintBulk.description>Une façon moins soignée de tailler des blocs d'obsidienne, qui produit des blocs et du silex en sous-produit.</VBY_MakeObsidianBlocksPlusFlintBulk.description>
+  <VBY_MakeRoseQuartzBlocksPlusFlintBulk.label>fabriquer des blocs de quartz rose avec du silex en sous-produit, en lot</VBY_MakeRoseQuartzBlocksPlusFlintBulk.label>
+  <VBY_MakeRoseQuartzBlocksPlusFlintBulk.description>Une façon moins soignée de tailler des blocs de quartz rose, qui produit des blocs et du silex en sous-produit.</VBY_MakeRoseQuartzBlocksPlusFlintBulk.description>
+  <VBY_MakeObsidianBlocksPlusFlintBulkES.label>fabriquer des blocs d'obsidienne avec du silex en sous-produit, en lot</VBY_MakeObsidianBlocksPlusFlintBulkES.label>
+  <VBY_MakeObsidianBlocksPlusFlintBulkES.description>Une façon moins soignée de tailler des blocs d'obsidienne, qui produit des blocs et du silex en sous-produit.</VBY_MakeObsidianBlocksPlusFlintBulkES.description>
+  <VBY_MakeChalkBlocksPlusFlintBulkES.label>fabriquer des blocs de craie avec du silex en sous-produit, en lot</VBY_MakeChalkBlocksPlusFlintBulkES.label>
+  <VBY_MakeChalkBlocksPlusFlintBulkES.description>Une façon moins soignée de tailler des blocs de craie, qui produit des blocs et du silex en sous-produit.</VBY_MakeChalkBlocksPlusFlintBulkES.description>
+  <VBY_MakeLimestoneBlocksPlusFlintBulkF.label>fabriquer des blocs de calcaire avec du silex en sous-produit (x3)</VBY_MakeLimestoneBlocksPlusFlintBulkF.label>
+  <VBY_MakeLimestoneBlocksPlusFlintBulkF.description>Une façon moins soignée de tailler des blocs de calcaire, qui produit des blocs et du silex en sous-produit.</VBY_MakeLimestoneBlocksPlusFlintBulkF.description>
+  <VBY_MakeLimestoneBlocksPlusFlintBulkFive.label>fabriquer des blocs de calcaire avec du silex en sous-produit (x5)</VBY_MakeLimestoneBlocksPlusFlintBulkFive.label>
+  <VBY_MakeLimestoneBlocksPlusFlintBulkFive.description>Une façon moins soignée de tailler des blocs de calcaire, qui produit des blocs et du silex en sous-produit.</VBY_MakeLimestoneBlocksPlusFlintBulkFive.description>
+  <VBY_MakeLimestoneBlocksPlusFlintBulkTen.label>fabriquer des blocs de calcaire avec du silex en sous-produit (x10)</VBY_MakeLimestoneBlocksPlusFlintBulkTen.label>
+  <VBY_MakeLimestoneBlocksPlusFlintBulkTen.description>Une façon moins soignée de tailler des blocs de calcaire, qui produit des blocs et du silex en sous-produit.</VBY_MakeLimestoneBlocksPlusFlintBulkTen.description>
+  <VBY_MakeChalkBlocksPlusFlintBulkF.label>fabriquer des blocs de craie avec du silex en sous-produit (x3)</VBY_MakeChalkBlocksPlusFlintBulkF.label>
+  <VBY_MakeChalkBlocksPlusFlintBulkF.description>Une façon moins soignée de tailler des blocs de craie, qui produit des blocs et du silex en sous-produit.</VBY_MakeChalkBlocksPlusFlintBulkF.description>
+  <VBY_MakeChalkBlocksPlusFlintBulkFive.label>fabriquer des blocs de craie avec du silex en sous-produit (x5)</VBY_MakeChalkBlocksPlusFlintBulkFive.label>
+  <VBY_MakeChalkBlocksPlusFlintBulkFive.description>Une façon moins soignée de tailler des blocs de craie, qui produit des blocs et du silex en sous-produit.</VBY_MakeChalkBlocksPlusFlintBulkFive.description>
+  <VBY_MakeChalkBlocksPlusFlintBulkTen.label>fabriquer des blocs de craie avec du silex en sous-produit (x10)</VBY_MakeChalkBlocksPlusFlintBulkTen.label>
+  <VBY_MakeChalkBlocksPlusFlintBulkTen.description>Une façon moins soignée de tailler des blocs de craie, qui produit des blocs et du silex en sous-produit.</VBY_MakeChalkBlocksPlusFlintBulkTen.description>
+  <VBY_MakeChalkBlocksPlusObsidianBulkF.label>fabriquer des blocs d'obsidienne avec du silex en sous-produit (x3)</VBY_MakeChalkBlocksPlusObsidianBulkF.label>
+  <VBY_MakeChalkBlocksPlusObsidianBulkF.description>Une façon moins soignée de tailler des blocs d'obsidienne, qui produit des blocs et du silex en sous-produit.</VBY_MakeChalkBlocksPlusObsidianBulkF.description>
+  <VBY_MakeChalkBlocksPlusObsidianBulkFive.label>fabriquer des blocs d'obsidienne avec du silex en sous-produit (x5)</VBY_MakeChalkBlocksPlusObsidianBulkFive.label>
+  <VBY_MakeChalkBlocksPlusObsidianBulkFive.description>Une façon moins soignée de tailler des blocs d'obsidienne, qui produit des blocs et du silex en sous-produit.</VBY_MakeChalkBlocksPlusObsidianBulkFive.description>
+  <VBY_MakeChalkBlocksPlusObsidianBulkTen.label>fabriquer des blocs d'obsidienne avec du silex en sous-produit (x10)</VBY_MakeChalkBlocksPlusObsidianBulkTen.label>
+  <VBY_MakeChalkBlocksPlusObsidianBulkTen.description>Une façon moins soignée de tailler des blocs d'obsidienne, qui produit des blocs et du silex en sous-produit.</VBY_MakeChalkBlocksPlusObsidianBulkTen.description>
+  <VBY_MakeChalkBlocksPlusObsidianBulkFAA.label>fabriquer des blocs d'obsidienne avec du silex en sous-produit (x3)</VBY_MakeChalkBlocksPlusObsidianBulkFAA.label>
+  <VBY_MakeChalkBlocksPlusObsidianBulkFAA.description>Une façon moins soignée de tailler des blocs d'obsidienne, qui produit des blocs et du silex en sous-produit.</VBY_MakeChalkBlocksPlusObsidianBulkFAA.description>
+  <VBY_MakeChalkBlocksPlusObsidianBulkFiveAA.label>fabriquer des blocs d'obsidienne avec du silex en sous-produit (x5)</VBY_MakeChalkBlocksPlusObsidianBulkFiveAA.label>
+  <VBY_MakeChalkBlocksPlusObsidianBulkFiveAA.description>Une façon moins soignée de tailler des blocs d'obsidienne, qui produit des blocs et du silex en sous-produit.</VBY_MakeChalkBlocksPlusObsidianBulkFiveAA.description>
+  <VBY_MakeChalkBlocksPlusObsidianBulkTenAA.label>fabriquer des blocs d'obsidienne avec du silex en sous-produit (x10)</VBY_MakeChalkBlocksPlusObsidianBulkTenAA.label>
+  <VBY_MakeChalkBlocksPlusObsidianBulkTenAA.description>Une façon moins soignée de tailler des blocs d'obsidienne, qui produit des blocs et du silex en sous-produit.</VBY_MakeChalkBlocksPlusObsidianBulkTenAA.description>
+  <VBY_MakeRoseQuartzBlocksPlusObsidianBulkFAA.label>fabriquer des blocs de quartz rose avec du silex en sous-produit (x3)</VBY_MakeRoseQuartzBlocksPlusObsidianBulkFAA.label>
+  <VBY_MakeRoseQuartzBlocksPlusObsidianBulkFAA.description>Une façon moins soignée de tailler des blocs de quartz rose, qui produit des blocs et du silex en sous-produit.</VBY_MakeRoseQuartzBlocksPlusObsidianBulkFAA.description>
+  <VBY_MakeRoseQuartzBlocksPlusObsidianBulkFiveAA.label>fabriquer des blocs de quartz rose avec du silex en sous-produit (x5)</VBY_MakeRoseQuartzBlocksPlusObsidianBulkFiveAA.label>
+  <VBY_MakeRoseQuartzBlocksPlusObsidianBulkFiveAA.description>Une façon moins soignée de tailler des blocs de quartz rose, qui produit des blocs et du silex en sous-produit.</VBY_MakeRoseQuartzBlocksPlusObsidianBulkFiveAA.description>
+  <VBY_MakeRoseQuartzBlocksPlusObsidianBulkTenAA.label>fabriquer des blocs de quartz rose avec du silex en sous-produit (x10)</VBY_MakeRoseQuartzBlocksPlusObsidianBulkTenAA.label>
+  <VBY_MakeRoseQuartzBlocksPlusObsidianBulkTenAA.description>Une façon moins soignée de tailler des blocs de quartz rose, qui produit des blocs et du silex en sous-produit.</VBY_MakeRoseQuartzBlocksPlusObsidianBulkTenAA.description>
+</LanguageData>

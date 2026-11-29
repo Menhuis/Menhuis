@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_RotstinkVent.label>geyser de pourriture</VEE_RotstinkVent.label>
+  <VEE_RotstinkVent.description>Un geyser immonde qui crache par intermittence des nuages de miasme cadavérique, étouffant l'air d'une odeur de décomposition.</VEE_RotstinkVent.description>
+  <VEE_ToxicVent.label>geyser toxique</VEE_ToxicVent.label>
+  <VEE_ToxicVent.description>Une fissure instable qui crache régulièrement un gaz vert nocif, empoisonnant l'air et rendant malade tout ce qui le respire.</VEE_ToxicVent.description>
+  <VEE_SmokeVent.label>geyser de fumée</VEE_SmokeVent.label>
+  <VEE_SmokeVent.description>Une fissure fumante qui exhale par intermittence une fumée épaisse et âcre, réduisant la visibilité et étouffant les poumons.</VEE_SmokeVent.description>
+  <VEE_DeadlifeVent.label>geyser de mort-vie</VEE_DeadlifeVent.label>
+  <VEE_DeadlifeVent.description>Un geyser sinistre qui exhale une étrange poussière cendreuse, capable de réveiller les morts sous son influence.</VEE_DeadlifeVent.description>
+  <VEE_Coral.label>corail</VEE_Coral.label>
+  <VEE_Coral.description>Une colonie calcifiée et colorée de minuscules organismes marins, formant des récifs complexes grouillant de vie.</VEE_Coral.description>
+  <VEE_SulfurVent.label>fissure sulfureuse</VEE_SulfurVent.label>
+  <VEE_SulfurVent.description>Une fracture naturelle du sol d'où s'échappent des gaz sulfureux. Le gaz qui en sort pue l'œuf pourri.</VEE_SulfurVent.description>
+  <VEE_DryWheat.label>blé sec</VEE_DryWheat.label>
+  <VEE_DryWheat.description>Une céréale ambrée qui met presque toute une saison de croissance à mûrir. Ce blé a subi la sécheresse trop longtemps et a flétri.</VEE_DryWheat.description>
+  <VEE_Sinkhole.label>doline</VEE_Sinkhole.label>
+  <VEE_Sinkhole.description>Un effondrement soudain du sol formant une fosse profonde et instable, exposant souvent la roche à nu.</VEE_Sinkhole.description>
+  <VEE_DriftwoodChunk.label>bois flotté</VEE_DriftwoodChunk.label>
+  <VEE_DriftwoodChunk.description>Un morceau de bois blanchi par le soleil, poli par les vagues et le temps, échoué ici depuis une origine lointaine et inconnue.</VEE_DriftwoodChunk.description>
+  <VEE_JadeChunk.label>morceau de jadéite</VEE_JadeChunk.label>
+  <VEE_JadeChunk.description>Un morceau de jadéite. Peut être déconstruit pour obtenir du jade.</VEE_JadeChunk.description>
+  <VEE_ObsidianChunk.label>morceau d'obsidienne</VEE_ObsidianChunk.label>
+  <VEE_ObsidianChunk.description>Un morceau d'obsidienne. Peut être déconstruit pour obtenir de l'obsidienne.</VEE_ObsidianChunk.description>
+  <VEE_Cenote.label>cénote</VEE_Cenote.label>
+  <VEE_Cenote.description>Une doline profonde remplie d'eau, creusée dans la pierre. La surface semble calme. À cause de sa profondeur, elle ne peut pas être comblée.</VEE_Cenote.description>
+  <VEE_Cenote_Small.label>petit cénote</VEE_Cenote_Small.label>
+  <VEE_Cenote_Small.description>Une doline profonde remplie d'eau, creusée dans la pierre. La surface semble calme. À cause de sa profondeur, elle ne peut pas être comblée.</VEE_Cenote_Small.description>
+  <VEE_InertPitGate.label>porte de fosse</VEE_InertPitGate.label>
+  <VEE_InertPitGate.description>Un trou énorme et menaçant qui relie la surface à un sombre réseau de grottes souterraines. Il est possible de descendre dans les cavernes en dessous.</VEE_InertPitGate.description>
+  <VEE_MineableComponentSpacer.label>machinerie avancée compactée</VEE_MineableComponentSpacer.label>
+  <VEE_MineableComponentSpacer.description>Des composants électroniques anciens avancés, compactés au fil du temps. Peuvent être minés pour obtenir des composants avancés utiles.</VEE_MineableComponentSpacer.description>
+  <VEE_MineableJadeite.label>jadéite</VEE_MineableJadeite.label>
+  <VEE_MineableJadeite.description>Un minéral silicaté de la famille des pyroxènes, l'une des deux formes du jade.</VEE_MineableJadeite.description>
+  <VEE_SmoothedJadeite.label>jadéite polie</VEE_SmoothedJadeite.label>
+  <VEE_SmoothedJadeite.description>Un minéral silicaté de la famille des pyroxènes, l'une des deux formes du jade.</VEE_SmoothedJadeite.description>
+  <VEE_DenseSnow.label>neige compacte</VEE_DenseSnow.label>
+  <VEE_DenseSnow.description>Une épaisse couche de neige compacte qui gêne les déplacements et étouffe les sons. Peut être minée pour être retirée.</VEE_DenseSnow.description>
+</LanguageData>

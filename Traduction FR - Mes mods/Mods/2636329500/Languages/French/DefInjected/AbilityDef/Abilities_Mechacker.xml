@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_EnableSelfDestruct.label>activer l'autodestruction</VME_EnableSelfDestruct.label>
+  <VME_EnableSelfDestruct.description>Une capacité qui ordonne à une tourelle ou un mécanoïde de s'autodétruire. Le mécapirate peut cibler n'importe quelle tourelle, même ennemie, ainsi que n'importe quel mécanoïde.</VME_EnableSelfDestruct.description>
+</LanguageData>

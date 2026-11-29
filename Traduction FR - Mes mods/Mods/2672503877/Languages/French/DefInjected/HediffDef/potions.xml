@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MHMegaPotion.label>sous l'effet d'une méga potion</MHMegaPotion.label>
+  <MHMegaPotion.labelNoun>méga potion</MHMegaPotion.labelNoun>
+  <MHMegaPotion.description>Soins d'une méga potion.</MHMegaPotion.description>
+  <MHBasicPotion.label>sous l'effet d'une potion</MHBasicPotion.label>
+  <MHBasicPotion.labelNoun>méga potion</MHBasicPotion.labelNoun>
+  <MHBasicPotion.description>Soins d'une potion.</MHBasicPotion.description>
+  <MHArmorskin.label>sous l'effet d'une peau dure</MHArmorskin.label>
+  <MHArmorskin.labelNoun>peau dure</MHArmorskin.labelNoun>
+  <MHArmorskin.description>Défense augmentée par une potion de peau dure.</MHArmorskin.description>
+  <MHMegaArmorskin.label>sous l'effet d'une méga peau dure</MHMegaArmorskin.label>
+  <MHMegaArmorskin.labelNoun>méga peau dure</MHMegaArmorskin.labelNoun>
+  <MHMegaArmorskin.description>Défense augmentée par une potion de méga peau dure.</MHMegaArmorskin.description>
+  <MHCoolDrink.label>a bu une boisson fraîche</MHCoolDrink.label>
+  <MHCoolDrink.description>Rafraîchi par une boisson fraîche.</MHCoolDrink.description>
+  <MHHotDrink.label>a bu une boisson chaude</MHHotDrink.label>
+  <MHHotDrink.description>Réchauffé par une boisson chaude.</MHHotDrink.description>
+  <DashJuice.label>sous l'effet d'un jus d'endurance</DashJuice.label>
+  <DashJuice.labelNoun>jus d'endurance</DashJuice.labelNoun>
+  <DashJuice.description>Atténue la sensation de fatigue et augmente la vitesse de déplacement.</DashJuice.description>
+  <MegaDashJuice.label>sous l'effet d'un méga jus d'endurance</MegaDashJuice.label>
+  <MegaDashJuice.labelNoun>méga jus d'endurance</MegaDashJuice.labelNoun>
+  <MegaDashJuice.description>Permet de courir sans se fatiguer plus longtemps qu'un jus d'endurance normal.</MegaDashJuice.description>
+  <MHDemondrug.label>sous l'effet d'une drogue démoniaque</MHDemondrug.label>
+  <MHDemondrug.labelNoun>drogue démoniaque</MHDemondrug.labelNoun>
+  <MHDemondrug.description>Attaque augmentée par une potion de drogue démoniaque.</MHDemondrug.description>
+  <MHMegaDemondrug.label>sous l'effet d'une méga drogue démoniaque</MHMegaDemondrug.label>
+  <MHMegaDemondrug.labelNoun>méga drogue démoniaque</MHMegaDemondrug.labelNoun>
+  <MHMegaDemondrug.description>Attaque augmentée par une potion de méga drogue démoniaque.</MHMegaDemondrug.description>
+</LanguageData>

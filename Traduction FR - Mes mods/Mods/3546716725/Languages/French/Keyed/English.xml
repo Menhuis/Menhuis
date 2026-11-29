@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WTW_Settings_MapButtonName>Cartes</WTW_Settings_MapButtonName>
+  <WTW_Settings_MutatorsButtonName>Mutateurs</WTW_Settings_MutatorsButtonName>
+  <WTW_Settings_EveryoneLeavingTheMap>Tout le monde</WTW_Settings_EveryoneLeavingTheMap>
+  <WTW_Settings_SelecetedLeavingTheMap>Pions sélectionnés uniquement</WTW_Settings_SelecetedLeavingTheMap>
+  <WTW_Settings_AskingToLeavingTheMap>Demander à chaque fois</WTW_Settings_AskingToLeavingTheMap>
+  <WTW_Settings_CameraFocusesPawns>Pions entrés</WTW_Settings_CameraFocusesPawns>
+  <WTW_Settings_CameraFocusesMapCenter>Centre de la carte</WTW_Settings_CameraFocusesMapCenter>
+  <WTW_Settings_CameraFocusesNothing>Empêcher le déplacement de la caméra</WTW_Settings_CameraFocusesNothing>
+  <WTW_Settings_MapSizeLabel>Taille de la carte</WTW_Settings_MapSizeLabel>
+  <WTW_Settings_EventChanceLabel>Chance d'événement en entrant sur la carte</WTW_Settings_EventChanceLabel>
+  <WTW_Settings_EventChanceDisabledLabel>événements désactivés</WTW_Settings_EventChanceDisabledLabel>
+  <WTW_Settings_EventChancePerMapLabel>Événement garanti toutes les {0} cartes</WTW_Settings_EventChancePerMapLabel>
+  <WTW_Settings_EventChancePerMapDisabledLabel>L'événement garanti toutes les X cartes est désactivé</WTW_Settings_EventChancePerMapDisabledLabel>
+  <WTW_Settings_WhoLeavingTheMapLabel>Qui doit entrer sur la nouvelle case en voyageant ?</WTW_Settings_WhoLeavingTheMapLabel>
+  <WTW_Settings_CameraFocusLabel>Où la caméra doit-elle aller en entrant sur la carte ?</WTW_Settings_CameraFocusLabel>
+  <WTW_Settings_FilteredEventsQuestionLabel>Les événements d'exploration doivent-ils être filtrés ?</WTW_Settings_FilteredEventsQuestionLabel>
+  <WTW_Settings_FilteredEventsLabel>Événements filtrés : seuls les événements de caravane et du monde tenteront de se lancer sur le site d'exploration. Moins de variété, mais plus de stabilité</WTW_Settings_FilteredEventsLabel>
+  <WTW_Settings_UnfilteredEventsLabel>Événements non filtrés : n'importe quel événement du monde tentera de se lancer sur le site d'exploration. Plus de variété, mais peut être bogué</WTW_Settings_UnfilteredEventsLabel>
+  <WTW_Settings_DefaultsButton>Restaurer les valeurs par défaut</WTW_Settings_DefaultsButton>
+  <WTW_Settings_MapMutatorsDescription>Les mutateurs de carte affectent la génération de la carte : par exemple, le mutateur « Grottes » force la présence de grottes. Les sites remarquables d'Odyssey sont aussi des mutateurs.\n\nPar défaut, Walk the World retire toutes les structures en ruine quand vous quittez une carte de site remarquable, pour éviter d'abuser du butin ; c'est considéré comme l'option équitable. Vous pouvez la désactiver si vous le souhaitez, mais cela compte comme de la « triche ».\n\nChoisissez quels mutateurs retirer en quittant une carte de site remarquable. Vous pouvez aussi ajouter des mutateurs moddés pour que les ruines moddées fonctionnent bien avec Walk the World.</WTW_Settings_MapMutatorsDescription>
+  <WTW_Settings_MapMutatorsClearButton>Vider les mutateurs</WTW_Settings_MapMutatorsClearButton>
+  <WTW_Settings_MapMutatorsDefaultButton>Mutateurs par défaut</WTW_Settings_MapMutatorsDefaultButton>
+  <WTW_Settings_MapMutatorsAddButton>Ajouter un mutateur</WTW_Settings_MapMutatorsAddButton>
+  <WTW_Settings_MapMutatorsRemoveDescription>Cliquez sur le bouton ci-dessous pour voir quels mutateurs seront supprimés en partant. Cliquez sur un mutateur pour le retirer de la liste.</WTW_Settings_MapMutatorsRemoveDescription>
+  <WTW_Settings_MapMutatorsRemoveButton>Mutateurs</WTW_Settings_MapMutatorsRemoveButton>
+  <WTW_AbandonExplorationSite>Abandonner ce site ? Vous pourrez revenir plus tard, mais tous les objets laissés ici seront perdus.</WTW_AbandonExplorationSite>
+  <WTW_AbandonImpossibleBecauseOfPawns>Impossible d'abandonner un site où se trouvent des pions !</WTW_AbandonImpossibleBecauseOfPawns>
+  <WTW_WalkTile_Button>Parcourir cette case</WTW_WalkTile_Button>
+  <WTW_WalkTile_Desc>Convertir la caravane de la carte du monde en case d'exploration et parcourir le monde manuellement.</WTW_WalkTile_Desc>
+  <WTW_Settings_LeavingConfirmationMenuLabel>Afficher un aperçu de confirmation en quittant la carte ?</WTW_Settings_LeavingConfirmationMenuLabel>
+  <WTW_TooFarToTakeQuest>Trop loin pour accepter une quête</WTW_TooFarToTakeQuest>
+  <WTW_TakeQuest>Demander une quête</WTW_TakeQuest>
+  <WTW_Settings_ExitMapGrid_Description>La zone de sortie de carte est le contour vert affiché en situation de combat. Quitter la carte par cette zone force le jeu à former une caravane avec les pions en fuite.\nLes zones de sortie sont désactivées sur les sites d'exploration et peuvent aussi l'être sur toutes les autres cartes, faisant du voyage Walk the World le seul moyen de quitter la carte en plein combat.</WTW_Settings_ExitMapGrid_Description>
+  <WTW_Settings_disableExitMapGridLabel>Désactiver la zone de sortie sur toutes les cartes ?</WTW_Settings_disableExitMapGridLabel>
+</LanguageData>

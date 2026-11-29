@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_SpeedBoost.label>accélération</VPE_SpeedBoost.label>
+  <VPE_SpeedBoost.description>Augmente psychiquement les fibres musculaires, ligaments et articulations des jambes du lanceur, triplant sa vitesse de déplacement pendant environ deux minutes, selon sa sensibilité psychique.</VPE_SpeedBoost.description>
+  <VPE_BladeFocus.label>focus de lame</VPE_BladeFocus.label>
+  <VPE_BladeFocus.description>Augmente psychiquement les fibres musculaires, ligaments et articulations des bras du lanceur, doublant sa vitesse d'attaque au corps à corps pendant environ deux minutes, selon sa sensibilité psychique.</VPE_BladeFocus.description>
+  <VPE_FiringFocus.label>focus de tir</VPE_FiringFocus.label>
+  <VPE_FiringFocus.description>Augmente psychiquement les mains, les yeux et la vitesse de réaction du lanceur, réduisant de 80 % le temps de recharge de ses attaques à distance pendant environ deux minutes, selon sa sensibilité psychique.</VPE_FiringFocus.description>
+  <VPE_PowerLeap.label>bond puissant</VPE_PowerLeap.label>
+  <VPE_PowerLeap.description>Renforce considérablement les jambes, les pieds et la colonne du lanceur pour lui permettre de bondir sur de grandes distances et d'atterrir sans blessure ; la distance augmente avec sa sensibilité psychique.</VPE_PowerLeap.description>
+  <VPE_AdrenalineRush.label>montée d'adrénaline</VPE_AdrenalineRush.label>
+  <VPE_AdrenalineRush.description>Provoque psychiquement une montée d'adrénaline chez le lanceur, bloquant toute douleur et améliorant sa vue, son ouïe et ses déplacements. Dure environ trente secondes selon sa sensibilité psychique.</VPE_AdrenalineRush.description>
+  <VPE_ControlledFrenzy.label>frénésie contrôlée</VPE_ControlledFrenzy.label>
+  <VPE_ControlledFrenzy.description>Augmente psychiquement les prouesses et les pulsions meurtrières du lanceur, doublant ses dégâts avec toutes les armes. Chaque victime réduit sa chaleur de 10 et réinitialise la durée de la frénésie.</VPE_ControlledFrenzy.description>
+  <VPE_GuidedShot.label>tir guidé</VPE_GuidedShot.label>
+  <VPE_GuidedShot.description>Projette pendant quelques instants une aura psychique qui permet au lanceur de modifier la trajectoire de ses balles, doublant en pratique la portée de son arme et garantissant chaque tir pendant la durée. La durée dépend de la sensibilité psychique du lanceur.</VPE_GuidedShot.description>
+  <VPE_Beckon.label>appel</VPE_Beckon.label>
+  <VPE_Beckon.description>Ordonne psychiquement à la cible de s'approcher du lanceur.</VPE_Beckon.description>
+  <VPE_Killskip.label>saut meurtrier</VPE_Killskip.label>
+  <VPE_Killskip.description>Se téléporte jusqu'à la cible et porte un coup au corps à corps, affaibli ou renforcé par la compétence de corps à corps du lanceur. Si la cible est tuée, se téléporte gratuitement vers l'ennemi le plus proche et attaque à nouveau, jusqu'à ce qu'il n'y ait plus rien à tuer.</VPE_Killskip.description>
+  <VPE_MassBeckon.label>appel de masse</VPE_MassBeckon.label>
+  <VPE_MassBeckon.description>Ordonne psychiquement aux cibles d'une zone de s'approcher du lanceur.</VPE_MassBeckon.description>
+</LanguageData>

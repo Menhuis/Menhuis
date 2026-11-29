@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_StrengthenFlame.label>renforcer la flamme</VME_StrengthenFlame.label>
+  <VME_StrengthenFlame.description>Une capacité qui enflamme des sources de feu et provoque une explosion. Ne fonctionne que sur les feux sauvages, pas sur les structures de feu artificielles.</VME_StrengthenFlame.description>
+</LanguageData>

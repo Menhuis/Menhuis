@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Rath.label>Rath</Rath.label>
+  <Rath.description>Roi (et reine) des cieux. Une grande wyverne cracheuse de feu aux serres empoisonnées.</Rath.description>
+  <Rath.comps.2.verbProps.0.label>Boule de feu</Rath.comps.2.verbProps.0.label>
+  <Rath.comps.2.verbProps.0.description>Une boule de feu enflammée.</Rath.comps.2.verbProps.0.description>
+  <Rath.tools.0.label>griffe gauche</Rath.tools.0.label>
+  <Rath.tools.1.label>griffe droite</Rath.tools.1.label>
+  <Rath.tools.3.label>tête</Rath.tools.3.label>
+  <Rath.tools.4.label>queue</Rath.tools.4.label>
+  <Rath.verbs.0.label>Boule de feu</Rath.verbs.0.label>
+  <Bazelgeuse.label>Bazelgeuse</Bazelgeuse.label>
+  <Bazelgeuse.description>Une wyverne volante malfaisante qui parcourt le Nouveau Monde à la recherche de proies. Elle répand des écailles explosives sur une large zone pour s'attaquer à tout ce qui est pris dans l'explosion.</Bazelgeuse.description>
+  <Bazelgeuse.comps.2.verbProps.0.label>Écailles explosives</Bazelgeuse.comps.2.verbProps.0.label>
+  <Bazelgeuse.comps.2.verbProps.0.description>Dispersion d'écailles explosives.</Bazelgeuse.comps.2.verbProps.0.description>
+  <Bazelgeuse.tools.0.label>griffe gauche</Bazelgeuse.tools.0.label>
+  <Bazelgeuse.tools.1.label>griffe droite</Bazelgeuse.tools.1.label>
+  <Bazelgeuse.tools.3.label>tête</Bazelgeuse.tools.3.label>
+  <Bazelgeuse.tools.4.label>queue</Bazelgeuse.tools.4.label>
+  <Bazelgeuse.verbs.0.label>Écailles explosives</Bazelgeuse.verbs.0.label>
+  <Legiana.label>Legiana</Legiana.label>
+  <Legiana.description>Le superprédateur des Hauts-Plateaux coralliens, qui se nourrit principalement de Raphinos. Son corps émet un vent glacial qui réduit la capacité de ses proies à s'échapper.</Legiana.description>
+  <Legiana.comps.2.verbProps.0.label>Souffle de glace</Legiana.comps.2.verbProps.0.label>
+  <Legiana.comps.2.verbProps.0.description>Un projectile glacial.</Legiana.comps.2.verbProps.0.description>
+  <Legiana.tools.0.label>griffe gauche</Legiana.tools.0.label>
+  <Legiana.tools.1.label>griffe droite</Legiana.tools.1.label>
+  <Legiana.tools.3.label>tête</Legiana.tools.3.label>
+  <Legiana.tools.4.label>queue</Legiana.tools.4.label>
+  <Legiana.verbs.0.label>Souffle de glace</Legiana.verbs.0.label>
+  <Diablos.label>Diablos</Diablos.label>
+  <Diablos.description>Des wyvernes redoutées comme les tyrans du désert. Extrêmement territoriaux, les Diablos attaquent les intrus avec une agressivité aveugle. Très sensibles au son, peut-être parce qu'ils se déplacent souvent sous le sable. Ils se nourrissent de cactus.</Diablos.description>
+  <Diablos.tools.0.label>griffe gauche</Diablos.tools.0.label>
+  <Diablos.tools.1.label>griffe droite</Diablos.tools.1.label>
+  <Diablos.tools.3.label>cornes</Diablos.tools.3.label>
+  <Diablos.tools.4.label>queue</Diablos.tools.4.label>
+  <Paolumu.label>Paolumu</Paolumu.label>
+  <Paolumu.description>Les Paolumu se régalent des œufs des Hauts-Plateaux coralliens. Ils se propulsent dans les airs grâce à des poches particulières de leur corps et attaquent avec leur queue extrêmement dure.</Paolumu.description>
+  <Paolumu.tools.0.label>griffe gauche</Paolumu.tools.0.label>
+  <Paolumu.tools.1.label>griffe droite</Paolumu.tools.1.label>
+  <Paolumu.tools.3.label>tête</Paolumu.tools.3.label>
+  <Paolumu.tools.4.label>queue</Paolumu.tools.4.label>
+  <Nargacuga.label>Nargacuga</Nargacuga.label>
+  <Nargacuga.description>Une wyverne à l'évolution unique qui vit dans la forêt. Elle se cache dans l'ombre et traque sournoisement ses proies avec une vitesse et une ténacité terrifiantes. Sa queue unique peut abattre un monstre de taille moyenne d'un seul coup.</Nargacuga.description>
+  <Nargacuga.tools.0.label>griffe gauche</Nargacuga.tools.0.label>
+  <Nargacuga.tools.1.label>griffe droite</Nargacuga.tools.1.label>
+  <Nargacuga.tools.3.label>tête</Nargacuga.tools.3.label>
+  <Nargacuga.tools.4.label>queue</Nargacuga.tools.4.label>
+  <Tigrex.label>Tigrex</Tigrex.label>
+  <Tigrex.description>Une wyverne à l'évolution unique qui vit dans la forêt. Elle se cache dans l'ombre et traque sournoisement ses proies avec une vitesse et une ténacité terrifiantes. Sa queue unique peut abattre un monstre de taille moyenne d'un seul coup.</Tigrex.description>
+  <Tigrex.tools.0.label>griffe gauche</Tigrex.tools.0.label>
+  <Tigrex.tools.1.label>griffe droite</Tigrex.tools.1.label>
+  <Tigrex.tools.3.label>tête</Tigrex.tools.3.label>
+  <Tigrex.tools.4.label>queue</Tigrex.tools.4.label>
+</LanguageData>

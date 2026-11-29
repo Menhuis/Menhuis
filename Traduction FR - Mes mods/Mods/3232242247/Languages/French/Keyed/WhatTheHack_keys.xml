@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SD_Reason_Downed>Impossible d'activer Search and Destroy pour un pion à terre.</SD_Reason_Downed>
+  <SD_Reason_Animal>Impossible d'activer Search and Destroy pour un animal non dressé.</SD_Reason_Animal>
+  <SD_Gizmo_Melee_Label>Recherche et destruction (c)</SD_Gizmo_Melee_Label>
+  <SD_Gizmo_Melee_Description>Activer la recherche et destruction pour un pion de corps à corps.</SD_Gizmo_Melee_Description>
+  <SD_Gizmo_Ranged_Label>Recherche et destruction (d)</SD_Gizmo_Ranged_Label>
+  <SD_Gizmo_Ranged_Description>Activer la recherche et destruction pour un pion à distance.</SD_Gizmo_Ranged_Description>
+</LanguageData>

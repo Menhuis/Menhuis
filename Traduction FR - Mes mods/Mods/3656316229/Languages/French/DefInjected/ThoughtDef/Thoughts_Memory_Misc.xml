@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_SulfuricWater.stages.0.label>eau sulfureuse</VEE_SulfuricWater.stages.0.label>
+  <VEE_SulfuricWater.stages.0.description>L'odeur d'œuf pourri de cette eau rance est insupportable.</VEE_SulfuricWater.stages.0.description>
+  <VEE_RottenStench.stages.0.label>puanteur putride</VEE_RottenStench.stages.0.label>
+  <VEE_RottenStench.stages.0.description>Toute la région pue.</VEE_RottenStench.stages.0.description>
+  <VEE_IrradiatedWater.stages.0.label>eau irradiée</VEE_IrradiatedWater.stages.0.label>
+  <VEE_IrradiatedWater.stages.0.description>Je sens mes cellules hurler de douleur.</VEE_IrradiatedWater.stages.0.description>
+  <VEE_DustStorm.stages.0.label>tempête de poussière</VEE_DustStorm.stages.0.label>
+  <VEE_DustStorm.stages.0.description>Cette poussière s'infiltre partout !</VEE_DustStorm.stages.0.description>
+  <VEE_Quicksand.stages.0.label>traverse des sables mouvants</VEE_Quicksand.stages.0.label>
+  <VEE_Quicksand.stages.0.description>C'est comme avancer dans de la mélasse...</VEE_Quicksand.stages.0.description>
+</LanguageData>

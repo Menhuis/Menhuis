@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Anonymity.label>anonymat</VME_Anonymity.label>
+  <VME_Anonymity.description>L'anonymat reflète à quel point une personne considère son identité et sa personnalité comme secrètes. Un pion ayant cette croyance est plus heureux quand il est élevé et malheureux quand il s'épuise. L'anonymat remonte lentement avec le temps ; toute interaction sociale ou tout trait du visage exposé le fait baisser.</VME_Anonymity.description>
+  <VME_Corruption.label>corruption</VME_Corruption.label>
+  <VME_Corruption.description>La corruption reflète le désir d'une personne de céder aux pulsions sombres, occultes, voire violentes, profondément ancrées en elle ; un pion légèrement corrompu ne peut pas perdre de certitude idéologique. La corruption diminue lentement chaque jour, mais peut être stoppée par des obélisques proches et augmentée par des rituels d'incantation. À 100 de corruption, un pion fait immédiatement une crise mentale, et à 0, il se laisse facilement convertir à n'importe quelle autre idéoreligion</VME_Corruption.description>
+</LanguageData>

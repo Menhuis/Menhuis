@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Traitor.description>Espèce de sale tricheur, arrête de regarder derrière le rideau !</Traitor.description>
+  <Traitor.label>traître</Traitor.label>
+  <MightJoin.description>pourrait rejoindre</MightJoin.description>
+  <MightJoin.label>pourrait rejoindre</MightJoin.label>
+  <VEE_SunSickness.label>mal solaire</VEE_SunSickness.label>
+  <VEE_SunSickness.description>Graves lésions cellulaires et cloques causées par une exposition sans protection aux radiations solaires. La guérison est extrêmement lente et laisse la peau très sensible pendant des jours.</VEE_SunSickness.description>
+  <VEE_SunSickness.stages.0.label>initial</VEE_SunSickness.stages.0.label>
+  <VEE_SunSickness.stages.1.label>mineur</VEE_SunSickness.stages.1.label>
+  <VEE_SunSickness.stages.2.label>modéré</VEE_SunSickness.stages.2.label>
+  <VEE_SunSickness.stages.3.label>grave</VEE_SunSickness.stages.3.label>
+  <VEE_SunSickness.stages.4.label>extrême</VEE_SunSickness.stages.4.label>
+  <VEE_LongNight.label>longue nuit</VEE_LongNight.label>
+  <VEE_LongNight.description>L'entité céleste émet une puissante résonance cosmique. Les êtres organiques se fatiguent bien plus vite que la normale, et leur sensibilité psychique est dangereusement amplifiée.</VEE_LongNight.description>
+  <VEE_BloomPsychicSensitivity.label>floraison psychique</VEE_BloomPsychicSensitivity.label>
+  <VEE_BloomPsychicSensitivity.description>Les lotus psychiques transforment la flore voisine en variantes éclatantes venues d'ailleurs, et la sensibilité psychique ambiante de tous les habitants de la région a doublé.</VEE_BloomPsychicSensitivity.description>
+  <VEE_PsychicRelaxationHediff.label>détente psychique</VEE_PsychicRelaxationHediff.label>
+  <VEE_PsychicRelaxationHediff.description>Un lointain moteur de joie a envoyé des vibrations psychiques qui ont déferlé sur la région, résonnant tout particulièrement avec l'esprit d'une certaine catégorie de personnes.</VEE_PsychicRelaxationHediff.description>
+  <VEE_PsychicOverdriveHediff.label>surrégime psychique</VEE_PsychicOverdriveHediff.label>
+  <VEE_PsychicOverdriveHediff.description>Une vague d'énergie psychique a déferlé sur la colonie, résonnant tout particulièrement avec l'esprit de certains de vos colons !</VEE_PsychicOverdriveHediff.description>
+  <VEE_PsychicHumHediff.label>bourdonnement psychique</VEE_PsychicHumHediff.label>
+  <VEE_PsychicHumHediff.description>Un étrange bourdonnement psychique discordant vibre dans l'esprit de certaines personnes, apparemment choisies au hasard.</VEE_PsychicHumHediff.description>
+</LanguageData>

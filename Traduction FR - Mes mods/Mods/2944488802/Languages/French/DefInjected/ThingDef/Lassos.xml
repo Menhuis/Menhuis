@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AM_LassoCloth.label>Lasso</AM_LassoCloth.label>
+  <AM_LassoCloth.description>Un lasso en tissu qui peut tirer des ennemis à portée de corps à corps depuis une certaine distance, ou mettre des alliés hors de danger.</AM_LassoCloth.description>
+  <AM_LassoDevilstrand.label>Lasso en soie du diable</AM_LassoDevilstrand.label>
+  <AM_LassoDevilstrand.description>Un lasso en soie du diable qui peut tirer des ennemis à portée de corps à corps depuis une certaine distance, ou mettre des alliés hors de danger.\nPortée supérieure à celle d'un lasso normal.</AM_LassoDevilstrand.description>
+  <AM_LassoHyperwave.label>Lasso en hypertissu</AM_LassoHyperwave.label>
+  <AM_LassoHyperwave.description>Un lasso en hypertissu qui peut tirer des ennemis à portée de corps à corps depuis une certaine distance, ou mettre des alliés hors de danger.\nPortée supérieure à celle d'un lasso en soie du diable.</AM_LassoHyperwave.description>
+</LanguageData>

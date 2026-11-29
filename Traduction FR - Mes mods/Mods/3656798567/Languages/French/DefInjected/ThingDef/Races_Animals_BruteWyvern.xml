@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Barroth.label>Barroth</Barroth.label>
+  <Barroth.description>Les Barroth recherchent les fourmis, leur en-cas favori, et marquent leur territoire avec de la boue. Ils attaquent leurs rivaux par une charge dévastatrice.</Barroth.description>
+  <Barroth.comps.2.verbProps.0.label>Boue</Barroth.comps.2.verbProps.0.label>
+  <Barroth.comps.2.verbProps.0.description>Des boules de boue qui ralentissent la cible.</Barroth.comps.2.verbProps.0.description>
+  <Barroth.tools.0.label>pied gauche</Barroth.tools.0.label>
+  <Barroth.tools.1.label>pied droit</Barroth.tools.1.label>
+  <Barroth.tools.3.label>tête</Barroth.tools.3.label>
+  <Barroth.verbs.0.label>Boue</Barroth.verbs.0.label>
+  <Deviljho.label>Deviljho</Deviljho.label>
+  <Deviljho.description>À cause de son métabolisme accéléré, le Deviljho doit sans cesse chercher des proies. Extrêmement violent, il saisit les grands monstres dans sa puissante gueule et les secoue en tous sens.</Deviljho.description>
+  <Deviljho.tools.0.label>pied gauche</Deviljho.tools.0.label>
+  <Deviljho.tools.1.label>pied droit</Deviljho.tools.1.label>
+  <Deviljho.tools.3.label>tête</Deviljho.tools.3.label>
+  <Jyuratodus.label>Jyuratodus</Jyuratodus.label>
+  <Jyuratodus.description>Une grande wyverne-poisson qui vit dans les marais. Elle utilise la boue pour capturer ses proies et se bat avec d'autres monstres pour son territoire.</Jyuratodus.description>
+  <Jyuratodus.comps.2.verbProps.0.label>Boue</Jyuratodus.comps.2.verbProps.0.label>
+  <Jyuratodus.comps.2.verbProps.0.description>Des boules de boue qui ralentissent la cible.</Jyuratodus.comps.2.verbProps.0.description>
+  <Jyuratodus.tools.0.label>pied gauche</Jyuratodus.tools.0.label>
+  <Jyuratodus.tools.1.label>pied droit</Jyuratodus.tools.1.label>
+  <Jyuratodus.tools.3.label>tête</Jyuratodus.tools.3.label>
+  <Jyuratodus.verbs.0.label>Boue</Jyuratodus.verbs.0.label>
+  <Plesioth.label>Plesioth</Plesioth.label>
+  <Plesioth.description>Les Plesioth sont des monstres bipèdes à la morphologie de wyverne. Ils ont des pieds palmés, une queue en forme de pagaie et sont couverts d'écailles brillantes de poisson. Leur gueule est garnie de dents de requin et leurs yeux brillent d'un jaune vif. Leur tête et leur dos portent de grandes nageoires qu'ils peuvent replier à volonté.</Plesioth.description>
+  <Plesioth.tools.0.label>pied gauche</Plesioth.tools.0.label>
+  <Plesioth.tools.1.label>pied droit</Plesioth.tools.1.label>
+  <Plesioth.tools.3.label>tête</Plesioth.tools.3.label>
+  <Plesioth.tools.4.label>coup de hanche</Plesioth.tools.4.label>
+  <Lavasioth.label>Lavasioth</Lavasioth.label>
+  <Lavasioth.description>Les Lavasioth se servent de lave en fusion comme armure. Extrêmement agressifs, ils attaquent sans distinction jusqu'à ce que la menace soit éliminée.</Lavasioth.description>
+  <Lavasioth.comps.2.verbProps.0.label>Boule de feu</Lavasioth.comps.2.verbProps.0.label>
+  <Lavasioth.comps.2.verbProps.0.description>Une boule de feu enflammée.</Lavasioth.comps.2.verbProps.0.description>
+  <Lavasioth.tools.0.label>pied gauche</Lavasioth.tools.0.label>
+  <Lavasioth.tools.1.label>pied droit</Lavasioth.tools.1.label>
+  <Lavasioth.tools.3.label>tête</Lavasioth.tools.3.label>
+  <Lavasioth.verbs.0.label>Boule de feu</Lavasioth.verbs.0.label>
+  <Anjanath.label>Anjanath</Anjanath.label>
+  <Anjanath.description>L'Anjanath patrouille la forêt à la recherche de son repas favori, l'Aptonoth. Ce monstre belliqueux attaque n'importe quoi sans la moindre provocation.</Anjanath.description>
+  <Anjanath.comps.2.verbProps.0.label>Boule de feu</Anjanath.comps.2.verbProps.0.label>
+  <Anjanath.comps.2.verbProps.0.description>Une boule de feu enflammée.</Anjanath.comps.2.verbProps.0.description>
+  <Anjanath.tools.0.label>pied gauche</Anjanath.tools.0.label>
+  <Anjanath.tools.1.label>pied droit</Anjanath.tools.1.label>
+  <Anjanath.tools.3.label>tête</Anjanath.tools.3.label>
+  <Anjanath.verbs.0.label>Boule de feu</Anjanath.verbs.0.label>
+  <Glavenus.label>Glavenus</Glavenus.label>
+  <Glavenus.description>Le Glavenus est une grande wyverne brute aux écailles rouge sombre. Deux rangées de plaques osseuses bleues courent le long de son dos, des yeux jusqu'à la queue. Son ventre est plutôt crème. Sa principale caractéristique est son énorme queue en forme d'épée.</Glavenus.description>
+  <Glavenus.comps.2.verbProps.0.label>Boule de feu</Glavenus.comps.2.verbProps.0.label>
+  <Glavenus.comps.2.verbProps.0.description>Une boule de feu enflammée.</Glavenus.comps.2.verbProps.0.description>
+  <Glavenus.tools.0.label>pied gauche</Glavenus.tools.0.label>
+  <Glavenus.tools.1.label>pied droit</Glavenus.tools.1.label>
+  <Glavenus.tools.3.label>tête</Glavenus.tools.3.label>
+  <Glavenus.tools.4.label>queue</Glavenus.tools.4.label>
+  <Glavenus.verbs.0.label>Boule de feu</Glavenus.verbs.0.label>
+  <Banbaro.label>Banbaro</Banbaro.label>
+  <Banbaro.description>Le Banbaro est une grande wyverne brute massive. La majeure partie de son corps est couverte d'une épaisse fourrure blanche, avec des écailles grises sur la tête, les pattes et les bras. Ses cornes géantes sont sa caractéristique principale : épaisses et rosées, elles se terminent par de larges bois semblables à ceux d'un élan.</Banbaro.description>
+  <Banbaro.tools.1.label>tête</Banbaro.tools.1.label>
+  <Brachydios.label>Brachydios</Brachydios.label>
+  <Brachydios.description>Cette wyverne brute bleu marine utilise sa salive pour activer la bave collante qui recouvre ses bras massifs, la rendant hautement explosive.</Brachydios.description>
+  <Brachydios.tools.1.label>tête</Brachydios.tools.1.label>
+  <Brachydios.tools.2.label>bras gauche</Brachydios.tools.2.label>
+  <Brachydios.tools.3.label>bras droit</Brachydios.tools.3.label>
+</LanguageData>

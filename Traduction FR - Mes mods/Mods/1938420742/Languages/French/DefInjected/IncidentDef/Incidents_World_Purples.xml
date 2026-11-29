@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_Whiteout.label>blizzard</VEE_Whiteout.label>
+  <VEE_Scorch.label>fournaise</VEE_Scorch.label>
+  <VEE_LongNight.label>longue nuit</VEE_LongNight.label>
+  <VEE_PsychicBloom.label>floraison psychique</VEE_PsychicBloom.label>
+  <VEE_PsychicRain.label>pluie psychique</VEE_PsychicRain.label>
+  <VEE_PsychicRain.letterLabel>Pluie psychique</VEE_PsychicRain.letterLabel>
+  <VEE_PsychicRain.letterText>Une dangereuse entité psychique a provoqué une perturbation au niveau subatomique, qui résonne dans toutes les particules de l'atmosphère.\n\nUne pluie surnaturelle apparemment sans fin a commencé, altérant la composition même du temps. Toute personne ou créature qui n'est pas sous un toit vieillira beaucoup plus vite.\n\nElle durera d'une saison à plusieurs années.</VEE_PsychicRain.letterText>
+</LanguageData>

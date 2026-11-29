@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_BrambleMaze.label>labyrinthe de ronces</VPE_BrambleMaze.label>
+  <VPE_BrambleMaze.description>Imprègne une zone fertile d'énergie vitale chaotique, y faisant pousser des ronces qui fanent au bout de 12 heures.</VPE_BrambleMaze.description>
+  <VPE_CropBurst.label>explosion de cultures</VPE_CropBurst.label>
+  <VPE_CropBurst.description>Imprègne une zone fertile d'énergie vitale, y faisant pousser des cultures plantables dont la croissance dépend de la sensibilité psychique du lanceur.</VPE_CropBurst.description>
+  <VPE_WordofAnimals.label>parole des animaux</VPE_WordofAnimals.label>
+  <VPE_WordofAnimals.description>Apaise un animal grâce à la suggestion psychique, soit en calmant un animal enragé, soit en l'apprivoisant. Selon la sensibilité psychique du lanceur et la taille de l'animal, le psysort peut se retourner contre lui et rendre l'animal enragé.</VPE_WordofAnimals.description>
+  <VPE_ManhunterPulse.label>impulsion de rage animale</VPE_ManhunterPulse.label>
+  <VPE_ManhunterPulse.description>Plonge les animaux d'une grande zone dans une rage meurtrière pendant une minute grâce à une impulsion psychique. Considéré comme une déclaration de guerre si cela affecte les animaux d'une caravane.</VPE_ManhunterPulse.description>
+  <VPE_TreeSprout.label>pousse d'arbres</VPE_TreeSprout.label>
+  <VPE_TreeSprout.description>Imprègne une zone fertile d'une puissante énergie vitale, y faisant pousser des arbres indigènes adultes. Le rayon effectif dépend de la sensibilité psychique, jusqu'à 8 cases maximum.</VPE_TreeSprout.description>
+  <VPE_ShieldAnimals.label>protéger les animaux</VPE_ShieldAnimals.label>
+  <VPE_ShieldAnimals.description>Génère sur tous les animaux de la colonie à portée des portes de saut sphériques qui envoient au loin tous les projectiles entrants et sortants au niveau du sol. Les personnes et les objets ne sont pas affectés ; la durée dépend de la sensibilité psychique du lanceur.</VPE_ShieldAnimals.description>
+  <VPE_AnimalAllies.label>alliés animaux</VPE_AnimalAllies.label>
+  <VPE_AnimalAllies.description>Imprègne une grande zone d'une force vitale harmonique qui influence le comportement des animaux, les poussant à attaquer les ennemis du lanceur pendant une durée qui dépend de leur sensibilité psychique.</VPE_AnimalAllies.description>
+  <VPE_Shrineshield.label>bouclier sacré</VPE_Shrineshield.label>
+  <VPE_Shrineshield.description>Génère sur un sanctuaire naturel une porte de saut sphérique qui envoie au loin tous les projectiles entrants et sortants, obus de mortier compris. Les personnes et les objets ne sont pas affectés ; la taille de la sphère dépend de celle du sanctuaire, et la durée de la sensibilité psychique du lanceur.</VPE_Shrineshield.description>
+  <VPE_EssenceTransfer.label>transfert d'essence</VPE_EssenceTransfer.label>
+  <VPE_EssenceTransfer.description>Insuffle la force vitale d'une autre personne proche dans un animal de la colonie, les liant et plongeant le lanceur dans le coma. Si la personne liée meurt, l'animal lié ira à ses côtés et lui transférera sa propre essence vitale harmonisée, mourant une fois le transfert terminé. Si l'animal lié meurt en premier, l'effet est perdu ; il ne peut y avoir qu'un lien à la fois.</VPE_EssenceTransfer.description>
+  <VPE_SummonPack.label>invoquer une meute</VPE_SummonPack.label>
+  <VPE_SummonPack.description>Envoie une impulsion de force vitale dans la région, provoquant une agressivité territoriale chez de nombreux animaux qui apparaîtront pour défendre la colonie. Une fois tous les envahisseurs vaincus, les animaux rentreront chez eux. La puissance relative des créatures invoquées dépend de la sensibilité psychique du lanceur.</VPE_SummonPack.description>
+</LanguageData>

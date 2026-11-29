@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_Burden.label>fardeau</VPE_Burden.label>
+  <VPE_Burden.description>Ralentit brièvement la cible en inhibant l'activité motrice du cerveau. Considéré comme une action hostile ; dépend de la sensibilité psychique de la cible.</VPE_Burden.description>
+  <VPE_Stun.label>étourdissement</VPE_Stun.label>
+  <VPE_Stun.description>Perturbe momentanément les fonctions motrices du cerveau de la cible, l'empêchant de bouger. Dure quelques secondes ; considéré comme une action hostile.</VPE_Stun.description>
+  <VPE_PsychicShock.label>choc psychique</VPE_PsychicShock.label>
+  <VPE_PsychicShock.description>Choque psychiquement l'esprit de la cible avec des images chaotiques, bloquant toute perception cohérente et la plongeant dans un état de choc psychique. Risque de lésions cérébrales ; ouvertement hostile.</VPE_PsychicShock.description>
+  <VPE_NeuralHeatDump.label>déversement de chaleur neurale</VPE_NeuralHeatDump.label>
+  <VPE_NeuralHeatDump.description>Déverse instantanément toute votre chaleur neurale dans un allié conscient. Effet secondaire : la cible tombe dans un coma invalidant mais sans danger pendant environ une journée. La cible doit accepter activement l'invasion psychique, donc seuls des alliés conscients peuvent être ciblés.</VPE_NeuralHeatDump.description>
+  <VPE_Berserk.label>berserk</VPE_Berserk.label>
+  <VPE_Berserk.description>Provoque une psychose berserk dans l'esprit de la cible, qui attaque tous ceux qui l'entourent. Elle retrouve la raison après 15 secondes, selon sa sensibilité psychique.</VPE_Berserk.description>
+  <VPE_AggressiveHeatDump.label>déversement de chaleur agressif</VPE_AggressiveHeatDump.label>
+  <VPE_AggressiveHeatDump.description>Déverse instantanément toute votre chaleur neurale dans une cible, qui explose avec une zone d'effet proportionnelle à la chaleur perdue. Une belle déclaration de guerre.</VPE_AggressiveHeatDump.description>
+  <VPE_BerserkPulse.label>impulsion berserk</VPE_BerserkPulse.label>
+  <VPE_BerserkPulse.description>Génère une vague de rage incontrôlable chez tous ceux qui sont près du point ciblé. Considéré comme un acte d'agression manifeste ; dure plusieurs secondes.</VPE_BerserkPulse.description>
+  <VPE_PsychicDrone.label>onde psychique</VPE_PsychicDrone.label>
+  <VPE_PsychicDrone.description>Crée autour du lanceur une énorme aura d'onde psychique réglée sur les ennemis, qui les rend fréquemment fous jusqu'à ce qu'ils surmontent leur crise. La durée dépend de la sensibilité psychique du lanceur.</VPE_PsychicDrone.description>
+  <VPE_NeuralHeatDetonation.label>détonation de chaleur neurale</VPE_NeuralHeatDetonation.label>
+  <VPE_NeuralHeatDetonation.description>Déverse efficacement mais sans distinction toute la chaleur neurale du lanceur dans une explosion à distance de lui, dont la taille dépend de la chaleur perdue.</VPE_NeuralHeatDetonation.description>
+  <VPE_Neuroquake.label>neuroséisme</VPE_Neuroquake.label>
+  <VPE_Neuroquake.description>Trouve une discontinuité dans le champ psychique et la déplie, libérant une énorme quantité d'énergie psychique. Toutes les créatures à portée mais hors du cercle intérieur de sécurité deviennent violemment folles. Le lancement nécessite 12 secondes de méditation, après quoi le lanceur tombe dans un coma psychique. Les échos troublants du neuroséisme infligeront de la douleur à tous à des kilomètres à la ronde, avec des conséquences diplomatiques auprès de toutes les factions.</VPE_Neuroquake.description>
+</LanguageData>

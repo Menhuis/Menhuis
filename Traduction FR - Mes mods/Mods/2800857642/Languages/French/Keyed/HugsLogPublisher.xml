@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HugsLogPublisher.shareBtnDescr>Envoyer le fichier journal et obtenir un lien à partager</HugsLogPublisher.shareBtnDescr>
+  <HugsLogPublisher.compactLogMessageStacktraces>Piles d'appels compactes</HugsLogPublisher.compactLogMessageStacktraces>
+  <HugsLogPublisher.compactLogMessageStacktraces_tip>[Expérimental] Si activé, l'envoi tentera de raccourcir la pile d'appels de chaque message du journal, ne gardant que l'endroit de l'appel. Réduit fortement la taille du fichier journal.</HugsLogPublisher.compactLogMessageStacktraces_tip>
+  <HugsLogPublisher.alternativePlatform>Utiliser un service de partage alternatif</HugsLogPublisher.alternativePlatform>
+  <HugsLogPublisher.alternativePlatform_tip>Utiliser une plateforme en ligne alternative (paste.gg) comme destination. Utile si GitHub ne fonctionne pas.</HugsLogPublisher.alternativePlatform_tip>
+  <HugsLogPublisher.usePreviousLog>Utiliser le fichier journal précédent</HugsLogPublisher.usePreviousLog>
+  <HugsLogPublisher.usePreviousLog_tip>Au lieu d'envoyer le fichier journal actuel, envoyer celui de la session de jeu précédente. Utile si le jeu s'est fermé ou a planté.</HugsLogPublisher.usePreviousLog_tip>
+  <HugsLogPublisher.errorTryAlternativePlatformHint>Échec de l'envoi. Le partage via GitHub semble indisponible. Vous pouvez réessayer avec un service de partage alternatif (paste.gg) en cliquant sur « Réessayer » ci-dessous.</HugsLogPublisher.errorTryAlternativePlatformHint>
+  <HugsLogPublisher.githubToken>Jeton d'accès GitHub</HugsLogPublisher.githubToken>
+  <HugsLogPublisher.githubToken_tip>Publie les journaux sur votre propre compte GitHub s'il est défini. Collez un jeton depuis GitHub &gt; Settings &gt; Developer Settings &gt; Personal access tokens. Laissez vide pour publier sur le compte public HugsLib.\n\nLes journaux publiés sur votre compte ne peuvent être consultés par d'autres que via un lien.</HugsLogPublisher.githubToken_tip>
+</LanguageData>

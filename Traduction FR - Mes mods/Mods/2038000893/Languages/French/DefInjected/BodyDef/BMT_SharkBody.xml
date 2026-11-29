@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_SharkBody.label>poisson</BMT_SharkBody.label>
+  <BMT_SharkBody.corePart.parts.0.parts.0.customLabel>nageoire caudale</BMT_SharkBody.corePart.parts.0.parts.0.customLabel>
+  <BMT_SharkBody.corePart.parts.4.customLabel>branchie gauche</BMT_SharkBody.corePart.parts.4.customLabel>
+  <BMT_SharkBody.corePart.parts.5.customLabel>branchie droite</BMT_SharkBody.corePart.parts.5.customLabel>
+  <BMT_SharkBody.corePart.parts.6.customLabel>rein gauche</BMT_SharkBody.corePart.parts.6.customLabel>
+  <BMT_SharkBody.corePart.parts.7.customLabel>rein droit</BMT_SharkBody.corePart.parts.7.customLabel>
+  <BMT_SharkBody.corePart.parts.9.parts.1.customLabel>œil gauche</BMT_SharkBody.corePart.parts.9.parts.1.customLabel>
+  <BMT_SharkBody.corePart.parts.9.parts.2.customLabel>œil droit</BMT_SharkBody.corePart.parts.9.parts.2.customLabel>
+  <BMT_SharkBody.corePart.parts.10.customLabel>nageoire pectorale gauche</BMT_SharkBody.corePart.parts.10.customLabel>
+  <BMT_SharkBody.corePart.parts.11.customLabel>nageoire pectorale droite</BMT_SharkBody.corePart.parts.11.customLabel>
+  <BMT_SharkBody.corePart.parts.12.customLabel>nageoire pelvienne gauche</BMT_SharkBody.corePart.parts.12.customLabel>
+  <BMT_SharkBody.corePart.parts.13.customLabel>nageoire pelvienne droite</BMT_SharkBody.corePart.parts.13.customLabel>
+  <BMT_SharkBody.corePart.parts.14.customLabel>première nageoire dorsale</BMT_SharkBody.corePart.parts.14.customLabel>
+  <BMT_SharkBody.corePart.parts.15.customLabel>seconde nageoire dorsale</BMT_SharkBody.corePart.parts.15.customLabel>
+  <BMT_SharkBody.corePart.parts.16.customLabel>nageoire anale</BMT_SharkBody.corePart.parts.16.customLabel>
+</LanguageData>

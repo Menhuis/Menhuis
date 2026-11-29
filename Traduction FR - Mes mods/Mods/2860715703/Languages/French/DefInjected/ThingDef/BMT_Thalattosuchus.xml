@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Thalattosuchus.label>thalattosuchien</BMT_Thalattosuchus.label>
+  <BMT_Thalattosuchus.description>De taille comparable aux crocodiliens modernes, cette espèce avait cependant un corps profilé et doté de nageoires, adapté au large. Comme beaucoup d'autres prédateurs aquatiques, il possédait des « glandes à sel » qui lui permettaient de filtrer le sel de l'eau ingérée et de ses proies salées.\n\nNom scientifique : Metriorhynchus brevirostris</BMT_Thalattosuchus.description>
+  <BMT_Thalattosuchus.tools.0.label>dents</BMT_Thalattosuchus.tools.0.label>
+  <BMT_Thalattosuchus.tools.1.label>tête</BMT_Thalattosuchus.tools.1.label>
+  <BMT_EggThalattosuchusFertilized.label>œuf de thalattosuchien (féc.)</BMT_EggThalattosuchusFertilized.label>
+  <BMT_EggThalattosuchusFertilized.description>Un œuf de thalattosuchien fécondé. Si tout se passe bien, il devrait éclore et donner un bébé thalattosuchien. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_EggThalattosuchusFertilized.description>
+  <BMT_EggThalattosuchusUnfertilized.label>œuf de thalattosuchien (non féc.)</BMT_EggThalattosuchusUnfertilized.label>
+  <BMT_EggThalattosuchusUnfertilized.description>Un œuf de thalattosuchien non fécondé. Il peut être mangé cru, mais il est bien, bien meilleur cuit.</BMT_EggThalattosuchusUnfertilized.description>
+</LanguageData>

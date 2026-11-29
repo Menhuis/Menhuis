@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_Bullet_ChargeRifle_Homing.label>tir à charge à tête chercheuse</VWE_Bullet_ChargeRifle_Homing.label>
+  <VWE_Bullet_ChargeLance_Homing.label>tir de lance à charge à tête chercheuse</VWE_Bullet_ChargeLance_Homing.label>
+  <VWE_Bullet_ChargePistol_Homing.label>tir de pistolet à charge à tête chercheuse</VWE_Bullet_ChargePistol_Homing.label>
+  <VWE_Bullet_ChargeShotgun_Homing.label>décharge de fusil à pompe à charge à tête chercheuse</VWE_Bullet_ChargeShotgun_Homing.label>
+  <VWE_Bullet_ChargeSMG_Homing.label>tir de pistolet-mitrailleur à charge à tête chercheuse</VWE_Bullet_ChargeSMG_Homing.label>
+  <VWE_Bullet_ChargeLMG_Homing.label>tir de blaster à charge à tête chercheuse</VWE_Bullet_ChargeLMG_Homing.label>
+  <VWE_Bullet_ChargeMinigun_Homing.label>tir de blaster à charge lourd à tête chercheuse</VWE_Bullet_ChargeMinigun_Homing.label>
+</LanguageData>

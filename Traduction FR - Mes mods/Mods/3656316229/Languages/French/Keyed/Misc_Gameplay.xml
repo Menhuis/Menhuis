@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_MineralDevoid>dépourvu de {MINERAL_label}</VEE_MineralDevoid>
+  <VEE_MineralDevoidDescription>Cette zone ne contient aucun gisement de {MINERAL_label}. Les autres minerais sont en revanche deux fois plus fréquents.</VEE_MineralDevoidDescription>
+  <VEE_LetterLabelTornado>Une tornade touche le sol !</VEE_LetterLabelTornado>
+  <VEE_LetterTornado>Une tornade dangereuse et très destructrice s'est formée et fond sur la colonie ! Impossible de s'en débarrasser, alors accrochez-vous et préparez-vous à l'affronter !</VEE_LetterTornado>
+</LanguageData>

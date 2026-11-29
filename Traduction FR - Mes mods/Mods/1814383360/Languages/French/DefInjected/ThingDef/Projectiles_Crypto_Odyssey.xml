@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_Cryptobullet.label>balle cryogénique</VWE_Cryptobullet.label>
+  <VWE_Cryptobullet_Revolver.label>balle de revolver cryogénique</VWE_Cryptobullet_Revolver.label>
+  <VWE_Cryptobullet_BoltActionRifle.label>balle de fusil à verrou cryogénique</VWE_Cryptobullet_BoltActionRifle.label>
+  <VWE_Cryptobullet_HeavySMG.label>balle de pistolet-mitrailleur lourd cryogénique</VWE_Cryptobullet_HeavySMG.label>
+  <VWE_Cryptobullet_LMG.label>balle de mitrailleuse légère cryogénique</VWE_Cryptobullet_LMG.label>
+  <VWE_Cryptobullet_AssaultRifle.label>balle de fusil d'assaut cryogénique</VWE_Cryptobullet_AssaultRifle.label>
+  <VWE_Cryptobullet_SniperRifle.label>balle de fusil de sniper cryogénique</VWE_Cryptobullet_SniperRifle.label>
+  <VWE_Cryptobullet_Minigun.label>balle de minigun cryogénique</VWE_Cryptobullet_Minigun.label>
+  <VWE_Cryptobullet_HandCannon.label>balle de revolver lourd cryogénique</VWE_Cryptobullet_HandCannon.label>
+  <VWE_Cryptobullet_CombatHandgun.label>balle de pistolet de combat cryogénique</VWE_Cryptobullet_CombatHandgun.label>
+  <VWE_Cryptobullet_SemiAutomaticRifle.label>balle de fusil semi-automatique cryogénique</VWE_Cryptobullet_SemiAutomaticRifle.label>
+  <VWE_Cryptobullet_LeverActionRifle.label>balle de carabine à levier cryogénique</VWE_Cryptobullet_LeverActionRifle.label>
+  <VWE_Cryptobullet_LightSMG.label>balle de pistolet-mitrailleur léger cryogénique</VWE_Cryptobullet_LightSMG.label>
+  <VWE_Cryptobullet_SMG.label>balle de pistolet-mitrailleur cryogénique</VWE_Cryptobullet_SMG.label>
+  <VWE_Cryptobullet_HMG.label>balle de mitrailleuse lourde cryogénique</VWE_Cryptobullet_HMG.label>
+  <VWE_Cryptobullet_ServiceRifle.label>balle de fusil réglementaire cryogénique</VWE_Cryptobullet_ServiceRifle.label>
+  <VWE_Cryptobullet_BattleRifle.label>balle de fusil de combat cryogénique</VWE_Cryptobullet_BattleRifle.label>
+  <VWE_Cryptobullet_Carbine.label>balle de carabine cryogénique</VWE_Cryptobullet_Carbine.label>
+  <VWE_Cryptobullet_MarksmanRifle.label>balle de fusil de précision cryogénique</VWE_Cryptobullet_MarksmanRifle.label>
+  <VWE_Cryptobullet_AntiMaterialRifle.label>obus à impact antimatériel cryogénique</VWE_Cryptobullet_AntiMaterialRifle.label>
+</LanguageData>

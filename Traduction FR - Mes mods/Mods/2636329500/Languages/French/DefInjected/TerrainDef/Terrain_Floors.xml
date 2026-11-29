@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_CorporateFineTileSandstone.description>Dalles de pierre fines de style corporatiste pour afficher son statut économique. Longues à construire.</VME_CorporateFineTileSandstone.description>
+  <VME_CorporateFineTileSandstone.label>dalle fine de grès corporatiste</VME_CorporateFineTileSandstone.label>
+  <VME_CorporateFineTileGranite.description>Dalles de pierre fines de style corporatiste pour afficher son statut économique. Longues à construire.</VME_CorporateFineTileGranite.description>
+  <VME_CorporateFineTileGranite.label>dalle fine de granite corporatiste</VME_CorporateFineTileGranite.label>
+  <VME_CorporateFineTileLimestone.description>Dalles de pierre fines de style corporatiste pour afficher son statut économique. Longues à construire.</VME_CorporateFineTileLimestone.description>
+  <VME_CorporateFineTileLimestone.label>dalle fine de calcaire corporatiste</VME_CorporateFineTileLimestone.label>
+  <VME_CorporateFineTileSlate.description>Dalles de pierre fines de style corporatiste pour afficher son statut économique. Longues à construire.</VME_CorporateFineTileSlate.description>
+  <VME_CorporateFineTileSlate.label>dalle fine d'ardoise corporatiste</VME_CorporateFineTileSlate.label>
+  <VME_CorporateFineTileMarble.description>Dalles de pierre fines de style corporatiste pour afficher son statut économique. Longues à construire.</VME_CorporateFineTileMarble.description>
+  <VME_CorporateFineTileMarble.label>dalle fine de marbre corporatiste</VME_CorporateFineTileMarble.label>
+  <VME_ShintaoFineTileSandstone.description>Dalles de pierre fines de style shintao pour afficher son statut économique. Longues à construire.</VME_ShintaoFineTileSandstone.description>
+  <VME_ShintaoFineTileSandstone.label>dalle fine de grès shintao</VME_ShintaoFineTileSandstone.label>
+  <VME_ShintaoFineTileGranite.description>Dalles de pierre fines de style shintao pour afficher son statut économique. Longues à construire.</VME_ShintaoFineTileGranite.description>
+  <VME_ShintaoFineTileGranite.label>dalle fine de granite shintao</VME_ShintaoFineTileGranite.label>
+  <VME_ShintaoFineTileLimestone.description>Dalles de pierre fines de style shintao pour afficher son statut économique. Longues à construire.</VME_ShintaoFineTileLimestone.description>
+  <VME_ShintaoFineTileLimestone.label>dalle fine de calcaire shintao</VME_ShintaoFineTileLimestone.label>
+  <VME_ShintaoFineTileSlate.description>Dalles de pierre fines de style shintao pour afficher son statut économique. Longues à construire.</VME_ShintaoFineTileSlate.description>
+  <VME_ShintaoFineTileSlate.label>dalle fine d'ardoise shintao</VME_ShintaoFineTileSlate.label>
+  <VME_ShintaoFineTileMarble.description>Dalles de pierre fines de style shintao pour afficher son statut économique. Longues à construire.</VME_ShintaoFineTileMarble.description>
+  <VME_ShintaoFineTileMarble.label>dalle fine de marbre shintao</VME_ShintaoFineTileMarble.label>
+  <VME_ShintaoCarpetRed.label>tapis rouge shintao</VME_ShintaoCarpetRed.label>
+  <VME_ShintaoCarpetRed.description>Un tapis moelleux d'une jolie teinte rose.</VME_ShintaoCarpetRed.description>
+  <VME_ShintaoCarpetGreen.label>tapis vert shintao</VME_ShintaoCarpetGreen.label>
+  <VME_ShintaoCarpetGreen.description>Un tapis vert d'aspect naturel. Des tons terreux, mec.</VME_ShintaoCarpetGreen.description>
+  <VME_ShintaoCarpetBlue.label>tapis bleu shintao</VME_ShintaoCarpetBlue.label>
+  <VME_ShintaoCarpetBlue.description>Un tapis moelleux qui enveloppe les orteils, d'un bleu frais.</VME_ShintaoCarpetBlue.description>
+  <VME_ShintaoCarpetCream.label>tapis crème shintao</VME_ShintaoCarpetCream.label>
+  <VME_ShintaoCarpetCream.description>Un tapis accueillant de couleur crème.</VME_ShintaoCarpetCream.description>
+  <VME_ShintaoCarpetDark.label>tapis sombre shintao</VME_ShintaoCarpetDark.label>
+  <VME_ShintaoCarpetDark.description>Un tapis gris foncé d'aspect professionnel.</VME_ShintaoCarpetDark.description>
+  <VME_ShintaoCarpetFineBurgundy.label>tapis fin bordeaux shintao</VME_ShintaoCarpetFineBurgundy.label>
+  <VME_ShintaoCarpetFineBurgundy.description>Un tapis bordeaux classique pour un look riche et classique.</VME_ShintaoCarpetFineBurgundy.description>
+  <VME_ShintaoCarpetFineIndigo.label>tapis fin indigo shintao</VME_ShintaoCarpetFineIndigo.label>
+  <VME_ShintaoCarpetFineIndigo.description>Un tapis indigo doux et soyeux, pour un surcroît de faste.</VME_ShintaoCarpetFineIndigo.description>
+  <VME_ShintaoCarpetFineWhite.label>tapis fin blanc shintao</VME_ShintaoCarpetFineWhite.label>
+  <VME_ShintaoCarpetFineWhite.description>Un sublime tapis blanc qui scintille de motifs subtils.</VME_ShintaoCarpetFineWhite.description>
+</LanguageData>

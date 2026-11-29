@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_FrontLeftFin.label>nageoire avant gauche</BMT_FrontLeftFin.label>
+  <BMT_FrontLeftFin.labelShort>nageoire</BMT_FrontLeftFin.labelShort>
+  <BMT_FrontRightFin.label>nageoire avant droite</BMT_FrontRightFin.label>
+  <BMT_FrontRightFin.labelShort>nageoire</BMT_FrontRightFin.labelShort>
+  <BMT_RearLeftFin.label>nageoire arrière gauche</BMT_RearLeftFin.label>
+  <BMT_RearLeftFin.labelShort>nageoire</BMT_RearLeftFin.labelShort>
+  <BMT_RearRightFin.label>nageoire arrière droite</BMT_RearRightFin.label>
+  <BMT_RearRightFin.labelShort>nageoire</BMT_RearRightFin.labelShort>
+</LanguageData>

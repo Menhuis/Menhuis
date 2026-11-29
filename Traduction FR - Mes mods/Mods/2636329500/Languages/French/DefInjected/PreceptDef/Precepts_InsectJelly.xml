@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_InsectJellyEaten_Despised.label>méprisé</VME_InsectJellyEaten_Despised.label>
+  <VME_InsectJellyEaten_Despised.description>La gelée d'insecte est répugnante.</VME_InsectJellyEaten_Despised.description>
+  <VME_InsectJellyEaten_Neutral_Classic.label>neutre</VME_InsectJellyEaten_Neutral_Classic.label>
+  <VME_InsectJellyEaten_Neutral_Classic.description>La gelée d'insecte est onctueuse, riche et nourrissante.</VME_InsectJellyEaten_Neutral_Classic.description>
+  <VME_InsectJellyEaten_Loved_Classic.label>adorée</VME_InsectJellyEaten_Loved_Classic.label>
+  <VME_InsectJellyEaten_Loved_Classic.description>La gelée d'insecte est une ambroisie divine, un cadeau de créatures parfaites.</VME_InsectJellyEaten_Loved_Classic.description>
+</LanguageData>

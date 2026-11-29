@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GuildFaction_AdventurersGuild.label>guilde des aventuriers</GuildFaction_AdventurersGuild.label>
+  <GuildFaction_AdventurersGuild.fixedName>Guilde des aventuriers</GuildFaction_AdventurersGuild.fixedName>
+  <GuildFaction_AdventurersGuild.description>La Guilde des aventuriers — une confrérie internationale légendaire de chasseurs, de mages et de champions. Elle accepte des contrats contre des bêtes et des menaces capables de bouleverser le monde, et classe ses membres du modeste rang F au mythique rang SSS. La rumeur dit que son héros actuel s'appelle Arthur Excalibur.</GuildFaction_AdventurersGuild.description>
+  <GuildFaction_AdventurersGuild.pawnSingular>aventurier</GuildFaction_AdventurersGuild.pawnSingular>
+  <GuildFaction_AdventurersGuild.pawnsPlural>aventuriers</GuildFaction_AdventurersGuild.pawnsPlural>
+  <GuildFaction_AdventurersGuild.leaderTitle>maître de la guilde</GuildFaction_AdventurersGuild.leaderTitle>
+</LanguageData>

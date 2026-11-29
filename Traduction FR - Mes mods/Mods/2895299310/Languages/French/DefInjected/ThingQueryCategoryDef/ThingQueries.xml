@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Category_PawnProp.label>détails personnels</Category_PawnProp.label>
+  <Category_PawnStats.label>statistiques</Category_PawnStats.label>
+  <Category_PawnStatus.label>statut</Category_PawnStatus.label>
+  <Category_PawnGuest.label>invités</Category_PawnGuest.label>
+  <Category_PawnAssign.label>assigner</Category_PawnAssign.label>
+  <Category_AnimalProp.label>détails de l'animal</Category_AnimalProp.label>
+  <Category_ItemInfo.label>infos de l'objet</Category_ItemInfo.label>
+  <Category_BuildingInfo.label>infos du bâtiment</Category_BuildingInfo.label>
+  <Category_Plants.label>plantes et nourriture</Category_Plants.label>
+  <Category_Location.label>emplacement</Category_Location.label>
+  <Category_Mod.label>Extension/Mod</Category_Mod.label>
+  <Category_devmode.label>Options dév/triche</Category_devmode.label>
+</LanguageData>

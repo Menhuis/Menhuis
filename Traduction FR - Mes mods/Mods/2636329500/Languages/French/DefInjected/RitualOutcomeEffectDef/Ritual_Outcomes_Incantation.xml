@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_IncantationOutcome.description>Si le rituel d'incantation se passe bien (résultat positif), le besoin de corruption de tous les participants augmente de 20 % et ils reçoivent un bonus d'humeur.</VME_IncantationOutcome.description>
+  <VME_IncantationOutcome.comps.0.label>impressionnabilité de la pièce</VME_IncantationOutcome.comps.0.label>
+  <VME_IncantationOutcome.comps.1.label>nombre de participants</VME_IncantationOutcome.comps.1.label>
+  <VME_IncantationOutcome.comps.2.label>impact social de {PAWN_labelShort}</VME_IncantationOutcome.comps.2.label>
+  <VME_IncantationOutcome.outcomeChances.0.label>Squameux</VME_IncantationOutcome.outcomeChances.0.label>
+  <VME_IncantationOutcome.outcomeChances.0.description>Le {0} était anormal ! Un baragouin d'une hideur indescriptible ! Nous le dirions même squameux, mais nous ne savons même pas ce que ça veut dire ! Un mot imprononçable !</VME_IncantationOutcome.outcomeChances.0.description>
+  <VME_IncantationOutcome.outcomeChances.1.label>Maudit</VME_IncantationOutcome.outcomeChances.1.label>
+  <VME_IncantationOutcome.outcomeChances.1.description>Le {0} était maudit comme il se doit. Une litanie de sombres morbidités exprimées dans le crime, la perversion et la folie.</VME_IncantationOutcome.outcomeChances.1.description>
+  <VME_IncantationOutcome.outcomeChances.2.label>Blasphématoire</VME_IncantationOutcome.outcomeChances.2.label>
+  <VME_IncantationOutcome.outcomeChances.2.description>Le {0} était blasphématoire. La promesse de mondes cachés et insondables d'une vie étrange qui palpite dans les gouffres au-delà des étoiles et pèse hideusement sur notre propre globe dans des dimensions impies que seuls les morts et les lunatiques peuvent entrevoir.</VME_IncantationOutcome.outcomeChances.2.description>
+  <VME_IncantationOutcome.outcomeChances.3.label>Abject</VME_IncantationOutcome.outcomeChances.3.label>
+  <VME_IncantationOutcome.outcomeChances.3.description>Le {0} était abject ! Nous vivons sur une île paisible d'ignorance au milieu de noires mers d'infini, et il n'était pas prévu que nous voyagions loin.</VME_IncantationOutcome.outcomeChances.3.description>
+</LanguageData>

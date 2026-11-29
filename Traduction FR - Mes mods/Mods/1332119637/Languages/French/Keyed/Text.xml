@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ShowWeaponRangeKeyTitle>Raccourci d'affichage de la portée de l'arme</ShowWeaponRangeKeyTitle>
+  <ShowWeaponRangeKeyExplained>Pour afficher la portée de l'arme, sélectionnez le pion puis appuyez sur ce raccourci. Une double pression affiche la portée jusqu'à ce que vous appuyiez à nouveau sur la touche.</ShowWeaponRangeKeyExplained>
+  <ShowRangeAtMouseKeyTitle>Raccourci « position de la souris »</ShowRangeAtMouseKeyTitle>
+  <ShowRangeAtMouseKeyExplained>Maintenez cette touche pour afficher la portée depuis la position actuelle de la souris plutôt que depuis le pion.</ShowRangeAtMouseKeyExplained>
+  <UseColorCodingTitle>Utiliser un code couleur</UseColorCodingTitle>
+  <UseColorCodingExplained>Si activé, chaque cercle de portée a sa propre couleur et le pion est marqué de la même couleur.</UseColorCodingExplained>
+  <MaxRangeTitle>Portée maximale affichée</MaxRangeTitle>
+  <MaxRangeExplained>RimWorld a son propre nombre maximal de cases pour l'affichage des contours. Une valeur trop élevée provoque des erreurs.</MaxRangeExplained>
+  <ModifierKeyOptionNone>Désactivé</ModifierKeyOptionNone>
+  <ModifierKeyOptionAlt>Alt</ModifierKeyOptionAlt>
+  <ModifierKeyOptionCtrl>Ctrl</ModifierKeyOptionCtrl>
+  <ModifierKeyOptionShift>Maj</ModifierKeyOptionShift>
+  <ModifierKeyOptionMeta>Win/Cmd</ModifierKeyOptionMeta>
+  <BooleanKeyOptionNo>Non</BooleanKeyOptionNo>
+  <BooleanKeyOptionYes>Oui</BooleanKeyOptionYes>
+  <CustomColors>Couleurs personnalisées</CustomColors>
+  <AddColor>Ajouter une couleur</AddColor>
+  <AddingCustomColors>Les couleurs personnalisées remplacent toutes les couleurs existantes et sont attribuées dans l'ordre de cette liste.</AddingCustomColors>
+</LanguageData>

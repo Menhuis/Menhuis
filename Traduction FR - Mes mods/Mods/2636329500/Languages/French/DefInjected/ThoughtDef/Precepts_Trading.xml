@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Trading_Required.stages.0.label>a commercé récemment</VME_Trading_Required.stages.0.label>
+  <VME_Trading_Required.stages.0.description>Nous avons commercé récemment, c'est bien.</VME_Trading_Required.stages.0.description>
+  <VME_Trading_Required.stages.1.label>pas de commerce récent</VME_Trading_Required.stages.1.label>
+  <VME_Trading_Required.stages.1.description>Nous n'avons pas commercé depuis un moment.</VME_Trading_Required.stages.1.description>
+</LanguageData>

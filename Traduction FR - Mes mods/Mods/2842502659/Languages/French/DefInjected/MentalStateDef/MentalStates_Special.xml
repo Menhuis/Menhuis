@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_ManhunterTerritorial.label>enragé territorial</VPE_ManhunterTerritorial.label>
+  <VPE_ManhunterTerritorial.beginLetter>{0} est devenu un enragé territorial !</VPE_ManhunterTerritorial.beginLetter>
+  <VPE_ManhunterTerritorial.recoveryMessage>L'instinct de défense territoriale de {0} a pris fin.</VPE_ManhunterTerritorial.recoveryMessage>
+  <VPE_ManhunterTerritorial.baseInspectLine>Enragé : territorial</VPE_ManhunterTerritorial.baseInspectLine>
+  <VPE_Manhunter.label>rage</VPE_Manhunter.label>
+  <VPE_Manhunter.beginLetter>{0} est en rage !</VPE_Manhunter.beginLetter>
+  <VPE_Manhunter.recoveryMessage>La rage de {0} a pris fin.</VPE_Manhunter.recoveryMessage>
+  <VPE_Manhunter.baseInspectLine>En rage</VPE_Manhunter.baseInspectLine>
+  <VPE_Flee.label>fuite</VPE_Flee.label>
+  <VPE_Flee.beginLetterLabel>fuir</VPE_Flee.beginLetterLabel>
+  <VPE_Flee.beginLetter>{0} prend la fuite.</VPE_Flee.beginLetter>
+  <VPE_Flee.recoveryMessage>{0} ne fuit plus.</VPE_Flee.recoveryMessage>
+  <VPE_Flee.baseInspectLine>État mental : fuite</VPE_Flee.baseInspectLine>
+</LanguageData>

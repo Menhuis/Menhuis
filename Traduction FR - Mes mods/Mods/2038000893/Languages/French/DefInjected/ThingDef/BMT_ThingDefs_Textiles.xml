@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Sharkskin.label>peau de requin</BMT_Sharkskin.label>
+  <BMT_Sharkskin.description>Peau de requin. Résistante, mais isole mal.</BMT_Sharkskin.description>
+  <BMT_Whaleskin.label>peau de baleine</BMT_Whaleskin.label>
+  <BMT_Whaleskin.description>Cuir de baleine. Résistant au combat, mais isole peu.</BMT_Whaleskin.description>
+  <BMT_FishFood.label>nourriture pour poissons</BMT_FishFood.label>
+  <BMT_FishFood.description>Nourriture pour poissons faite d'un mélange de viande et de végétaux. Moins efficace que les croquettes, mais ne se détériore pas dans l'eau. Les humains peuvent en manger, mais ils détestent vraiment, vraiment ça.</BMT_FishFood.description>
+</LanguageData>

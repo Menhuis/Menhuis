@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_RecoilOpMechanism.label>mécanisme à recul</VWE_RecoilOpMechanism.label>
+  <VWE_RecoilOpMechanism.description>Cette arme tire des rafales rapides de 3 coups. Le recul incontrôlable limite la portée effective et réduit fortement la précision à moyenne et longue distance.</VWE_RecoilOpMechanism.description>
+  <VWE_BuntlineBarrel.label>canon Buntline</VWE_BuntlineBarrel.label>
+  <VWE_BuntlineBarrel.description>Cette arme est dotée d'un canon allongé qui augmente nettement la portée et la précision. Le poids supplémentaire la rend cependant plus lente à viser.</VWE_BuntlineBarrel.description>
+  <VWE_SnakeShotLoads.label>cartouches à grenaille fine</VWE_SnakeShotLoads.label>
+  <VWE_SnakeShotLoads.description>Cette arme tire de la grenaille dispersée au lieu de balles pleines. La précision est bien meilleure à courte portée, mais les dégâts sont réduits et la pénétration est nulle.</VWE_SnakeShotLoads.description>
+  <VWE_TopBreakAction.label>ouverture à bascule</VWE_TopBreakAction.label>
+  <VWE_TopBreakAction.description>Cette arme possède une carcasse articulée qui s'ouvre pour éjecter rapidement les douilles. Elle se recharge bien plus vite qu'un modèle standard, mais ce mécanisme la rend fragile et sujette à la casse.</VWE_TopBreakAction.description>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_SoldSlave_Know_Forbidden.stages.0.label>a vendu un esclave</VME_SoldSlave_Know_Forbidden.stages.0.label>
+  <VME_SoldSlave_Know_Forbidden_Mood.stages.0.label>nous avons vendu un esclave</VME_SoldSlave_Know_Forbidden_Mood.stages.0.label>
+  <VME_SoldSlave_Know_Forbidden_Mood.stages.0.description>Nous avons participé à l'horrible commerce d'esclaves. Quelle honte.</VME_SoldSlave_Know_Forbidden_Mood.stages.0.description>
+  <VME_BoughtSlave_Know_Forbidden_Mood.stages.0.label>a acheté un esclave</VME_BoughtSlave_Know_Forbidden_Mood.stages.0.label>
+  <VME_BoughtSlave_Know_Forbidden_Mood.stages.0.description>Nous avons acheté un esclave à d'ignobles marchands d'esclaves.</VME_BoughtSlave_Know_Forbidden_Mood.stages.0.description>
+</LanguageData>

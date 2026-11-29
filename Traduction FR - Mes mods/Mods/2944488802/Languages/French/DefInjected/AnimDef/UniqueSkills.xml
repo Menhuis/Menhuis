@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AM_GilgameshVictim.label>Exécution : invocation mystique d'armes</AM_GilgameshVictim.label>
+  <AM_GilgameshVictim.description>Lance la compétence unique : invocation mystique d'armes</AM_GilgameshVictim.description>
+  <AM_GilgameshVictim.jobString>Oh oh...</AM_GilgameshVictim.jobString>
+  <AM_Execution_Weebstick.jobString>Exécute [OTHER].</AM_Execution_Weebstick.jobString>
+  <AM_Execution_Weebstick.label>Exécution : vous avez insulté ma dame</AM_Execution_Weebstick.label>
+  <AM_Execution_GaeBulg.jobString>Exécute [OTHER].</AM_Execution_GaeBulg.jobString>
+  <AM_Execution_GaeBulg.label>Exécution : Gáe Bulg</AM_Execution_GaeBulg.label>
+</LanguageData>

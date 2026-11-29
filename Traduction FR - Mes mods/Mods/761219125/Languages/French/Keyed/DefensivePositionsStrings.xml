@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DefPos_basic_label>Position défensive</DefPos_basic_label>
+  <DefPos_basic_desc>Envoyer le colon à sa position défensive.\nClic droit pour définir la position et d'autres options.</DefPos_basic_desc>
+  <DefPos_advanced_label>Positions</DefPos_advanced_label>
+  <DefPos_advanced_desc>Envoyer le colon à la position défensive {0}.\nClic droit pour définir la position et d'autres options.</DefPos_advanced_desc>
+  <DefPos_context_assignPosition>Enregistrer la position défensive{0}</DefPos_context_assignPosition>
+  <DefPos_context_clearPosition>Effacer la position enregistrée{0}</DefPos_context_clearPosition>
+  <DefPos_context_slotSuffix>(emplacement {0})</DefPos_context_slotSuffix>
+  <DefPos_context_toggleAdvanced>Activer/désactiver le mode avancé</DefPos_context_toggleAdvanced>
+  <DefPos_msg_noposition>Aucune position défensive définie. Clic droit sur le bouton pour la définir.</DefPos_msg_noposition>
+  <DefPos_msg_noposition_partial>Colons sans position défensive : {0}</DefPos_msg_noposition_partial>
+  <DefPos_msg_basicSet>Position défensive définie pour {0} colons.</DefPos_msg_basicSet>
+  <DefPos_msg_advancedSet>Position défensive {0} définie pour {1} colons.</DefPos_msg_advancedSet>
+  <DefPos_msg_basicCleared>Position défensive effacée pour {0} colons.</DefPos_msg_basicCleared>
+  <DefPos_msg_advancedCleared>Position défensive {0} effacée pour {1} colons.</DefPos_msg_advancedCleared>
+  <DefPos_msg_clearFailed>Aucun des pions sélectionnés n'avait de position défensive à effacer.</DefPos_msg_clearFailed>
+  <DefPos_msg_squadEmpty>Aucun membre assigné à l'escouade {0}. Maintenez Ctrl et appuyez à nouveau pour assigner.</DefPos_msg_squadEmpty>
+  <DefPos_msg_squadCleared>Aucun membre d'escouade sélectionné. Escouade {0} vidée.</DefPos_msg_squadCleared>
+  <DefPos_msg_squadAssigned>{0} membres assignés à l'escouade {1}.</DefPos_msg_squadAssigned>
+  <DefPos_msg_selectedAll>Tous les colons sélectionnés.</DefPos_msg_selectedAll>
+  <DefPos_msg_sentAllSlot>{0} colons envoyés à la position défensive {1}.</DefPos_msg_sentAllSlot>
+  <DefPos_msg_nopositionAllSlot>Aucun colon n'a de position défensive définie dans l'emplacement {0}.</DefPos_msg_nopositionAllSlot>
+  <DefPos_msg_undraftedAll>{0} colons démobilisés.</DefPos_msg_undraftedAll>
+  <DefPos_msg_nooneDrafted>Tous les colons sont déjà démobilisés.</DefPos_msg_nooneDrafted>
+  <setting_slotHotkeyMode_label>Mode des raccourcis</setting_slotHotkeyMode_label>
+  <setting_slotHotkeyMode_desc>Définit le comportement des raccourcis clavier en mode avancé :\n&lt;b&gt;Premier emplacement uniquement :&lt;/b&gt; active toujours le premier emplacement.\n&lt;b&gt;Dernier emplacement utilisé :&lt;/b&gt; active le dernier emplacement cliqué.\n&lt;b&gt;Appuis multiples :&lt;/b&gt; appuyez 1 à 4 fois de suite sur la touche pour activer l'emplacement correspondant.</setting_slotHotkeyMode_desc>
+  <setting_slotHotkeyMode_FirstSlotOnly>Premier emplacement uniquement</setting_slotHotkeyMode_FirstSlotOnly>
+  <setting_slotHotkeyMode_LastUsedSlot>Dernier emplacement utilisé</setting_slotHotkeyMode_LastUsedSlot>
+  <setting_slotHotkeyMode_MultiPress>Appuis multiples</setting_slotHotkeyMode_MultiPress>
+  <setting_shiftKeyMode_label>Mode de la touche Maj</setting_shiftKeyMode_label>
+  <setting_shiftKeyMode_desc>Définit l'effet de Maj maintenu en cliquant sur un emplacement de position ou en appuyant sur le raccourci. Quand Maj sert à mettre les ordres en file, les positions des colons peuvent être assignées via le menu clic droit de l'emplacement.</setting_shiftKeyMode_desc>
+  <setting_shiftKeyMode_AssignSlot>Assigner la position de l'emplacement</setting_shiftKeyMode_AssignSlot>
+  <setting_shiftKeyMode_QueueOrder>Mettre l'ordre de déplacement en file</setting_shiftKeyMode_QueueOrder>
+  <settings_sameGroupDistance_label>Distance de saut minimale</settings_sameGroupDistance_label>
+  <settings_sameGroupDistance_desc>Distance maximale entre colons pour qu'ils soient considérés comme faisant partie du même groupe. Utilisé pour sauter entre les positions d'escouade en appuyant plusieurs fois sur la touche d'escouade.\nMettez une valeur basse (0+) pour sauter entre les membres un par un.\nMettez une valeur élevée comme 1000 pour ne sauter qu'entre les cartes occupées par des membres de la même escouade.</settings_sameGroupDistance_desc>
+  <settings_jumpingSelectsNearby_label>Le saut ne sélectionne que les membres proches</settings_jumpingSelectsNearby_label>
+  <settings_jumpingSelectsNearby_desc>Affecte ce qui est sélectionné lors des sauts entre membres d'une escouade (en appuyant plusieurs fois sur la touche d'escouade).\nSi activé, seuls les autres membres proches de l'emplacement ciblé sont sélectionnés. Sinon, tous les membres de l'escouade sur la carte actuelle sont sélectionnés.</settings_jumpingSelectsNearby_desc>
+</LanguageData>

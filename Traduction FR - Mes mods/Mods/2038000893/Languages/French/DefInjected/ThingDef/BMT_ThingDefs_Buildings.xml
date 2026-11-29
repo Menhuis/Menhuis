@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_SandDiggingSpot.label>zone d'extraction de sable</BMT_SandDiggingSpot.label>
+  <BMT_SandDiggingSpot.description>Un endroit pour extraire des morceaux de sable du terrain.</BMT_SandDiggingSpot.description>
+  <BMT_IceDiggingSpot.label>zone d'extraction de glace</BMT_IceDiggingSpot.label>
+  <BMT_IceDiggingSpot.description>Un endroit pour extraire des morceaux de glace du terrain.</BMT_IceDiggingSpot.description>
+  <BMT_MagmaPump.label>pompe à magma</BMT_MagmaPump.label>
+  <BMT_MagmaPump.description>Refroidit très lentement la lave et le magma voisins en leur prenant leur chaleur, les transformant en pierre utilisable. N'affecte pas la lave ou le magma profonds.</BMT_MagmaPump.description>
+</LanguageData>

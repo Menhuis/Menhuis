@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Valstrax.label>Valstrax</GCF_Valstrax.label>
+  <GCF_Valstrax.description>Un dragon ancien qui vole à très haute altitude, loin de toute habitation humaine. Ses ailes rouge flamboyant sont souvent le seul signe visible de sa présence, d'où son surnom de Comète d'argent. Ces ailes ne servent pas qu'à voler : il s'en sert aisément pour transpercer, déchirer et balayer ses ennemis. On trouve parfois les coques brûlées qu'il a laissées derrière lui.</GCF_Valstrax.description>
+  <GCF_Valstrax.comps.1.seats.0.labelKey>GCF_CrewRole_ElderDragonLeadRider</GCF_Valstrax.comps.1.seats.0.labelKey>
+  <GCF_Valstrax.comps.1.seats.1.labelKey>GCF_CrewRole_ElderDragonMidRider</GCF_Valstrax.comps.1.seats.1.labelKey>
+  <GCF_Valstrax.comps.1.seats.2.labelKey>GCF_CrewRole_ElderDragonAftRider</GCF_Valstrax.comps.1.seats.2.labelKey>
+</LanguageData>

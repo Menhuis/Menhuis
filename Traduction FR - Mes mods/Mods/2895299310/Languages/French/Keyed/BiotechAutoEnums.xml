@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TD.BandwidthFilterType.Total>Total</TD.BandwidthFilterType.Total>
+  <TD.BandwidthFilterType.Used>Utilisé</TD.BandwidthFilterType.Used>
+  <TD.BandwidthFilterType.Available>Disponible</TD.BandwidthFilterType.Available>
+  <TD.GeneType.Either>n'importe quel gène</TD.GeneType.Either>
+  <TD.GeneType.Endogene>endogène</TD.GeneType.Endogene>
+  <TD.GeneType.Xenogene>xénogène</TD.GeneType.Xenogene>
+  <TD.GeneHavingType.Active>actif</TD.GeneHavingType.Active>
+  <TD.GeneHavingType.Inactive>inactif</TD.GeneHavingType.Inactive>
+  <TD.GeneHavingType.Has>détenu</TD.GeneHavingType.Has>
+</LanguageData>

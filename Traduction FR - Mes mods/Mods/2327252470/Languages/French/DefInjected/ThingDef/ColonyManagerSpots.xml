@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VBY_NeolithicManagerSpot.label>emplacement de gestion néolithique</VBY_NeolithicManagerSpot.label>
+  <VBY_NeolithicManagerSpot.description>Un coin de terrain parfait pour planifier les tâches de la colonie. Rien ne permet ici de suivre l'avancement, le gestionnaire peut donc facilement oublier ou négliger des choses.</VBY_NeolithicManagerSpot.description>
+  <VBY_StoneManagerBench.label>établi de gestion en pierre</VBY_StoneManagerBench.label>
+  <VBY_StoneManagerBench.description>Une pierre aplatie servant à gérer plus efficacement les tâches de la colonie. Elle reste très basique, mais avec un fagot de brindilles et quelques cailloux, la surface plane permet au gestionnaire de visualiser les plans de la journée.</VBY_StoneManagerBench.description>
+</LanguageData>

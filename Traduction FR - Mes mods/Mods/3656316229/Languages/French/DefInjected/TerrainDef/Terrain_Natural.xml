@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_BurntForestSoil.label>sol de forêt brûlée</VEE_BurntForestSoil.label>
+  <VEE_VolcanicAsh.label>régolithe d'impact</VEE_VolcanicAsh.label>
+  <VEE_VolcanicSoilRich.label>riche sol volcanique</VEE_VolcanicSoilRich.label>
+  <VEE_VolcanicSoilRich.tools.0.label>terre</VEE_VolcanicSoilRich.tools.0.label>
+  <VEE_Salt.label>sel</VEE_Salt.label>
+  <VEE_SaltySand.label>sable salé</VEE_SaltySand.label>
+  <VEE_DryRiverBed.label>lit de rivière asséché</VEE_DryRiverBed.label>
+  <VEE_DryRiverBank.label>berge de rivière asséchée</VEE_DryRiverBank.label>
+  <VEE_FertileRiverbank.label>berge fertile</VEE_FertileRiverbank.label>
+  <VEE_FertileRiverbank.tools.0.label>terre</VEE_FertileRiverbank.tools.0.label>
+  <VEE_IrradiatedSoil.label>sol irradié</VEE_IrradiatedSoil.label>
+  <VEE_Quicksand.label>sables mouvants</VEE_Quicksand.label>
+  <VEE_RuinedFarmland.label>terres agricoles en ruine</VEE_RuinedFarmland.label>
+  <VEE_RuinedFarmland.tools.0.label>gravier</VEE_RuinedFarmland.tools.0.label>
+  <VEE_AnimaSoil.label>sol d'anima</VEE_AnimaSoil.label>
+  <VEE_AnimaSoil.tools.0.label>terre</VEE_AnimaSoil.tools.0.label>
+  <VEE_AnimaSoilRich.label>sol d'anima enchanté</VEE_AnimaSoilRich.label>
+  <VEE_AnimaSoilRich.tools.0.label>terre</VEE_AnimaSoilRich.tools.0.label>
+  <VEE_AnimaCrackedSoil.label>sol d'anima craquelé</VEE_AnimaCrackedSoil.label>
+  <VEE_AnimaCrackedSoil.tools.0.label>boue</VEE_AnimaCrackedSoil.tools.0.label>
+  <VEE_AnimaSand.label>sable d'anima</VEE_AnimaSand.label>
+  <VEE_AnimaSand.tools.0.label>sable</VEE_AnimaSand.tools.0.label>
+  <VEE_AnimaSoftSand.label>sable d'anima meuble</VEE_AnimaSoftSand.label>
+  <VEE_AnimaSoftSand.tools.0.label>sable</VEE_AnimaSoftSand.tools.0.label>
+  <VEE_GravelBeach.label>plage de galets</VEE_GravelBeach.label>
+  <VEE_GravelBeach.tools.0.label>gravier</VEE_GravelBeach.tools.0.label>
+  <VEE_Basalt.label>basalte</VEE_Basalt.label>
+  <VEE_RedSand.label>sable rouge</VEE_RedSand.label>
+  <VEE_RedSand.tools.0.label>sable</VEE_RedSand.tools.0.label>
+  <VEE_RedSoftSand.label>sable rouge meuble</VEE_RedSoftSand.label>
+  <VEE_RedSoftSand.tools.0.label>sable</VEE_RedSoftSand.tools.0.label>
+  <VEE_VolcanicSand.label>sable volcanique</VEE_VolcanicSand.label>
+  <VEE_VolcanicSand.tools.0.label>sable</VEE_VolcanicSand.tools.0.label>
+  <VEE_SoftVolcanicSand.label>sable volcanique meuble</VEE_SoftVolcanicSand.label>
+  <VEE_SoftVolcanicSand.tools.0.label>sable</VEE_SoftVolcanicSand.tools.0.label>
+  <VEE_PebbleDunes.label>galets meubles</VEE_PebbleDunes.label>
+  <VEE_PebbleDunes.tools.0.label>gravier</VEE_PebbleDunes.tools.0.label>
+  <VEE_LittoralDuneSand.label>sable de dune littorale</VEE_LittoralDuneSand.label>
+  <VEE_LittoralDuneSand.tools.0.label>sable</VEE_LittoralDuneSand.tools.0.label>
+  <VEE_TropicalBeachSand.label>sable de plage tropicale</VEE_TropicalBeachSand.label>
+  <VEE_TropicalBeachSand.tools.0.label>sable</VEE_TropicalBeachSand.tools.0.label>
+  <VEE_MossySoil.label>sol moussu</VEE_MossySoil.label>
+</LanguageData>

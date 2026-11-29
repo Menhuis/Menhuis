@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_LaunchFlare.label>tirer une fusée perturbatrice</VWE_LaunchFlare.label>
+  <VWE_LaunchFlare.description>Tire une fusée perturbatrice à moyenne distance. Peut être rechargée avec du bioferrite.</VWE_LaunchFlare.description>
+  <VWE_UnderbarrelShotgun.label>tirer au fusil à pompe</VWE_UnderbarrelShotgun.label>
+  <VWE_UnderbarrelShotgun.description>Tire une décharge de chevrotine avec le fusil à pompe monté sous le canon.</VWE_UnderbarrelShotgun.description>
+</LanguageData>

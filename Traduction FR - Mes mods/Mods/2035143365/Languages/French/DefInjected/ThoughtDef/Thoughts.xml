@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MO_Nauseated.stages.0.label>Nauséeux</MO_Nauseated.stages.0.label>
+  <MO_Nauseated.stages.0.description>Je me sens soudain si malade et fatigué... J'ai besoin de repos.</MO_Nauseated.stages.0.description>
+  <MO_HadStroke.stages.0.label>A fait un AVC</MO_HadStroke.stages.0.label>
+  <MO_HadStroke.stages.0.description>Je me suis soudain effondré et j'ai perdu le contrôle. J'ai mal partout, que s'est-il passé ?</MO_HadStroke.stages.0.description>
+  <MO_Amnesia.stages.0.label>Trou noir</MO_Amnesia.stages.0.label>
+  <MO_Amnesia.stages.0.description>J'ai soudain tout oublié, ce n'est pas bon signe.</MO_Amnesia.stages.0.description>
+</LanguageData>

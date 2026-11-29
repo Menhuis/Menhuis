@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RR_setting_tab_GLOBAL_CONFIG>Configuration globale</RR_setting_tab_GLOBAL_CONFIG>
+  <RR_setting_tab_CATEGORY_PRESETS>Préréglages des catégories</RR_setting_tab_CATEGORY_PRESETS>
+  <RR_setting_tab_CATEGORY_CONFIG>Configuration des catégories</RR_setting_tab_CATEGORY_CONFIG>
+  <RR_setting_tab_MOD_INTEGRATIONS>Intégrations de mods</RR_setting_tab_MOD_INTEGRATIONS>
+  <RR_setting_tab_GLOBAL_CONFIG_tooltip>Configurer les réglages globaux de Research Reinvented.</RR_setting_tab_GLOBAL_CONFIG_tooltip>
+  <RR_setting_tab_CATEGORY_PRESETS_tooltip>Choisir un préréglage de répartition des points de recherche entre les catégories d'opportunités.</RR_setting_tab_CATEGORY_PRESETS_tooltip>
+  <RR_setting_tab_CATEGORY_CONFIG_tooltip>Configurer chaque catégorie d'opportunités de recherche.</RR_setting_tab_CATEGORY_CONFIG_tooltip>
+  <RR_setting_tab_MOD_INTEGRATIONS_tooltip>Afficher et configurer les intégrations optionnelles avec d'autres mods.</RR_setting_tab_MOD_INTEGRATIONS_tooltip>
+  <RR_setting_fixupButton>Réglages modifiés. Régénérer ?</RR_setting_fixupButton>
+  <RR_setting_fixupConfirm>Effacer toutes les opportunités générées ? Cela NE réinitialisera PAS la progression des recherches !</RR_setting_fixupConfirm>
+  <RR_setting_changeWarning>Les changements faits ici ne s'appliqueront pas correctement aux projets de recherche déjà commencés (y compris la progression obtenue en lisant des schémas).\nSi vous êtes en jeu, une correction vous sera proposée après la fermeture de cette fenêtre ; sinon, un bouton de correction sera disponible dans le menu en jeu après le chargement d'une sauvegarde avec d'anciens réglages.\n(La correction n'est pas appliquée automatiquement, au cas où vous voudriez éviter de compter deux fois.)</RR_setting_changeWarning>
+  <RR_setting_showProgressMotes>Afficher les messages de progression</RR_setting_showProgressMotes>
+  <RR_setting_defaultCompactMode_showProgressMotes_tooltip>Si activé, des messages flottants apparaissent brièvement au-dessus des pions qui ont fait des progrès de recherche significatifs.</RR_setting_defaultCompactMode_showProgressMotes_tooltip>
+  <RR_setting_defaultCompactMode>Fenêtre de recherche en mode compact par défaut</RR_setting_defaultCompactMode>
+  <RR_setting_defaultCompactMode_tooltip>Si activé, la fenêtre de la liste des opportunités de recherche s'ouvre en mode compact par défaut.</RR_setting_defaultCompactMode_tooltip>
+  <RR_setting_kitlessResearch>Autoriser la recherche de terrain sans kit</RR_setting_kitlessResearch>
+  <RR_setting_kitlessResearch_tooltip>Si activé, la recherche de terrain peut se faire sans kit de recherche pour les projets qui ne nécessitent qu'une table/un kit de recherche simple.</RR_setting_kitlessResearch_tooltip>
+  <RR_setting_kitlessNeolithicResearch>Autoriser la recherche de terrain sans kit pour les technologies néolithiques</RR_setting_kitlessNeolithicResearch>
+  <RR_setting_kitlessNeolithicResearch_tooltip>Si activé, la recherche de terrain peut se faire sans kit de recherche pour les projets de niveau technologique néolithique.</RR_setting_kitlessNeolithicResearch_tooltip>
+  <RR_setting_disablePrototypeBillCancellation>Désactiver l'annulation des commandes de prototypes</RR_setting_disablePrototypeBillCancellation>
+  <RR_setting_disablePrototypeBillCancellation_tooltip>Chez certains, changer ou terminer une recherche annule des constructions ou des commandes. Activez ce réglage pour désactiver la fonction responsable ; notez que vous pourrez alors exploiter les commandes/constructions de prototypes en changeant de recherche !</RR_setting_disablePrototypeBillCancellation_tooltip>
+  <RR_setting_enableScienceInterrogationByDefault>Activer l'extraction de connaissances des prisonniers par défaut</RR_setting_enableScienceInterrogationByDefault>
+  <RR_setting_enableScienceInterrogationByDefault_tooltip>Si activé, l'extraction de connaissances est automatiquement activée pour tous les nouveaux prisonniers.</RR_setting_enableScienceInterrogationByDefault_tooltip>
+  <RR_setting_category_selector>Choisir une catégorie</RR_setting_category_selector>
+  <RR_setting_category_enabled>Catégorie activée</RR_setting_category_enabled>
+  <RR_setting_category_enabled_tooltip>Désactivez ceci pour désactiver entièrement cette catégorie d'opportunités de recherche.</RR_setting_category_enabled_tooltip>
+  <RR_setting_category_availableAtOverallProgress>Disponible à la progression globale</RR_setting_category_availableAtOverallProgress>
+  <RR_setting_category_availableAtOverallProgress_tooltip>Contrôle pendant quelle phase de la recherche cette catégorie est disponible.</RR_setting_category_availableAtOverallProgress_tooltip>
+  <RR_setting_category_importanceStatic>Importance statique</RR_setting_category_importanceStatic>
+  <RR_setting_category_importanceStatic_tooltip>Importance de cette catégorie basée uniquement sur le projet lui-même, utilisée pour calculer combien de points de recherche lui sont attribués.</RR_setting_category_importanceStatic_tooltip>
+  <RR_setting_category_importanceMultiplier>Importance</RR_setting_category_importanceMultiplier>
+  <RR_setting_category_importanceMultiplier_tooltip>Importance de cette catégorie par rapport aux autres, utilisée pour calculer combien de points de recherche lui sont attribués.</RR_setting_category_importanceMultiplier_tooltip>
+  <RR_setting_category_importanceMultiplierCounted>Importance comptée</RR_setting_category_importanceMultiplierCounted>
+  <RR_setting_category_importanceMultiplierCounted_tooltip>Importance de cette catégorie par rapport aux autres, utilisée pour calculer combien de points de recherche sont attribués aux autres catégories. Doit être inférieure ou égale au multiplicateur d'importance réel.</RR_setting_category_importanceMultiplierCounted_tooltip>
+  <RR_setting_category_targetIterations>Itérations visées</RR_setting_category_targetIterations>
+  <RR_setting_category_targetIterations_tooltip>Nombre maximum d'opportunités nécessaires pour terminer entièrement cette catégorie.</RR_setting_category_targetIterations_tooltip>
+  <RR_setting_category_infiniteOverflow>Dépassement infini</RR_setting_category_infiniteOverflow>
+  <RR_setting_category_infiniteOverflow_tooltip>Permet à la recherche dans cette catégorie de toujours continuer s'il reste des opportunités de ce type.</RR_setting_category_infiniteOverflow_tooltip>
+  <RR_setting_category_researchSpeedMultiplier>Multiplicateur de vitesse de recherche</RR_setting_category_researchSpeedMultiplier>
+  <RR_setting_category_researchSpeedMultiplier_tooltip>La vitesse de recherche des opportunités de cette catégorie est multipliée par le pourcentage défini.</RR_setting_category_researchSpeedMultiplier_tooltip>
+  <RR_setting_category_fractionAxis>Multiplicateur de fraction visée totale</RR_setting_category_fractionAxis>
+  <RR_setting_category_researchSpeedAxis>Vitesse de recherche</RR_setting_category_researchSpeedAxis>
+  <RR_setting_category_resetToDefault>Réinitialiser au préréglage par défaut</RR_setting_category_resetToDefault>
+  <RR_setting_modCompat_active>Patch {0} actif.</RR_setting_modCompat_active>
+  <RR_setting_modCompat_fail>Échec du patch {0}.</RR_setting_modCompat_fail>
+  <RR_setting_modCompat_notDetected>{0} non détecté.</RR_setting_modCompat_notDetected>
+  <RR_setting_modCompat_combatExtended>Combat Extended</RR_setting_modCompat_combatExtended>
+  <RR_setting_modCompat_dubsMintMenus>Dubs Mint Menus</RR_setting_modCompat_dubsMintMenus>
+  <RR_setting_modCompat_humanoidAlienRaces>Humanoid Alien Races détecté.</RR_setting_modCompat_humanoidAlienRaces>
+  <RR_setting_modCompat_researchData>Research Data détecté.</RR_setting_modCompat_researchData>
+  <RR_setting_modCompat_researchData_mode>Mode de compatibilité</RR_setting_modCompat_researchData_mode>
+  <RR_modCompat_researchData_mode_TheoryOnly>Théorie uniquement</RR_modCompat_researchData_mode_TheoryOnly>
+  <RR_modCompat_researchData_mode_TheoryOnly_tooltip>Le « carburant » Research Data ne sera nécessaire et consommé que par la recherche théorique.</RR_modCompat_researchData_mode_TheoryOnly_tooltip>
+  <RR_modCompat_researchData_mode_AllBenchResearch>Toute recherche</RR_modCompat_researchData_mode_AllBenchResearch>
+  <RR_modCompat_researchData_mode_AllBenchResearch_tooltip>Le « carburant » Research Data sera nécessaire et consommé par toute recherche faite sur un établi de recherche.</RR_modCompat_researchData_mode_AllBenchResearch_tooltip>
+  <RR_setting_debugPrintouts>Activer le mode débogage</RR_setting_debugPrintouts>
+  <RR_setting_debugPrintouts_tooltip>Si activé, divers affichages et visuels de développement sont actifs.</RR_setting_debugPrintouts_tooltip>
+  <RR_setting_category_targetFractionMultiplier>Multiplicateur de fraction visée</RR_setting_category_targetFractionMultiplier>
+  <RR_setting_category_targetFractionMultiplier_tooltip>Les opportunités générées essaient de répartir le coût de recherche du projet selon les tailles relatives des fractions des catégories, en fonction de cette valeur.</RR_setting_category_targetFractionMultiplier_tooltip>
+  <RR_setting_category_extraFractionMultiplier>Multiplicateur de fraction supplémentaire</RR_setting_category_extraFractionMultiplier>
+  <RR_setting_category_extraFractionMultiplier_tooltip>Recherche supplémentaire autorisée pour cette catégorie, non incluse dans la fraction initiale qui lui est attribuée.</RR_setting_category_extraFractionMultiplier_tooltip>
+  <RR_setting_modCompat_notDetected_researchData>Research Data non détecté.</RR_setting_modCompat_notDetected_researchData>
+</LanguageData>

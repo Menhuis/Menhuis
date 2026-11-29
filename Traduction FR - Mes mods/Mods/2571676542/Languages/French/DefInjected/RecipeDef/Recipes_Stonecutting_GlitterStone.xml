@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_StoneBlocksHephalithGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksHephalithGS.jobString>
+  <Make_StoneBlocksHephalithGS.label>fabriquer des blocs d'hephalith x3</Make_StoneBlocksHephalithGS.label>
+  <Make_StoneBlocksHephalithGS.description>Taille des morceaux d'hephalith en blocs utilisables, en lot.</Make_StoneBlocksHephalithGS.description>
+  <Make_StoneBlocksAnkoliteGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksAnkoliteGS.jobString>
+  <Make_StoneBlocksAnkoliteGS.label>fabriquer des blocs d'ankolite x3</Make_StoneBlocksAnkoliteGS.label>
+  <Make_StoneBlocksAnkoliteGS.description>Taille des morceaux d'ankolite en blocs utilisables, en lot.</Make_StoneBlocksAnkoliteGS.description>
+  <Make_StoneBlocksFrancoriumGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksFrancoriumGS.jobString>
+  <Make_StoneBlocksFrancoriumGS.label>fabriquer des blocs de francorium x3</Make_StoneBlocksFrancoriumGS.label>
+  <Make_StoneBlocksFrancoriumGS.description>Taille des morceaux de francorium en blocs utilisables, en lot.</Make_StoneBlocksFrancoriumGS.description>
+  <Make_StoneBlocksTomaniteGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksTomaniteGS.jobString>
+  <Make_StoneBlocksTomaniteGS.label>fabriquer des blocs de tomanite x3</Make_StoneBlocksTomaniteGS.label>
+  <Make_StoneBlocksTomaniteGS.description>Taille des morceaux de tomanite en blocs utilisables, en lot.</Make_StoneBlocksTomaniteGS.description>
+  <Make_StoneBlocksKazinthGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksKazinthGS.jobString>
+  <Make_StoneBlocksKazinthGS.label>fabriquer des blocs de kazinth x3</Make_StoneBlocksKazinthGS.label>
+  <Make_StoneBlocksKazinthGS.description>Taille des morceaux de kazinth en blocs utilisables, en lot.</Make_StoneBlocksKazinthGS.description>
+  <Make_StoneBlocksShirathystGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksShirathystGS.jobString>
+  <Make_StoneBlocksShirathystGS.label>fabriquer des blocs de shirathyst x3</Make_StoneBlocksShirathystGS.label>
+  <Make_StoneBlocksShirathystGS.description>Taille des morceaux de shirathyst en blocs utilisables, en lot.</Make_StoneBlocksShirathystGS.description>
+  <Make_StoneBlocksEreshaleGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksEreshaleGS.jobString>
+  <Make_StoneBlocksEreshaleGS.label>fabriquer des blocs d'ereshale x3</Make_StoneBlocksEreshaleGS.label>
+  <Make_StoneBlocksEreshaleGS.description>Taille des morceaux d'ereshale en blocs utilisables, en lot.</Make_StoneBlocksEreshaleGS.description>
+  <Make_StoneBlocksAdjudiceneGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksAdjudiceneGS.jobString>
+  <Make_StoneBlocksAdjudiceneGS.label>fabriquer des blocs d'adjudicene x3</Make_StoneBlocksAdjudiceneGS.label>
+  <Make_StoneBlocksAdjudiceneGS.description>Taille des morceaux d'adjudicene en blocs utilisables, en lot.</Make_StoneBlocksAdjudiceneGS.description>
+  <Make_StoneBlocksElidiumGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksElidiumGS.jobString>
+  <Make_StoneBlocksElidiumGS.label>fabriquer des blocs d'elidium x3</Make_StoneBlocksElidiumGS.label>
+  <Make_StoneBlocksElidiumGS.description>Taille des morceaux d'elidium en blocs utilisables, en lot.</Make_StoneBlocksElidiumGS.description>
+  <Make_StoneBlocksTairiteGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksTairiteGS.jobString>
+  <Make_StoneBlocksTairiteGS.label>fabriquer des blocs de tairite x3</Make_StoneBlocksTairiteGS.label>
+  <Make_StoneBlocksTairiteGS.description>Taille des morceaux de tairite en blocs utilisables, en lot.</Make_StoneBlocksTairiteGS.description>
+  <Make_StoneBlocksFalstoneGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksFalstoneGS.jobString>
+  <Make_StoneBlocksFalstoneGS.label>fabriquer des blocs de falstone x3</Make_StoneBlocksFalstoneGS.label>
+  <Make_StoneBlocksFalstoneGS.description>Taille des morceaux de falstone en blocs utilisables, en lot.</Make_StoneBlocksFalstoneGS.description>
+  <Make_StoneBlocksKingschistGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksKingschistGS.jobString>
+  <Make_StoneBlocksKingschistGS.label>fabriquer des blocs de kingschist x3</Make_StoneBlocksKingschistGS.label>
+  <Make_StoneBlocksKingschistGS.description>Taille des morceaux de kingschist en blocs utilisables, en lot.</Make_StoneBlocksKingschistGS.description>
+  <Make_StoneBlocksSannalithGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksSannalithGS.jobString>
+  <Make_StoneBlocksSannalithGS.label>fabriquer des blocs de sannalith x3</Make_StoneBlocksSannalithGS.label>
+  <Make_StoneBlocksSannalithGS.description>Taille des morceaux de sannalith en blocs utilisables, en lot.</Make_StoneBlocksSannalithGS.description>
+  <Make_StoneBlocksLampesparGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksLampesparGS.jobString>
+  <Make_StoneBlocksLampesparGS.label>fabriquer des blocs de lampespar x3</Make_StoneBlocksLampesparGS.label>
+  <Make_StoneBlocksLampesparGS.description>Taille des morceaux de lampespar en blocs utilisables, en lot.</Make_StoneBlocksLampesparGS.description>
+  <Make_StoneBlocksArdiumGS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksArdiumGS.jobString>
+  <Make_StoneBlocksArdiumGS.label>fabriquer des blocs d'ardium x3</Make_StoneBlocksArdiumGS.label>
+  <Make_StoneBlocksArdiumGS.description>Taille des morceaux d'ardium en blocs utilisables, en lot.</Make_StoneBlocksArdiumGS.description>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VCE_RawOnion.label>oignons</VCE_RawOnion.label>
+  <VCE_RawOnion.description>Un bulbe comestible au goût et à l'odeur piquants et savoureux, avec presque autant de variétés que d'usages en cuisine.</VCE_RawOnion.description>
+  <VCE_RawPumpkin.label>citrouilles</VCE_RawPumpkin.label>
+  <VCE_RawPumpkin.description>Techniquement une baie géante, la citrouille est réputée pour être d'une simplicité enfantine à semer comme à récolter.</VCE_RawPumpkin.description>
+  <VCE_RawPepper.label>piments</VCE_RawPepper.label>
+  <VCE_RawPepper.description>De petites gousses pourpres et piquantes, souvent utilisées en sauce, condiment ou poudre. Le goût lui-même est doux, mais la capsaïcine qu'elles contiennent les rend étrangement addictives pour les humains, quoique douloureuses en grande quantité. Les animaux évitent totalement cette plante.</VCE_RawPepper.description>
+  <VCE_RawPeas.label>pois</VCE_RawPeas.label>
+  <VCE_RawPeas.description>Des graines vertes sphériques bien à l'abri dans une cosse charnue. Les pois se conservent potentiellement très longtemps s'ils sont bien séchés.</VCE_RawPeas.description>
+  <VCE_RawEggplant.label>aubergines</VCE_RawEggplant.label>
+  <VCE_RawEggplant.description>Un fruit violet et bulbeux de la famille des solanacées. L'aubergine est rarement servie en accompagnement ; elle constitue généralement l'élément principal du plat.</VCE_RawEggplant.description>
+  <VCE_RawCabbage.label>choux</VCE_RawCabbage.label>
+  <VCE_RawCabbage.description>Un légume vert feuillu assez robuste, souvent émincé puis fermenté ou mijoté.</VCE_RawCabbage.description>
+  <VCE_RawBeets.label>betteraves</VCE_RawBeets.label>
+  <VCE_RawBeets.description>Un légume herbacé très cultivé pour les humains comme pour le bétail, particulièrement nutritif et utilisé autrefois pour la teinture.</VCE_RawBeets.description>
+  <VCE_RawTomatoes.label>tomates</VCE_RawTomatoes.label>
+  <VCE_RawTomatoes.description>Des fruits rouges, juteux et brillants poussant en grappes sur une vigne, couramment utilisés comme légume. Une longue cuisson libère leurs sucres naturels et adoucit leur acidité.</VCE_RawTomatoes.description>
+</LanguageData>

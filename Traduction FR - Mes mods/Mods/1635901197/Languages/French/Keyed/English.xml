@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NL_FA_Core_GeneralSettings>Réglages généraux</NL_FA_Core_GeneralSettings>
+  <NL_FA_Force_No-Cache>Forcer l'absence de cache</NL_FA_Force_No-Cache>
+  <NL_FA_Force_No-Cache_Hint>En cas de conflit avec d'autres mods qui forcent la mise à jour, désactivez cette option.</NL_FA_Force_No-Cache_Hint>
+  <NL_FA_Enable_Facial_Animation_in_Portraits>Activer Facial Animation dans les portraits</NL_FA_Enable_Facial_Animation_in_Portraits>
+  <NL_FA_Enable_Facial_Animation_in_Portraits_Hint>Si votre jeu est lent, augmentez l'intervalle de mise à jour ou désactivez cette option.</NL_FA_Enable_Facial_Animation_in_Portraits_Hint>
+  <NL_FA_Update_Interval>Intervalle de mise à jour : {0} ticks</NL_FA_Update_Interval>
+  <NL_FA_Draw_Settings>Réglages d'affichage</NL_FA_Draw_Settings>
+  <NL_FA_Switch_Left_And_Right_Eyes>Inverser les yeux gauche et droit</NL_FA_Switch_Left_And_Right_Eyes>
+  <NL_FA_Switch_Left_And_Right_Eyes_Hint>Corrige un problème où les cicatrices des yeux gauche et droit sont inversées.</NL_FA_Switch_Left_And_Right_Eyes_Hint>
+  <NL_FA_Disable_Eye_Attachment>Masquer les textures d'yeux vanilla</NL_FA_Disable_Eye_Attachment>
+  <NL_FA_Disable_Eye_Attachment_Hint>Masque les textures qui recouvrent les yeux de FA.</NL_FA_Disable_Eye_Attachment_Hint>
+  <NL_FA_Draw_the_eyebrows_above_the_hat>Dessiner les sourcils au-dessus du chapeau.</NL_FA_Draw_the_eyebrows_above_the_hat>
+  <NL_FA_Draw_the_eyebrows_above_the_hat_Hint>Dessiner les sourcils au-dessus du chapeau.</NL_FA_Draw_the_eyebrows_above_the_hat_Hint>
+  <NL_FA_Core_GeneSettings>Réglages des parties liées aux gènes</NL_FA_Core_GeneSettings>
+  <NL_FA_Draw_face_type_for_genes>Activer les parties du visage spéciales liées aux gènes</NL_FA_Draw_face_type_for_genes>
+  <NL_FA_Draw_face_type_for_genes_Hint>Si activé, des parties du visage spéciales sont ajoutées pour certains gènes.</NL_FA_Draw_face_type_for_genes_Hint>
+  <NL_FA_Draw_the_gene_parts>Dessiner les parties de gènes vanilla (expérimental)</NL_FA_Draw_the_gene_parts>
+  <NL_FA_Draw_the_gene_parts_Hint>Dessiner les parties de gènes (expérimental)</NL_FA_Draw_the_gene_parts_Hint>
+  <NL_FA_Draw_the_Headbone_parts>Ossature de la tête</NL_FA_Draw_the_Headbone_parts>
+  <NL_FA_Draw_the_Headbone_parts_Hint>Dessiner les parties de gènes (expérimental)</NL_FA_Draw_the_Headbone_parts_Hint>
+  <NL_FA_Draw_the_Ears_parts>Oreilles</NL_FA_Draw_the_Ears_parts>
+  <NL_FA_Draw_the_Ears_parts_Hint>Dessiner les parties de gènes (expérimental)</NL_FA_Draw_the_Ears_parts_Hint>
+  <NL_FA_Draw_the_Eyes_parts>Yeux</NL_FA_Draw_the_Eyes_parts>
+  <NL_FA_Draw_the_Eyes_parts_Hint>Dessiner les parties de gènes (expérimental)</NL_FA_Draw_the_Eyes_parts_Hint>
+  <NL_FA_Draw_the_Nose_parts>Nez</NL_FA_Draw_the_Nose_parts>
+  <NL_FA_Draw_the_Nose_parts_Hint>Dessiner les parties de gènes (expérimental)</NL_FA_Draw_the_Nose_parts_Hint>
+  <NL_FA_Core_RaceSettings>Réglages des races et xénotypes</NL_FA_Core_RaceSettings>
+  <NL_FA_Core_RaceSettings_Hint>Pour ceux qui souhaitent désactiver partiellement les fonctions de FA.</NL_FA_Core_RaceSettings_Hint>
+  <NL_FA_Core_RaceSelector>Choisir une race</NL_FA_Core_RaceSelector>
+  <NL_FA_Core_RaceSelector_Hint>Si désactivé, l'animation faciale n'est plus appliquée à cette combinaison race + xénotype.</NL_FA_Core_RaceSelector_Hint>
+  <NL_FA_Animation_Settings>Réglages d'animation</NL_FA_Animation_Settings>
+  <NL_FA_Enable_Male_Drawing>Appliquer les têtes de Facial Animation aux hommes</NL_FA_Enable_Male_Drawing>
+  <NL_FA_Enable_Male_Drawing_Hint>Appliquer les têtes de Facial Animation aux hommes</NL_FA_Enable_Male_Drawing_Hint>
+  <NL_FA_Enable_Female_Drawing>Appliquer les têtes de Facial Animation aux femmes</NL_FA_Enable_Female_Drawing>
+  <NL_FA_Enable_Female_Drawing_Hint>Appliquer les têtes de Facial Animation aux femmes</NL_FA_Enable_Female_Drawing_Hint>
+  <NL_FA_Enable_Neither_Drawing>Appliquer les têtes de Facial Animation aux races non binaires</NL_FA_Enable_Neither_Drawing>
+  <NL_FA_Enable_Neither_Drawing_Hint>Appliquer les têtes de Facial Animation aux races non binaires</NL_FA_Enable_Neither_Drawing_Hint>
+  <NL_FA_Enable_Facial_Animation_For_All_Pawns>Activer Facial Animation pour tous les pions</NL_FA_Enable_Facial_Animation_For_All_Pawns>
+  <NL_FA_Enable_Facial_Animation_For_All_Pawns_Hint>Si désactivé, aucune animation n'est appliquée, ce qui réduit fortement la charge de calcul. Pour ceux qui veulent seulement changer les parties du visage.</NL_FA_Enable_Facial_Animation_For_All_Pawns_Hint>
+  <NL_FA_Enable_Facial_Animation_For_Non_Colonists>Activer Facial Animation pour les non-colons.</NL_FA_Enable_Facial_Animation_For_Non_Colonists>
+  <NL_FA_Enable_Facial_Animation_For_Non_Colonists_Hint>Si désactivé, les animations des non-colons ne sont plus appliquées, ce qui réduit la charge de Facial Animation.</NL_FA_Enable_Facial_Animation_For_Non_Colonists_Hint>
+  <NL_FA_Remove_Eye_Hediff_Graphic>Retirer toutes les images au-dessus des yeux.</NL_FA_Remove_Eye_Hediff_Graphic>
+  <NL_FA_Remove_Eye_Hediff_Graphic_Hint>Si activé, rien n'est affiché en cas de cécité, de capteurs oculaires ou d'yeux Alcotech.</NL_FA_Remove_Eye_Hediff_Graphic_Hint>
+  <NL_FA_Ignore_beard_mesh_and_offset>Corriger le décalage des barbes (expérimental)</NL_FA_Ignore_beard_mesh_and_offset>
+  <NL_FA_Ignore_beard_mesh_and_offset_Hint>Si activé, ignore les paramètres de taille et de décalage du maillage des barbes</NL_FA_Ignore_beard_mesh_and_offset_Hint>
+  <NL_FA_Ignore_hair_mesh>Corriger le décalage des cheveux (expérimental)</NL_FA_Ignore_hair_mesh>
+  <NL_FA_Ignore_hair_mesh_Hint>Si activé, ignore les paramètres de taille du maillage des cheveux</NL_FA_Ignore_hair_mesh_Hint>
+  <NL_FA_Odd_Eye_Probability>Probabilité d'yeux vairons : {0} %</NL_FA_Odd_Eye_Probability>
+  <NL_FA_Enable_MainTab>Activer l'onglet principal</NL_FA_Enable_MainTab>
+  <NL_FA_Enable_MainTab_Hint>Si désactivé, l'interface de l'onglet principal est masquée</NL_FA_Enable_MainTab_Hint>
+  <NL_FA_UI_Head_Label>Tête</NL_FA_UI_Head_Label>
+  <NL_FA_UI_Brow_Label>Sourcils</NL_FA_UI_Brow_Label>
+  <NL_FA_UI_Lid_Label>Paupière</NL_FA_UI_Lid_Label>
+  <NL_FA_UI_Eyeball_Label>Œil</NL_FA_UI_Eyeball_Label>
+  <NL_FA_UI_Mouth_Label>Bouche</NL_FA_UI_Mouth_Label>
+  <NL_FA_UI_Skin_Label>Peau</NL_FA_UI_Skin_Label>
+  <NL_FA_UI_HairType_Label>Cheveux</NL_FA_UI_HairType_Label>
+  <NL_FA_UI_BodyType_Label>Morphologie</NL_FA_UI_BodyType_Label>
+  <NL_FA_UI_HeadType_Label>Type de tête</NL_FA_UI_HeadType_Label>
+  <NL_FA_UI_AnimationController_Label>Contrôle des animations</NL_FA_UI_AnimationController_Label>
+  <NL_FA_UI_Support_Label>Pris en charge</NL_FA_UI_Support_Label>
+  <NL_FA_UI_Not_Support_Label>Non pris en charge</NL_FA_UI_Not_Support_Label>
+  <NL_FA_UI_Status_Simulation_Label>Simulation d'état</NL_FA_UI_Status_Simulation_Label>
+  <NL_FA_Enable_dark_skin_shader>Corriger la teinte rouge des peaux peu lumineuses</NL_FA_Enable_dark_skin_shader>
+  <NL_FA_Enable_dark_skin_shader_Hint>L'ombrage de peau vanilla fait paraître rougeâtres les teintes de peau foncées. Cette option traite les peaux foncées comme celles des xénohumains. Un rechargement est nécessaire.</NL_FA_Enable_dark_skin_shader_Hint>
+  <NL_FA_dark_skin_threshold>Seuil de luminosité : {0} %</NL_FA_dark_skin_threshold>
+</LanguageData>

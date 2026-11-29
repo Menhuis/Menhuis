@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ShieldFatigue.label>fatigue du bouclier</ShieldFatigue.label>
+  <ShieldFatigue.description>Fatigue du bouclier</ShieldFatigue.description>
+  <ShieldFatigue.stages.0.label>mineur</ShieldFatigue.stages.0.label>
+  <ShieldFatigue.stages.1.label>important</ShieldFatigue.stages.1.label>
+  <ShieldFatigue.stages.2.label>grave</ShieldFatigue.stages.2.label>
+  <ShieldFatigue.stages.3.label>extrême</ShieldFatigue.stages.3.label>
+</LanguageData>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RPG_Inventory_Width>Onglet équipement - largeur</RPG_Inventory_Width>
+  <RPG_Inventory_Height>Onglet équipement - hauteur</RPG_Inventory_Height>
+  <RPG_Style_Inventory_Title>RPG Style Inventory</RPG_Style_Inventory_Title>
+  <RPG_Style_Inventory_ArmorHarmony>Défense magique</RPG_Style_Inventory_ArmorHarmony>
+  <RPG_Display_All_Slots_Label>Afficher TOUS les emplacements</RPG_Display_All_Slots_Label>
+  <RPG_Display_All_Slots_Note>Afficher tous les emplacements pris en charge, même ceux qu'il est impossible d'utiliser</RPG_Display_All_Slots_Note>
+  <Primary_Weapon>Arme principale</Primary_Weapon>
+  <Secondary_Weapon>Arme secondaire</Secondary_Weapon>
+  <RPG_AutoFitWidth_Button_Label>Largeur auto (au plus près)</RPG_AutoFitWidth_Button_Label>
+  <RPG_AutoFitWidth_Tight_Button_Label>Largeur auto (serrée)</RPG_AutoFitWidth_Tight_Button_Label>
+  <RPG_AutoFitWidth_Wide_Button_Label>Largeur auto (large)</RPG_AutoFitWidth_Wide_Button_Label>
+  <RPG_Dispaly_Temp_On_The_Same_Line_Label>Afficher les températures confortables sur la même ligne</RPG_Dispaly_Temp_On_The_Same_Line_Label>
+  <Sandy_SimplifiedView>Simple</Sandy_SimplifiedView>
+  <RPG_Display_Apparel_Healthbar_Label>Afficher la barre de santé de l'équipement</RPG_Display_Apparel_Healthbar_Label>
+  <RPG_Display_Apparel_Healthbar_Note>Au lieu du fond de santé</RPG_Display_Apparel_Healthbar_Note>
+  <RPG_Colors_Changing>Modification de {0}</RPG_Colors_Changing>
+  <RPG_Colors_Apply>Appliquer</RPG_Colors_Apply>
+  <RPG_Colors_Red>Rouge :</RPG_Colors_Red>
+  <RPG_Colors_Green>Vert :</RPG_Colors_Green>
+  <RPG_Colors_Blue>Bleu :</RPG_Colors_Blue>
+  <RPG_Colors_Preview>Aperçu :</RPG_Colors_Preview>
+  <RPG_Colors_Button_Label>Modifier</RPG_Colors_Button_Label>
+  <RPG_Color_Codes_Label>Utiliser un code couleur</RPG_Color_Codes_Label>
+  <RPG_Display_Background_Label>Afficher le fond des emplacements</RPG_Display_Background_Label>
+  <RPG_Display_Static_Slot_Background_Label>Afficher le fond par défaut des emplacements</RPG_Display_Static_Slot_Background_Label>
+  <RPG_Frame2_Label>Utiliser des bordures épaisses</RPG_Frame2_Label>
+</LanguageData>

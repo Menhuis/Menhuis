@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_HarvestBodyParts.label>prélever des parties du corps</VME_HarvestBodyParts.label>
+  <VME_HarvestBodyParts.description>Prélève une partie du corps façonnée sur un cadavre.</VME_HarvestBodyParts.description>
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_Drought.label>sécheresse</VEE_Drought.label>
+  <VEE_Drought.letterLabel>Sécheresse</VEE_Drought.letterLabel>
+  <VEE_Drought.letterText>Une sécheresse extrême s'est installée sur la zone. Les nuages de pluie ont disparu et le soleil cuit la terre.\n\nLes cultures extérieures et les plantes sauvages vont beaucoup souffrir du manque d'humidité : leur croissance va presque s'arrêter et elles finiront par mourir. Les incendies se propageront beaucoup plus vite.\n\nLes plantes cultivées en hydroponie ne sont pas affectées.</VEE_Drought.letterText>
+  <VEE_SpaceBattle.label>crash d'un vaisseau orbital</VEE_SpaceBattle.label>
+  <VEE_MeteoriteShower.label>pluie de météorites</VEE_MeteoriteShower.label>
+  <VEE_MeteoriteShower.letterLabel>Pluie de météorites</VEE_MeteoriteShower.letterLabel>
+  <VEE_MeteoriteShower.letterText>Un groupe de météorites est entré dans l'atmosphère et se fragmente juste au-dessus de votre zone !\n\nPlusieurs rochers vont frapper le sol dans un secteur précis au cours des prochaines heures. Ils anéantiront tout ce qu'ils touchent.\n\nCe genre de météorites laisse souvent des ressources derrière lui.</VEE_MeteoriteShower.letterText>
+  <VEE_CropSprout.label>pousse de cultures</VEE_CropSprout.label>
+  <VEE_AnimalPodCrash.label>crash d'une capsule animale</VEE_AnimalPodCrash.label>
+  <VEE_ShuttleCrash.label>crash d'une navette</VEE_ShuttleCrash.label>
+  <VEE_Earthquake.label>séisme</VEE_Earthquake.label>
+  <VEE_Cargopodsweapons.label>capsules de cargaison (arme)</VEE_Cargopodsweapons.label>
+  <VEE_Cargopodsapparel.label>capsules de cargaison (vêtements)</VEE_Cargopodsapparel.label>
+  <VEE_CaravanAnimalsWanderIn.label>arrivée d'animaux de caravane</VEE_CaravanAnimalsWanderIn.label>
+  <VEE_BattleAnimalsWanderIn.label>arrivée d'animaux de combat</VEE_BattleAnimalsWanderIn.label>
+  <VEE_WildMenWanderIn.label>arrivée de sauvages</VEE_WildMenWanderIn.label>
+  <VEE_HuntingParty.label>groupe de chasse</VEE_HuntingParty.label>
+  <VEE_WandererJoinsTraitor.label>un vagabond rejoint la colonie (traître)</VEE_WandererJoinsTraitor.label>
+  <VEE_ManhunterSingleArrival.label>animal enragé</VEE_ManhunterSingleArrival.label>
+  <VEE_Crashlanded.label>survivants d'un atterrissage forcé</VEE_Crashlanded.label>
+  <VEE_PsychicStimulation.label>stimulation psychique</VEE_PsychicStimulation.label>
+  <VEE_PsychicOverdrive.label>surrégime psychique</VEE_PsychicOverdrive.label>
+  <VEE_PsychicHum.label>bourdonnement psychique</VEE_PsychicHum.label>
+  <VEE_VisitorGroupRaid.label>groupe de visiteurs</VEE_VisitorGroupRaid.label>
+</LanguageData>

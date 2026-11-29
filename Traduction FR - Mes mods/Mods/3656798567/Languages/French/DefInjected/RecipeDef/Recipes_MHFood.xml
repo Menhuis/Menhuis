@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CookMeat.label>cuire de la viande</CookMeat.label>
+  <CookMeat.description>Cuire un morceau de viande.</CookMeat.description>
+  <CookMeat.jobString>Cuit de la viande.</CookMeat.jobString>
+  <CookMealHunter.label>cuisiner un repas de chasseur</CookMealHunter.label>
+  <CookMealHunter.description>Cuisiner un repas de chasseur absurdement copieux qui augmente temporairement les stats du colon.</CookMealHunter.description>
+  <CookMealHunter.jobString>Cuisine un repas de chasseur.</CookMealHunter.jobString>
+</LanguageData>

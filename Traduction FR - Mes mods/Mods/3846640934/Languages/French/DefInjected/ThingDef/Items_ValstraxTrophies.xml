@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxSpineShell.label>épine-coque de Valstrax</GCF_ValstraxSpineShell.label>
+  <GCF_ValstraxSpineShell.description>Une coque de Valstrax qui protège son dos. Ses pointes acérées et scintillantes ressemblent à des lames aiguisées.</GCF_ValstraxSpineShell.description>
+  <GCF_ValstraxLancewing.label>aile-lance de Valstrax</GCF_ValstraxLancewing.label>
+  <GCF_ValstraxLancewing.description>Une aile de Valstrax, capable d'une infinité de variations subtiles. Nécessite un traitement spécial pour être travaillée.</GCF_ValstraxLancewing.description>
+  <GCF_ValstraxCrimsonOrb.label>orbe de dragon rouge</GCF_ValstraxCrimsonOrb.label>
+  <GCF_ValstraxCrimsonOrb.description>La source de funestes présages célestes. Vole prestement, telle une comète traversant les cieux.</GCF_ValstraxCrimsonOrb.description>
+  <GCF_ValstraxIntel.label>renseignements sur le Valstrax</GCF_ValstraxIntel.label>
+  <GCF_ValstraxIntel.description>Un dossier d'observation de dragon ancien compilé à partir des coques brûlées et des traînées écarlates laissées par le Valstrax, indiquant le pinacle en ruine au-dessus des nuages.</GCF_ValstraxIntel.description>
+  <GCF_ValstraxIntel.comps.CompUsable.useLabel>Lire {0_label}</GCF_ValstraxIntel.comps.CompUsable.useLabel>
+  <GCF_ValstraxIntel.comps.0.useLabel>Lire {0_label}</GCF_ValstraxIntel.comps.0.useLabel>
+</LanguageData>

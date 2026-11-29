@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_Alphabeavers.label>alphacastors</VEE_Alphabeavers.label>
+  <VEE_MigratoryHerds.label>migration de troupeau</VEE_MigratoryHerds.label>
+  <VEE_MigratoryHerds.letterLabel>Migration animale : {0}</VEE_MigratoryHerds.letterLabel>
+  <VEE_MigratoryHerds.letterText>Un groupe de {0} traverse la zone.\n\nIls n'attaqueront pas s'ils ne sont pas provoqués.</VEE_MigratoryHerds.letterText>
+  <VEE_Infestation.label>infestation</VEE_Infestation.label>
+  <VEE_Infestation.letterLabel>Infestation</VEE_Infestation.letterLabel>
+  <VEE_Infestation.letterText>Des insectes géants creusent des tunnels vers vous ! Ils vont percer dans quelques secondes et installer des ruches.\n\nLes ruches produiront d'autres insectes et d'autres ruches.\n\nSi vous ne voulez pas que les insectes infestent toute la zone, détruisez les ruches. Mais attention : les insectes défendront leur nid.</VEE_Infestation.letterText>
+  <VEE_TornadoAlley.label>tornade</VEE_TornadoAlley.label>
+  <VEE_FertileRains.label>pluies fertiles</VEE_FertileRains.label>
+  <VEE_FertileRains.letterLabel>Pluies fertiles</VEE_FertileRains.letterLabel>
+  <VEE_FertileRains.letterText>Une pluie exceptionnellement riche en nutriments balaie la région, stimulant la croissance des plantes pendant sa durée.</VEE_FertileRains.letterText>
+  <VEE_Aurora.label>aurore</VEE_Aurora.label>
+  <VEE_Aurora.letterLabel>Aurore</VEE_Aurora.letterLabel>
+  <VEE_TidalFloodingIncident.label>inondations de marée</VEE_TidalFloodingIncident.label>
+</LanguageData>

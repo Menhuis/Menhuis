@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_NoWind.label>pas de vent</VEE_NoWind.label>
+  <VEE_NoWind.description>Le vent est pratiquement absent de cette région.</VEE_NoWind.description>
+  <VEE_RagingWind.label>vents déchaînés</VEE_RagingWind.label>
+  <VEE_RagingWind.description>Les vents sont extraordinairement plus forts dans cette zone.</VEE_RagingWind.description>
+  <VEE_GeomagneticStorm.label>tempête géomagnétique</VEE_GeomagneticStorm.label>
+  <VEE_GeomagneticStorm.description>Un intense événement géomagnétique recouvre la région, désactivant complètement tous les appareils électriques.</VEE_GeomagneticStorm.description>
+  <VEE_SkygazingSpot.label>lieu d'observation du ciel</VEE_SkygazingSpot.label>
+  <VEE_SkygazingSpot.description>Un phénomène atmosphérique serein incite les colons à passer plus de temps à contempler le ciel. Augmente les chances de contempler le ciel et la joie que cela procure.</VEE_SkygazingSpot.description>
+  <VEE_TornadoAlley.label>couloir des tornades</VEE_TornadoAlley.label>
+  <VEE_TornadoAlley.description>Des tornades fréquentes et intenses balaient cette région et menacent la colonie.</VEE_TornadoAlley.description>
+  <VEE_Sandstorms.label>tempêtes de sable</VEE_Sandstorms.label>
+  <VEE_Sandstorms.description>Les tempêtes de sable sont bien plus fréquentes dans cette zone.</VEE_Sandstorms.description>
+  <VEE_RottenStench.label>puanteur putride</VEE_RottenStench.label>
+  <VEE_RottenStench.description>Des vapeurs âcres s'échappent du sol, recouvrant la zone d'une odeur infecte qui brûle les poumons et gâche l'humeur.</VEE_RottenStench.description>
+  <VEE_FertileRains.label>pluies fertiles</VEE_FertileRains.label>
+  <VEE_FertileRains.description>Cette région reçoit des pluies exceptionnellement riches en nutriments, qui stimulent la croissance des plantes pendant leur durée.</VEE_FertileRains.description>
+  <VEE_DustStorms.label>tempêtes de poussière</VEE_DustStorms.label>
+  <VEE_DustStorms.description>Les tempêtes de poussière qui gênent la vue sont bien plus fortes dans cette zone.</VEE_DustStorms.description>
+  <VEE_MoreSolarPower.label>ensoleillement accru</VEE_MoreSolarPower.label>
+  <VEE_MoreSolarPower.description>L'ensoleillement est plus fort dans cette zone, augmentant de 25 % la production solaire.</VEE_MoreSolarPower.description>
+  <VEE_LessSolarPower.label>ensoleillement réduit</VEE_LessSolarPower.label>
+  <VEE_LessSolarPower.description>L'ensoleillement est plus faible dans cette zone, réduisant de 25 % la production solaire.</VEE_LessSolarPower.description>
+  <VEE_FrequentAuroras.label>aurores fréquentes</VEE_FrequentAuroras.label>
+  <VEE_FrequentAuroras.description>Les aurores sont bien plus fréquentes dans cette région.</VEE_FrequentAuroras.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RR_AnalyseInPlace.reportString>examine {0}.</RR_AnalyseInPlace.reportString>
+  <RR_Analyse.reportString>examine {0} à {1}.</RR_Analyse.reportString>
+  <RR_AnalyseTerrain.reportString>analyse le terrain.</RR_AnalyseTerrain.reportString>
+  <RR_Research.reportString>fait de la recherche.</RR_Research.reportString>
+  <RR_InterrogatePrisoner.reportString>interroge {0}.</RR_InterrogatePrisoner.reportString>
+  <RR_LearnRemotely.reportString>apprend à {0}.</RR_LearnRemotely.reportString>
+</LanguageData>

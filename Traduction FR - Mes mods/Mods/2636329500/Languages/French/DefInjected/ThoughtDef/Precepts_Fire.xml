@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Fire_Desired.stages.0.label>pas de feu à proximité</VME_Fire_Desired.stages.0.label>
+  <VME_Fire_Desired.stages.0.description>Ça fait trop longtemps que je n'ai pas vu de feu.</VME_Fire_Desired.stages.0.description>
+  <VME_Fire_Desired.stages.1.label>très peu de feux</VME_Fire_Desired.stages.1.label>
+  <VME_Fire_Desired.stages.1.description>Les flammes nues me manquent.</VME_Fire_Desired.stages.1.description>
+  <VME_Fire_Desired.stages.2.label>petit feu</VME_Fire_Desired.stages.2.label>
+  <VME_Fire_Desired.stages.2.description>J'ai récemment vu un petit feu.</VME_Fire_Desired.stages.2.description>
+  <VME_Fire_Desired.stages.3.label>a vu du feu</VME_Fire_Desired.stages.3.label>
+  <VME_Fire_Desired.stages.3.description>J'ai récemment vu une flamme brûler.</VME_Fire_Desired.stages.3.description>
+  <VME_Fire_Desired.stages.4.label>feux magnifiques</VME_Fire_Desired.stages.4.label>
+  <VME_Fire_Desired.stages.4.description>Je suis entouré de feu.</VME_Fire_Desired.stages.4.description>
+  <VME_Fire_Desired.stages.5.label>beaux feux</VME_Fire_Desired.stages.5.label>
+  <VME_Fire_Desired.stages.5.description>Je suis entouré de nombreuses belles flammes. Tout va bien.</VME_Fire_Desired.stages.5.description>
+  <VME_Fire_Despised.stages.0.label>pas de feu à proximité</VME_Fire_Despised.stages.0.label>
+  <VME_Fire_Despised.stages.0.description>Il n'y a pas de feu à proximité. C'est bien.</VME_Fire_Despised.stages.0.description>
+  <VME_Fire_Despised.stages.1.label>très peu de feux</VME_Fire_Despised.stages.1.label>
+  <VME_Fire_Despised.stages.1.description>Regarder ces feux me met mal à l'aise.</VME_Fire_Despised.stages.1.description>
+  <VME_Fire_Despised.stages.2.label>petit feu</VME_Fire_Despised.stages.2.label>
+  <VME_Fire_Despised.stages.2.description>J'ai récemment vu un petit feu. Je préférerais qu'il soit éteint.</VME_Fire_Despised.stages.2.description>
+  <VME_Fire_Despised.stages.3.label>a vu du feu</VME_Fire_Despised.stages.3.label>
+  <VME_Fire_Despised.stages.3.description>J'ai récemment vu une flamme brûler. Ça me met très mal à l'aise !</VME_Fire_Despised.stages.3.description>
+  <VME_Fire_Despised.stages.4.label>feux ardents</VME_Fire_Despised.stages.4.label>
+  <VME_Fire_Despised.stages.4.description>Je suis entouré de feu ! C'est horrible !</VME_Fire_Despised.stages.4.description>
+  <VME_Fire_Despised.stages.5.label>brasier</VME_Fire_Despised.stages.5.label>
+  <VME_Fire_Despised.stages.5.description>AAAAAAH ! Tout est en feu !</VME_Fire_Despised.stages.5.description>
+</LanguageData>

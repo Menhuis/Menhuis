@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_DumbLabor_Exalted.label>exalté</VME_DumbLabor_Exalted.label>
+  <VME_DumbLabor_Exalted.description>Une journée de dur labeur à nettoyer ou transporter mérite le respect.</VME_DumbLabor_Exalted.description>
+  <VME_DumbLabor_Liked.label>apprécié</VME_DumbLabor_Liked.label>
+  <VME_DumbLabor_Liked.description>Le travail dur est bon pour le corps et pour l'esprit.</VME_DumbLabor_Liked.description>
+  <VME_DumbLabor_Indifferent.label>indifférent</VME_DumbLabor_Indifferent.label>
+  <VME_DumbLabor_Indifferent.description>Les tâches bêtes sont nécessaires. C'est tout.</VME_DumbLabor_Indifferent.description>
+  <VME_DumbLabor_Disliked.label>détesté</VME_DumbLabor_Disliked.label>
+  <VME_DumbLabor_Disliked.description>Nous préférerions éviter le nettoyage et le transport, car ces tâches sont incroyablement épuisantes, mais elles sont nécessaires.</VME_DumbLabor_Disliked.description>
+  <VME_DumbLabor_Horrible.label>horrible</VME_DumbLabor_Horrible.label>
+  <VME_DumbLabor_Horrible.description>Nous ne devrions pas subir le déshonneur du travail manuel bête.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Les rôles de chef et de moraliste seront incapables de travail manuel bête.</VME_DumbLabor_Horrible.description>
+</LanguageData>

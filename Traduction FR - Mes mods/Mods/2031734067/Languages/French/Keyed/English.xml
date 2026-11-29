@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CompactHediffs_ModTitle>Compact Hediffs</CompactHediffs_ModTitle>
+  <settings_selectExamplePawnIngame>Sélectionnez un pion en jeu pour voir un aperçu.</settings_selectExamplePawnIngame>
+  <settings_IsEnabled>Activé</settings_IsEnabled>
+  <settings_IsEnabled_tooltip>Activé</settings_IsEnabled_tooltip>
+  <settings_replacingPartInBodypart>Augmentations en ligne</settings_replacingPartInBodypart>
+  <settings_replacingPartInBodypart_tooltip>Les augmentations qui remplacent une partie du corps sont affichées dans son nom</settings_replacingPartInBodypart_tooltip>
+  <settings_italicizeMissing>Mettre en italique les parties du corps manquantes</settings_italicizeMissing>
+  <settings_italicizeMissing_tooltip>Mettre en italique les parties du corps manquantes</settings_italicizeMissing_tooltip>
+  <settings_evenOddHighlights>Surlignage des lignes</settings_evenOddHighlights>
+  <settings_evenOddHighlights_tooltip>Surligner une ligne sur deux (comme en vanilla)</settings_evenOddHighlights_tooltip>
+  <settings_verticalSeparator>Séparateur (vertical)</settings_verticalSeparator>
+  <settings_verticalSeparator_tooltip>Tracer un séparateur vertical entre les parties du corps et leurs affections</settings_verticalSeparator_tooltip>
+  <settings_horizontalSeparator>Séparateur (horizontal)</settings_horizontalSeparator>
+  <settings_horizontalSeparator_tooltip>Tracer un séparateur horizontal entre les parties du corps</settings_horizontalSeparator_tooltip>
+  <settings_internalSeparator>Séparateur (interne)</settings_internalSeparator>
+  <settings_internalSeparator_tooltip>Tracer un séparateur horizontal entre chaque affection</settings_internalSeparator_tooltip>
+  <settings_separatorNightMode>Séparateurs mode nuit</settings_separatorNightMode>
+  <settings_separatorNightMode_tooltip>Les séparateurs sont noirs au lieu de gris</settings_separatorNightMode_tooltip>
+  <settings_bodypartHealthbars>Barres de santé</settings_bodypartHealthbars>
+  <settings_bodypartHealthbars_tooltip>Afficher des barres de santé pour les parties du corps</settings_bodypartHealthbars_tooltip>
+  <settings_healthBarPosition>Position des barres de santé</settings_healthBarPosition>
+  <settings_healthBarPosition_tooltip>Positionnement des barres de santé</settings_healthBarPosition_tooltip>
+  <settings_tendPrioritySort>Trier par priorité de soins</settings_tendPrioritySort>
+  <settings_tendPrioritySort_tooltip>Trier les affections d'une partie du corps par priorité de soins</settings_tendPrioritySort_tooltip>
+  <settings_bleedingIcons>Icônes de saignement personnalisées</settings_bleedingIcons>
+  <settings_bleedingIcons_tooltip>Des icônes de saignement adaptées à la gravité remplacent celle de vanilla</settings_bleedingIcons_tooltip>
+  <settings_tendingIcons>Icônes de qualité de soins personnalisées</settings_tendingIcons>
+  <settings_tendingIcons_tooltip>Des icônes adaptées à la qualité des soins remplacent celle de vanilla</settings_tendingIcons_tooltip>
+  <settings_bloodlossSpecialHandling>Gestion personnalisée de la perte de sang</settings_bloodlossSpecialHandling>
+  <settings_bloodlossSpecialHandling_tooltip>Affichage spécial de la perte de sang (couleur selon la gravité, clignotement selon la vitesse)</settings_bloodlossSpecialHandling_tooltip>
+  <settings_extraTabWidth>Augmenter la largeur de l'onglet santé de</settings_extraTabWidth>
+  <settings_extraTabHeight>Augmenter la hauteur de l'onglet santé de</settings_extraTabHeight>
+  <settings_severityBars>Barres de gravité/immunité</settings_severityBars>
+  <settings_severityBars_tooltip>Afficher une barre de progression pour la gravité/l'immunité des affections</settings_severityBars_tooltip>
+  <SeverityBarMode_Off>Désactivé</SeverityBarMode_Off>
+  <SeverityBarMode_LeftToRight>De gauche à droite</SeverityBarMode_LeftToRight>
+  <SeverityBarMode_EdgeToMiddle>Des bords vers le centre</SeverityBarMode_EdgeToMiddle>
+  <SeverityBarMode_MiddleToEdge>Du centre vers les bords</SeverityBarMode_MiddleToEdge>
+  <SeverityBarMode_Off_tooltip>Désactivé</SeverityBarMode_Off_tooltip>
+  <SeverityBarMode_LeftToRight_tooltip>Une seule barre qui progresse de gauche à droite</SeverityBarMode_LeftToRight_tooltip>
+  <SeverityBarMode_EdgeToMiddle_tooltip>Deux barres partant des bords qui se rejoignent au centre à 100 %</SeverityBarMode_EdgeToMiddle_tooltip>
+  <SeverityBarMode_MiddleToEdge_tooltip>Deux barres partant du centre qui atteignent les bords à 100 %</SeverityBarMode_MiddleToEdge_tooltip>
+  <settings_severityBarPosition>Position des barres de gravité</settings_severityBarPosition>
+  <settings_severityBarPosition_tooltip>Positionnement des barres de gravité</settings_severityBarPosition_tooltip>
+  <settings_severityBarTextured>Textures des barres</settings_severityBarTextured>
+  <settings_severityBarTextured_tooltip>Les barres sélectionnées utilisent une texture.</settings_severityBarTextured_tooltip>
+  <settings_severityBarHighContrast>Barres de gravité à contraste élevé</settings_severityBarHighContrast>
+  <settings_severityBarHighContrast_tooltip>Les barres de gravité/immunité utilisent des couleurs contrastées (vert = bien, rouge = mal)</settings_severityBarHighContrast_tooltip>
+  <settings_showCumulativeThreatment>Afficher les barres de soins cumulés</settings_showCumulativeThreatment>
+  <settings_showCumulativeThreatment_tooltip>Afficher des barres de progression pour les affections qui nécessitent une certaine qualité de soins cumulée pour guérir</settings_showCumulativeThreatment_tooltip>
+  <settings_showHiddenProgressConditions>Afficher les barres de progression cachées</settings_showHiddenProgressConditions>
+  <settings_showHiddenProgressConditions_tooltip>Afficher des barres de progression pour les affections dont la progression est cachée dans RimWorld vanilla</settings_showHiddenProgressConditions_tooltip>
+  <BarPosition_Above>Au-dessus</BarPosition_Above>
+  <BarPosition_Behind>Derrière</BarPosition_Behind>
+  <BarPosition_Below>En dessous</BarPosition_Below>
+  <BarPosition_Above_tooltip>La barre sera au-dessus du texte</BarPosition_Above_tooltip>
+  <BarPosition_Behind_tooltip>La barre sera derrière le texte</BarPosition_Behind_tooltip>
+  <BarPosition_Below_tooltip>La barre sera en dessous du texte</BarPosition_Below_tooltip>
+</LanguageData>

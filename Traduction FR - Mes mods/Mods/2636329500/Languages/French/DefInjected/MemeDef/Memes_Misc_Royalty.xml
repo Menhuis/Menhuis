@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_PsychicFocus.label>concentration psychique</VME_PsychicFocus.label>
+  <VME_PsychicFocus.description>Maîtriser le pouvoir de l'esprit est essentiel pour assurer sa place dans l'univers.</VME_PsychicFocus.description>
+  <VME_PsychicFocus.symbolPacks.0.adjective>psychique</VME_PsychicFocus.symbolPacks.0.adjective>
+  <VME_PsychicFocus.symbolPacks.1.adjective>mentaliste</VME_PsychicFocus.symbolPacks.1.adjective>
+  <VME_PsychicFocus.symbolPacks.2.adjective>psionique</VME_PsychicFocus.symbolPacks.2.adjective>
+  <VME_Royal.label>royal</VME_Royal.label>
+  <VME_Royal.description>Les gens doivent suivre la royauté et la traiter avec un grand respect.</VME_Royal.description>
+  <VME_Royal.symbolPacks.0.adjective>noble</VME_Royal.symbolPacks.0.adjective>
+</LanguageData>

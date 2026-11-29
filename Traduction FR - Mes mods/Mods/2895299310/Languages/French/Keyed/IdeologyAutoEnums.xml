@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TD.IdeoXenotypeFilterType.Preferred>Préféré</TD.IdeoXenotypeFilterType.Preferred>
+  <TD.IdeoXenotypeFilterType.Disliked>Détesté</TD.IdeoXenotypeFilterType.Disliked>
+  <TD.IdeoXenotypeFilterType.NoOpinion>Sans opinion</TD.IdeoXenotypeFilterType.NoOpinion>
+  <TD.GauranlenFilterType.Connection>Est connecté</TD.GauranlenFilterType.Connection>
+  <TD.GauranlenFilterType.Mode>La caste de dryade est</TD.GauranlenFilterType.Mode>
+  <TD.GauranlenFilterType.Strength>Force de connexion</TD.GauranlenFilterType.Strength>
+  <TD.GauranlenFilterType.StrengthDesired>Force souhaitée</TD.GauranlenFilterType.StrengthDesired>
+  <TD.GauranlenFilterType.MaxDryads>Dryades max</TD.GauranlenFilterType.MaxDryads>
+  <TD.GauranlenFilterType.CurDryads>Nombre de dryades</TD.GauranlenFilterType.CurDryads>
+  <TD.GauranlenFilterType.TimeToDryad>Jours avant une nouvelle dryade</TD.GauranlenFilterType.TimeToDryad>
+</LanguageData>

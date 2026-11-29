@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_SitePart_RuinedPinnacle.label>Pinacle en ruine</GCF_SitePart_RuinedPinnacle.label>
+  <GCF_SitePart_RuinedPinnacle.description>Un pic montagneux escarpé qui perce la mer de nuages, jonché d'anciennes ruines érodées.</GCF_SitePart_RuinedPinnacle.description>
+  <GCF_SitePart_RuinedPinnacle.approachingReportString>approche du pinacle en ruine.</GCF_SitePart_RuinedPinnacle.approachingReportString>
+  <GCF_SitePart_RuinedPinnacle.arrivedLetter>Haut au-dessus de la mer de nuages, d'anciens ponts de pierre relient les ruines érodées du pinacle en ruine. Sur le sommet nord, un Valstrax sauvage se repose en silence.</GCF_SitePart_RuinedPinnacle.arrivedLetter>
+  <GCF_SitePart_ValstraxLair.label>perchoir des hauts rochers du Valstrax</GCF_SitePart_ValstraxLair.label>
+  <GCF_SitePart_ValstraxLair.description>Un escarpement de haute altitude balayé par le vent et marqué de roche brûlée, où la Comète d'argent s'est posée.</GCF_SitePart_ValstraxLair.description>
+  <GCF_SitePart_ValstraxLair.approachingReportString>approche du perchoir des hauts rochers du Valstrax.</GCF_SitePart_ValstraxLair.approachingReportString>
+  <GCF_SitePart_ValstraxLair.arrivedLetter>Votre groupe a atteint l'escarpement venteux. Terre brûlée et étincelles écarlates flottent dans l'air raréfié de la montagne — la Comète d'argent attend au-dessus.</GCF_SitePart_ValstraxLair.arrivedLetter>
+</LanguageData>

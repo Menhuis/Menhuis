@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_UnfinishedValstraxJetpack.label>jetpack cœur-de-dragon inachevé</GCF_UnfinishedValstraxJetpack.label>
+  <GCF_UnfinishedValstraxJetpack.description>Un harnais de propulsion inachevé en cours de forge à partir de matériaux de Valstrax.</GCF_UnfinishedValstraxJetpack.description>
+  <GCF_ValstraxJetpack.label>jetpack cœur-de-dragon</GCF_ValstraxJetpack.label>
+  <GCF_ValstraxJetpack.description>Un harnais de propulsion porté à la taille, façonné à l'image des ailes jumelles de la Comète d'argent. L'énergie draconique éveillée dans son cœur écarlate jaillit par deux évents d'ailes-lances, projetant son porteur dans le ciel comme une étoile rouge filante.</GCF_ValstraxJetpack.description>
+  <GCF_ValstraxJetpack.comps.CompApparelReloadable.chargeNoun>chimicarburant</GCF_ValstraxJetpack.comps.CompApparelReloadable.chargeNoun>
+  <GCF_ValstraxJetpack.comps.CompApparelReloadable.cooldownGerund>en recharge</GCF_ValstraxJetpack.comps.CompApparelReloadable.cooldownGerund>
+  <GCF_ValstraxJetpack.verbs.Verb_ValstraxWorldFlight.label>vol mondial</GCF_ValstraxJetpack.verbs.Verb_ValstraxWorldFlight.label>
+  <GCF_ValstraxJetpack.verbs.Verb_ValstraxTacticalJump.label>saut propulsé du dragon</GCF_ValstraxJetpack.verbs.Verb_ValstraxTacticalJump.label>
+  <GCF_Skyfaller_ValstraxJetpackLeaving.label>jetpack cœur-de-dragon (décollage)</GCF_Skyfaller_ValstraxJetpackLeaving.label>
+  <GCF_Skyfaller_ValstraxJetpackIncoming.label>jetpack cœur-de-dragon (atterrissage)</GCF_Skyfaller_ValstraxJetpackIncoming.label>
+  <GCF_PawnFlyer_ValstraxJetJump.label>bond propulsé cœur-de-dragon</GCF_PawnFlyer_ValstraxJetJump.label>
+  <GCF_ValstraxJetpack.comps.0.chargeNoun>chimicarburant</GCF_ValstraxJetpack.comps.0.chargeNoun>
+  <GCF_ValstraxJetpack.verbs.0.label>vol mondial</GCF_ValstraxJetpack.verbs.0.label>
+  <GCF_ValstraxJetpack.verbs.1.label>saut propulsé du dragon</GCF_ValstraxJetpack.verbs.1.label>
+</LanguageData>

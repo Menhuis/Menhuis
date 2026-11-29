@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TailAttackTool.label>queue</TailAttackTool.label>
+  <ArmClawAttackTool.label>griffes des bras</ArmClawAttackTool.label>
+  <FootClawAttackTool.label>griffes en faucille</FootClawAttackTool.label>
+  <LeftLeg.label>jambe gauche</LeftLeg.label>
+  <RightLeg.label>jambe droite</RightLeg.label>
+</LanguageData>

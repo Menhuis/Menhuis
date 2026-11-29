@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Rearm.labelShort>Réarmer</Rearm.labelShort>
+  <Rearm.pawnLabel>Réarmeur</Rearm.pawnLabel>
+  <Rearm.gerundLabel>Réarmement du piège</Rearm.gerundLabel>
+  <Rearm.description>Réarmer les pièges utilisés</Rearm.description>
+  <Rearm.verb>Réarmer</Rearm.verb>
+</LanguageData>

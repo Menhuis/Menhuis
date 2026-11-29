@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TD.SearchListType.Selectable>Tout</TD.SearchListType.Selectable>
+  <TD.SearchListType.All>Absolument tout</TD.SearchListType.All>
+  <TD.SearchListType.Items>Objets</TD.SearchListType.Items>
+  <TD.SearchListType.Junk>Ferraille</TD.SearchListType.Junk>
+  <TD.SearchListType.Everyone>Tout le monde</TD.SearchListType.Everyone>
+  <TD.SearchListType.Buildings>Bâtiments</TD.SearchListType.Buildings>
+  <TD.SearchListType.Natural>Naturel</TD.SearchListType.Natural>
+  <TD.SearchListType.Plants>Plantes</TD.SearchListType.Plants>
+  <TD.SearchListType.Inventory>Inventaire</TD.SearchListType.Inventory>
+  <TD.SearchListType.Haulables>Transportables</TD.SearchListType.Haulables>
+  <TD.SearchListType.Mergables>Fusionnables</TD.SearchListType.Mergables>
+  <TD.SearchListType.FilthInHomeArea>Saleté dans la zone de la colonie</TD.SearchListType.FilthInHomeArea>
+  <TD.ForbiddenType.Forbidden>Interdit</TD.ForbiddenType.Forbidden>
+  <TD.ForbiddenType.Allowed>Autorisé</TD.ForbiddenType.Allowed>
+  <TD.ForbiddenType.Forbiddable>Interdisable</TD.ForbiddenType.Forbiddable>
+  <TD.ListCategory.Person>Personne</TD.ListCategory.Person>
+  <TD.ListCategory.Animal>Animal</TD.ListCategory.Animal>
+  <TD.ListCategory.Item>Objet</TD.ListCategory.Item>
+  <TD.ListCategory.Building>Bâtiment</TD.ListCategory.Building>
+  <TD.ListCategory.Natural>Naturel</TD.ListCategory.Natural>
+  <TD.ListCategory.Plant>Plante</TD.ListCategory.Plant>
+  <TD.ListCategory.Other>Autre</TD.ListCategory.Other>
+  <TD.MineableType.Resource>Ressource</TD.MineableType.Resource>
+  <TD.MineableType.Rock>Roche</TD.MineableType.Rock>
+  <TD.MineableType.All>Tous</TD.MineableType.All>
+  <TD.DraftQuery.Drafted>Mobilisé</TD.DraftQuery.Drafted>
+  <TD.DraftQuery.Undrafted>Démobilisé</TD.DraftQuery.Undrafted>
+  <TD.DraftQuery.Controllable>Contrôlable</TD.DraftQuery.Controllable>
+  <TD.RacePropsQuery.Predator>Prédateur</TD.RacePropsQuery.Predator>
+  <TD.RacePropsQuery.Prey>Proie</TD.RacePropsQuery.Prey>
+  <TD.RacePropsQuery.Herd>Troupeau</TD.RacePropsQuery.Herd>
+  <TD.RacePropsQuery.Pack>Meute</TD.RacePropsQuery.Pack>
+  <TD.RacePropsQuery.Wildness>Sauvagerie</TD.RacePropsQuery.Wildness>
+  <TD.RacePropsQuery.Petness>Animal de compagnie</TD.RacePropsQuery.Petness>
+  <TD.RacePropsQuery.Trainability>Dressabilité</TD.RacePropsQuery.Trainability>
+  <TD.RacePropsQuery.Intelligence>Intelligence</TD.RacePropsQuery.Intelligence>
+  <TD.ProgressType.Milkable>Lait prêt</TD.ProgressType.Milkable>
+  <TD.ProgressType.Shearable>Laine prête</TD.ProgressType.Shearable>
+  <TD.ProgressType.EggHatch>Progression de l'éclosion</TD.ProgressType.EggHatch>
+  <TD.QueryPawnProperty.IsColonist>Est colon</TD.QueryPawnProperty.IsColonist>
+  <TD.QueryPawnProperty.IsFreeColonist>Est colon libre</TD.QueryPawnProperty.IsFreeColonist>
+  <TD.QueryPawnProperty.IsPrisonerOfColony>Est votre prisonnier</TD.QueryPawnProperty.IsPrisonerOfColony>
+  <TD.QueryPawnProperty.IsSlaveOfColony>Est votre esclave</TD.QueryPawnProperty.IsSlaveOfColony>
+  <TD.QueryPawnProperty.IsPrisoner>Est un prisonnier</TD.QueryPawnProperty.IsPrisoner>
+  <TD.QueryPawnProperty.IsSlave>Est un esclave</TD.QueryPawnProperty.IsSlave>
+  <TD.QueryPawnProperty.IsColonyMech>Est votre méca</TD.QueryPawnProperty.IsColonyMech>
+  <TD.QueryPawnProperty.Downed>Est à terre</TD.QueryPawnProperty.Downed>
+  <TD.QueryPawnProperty.Dead>Est mort</TD.QueryPawnProperty.Dead>
+  <TD.QueryPawnProperty.HasPsylink>A un psylien</TD.QueryPawnProperty.HasPsylink>
+  <TD.AbilityFilterType.Has>Connu</TD.AbilityFilterType.Has>
+  <TD.AbilityFilterType.Cooldown>En recharge</TD.AbilityFilterType.Cooldown>
+  <TD.AbilityFilterType.CanCast>Disponible</TD.AbilityFilterType.CanCast>
+  <TD.AbilityFilterType.Active>Actif</TD.AbilityFilterType.Active>
+  <TD.AbilityFilterType.Charges>Charges disponibles</TD.AbilityFilterType.Charges>
+  <TD.SubmatchType.Has>A au moins un</TD.SubmatchType.Has>
+  <TD.SubmatchType.Any>N'importe lequel</TD.SubmatchType.Any>
+  <TD.SubmatchType.All>Tous</TD.SubmatchType.All>
+  <TD.AnyAllOrNone.Any>Au moins un</TD.AnyAllOrNone.Any>
+  <TD.AnyAllOrNone.All>Tous</TD.AnyAllOrNone.All>
+  <TD.AnyAllOrNone.None>Aucun</TD.AnyAllOrNone.None>
+  <TD.ScheduleFilterType.Current>Actuel est</TD.ScheduleFilterType.Current>
+  <TD.ScheduleFilterType.AllScheduleIs>L'emploi du temps correspond</TD.ScheduleFilterType.AllScheduleIs>
+  <TD.ScheduleFilterType.AnyScheduleNot>L'emploi du temps ne correspond pas</TD.ScheduleFilterType.AnyScheduleNot>
+  <TD.EquipmentFilterType.Any>équipé ou porté</TD.EquipmentFilterType.Any>
+  <TD.EquipmentFilterType.Primary>arme équipée</TD.EquipmentFilterType.Primary>
+  <TD.EquipmentFilterType.Equipment>autre équipement</TD.EquipmentFilterType.Equipment>
+  <TD.EquipmentFilterType.Apparel>vêtements</TD.EquipmentFilterType.Apparel>
+  <TD.RacePropsQuery.RevengeTame>Vengeance en cas d'échec d'apprivoisement</TD.RacePropsQuery.RevengeTame>
+  <TD.RacePropsQuery.RevengeHarm>Vengeance si blessé</TD.RacePropsQuery.RevengeHarm>
+  <TD.EquipmentFilterType.Inventory>inventaire</TD.EquipmentFilterType.Inventory>
+  <TD.EquipmentFilterType.Carried>porté en main</TD.EquipmentFilterType.Carried>
+  <TD.EquipmentFilterType.Unused>porté ou dans l'inventaire</TD.EquipmentFilterType.Unused>
+</LanguageData>

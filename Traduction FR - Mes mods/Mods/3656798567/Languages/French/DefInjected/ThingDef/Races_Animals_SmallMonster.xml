@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Jagras.label>Jagras</Jagras.label>
+  <Jagras.description>Une sorte d'iguane de la taille d'un chien. Vit en meute et vénère les dreadlocks.</Jagras.description>
+  <Jagras.tools.0.label>griffe gauche</Jagras.tools.0.label>
+  <Jagras.tools.1.label>griffe droite</Jagras.tools.1.label>
+  <Jagras.tools.3.label>tête</Jagras.tools.3.label>
+  <Girros.label>Girros</Girros.label>
+  <Girros.description>Des monstres qui attaquent en meute en profitant des vapeurs mortelles de la Vallée putride. Ils paralysent leurs cibles avec leurs crocs.</Girros.description>
+  <Girros.tools.0.label>griffe gauche</Girros.tools.0.label>
+  <Girros.tools.1.label>griffe droite</Girros.tools.1.label>
+  <Girros.tools.3.label>tête</Girros.tools.3.label>
+  <Aptonoth.label>Aptonoth</Aptonoth.label>
+  <Aptonoth.description>Un dinosaure herbivore docile. Sa viande est un mets de choix, apprécié aussi bien par les humains que par les carnivores.</Aptonoth.description>
+  <Aptonoth.tools.1.label>tête</Aptonoth.tools.1.label>
+  <Rhenoplos.label>Rhenoplos</Rhenoplos.label>
+  <Rhenoplos.description>Le Rhenoplos est un monstre quadrupède cuirassé semblable à un cératopsien. Sa tête porte une petite corne nasale et est entourée d'une collerette.</Rhenoplos.description>
+  <Rhenoplos.tools.1.label>tête</Rhenoplos.tools.1.label>
+  <Slagtoth.label>Slagtoth</Slagtoth.label>
+  <Slagtoth.description>Les Slagtoth ont une peau verte et flasque sur la majeure partie du corps, qui pend surtout sur les côtés de la tête et le long des flancs. Ils ont le ventre jaune pâle, la crête et le nez noirs.</Slagtoth.description>
+  <Slagtoth.tools.1.label>tête</Slagtoth.tools.1.label>
+  <Kelbi.label>Kelbi</Kelbi.label>
+  <Kelbi.description>Un herbivore grégaire de taille moyenne qui préfère les forêts mixtes et les plaines. Ces cervidés sont très rapides.</Kelbi.description>
+  <Kelbi.tools.0.label>sabot gauche</Kelbi.tools.0.label>
+  <Kelbi.tools.1.label>sabot droit</Kelbi.tools.1.label>
+  <Kelbi.tools.2.label>dents</Kelbi.tools.2.label>
+  <Kelbi.tools.3.label>tête</Kelbi.tools.3.label>
+  <Jaggi.label>Jaggi</Jaggi.label>
+  <Jaggi.description>Des wyvernes-oiseaux carnivores très sociables qui vivent en grandes meutes. Les jeunes mâles chassent en groupe les gros animaux et volent parfois des œufs de wyverne. Selon les recherches, ils obéissent à un seul mâle alpha.</Jaggi.description>
+  <Jaggi.tools.0.label>griffe gauche</Jaggi.tools.0.label>
+  <Jaggi.tools.1.label>griffe droite</Jaggi.tools.1.label>
+  <Jaggi.tools.3.label>tête</Jaggi.tools.3.label>
+  <Kestodon.label>Kestodon</Kestodon.label>
+  <Kestodon.description>Le Kestodon ressemble à un pachycéphalosaure. Les mâles sont orange vif et portent une grande crête qui sert à donner des coups de tête aux rivaux. Les femelles sont bronze et n'ont pas de crête.</Kestodon.description>
+  <Kestodon.tools.0.label>griffe gauche</Kestodon.tools.0.label>
+  <Kestodon.tools.1.label>griffe droite</Kestodon.tools.1.label>
+  <Kestodon.tools.3.label>tête</Kestodon.tools.3.label>
+  <Gastodon.label>Gastodon</Gastodon.label>
+  <Gastodon.description>Le Gastodon ressemble à un croisement entre un théropode et un bison. Il est couvert d'écailles mais porte une grande crinière et des cornes rappelant celles d'un bison.</Gastodon.description>
+  <Gastodon.tools.0.label>griffe gauche</Gastodon.tools.0.label>
+  <Gastodon.tools.1.label>griffe droite</Gastodon.tools.1.label>
+  <Gastodon.tools.3.label>cornes</Gastodon.tools.3.label>
+  <Apceros.label>apceros</Apceros.label>
+  <Apceros.description>Les Apceros sont des reptiles herbivores des zones désertiques et volcaniques. Leur morphologie rappelle celle de l'Aptonoth, leur cousin évolutif. Ils ont beaucoup de traits de tortue, comme la forme de la tête et une carapace protectrice. Leur queue se termine par une massue couverte de pointes acérées.</Apceros.description>
+  <Apceros.tools.1.label>tête</Apceros.tools.1.label>
+  <Shamos.label>Shamos</Shamos.label>
+  <Shamos.description>Le Shamos a des yeux exceptionnellement grands qui lui permettent de voir dans l'obscurité totale. Chasseurs agressifs, ils attaquent en petites meutes et se regroupent souvent pour faire fuir des prédateurs comme le Tzitzi Ya-Ku.</Shamos.description>
+  <Shamos.tools.0.label>griffe gauche</Shamos.tools.0.label>
+  <Shamos.tools.1.label>griffe droite</Shamos.tools.1.label>
+  <Shamos.tools.3.label>tête</Shamos.tools.3.label>
+  <Delex.label>Delex</Delex.label>
+  <Delex.description>Des monstres carnivores des déserts. Les Delex se déplacent en bancs d'environ cinq. Près de grands monstres en chasse, ils tentent d'encercler la proie et de récupérer de la nourriture. Ils fuient si d'autres Delex sont blessés. Ils sont bien plus rapides sur le sable que sur un sol dur.</Delex.description>
+  <Delex.tools.0.label>griffe gauche</Delex.tools.0.label>
+  <Delex.tools.1.label>griffe droite</Delex.tools.1.label>
+  <Delex.tools.3.label>tête</Delex.tools.3.label>
+  <Bullfango.label>Bullfango</Bullfango.label>
+  <Bullfango.description>Les Bullfango sont une espèce assez grande de bêtes à crocs quadrupèdes semblables à des sangliers.\nCouverts surtout de fourrure brune, ils ont le ventre blanchâtre et des touffes grises plus foncées sur la tête et le dos.\nDeux rangées de pointes osseuses dépassent de leur dos. Leur tête porte deux petites oreilles pointues, des yeux cyan aux pupilles rondes, un long museau pointu et deux grandes défenses qui s'étendent vers l'avant et se recourbent vers le haut.</Bullfango.description>
+  <Bullfango.tools.0.label>défense</Bullfango.tools.0.label>
+  <Bullfango.tools.2.label>tête</Bullfango.tools.2.label>
+</LanguageData>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_AnimalPodCrashLabel>Crash d'une capsule animale</VEE_AnimalPodCrashLabel>
+  <VEE_AnimalPodCrashDesc>Une capsule de transport contenant un {PAWN_kind} nommé {PAWN_nameDef} s'écrase à proximité. S'il survit au crash, il sera gravement blessé.\n\nSi vous soignez ses blessures, il décidera peut-être de rester.</VEE_AnimalPodCrashDesc>
+  <VEE_AnimalPodCrashLabel_AceptedJoining>L'animal secouru a rejoint la colonie</VEE_AnimalPodCrashLabel_AceptedJoining>
+  <VEE_AnimalPodCrashDesc_AceptedJoining>L'animal que vous avez secouru rejoint la colonie.</VEE_AnimalPodCrashDesc_AceptedJoining>
+  <VEE_AnimalPodCrashLabel_RefusedJoining>L'animal secouru n'a pas rejoint la colonie</VEE_AnimalPodCrashLabel_RefusedJoining>
+  <VEE_AnimalPodCrashDesc_RefusedJoining>L'animal que vous avez secouru ne rejoint pas la colonie.</VEE_AnimalPodCrashDesc_RefusedJoining>
+  <VEE_TraitorLabel>Traître : {PAWN_nameDef}</VEE_TraitorLabel>
+  <VEE_TraitorDesc>{PAWN_nameDef} a révélé son vrai visage !\n\n{PAWN_pronoun} était un agent de {Hostile_FactionName} envoyé pour infiltrer votre colonie. {PAWN_pronoun} s'est violemment retourné contre vous et attaque votre colonie de l'intérieur. Vous pouvez le maîtriser ou le tuer !</VEE_TraitorDesc>
+  <VEE_TraitorGroupLabel>Raid (visiteurs)</VEE_TraitorGroupLabel>
+  <VEE_TraitorGroupDesc>Les visiteurs étaient en fait un raid déguisé de {0}. Ils attaquent immédiatement.</VEE_TraitorGroupDesc>
+  <VEE_OrbitalCrashLabel>Crash d'un vaisseau orbital</VEE_OrbitalCrashLabel>
+  <VEE_OrbitalCrashDesc>Un immense vaisseau orbital de {0} a subi une défaillance structurelle catastrophique en orbite juste au-dessus de votre région !\n\nPendant les prochaines heures, d'énormes morceaux de coque, des composants de moteur instables, des soutes et des capsules de sauvetage vont pleuvoir sur la zone.\n\nGardez vos colons à l'abri sous un toit ou évitez prudemment les débris. Une fois la pluie terminée, il y aura beaucoup de ressources à récupérer, et sans doute des survivants à sauver des décombres.</VEE_OrbitalCrashDesc>
+  <VEE_ShuttleCrashLabel>Crash d'une navette</VEE_ShuttleCrashLabel>
+  <VEE_ShuttleCrashDesc>Une navette lourdement endommagée tombe du ciel et va violemment s'écraser à proximité.\n\nL'impact va répandre du chimicarburant et déclencher un dangereux incendie.\n\nDe la cargaison et des passagers se trouveront parmi les débris.\n\nVous devez agir vite si vous voulez secourir les survivants, récupérer la cargaison et empêcher le feu de se propager.</VEE_ShuttleCrashDesc>
+  <VEE_EarthquakeLabel>Séisme (magnitude {0})</VEE_EarthquakeLabel>
+  <VEE_EarthquakeDesc>Un séisme de magnitude {0} a frappé la région !\n\nLes violentes secousses ont fissuré le sol et causé d'importants dégâts structurels près de l'épicentre. Des réparations peuvent être nécessaires.</VEE_EarthquakeDesc>
+  <VEE_WeaponCargoPodLabel>Capsules de cargaison (arme)</VEE_WeaponCargoPodLabel>
+  <VEE_WeaponCargoPodDesc>Vous avez détecté une capsule de cargaison atterrissant à proximité !\n\nElle semble transporter une arme, que vous pouvez récupérer dans les débris.</VEE_WeaponCargoPodDesc>
+  <VEE_ApparelCargoPodLabel>Capsules de cargaison (vêtements)</VEE_ApparelCargoPodLabel>
+  <VEE_ApparelCargoPodDesc>Vous avez détecté un groupe de capsules de cargaison atterrissant à proximité !\n\nElles semblent contenir des vêtements variés, que vous pouvez récupérer dans les débris.</VEE_ApparelCargoPodDesc>
+  <VEE_CaravanAnimalsWanderLabel>Arrivée d'animaux de caravane</VEE_CaravanAnimalsWanderLabel>
+  <VEE_CaravanAnimalsWanderDesc>Un petit groupe de {0} est arrivé dans la zone depuis la nature.\n\nIl semble s'agir des restes d'une caravane marchande perdue ou détruite, car ils sont chargés de sacs remplis de marchandises.\n\nVous pouvez essayer d'apprivoiser les animaux pour récupérer en toute sécurité les bêtes et leur cargaison, ou les chasser pour prendre les marchandises de force.</VEE_CaravanAnimalsWanderDesc>
+  <VEE_CropSproutLabel>Pousse de {0} sauvages</VEE_CropSproutLabel>
+  <VEE_CropSproutDesc>Un bosquet de {0} sauvages a poussé à proximité !\n\nSi vous attendez que les plantes poussent, vous pourrez les récolter.</VEE_CropSproutDesc>
+  <VEE_BattleAnimalsWanderLabel>Arrivée d'animaux de combat</VEE_BattleAnimalsWanderLabel>
+  <VEE_BattleAnimalsWanderDesc>Une petite meute de {0} est arrivée dans la zone depuis la nature.\n\nIls semblent habitués à la présence humaine et se sont immédiatement liés à la colonie.\n\nVu leurs capacités de combat naturelles, ils feront d'excellents animaux de défense si vous chargez un dresseur de les entraîner. Si vous ne pouvez pas les nourrir, ils peuvent aussi être abattus pour leur viande.</VEE_BattleAnimalsWanderDesc>
+  <VEE_WildMenWanderLabel>Arrivée de sauvages</VEE_WildMenWanderLabel>
+  <VEE_WildMenWanderDesc>Une petite tribu d'humains vivant parmi les animaux sauvages est arrivée dans la zone.\n\nPrimitifs et affamés, ils vont activement chercher de la nourriture, y compris en mangeant vos cultures ou en pillant les stocks de nourriture non protégés.\n\nVous pouvez essayer de les apprivoiser un par un pour les ajouter à votre colonie, les arrêter, ou les traiter par la force s'ils deviennent trop gênants.</VEE_WildMenWanderDesc>
+  <VEE_HuntingPartyLabel>Groupe de chasse</VEE_HuntingPartyLabel>
+  <VEE_HuntingPartyDesc>Un petit groupe de chasseurs de {0} est entré dans la zone.\n\nIls sont venus chasser la faune locale pour sa viande et son cuir. Pacifiques, ils n'attaqueront pas vos colons, mais ils risquent d'épuiser le gibier local. Une fois que chaque chasseur aura abattu un animal, ils emballeront leurs prises et partiront.</VEE_HuntingPartyDesc>
+  <VEE_Decay>Dépérit à cause de la sécheresse.</VEE_Decay>
+  <VEE_DroughtGui>Fertilité ajustée par la sécheresse : {0}</VEE_DroughtGui>
+  <VEE_ManhunterSingleArrivalLabel>Animal enragé : {0}</VEE_ManhunterSingleArrivalLabel>
+  <VEE_ManhunterSingleArrivalDesc>Un {0} solitaire infecté par la scaria est entré dans la zone depuis la nature.\n\nIl est complètement enragé et attaquera violemment tout humain qu'il verra. Gardez vos colons à l'intérieur ou mobilisez-les pour faire face à la menace.\n\nÀ cause de la maladie, il mourra probablement de lui-même d'ici quelques jours.</VEE_ManhunterSingleArrivalDesc>
+  <VEE_CrashlandedLabel>Atterrissage forcé</VEE_CrashlandedLabel>
+  <VEE_CrashlandedDesc>Trois capsules de sauvetage se sont écrasées à proximité.\n\nTrois survivants sont sortis des débris, hébétés et perdus. Ils semblent avoir échappé de justesse à un vaisseau déchiqueté en orbite. Ils vont sans doute se reposer ici pour se remettre du mal de cryosommeil avant de repartir.</VEE_CrashlandedDesc>
+  <VEE_CrashlandedChoiceLabel>Les survivants proposent de rejoindre la colonie</VEE_CrashlandedChoiceLabel>
+  <VEE_CrashlandedChoiceText>Les survivants de l'atterrissage forcé ont remarqué que votre colonie manque de monde. Comprenant que survivre seul sur la bordure est presque impossible, ils proposent de rejoindre votre colonie avec leur animal et leurs provisions.\n\nAcceptez-vous leur offre ?</VEE_CrashlandedChoiceText>
+  <VEE_CrashlandedLeaving>Les survivants de l'atterrissage forcé rassemblent leurs affaires et s'en vont.</VEE_CrashlandedLeaving>
+  <VEE_WhiteoutRefugees>Réfugiés désespérés</VEE_WhiteoutRefugees>
+  <VEE_WhiteoutRefugeesText>Un petit groupe de {0} survivants frigorifiés est apparu à la limite de votre colonie.\n\nIls souffrent d'hypothermie sévère et meurent de faim à cause du blizzard. Ils vous supplient d'ouvrir vos portes et de partager votre chaleur et votre nourriture.\n\nAttention : ils ont le regard sauvage des gens désespérés. Si vous les laissez geler dans la neige, ils essaieront probablement de prendre votre abri par la force.\n\nLes accueillez-vous ?</VEE_WhiteoutRefugeesText>
+  <VEE_WhiteoutRefugees_Accepted>Les réfugiés vous remercient de votre clémence et ont rejoint la colonie pour se remettre de leur épreuve.</VEE_WhiteoutRefugees_Accepted>
+  <VEE_WhiteoutRefugees_Rejected>Les réfugiés se sont retournés contre vous ! Trahis et désespérés, ils ont juré de prendre votre abri par la force.\n\nIls attaquent immédiatement.</VEE_WhiteoutRefugees_Rejected>
+  <VEE_Young>Jeune</VEE_Young>
+  <VEE_Elder>Âgé</VEE_Elder>
+  <VEE_Male>Homme</VEE_Male>
+  <VEE_Female>Femme</VEE_Female>
+  <VEE_CurrentStage>Étape actuelle : {0}. Étape active depuis {1}</VEE_CurrentStage>
+</LanguageData>

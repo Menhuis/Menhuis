@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_Throwing_Rocks.label>pierres de jet</VWE_Throwing_Rocks.label>
+  <VWE_Throwing_Rocks.description>Une poignée de pierres. Peut infliger des blessures légères à courte portée. Ne tombe pas à la mort du porteur. Simple mais efficace.</VWE_Throwing_Rocks.description>
+  <VWE_Throwing_Rocks.tools.0.label>pierre</VWE_Throwing_Rocks.tools.0.label>
+  <VWE_Rock.label>petite pierre</VWE_Rock.label>
+</LanguageData>

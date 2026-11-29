@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <sbz_WideHangerShelf.label>armoire</sbz_WideHangerShelf.label>
+  <sbz_WideHangerShelf.description>Une armoire pouvant contenir jusqu'à 8 vêtements.</sbz_WideHangerShelf.description>
+  <sbz_HangerShelf.label>armoire étroite</sbz_HangerShelf.label>
+  <sbz_HangerShelf.description>Une armoire étroite pouvant contenir jusqu'à 4 vêtements.</sbz_HangerShelf.description>
+</LanguageData>

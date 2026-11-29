@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_PsyfocusCostFactor.label>facteur de coût de psyconcentration</VPE_PsyfocusCostFactor.label>
+  <VPE_PsyfocusCostFactor.description>Multiplicateur du coût en psyconcentration des psysorts.</VPE_PsyfocusCostFactor.description>
+  <VPE_PsychicEntropyMinimum.label>chaleur neurale minimale</VPE_PsychicEntropyMinimum.label>
+  <VPE_PsychicEntropyMinimum.description>La quantité minimale de chaleur neurale. Elle augmente en maintenant certains psysorts, qui donnent une chaleur qui ne disparaît jamais.</VPE_PsychicEntropyMinimum.description>
+</LanguageData>

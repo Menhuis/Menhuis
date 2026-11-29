@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_WordofJoy.label>parole de joie</VPE_WordofJoy.label>
+  <VPE_WordofJoy.description>Prononcer des paroles joyeuses et apaisantes à quelqu'un tout en utilisant la suggestion psychique pour implanter une boucle de bonheur dans son esprit. Elle étouffe les pensées et sensations désagréables de la cible pour améliorer son humeur, avec pour effet secondaire d'émousser les sensations et la prise de décision, ce qui réduit la conscience.</VPE_WordofJoy.description>
+  <VPE_WordofLove.label>parole d'amour</VPE_WordofLove.label>
+  <VPE_WordofLove.description>Vanter les qualités romantiques de quelqu'un tout en utilisant la suggestion psychique pour implanter un désir romantique chez l'auditeur. Pendant des jours, l'auditeur ressentira une attirance romantique d'origine psychique envers l'autre personne. Cela augmente fortement l'opinion et rend beaucoup plus probables les avances et demandes en mariage si l'occasion se présente. Ce pouvoir peut lier deux autres personnes, susciter l'amour envers le lanceur, ou se forcer soi-même à aimer quelqu'un.</VPE_WordofLove.description>
+  <VPE_WordofSerenity.label>parole de sérénité</VPE_WordofSerenity.label>
+  <VPE_WordofSerenity.description>Utiliser des paroles apaisantes et la suggestion psychique pour mettre fin à la crise mentale d'une personne ou d'un animal. La cible tombe dans un court sommeil psychique. Le coût en psyconcentration dépend de l'intensité de la crise.</VPE_WordofSerenity.description>
+  <VPE_WordofInspiration.label>parole d'inspiration</VPE_WordofInspiration.label>
+  <VPE_WordofInspiration.description>Prononcer des paroles qui encouragent la créativité tout en surchargeant psychiquement l'esprit de la cible de nouvelles idées. La cible reçoit une inspiration aléatoire adaptée.</VPE_WordofInspiration.description>
+  <VPE_SootheMale.label>apaisement psychique (hommes)</VPE_SootheMale.label>
+  <VPE_SootheMale.description>Envoie un signal à un lointain moteur de bonheur pour qu'il projette une onde psychique positive, tout en manipulant un amplificateur orbital qui n'affecte que les hommes.</VPE_SootheMale.description>
+  <VPE_SootheFemale.label>apaisement psychique (femmes)</VPE_SootheFemale.label>
+  <VPE_SootheFemale.description>Envoie un signal à un lointain moteur de bonheur pour qu'il projette une onde psychique positive, tout en manipulant un amplificateur orbital qui n'affecte que les femmes.</VPE_SootheFemale.description>
+  <VPE_Bliss.label>béatitude</VPE_Bliss.label>
+  <VPE_Bliss.description>Après une courte méditation, provoque chez la cible un sentiment de sérénité qui atteint son maximum vers la fin de l'effet. Plus le calme s'intensifie, plus la concentration devient difficile, mais ce n'est pas considéré comme une action malveillante.</VPE_Bliss.description>
+  <VPE_EnergyDump.label>transfert d'énergie</VPE_EnergyDump.label>
+  <VPE_EnergyDump.description>Purge la fatigue accumulée d'une cible proche et la laisse totalement reposée ; en échange, le lanceur est complètement épuisé et a besoin d'une bonne sieste.</VPE_EnergyDump.description>
+  <VPE_MindWipe.label>effacement mental</VPE_MindWipe.label>
+  <VPE_MindWipe.description>Provoque chez la cible une amnésie rétrograde instantanée et sans danger, effaçant tous les souvenirs, liens sociaux et compétences acquis hors de son passé. Elle ressent aussi une forte affinité avec la colonie du lanceur et la joie de redécouvrir les plaisirs de la vie sans engagement.</VPE_MindWipe.description>
+  <VPE_ReunionFarskip.label>saut lointain des retrouvailles</VPE_ReunionFarskip.label>
+  <VPE_ReunionFarskip.description>Après une courte méditation suivie d'un coma, puise dans la lignée de la cible pour faire sauter près d'elle tous les membres vivants de sa famille, assommés par un choc psychique. Cela ne change rien à leurs relations et toutes les autres factions trouvent cela impoli.</VPE_ReunionFarskip.description>
+</LanguageData>

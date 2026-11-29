@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Jagras.label>Jagras</Jagras.label>
+  <Girros.label>Girros</Girros.label>
+  <Aptonoth.label>Aptonoth</Aptonoth.label>
+  <Rhenoplos.label>Rhenoplos</Rhenoplos.label>
+  <Slagtoth.label>Slagtoth</Slagtoth.label>
+  <Kelbi.label>Kelbi</Kelbi.label>
+  <Kelbi.labelPlural>Kelbi</Kelbi.labelPlural>
+  <Jaggi.label>Jaggi</Jaggi.label>
+  <Jaggi.lifeStages.0.labelFemale>Jaggia</Jaggi.lifeStages.0.labelFemale>
+  <Jaggi.lifeStages.1.labelFemale>Jaggia</Jaggi.lifeStages.1.labelFemale>
+  <Jaggi.lifeStages.2.labelFemale>Jaggia</Jaggi.lifeStages.2.labelFemale>
+  <Kestodon.label>Kestodon</Kestodon.label>
+  <Gastodon.label>Gastodon</Gastodon.label>
+  <Apceros.label>apceros</Apceros.label>
+  <Shamos.label>Shamos</Shamos.label>
+  <Delex.label>Delex</Delex.label>
+  <Bullfango.label>Bullfango</Bullfango.label>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_LeadershipChallengeRitualBehaviour.roles.0.label>orateur</VME_LeadershipChallengeRitualBehaviour.roles.0.label>
+  <VME_LeadershipChallengeRitualBehaviour.roles.1.label>duelliste</VME_LeadershipChallengeRitualBehaviour.roles.1.label>
+  <VME_LeadershipChallengeRitualBehaviour.roles.1.missingDesc>le chef actuel</VME_LeadershipChallengeRitualBehaviour.roles.1.missingDesc>
+  <VME_LeadershipChallengeRitualBehaviour.roles.2.label>duelliste 2</VME_LeadershipChallengeRitualBehaviour.roles.2.label>
+  <VME_LeadershipChallengeRitualBehaviour.roles.2.missingDesc>le colon ayant la meilleure compétence de corps à corps</VME_LeadershipChallengeRitualBehaviour.roles.2.missingDesc>
+</LanguageData>

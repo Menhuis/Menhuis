@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Automatic.label>Automatique</Automatic.label>
+  <Automatic.description>Choisit automatiquement entre les noms d'objets avec leur nombre quand le contenu est caché, et le nombre seul quand le contenu est visible, directement ou parce que le bâtiment n'accepte qu'un seul type</Automatic.description>
+  <TotalCount.label>Nombre total</TotalCount.label>
+  <TotalCount.description>Affiche le nombre total d'objets stockés au format [ NOMBRE ]</TotalCount.description>
+  <NamesWithCount.label>Noms d'objets avec nombre</NamesWithCount.label>
+  <NamesWithCount.description>Affiche les noms des objets et leur nombre au format Objet xY, une entrée par ligne</NamesWithCount.description>
+  <NamesWithCountOrTotalCount.label>Noms d'objets avec nombre ou nombre total</NamesWithCountOrTotalCount.label>
+  <NamesWithCountOrTotalCount.description>Affiche jusqu'à 3 noms d'objets et leur nombre au format Objet xY, une entrée par ligne, ou le nombre total s'il y a plus d'objets</NamesWithCountOrTotalCount.description>
+  <Names.label>Noms d'objets</Names.label>
+  <Names.description>Affiche les noms des objets stockés, une entrée par ligne</Names.description>
+  <NamesOrTotalCount.label>Noms d'objets ou nombre total</NamesOrTotalCount.label>
+  <NamesOrTotalCount.description>Affiche jusqu'à 3 noms d'objets stockés, une entrée par ligne, ou le nombre total s'il y a plus d'objets</NamesOrTotalCount.description>
+  <NamesOrNameCount.label>Noms d'objets ou nombre de noms</NamesOrNameCount.label>
+  <NamesOrNameCount.description>Affiche jusqu'à 3 noms d'objets stockés, une entrée par ligne, ou le nombre de noms différents s'il y a plus d'objets</NamesOrNameCount.description>
+  <None.label>Aucun</None.label>
+  <None.description>N'afficher aucune étiquette</None.description>
+  <Vanilla.label>Vanilla</Vanilla.label>
+  <Vanilla.description>Afficher le nombre de chaque objet individuellement</Vanilla.description>
+</LanguageData>

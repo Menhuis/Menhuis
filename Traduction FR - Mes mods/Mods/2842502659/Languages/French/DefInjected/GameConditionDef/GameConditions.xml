@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_RaidPause.label>raid en pause</VPE_RaidPause.label>
+  <VPE_RaidPause.description>Un chronopathe met un raid en pause.</VPE_RaidPause.description>
+  <VPE_TimeQuake.label>séisme temporel</VPE_TimeQuake.label>
+  <VPE_TimeQuake.description>Une perturbation temporelle massive.</VPE_TimeQuake.description>
+  <VPE_Hurricane.label>ouragan forcé</VPE_Hurricane.label>
+  <VPE_Hurricane.description>Un seigneur statique crée un ouragan.</VPE_Hurricane.description>
+  <VPE_PsychicFlashstorm.label>tempête d'éclairs</VPE_PsychicFlashstorm.label>
+  <VPE_PsychicFlashstorm.description>Une tempête localisée anormale frappe une petite zone d'éclairs à répétition.</VPE_PsychicFlashstorm.description>
+  <VPE_PsychicFlashstorm.letterText>Une tempête d'éclairs localisée anormale frappe une petite zone. Cela peut provoquer d'énormes incendies.</VPE_PsychicFlashstorm.letterText>
+  <VPE_IntenseShadows.label>ombres intensifiées</VPE_IntenseShadows.label>
+  <VPE_IntenseShadows.description>Toutes les zones de cet endroit à moins de 50 % de luminosité sont plongées dans l'obscurité totale.</VPE_IntenseShadows.description>
+</LanguageData>

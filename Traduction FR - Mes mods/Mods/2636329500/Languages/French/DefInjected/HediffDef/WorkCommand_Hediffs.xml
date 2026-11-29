@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_WorkCommand.label>ordre de travail</VME_WorkCommand.label>
+  <VME_WorkCommand.description>Ordonne à tout l'entourage de travailler plus dur et avec plus d'application, ce qui augmente la vitesse de travail globale mais épuise les loisirs. L'effet reste attaché au lanceur pendant 24 heures.</VME_WorkCommand.description>
+  <VME_WorkCommandBuff.label>ordre de travail</VME_WorkCommandBuff.label>
+  <VME_WorkCommandBuff.description>La vitesse de travail de cette personne est augmentée parce qu'elle est près de quelqu'un qui utilise la capacité d'ordre de travail.</VME_WorkCommandBuff.description>
+</LanguageData>

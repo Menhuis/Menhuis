@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_Wander_Sad.label>errance triste</VPE_Wander_Sad.label>
+  <VPE_Wander_Sad.recoveryMessage>{0} n'erre plus dans la tristesse.</VPE_Wander_Sad.recoveryMessage>
+  <VPE_Wander_Sad.beginLetterLabel>errance triste</VPE_Wander_Sad.beginLetterLabel>
+  <VPE_Wander_Sad.beginLetter>{0} a craqué et erre dans la tristesse.</VPE_Wander_Sad.beginLetter>
+  <VPE_Wander_Sad.baseInspectLine>État mental : errance triste</VPE_Wander_Sad.baseInspectLine>
+</LanguageData>

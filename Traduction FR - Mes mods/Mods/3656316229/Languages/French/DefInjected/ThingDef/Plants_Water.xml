@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_Mangrove.label>mangrove</VEE_Mangrove.label>
+  <VEE_Mangrove.description>Un arbre tolérant au sel, adapté aux zones humides saumâtres. Ses racines enchevêtrées l'ancrent dans la boue mouvante et abritent la vie aquatique.</VEE_Mangrove.description>
+  <VEE_Mangrove_ChoppedStump.label>souche coupée de palétuvier</VEE_Mangrove_ChoppedStump.label>
+  <VEE_Mangrove_ChoppedStump.description>Une souche laissée après l'abattage d'un palétuvier. Elle peut être extraite mais fournit très peu de bois utilisable. Laissée dehors, elle se détériore avec le temps.</VEE_Mangrove_ChoppedStump.description>
+  <VEE_Mangrove_SmashedStump.label>souche brisée de palétuvier</VEE_Mangrove_SmashedStump.label>
+  <VEE_Mangrove_SmashedStump.description>Les restes d'un palétuvier détruit par des dégâts. C'est moche. La souche peut être extraite mais fournit très peu de bois utilisable. Laissée dehors, elle se détériore avec le temps.</VEE_Mangrove_SmashedStump.description>
+</LanguageData>

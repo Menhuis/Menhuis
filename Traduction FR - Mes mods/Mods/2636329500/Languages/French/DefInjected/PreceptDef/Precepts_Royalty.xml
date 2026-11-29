@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Royalty_Exalted.label>exalté</VME_Royalty_Exalted.label>
+  <VME_Royalty_Exalted.description>Ceux qui revêtent les habits de la royauté s'élèvent au-dessus des simples mortels. Chaque échelon de la noblesse apporte davantage de vénération du peuple, d'un signe de respect pour un franc-tenancier à une révérence émerveillée pour un haut stellarque.</VME_Royalty_Exalted.description>
+  <VME_Royalty_Respected.label>respectés</VME_Royalty_Respected.label>
+  <VME_Royalty_Respected.description>Chaque couronne et chaque titre symbolisent un fardeau porté pour le bien de tous. Quel que soit le rang, un titre inspire un respect uniforme, reconnaissance de la place élevée de son porteur dans notre ordre.</VME_Royalty_Respected.description>
+  <VME_Royalty_Disliked.label>détesté</VME_Royalty_Disliked.label>
+  <VME_Royalty_Disliked.description>Les titres et les couronnes, reliques d'une époque révolue, attirent davantage la colère que l'admiration. Ceux qui affichent leur statut de noble subissent un mépris égal.</VME_Royalty_Disliked.description>
+  <VME_Royalty_Hated.label>haïe</VME_Royalty_Hated.label>
+  <VME_Royalty_Hated.description>Les titres royaux sont des chaînes qui entravent la liberté, chacun plus maudit que le précédent. Du franc-tenancier au haut stellarque, le mépris grandit avec le poids de la couronne : lourde est la tête qui la porte.</VME_Royalty_Hated.description>
+</LanguageData>

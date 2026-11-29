@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Eurypterid.label>euryptéride</BMT_Eurypterid.label>
+  <BMT_Eurypterid.description>Bien qu'on les appelle couramment « scorpions de mer », seules les premières formes d'euryptérides étaient marines ; la plupart des formes plus tardives vivaient en eau saumâtre ou douce. Certaines avaient peut-être un double système respiratoire et pouvaient aller brièvement sur la terre ferme, comme certains crabes modernes.</BMT_Eurypterid.description>
+  <BMT_Eurypterid.tools.0.label>mandibules</BMT_Eurypterid.tools.0.label>
+  <BMT_Eurypterid.tools.1.label>griffe céphalique</BMT_Eurypterid.tools.1.label>
+  <BMT_Eurypterid.tools.2.label>tête</BMT_Eurypterid.tools.2.label>
+  <BMT_EggEurypteridFertilized.label>œuf d'euryptéride (féc.)</BMT_EggEurypteridFertilized.label>
+  <BMT_EggEurypteridFertilized.description>Un œuf d'euryptéride fécondé. Si tout se passe bien, il devrait éclore et donner un bébé euryptéride. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_EggEurypteridFertilized.description>
+  <BMT_EggEurypteridUnfertilized.label>œuf d'euryptéride (non féc.)</BMT_EggEurypteridUnfertilized.label>
+  <BMT_EggEurypteridUnfertilized.description>Un œuf d'euryptéride non fécondé. Il peut être mangé cru, mais il est bien, bien meilleur cuit.</BMT_EggEurypteridUnfertilized.description>
+</LanguageData>

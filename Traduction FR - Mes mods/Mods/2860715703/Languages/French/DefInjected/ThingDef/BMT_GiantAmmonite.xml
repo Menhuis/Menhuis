@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_GiantAmmonite.label>ammonite géante</BMT_GiantAmmonite.label>
+  <BMT_GiantAmmonite.description>Proches parents des poulpes et calmars modernes, ces mollusques préhistoriques avaient des coquilles enroulées. Très répandus sur Terre, ils font d'excellents fossiles stratigraphiques. Leur régime était varié, du charognage des proies d'autres animaux à la chasse aux petits poissons. Ils sont souvent la proie d'animaux marins plus grands. Ce type précis est plus grand que la plupart de ses congénères.</BMT_GiantAmmonite.description>
+  <BMT_GiantAmmonite.tools.0.label>tentacules</BMT_GiantAmmonite.tools.0.label>
+  <BMT_GiantAmmonite.tools.1.label>tête</BMT_GiantAmmonite.tools.1.label>
+  <BMT_EggGiantAmmoniteFertilized.label>œuf d'ammonite géante (féc.)</BMT_EggGiantAmmoniteFertilized.label>
+  <BMT_EggGiantAmmoniteFertilized.description>Un œuf d'ammonite géante fécondé. Si tout se passe bien, il devrait éclore et donner un bébé ammonite géante. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_EggGiantAmmoniteFertilized.description>
+  <BMT_EggGiantAmmoniteUnfertilized.label>œuf d'ammonite géante (non féc.)</BMT_EggGiantAmmoniteUnfertilized.label>
+  <BMT_EggGiantAmmoniteUnfertilized.description>Un œuf d'ammonite géante non fécondé. Il peut être mangé cru, mais il est bien, bien meilleur cuit.</BMT_EggGiantAmmoniteUnfertilized.description>
+</LanguageData>

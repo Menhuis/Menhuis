@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CommandResearchWhateverToggleLabel>Research whatever</CommandResearchWhateverToggleLabel>
+  <CommandResearchWhateverToggleDescActive>Actif : les colons choisiront eux-mêmes quoi rechercher.</CommandResearchWhateverToggleDescActive>
+  <CommandResearchWhateverToggleDescInactive>Inactif : les colons ne choisiront pas eux-mêmes quoi rechercher.</CommandResearchWhateverToggleDescInactive>
+  <ResearchWhateverNothingLeftToResearch>{0} n'a plus rien à rechercher</ResearchWhateverNothingLeftToResearch>
+  <ResearchWhateverNewResearch>{0} a lancé une nouvelle recherche : {1}</ResearchWhateverNewResearch>
+  <CommandResearchWhateverToggleMute>Muet</CommandResearchWhateverToggleMute>
+  <CommandResearchWhateverToggleDefault>Par défaut</CommandResearchWhateverToggleDefault>
+  <CommandResearchWhateverToggleLetter>Lettre</CommandResearchWhateverToggleLetter>
+  <CommandResearchWhateverToggleNotice>Avis</CommandResearchWhateverToggleNotice>
+</LanguageData>

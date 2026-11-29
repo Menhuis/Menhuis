@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEF_SunSicknessBuildupMultiplier.label>Multiplicateur d'accumulation du mal solaire</VEF_SunSicknessBuildupMultiplier.label>
+  <VEF_SunSicknessBuildupMultiplier.description>Facteur de vitesse d'accumulation du mal solaire pendant une fournaise.</VEF_SunSicknessBuildupMultiplier.description>
+</LanguageData>

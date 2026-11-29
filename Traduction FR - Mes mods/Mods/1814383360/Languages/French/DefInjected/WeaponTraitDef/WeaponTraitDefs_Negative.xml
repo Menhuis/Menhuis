@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_WornRifling.label>rayures usées</VWE_WornRifling.label>
+  <VWE_WornRifling.description>Les rayures en spirale à l'intérieur du canon ont été lissées par l'usure. L'arme est nettement moins précise à toutes les distances.</VWE_WornRifling.description>
+  <VWE_GritClogged.label>encrassée</VWE_GritClogged.label>
+  <VWE_GritClogged.description>Le mécanisme interne est rempli de sable, de terre ou de graisse séchée. Il fonctionne lentement, ce qui augmente nettement le temps entre les tirs.</VWE_GritClogged.description>
+  <VWE_HeavyScrap.label>ferraille lourde</VWE_HeavyScrap.label>
+  <VWE_HeavyScrap.description>Cette arme a été réparée avec des pièces de ferraille lourdes et inadaptées. Elle est encombrante à porter et bien plus longue à viser.</VWE_HeavyScrap.description>
+  <VWE_TrainingConversion.label>conversion d'entraînement</VWE_TrainingConversion.label>
+  <VWE_TrainingConversion.description>Cette arme a été modifiée de façon permanente pour tirer des projectiles contondants non létaux destinés à l'entraînement. Ils provoquent douleur et ecchymoses, mais n'ont pas le pouvoir d'arrêt ni la pénétration nécessaires dans un vrai combat.</VWE_TrainingConversion.description>
+  <VWE_Janky.label>bancale</VWE_Janky.label>
+  <VWE_Janky.description>Les mécanismes internes de cette arme sont lâches et mal ajustés. Son cycle est irrégulier : le temps de recharge est totalement aléatoire après chaque rafale.</VWE_Janky.description>
+</LanguageData>

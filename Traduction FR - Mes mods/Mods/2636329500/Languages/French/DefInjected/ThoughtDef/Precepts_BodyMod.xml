@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_InstalledProsthetic_OnlyBiological.stages.0.label>a reçu une prothèse non naturelle</VME_InstalledProsthetic_OnlyBiological.stages.0.label>
+  <VME_InstalledProsthetic_OnlyBiological.stages.0.description>J'ai dû recevoir une prothèse non naturelle. La chair ne doit être remplacée que par de la chair.</VME_InstalledProsthetic_OnlyBiological.stages.0.description>
+  <VME_InstalledProsthetic_Know_OnlyBiological.stages.0.label>a reçu une prothèse non naturelle</VME_InstalledProsthetic_Know_OnlyBiological.stages.0.label>
+  <VME_HasProsthetic_OnlyBiological.stages.0.label>partie non naturelle</VME_HasProsthetic_OnlyBiological.stages.0.label>
+  <VME_HasProsthetic_OnlyBiological.stages.0.description>J'ai une partie du corps non naturelle. La chair ne doit être remplacée que par de la chair !</VME_HasProsthetic_OnlyBiological.stages.0.description>
+  <VME_HasProsthetic_OnlyBiological_Social.stages.0.label>partie non naturelle</VME_HasProsthetic_OnlyBiological_Social.stages.0.label>
+</LanguageData>

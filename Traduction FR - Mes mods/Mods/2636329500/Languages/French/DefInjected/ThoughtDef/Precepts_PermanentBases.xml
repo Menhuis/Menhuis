@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_PermanentBases_Despised.stages.0.label>envie de voyager (initiale - resté 15 jours)</VME_PermanentBases_Despised.stages.0.label>
+  <VME_PermanentBases_Despised.stages.0.description>Nous sommes ici depuis trop longtemps. Il est peut-être temps de partir.</VME_PermanentBases_Despised.stages.0.description>
+  <VME_PermanentBases_Despised.stages.1.label>envie de voyager (initiale - resté 16 jours)</VME_PermanentBases_Despised.stages.1.label>
+  <VME_PermanentBases_Despised.stages.1.description>Nous sommes ici depuis trop longtemps. Il est peut-être temps de partir.</VME_PermanentBases_Despised.stages.1.description>
+  <VME_PermanentBases_Despised.stages.2.label>envie de voyager (initiale - resté 17 jours)</VME_PermanentBases_Despised.stages.2.label>
+  <VME_PermanentBases_Despised.stages.2.description>Nous sommes ici depuis trop longtemps. Il est peut-être temps de partir.</VME_PermanentBases_Despised.stages.2.description>
+  <VME_PermanentBases_Despised.stages.3.label>envie de voyager (normale - resté 20 jours)</VME_PermanentBases_Despised.stages.3.label>
+  <VME_PermanentBases_Despised.stages.3.description>Cette colonie est banale. Nous devrions voyager, pas rester au même endroit.</VME_PermanentBases_Despised.stages.3.description>
+  <VME_PermanentBases_Despised.stages.4.label>envie de voyager (normale - resté 30 jours)</VME_PermanentBases_Despised.stages.4.label>
+  <VME_PermanentBases_Despised.stages.4.description>Cette colonie est banale. Nous devrions voyager, pas rester au même endroit.</VME_PermanentBases_Despised.stages.4.description>
+  <VME_PermanentBases_Despised.stages.5.label>envie de voyager (grave - resté 40 jours)</VME_PermanentBases_Despised.stages.5.label>
+  <VME_PermanentBases_Despised.stages.5.description>Ça suffit ! Il est temps de faire nos bagages et de prendre la route.</VME_PermanentBases_Despised.stages.5.description>
+  <VME_PermanentBases_Despised.stages.6.label>envie de voyager (grave - resté 50 jours)</VME_PermanentBases_Despised.stages.6.label>
+  <VME_PermanentBases_Despised.stages.6.description>Ça suffit ! Il est temps de faire nos bagages et de prendre la route.</VME_PermanentBases_Despised.stages.6.description>
+  <VME_PermanentBases_Despised.stages.7.label>envie de voyager (extrême - resté 60 jours)</VME_PermanentBases_Despised.stages.7.label>
+  <VME_PermanentBases_Despised.stages.7.description>Argh ! Je ne supporte plus d'être ici !</VME_PermanentBases_Despised.stages.7.description>
+  <VME_PermanentBases_Desired.stages.0.label>cité magnifique</VME_PermanentBases_Desired.stages.0.label>
+  <VME_PermanentBases_Desired.stages.0.description>Notre cité est magnifique, un bel exemple de ce que l'humanité peut accomplir.</VME_PermanentBases_Desired.stages.0.description>
+  <VME_PermanentBases_Desired.stages.1.label>beaucoup de beaux bâtiments</VME_PermanentBases_Desired.stages.1.label>
+  <VME_PermanentBases_Desired.stages.1.description>Nous avons tant de beaux bâtiments !</VME_PermanentBases_Desired.stages.1.description>
+  <VME_PermanentBases_Desired.stages.2.label>de nombreux beaux bâtiments</VME_PermanentBases_Desired.stages.2.label>
+  <VME_PermanentBases_Desired.stages.2.description>Nous avons tant de beaux bâtiments !</VME_PermanentBases_Desired.stages.2.description>
+  <VME_PermanentBases_Desired.stages.3.label>cité en plein essor</VME_PermanentBases_Desired.stages.3.label>
+  <VME_PermanentBases_Desired.stages.3.description>Notre cité grandit !</VME_PermanentBases_Desired.stages.3.description>
+  <VME_PermanentBases_Desired.stages.4.label>pas assez de bâtiments</VME_PermanentBases_Desired.stages.4.label>
+  <VME_PermanentBases_Desired.stages.4.description>Il n'y a pas assez de bâtiments à proximité. Je ne me sens pas protégé.</VME_PermanentBases_Desired.stages.4.description>
+</LanguageData>

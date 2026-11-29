@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_RaptorClaw.tools.0.label>pointe</BMT_RaptorClaw.tools.0.label>
+  <BMT_CeratopsidHorn.tools.0.label>pointe</BMT_CeratopsidHorn.tools.0.label>
+  <BMT_CeratopsidHorn.tools.1.label>base</BMT_CeratopsidHorn.tools.1.label>
+  <BMT_BladeFeather.tools.0.label>pointe</BMT_BladeFeather.tools.0.label>
+  <BMT_BladeFeather.tools.1.label>base</BMT_BladeFeather.tools.1.label>
+  <BMT_BladecrestBlade.label>lame de crête-lame</BMT_BladecrestBlade.label>
+  <BMT_BladecrestBlade.description>La partie tranchante comme une lame de la tête du crête-lame. C'est un vrai trophée, et une arme de corps à corps mortelle.</BMT_BladecrestBlade.description>
+  <BMT_BladecrestBlade.tools.0.label>lame</BMT_BladecrestBlade.tools.0.label>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Defeat_Dishonorable.stages.0.label>vaincu au combat</VME_Defeat_Dishonorable.stages.0.label>
+  <VME_Defeat_Dishonorable.stages.0.description>J'ai été vaincu au combat, c'est un grand déshonneur pour moi.</VME_Defeat_Dishonorable.stages.0.description>
+  <VME_SecondDefeat_Dishonorable.stages.0.label>vaincu au combat deux fois</VME_SecondDefeat_Dishonorable.stages.0.label>
+  <VME_SecondDefeat_Dishonorable.stages.0.description>J'ai de nouveau été vaincu au combat, mon déshonneur est incommensurable.</VME_SecondDefeat_Dishonorable.stages.0.description>
+</LanguageData>

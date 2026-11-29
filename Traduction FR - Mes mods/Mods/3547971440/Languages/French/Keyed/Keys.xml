@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RPDia_WindowPosition>Position de la fenêtre de dialogue :</RPDia_WindowPosition>
+  <RPDia_Echo_WindowPosition>Position de la fenêtre de discussion EchoColony :</RPDia_Echo_WindowPosition>
+  <RPDia_DontPause>Ne pas mettre en pause à l'ouverture</RPDia_DontPause>
+  <RPDia_DontPauseTooltip>Si coché, le jeu ne se met PAS en pause quand une fenêtre de dialogue s'ouvre.</RPDia_DontPauseTooltip>
+  <RPDia_OpenWindowOnEvent>Ouvrir la fenêtre immédiatement lors d'un événement</RPDia_OpenWindowOnEvent>
+  <RPDia_OpenWindowOnEventTooltip>Si coché, la fenêtre de dialogue s'ouvre immédiatement lors d'un événement, sans attendre que le joueur clique sur la lettre.</RPDia_OpenWindowOnEventTooltip>
+  <RPDia_TypingEffect>Activer l'effet de frappe</RPDia_TypingEffect>
+  <RPDia_TypingEffectTooltip>Si coché, le texte des dialogues apparaît avec un effet de frappe.</RPDia_TypingEffectTooltip>
+  <RPDia_TypingSound>Activer le son de frappe</RPDia_TypingSound>
+  <RPDia_TypingSoundTooltip>Joue un son pendant que le texte s'affiche.</RPDia_TypingSoundTooltip>
+  <RPDia_TypingSoundVolume>Volume du son de frappe</RPDia_TypingSoundVolume>
+  <RPDia_TypingSpeed>Vitesse de frappe</RPDia_TypingSpeed>
+  <RPDia_CharsPerSecond>car./s</RPDia_CharsPerSecond>
+  <RPDia_WindowWidth>Largeur de la fenêtre</RPDia_WindowWidth>
+  <RPDia_WindowHeight>Hauteur de la fenêtre</RPDia_WindowHeight>
+  <RPDia_ResetSettings>Réinitialiser tous les réglages</RPDia_ResetSettings>
+  <RPDia_ResetSettings_Confirm>Voulez-vous vraiment réinitialiser tous les réglages à leurs valeurs par défaut ? C'est irréversible.</RPDia_ResetSettings_Confirm>
+  <RPDia_OpenTypingSoundsFolder>Ouvrir le dossier des sons de frappe personnalisés</RPDia_OpenTypingSoundsFolder>
+  <RPDia_TypingSoundsFolderTooltip>Cliquez pour ouvrir le dossier des sons de frappe personnalisés.\n\nLes changements nécessitent un redémarrage du jeu.</RPDia_TypingSoundsFolderTooltip>
+  <RPDia_OpenPortraitsFolder>Ouvrir le dossier des portraits personnalisés</RPDia_OpenPortraitsFolder>
+  <RPDia_PortraitsFolderTooltip>Cliquez pour ouvrir le dossier des portraits de conteur personnalisés.\n\nLes noms d'image doivent correspondre au defName du conteur.\nLes changements nécessitent un redémarrage du jeu.</RPDia_PortraitsFolderTooltip>
+  <RPDia_DialogFontSize>Taille de police des dialogues</RPDia_DialogFontSize>
+  <RPDia_DialogFontSizeTooltip>Règle la taille de police des fenêtres de dialogue (en pixels).</RPDia_DialogFontSizeTooltip>
+  <RPDia_DialogButtonFontSize>Taille de police des boutons de dialogue</RPDia_DialogButtonFontSize>
+  <RPDia_ChoiceButtonFontSize>Taille de police des boutons de choix</RPDia_ChoiceButtonFontSize>
+  <RPDia_DefaultNarrator>Réglages du narrateur</RPDia_DefaultNarrator>
+  <RPDia_UseOtherFactionNarrator>Utiliser le narrateur des autres factions</RPDia_UseOtherFactionNarrator>
+  <RPDia_UseOtherFactionNarratorTooltip>Si coché, les messages des autres factions affichent leur pion comme narrateur.</RPDia_UseOtherFactionNarratorTooltip>
+  <RPDia_StorytellerNameSettings>Réglages du nom du conteur</RPDia_StorytellerNameSettings>
+  <RPDia_ShowTraderPortrait>Afficher le portrait du marchand</RPDia_ShowTraderPortrait>
+  <RPDia_ShowTraderPortraitTooltip>Si coché, le portrait du marchand est affiché pendant le commerce.</RPDia_ShowTraderPortraitTooltip>
+  <RPDia_ShowNegotiatorPortrait>Afficher le portrait du négociateur</RPDia_ShowNegotiatorPortrait>
+  <RPDia_ShowNegotiatorPortraitTooltip>Si coché, le portrait de votre négociateur est affiché pendant le commerce.</RPDia_ShowNegotiatorPortraitTooltip>
+  <RPDia_Unknown>Inconnu</RPDia_Unknown>
+  <RPDia_Narrator>Narrateur</RPDia_Narrator>
+  <RPDia_Choices>Choix</RPDia_Choices>
+  <RPDia_SwitchToDefault>Passer au dialogue par défaut</RPDia_SwitchToDefault>
+  <RPDia_SwitchToRPG>Passer à RPG Dialog</RPDia_SwitchToRPG>
+  <RPDia_CustomTypingSoundSettings>Réglages des sons de frappe personnalisés</RPDia_CustomTypingSoundSettings>
+  <RPDia_CustomPortraitSettings>Réglages des portraits personnalisés</RPDia_CustomPortraitSettings>
+  <RPDia_RefreshSounds>Actualiser la liste</RPDia_RefreshSounds>
+  <RPDia_RefreshSoundsTooltip>Recharger depuis le disque la liste des sons de frappe personnalisés.</RPDia_RefreshSoundsTooltip>
+  <RPDia_NoFaction>Sans faction</RPDia_NoFaction>
+  <RPDia_PreviewSound>Écouter le son</RPDia_PreviewSound>
+  <RPDia_SelectPortrait>Choisir une image</RPDia_SelectPortrait>
+  <RPDia_SelectPortraitFor>Choisir le portrait de {0}</RPDia_SelectPortraitFor>
+  <RPDia_ResetToDefault>Réinitialiser</RPDia_ResetToDefault>
+  <RPDia_TabNames>Noms</RPDia_TabNames>
+  <RPDia_TabPortraits>Portraits</RPDia_TabPortraits>
+  <RPDia_TabSounds>Sons</RPDia_TabSounds>
+  <RPDia_CurrentPortrait>Portrait actuel</RPDia_CurrentPortrait>
+  <RPDia_ChangePortrait>Changer...</RPDia_ChangePortrait>
+  <RPDia_NoPortraitSelected>Aucune entité sélectionnée.</RPDia_NoPortraitSelected>
+  <RPDia_OnlyShowInGame>Afficher seulement en partie</RPDia_OnlyShowInGame>
+  <RPDia_OnlyShowInGameTooltip>Si activé, les dialogues RPG n'apparaissent que lorsqu'une partie est chargée, évitant des problèmes dans les menus ou la création de personnage.</RPDia_OnlyShowInGameTooltip>
+  <RPDia_TabGeneral>Général</RPDia_TabGeneral>
+  <RPDia_TabAppearance>Apparence des dialogues</RPDia_TabAppearance>
+  <RPDia_TabTyping>Frappe</RPDia_TabTyping>
+  <RPDia_TabAudioProfiles>Profils audio</RPDia_TabAudioProfiles>
+  <RPDia_AutoModeSettings>Réglages du mode auto</RPDia_AutoModeSettings>
+  <RPDia_AutoMode_CloseAtEnd>Fermer automatiquement à la fin</RPDia_AutoMode_CloseAtEnd>
+  <RPDia_AutoMode_CloseAtEndTooltip>Si coché, le mode auto ferme automatiquement la fenêtre quand le dialogue se termine (plus de choix).</RPDia_AutoMode_CloseAtEndTooltip>
+</LanguageData>

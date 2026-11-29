@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VCE_PlumsDrying>Prunes en séchage</VCE_PlumsDrying>
+  <VCE_PlumsCurrentlyFrozen>Ces prunes sont congelées et ne sècheront pas en pruneaux</VCE_PlumsCurrentlyFrozen>
+  <VCE_PlumsCurrentlyRefrigerated>Ces prunes sont réfrigérées et ne sècheront pas en pruneaux aussi vite que possible (sèches dans {0})</VCE_PlumsCurrentlyRefrigerated>
+  <VCE_PlumsDryingCorrectly>Ces prunes sèchent correctement en pruneaux (sèches dans {0})</VCE_PlumsDryingCorrectly>
+</LanguageData>

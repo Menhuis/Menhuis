@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_SteamGeysers_Decreased.label>pas d'activité géothermique</VEE_SteamGeysers_Decreased.label>
+  <VEE_SteamGeysers_Decreased.description>Aucun geyser de vapeur dans cette zone.</VEE_SteamGeysers_Decreased.description>
+  <VEE_RotstinkVents.label>geysers de pourriture</VEE_RotstinkVents.label>
+  <VEE_RotstinkVents.description>Des geysers immondes qui crachent par intermittence des nuages de miasme cadavérique, étouffant l'air d'une odeur de décomposition.</VEE_RotstinkVents.description>
+  <VEE_ToxicVents.label>geysers toxiques</VEE_ToxicVents.label>
+  <VEE_ToxicVents.description>Des fissures instables qui crachent régulièrement un gaz vert nocif, empoisonnant l'air et rendant malade tout ce qui le respire.</VEE_ToxicVents.description>
+  <VEE_SmokeVents.label>geysers de fumée</VEE_SmokeVents.label>
+  <VEE_SmokeVents.description>Des fissures fumantes qui exhalent par intermittence une fumée épaisse et âcre, réduisant la visibilité et étouffant les poumons.</VEE_SmokeVents.description>
+  <VEE_DeadlifeVents.label>geysers de mort-vie</VEE_DeadlifeVents.label>
+  <VEE_DeadlifeVents.description>Des geysers sinistres qui exhalent une étrange poussière cendreuse, capable de réveiller les morts sous son influence obsédante.</VEE_DeadlifeVents.description>
+  <VEE_MineralDevoid.label>dépourvu de minerai</VEE_MineralDevoid.label>
+  <VEE_Fertility_Reduced.label>fertilité du sol réduite</VEE_Fertility_Reduced.label>
+  <VEE_Fertility_Reduced.description>Cette zone ne contient aucun sol fertile.</VEE_Fertility_Reduced.description>
+  <VEE_VolcanicRichSoil.label>riche sol volcanique</VEE_VolcanicRichSoil.label>
+  <VEE_VolcanicRichSoil.description>Cette zone a des parcelles de sol volcanique plus fertiles que la moyenne.</VEE_VolcanicRichSoil.description>
+  <VEE_DeepOreRich.label>riche en minerais profonds</VEE_DeepOreRich.label>
+  <VEE_DeepOreRich.description>Cette zone est riche en minerais profonds, ce qui augmente de 25 % le rendement des foreuses profondes.</VEE_DeepOreRich.description>
+  <VEE_DeepOrePoor.label>pauvre en minerais profonds</VEE_DeepOrePoor.label>
+  <VEE_DeepOrePoor.description>Cette zone est pauvre en minerais profonds, ce qui réduit de 25 % le rendement des foreuses profondes.</VEE_DeepOrePoor.description>
+  <VEE_DeepOreDevoid.label>pas de minerais profonds</VEE_DeepOreDevoid.label>
+  <VEE_DeepOreDevoid.description>Cette zone est si pauvre en minerais profonds qu'ils sont presque inexistants.</VEE_DeepOreDevoid.description>
+  <VEE_HardToTraverse.label>difficile à traverser</VEE_HardToTraverse.label>
+  <VEE_HardToTraverse.description>Certaines caractéristiques géographiques de cette région la rendent plus difficile à traverser.</VEE_HardToTraverse.description>
+  <VEE_EasyToTraverse.label>facile à traverser</VEE_EasyToTraverse.label>
+  <VEE_EasyToTraverse.description>Certaines caractéristiques géographiques de cette région la rendent plus facile à traverser.</VEE_EasyToTraverse.description>
+  <VEE_EltexDeposits.label>gisements d'eltex</VEE_EltexDeposits.label>
+  <VEE_EltexDeposits.description>Cette zone contient des gisements d'eltex psychiquement actif.</VEE_EltexDeposits.description>
+  <VEE_Sinkholes.label>dolines</VEE_Sinkholes.label>
+  <VEE_Sinkholes.description>Cette région présente plusieurs effondrements du sol formant des fosses profondes et instables, exposant souvent la roche à nu.</VEE_Sinkholes.description>
+  <VEE_UndergroundGasDeposits.label>gisements de gaz souterrains</VEE_UndergroundGasDeposits.label>
+  <VEE_UndergroundGasDeposits.description>Cette région est riche en gisements profonds de gaz helixien.</VEE_UndergroundGasDeposits.description>
+  <VEE_StrongerTides.label>marées plus fortes</VEE_StrongerTides.label>
+  <VEE_StrongerTides.description>Les marées de cette région sont particulièrement fortes, augmentant de 40 % la production des générateurs marémoteurs.</VEE_StrongerTides.description>
+  <VEE_LargeRiverBanks.label>larges berges</VEE_LargeRiverBanks.label>
+  <VEE_LargeRiverBanks.description>La rivière de cette région a des berges plus larges.</VEE_LargeRiverBanks.description>
+  <VEE_MineableComponentSpacer.label>gisements de composants avancés</VEE_MineableComponentSpacer.label>
+  <VEE_MineableComponentSpacer.description>Cette zone contient des gisements d'anciennes machines avancées, qui peuvent être minés pour obtenir des composants avancés.</VEE_MineableComponentSpacer.description>
+  <VEE_DeepSnow.label>neige compacte</VEE_DeepSnow.label>
+  <VEE_DeepSnow.description>Cette région est couverte d'épaisses couches de neige compacte qui gênent les déplacements et étouffent les sons.</VEE_DeepSnow.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Dunkleosteus.label>dunkleosteus</BMT_Dunkleosteus.label>
+  <BMT_Dunkleosteus.description>Un poisson lourdement cuirassé de la fin du Dévonien. Il n'avait pas de vraies dents mais des « plaques » dentaires. Malgré sa grande taille et son armure, il était chassé par d'autres prédateurs de son époque.\n\nNom scientifique : Dunkleosteus terrelli</BMT_Dunkleosteus.description>
+  <BMT_Dunkleosteus.tools.0.label>dents</BMT_Dunkleosteus.tools.0.label>
+  <BMT_Dunkleosteus.tools.1.label>tête</BMT_Dunkleosteus.tools.1.label>
+  <BMT_EggDunkleosteusFertilized.label>œuf de dunkleosteus (féc.)</BMT_EggDunkleosteusFertilized.label>
+  <BMT_EggDunkleosteusFertilized.description>Un œuf de dunkleosteus fécondé. Si tout se passe bien, il devrait éclore et donner un bébé dunkleosteus. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_EggDunkleosteusFertilized.description>
+  <BMT_EggDunkleosteusUnfertilized.label>œuf de dunkleosteus (non féc.)</BMT_EggDunkleosteusUnfertilized.label>
+  <BMT_EggDunkleosteusUnfertilized.description>Un œuf de dunkleosteus non fécondé. Il peut être mangé cru, mais il est bien, bien meilleur cuit.</BMT_EggDunkleosteusUnfertilized.description>
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <KushalaDaora.label>Kushala Daora</KushalaDaora.label>
+  <Tesuka.label>Tesuka</Tesuka.label>
+  <Tesuka.lifeStages.0.labelMale>Teostra</Tesuka.lifeStages.0.labelMale>
+  <Tesuka.lifeStages.0.labelFemale>Lunastra</Tesuka.lifeStages.0.labelFemale>
+  <Tesuka.lifeStages.1.labelMale>Teostra</Tesuka.lifeStages.1.labelMale>
+  <Tesuka.lifeStages.1.labelFemale>Lunastra</Tesuka.lifeStages.1.labelFemale>
+  <Tesuka.lifeStages.2.labelMale>Teostra</Tesuka.lifeStages.2.labelMale>
+  <Tesuka.lifeStages.2.labelFemale>Lunastra</Tesuka.lifeStages.2.labelFemale>
+  <Nergigante.label>Nergigante</Nergigante.label>
+  <Kirin.label>kirin</Kirin.label>
+  <KulveTarothNaked.label>Kulve Taroth</KulveTarothNaked.label>
+  <Velkhana.label>Velkhana</Velkhana.label>
+  <VaalHazak.label>Vaal Hazak</VaalHazak.label>
+</LanguageData>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CommandSelfDyeingToggleLabel>Se teindre</CommandSelfDyeingToggleLabel>
+  <CommandSelfDyeingToggleDescActive>Activé : les colons teindront automatiquement leurs vêtements.</CommandSelfDyeingToggleDescActive>
+  <CommandSelfDyeingToggleDescInactive>Désactivé : les colons ne teindront pas automatiquement leurs vêtements.</CommandSelfDyeingToggleDescInactive>
+  <CommandSelfDyeingIdeoToggleLabel>Préférer</CommandSelfDyeingIdeoToggleLabel>
+  <CommandSelfDyeingIdeoToggleDescActive>Préférer la couleur de l'idéologie. La couleur favorite est secondaire.</CommandSelfDyeingIdeoToggleDescActive>
+  <CommandSelfDyeingIdeoToggleDescInactive>Préférer la couleur favorite. La couleur de l'idéologie est secondaire.</CommandSelfDyeingIdeoToggleDescInactive>
+  <CommandSelfDyeingModeLabel>Mode de coloration</CommandSelfDyeingModeLabel>
+  <CommandSelfDyeingPartialLabel>Partiel</CommandSelfDyeingPartialLabel>
+  <CommandSelfDyeingPartialDesc>Les colons teindront assez de vêtements avec la couleur préférée pour obtenir un bonus d'humeur.</CommandSelfDyeingPartialDesc>
+  <CommandSelfDyeingFullLabel>Complet</CommandSelfDyeingFullLabel>
+  <CommandSelfDyeingFullDesc>Les colons teindront tous leurs vêtements avec la couleur préférée.</CommandSelfDyeingFullDesc>
+  <CommandSelfDyeingTwoColorLabel>Deux couleurs</CommandSelfDyeingTwoColorLabel>
+  <CommandSelfDyeingTwoColorDesc>Les colons teindront tous leurs vêtements en deux couleurs, la principale étant la préférée.</CommandSelfDyeingTwoColorDesc>
+  <CommandSelfDyeingOverridingToggleLabel>Forcer</CommandSelfDyeingOverridingToggleLabel>
+  <CommandSelfDyeingOverridingToggleDescActive>Activé : toujours teindre les vêtements à coloration inactive.</CommandSelfDyeingOverridingToggleDescActive>
+  <CommandSelfDyeingOverridingToggleDescInactive>Désactivé : ne pas teindre les vêtements à coloration inactive si ce n'est pas nécessaire.</CommandSelfDyeingOverridingToggleDescInactive>
+  <CommandSelfDyeingOverridingNote>La plupart des artefacts, des vêtements pillés et certains vêtements fabriqués (comme les casques simples et avancés) ont une coloration inactive (c'est-à-dire qu'ils ne sont normalement pas teints).</CommandSelfDyeingOverridingNote>
+  <CommandSelfDyeingPatternsToggleLabel>Motifs de coloration</CommandSelfDyeingPatternsToggleLabel>
+  <CommandSelfDyeingPatternsToggleDescActive>Activé : teindre les vêtements selon des motifs de coloration.</CommandSelfDyeingPatternsToggleDescActive>
+  <CommandSelfDyeingPatternsToggleDescInactive>Désactivé : ne pas utiliser de motifs de coloration.</CommandSelfDyeingPatternsToggleDescInactive>
+  <CommandSelfDyeingPatternsToggleDesc>Si les options « motifs » et « se teindre » sont toutes deux activées, « motifs » est prioritaire.</CommandSelfDyeingPatternsToggleDesc>
+  <SelfDyeingEnabled>Activé</SelfDyeingEnabled>
+  <SelfDyeingDisabled>Désactivé</SelfDyeingDisabled>
+  <CommandSelfDyeingPatternColorLabel>Couleur du motif</CommandSelfDyeingPatternColorLabel>
+  <CommandSelfDyeingPatternColorPrimaryLabel>Couleur préférée</CommandSelfDyeingPatternColorPrimaryLabel>
+  <CommandSelfDyeingPatternColorSecondaryLabel>Couleur secondaire</CommandSelfDyeingPatternColorSecondaryLabel>
+  <CommandSelfDyeingPatternColorCustomLabel>Personnalisée</CommandSelfDyeingPatternColorCustomLabel>
+  <CommandSelfDyeingPatternColorNoneLabel>Ne pas teindre</CommandSelfDyeingPatternColorNoneLabel>
+  <CommandSelfDyeingPatternDelete>Supprimer le motif</CommandSelfDyeingPatternDelete>
+  <CommandSelfDyeingAddPatternLabel>+ Ajouter un motif</CommandSelfDyeingAddPatternLabel>
+  <SelfDyeingPawnOutfitLabel>Le colon utilise la tenue</SelfDyeingPawnOutfitLabel>
+  <SelfDyeingApparelOutfitLabel>Le vêtement fait partie de la tenue</SelfDyeingApparelOutfitLabel>
+  <SelfDyeingApparelLayerLabel>Le vêtement a une couche</SelfDyeingApparelLayerLabel>
+  <SelfDyeingApparelBodyPartLabel>Le vêtement couvre une partie du corps</SelfDyeingApparelBodyPartLabel>
+  <CommandSelfDyeingAddRuleLabel>+ Ajouter une règle de motif</CommandSelfDyeingAddRuleLabel>
+  <SelfDyeingPawnOutfitShort>Tenue (C.)</SelfDyeingPawnOutfitShort>
+  <SelfDyeingApparelOutfitShort>Tenue (V.)</SelfDyeingApparelOutfitShort>
+  <SelfDyeingApparelLayerShort>Couche</SelfDyeingApparelLayerShort>
+  <SelfDyeingApparelBodyPartShort>Partie du corps</SelfDyeingApparelBodyPartShort>
+  <SelfDyeingPrimary>Couleur de l'idéologie</SelfDyeingPrimary>
+  <SelfDyeingSecondary>Couleur favorite</SelfDyeingSecondary>
+  <CommandSelfDyeingOverridngAlwaysLabel>Toujours</CommandSelfDyeingOverridngAlwaysLabel>
+  <CommandSelfDyeingOverridingAlwaysDesc>Toujours : les colons ignoreront la coloration inactive des objets.</CommandSelfDyeingOverridingAlwaysDesc>
+  <CommandSelfDyeingOverridingRequiredLabel>Si nécessaire</CommandSelfDyeingOverridingRequiredLabel>
+  <CommandSelfDyeingOverridingRequiredDesc>Si nécessaire : les colons ignoreront la coloration inactive quand c'est nécessaire pour obtenir un bonus d'humeur.</CommandSelfDyeingOverridingRequiredDesc>
+  <CommandSelfDyeingOverridingNeverLabel>Jamais</CommandSelfDyeingOverridingNeverLabel>
+  <CommandSelfDyeingOverridingNeverDesc>Jamais : les colons ne teindront pas les objets à coloration inactive.</CommandSelfDyeingOverridingNeverDesc>
+</LanguageData>

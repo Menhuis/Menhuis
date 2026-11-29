@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Travel_Desired.stages.0.label>a parcouru le monde (il y a moins de 5 jours)</VME_Travel_Desired.stages.0.label>
+  <VME_Travel_Desired.stages.0.description>Rien n'est plus excitant que de découvrir ce que le monde a à offrir.</VME_Travel_Desired.stages.0.description>
+  <VME_Travel_Desired.stages.1.label>a parcouru le monde (il y a moins de 10 jours)</VME_Travel_Desired.stages.1.label>
+  <VME_Travel_Desired.stages.1.description>Voyager est formidable. Les souvenirs de mon dernier voyage sont encore frais.</VME_Travel_Desired.stages.1.description>
+  <VME_Travel_Desired.stages.2.label>a parcouru le monde (il y a moins de 15 jours)</VME_Travel_Desired.stages.2.label>
+  <VME_Travel_Desired.stages.2.description>Ça fait un moment que je n'ai pas voyagé, c'était agréable.</VME_Travel_Desired.stages.2.description>
+  <VME_Travel_Desired.stages.3.label>a parcouru le monde (il y a moins de 60 jours)</VME_Travel_Desired.stages.3.label>
+  <VME_Travel_Desired.stages.3.description>Ça fait un an que je n'ai pas voyagé, c'était le bon temps.</VME_Travel_Desired.stages.3.description>
+  <VME_Travel_Despised.stages.0.label>a dû quitter la colonie (il y a moins de 5 jours)</VME_Travel_Despised.stages.0.label>
+  <VME_Travel_Despised.stages.0.description>Je déteste voyager, quitter la colonie est affreux.</VME_Travel_Despised.stages.0.description>
+  <VME_Travel_Despised.stages.1.label>a dû quitter la colonie (il y a moins de 10 jours)</VME_Travel_Despised.stages.1.label>
+  <VME_Travel_Despised.stages.1.description>Je déteste voyager, la dernière fois était terrible.</VME_Travel_Despised.stages.1.description>
+  <VME_Travel_Despised.stages.2.label>a dû quitter la colonie (il y a moins de 15 jours)</VME_Travel_Despised.stages.2.label>
+  <VME_Travel_Despised.stages.2.description>Je déteste voyager, la dernière fois était désagréable.</VME_Travel_Despised.stages.2.description>
+  <VME_Travel_Despised.stages.3.label>a dû quitter la colonie (il y a moins de 60 jours)</VME_Travel_Despised.stages.3.label>
+  <VME_Travel_Despised.stages.3.description>J'ai dû quitter la colonie il y a un an, c'était nul.</VME_Travel_Despised.stages.3.description>
+</LanguageData>

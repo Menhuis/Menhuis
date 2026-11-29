@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEF_PermanentBurn.comps.1.permanentLabel>brûlure permanente</VEF_PermanentBurn.comps.1.permanentLabel>
+  <VEF_AcidBuildup.stages.0.label>mineur, brûlures en cours</VEF_AcidBuildup.stages.0.label>
+  <VEF_AcidBuildup.stages.1.label>modéré, brûlures en cours</VEF_AcidBuildup.stages.1.label>
+  <VEF_AcidBuildup.stages.2.label>grave, brûlures en cours</VEF_AcidBuildup.stages.2.label>
+  <VEF_AcidBurn.comps.0.labelTendedWell>bandé</VEF_AcidBurn.comps.0.labelTendedWell>
+  <VEF_AcidBurn.comps.0.labelTendedWellInner>soigné</VEF_AcidBurn.comps.0.labelTendedWellInner>
+  <VEF_AcidBurn.comps.0.labelSolidTendedWell>soigné</VEF_AcidBurn.comps.0.labelSolidTendedWell>
+  <VEF_AcidBurn.comps.2.permanentLabel>cicatrice de brûlure acide</VEF_AcidBurn.comps.2.permanentLabel>
+  <VEF_AcidBurn.injuryProps.destroyedLabel>Corrodé</VEF_AcidBurn.injuryProps.destroyedLabel>
+  <VEF_AcidBurn.injuryProps.destroyedOutLabel>Corrodé</VEF_AcidBurn.injuryProps.destroyedOutLabel>
+  <VEF_LightSustenance.stages.0.label>lumière suffisante</VEF_LightSustenance.stages.0.label>
+  <VEF_LightSustenance.stages.1.label>faible luminosité</VEF_LightSustenance.stages.1.label>
+  <VEF_LightSustenance.stages.2.label>très faible luminosité</VEF_LightSustenance.stages.2.label>
+  <VEF_LightSustenance.stages.3.label>manque de soleil</VEF_LightSustenance.stages.3.label>
+  <VEF_LightSustenance.stages.4.label>manque extrême de nourriture</VEF_LightSustenance.stages.4.label>
+  <VEF_ToxicBuildup.stages.0.label>initial</VEF_ToxicBuildup.stages.0.label>
+  <VEF_ToxicBuildup.stages.1.label>initial</VEF_ToxicBuildup.stages.1.label>
+  <VEF_ToxicBuildup.stages.2.label>mineur</VEF_ToxicBuildup.stages.2.label>
+  <VEF_ToxicBuildup.stages.3.label>modéré</VEF_ToxicBuildup.stages.3.label>
+  <VEF_ToxicBuildup.stages.4.label>grave</VEF_ToxicBuildup.stages.4.label>
+  <VEF_ToxicBuildup.stages.5.label>extrême</VEF_ToxicBuildup.stages.5.label>
+  <VFEP_HypothermicSlowdown.stages.0.label>mineur</VFEP_HypothermicSlowdown.stages.0.label>
+  <VFEP_HypothermicSlowdown.stages.1.label>mineur</VFEP_HypothermicSlowdown.stages.1.label>
+  <VFEP_HypothermicSlowdown.stages.2.label>modéré</VFEP_HypothermicSlowdown.stages.2.label>
+  <VFEP_HypothermicSlowdown.stages.3.label>grave</VFEP_HypothermicSlowdown.stages.3.label>
+  <VFEP_HypothermicSlowdown.stages.4.label>extrême</VFEP_HypothermicSlowdown.stages.4.label>
+  <VEF_Kamikaze.stages.0.label>initial-caché</VEF_Kamikaze.stages.0.label>
+  <VEF_Kamikaze.stages.1.label>critique</VEF_Kamikaze.stages.1.label>
+</LanguageData>

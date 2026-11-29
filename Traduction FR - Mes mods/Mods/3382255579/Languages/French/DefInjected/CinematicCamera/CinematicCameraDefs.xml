@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Camera_AmbulanceChaser.label>chasseur d'ambulances</Camera_AmbulanceChaser.label>
+  <Camera_AmbulanceChaser.description>du sang et des tripes, plus c'est dérangeant, mieux c'est.</Camera_AmbulanceChaser.description>
+  <Camera_Attenborough.label>attenborough</Camera_Attenborough.label>
+  <Camera_Attenborough.description>le cycle de la vie, la faune grande et petite. Voix non incluse.</Camera_Attenborough.description>
+  <Camera_FlogIt.label>brocante</Camera_FlogIt.label>
+  <Camera_FlogIt.description>antiquités et boutiques. Met en valeur les trésors poussiéreux cachés dans votre stockage.</Camera_FlogIt.description>
+  <Camera_RoyaltyWatch.label>chasseur de têtes couronnées</Camera_RoyaltyWatch.label>
+  <Camera_RoyaltyWatch.description>Riches, célèbres et dotés d'un droit divin à gouverner. Met en valeur leur visage, leur mode et leurs affaires.</Camera_RoyaltyWatch.description>
+</LanguageData>

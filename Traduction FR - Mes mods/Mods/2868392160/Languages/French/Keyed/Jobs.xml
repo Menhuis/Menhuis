@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RR_jobFail_incapableOfResearch>Incapable de recherche</RR_jobFail_incapableOfResearch>
+  <RR_jobFail_needResearchKit>Il faut un kit de recherche capable d'analyse</RR_jobFail_needResearchKit>
+  <RR_jobFail_needResearchBench>Impossible de trouver ou d'atteindre un établi de recherche capable d'analyse</RR_jobFail_needResearchBench>
+  <RR_jobFail_isPrototype>C'est un prototype</RR_jobFail_isPrototype>
+  <RR_jobReport_ScienceInterrogation>Interrogatoire du prisonnier {0}.</RR_jobReport_ScienceInterrogation>
+  <RR_jobFail_PrisonerHasNothingToTeach>Le prisonnier n'a rien à enseigner</RR_jobFail_PrisonerHasNothingToTeach>
+</LanguageData>

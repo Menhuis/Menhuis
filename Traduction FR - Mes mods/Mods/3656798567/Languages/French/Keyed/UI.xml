@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ModSettingFirstElderDragonLabel>Jours avant que les premiers dragons anciens puissent apparaître :</ModSettingFirstElderDragonLabel>
+  <ModSettingElderDragonWeatherEffectsLabel>Effets météo des dragons anciens</ModSettingElderDragonWeatherEffectsLabel>
+  <ModSettingElderDragonWeatherEffectsTooltip>Les dragons anciens provoquent des effets météo constants</ModSettingElderDragonWeatherEffectsTooltip>
+  <ModSettingElderDragonScareAnimalsLabel>Les dragons anciens effraient les animaux</ModSettingElderDragonScareAnimalsLabel>
+  <ModSettingElderDragonScareAnimalsTooltip>Les dragons anciens effraient les animaux en arrivant sur la carte</ModSettingElderDragonScareAnimalsTooltip>
+  <TransformLabel>Transformer</TransformLabel>
+</LanguageData>

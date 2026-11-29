@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_FireBeam.label>rayon de feu</VPE_FireBeam.label>
+  <VPE_FireTornado.label>tornade de feu</VPE_FireTornado.label>
+  <VPE_Vortex.label>vortex</VPE_Vortex.label>
+  <VPE_HurricaneMaker.label>générateur d'ouragan</VPE_HurricaneMaker.label>
+  <VPE_TimeSphere.label>sphère temporelle</VPE_TimeSphere.label>
+  <VPE_SkyChanger.label>modificateur de ciel</VPE_SkyChanger.label>
+  <VPE_BrambleSpawner.label>émergence</VPE_BrambleSpawner.label>
+  <VPE_WildPlantSpawner.label>émergence</VPE_WildPlantSpawner.label>
+  <VPE_TreeSpawner.label>émergence</VPE_TreeSpawner.label>
+  <VPE_Shrineshield_Small.label>petit bouclier sacré</VPE_Shrineshield_Small.label>
+  <VPE_Shrineshield_Large.label>grand bouclier sacré</VPE_Shrineshield_Large.label>
+  <VPE_Darkness.label>ténèbres</VPE_Darkness.label>
+  <VPE_Decoy.label>leurre</VPE_Decoy.label>
+</LanguageData>

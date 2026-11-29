@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_UnderbarrelFlarestriker.label>lance-fusées sous le canon</VWE_UnderbarrelFlarestriker.label>
+  <VWE_UnderbarrelFlarestriker.description>Cette arme est équipée d'un lance-fusées intégré sous le canon. Il tire des fusées perturbatrices alimentées au bioferrite qui éclairent la zone et provoquent une perturbation psychique locale.</VWE_UnderbarrelFlarestriker.description>
+  <VWE_UnderbarrelShotgun.label>fusil à pompe sous le canon</VWE_UnderbarrelShotgun.label>
+  <VWE_UnderbarrelShotgun.description>Cette arme est dotée d'un fusil à pompe dépouillé fixé sous le canon. Il offre un mode de tir secondaire conçu pour enfoncer les portes ou éliminer les menaces rapprochées sans changer d'arme.</VWE_UnderbarrelShotgun.description>
+</LanguageData>

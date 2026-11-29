@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <QualityBuilder>QualityBuilder</QualityBuilder>
+  <QualityBuilderCommand.Label>Construction de qualité</QualityBuilderCommand.Label>
+  <QualityBuilderOn.Label>Activer la construction de qualité</QualityBuilderOn.Label>
+  <QualityBuilderOn.Desc>Qualité actuelle : {0}. Réserver les bâtiments aux ouvriers compétents</QualityBuilderOn.Desc>
+  <QualityBuilderOff.Label>Désactiver la construction de qualité</QualityBuilderOff.Label>
+  <QualityBuilderOff.Desc>Qualité actuelle : {0}. Ne plus réserver les bâtiments aux ouvriers compétents</QualityBuilderOff.Desc>
+  <QualityBuilder.SelectedSettings>Réglages sélectionnés</QualityBuilder.SelectedSettings>
+  <QualityBuilder.SelectedSettingsHint>Cliquez pour basculer entre ces réglages par défaut et les réglages propres à la carte actuelle</QualityBuilder.SelectedSettingsHint>
+  <QualityBuilder.CurrentMap>Carte actuelle</QualityBuilder.CurrentMap>
+  <QualityBuilder.Global>Réglages par défaut</QualityBuilder.Global>
+  <QualityBuilder.EnableByDefault>Activer QualityBuilder par défaut</QualityBuilder.EnableByDefault>
+  <QualityBuilder.IgnoreAtSkill>Ignorer QualityBuilder à partir de la compétence {0}</QualityBuilder.IgnoreAtSkill>
+  <QualityBuilder.MinSkill>Les constructions de qualité nécessitent la compétence de construction {0} (meilleur bâtisseur : {1})</QualityBuilder.MinSkill>
+  <QualityBuilder.MinSkillDiff>Autoriser les bâtisseurs jusqu'à {0} niveaux sous le meilleur bâtisseur</QualityBuilder.MinSkillDiff>
+  <QualityBuilder.MinQuality>Qualité minimale par défaut</QualityBuilder.MinQuality>
+  <QualityBuilder.OverrideBestBuilder>Remplacer le meilleur bâtisseur par</QualityBuilder.OverrideBestBuilder>
+  <QualityBuilder.UseMapSettings>Utiliser ces réglages de carte (désactivé = réglages par défaut)</QualityBuilder.UseMapSettings>
+  <QualityBuilder.MaxRebuildAttempts>Abandonner après {0} tentatives de reconstruction ratées (∞ = jamais)</QualityBuilder.MaxRebuildAttempts>
+  <QualityBuilder.RebuildGaveUp>QualityBuilder a abandonné {0} après {1} tentatives de reconstruction (dernière qualité : {2}). Le bâtiment a été conservé. Vous pouvez changer cette limite dans les réglages du mod.</QualityBuilder.RebuildGaveUp>
+  <QualityBuilder.ExcludeMechs>Les mécanoïdes ne font jamais de constructions de qualité</QualityBuilder.ExcludeMechs>
+  <QualityBuilder.ExcludeMechsTooltip>Les mécanoïdes sont exclus du calcul de la compétence du meilleur bâtisseur et ne peuvent pas prendre les constructions désignées de qualité. Les ordres prioritaires (forcés) fonctionnent toujours. Utile pour entraîner la construction de vos colons sur les constructions de qualité au lieu de laisser les mécas s'en charger.</QualityBuilder.ExcludeMechsTooltip>
+  <QualityBuilder.DefaultSettingsActive>Réglages par défaut actifs</QualityBuilder.DefaultSettingsActive>
+  <QualityBuilder.DefaultSettingsInactive>Réglages par défaut inactifs</QualityBuilder.DefaultSettingsInactive>
+  <QualityBuilder.DefaultSettingsActiveNote>Cette carte utilise les réglages par défaut ci-dessous. Cochez « Utiliser ces réglages de carte » sur la page Carte actuelle pour donner à cette carte ses propres réglages.</QualityBuilder.DefaultSettingsActiveNote>
+  <QualityBuilder.DefaultSettingsInactiveNote>Cette carte utilise ses propres réglages : les changements de la page Réglages par défaut ne l'affecteront pas. Décochez « Utiliser ces réglages de carte » pour revenir aux réglages par défaut.</QualityBuilder.DefaultSettingsInactiveNote>
+  <QualityBuilder.DefaultSettingsNoMapNote>Aucune colonie n'est chargée, seuls ces réglages par défaut existent pour l'instant. Une fois une colonie chargée, chaque carte peut avoir ses propres réglages.</QualityBuilder.DefaultSettingsNoMapNote>
+  <QualityBuilder.GizmoOnBlueprintsOnly>N'afficher le gizmo de qualité que sur les plans/charpentes</QualityBuilder.GizmoOnBlueprintsOnly>
+  <QualityBuilder.GizmoOnBlueprintsOnlyTooltip>Masque le bouton QualityBuilder et son menu de qualité au clic droit sur les bâtiments terminés, comme avant. Les plans et charpentes en cours ne sont pas affectés. Les désignations et cycles de reconstruction existants continuent de fonctionner.</QualityBuilder.GizmoOnBlueprintsOnlyTooltip>
+</LanguageData>

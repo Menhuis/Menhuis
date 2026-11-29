@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Query_Name.label>recherche par nom</Query_Name.label>
+  <Query_Def.label>objet précis</Query_Def.label>
+  <Query_Category.label>catégorie générale</Query_Category.label>
+  <Query_Stat.label>statistique</Query_Stat.label>
+  <Query_PawnProperty.label>général</Query_PawnProperty.label>
+  <Query_PawnDying.label>meurt dans</Query_PawnDying.label>
+  <Query_Skill.label>compétence</Query_Skill.label>
+  <Query_Trait.label>trait</Query_Trait.label>
+  <Query_Thought.label>pensée</Query_Thought.label>
+  <Query_Need.label>besoin</Query_Need.label>
+  <Query_Health.label>problème de santé</Query_Health.label>
+  <Query_Capacity.label>capacité</Query_Capacity.label>
+  <Query_MentalState.label>état mental</Query_MentalState.label>
+  <Query_ComfyTemp.label>confort à la température</Query_ComfyTemp.label>
+  <Query_Incapable.label>incapable</Query_Incapable.label>
+  <Query_AreaRestriction.label>zone autorisée</Query_AreaRestriction.label>
+  <Query_Equipment.label>équipement</Query_Equipment.label>
+  <Query_Ability.label>capacité</Query_Ability.label>
+  <Query_Drafted.label>mobilisé</Query_Drafted.label>
+  <Query_Job.label>action actuelle</Query_Job.label>
+  <Query_Schedule.label>emploi du temps</Query_Schedule.label>
+  <Query_Inspiration.label>inspiration</Query_Inspiration.label>
+  <Query_Guest.label>statut d'invité</Query_Guest.label>
+  <Query_Prisoner.label>prisonnier</Query_Prisoner.label>
+  <Query_Quest.label>statut de quête</Query_Quest.label>
+  <Query_Work.label>travail activé</Query_Work.label>
+  <Query_AssignOutfit.label>tenue</Query_AssignOutfit.label>
+  <Query_AssignFood.label>restriction alimentaire</Query_AssignFood.label>
+  <Query_AssignDrug.label>politique de drogues</Query_AssignDrug.label>
+  <Query_ThingQueryDevelopmentalStage.label>tranche d'âge</Query_ThingQueryDevelopmentalStage.label>
+  <Query_ThingQueryAge.label>vieillissement</Query_ThingQueryAge.label>
+  <Query_ThingQueryRelation.label>relation</Query_ThingQueryRelation.label>
+  <Query_Gender.label>genre</Query_Gender.label>
+  <Query_MissingBodyPart.label>partie du corps manquante</Query_MissingBodyPart.label>
+  <Query_RaceProps.label>race</Query_RaceProps.label>
+  <Query_Meat.label>viande</Query_Meat.label>
+  <Query_Leather.label>cuir</Query_Leather.label>
+  <Query_Egg.label>œufs par an</Query_Egg.label>
+  <Query_Milk.label>lait par an</Query_Milk.label>
+  <Query_Wool.label>laine par an</Query_Wool.label>
+  <Query_ProductProgress.label>progression</Query_ProductProgress.label>
+  <Query_Trained.label>dressé</Query_Trained.label>
+  <Query_ItemCategory.label>catégorie d'objet</Query_ItemCategory.label>
+  <Query_Quality.label>qualité</Query_Quality.label>
+  <Query_Stuff.label>fait de</Query_Stuff.label>
+  <Query_SpecialFilter.label>filtre spécial</Query_SpecialFilter.label>
+  <Query_ApparelLayer.label>couche de vêtement</Query_ApparelLayer.label>
+  <Query_ApparelCoverage.label>couverture du vêtement</Query_ApparelCoverage.label>
+  <Query_Forbidden.label>interdit</Query_Forbidden.label>
+  <Query_Mineable.label>minable</Query_Mineable.label>
+  <Query_MineableDef.label>minable</Query_MineableDef.label>
+  <Query_BuildingCategory.label>catégorie de bâtiment</Query_BuildingCategory.label>
+  <Query_Door.label>état de la porte</Query_Door.label>
+  <Query_Crop.label>est une culture</Query_Crop.label>
+  <Query_Harvest.label>produit de récolte</Query_Harvest.label>
+  <Query_Harvestable.label>récoltable maintenant</Query_Harvestable.label>
+  <Query_Growth.label>croissance de la plante</Query_Growth.label>
+  <Query_GrowthRate.label>vitesse de croissance de la plante</Query_GrowthRate.label>
+  <Query_Freshness.label>fraîcheur</Query_Freshness.label>
+  <Query_TimeToRot.label>pourrit en jours</Query_TimeToRot.label>
+  <Query_DiesLeafless.label>meurt de froid</Query_DiesLeafless.label>
+  <Query_Blighted.label>rouillé</Query_Blighted.label>
+  <Query_Area.label>zone</Query_Area.label>
+  <Query_Zone.label>zone</Query_Zone.label>
+  <Query_Temp.label>température</Query_Temp.label>
+  <Query_Deterioration.label>se détériore</Query_Deterioration.label>
+  <Query_Nearby.label>à proximité</Query_Nearby.label>
+  <Query_HP.label>santé %</Query_HP.label>
+  <Query_Inventory.label>inventaire</Query_Inventory.label>
+  <Query_Designation.label>désigné</Query_Designation.label>
+  <Query_Faction.label>faction</Query_Faction.label>
+  <Query_Reserved.label>réservation</Query_Reserved.label>
+  <Query_Art.label>est de l'art</Query_Art.label>
+  <Query_Accessible.label>Parties accessibles</Query_Accessible.label>
+  <Query_Accessible.tooltip>Matériaux ou parties que vous pouvez potentiellement obtenir en fondant, déconstruisant, opérant ou tuant</Query_Accessible.tooltip>
+  <Query_Mod.label>D'un mod</Query_Mod.label>
+  <Query_Onscreen.label>actuellement à l'écran</Query_Onscreen.label>
+  <Query_AndOrGroup.label>regroupement de filtres</Query_AndOrGroup.label>
+  <Query_Custom.label>personnalisé (avancé)</Query_Custom.label>
+  <Query_Selectable.label>sélectionnable</Query_Selectable.label>
+  <Query_ClassType.label>Type de classe C#</Query_ClassType.label>
+  <Query_DrawerType.label>Type de drawer</Query_DrawerType.label>
+  <Query_Fogged.label>sous le brouillard (il faut aussi activer le mode Dieu)</Query_Fogged.label>
+</LanguageData>

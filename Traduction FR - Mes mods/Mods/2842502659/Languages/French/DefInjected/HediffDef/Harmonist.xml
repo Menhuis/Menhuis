@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_MindControlled.label>contrôle mental</VPE_MindControlled.label>
+  <VPE_MindControlled.description>Contrôle mental d'origine psychique, donnant un contrôle absolu à une autre personne.</VPE_MindControlled.description>
+  <VPE_MindScramble.label>confusion mentale</VPE_MindScramble.label>
+  <VPE_MindScramble.description>Confusion mentale d'origine psychique, causée par la tentative d'être deux personnes à la fois.</VPE_MindScramble.description>
+  <VPE_PsychicGuidance.label>guidage psychique</VPE_PsychicGuidance.label>
+  <VPE_PsychicGuidance.description>Guidage d'origine psychique par une autre personne.</VPE_PsychicGuidance.description>
+  <VPE_PsychicGuide.label>guide psychique</VPE_PsychicGuide.label>
+  <VPE_PsychicGuide.description>Absence d'esprit d'origine psychique causée par le guidage d'une autre personne.</VPE_PsychicGuide.description>
+  <VPE_Lucky.label>chanceux</VPE_Lucky.label>
+  <VPE_Lucky.description>Chance d'origine psychique qui permet à cette personne de toujours toucher sa cible et de ne jamais être touchée par l'ennemi.</VPE_Lucky.description>
+  <VPE_UnLucky.label>malchanceux</VPE_UnLucky.label>
+  <VPE_UnLucky.description>Malchance d'origine psychique qui empêche cette personne de toucher sa cible, tout en se faisant toujours toucher par l'ennemi.</VPE_UnLucky.description>
+</LanguageData>

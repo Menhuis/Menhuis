@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxState_Calm>Organe draconique : calme</GCF_ValstraxState_Calm>
+  <GCF_ValstraxState_Charging>Organe draconique : charge ({0}/{1})</GCF_ValstraxState_Charging>
+  <GCF_ValstraxState_Intaking>Organe draconique : absorption draconique</GCF_ValstraxState_Intaking>
+  <GCF_ValstraxState_Active>Organe draconique : cœur-de-dragon</GCF_ValstraxState_Active>
+  <GCF_ValstraxState_Comet>Organe d'énergie draconique : surrégime supersonique de la Comète</GCF_ValstraxState_Comet>
+  <GCF_CometAmbushFail_ThickRoof>Impossible de plonger à travers un toit de montagne</GCF_CometAmbushFail_ThickRoof>
+  <GCF_CrewRole_ElderDragonLeadRider>Cavalier de tête</GCF_CrewRole_ElderDragonLeadRider>
+  <GCF_CrewRole_ElderDragonMidRider>Tireur dorsal</GCF_CrewRole_ElderDragonMidRider>
+  <GCF_CrewRole_ElderDragonAftRider>Cavalier de selle arrière</GCF_CrewRole_ElderDragonAftRider>
+  <GCF_CrewPart_ValstraxThoraxCore>Selle de carapace thoracique</GCF_CrewPart_ValstraxThoraxCore>
+  <GCF_CrewPart_ValstraxThoraxRearFore>Selle avant du thorax arrière</GCF_CrewPart_ValstraxThoraxRearFore>
+  <GCF_CrewPart_ValstraxThoraxRearAft>Selle arrière du thorax arrière</GCF_CrewPart_ValstraxThoraxRearAft>
+  <GCF_JetSpinSlashFail_MustBeGrounded>Impossible à utiliser en vol</GCF_JetSpinSlashFail_MustBeGrounded>
+  <GCF_JetWingThrustFail_MustBeGrounded>Impossible à utiliser en vol</GCF_JetWingThrustFail_MustBeGrounded>
+  <GCF_Msg_ValstraxTailSevered>Partie brisée ! Queue du Valstrax tranchée — une épine-coque de Valstrax est tombée sur le champ de bataille !</GCF_Msg_ValstraxTailSevered>
+  <GCF_Msg_ValstraxWingOrbBroken>Butin rare ! Un orbe de dragon rouge s'est cristallisé de l'évent crânien brisé du Valstrax !</GCF_Msg_ValstraxWingOrbBroken>
+  <GCF_Msg_ValstraxWingBroken>Partie brisée ! Aile-lance du Valstrax brisée — une aile-lance de Valstrax est tombée au sol !</GCF_Msg_ValstraxWingBroken>
+  <GCF_Msg_ValstraxHeadBroken>Partie brisée ! Crête crânienne du Valstrax brisée — une épine-coque de Valstrax est tombée au sol !</GCF_Msg_ValstraxHeadBroken>
+  <GCF_Msg_ValstraxClawBroken>Partie brisée ! Griffe avant du Valstrax brisée — une épine-coque de Valstrax est tombée au sol !</GCF_Msg_ValstraxClawBroken>
+  <GCF_Msg_ValstraxKillOrbDropped>Valstrax abattu ! Un précieux orbe de dragon rouge est tombé sur le champ de bataille !</GCF_Msg_ValstraxKillOrbDropped>
+  <GCF_Letter_ValstraxRaid_Label>Sky Render : assaut du Valstrax</GCF_Letter_ValstraxRaid_Label>
+  <GCF_Letter_ValstraxRaid_Text>Une traînée écarlate flamboyante déchire le ciel — la Comète d'argent, le Valstrax, s'abat sur la colonie.</GCF_Letter_ValstraxRaid_Text>
+  <GCF_Letter_RuinedPinnacleDiscovered_Label>Point d'intérêt : pinacle en ruine</GCF_Letter_RuinedPinnacleDiscovered_Label>
+  <GCF_Letter_RuinedPinnacleDiscovered_Text>{READER} a étudié les renseignements sur le Valstrax et localisé le pinacle en ruine au-dessus des nuages.</GCF_Letter_RuinedPinnacleDiscovered_Text>
+  <GCF_Site_RuinedPinnacle_Label>Pinacle en ruine</GCF_Site_RuinedPinnacle_Label>
+  <GCF_ValstraxIntelFail_NoTile>Aucune case du monde adaptée à proximité</GCF_ValstraxIntelFail_NoTile>
+  <GCF_Letter_ValstraxHuntReward_Label>Sky Render : chasse terminée</GCF_Letter_ValstraxHuntReward_Label>
+  <GCF_Letter_ValstraxHuntReward_Text>La Guilde des chasseurs a validé votre mission réussie contre la Comète d'argent !</GCF_Letter_ValstraxHuntReward_Text>
+  <GCF_Site_ValstraxLair_Label>Perchoir des hauts rochers du Valstrax</GCF_Site_ValstraxLair_Label>
+  <GCF_ValstraxState_ActiveTimed>Organe draconique : cœur-de-dragon ({0} s)</GCF_ValstraxState_ActiveTimed>
+  <GCF_ValstraxIntakeFail_AlreadyActive>Cœur-de-dragon déjà actif ({0} s restantes)</GCF_ValstraxIntakeFail_AlreadyActive>
+  <GCF_ValstraxIntakeFail_AlreadyIntaking>Absorption draconique déjà en cours</GCF_ValstraxIntakeFail_AlreadyIntaking>
+  <GCF_ValstraxAbilityFail_RequiresDragonActive>Cœur-de-dragon inactif</GCF_ValstraxAbilityFail_RequiresDragonActive>
+  <GCF_ValstraxTooltip_ActiveDuration>Durée active du cœur-de-dragon : {0} s</GCF_ValstraxTooltip_ActiveDuration>
+  <GCF_ValstraxTooltip_ActiveRemaining>Temps restant du cœur-de-dragon : {0} s</GCF_ValstraxTooltip_ActiveRemaining>
+  <GCF_Valstrax_BossSubtitle>« Comète d'argent »</GCF_Valstrax_BossSubtitle>
+  <GCF_Valstrax_HudIntakePrompt>▲ Absorption draconique {0} % · Frappez le thorax pour provoquer un retour de flamme</GCF_Valstrax_HudIntakePrompt>
+  <GCF_Valstrax_HudIntakeBackfire>▲ Absorption {0} % · Retour de flamme thoracique {1}/{2}</GCF_Valstrax_HudIntakeBackfire>
+  <GCF_Valstrax_Badge_Crest>Crête</GCF_Valstrax_Badge_Crest>
+  <GCF_Valstrax_Badge_WingL>Aile G.</GCF_Valstrax_Badge_WingL>
+  <GCF_Valstrax_Badge_WingR>Aile D.</GCF_Valstrax_Badge_WingR>
+  <GCF_Valstrax_Badge_Tail>Queue</GCF_Valstrax_Badge_Tail>
+  <GCF_SkyDiveSlamFail_Intaking>Impossible de plonger pendant l'absorption d'énergie draconique</GCF_SkyDiveSlamFail_Intaking>
+  <GCF_SkyDiveSlamFail_MustBeAirborne>Le Valstrax doit être en vol</GCF_SkyDiveSlamFail_MustBeAirborne>
+  <GCF_OrganLabel_Valstrax_ThoracicIntake>absorption thoracique d'énergie draconique</GCF_OrganLabel_Valstrax_ThoracicIntake>
+  <GCF_OrganLabel_Valstrax_RightJetWing>assemblage aile-lance à réaction droit</GCF_OrganLabel_Valstrax_RightJetWing>
+  <GCF_OrganLabel_Valstrax_WingLanceNozzles>tuyères des ailes-lances à réaction</GCF_OrganLabel_Valstrax_WingLanceNozzles>
+  <GCF_OrganLabel_Valstrax_BilateralJetWings>ailes à réaction bilatérales intactes</GCF_OrganLabel_Valstrax_BilateralJetWings>
+  <GCF_OrganLabel_Valstrax_BilateralJetLanceWings>ailes-lances à réaction bilatérales intactes</GCF_OrganLabel_Valstrax_BilateralJetLanceWings>
+  <GCF_Valstrax_SettingsCategory>Sky Render - Valstrax</GCF_Valstrax_SettingsCategory>
+  <GCF_Valstrax_Setting_DisableMusic>Désactiver la musique de combat du Valstrax</GCF_Valstrax_Setting_DisableMusic>
+  <GCF_Valstrax_Setting_DisableMusic_Desc>Désactive la musique de fond personnalisée pendant les chasses et combats contre le Valstrax.</GCF_Valstrax_Setting_DisableMusic_Desc>
+</LanguageData>

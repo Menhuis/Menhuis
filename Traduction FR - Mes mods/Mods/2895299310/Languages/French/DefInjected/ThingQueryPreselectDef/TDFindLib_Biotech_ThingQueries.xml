@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Query_IsMechanitor.label>est mécanicien</Query_IsMechanitor.label>
+  <Query_IsWorkMech.label>est méca de travail</Query_IsWorkMech.label>
+  <Query_MechEnergy.label>énergie du méca</Query_MechEnergy.label>
+  <Query_Xenogerm.label>n'a pas de xénogènes</Query_Xenogerm.label>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_WaterCooled.label>refroidissement liquide</VWE_WaterCooled.label>
+  <VWE_WaterCooled.description>Cette arme est enveloppée d'une lourde gaine de refroidissement remplie de liquide. Elle évite la surchauffe et permet un tir soutenu bien plus rapide, mais alourdit considérablement l'arme.</VWE_WaterCooled.description>
+  <VWE_Bipod.label>bipied</VWE_Bipod.label>
+  <VWE_Bipod.description>Cette arme est dotée d'un lourd bipied dépliable. Il offre une stabilité et une précision extrêmes à longue portée, mais le temps de mise en place double presque le temps de visée.</VWE_Bipod.description>
+  <VWE_SaturationFeed.label>alimentation de saturation</VWE_SaturationFeed.label>
+  <VWE_SaturationFeed.description>Cette arme possède un mécanisme d'alimentation modifié pour envoyer le plus de plomb possible. Il double le nombre de tirs par rafale, mais les violentes vibrations réduisent fortement la précision.</VWE_SaturationFeed.description>
+  <VWE_ShortStrokePiston.label>piston à course courte</VWE_ShortStrokePiston.label>
+  <VWE_ShortStrokePiston.description>Cette arme utilise un porte-culasse à course courte modifié qui limite strictement la longueur des rafales. Elle tire deux fois moins de coups par salve, mais le mécanisme se réarme deux fois plus vite, permettant des tirs extrêmement réactifs.</VWE_ShortStrokePiston.description>
+</LanguageData>

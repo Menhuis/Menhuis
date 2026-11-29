@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_StoneBlocksBulkPinkMarble.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkPinkMarble.jobString>
+  <Make_StoneBlocksBulkPinkMarble.label>fabriquer des blocs de marbre rose x3</Make_StoneBlocksBulkPinkMarble.label>
+  <Make_StoneBlocksBulkPinkMarble.description>Taille des morceaux de marbre rose en blocs utilisables, en lot.</Make_StoneBlocksBulkPinkMarble.description>
+  <Make_StoneBlocksBulkBlueGranite.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkBlueGranite.jobString>
+  <Make_StoneBlocksBulkBlueGranite.label>fabriquer des blocs de granite bleu x3</Make_StoneBlocksBulkBlueGranite.label>
+  <Make_StoneBlocksBulkBlueGranite.description>Taille des morceaux de granite bleu en blocs utilisables, en lot.</Make_StoneBlocksBulkBlueGranite.description>
+  <Make_StoneBlocksBulkGreenMarble.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkGreenMarble.jobString>
+  <Make_StoneBlocksBulkGreenMarble.label>fabriquer des blocs de marbre vert x3</Make_StoneBlocksBulkGreenMarble.label>
+  <Make_StoneBlocksBulkGreenMarble.description>Taille des morceaux de marbre vert en blocs utilisables, en lot.</Make_StoneBlocksBulkGreenMarble.description>
+</LanguageData>

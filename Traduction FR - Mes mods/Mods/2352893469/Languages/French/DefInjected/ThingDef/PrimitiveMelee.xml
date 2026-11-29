@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VBY_FlintAxe.tools.0.label>manche</VBY_FlintAxe.tools.0.label>
+  <VBY_FlintAxe.tools.1.label>dos</VBY_FlintAxe.tools.1.label>
+  <VBY_FlintAxe.tools.2.label>tranchant</VBY_FlintAxe.tools.2.label>
+  <VBY_FlintAdze.tools.0.label>manche</VBY_FlintAdze.tools.0.label>
+  <VBY_FlintAdze.tools.1.label>dos</VBY_FlintAdze.tools.1.label>
+  <VBY_FlintAdze.tools.2.label>tranchant</VBY_FlintAdze.tools.2.label>
+  <VBY_FlintHandAxe.tools.0.label>dos</VBY_FlintHandAxe.tools.0.label>
+  <VBY_FlintHandAxe.tools.1.label>tranchant</VBY_FlintHandAxe.tools.1.label>
+  <VBY_FlintScraper.tools.0.label>côté arrondi</VBY_FlintScraper.tools.0.label>
+  <VBY_FlintScraper.tools.1.label>côté tranchant</VBY_FlintScraper.tools.1.label>
+  <VBY_FlintScraper.tools.2.label>tranchant parfait</VBY_FlintScraper.tools.2.label>
+  <VBY_FlintSickle.tools.0.label>manche</VBY_FlintSickle.tools.0.label>
+  <VBY_FlintSickle.tools.1.label>dos</VBY_FlintSickle.tools.1.label>
+  <VBY_FlintSickle.tools.2.label>tranchant</VBY_FlintSickle.tools.2.label>
+  <VBY_WalkingStick.tools.0.label>manche</VBY_WalkingStick.tools.0.label>
+  <VBY_WalkingStick.tools.1.label>bâton</VBY_WalkingStick.tools.1.label>
+  <VBY_NeoBroom.tools.0.label>manche</VBY_NeoBroom.tools.0.label>
+  <VBY_NeoBroom.tools.1.label>manche</VBY_NeoBroom.tools.1.label>
+  <VBY_NeoBroom.tools.2.label>tête de balai sale</VBY_NeoBroom.tools.2.label>
+  <VBY_NeoBroom.tools.3.label>tête de balai sale</VBY_NeoBroom.tools.3.label>
+  <VBY_HammerStone.tools.0.label>pierre</VBY_HammerStone.tools.0.label>
+  <VBY_StoneHammer.tools.0.label>manche</VBY_StoneHammer.tools.0.label>
+  <VBY_StoneHammer.tools.1.label>dos</VBY_StoneHammer.tools.1.label>
+  <VBY_StoneHammer.tools.2.label>face avant</VBY_StoneHammer.tools.2.label>
+  <VBY_StoneMallet.tools.0.label>manche</VBY_StoneMallet.tools.0.label>
+  <VBY_StoneMallet.tools.1.label>tête</VBY_StoneMallet.tools.1.label>
+  <VBY_CountingStick.tools.0.label>manche</VBY_CountingStick.tools.0.label>
+  <VBY_CountingStick.tools.1.label>bâton</VBY_CountingStick.tools.1.label>
+</LanguageData>

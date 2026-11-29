@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_TatteredApparel_DontCare.label>indifférent</VME_TatteredApparel_DontCare.label>
+  <VME_TatteredApparel_DontCare.description>Il n'y a rien de mal à porter des vêtements en lambeaux.</VME_TatteredApparel_DontCare.description>
+  <VME_TatteredApparel_Disapproved.label>désapprouvés</VME_TatteredApparel_Disapproved.label>
+  <VME_TatteredApparel_Disapproved.description>Porter des vêtements en lambeaux fait miteux.</VME_TatteredApparel_Disapproved.description>
+  <VME_TatteredApparel_Abhorrent.label>abominable</VME_TatteredApparel_Abhorrent.label>
+  <VME_TatteredApparel_Abhorrent.description>Porter des vêtements en lambeaux fait incroyablement miteux.</VME_TatteredApparel_Abhorrent.description>
+</LanguageData>

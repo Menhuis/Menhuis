@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_WordofFear.label>parole de peur</VPE_WordofFear.label>
+  <VPE_WordofFear.description>Provoque la panique en surchargeant le réflexe de fuite pendant une durée qui dépend de la sensibilité psychique de la cible. Considéré comme une action hostile.</VPE_WordofFear.description>
+  <VPE_Liferot.label>pourriture vitale</VPE_Liferot.label>
+  <VPE_Liferot.description>Provoque psychiquement une nécrose de masse aléatoire chez une cible, exposant les parties du corps touchées à l'infection et provoquant des vomissements. La durée dépend de la sensibilité psychique de la cible ; action ouvertement hostile.</VPE_Liferot.description>
+  <VPE_StealVitality.label>voler la vitalité</VPE_StealVitality.label>
+  <VPE_StealVitality.description>Siphonne la vitalité d'une source proche, transférant au lanceur la guérison naturelle, la vitesse de déplacement et la conscience de la cible pendant une journée entière. Considéré comme une action ouvertement hostile.</VPE_StealVitality.description>
+  <VPE_ParalysisPulse.label>impulsion paralysante</VPE_ParalysisPulse.label>
+  <VPE_ParalysisPulse.description>Émet depuis le lanceur un nuage de particules noires qui inflige à tous dans la zone, lanceur compris, une abasie paralytique pendant une journée entière. Le rayon dépend de la sensibilité psychique du lanceur.</VPE_ParalysisPulse.description>
+  <VPE_Corpsetalk.label>parole des morts</VPE_Corpsetalk.label>
+  <VPE_Corpsetalk.description>Cibler un cadavre et s'approprier temporairement les compétences de la victime pour compenser les lacunes du lanceur. L'effet dure une saison avant de revenir à la normale.</VPE_Corpsetalk.description>
+  <VPE_Ghostwalk.label>marche fantôme</VPE_Ghostwalk.label>
+  <VPE_Ghostwalk.description>Recouvre le lanceur d'une couche temporaire d'atrophie psychique qui lui permet de traverser les structures sans obstacle et sans rien endommager. La durée dépend de la sensibilité psychique du lanceur.</VPE_Ghostwalk.description>
+  <VPE_ConsumeBodies.label>consommer les corps</VPE_ConsumeBodies.label>
+  <VPE_ConsumeBodies.description>Arrache psychiquement toute la force vitale restante des cadavres humanoïdes proches et stocke l'essence comme tampon permanent et cumulable de chaleur neurale.</VPE_ConsumeBodies.description>
+  <VPE_Deathshield.label>bouclier de mort</VPE_Deathshield.label>
+  <VPE_Deathshield.description>Fige la force vitale de la cible touchée pendant une journée, l'empêchant de mourir. Après cette période, elle peut mourir de ses blessures accumulées, de perte de sang ou de membres ou organes manquants.</VPE_Deathshield.description>
+  <VPE_Enthrall.label>asservir</VPE_Enthrall.label>
+  <VPE_Enthrall.description>Arrache psychiquement la force vitale de la cible décédée et l'insuffle directement dans ses os, l'animant pendant une journée entière. Son seul instinct restant est de faire souffrir les ennemis du lanceur.</VPE_Enthrall.description>
+  <VPE_Resurrect.label>ressusciter</VPE_Resurrect.label>
+  <VPE_Resurrect.description>En sacrifiant un doigt naturel, le lanceur peut reproduire les effets du sérum mécanique de résurrection sur n'importe quel cadavre non desséché, l'énergie psychique réparant les tissus dégradés et ramenant le corps à la vie. La cible sera incapable d'agir et gardera ses allégeances. Moins le corps est préservé, plus la cible risque de subir des effets secondaires. La longue et intense concentration se termine par la chute du lanceur dans le coma.</VPE_Resurrect.description>
+</LanguageData>

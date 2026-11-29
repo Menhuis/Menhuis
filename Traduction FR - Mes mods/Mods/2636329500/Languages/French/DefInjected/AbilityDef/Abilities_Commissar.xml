@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_EnforceCompliance.label>imposer l'obéissance</VME_EnforceCompliance.label>
+  <VME_EnforceCompliance.description>Exécute un colon. Chaque colon partageant l'idéoreligion du commissaire reçoit un bonus d'humeur.</VME_EnforceCompliance.description>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_NeedSweets.stages.0.label>envie folle de dessert</VME_NeedSweets.stages.0.label>
+  <VME_NeedSweets.stages.0.description>J'ai terriblement envie de sucré... Je suis si fatigué... c'est ridicule, je ferais n'importe quoi pour un seul vermicelle en sucre.</VME_NeedSweets.stages.0.description>
+  <VME_NeedSweets.stages.1.label>envie de dessert</VME_NeedSweets.stages.1.label>
+  <VME_NeedSweets.stages.1.description>Je n'ai pas mangé de douceur depuis un moment. Une barre de chocolat ou une part de gâteau, c'est trop demander ?</VME_NeedSweets.stages.1.description>
+  <VME_NeedSweets.stages.2.label>aimerait un dessert</VME_NeedSweets.stages.2.label>
+  <VME_NeedSweets.stages.2.description>Et si on prenait un dessert ? Ça fait un moment...</VME_NeedSweets.stages.2.description>
+  <VME_NeedSweets.stages.3.label>rassasié</VME_NeedSweets.stages.3.label>
+  <VME_NeedSweets.stages.3.description>J'ai récemment mangé un dessert, c'était incroyable.</VME_NeedSweets.stages.3.description>
+  <VME_NeedSweets.stages.4.label>totalement rassasié</VME_NeedSweets.stages.4.label>
+  <VME_NeedSweets.stages.4.description>Je suis au paradis. Un paradis sucré, gras et délicieux.</VME_NeedSweets.stages.4.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RapidAgeing.label>vieillissement rapide</RapidAgeing.label>
+  <RapidAgeing.description>Des mécanites avancées programmées pour neutraliser les ennemis. Un bug dans leur code les fait continuer à agir une fois leur tâche accomplie. Le traitement consiste à renforcer la réponse immunitaire du patient ; davantage de recherches sont nécessaires.</RapidAgeing.description>
+  <RapidAgeing.stages.0.label>mineur</RapidAgeing.stages.0.label>
+  <RapidAgeing.stages.1.label>modéré</RapidAgeing.stages.1.label>
+  <RapidAgeing.stages.2.label>important</RapidAgeing.stages.2.label>
+  <RapidAgeing.stages.3.label>grave</RapidAgeing.stages.3.label>
+  <RapidAgeing.stages.4.label>très grave</RapidAgeing.stages.4.label>
+  <RapidAgeing.stages.5.label>extrême</RapidAgeing.stages.5.label>
+</LanguageData>

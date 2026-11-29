@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LWM_DSU_DefaultName>Ceci s'appelle de nouveau {0}.</LWM_DSU_DefaultName>
+  <LWM.StorageUnitSettings>réglages de l'unité de stockage</LWM.StorageUnitSettings>
+  <LWM.StorageUnitSettingsDesc>Vous pouvez modifier les réglages de cette unité de stockage, par exemple la renommer ou changer le nombre maximum d'objets qu'elle contient.\n\nREMARQUE : les changements n'affectent que ce {0} précis (et son groupe de stockage)</LWM.StorageUnitSettingsDesc>
+  <LWM.SettingsDiabledNotInGroup>Toutes les unités de stockage doivent être dans le même groupe de stockage pour modifier les réglages</LWM.SettingsDiabledNotInGroup>
+  <LWM.AlreadyRottenShort>beurk</LWM.AlreadyRottenShort>
+  <LWM.AlreadyRottenDesc>C'est déjà pourri</LWM.AlreadyRottenDesc>
+  <LWM.DaysUntilRotFrozenAndTwentyOneDesc>Cet objet est congelé mais pourrirait dans {0} jours à {1}.</LWM.DaysUntilRotFrozenAndTwentyOneDesc>
+  <LWM.DaysUntilWillNotRotSoonDesc>Même à {0}, cet objet ne pourrirait pas avant longtemps !</LWM.DaysUntilWillNotRotSoonDesc>
+  <LWM.DaysUntilRotColdAndTwentyOneDesc>Cet objet pourrirait dans {0} jours à {1}.</LWM.DaysUntilRotColdAndTwentyOneDesc>
+</LanguageData>

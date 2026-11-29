@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_PitchSoakedTips.label>pointes enduites de poix</VWE_PitchSoakedTips.label>
+  <VWE_PitchSoakedTips.description>Ces projectiles ont été trempés dans du goudron collant et inflammable puis entourés de tissu. Ils ont de fortes chances d'enflammer la cible à l'impact.</VWE_PitchSoakedTips.description>
+  <VWE_HighTensionLimbs.label>branches à haute tension</VWE_HighTensionLimbs.label>
+  <VWE_HighTensionLimbs.description>Les branches de cette arme sont incroyablement raides et emmagasinent une énorme énergie cinétique. Il faut beaucoup plus de temps pour bander ou armer, mais le projectile vole plus vite et frappe plus fort.</VWE_HighTensionLimbs.description>
+  <VWE_WhisperFletching.label>empennage silencieux</VWE_WhisperFletching.label>
+  <VWE_WhisperFletching.description>Les projectiles ont un empennage en duvet de hibou qui rend leur vol silencieux. Ils ne font presque aucun bruit, ce qui empêche les animaux de fuir en cas de tir manqué.</VWE_WhisperFletching.description>
+  <VWE_BarbedHeads.label>pointes barbelées</VWE_BarbedHeads.label>
+  <VWE_BarbedHeads.description>Les projectiles sont munis de crochets dentelés et cruels conçus pour déchirer la chair et rester dans la plaie. Ils provoquent une douleur immense et ont un meilleur pouvoir d'arrêt.</VWE_BarbedHeads.description>
+  <VWE_QuickDrawString.label>corde à tir rapide</VWE_QuickDrawString.label>
+  <VWE_QuickDrawString.description>Cet arc est monté avec une corde souple et un peu plus lâche. Il permet des tirs en rafale rapides, au prix de la portée et de la pénétration.</VWE_QuickDrawString.description>
+  <VWE_TwinNock.label>double encoche</VWE_TwinNock.label>
+  <VWE_TwinNock.description>Cette arme est conçue pour tirer deux projectiles à la fois. Elle crée une pluie de flèches, mais rend la visée d'une cible précise bien plus difficile.</VWE_TwinNock.description>
+  <VWE_BluntHeads.label>pointes émoussées</VWE_BluntHeads.label>
+  <VWE_BluntHeads.description>Les projectiles sont munis de lourds poids plats au lieu de pointes acérées. Ils infligent des traumatismes contondants qui brisent les os et causent des ecchymoses plutôt que des plaies saignantes.</VWE_BluntHeads.description>
+  <VWE_SiegeAssembly.label>montage de siège</VWE_SiegeAssembly.label>
+  <VWE_SiegeAssembly.description>Cette arme est modifiée avec des poulies lourdes, un treuil ou des branches laminées renforcées, ce qui en fait une baliste portative. Elle frappe avec une force dévastatrice, capable de percer les armures épaisses, mais elle est incroyablement lourde et terriblement lente à viser.</VWE_SiegeAssembly.description>
+  <VWE_BlastTips.label>pointes explosives</VWE_BlastTips.label>
+  <VWE_BlastTips.description>Les pointes de flèches sont remplacées par des charges explosives grossières et instables. À l'impact, elles explosent dans un petit rayon, infligeant de gros dégâts aux groupes d'ennemis. Cependant, la charge lourde et déséquilibrée fait tournoyer le projectile en vol, rendant un tir précis presque impossible.</VWE_BlastTips.description>
+  <VWE_SlipString.label>corde glissante</VWE_SlipString.label>
+  <VWE_SlipString.description>Cet arc utilise une corde cirée spéciale à faible friction. L'archer peut tenir des flèches supplémentaires dans sa main et les décocher en un éclair. Le tir précipité empêche de bander complètement l'arc, ce qui limite sa portée effective.</VWE_SlipString.description>
+</LanguageData>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Junk_Beautiful.stages.0.label>pas de ferraille</VME_Junk_Beautiful.stages.0.label>
+  <VME_Junk_Beautiful.stages.0.description>Ça fait trop longtemps que je n'ai pas vu de ferraille.</VME_Junk_Beautiful.stages.0.description>
+  <VME_Junk_Beautiful.stages.1.label>quelques morceaux de ferraille ancienne (1 à proximité)</VME_Junk_Beautiful.stages.1.label>
+  <VME_Junk_Beautiful.stages.1.description>Cet endroit est bien trop vide, voir de la ferraille me manque.</VME_Junk_Beautiful.stages.1.description>
+  <VME_Junk_Beautiful.stages.2.label>quelques morceaux de ferraille ancienne (2 à proximité)</VME_Junk_Beautiful.stages.2.label>
+  <VME_Junk_Beautiful.stages.2.description>Cet endroit a très peu de reliques de technologie ancienne.</VME_Junk_Beautiful.stages.2.description>
+  <VME_Junk_Beautiful.stages.3.label>quelques morceaux de ferraille ancienne (3 à proximité)</VME_Junk_Beautiful.stages.3.label>
+  <VME_Junk_Beautiful.stages.3.description>Nous devons rassembler plus de morceaux de ferraille ancienne.</VME_Junk_Beautiful.stages.3.description>
+  <VME_Junk_Beautiful.stages.4.label>quelques morceaux de ferraille ancienne (4 à proximité)</VME_Junk_Beautiful.stages.4.label>
+  <VME_Junk_Beautiful.stages.4.description>Nous avons trop peu de morceaux de ferraille ancienne qui traînent.</VME_Junk_Beautiful.stages.4.description>
+  <VME_Junk_Beautiful.stages.5.label>très peu de ferraille (5 à proximité)</VME_Junk_Beautiful.stages.5.label>
+  <VME_Junk_Beautiful.stages.5.description>Nous devrions rassembler au moins quelques morceaux de plus. Notre décharge laisse à désirer.</VME_Junk_Beautiful.stages.5.description>
+  <VME_Junk_Beautiful.stages.6.label>un peu de ferraille</VME_Junk_Beautiful.stages.6.label>
+  <VME_Junk_Beautiful.stages.6.description>J'ai récemment vu un petit tas de ferraille.</VME_Junk_Beautiful.stages.6.description>
+  <VME_Junk_Beautiful.stages.7.label>a vu de la ferraille</VME_Junk_Beautiful.stages.7.label>
+  <VME_Junk_Beautiful.stages.7.description>J'ai récemment vu de la ferraille.</VME_Junk_Beautiful.stages.7.description>
+  <VME_Junk_Beautiful.stages.8.label>ferraille magnifique</VME_Junk_Beautiful.stages.8.label>
+  <VME_Junk_Beautiful.stages.8.description>Je suis entouré de ferraille.</VME_Junk_Beautiful.stages.8.description>
+  <VME_Junk_Beautiful.stages.9.label>belle ferraille</VME_Junk_Beautiful.stages.9.label>
+  <VME_Junk_Beautiful.stages.9.description>Je suis entouré d'une décharge et j'adore ça.</VME_Junk_Beautiful.stages.9.description>
+  <VME_Junk_Preferred.stages.0.label>pas de ferraille</VME_Junk_Preferred.stages.0.label>
+  <VME_Junk_Preferred.stages.0.description>Je préférerais que la colonie possède quelques exemples de ferraille ancienne.</VME_Junk_Preferred.stages.0.description>
+  <VME_Junk_Preferred.stages.1.label>quelques morceaux de ferraille ancienne (1 à proximité)</VME_Junk_Preferred.stages.1.label>
+  <VME_Junk_Preferred.stages.1.description>Cet endroit est bien trop vide, nous pourrions beaucoup apprendre de la technologie ancienne.</VME_Junk_Preferred.stages.1.description>
+  <VME_Junk_Preferred.stages.2.label>quelques morceaux de ferraille ancienne (2 à proximité)</VME_Junk_Preferred.stages.2.label>
+  <VME_Junk_Preferred.stages.2.description>Cet endroit a très peu de reliques de technologie ancienne.</VME_Junk_Preferred.stages.2.description>
+  <VME_Junk_Preferred.stages.3.label>quelques morceaux de ferraille ancienne (3 à proximité)</VME_Junk_Preferred.stages.3.label>
+  <VME_Junk_Preferred.stages.3.description>Nous devons rassembler plus de morceaux de ferraille ancienne.</VME_Junk_Preferred.stages.3.description>
+  <VME_Junk_Preferred.stages.4.label>quelques morceaux de ferraille ancienne (4 à proximité)</VME_Junk_Preferred.stages.4.label>
+  <VME_Junk_Preferred.stages.4.description>Nous avons trop peu de morceaux de ferraille ancienne qui traînent.</VME_Junk_Preferred.stages.4.description>
+  <VME_Junk_Preferred.stages.5.label>très peu de ferraille (5 à proximité)</VME_Junk_Preferred.stages.5.label>
+  <VME_Junk_Preferred.stages.5.description>Nous devrions rassembler au moins quelques morceaux de plus. Nous pouvons beaucoup apprendre de la technologie ancienne.</VME_Junk_Preferred.stages.5.description>
+  <VME_Junk_Preferred.stages.6.label>un peu de ferraille</VME_Junk_Preferred.stages.6.label>
+  <VME_Junk_Preferred.stages.6.description>J'ai récemment vu un petit tas de ferraille.</VME_Junk_Preferred.stages.6.description>
+  <VME_Junk_Preferred.stages.7.label>a vu de la ferraille</VME_Junk_Preferred.stages.7.label>
+  <VME_Junk_Preferred.stages.7.description>J'ai récemment vu de la ferraille.</VME_Junk_Preferred.stages.7.description>
+  <VME_Junk_Preferred.stages.8.label>beaucoup de ferraille</VME_Junk_Preferred.stages.8.label>
+  <VME_Junk_Preferred.stages.8.description>Je suis entouré de ferraille.</VME_Junk_Preferred.stages.8.description>
+  <VME_Junk_Preferred.stages.9.label>énormément de ferraille</VME_Junk_Preferred.stages.9.label>
+  <VME_Junk_Preferred.stages.9.description>Je suis entouré d'une décharge. Je trouve ces exemples de technologie ancienne fascinants.</VME_Junk_Preferred.stages.9.description>
+</LanguageData>

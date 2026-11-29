@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_HuntingStealth.label>chasse furtive</VWE_HuntingStealth.label>
+  <VWE_HuntingStealth.description>L'arme tenue par cette personne améliore sa discrétion à la chasse.</VWE_HuntingStealth.description>
+  <VWE_ExtraPain.description>Cette créature est plus sensible à la douleur après avoir été touchée par une flèche barbelée.</VWE_ExtraPain.description>
+  <VWE_ExtraPain.label>sensibilité accrue à la douleur</VWE_ExtraPain.label>
+  <VWE_ReducedMoveSpeed.label>encombré</VWE_ReducedMoveSpeed.label>
+  <VWE_ReducedMoveSpeed.description>L'arme tenue par cette personne est très lourde, ce qui réduit sa vitesse de déplacement.</VWE_ReducedMoveSpeed.description>
+  <VWE_SkeletonizedFrame.label>carcasse squelettisée</VWE_SkeletonizedFrame.label>
+  <VWE_SkeletonizedFrame.description>L'arme tenue par cette personne est très légère, ce qui augmente sa vitesse de déplacement.</VWE_SkeletonizedFrame.description>
+  <VWE_IlluminatedSights.label>organes de visée lumineux</VWE_IlluminatedSights.label>
+  <VWE_IlluminatedSights.description>L'arme tenue par cette personne est équipée d'organes de visée auto-lumineux.</VWE_IlluminatedSights.description>
+  <VWE_ComfortGrip.label>poignée confortable</VWE_ComfortGrip.label>
+  <VWE_ComfortGrip.description>L'arme tenue par cette personne est équipée d'une poignée ergonomique moulée sur mesure, gainée de cuir de grande qualité.</VWE_ComfortGrip.description>
+  <VWE_GrimNotches.label>sinistres encoches</VWE_GrimNotches.label>
+  <VWE_GrimNotches.description>L'arme tenue par cette personne est couverte d'encoches grossièrement taillées, chacune comptant une vie prise par un ancien propriétaire.</VWE_GrimNotches.description>
+  <VWE_VoidInscriptions.label>inscriptions du néant</VWE_VoidInscriptions.label>
+  <VWE_VoidInscriptions.description>L'arme tenue par cette personne est gravée de glyphes mouvants et non euclidiens qui murmurent à son porteur, sapant continuellement sa stabilité mentale tant qu'elle est équipée.</VWE_VoidInscriptions.description>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <QRY_TooltipStopAtPercent>Arrêter le travail des pions dans la carrière au-delà du pourcentage défini.</QRY_TooltipStopAtPercent>
+  <QRY_SettingsStopAtPercent>Arrêter à {0} % de capacité</QRY_SettingsStopAtPercent>
+  <QRY_SettingsMineTimeBase>Ticks de minage de base</QRY_SettingsMineTimeBase>
+  <QRY_SettingsMineTimeVar>Variance maximale en ticks</QRY_SettingsMineTimeVar>
+  <QRY_ToolTipTicksAverage>Temps de base (en ticks) par opération de minage</QRY_ToolTipTicksAverage>
+  <QRY_ToolTipTicksVariance>Plus ce nombre est élevé, plus la compétence de minage du pion influe sur le temps de minage</QRY_ToolTipTicksVariance>
+  <QRY_RockTypesAvailable>Pierre exploitable en carrière</QRY_RockTypesAvailable>
+  <QRY_SettingsReclaimedSoilFertility>Fertilité du sol récupéré</QRY_SettingsReclaimedSoilFertility>
+  <QRY_TooltipReclaimedSoilFertility>Contrôle la fertilité du sol récupéré.</QRY_TooltipReclaimedSoilFertility>
+  <QRY_PlaceAnywhere>Placer n'importe où</QRY_PlaceAnywhere>
+  <QRY_TooltipPlaceAnywhere>Permet de placer des carrières sans tenir compte des ressources exploitables.</QRY_TooltipPlaceAnywhere>
+  <QRY_RestrictedTo>Limité à</QRY_RestrictedTo>
+</LanguageData>

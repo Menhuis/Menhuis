@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Trilobite.label>trilobite</BMT_Trilobite.label>
+  <BMT_Trilobite.description>Les trilobites étaient parmi les arthropodes les plus répandus de la planète, avec autant sinon plus de variété de régime, d'habitat et de taille que les crabes modernes. Ils ont survécu sous une forme ou une autre du début du Cambrien à la fin du Permien. Grâce à leur grande diversité et à leur exosquelette facile à fossiliser, ils ont laissé de nombreux fossiles.</BMT_Trilobite.description>
+  <BMT_Trilobite.tools.0.label>mandibules</BMT_Trilobite.tools.0.label>
+  <BMT_Trilobite.tools.1.label>tête</BMT_Trilobite.tools.1.label>
+  <BMT_EggTrilobiteFertilized.label>œuf de trilobite (féc.)</BMT_EggTrilobiteFertilized.label>
+  <BMT_EggTrilobiteFertilized.description>Un œuf de trilobite fécondé. Si tout se passe bien, il devrait éclore et donner un bébé trilobite. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_EggTrilobiteFertilized.description>
+  <BMT_EggTrilobiteUnfertilized.label>œuf de trilobite (non féc.)</BMT_EggTrilobiteUnfertilized.label>
+  <BMT_EggTrilobiteUnfertilized.description>Un œuf de trilobite non fécondé. Il peut être mangé cru, mais il est bien, bien meilleur cuit.</BMT_EggTrilobiteUnfertilized.description>
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_LeaderConversionRitual.label>rituel de conversion (chef)</VME_LeaderConversionRitual.label>
+  <VME_LeaderConversionRitual.description>Essayer de persuader quelqu'un d'adopter vos croyances. Si tout se passe bien, la personne perd de la certitude dans son idéoreligion et peut se convertir. Si ça tourne mal, elle gagne en certitude dans ses anciennes croyances.\n\nPour lancer ce rituel à un endroit précis, sélectionnez un emplacement rituel ou un autel/idéogramme correspondant.</VME_LeaderConversionRitual.description>
+  <VME_LeaderConvert.label>convertir (chef)</VME_LeaderConvert.label>
+  <VME_LeaderConvert.description>Tenter de convertir quelqu'un à l'idéoreligion de l'orateur. Réduit la certitude de la cible dans ses propres croyances. La réduction dépend de la capacité de négociation de l'orateur.</VME_LeaderConvert.description>
+  <VME_LeaderConvert.comps.0.successMessage>{INITIATOR_labelShort} a converti {RECIPIENT_labelShort} à {IDEO}.</VME_LeaderConvert.comps.0.successMessage>
+  <VME_LeaderConvert.comps.0.failMessage>{INITIATOR_labelShort} n'a pas réussi à convertir {RECIPIENT_labelShort}. {RECIPIENT_labelShort} a été contrarié par cette tentative, mais sa certitude est passée de {CERTAINTYBEFORE} à {CERTAINTYAFTER}.</VME_LeaderConvert.comps.0.failMessage>
+  <VME_LeaderPreachHealth.label>prêcher la santé (chef)</VME_LeaderPreachHealth.label>
+  <VME_LeaderPreachHealth.description>Prêcher la force morale à une personne malade ou blessée à travers les concepts de votre idéologie. Améliore sa vitesse de guérison et de gain d'immunité.</VME_LeaderPreachHealth.description>
+  <VME_LeaderReassure.label>rassurer (chef)</VME_LeaderReassure.label>
+  <VME_LeaderReassure.description>Augmenter la certitude de quelqu'un dans ses propres croyances. La certitude regagnée dépend de la capacité de négociation de l'orateur.</VME_LeaderReassure.description>
+  <VME_LeaderReassure.comps.0.successMessage>{INITIATOR_labelShort} a rassuré {RECIPIENT_labelShort}, faisant passer sa certitude en {IDEO} de {BEFORECERTAINTY} à {AFTERCERTAINTY}.</VME_LeaderReassure.comps.0.successMessage>
+  <VME_LeaderCounsel.label>Conseiller (chef)</VME_LeaderCounsel.label>
+  <VME_LeaderCounsel.description>Conseiller une personne pour annuler l'effet d'un souvenir triste. Les chances de succès dépendent des compétences sociales de l'orateur et de sa relation avec l'auditeur.</VME_LeaderCounsel.description>
+  <VME_LeaderCounsel.comps.0.successMessage>{INITIATOR_labelShort} a conseillé {RECIPIENT_labelShort} avec succès, annulant l'impact sur l'humeur de {2}.</VME_LeaderCounsel.comps.0.successMessage>
+  <VME_LeaderCounsel.comps.0.failMessage>{INITIATOR_labelShort} a raté sa tentative de conseiller {RECIPIENT_labelShort}. {RECIPIENT_labelShort} est contrarié.</VME_LeaderCounsel.comps.0.failMessage>
+</LanguageData>

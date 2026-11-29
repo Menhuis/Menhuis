@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <JecsTools_WorldObjectConst_NotEnoughThings>Objets spécifiques manquants. Il faut {1}x {2}, il n'y en a que {0}</JecsTools_WorldObjectConst_NotEnoughThings>
+  <JecsTools_WorldObjectConst_NotEnoughResources>Impossible de construire {0} par manque de ressources</JecsTools_WorldObjectConst_NotEnoughResources>
+</LanguageData>

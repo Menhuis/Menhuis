@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_WordofTrust.label>parole de confiance</VPE_WordofTrust.label>
+  <VPE_WordofTrust.description>Parler au prisonnier en utilisant la suggestion psychique pour réduire sa résistance au recrutement. Ce psysort ne peut que réduire la résistance d'un prisonnier, pas le recruter.</VPE_WordofTrust.description>
+  <VPE_WordofProductivity.label>parole de productivité</VPE_WordofProductivity.label>
+  <VPE_WordofProductivity.description>Des paroles de motivation accompagnées d'un coup de fouet au métabolisme font de la cible touchée un membre plus productif de la société pendant quelques jours. Considéré comme une action hostile ; la durée dépend de la sensibilité psychique de la cible.</VPE_WordofProductivity.description>
+  <VPE_BlindingPulse.label>impulsion aveuglante</VPE_BlindingPulse.label>
+  <VPE_BlindingPulse.description>Provoque du bruit dans les centres visuels du cerveau, brouillant la vue de tous ceux près du point ciblé. Dure une demi-minute, selon la sensibilité psychique.</VPE_BlindingPulse.description>
+  <VPE_WordofAlliance.label>parole d'alliance</VPE_WordofAlliance.label>
+  <VPE_WordofAlliance.description>Prononcer des paroles d'amitié et d'avantages à une cible proche grâce à la suggestion psychique, pour l'amener à améliorer ses relations. Inefficace contre l'hostilité ; plus efficace avec une sensibilité psychique élevée.</VPE_WordofAlliance.description>
+  <VPE_GroupLink.label>lien de groupe</VPE_GroupLink.label>
+  <VPE_GroupLink.description>Crée une sphère de suggestion psychique autour du lanceur, liant tous les pions à l'intérieur au lanceur et permettant à tout psysort « Parole de » à cible unique d'affecter tous les autres. L'effet prend fin quand les personnes liées sortent de la portée.</VPE_GroupLink.description>
+  <VPE_WordofPain.label>parole de douleur</VPE_WordofPain.label>
+  <VPE_WordofPain.description>Provoque du bruit dans les centres de la douleur du cerveau de la cible et surstimule ses terminaisons nerveuses, selon sa sensibilité psychique.</VPE_WordofPain.description>
+  <VPE_MindBreak.label>brisure mentale</VPE_MindBreak.label>
+  <VPE_MindBreak.description>À l'aide d'un bruit psychique harmonique concentré, lobotomise la cible et en fait un esclave psychique docile et infatigable. Très mal vu par son ancienne faction.</VPE_MindBreak.description>
+  <VPE_WordofProtection.label>parole de protection</VPE_WordofProtection.label>
+  <VPE_WordofProtection.description>À l'aide d'un bruit psychique harmonique, modifie physiquement le corps de la cible pour le rendre plus solide et résistant aux dégâts. Dure longtemps ; dépend de la sensibilité psychique du lanceur.</VPE_WordofProtection.description>
+  <VPE_DrainPsyessence.label>drainer la psyessence</VPE_DrainPsyessence.label>
+  <VPE_DrainPsyessence.description>En ciblant un pion à terre doué psychiquement, provoque un intense bruit psychique harmonique qui liquéfie sa chair et la convertit en psyessence absorbée par le lanceur comme son propre talent psychique accumulé. Les derniers instants de la désintégration psychique seront ressentis par tous à des kilomètres à la ronde, avec des conséquences diplomatiques auprès de toutes les factions.</VPE_DrainPsyessence.description>
+  <VPE_MassHallucination.label>hallucination de masse</VPE_MassHallucination.label>
+  <VPE_MassHallucination.description>Une énorme vague de suggestion psychique persuade les pions proches que les pièces sont absolument les meilleures possibles. Le lanceur tombe dans le coma et l'effet dure cinq jours.</VPE_MassHallucination.description>
+</LanguageData>

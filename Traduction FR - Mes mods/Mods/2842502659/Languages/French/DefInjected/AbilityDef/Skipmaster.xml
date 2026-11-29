@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_SolarPinhole.label>trou d'épingle solaire</VPE_SolarPinhole.label>
+  <VPE_SolarPinhole.description>Génère pendant quelques jours une porte de saut microscopique reliée au cœur d'une étoile proche. De la matière solaire s'échappe par ce minuscule trou dans l'espace-temps, éclairant et réchauffant la zone jusqu'à sa fermeture. La lumière suffit pour travailler, mais pas pour faire pousser des plantes.</VPE_SolarPinhole.description>
+  <VPE_Chunkskip.label>saut de roches</VPE_Chunkskip.label>
+  <VPE_Chunkskip.description>Fait sauter 5 morceaux de roche ou de scories pour les disperser près du point ciblé. Utile pour créer des abris lors d'opérations offensives.</VPE_Chunkskip.description>
+  <VPE_Waterskip.label>saut d'eau</VPE_Waterskip.label>
+  <VPE_Waterskip.description>Arrose une cible d'eau, éteignant les incendies et court-circuitant les structures électriques. L'eau est téléportée archotechnologiquement depuis des étendues d'eau lointaines ou des nappes souterraines ; la quantité dépend de la sensibilité psychique.</VPE_Waterskip.description>
+  <VPE_ChaosSkip.label>saut chaotique</VPE_ChaosSkip.label>
+  <VPE_ChaosSkip.description>Téléporte la cible à une position aléatoire par rapport à son point de départ, à une distance qui dépend de la sensibilité psychique du lanceur. Étourdit la cible une seconde ; considéré comme une action hostile.</VPE_ChaosSkip.description>
+  <VPE_Skip.label>saut</VPE_Skip.label>
+  <VPE_Skip.description>Téléporte la cible à la position voulue, à une distance de son point de départ qui dépend de la sensibilité psychique du lanceur. Considéré comme une action hostile.</VPE_Skip.description>
+  <VPE_Wallraise.label>élévation de mur</VPE_Wallraise.label>
+  <VPE_Wallraise.description>Forme un mur temporaire en faisant remonter des gravats et de la terre des profondeurs. Portée correcte ; utile pour bloquer la ligne de vue et les déplacements pendant quelques heures.</VPE_Wallraise.description>
+  <VPE_Smokepop.label>écran de fumée</VPE_Smokepop.label>
+  <VPE_Smokepop.description>Fait remonter des particules de poussière du sous-sol pour former un épais nuage. Réduit la précision de tout tir qui le traverse et empêche complètement les tourelles de verrouiller une cible.</VPE_Smokepop.description>
+  <VPE_MassChaosSkip.label>saut chaotique de masse</VPE_MassChaosSkip.label>
+  <VPE_MassChaosSkip.description>Fait sauter tous ceux qui sont près d'un point ciblé vers un endroit aléatoire proche. Considéré comme gênant, car cela peut mettre des alliés en danger.</VPE_MassChaosSkip.description>
+  <VPE_Skipdoor.label>porte de saut</VPE_Skipdoor.label>
+  <VPE_Skipdoor.description>Crée une ouverture vers un réseau de portes de saut qui peuvent être placées à n'importe quel endroit occupé en permanence. Le réseau est lié à la conscience collective d'un groupe, ce qui permet à d'autres de l'utiliser et à différents psylanceurs de l'étendre. Les points d'entrée sont cependant sensibles aux perturbations physiques, qui peuvent les faire s'effondrer.</VPE_Skipdoor.description>
+  <VPE_Farskip.label>saut lointain</VPE_Farskip.label>
+  <VPE_Farskip.description>Fait sauter le lanceur, ainsi que tous ceux qui se tiennent près de lui, vers un allié consentant situé au loin. Cela peut envoyer des gens à l'autre bout de la planète ; les personnes téléportées apparaissent toujours près d'un allié aléatoire sur la carte ciblée et sont étourdies quelques secondes par le voyage.</VPE_Farskip.description>
+</LanguageData>

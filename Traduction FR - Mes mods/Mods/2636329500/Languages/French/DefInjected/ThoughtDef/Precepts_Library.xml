@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Library_Required.stages.0.label>besoin d'une bibliothèque</VME_Library_Required.stages.0.label>
+  <VME_Library_Required.stages.0.description>Nous n'avons pas de lieu de savoir.</VME_Library_Required.stages.0.description>
+  <VME_Library_Required.stages.1.label>bibliothèque minable</VME_Library_Required.stages.1.label>
+  <VME_Library_Required.stages.1.description>Nous avons une bibliothèque, mais elle doit être au moins « correcte » !</VME_Library_Required.stages.1.description>
+  <VME_Library_Required.stages.2.label>bibliothèque sale</VME_Library_Required.stages.2.label>
+  <VME_Library_Required.stages.2.description>Nous avons une bibliothèque, mais elle est incroyablement sale. Nous ne sommes pas des animaux !</VME_Library_Required.stages.2.description>
+  <VME_Library_Required.stages.3.label>petite bibliothèque</VME_Library_Required.stages.3.label>
+  <VME_Library_Required.stages.3.description>Nous avons une petite bibliothèque.</VME_Library_Required.stages.3.description>
+  <VME_Library_Required.stages.4.label>bibliothèque spacieuse</VME_Library_Required.stages.4.label>
+  <VME_Library_Required.stages.4.description>Nous avons une bibliothèque très spacieuse.</VME_Library_Required.stages.4.description>
+  <VME_Library_Required.stages.5.label>immense bibliothèque</VME_Library_Required.stages.5.label>
+  <VME_Library_Required.stages.5.description>Nous avons une immense bibliothèque professionnelle !</VME_Library_Required.stages.5.description>
+</LanguageData>

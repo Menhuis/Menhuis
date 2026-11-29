@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VBY_FlintKnife.tools.0.label>manche</VBY_FlintKnife.tools.0.label>
+  <VBY_FlintKnife.tools.1.label>lame</VBY_FlintKnife.tools.1.label>
+  <VBY_FlintKnife.tools.2.label>pointe</VBY_FlintKnife.tools.2.label>
+  <VBY_FlintSpear.tools.0.label>hampe</VBY_FlintSpear.tools.0.label>
+  <VBY_FlintSpear.tools.1.label>pointe</VBY_FlintSpear.tools.1.label>
+  <VBY_SharpStick.tools.0.label>hampe</VBY_SharpStick.tools.0.label>
+  <VBY_SharpStick.tools.1.label>pointe</VBY_SharpStick.tools.1.label>
+  <VBY_BambooFlintSpear.label>lance en bambou et silex</VBY_BambooFlintSpear.label>
+  <VBY_BambooFlintSpear.description>Un solide morceau de bambou avec un éclat de silex fixé au bout. Parfait pour chasser le gibier ou défendre la colonie.</VBY_BambooFlintSpear.description>
+  <VBY_BambooFlintSpear.tools.0.label>hampe</VBY_BambooFlintSpear.tools.0.label>
+  <VBY_BambooFlintSpear.tools.1.label>pointe</VBY_BambooFlintSpear.tools.1.label>
+  <VBY_FangClub.tools.0.label>manche</VBY_FangClub.tools.0.label>
+  <VBY_FangClub.tools.1.label>dos</VBY_FangClub.tools.1.label>
+  <VBY_FangClub.tools.2.label>côté denté</VBY_FangClub.tools.2.label>
+  <VBY_ToothAxe.tools.0.label>manche</VBY_ToothAxe.tools.0.label>
+  <VBY_ToothAxe.tools.1.label>tranchant dentelé</VBY_ToothAxe.tools.1.label>
+  <VBY_ToothClub.tools.0.label>manche</VBY_ToothClub.tools.0.label>
+  <VBY_ToothClub.tools.1.label>tête</VBY_ToothClub.tools.1.label>
+  <VBY_ThrumboChopper.tools.0.label>manche</VBY_ThrumboChopper.tools.0.label>
+  <VBY_ThrumboChopper.tools.1.label>tête</VBY_ThrumboChopper.tools.1.label>
+  <VBY_Sugliin.tools.0.label>tranchant</VBY_Sugliin.tools.0.label>
+</LanguageData>

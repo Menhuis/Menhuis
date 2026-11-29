@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_Gun_RocketLauncher.label>lance-roquettes</VWE_Gun_RocketLauncher.label>
+  <VWE_Gun_RocketLauncher.description>Un lance-roquettes à usage unique tirant une énorme ogive explosive. Lent à viser et doté d'une portée minimale importante à cause de sa puissance, il excelle contre les structures, les mécanoïdes et les ennemis en armure. Encombrant, à usage unique et terriblement destructeur, c'est une vision rare et effrayante au combat.</VWE_Gun_RocketLauncher.description>
+  <VWE_Gun_RocketLauncher.tools.0.label>canon</VWE_Gun_RocketLauncher.tools.0.label>
+  <VWE_Bullet_Rocket.label>roquette</VWE_Bullet_Rocket.label>
+</LanguageData>

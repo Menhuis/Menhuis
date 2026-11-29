@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ParallelLines.label>lignes parallèles</ParallelLines.label>
+  <ParallelLines.description>Faites glisser une zone pour tracer des bandes parallèles. L'épaisseur est le nombre de cases par bande ; l'espacement est le nombre de cases vides entre les bandes. L'axe le plus long du glissement fixe la direction. La rotation inverse horizontal et vertical.</ParallelLines.description>
+  <RoundedRectangle.label>rectangle arrondi</RoundedRectangle.label>
+  <RoundedRectangle.description>Faites glisser un rectangle arrondi. Le rayon définit l'arrondi des coins en cases, limité à la zone tracée. Mettez le rayon à zéro pour des coins carrés.</RoundedRectangle.description>
+  <RoundedRectangleFilled.label>rectangle arrondi plein</RoundedRectangleFilled.label>
+  <RoundedRectangleFilled.description>Faites glisser un rectangle arrondi plein. Le rayon définit l'arrondi des coins en cases, limité à la zone tracée. Mettez le rayon à zéro pour des coins carrés.</RoundedRectangleFilled.description>
+  <GridThreeByThree.label>grille 3x3</GridThreeByThree.label>
+  <GridThreeByThree.description>Désigner selon une grille 3x3</GridThreeByThree.description>
+  <GridFourByFour.label>grille 4x4</GridFourByFour.label>
+  <GridFourByFour.description>Désigner selon une grille 4x4</GridFourByFour.description>
+  <GridFiveByFive.label>grille 5x5</GridFiveByFive.label>
+  <GridFiveByFive.description>Désigner selon une grille 5x5</GridFiveByFive.description>
+  <GridSixBySix.label>grille 6x6</GridSixBySix.label>
+  <GridSixBySix.description>Désigner selon une grille 6x6</GridSixBySix.description>
+  <GridSevenBySeven.label>grille 7x7</GridSevenBySeven.label>
+  <GridSevenBySeven.description>Désigner selon une grille 7x7</GridSevenBySeven.description>
+  <GridSizeInput.label>Grille personnalisée</GridSizeInput.label>
+  <GridSizeInput.description>Désigner selon une grille aux dimensions personnalisées</GridSizeInput.description>
+  <GridThreeByThreeInverse.label>Grille inversée 3x3</GridThreeByThreeInverse.label>
+  <GridThreeByThreeInverse.description>Désigner selon une grille inversée 3x3</GridThreeByThreeInverse.description>
+  <GridFourByFourInverse.label>Grille inversée 4x4</GridFourByFourInverse.label>
+  <GridFourByFourInverse.description>Désigner selon une grille inversée 4x4</GridFourByFourInverse.description>
+  <GridFiveByFiveInverse.label>Grille inversée 5x5</GridFiveByFiveInverse.label>
+  <GridFiveByFiveInverse.description>Désigner selon une grille inversée 5x5</GridFiveByFiveInverse.description>
+  <GridSixBySixInverse.label>Grille inversée 6x6</GridSixBySixInverse.label>
+  <GridSixBySixInverse.description>Désigner selon une grille inversée 6x6</GridSixBySixInverse.description>
+  <GridSevenBySevenInverse.label>Grille inversée 7x7</GridSevenBySevenInverse.label>
+  <GridSevenBySevenInverse.description>Désigner selon une grille inversée 7x7</GridSevenBySevenInverse.description>
+  <GridSizeInputInverse.label>Grille inversée personnalisée</GridSizeInputInverse.label>
+  <GridSizeInputInverse.description>Désigner selon une grille inversée aux dimensions personnalisées</GridSizeInputInverse.description>
+  <Octagon.label>Contour octogonal</Octagon.label>
+  <Octagon.description>Contour à huit côtés ajusté au rectangle tracé ; l'épaisseur suit celle de l'outil ligne. Le tracé est limité à 512 cases par axe.</Octagon.description>
+  <OctagonFilled.label>Octogone plein</OctagonFilled.label>
+  <OctagonFilled.description>Remplissage à huit côtés ajusté au rectangle tracé. Le tracé est limité à 512 cases par axe.</OctagonFilled.description>
+  <Checkerboard.label>Damier : case de départ sélectionnée</Checkerboard.label>
+  <Checkerboard.description>Cases alternées (1x1 par défaut), L/H définissant les dimensions de chaque case, ancrées sur la première case cliquée. L'épaisseur ne change pas la parité. Le tracé est limité à 512 cases par axe.</Checkerboard.description>
+  <CheckerboardInverse.label>Damier : case de départ ignorée</CheckerboardInverse.label>
+  <CheckerboardInverse.description>Damier en phase opposée (cases 1x1 par défaut). L/H définissent les dimensions de chaque case, ancrées sur la première case cliquée. Le tracé est limité à 512 cases par axe.</CheckerboardInverse.description>
+  <L.label>Coin en L</L.label>
+  <L.description>Deux côtés perpendiculaires qui se rejoignent en bas à gauche. Faites pivoter pour choisir un autre coin. Le tracé est limité à 512 cases par axe.</L.description>
+  <LInverse.label>Coin en L opposé</LInverse.label>
+  <LInverse.description>Deux côtés perpendiculaires qui se rejoignent en haut à droite. Faites pivoter pour choisir un autre coin. Le tracé est limité à 512 cases par axe.</LInverse.description>
+  <QuarterArc.label>Arc de quart d'ellipse</QuarterArc.label>
+  <QuarterArc.description>Quart d'ellipse ouvert ajusté à toute la largeur et la hauteur du tracé. Le centre par défaut est en bas à gauche ; la rotation change son orientation. Le tracé est limité à 512 cases par axe.</QuarterArc.description>
+  <SemicircleArc.label>Arc de demi-cercle / demi-ellipse</SemicircleArc.label>
+  <SemicircleArc.description>Demi-ellipse ouverte ajustée au rectangle tracé. Le diamètre par défaut est le bord inférieur. Une largeur égale à deux fois la hauteur moins un donne un demi-cercle. Faites pivoter pour choisir l'orientation. Le tracé est limité à 512 cases par axe.</SemicircleArc.description>
+  <MidpointOctagon.label>Contour octogonal depuis le centre</MidpointOctagon.label>
+  <MidpointOctagon.description>Trace un octogone du centre vers un bord. Le plus grand décalage X/Z définit le rayon, comme pour les hexagones depuis le centre. Le rayon est limité à 255 cases pour garder un diamètre impair symétrique.</MidpointOctagon.description>
+  <MidpointOctagonFilled.label>Octogone plein depuis le centre</MidpointOctagonFilled.label>
+  <MidpointOctagonFilled.description>Trace un octogone du centre vers un bord. Le plus grand décalage X/Z définit le rayon, comme pour les hexagones depuis le centre. Le rayon est limité à 255 cases pour garder un diamètre impair symétrique.</MidpointOctagonFilled.description>
+  <CustomPolygon.label>polygone personnalisé</CustomPolygon.label>
+  <CustomPolygon.description>Cliquez pour ajouter des coins. Cliquez à nouveau sur le premier coin ou appuyez sur Entrée pour terminer. Retour arrière retire le dernier coin. Échap ou clic droit annule en gardant l'outil sélectionné. Accepte les polygones concaves ; limité à 128 coins et 512 cases par axe.</CustomPolygon.description>
+  <CustomPolygonFilled.label>polygone personnalisé plein</CustomPolygonFilled.label>
+  <CustomPolygonFilled.description>Cliquez pour ajouter des coins. Cliquez à nouveau sur le premier coin ou appuyez sur Entrée pour terminer. Retour arrière retire le dernier coin. Échap ou clic droit annule en gardant l'outil sélectionné. Accepte les polygones concaves ; limité à 128 coins et 512 cases par axe.</CustomPolygonFilled.description>
+  <MidpointPentagon.label>pentagone depuis le centre</MidpointPentagon.label>
+  <MidpointPentagon.description>Désigner un pentagone depuis le centre. Faites glisser vers l'extérieur pour définir le rayon ; utilisez la rotation pour changer l'orientation.</MidpointPentagon.description>
+  <MidpointPentagonFilled.label>pentagone plein depuis le centre</MidpointPentagonFilled.label>
+  <MidpointPentagonFilled.description>Désigner un pentagone plein depuis le centre. Faites glisser vers l'extérieur pour définir le rayon ; utilisez la rotation pour changer l'orientation.</MidpointPentagonFilled.description>
+</LanguageData>

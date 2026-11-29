@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VCE_RawApple.label>pommes</VCE_RawApple.label>
+  <VCE_RawApple.description>Des pommes rouges et brillantes. Depuis les débuts de l'humanité, les pommes servent d'en-cas, d'ingrédient de dessert et sont brassées en cidre.</VCE_RawApple.description>
+  <VCE_RawPeach.label>pêches</VCE_RawPeach.label>
+  <VCE_RawPeach.description>Un fruit juteux comestible appelé pêche ou nectarine. Une pêche mûre a un arôme parfumé et se déguste fraîche, à même la main.</VCE_RawPeach.description>
+  <VCE_RawCherry.label>cerises</VCE_RawCherry.label>
+  <VCE_RawCherry.description>De minuscules cerises sucrées rouge violacé. Les cerises ont besoin d'une courte période de gel, ce qui en a vite fait un fruit apprécié des cultures occidentales du nord.</VCE_RawCherry.description>
+  <VCE_RawPlum.label>prunes</VCE_RawPlum.label>
+  <VCE_RawPlum.description>Un fruit violet à la peau lisse. De nombreuses cultures sèchent les prunes en pruneaux pour les conserver longtemps. Au lieu de pourrir, au bout de 15 jours les prunes sèchent en pruneaux, qui sont considérés comme de la nourriture conservée.</VCE_RawPlum.description>
+  <VCE_RawPrunes.label>pruneaux</VCE_RawPrunes.label>
+  <VCE_RawPrunes.description>Des prunes séchées. Les pruneaux mettent très longtemps à se détériorer.</VCE_RawPrunes.description>
+  <VCE_RawPear.label>poires</VCE_RawPear.label>
+  <VCE_RawPear.description>Des poires vertes et croquantes. Semblables aux pommes au premier abord, les poires sont un peu plus fibreuses et moins sucrées.</VCE_RawPear.description>
+  <VCE_RawPricklyPear.label>figues de Barbarie</VCE_RawPricklyPear.label>
+  <VCE_RawPricklyPear.description>Des fruits roses comestibles ressemblant à des melons, utilisés autrefois par les peuples du désert comme en-cas et comme remède.</VCE_RawPricklyPear.description>
+  <VCE_Bearberry.label>raisins d'ours</VCE_Bearberry.label>
+  <VCE_Bearberry.description>Ce sont de petites baies roses appelées raisins d'ours. Crues, elles ont un goût acide et fade, mais une fois cuites, une douceur naturelle ressort et elles deviennent bien plus agréables.</VCE_Bearberry.description>
+  <VCE_RawBanana.label>bananes</VCE_RawBanana.label>
+  <VCE_RawBanana.description>Des baies jaunes et allongées qui s'épluchent facilement pour révéler une chair très sucrée, presque fondante. Elles sont appréciées des humains et des autres primates des tropiques depuis des millénaires.</VCE_RawBanana.description>
+  <VCE_RawOrange.label>oranges</VCE_RawOrange.label>
+  <VCE_RawOrange.description>Sphériques et perforées, les oranges sont réputées pénibles à éplucher et assez pulpeuses, mais ce sont parmi les fruits les plus juteux qui soient, avec un goût vif et un arrière-goût acidulé.</VCE_RawOrange.description>
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_ThumpRetrofit.label>conversion à impact</VWE_ThumpRetrofit.label>
+  <VWE_ThumpRetrofit.description>Cette arme intègre une technologie mécanoïde reproduite pour tirer de lourds projectiles d'énergie contondante qui ravagent structures et armures, au détriment de la portée.</VWE_ThumpRetrofit.description>
+  <VWE_AcidInjectorFlechettes.label>fléchettes à injection d'acide</VWE_AcidInjectorFlechettes.label>
+  <VWE_AcidInjectorFlechettes.description>Cette arme a reçu un nouveau canon pour tirer des fléchettes stabilisées par ailettes qui injectent de l'acide. Ces munitions provoquent une horrible dissolution interne chez les cibles organiques mais sont inutiles contre les mécanoïdes.</VWE_AcidInjectorFlechettes.description>
+  <VWE_DeserterMarkings.label>marques de déserteur</VWE_DeserterMarkings.label>
+  <VWE_DeserterMarkings.description>Cette arme porte des blasons impériaux dégradés ; l'équiper en présence de caravanes ou de visiteurs impériaux sera considéré comme une trahison, provoquant une chute immédiate et sévère des relations.</VWE_DeserterMarkings.description>
+  <VWE_HighAngleDraw.label>tir en cloche</VWE_HighAngleDraw.label>
+  <VWE_HighAngleDraw.description>Cette arme est montée pour des trajectoires paraboliques extrêmes, permettant de lancer des flèches par-dessus les murs et les obstacles pour toucher des cibles invisibles, mais il est impossible de viser précisément.</VWE_HighAngleDraw.description>
+  <VWE_LuckyShots.label>coups chanceux</VWE_LuckyShots.label>
+  <VWE_LuckyShots.description>Le mécanisme de cette arme est réglé pour des moments d'alignement parfait occasionnels, donnant une chance aux tirs d'ignorer les défenses et d'infliger d'importants dégâts bonus.</VWE_LuckyShots.description>
+  <VWE_MakeshiftTrait.label>de fortune</VWE_MakeshiftTrait.label>
+  <VWE_MakeshiftTrait.description>Cette arme est bricolée à partir de pièces dépareillées avec une gâchette défectueuse. Elle est totalement imprévisible : parfois elle ne tire pas du tout, parfois elle lâche accidentellement une rafale deux fois plus longue.</VWE_MakeshiftTrait.description>
+  <VWE_AncientTrait.label>ancienne</VWE_AncientTrait.label>
+  <VWE_AncientTrait.description>Cette arme est une relique d'une époque révolue, dont les fissures internes ne tiennent que par chance. Elle fonctionne normalement pendant un temps limité, mais après un certain nombre de tirs, le mécanisme se brise complètement et l'arme est détruite.</VWE_AncientTrait.description>
+  <VWE_CryptoRounds.label>munitions cryogéniques</VWE_CryptoRounds.label>
+  <VWE_CryptoRounds.description>Cette arme tire des munitions enduites de cryoparticules actives qui provoquent un gel de stase rapide à l'impact.</VWE_CryptoRounds.description>
+  <VWE_VoidInscriptions.label>inscriptions du néant</VWE_VoidInscriptions.label>
+  <VWE_VoidInscriptions.description>Cette arme est gravée de glyphes mouvants et non euclidiens qui murmurent à son porteur, sapant continuellement sa stabilité mentale tant qu'elle est équipée.</VWE_VoidInscriptions.description>
+</LanguageData>

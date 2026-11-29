@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_SmokeGrenade.label>grenades fumigènes</VWE_SmokeGrenade.label>
+  <VWE_SmokeGrenade.description>Grenades remplies de fumée aveuglante liquéfiée. À l'atterrissage, elles libèrent instantanément leur fumée. Cette fumée non toxique couvre une zone, réduisant fortement la précision des tirs et bloquant complètement le ciblage des tourelles automatiques. Elle offre une couverture tactique pendant environ une minute avant de se dissiper.</VWE_SmokeGrenade.description>
+  <VWE_SmokeGrenade.verbs.0.label>lancer une grenade fumigène</VWE_SmokeGrenade.verbs.0.label>
+  <VWE_Projectile_SmokeGrenade.label>grenade fumigène</VWE_Projectile_SmokeGrenade.label>
+  <VWE_FlashGrenade.label>grenades incapacitantes</VWE_FlashGrenade.label>
+  <VWE_FlashGrenade.description>Une grenade tactique non létale conçue pour neutraliser temporairement les ennemis. Elle émet à l'explosion un puissant éclair et un bruit assourdissant qui désorientent et étourdissent les ennemis dans un rayon donné, faisant gagner du temps pour avancer ou se replier.</VWE_FlashGrenade.description>
+  <VWE_FlashGrenade.verbs.0.label>lancer une grenade aveuglante</VWE_FlashGrenade.verbs.0.label>
+  <VWE_Projectile_FlashGrenade.label>grenade aveuglante</VWE_Projectile_FlashGrenade.label>
+</LanguageData>

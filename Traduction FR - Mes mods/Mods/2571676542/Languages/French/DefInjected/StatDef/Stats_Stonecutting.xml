@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StonecuttingSpeed.label>vitesse de taille de pierre</StonecuttingSpeed.label>
+  <StonecuttingSpeed.description>Vitesse à laquelle cette personne taille la pierre brute en blocs.</StonecuttingSpeed.description>
+</LanguageData>

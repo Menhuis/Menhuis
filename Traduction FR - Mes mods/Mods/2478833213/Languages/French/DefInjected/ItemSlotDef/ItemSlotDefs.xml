@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ItemSlotShield.label>Bouclier</ItemSlotShield.label>
+  <ItemSlotTorsoBelt.label>Ceinture</ItemSlotTorsoBelt.label>
+  <ItemSlotTorsoUnderwearTop.label>Sous-vêtement du haut</ItemSlotTorsoUnderwearTop.label>
+  <ItemSlotHeadEyes.label>Yeux</ItemSlotHeadEyes.label>
+  <ItemSlotEyeCover.label>Yeux</ItemSlotEyeCover.label>
+  <ItemSlotHeadTeeth.label>Dents</ItemSlotHeadTeeth.label>
+  <ItemSlotEarsAccessories.label>Accessoires d'oreille</ItemSlotEarsAccessories.label>
+  <ItemSlotNeckShell.label>Cou (extérieur)</ItemSlotNeckShell.label>
+  <ItemSlotNeckAccessories.label>Accessoire de cou</ItemSlotNeckAccessories.label>
+  <ItemSlotNeckOverhead.label>Cou (haut)</ItemSlotNeckOverhead.label>
+  <ItemSlotWaistShell.label>Taille (extérieur)</ItemSlotWaistShell.label>
+  <ItemSlotWaistUnderwear.label>Taille (sous-vêtement)</ItemSlotWaistUnderwear.label>
+  <ItemSlotLegsShell.label>Jambes (extérieur)</ItemSlotLegsShell.label>
+  <ItemSlotLegsUnderwear.label>Jambes (sous-vêtement)</ItemSlotLegsUnderwear.label>
+  <ItemSlotLegsMiddle.label>Jambes (milieu)</ItemSlotLegsMiddle.label>
+  <ItemSlotFeetOnSkin.label>Pieds (peau)</ItemSlotFeetOnSkin.label>
+  <ItemSlotFeetShell.label>Pieds (extérieur)</ItemSlotFeetShell.label>
+  <ItemSlotFeetMiddle.label>Pieds (milieu)</ItemSlotFeetMiddle.label>
+  <ItemSlotHandsOnSkin.label>Mains (peau)</ItemSlotHandsOnSkin.label>
+  <ItemSlotHandsShell.label>Mains (extérieur)</ItemSlotHandsShell.label>
+  <ItemSlotHandsMiddle.label>Mains (milieu)</ItemSlotHandsMiddle.label>
+  <ItemSlotRightHandAccessories.label>Accessoire main droite</ItemSlotRightHandAccessories.label>
+  <ItemSlotRightHandShell.label>Main droite (extérieur)</ItemSlotRightHandShell.label>
+  <ItemSlotLeftHandAccessories.label>Accessoire main gauche</ItemSlotLeftHandAccessories.label>
+  <ItemSlotLeftHandVFECOuterShell.label>Main gauche (extérieur spécial)</ItemSlotLeftHandVFECOuterShell.label>
+  <ItemSlotLeftHandShell.label>Main gauche (extérieur)</ItemSlotLeftHandShell.label>
+  <ItemSlotShouldersShell.label>Épaules</ItemSlotShouldersShell.label>
+  <ItemSlotNeckTMCloak_PH.label>Cape</ItemSlotNeckTMCloak_PH.label>
+  <ItemSlotNeckTMArtifact_PH.label>Artefact de cou</ItemSlotNeckTMArtifact_PH.label>
+  <ItemSlotArmsTMArtifact_PH.label>Artefact de bras</ItemSlotArmsTMArtifact_PH.label>
+  <ItemSlotRightHandTMArtifact_PH.label>Artefact main droite</ItemSlotRightHandTMArtifact_PH.label>
+  <ItemSlotLeftHandTMArtifact_PH.label>Artefact main gauche</ItemSlotLeftHandTMArtifact_PH.label>
+  <ItemSlotShouldersCEWebbing_PH.label>Harnais</ItemSlotShouldersCEWebbing_PH.label>
+  <ItemSlotShouldersCEBackpack_PH.label>Sac à dos</ItemSlotShouldersCEBackpack_PH.label>
+  <ItemSlotCEStrappedHead_PH.label>Visage</ItemSlotCEStrappedHead_PH.label>
+  <ItemSlotJaw.label>Mâchoire</ItemSlotJaw.label>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RR_RequestLectureAlly>Demander un cours sur {0} (gratuit)</RR_RequestLectureAlly>
+  <RR_RequestLectureNeutral>Demander un cours sur {1} (bonne volonté requise : {0})</RR_RequestLectureNeutral>
+  <RR_RequestLecture_FailNotResearcher>{0} ne peut pas participer aux cours.</RR_RequestLecture_FailNotResearcher>
+  <RR_RequestLecture_FailTooRecent>Le dernier cours est trop récent.</RR_RequestLecture_FailTooRecent>
+  <RR_RequestLecture_Reply>{0} a accepté de passer un peu de temps à parler de {1}.</RR_RequestLecture_Reply>
+</LanguageData>

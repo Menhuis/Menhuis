@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Mood_DictatedByStars.label>dictée par les étoiles</VME_Mood_DictatedByStars.label>
+  <VME_Mood_DictatedByStars.description>Les étoiles nous guideront.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Après chaque rituel de divination des étoiles, éclipse solaire ou aurore, l'humeur change aléatoirement entre -30 et +30.</VME_Mood_DictatedByStars.description>
+  <VME_Mood_Shared.label>partagée</VME_Mood_Shared.label>
+  <VME_Mood_Shared.description>L'empathie est une qualité que nous devons tous rechercher. Nous partageons les fardeaux comme les joies de chacun.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Si l'humeur moyenne de la colonie est bonne, les colons reçoivent une pensée positive, et inversement.</VME_Mood_Shared.description>
+  <VME_Mood_LowExpectations.label>moral bas</VME_Mood_LowExpectations.label>
+  <VME_Mood_LowExpectations.description>Nous sommes échoués sur une planète perdue et oubliée de la bordure. Les choses peuvent difficilement être pires.</VME_Mood_LowExpectations.description>
+  <VME_Mood_Normal.label>normal</VME_Mood_Normal.label>
+  <VME_Mood_Normal.description>Ça va, merci.</VME_Mood_Normal.description>
+  <VME_Mood_HighExpectations.label>moral haut</VME_Mood_HighExpectations.label>
+  <VME_Mood_HighExpectations.description>Le monde entier est à nous, à explorer et à savourer.</VME_Mood_HighExpectations.description>
+</LanguageData>

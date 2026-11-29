@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_MeteorCrater.label>cratère de météore</VEE_MeteorCrater.label>
+  <VEE_ResurgentCaldera.label>caldeira résurgente</VEE_ResurgentCaldera.label>
+  <VEE_CraterLake.label>lac de cratère</VEE_CraterLake.label>
+  <VEE_ToxicCrater.label>lac de cratère toxique</VEE_ToxicCrater.label>
+  <VEE_Volcano.label>volcan</VEE_Volcano.label>
+  <VEE_CalmBasin.label>bassin calme</VEE_CalmBasin.label>
+  <VEE_LoneIsland.label>île isolée</VEE_LoneIsland.label>
+  <VEE_DetachedIceberg.label>iceberg détaché</VEE_DetachedIceberg.label>
+  <VEE_IceAndFire.label>glace et feu</VEE_IceAndFire.label>
+  <VEE_LoneIslandWithLake.label>île de lac central</VEE_LoneIslandWithLake.label>
+  <VEE_LoneIslandWithMountain.label>île résurgente</VEE_LoneIslandWithMountain.label>
+  <VEE_CoralReef.label>récif corallien</VEE_CoralReef.label>
+  <VEE_SaltPlains.label>plaines salées</VEE_SaltPlains.label>
+  <VEE_RockRidge.label>crête rocheuse</VEE_RockRidge.label>
+  <VEE_JaggedRocks.label>rochers déchiquetés</VEE_JaggedRocks.label>
+  <VEE_SerpentineCanyons.label>canyons sinueux</VEE_SerpentineCanyons.label>
+  <VEE_DryRiver.label>rivière asséchée</VEE_DryRiver.label>
+  <VEE_Mangrove.label>mangrove</VEE_Mangrove.label>
+  <VEE_DustBowl.label>bassin de poussière</VEE_DustBowl.label>
+  <VEE_SulfuricLake.label>lac sulfureux</VEE_SulfuricLake.label>
+  <VEE_SulfuricRiver.label>rivière sulfureuse</VEE_SulfuricRiver.label>
+  <VEE_BurnedForest.label>forêt brûlée</VEE_BurnedForest.label>
+  <VEE_BloomingFields.label>champs en fleurs</VEE_BloomingFields.label>
+  <VEE_CactusFields.label>champs de cactus</VEE_CactusFields.label>
+  <VEE_FloodPlains.label>plaines inondables</VEE_FloodPlains.label>
+  <VEE_ContaminatedReservoir.label>réservoir contaminé</VEE_ContaminatedReservoir.label>
+  <VEE_ContaminatedRiver.label>rivière contaminée</VEE_ContaminatedRiver.label>
+  <VEE_ContaminatedCoast.label>côte contaminée</VEE_ContaminatedCoast.label>
+  <VEE_QuicksandPits.label>fosses de sables mouvants</VEE_QuicksandPits.label>
+  <VEE_AbandonedFarmland.label>terres agricoles abandonnées</VEE_AbandonedFarmland.label>
+  <VEE_DriftwoodShore.label>rivage de bois flotté</VEE_DriftwoodShore.label>
+  <VEE_AlluvialFan.label>cône alluvial</VEE_AlluvialFan.label>
+  <VEE_RelictDelta.label>delta relique</VEE_RelictDelta.label>
+  <VEE_StagnantRivulet.label>ruisseau stagnant</VEE_StagnantRivulet.label>
+  <VEE_AnimaForest.label>forêt d'anima</VEE_AnimaForest.label>
+  <VEE_AnimaCoast.label>côte d'anima</VEE_AnimaCoast.label>
+  <VEE_CradleOfLife.label>berceau de la vie</VEE_CradleOfLife.label>
+  <VEE_WindBlownPlateau.label>plateau venteux</VEE_WindBlownPlateau.label>
+  <VEE_StoneForest.label>forêt de pierre</VEE_StoneForest.label>
+  <VEE_GravelBeach.label>plage de galets</VEE_GravelBeach.label>
+  <VEE_AuburnForest.label>forêt auburn</VEE_AuburnForest.label>
+  <VEE_Cenotes.label>cénotes</VEE_Cenotes.label>
+  <VEE_BasaltCape.label>cap de basalte</VEE_BasaltCape.label>
+  <VEE_RedDesert.label>désert de sable rouge</VEE_RedDesert.label>
+  <VEE_VolcanicSandDesert.label>désert de sable volcanique</VEE_VolcanicSandDesert.label>
+  <VEE_PermafrostBasin.label>bassin de pergélisol</VEE_PermafrostBasin.label>
+  <VEE_QuicksandDunes.label>dunes de sables mouvants</VEE_QuicksandDunes.label>
+  <VEE_PebbleDunes.label>dunes de galets</VEE_PebbleDunes.label>
+  <VEE_LittoralDunes.label>dunes littorales</VEE_LittoralDunes.label>
+  <VEE_RisingWaters.label>montée des eaux</VEE_RisingWaters.label>
+  <VEE_FleshPits.label>fosses de chair</VEE_FleshPits.label>
+  <VEE_TemperateGrasslands.label>prairies tempérées</VEE_TemperateGrasslands.label>
+  <VEE_IceSpires.label>flèches de glace</VEE_IceSpires.label>
+  <VEE_GlacialMoraine.label>moraine glaciaire</VEE_GlacialMoraine.label>
+  <VEE_Sinkholes.label>dolines</VEE_Sinkholes.label>
+  <VEE_TropicalBeach.label>plage tropicale</VEE_TropicalBeach.label>
+  <VEE_LaurelForest.label>forêt de lauriers</VEE_LaurelForest.label>
+  <VEE_Moor.label>lande</VEE_Moor.label>
+  <VEE_LushLavaFields.label>champs de lave luxuriants</VEE_LushLavaFields.label>
+</LanguageData>

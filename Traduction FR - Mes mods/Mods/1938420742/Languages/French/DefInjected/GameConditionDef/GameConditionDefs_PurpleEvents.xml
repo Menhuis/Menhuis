@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_Whiteout.label>blizzard</VEE_Whiteout.label>
+  <VEE_Whiteout.description>Un gel global catastrophique plonge la planète dans un froid extrême, stoppant tous les voyages et échanges humains et obligeant le monde à survivre à un hiver long et dangereux.</VEE_Whiteout.description>
+  <VEE_Scorch.label>Fournaise</VEE_Scorch.label>
+  <VEE_Scorch.description>Une vague de chaleur globale catastrophique plonge la planète dans une chaleur extrême, stoppant toute agriculture en extérieur et tous les voyages et obligeant le monde à survivre à un été long et dangereux.</VEE_Scorch.description>
+  <VEE_LongNight.label>longue nuit</VEE_LongNight.label>
+  <VEE_LongNight.description>Une éclipse céleste catastrophique qui plonge le monde dans un crépuscule glacial et sans fin, l'obligeant à s'adapter à la lumière artificielle et à une sensibilité psychique accrue, tandis que prédateurs nocturnes et menaces souterraines émergent de l'obscurité.</VEE_LongNight.description>
+  <VEE_PsychicBloom.label>floraison psychique</VEE_PsychicBloom.label>
+  <VEE_PsychicBloom.description>Une faille dimensionnelle déchire le ciel et recouvre le monde d'une aurore violette perpétuelle, tandis que des pousses extraterrestres germent et transforment la flore locale en lotus psychiques, obligeant le monde à gérer une végétation venue d'ailleurs à croissance rapide et une pression psychique croissante.</VEE_PsychicBloom.description>
+  <PsychicRain.label>Pluie psychique</PsychicRain.label>
+  <PsychicRain.description>Une dangereuse entité psychique a provoqué une perturbation au niveau subatomique, qui résonne dans toutes les particules de l'atmosphère.\n\nUne pluie surnaturelle apparemment sans fin a commencé, altérant la composition même du temps. Toute personne ou créature qui n'est pas sous un toit vieillira beaucoup plus vite.\n\nElle durera d'une saison à plusieurs années.</PsychicRain.description>
+</LanguageData>

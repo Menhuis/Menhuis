@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Reroll2_rerollMap>Relancer la carte{0}</Reroll2_rerollMap>
+  <Reroll2_rerollGeysers>Relancer les geysers{0}</Reroll2_rerollGeysers>
+  <Reroll2_commitMap>Garder cette carte</Reroll2_commitMap>
+  <Reroll2_commitMap_tip>Confirmer cette carte et masquer les commandes de relance.</Reroll2_commitMap_tip>
+  <Reroll2_rerollInProgress>Relance déjà en cours.</Reroll2_rerollInProgress>
+  <Reroll2_remainingResources>Ressources restantes de la carte : {0} %</Reroll2_remainingResources>
+  <Reroll2_previews_previewsTab>Aperçus</Reroll2_previews_previewsTab>
+  <Reroll2_previews_favoritesTab>Favoris ({0})</Reroll2_previews_favoritesTab>
+  <Reroll2_previews_nextPage>Page suivante{0} &gt;</Reroll2_previews_nextPage>
+  <Reroll2_previews_prevPage>&lt; Page précédente</Reroll2_previews_prevPage>
+  <Reroll2_previews_generateMap>Générer cette carte</Reroll2_previews_generateMap>
+  <Reroll2_previews_favoriteCheck>Favori</Reroll2_previews_favoriteCheck>
+  <Reroll2_previews_zoomOut>Dézoomer</Reroll2_previews_zoomOut>
+  <Reroll2_previews_statusGenerating>Génération des aperçus ({0} restants) {1}</Reroll2_previews_statusGenerating>
+  <Reroll2_previews_statusComplete>Terminé : {0} aperçus générés.</Reroll2_previews_statusComplete>
+  <Reroll2_previews_configureMap>Configurer la carte</Reroll2_previews_configureMap>
+  <Reroll2_finishingPreview>Finalisation de l'aperçu</Reroll2_finishingPreview>
+  <MapReroll_windowTitle>Map Reroll</MapReroll_windowTitle>
+  <MapReroll_oresLeft>Ressources restantes : {0} %</MapReroll_oresLeft>
+  <MapReroll_rerollGeysersBtn>Relancer les geysers{0}</MapReroll_rerollGeysersBtn>
+  <MapReroll_rerollMapBtn>Relancer la carte{0}</MapReroll_rerollMapBtn>
+  <MapReroll_freeRerollsLabel>Le coût des relances est désactivé</MapReroll_freeRerollsLabel>
+  <setting_paidRerolls_label>Les relances coûtent des ressources</setting_paidRerolls_label>
+  <setting_paidRerolls_desc>Si activé, générer des aperçus de carte et relancer les geysers coûte des ressources non minées de la carte.</setting_paidRerolls_desc>
+  <setting_deterministicRerolls_label>Relances de carte déterministes</setting_deterministicRerolls_label>
+  <setting_deterministicRerolls_desc>Si activé, relancer une carte génère toujours la même séquence de cartes pour la même graine et la même position dans le monde.</setting_deterministicRerolls_desc>
+  <setting_loadingMessages_label>Messages de chargement personnalisés</setting_loadingMessages_label>
+  <setting_loadingMessages_desc>Affiche des messages de chargement personnalisés pendant la relance d'une carte.</setting_loadingMessages_desc>
+  <setting_widgetSize_label>Taille du bouton dé</setting_widgetSize_label>
+  <setting_widgetSize_desc>La taille du bouton dé rouge en pixels.</setting_widgetSize_desc>
+  <setting_logConsumption_label>Journaliser les ressources consommées</setting_logConsumption_label>
+  <setting_logConsumption_desc>Écrit dans la console les quantités de ressources consommées par les relances.</setting_logConsumption_desc>
+  <setting_noVomiting_label>Désactiver le mal de cryosommeil</setting_noVomiting_label>
+  <setting_noVomiting_desc>Activez ceci pour éviter que vos colons vomissent partout sur votre belle carte toute neuve.</setting_noVomiting_desc>
+  <setting_antiCheese_label>Anti-triche</setting_antiCheese_label>
+  <setting_antiCheese_desc>Si activé, relancer une carte détruit tout ce qui avait été généré avec l'ancienne carte, sauf vos colons.</setting_antiCheese_desc>
+  <setting_mapGeneratorMode_label>Mode du générateur de carte</setting_mapGeneratorMode_label>
+  <setting_mapGeneratorMode_desc>Avec « aperçus précis », le générateur produit des cartes légèrement différentes du jeu de base. « Générateur d'origine » est utile si vous utilisez une graine de monde vanilla pour obtenir une carte précise.</setting_mapGeneratorMode_desc>
+  <setting_mapGeneratorMode_AccuratePreviews>Aperçus précis</setting_mapGeneratorMode_AccuratePreviews>
+  <setting_mapGeneratorMode_OriginalGenerator>Générateur d'origine</setting_mapGeneratorMode_OriginalGenerator>
+  <setting_geyserArrows_label>Afficher les flèches des geysers</setting_geyserArrows_label>
+  <setting_geyserArrows_desc>Met en évidence les nouveaux geysers avec des flèches lors de leur relance.</setting_geyserArrows_desc>
+  <setting_previewCaves_label>Révéler les grottes dans les aperçus</setting_previewCaves_label>
+  <setting_previewCaves_desc>Si activé, les aperçus montrent les réseaux de grottes, y compris cachés. Désactivé, ils restent cachés et la génération des aperçus est un peu plus rapide.</setting_previewCaves_desc>
+  <setting_newMapSize_label>Nouvelle taille de carte</setting_newMapSize_label>
+  <setting_newMapSize_desc>Change la taille des cartes générées lors d'une relance ou de l'installation sur une nouvelle case du monde.\nLes tailles supérieures à 400 ne sont pas officiellement prises en charge, mais sont viables sur des PC puissants. Une carte de taille 400 est 4 fois plus grande qu'une carte de taille 200.</setting_newMapSize_desc>
+  <setting_newMapSize_noWorld>Chargez ou commencez une partie pour utiliser ce réglage</setting_newMapSize_noWorld>
+  <setting_reenableRerolls_btn>Réactiver les relances</setting_reenableRerolls_btn>
+  <setting_reenableRerolls_desc>Annule « Garder cette carte » pour la carte actuellement affichée.</setting_reenableRerolls_desc>
+  <MapReroll_loading0>Soudoiement du destin</MapReroll_loading0>
+  <MapReroll_loading1>Réticulation des splines</MapReroll_loading1>
+  <MapReroll_loading2>Rembobinage du temps</MapReroll_loading2>
+  <MapReroll_loading3>Pendant ce temps, au Texas</MapReroll_loading3>
+  <MapReroll_loading4>Tournage de pouces</MapReroll_loading4>
+  <MapReroll_loading5>Recréation de l'univers</MapReroll_loading5>
+  <MapReroll_loading6>Dérive des continents</MapReroll_loading6>
+  <MapReroll_loading7>Croissance des rochers</MapReroll_loading7>
+  <MapReroll_loading8>Élevage de thrumbos</MapReroll_loading8>
+  <MapReroll_loading9>Vous n'avez rien vu</MapReroll_loading9>
+  <MapReroll_loading10>Moulinage de magie</MapReroll_loading10>
+  <MapReroll_loading11>Chatouillement de Dieu</MapReroll_loading11>
+  <MapReroll_loading12>Enterrement du trésor</MapReroll_loading12>
+  <MapReroll_loading13>Provocation des mécanoïdes</MapReroll_loading13>
+  <MapReroll_loading14>Alimentation des TOC</MapReroll_loading14>
+  <MapReroll_loading15>Amélioration de l'amélioré</MapReroll_loading15>
+  <MapReroll_loading16>Violation des règles</MapReroll_loading16>
+  <MapReroll_loading17>Vidange des océans</MapReroll_loading17>
+  <MapReroll_loading18>Lancer de dés</MapReroll_loading18>
+  <MapReroll_loading19>Compactage de l'acier</MapReroll_loading19>
+  <MapReroll_loading20>Dissimulation de l'or</MapReroll_loading20>
+  <MapReroll_loading21>Destruction des preuves</MapReroll_loading21>
+  <MapReroll_loading22>Il faut creuser plus profond</MapReroll_loading22>
+  <MapReroll_loading23>Ce n'était qu'un rêve</MapReroll_loading23>
+  <MapReroll_loading24>Moquerie des pirates</MapReroll_loading24>
+  <MapReroll_loading25>Grincement des engrenages</MapReroll_loading25>
+  <MapReroll_loading26>Peignage des lapins</MapReroll_loading26>
+  <MapReroll_loading27>Ravitaillement des boomalopes</MapReroll_loading27>
+  <MapReroll_loading28>Relance des collines</MapReroll_loading28>
+  <MapReroll_loading29>Aplatissement du monde</MapReroll_loading29>
+  <MapReroll_loading30>Préparation soigneuse</MapReroll_loading30>
+  <MapReroll_loading31>Démarrage du monde</MapReroll_loading31>
+  <MapReroll_loading32>Construction de bases pirates</MapReroll_loading32>
+  <MapReroll_loading33>Dissimulation des pentagones</MapReroll_loading33>
+  <MapReroll_loading34>Tri des cailloux</MapReroll_loading34>
+  <MapReroll_loading35>Atterrissage réussi</MapReroll_loading35>
+</LanguageData>

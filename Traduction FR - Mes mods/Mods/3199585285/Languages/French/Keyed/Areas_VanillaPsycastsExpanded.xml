@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BetterAutocastVPE.IceCrystalArea>Emplacements de cristal de glace</BetterAutocastVPE.IceCrystalArea>
+  <BetterAutocastVPE.IceCrystalArea.Expand>Ajouter des emplacements de cristal de glace</BetterAutocastVPE.IceCrystalArea.Expand>
+  <BetterAutocastVPE.IceCrystalArea.Expand.Description>Désigner une zone où les façonneurs de givre lanceront automatiquement Cristal de glace.</BetterAutocastVPE.IceCrystalArea.Expand.Description>
+  <BetterAutocastVPE.IceCrystalArea.Remove>Retirer des emplacements de cristal de glace</BetterAutocastVPE.IceCrystalArea.Remove>
+  <BetterAutocastVPE.IceCrystalArea.Remove.Description>Retire des emplacements de cristal de glace. Les façonneurs de givre ne lanceront plus automatiquement Cristal de glace dans cette zone.</BetterAutocastVPE.IceCrystalArea.Remove.Description>
+  <BetterAutocastVPE.ShowIceCrystalArea>Afficher les désignateurs d'emplacements de cristal de glace</BetterAutocastVPE.ShowIceCrystalArea>
+  <BetterAutocastVPE.ColdZoneArea>Zone froide²</BetterAutocastVPE.ColdZoneArea>
+  <BetterAutocastVPE.ColdZoneArea.Expand>Agrandir la zone froide</BetterAutocastVPE.ColdZoneArea.Expand>
+  <BetterAutocastVPE.ColdZoneArea.Expand.Description>Désigner une zone où les façonneurs de givre lanceront automatiquement Zone froide.</BetterAutocastVPE.ColdZoneArea.Expand.Description>
+  <BetterAutocastVPE.ColdZoneArea.Remove>Réduire la zone froide</BetterAutocastVPE.ColdZoneArea.Remove>
+  <BetterAutocastVPE.ColdZoneArea.Remove.Description>Retire des emplacements de cristal de glace. Les façonneurs de givre ne lanceront plus automatiquement Cristal de glace dans cette zone.</BetterAutocastVPE.ColdZoneArea.Remove.Description>
+  <BetterAutocastVPE.ShowColdZoneArea>Afficher les désignateurs de zone froide</BetterAutocastVPE.ShowColdZoneArea>
+  <BetterAutocastVPE.SolarPinholeArea>Emplacements de trou d'épingle solaire</BetterAutocastVPE.SolarPinholeArea>
+  <BetterAutocastVPE.SolarPinholeArea.Expand>Ajouter des emplacements de trou d'épingle solaire</BetterAutocastVPE.SolarPinholeArea.Expand>
+  <BetterAutocastVPE.SolarPinholeArea.Expand.Description>Désigner une zone où les maîtres du saut lanceront automatiquement Trou d'épingle solaire.</BetterAutocastVPE.SolarPinholeArea.Expand.Description>
+  <BetterAutocastVPE.SolarPinholeArea.Remove>Retirer des emplacements de trou d'épingle solaire</BetterAutocastVPE.SolarPinholeArea.Remove>
+  <BetterAutocastVPE.SolarPinholeArea.Remove.Description>Retire des emplacements de trou d'épingle solaire. Les maîtres du saut ne lanceront plus automatiquement Trou d'épingle solaire dans cette zone.</BetterAutocastVPE.SolarPinholeArea.Remove.Description>
+  <BetterAutocastVPE.ShowSolarPinholeArea>Afficher les désignateurs d'emplacements de trou d'épingle solaire</BetterAutocastVPE.ShowSolarPinholeArea>
+  <BetterAutocastVPE.CraftTimeskipArea>Atelier de saut temporel d'artisanat</BetterAutocastVPE.CraftTimeskipArea>
+  <BetterAutocastVPE.CraftTimeskipArea.Expand>Ajouter un atelier de saut temporel d'artisanat</BetterAutocastVPE.CraftTimeskipArea.Expand>
+  <BetterAutocastVPE.CraftTimeskipArea.Expand.Description>Désigner une zone où les chronopathes lanceront automatiquement Saut temporel d'artisanat.</BetterAutocastVPE.CraftTimeskipArea.Expand.Description>
+  <BetterAutocastVPE.CraftTimeskipArea.Remove>Retirer l'atelier de saut temporel d'artisanat</BetterAutocastVPE.CraftTimeskipArea.Remove>
+  <BetterAutocastVPE.CraftTimeskipArea.Remove.Description>Retire l'atelier de saut temporel d'artisanat. Les chronopathes ne lanceront plus automatiquement Saut temporel d'artisanat dans cette zone.</BetterAutocastVPE.CraftTimeskipArea.Remove.Description>
+  <BetterAutocastVPE.ShowCraftTimeskipArea>Afficher les désignateurs d'atelier de saut temporel d'artisanat</BetterAutocastVPE.ShowCraftTimeskipArea>
+</LanguageData>

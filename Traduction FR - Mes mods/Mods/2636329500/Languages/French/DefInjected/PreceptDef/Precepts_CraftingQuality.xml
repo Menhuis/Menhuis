@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_CraftingQuality_Increased.label>augmentée</VME_CraftingQuality_Increased.label>
+  <VME_CraftingQuality_Increased.description>Nous sommes fiers de notre travail et ne prenons aucun raccourci pour atteindre la perfection.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Augmente de 1 la qualité des objets fabriqués sur un établi, jusqu'à légendaire.</VME_CraftingQuality_Increased.description>
+  <VME_CraftingQuality_Decreased.label>réduite</VME_CraftingQuality_Decreased.label>
+  <VME_CraftingQuality_Decreased.description>Le travail artisanal ne nous intéresse pas. Pourquoi fabriquer quelque chose quand on peut l'acheter ou le voler ?\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Réduit de 1 la qualité des objets fabriqués sur un établi, jusqu'à affreux.</VME_CraftingQuality_Decreased.description>
+</LanguageData>

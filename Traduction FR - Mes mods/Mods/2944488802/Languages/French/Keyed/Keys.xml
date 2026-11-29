@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AM.ModTitle>Epicguru's Melee Animation</AM.ModTitle>
+  <AM.LoadingText>Chargement de Melee Animation</AM.LoadingText>
+  <AM.Animation>Animation</AM.Animation>
+  <AM.Error.Grapple.FloatMenu>Impossible de lancer le lasso : {0}</AM.Error.Grapple.FloatMenu>
+  <AM.Grapple.FloatMenu>Lasso sur {0}</AM.Grapple.FloatMenu>
+  <AM.Grapple.FloatMenu.Tip>Utiliser un lasso pour tirer {1} vers {0}.\nCela ne blesse pas {1}.</AM.Grapple.FloatMenu.Tip>
+  <AM.Grapple.FloatMenu.TipEnemy>Utiliser un lasso pour tirer {1} vers {0}.\nCela ne blesse pas {1}, mais le met à portée de corps à corps/d'exécution.</AM.Grapple.FloatMenu.TipEnemy>
+  <AM.Exec.FloatMenu>Exécuter {0}</AM.Exec.FloatMenu>
+  <AM.Exec.FloatMenu.Tip>Effectuer une animation d'exécution sur {1}.\nRésultats possibles selon l'arme, la compétence de corps à corps, l'armure, les réglages du mod, etc. :\n{2}</AM.Exec.FloatMenu.Tip>
+  <AM.Exec.FloatMenu.Walk>(marcher jusqu'à la cible)</AM.Exec.FloatMenu.Walk>
+  <AM.Exec.FloatMenu.Lasso>(lasso)</AM.Exec.FloatMenu.Lasso>
+  <AM.Error.Grapple.Internal>Erreur int. : {Error}</AM.Error.Grapple.Internal>
+  <AM.Error.Grapple.AlreadyAtTarget>{Target} est déjà à portée de corps à corps</AM.Error.Grapple.AlreadyAtTarget>
+  <AM.ProbReport.Kill>Tuer</AM.ProbReport.Kill>
+  <AM.ProbReport.Down>Mettre à terre</AM.ProbReport.Down>
+  <AM.ProbReport.Injure>Blesser</AM.ProbReport.Injure>
+  <AM.ProbReport.Fail>Échec</AM.ProbReport.Fail>
+  <AM.Error.Duel.Internal>Erreur int. : {Error}</AM.Error.Duel.Internal>
+  <AM.Error.Duel.Dead>{Pawn} est mort</AM.Error.Duel.Dead>
+  <AM.Error.Duel.Down>{Pawn} est à terre</AM.Error.Duel.Down>
+  <AM.Error.Duel.NotSpawned>{Pawn} ne peut pas être défié en duel pour l'instant</AM.Error.Duel.NotSpawned>
+  <AM.Error.Duel.NotSpawned.Short>{Pawn} n'est pas disponible</AM.Error.Duel.NotSpawned.Short>
+  <AM.Error.Duel.MissingWeapon>{Pawn} n'a pas d'arme de corps à corps valide</AM.Error.Duel.MissingWeapon>
+  <AM.Error.Duel.NoAnim>Les armes portées par ces pions ne peuvent pas servir en duel.</AM.Error.Duel.NoAnim>
+  <AM.Error.Duel.NoAnim.Short>Ces armes de corps à corps ne peuvent pas servir en duel</AM.Error.Duel.NoAnim.Short>
+  <AM.Error.Duel.NoPath>{0} ne peut pas atteindre {1} pour commencer un duel</AM.Error.Duel.NoPath>
+  <AM.Error.Duel.OnCooldown>Le duel de {0} est en recharge</AM.Error.Duel.OnCooldown>
+  <AM.Error.Duel.WaitedTooLong>{0} en a eu assez d'attendre que {1} arrive au duel et l'a annulé.</AM.Error.Duel.WaitedTooLong>
+  <AM.Gizmos.DuelSpot.StartDuel.Label>Commencer un duel</AM.Gizmos.DuelSpot.StartDuel.Label>
+  <AM.Gizmos.DuelSpot.StartDuel.Desc>Lancer manuellement un duel entre deux pions alliés ayant des armes valides. Les prisonniers ne peuvent pas participer.\n\nC'est un duel amical, personne ne sera blessé.</AM.Gizmos.DuelSpot.StartDuel.Desc>
+  <AM.Gizmos.DuelSpot.StartDuel.InUse>L'emplacement de duel est déjà utilisé</AM.Gizmos.DuelSpot.StartDuel.InUse>
+  <AM.Gizmos.DuelSpot.StartDuel.Forbidden>L'emplacement de duel est interdit</AM.Gizmos.DuelSpot.StartDuel.Forbidden>
+  <AM.Gizmos.DuelSpot.StartDuel.MissingWeapon>{0} n'a pas d'arme de corps à corps valide (il faut une arme longue, pas courte)</AM.Gizmos.DuelSpot.StartDuel.MissingWeapon>
+  <AM.Gizmos.DuelSpot.StartDuel.IncompatWeapon>L'arme de {0} ne peut pas servir à affronter {1} en duel, leurs armes sont incompatibles (il faut des armes longues, pas courtes)</AM.Gizmos.DuelSpot.StartDuel.IncompatWeapon>
+  <AM.Gizmos.DuelSpot.StartDuel.CannotInterrupt>La tâche actuelle de {0} ne peut pas être interrompue</AM.Gizmos.DuelSpot.StartDuel.CannotInterrupt>
+  <AM.Gizmos.DuelSpot.StartDuel.NoPath>{0} ne peut pas atteindre l'emplacement de duel</AM.Gizmos.DuelSpot.StartDuel.NoPath>
+  <AM.Gizmos.DuelSpot.StartDuel.OnCooldown>{0} ne peut pas faire de duel amical avant {2} secondes</AM.Gizmos.DuelSpot.StartDuel.OnCooldown>
+  <AM.Gizmos.DuelSpot.StartDuel.FloatMenuTitle>Choisir un pion pour le duel</AM.Gizmos.DuelSpot.StartDuel.FloatMenuTitle>
+  <AM.Gizmos.DuelSpot.StartDuel.FailedToStart>Une erreur inattendue a empêché le duel de commencer. Merci d'envoyer les journaux à l'auteur du mod.</AM.Gizmos.DuelSpot.StartDuel.FailedToStart>
+  <AM.Gizmos.DuelSpot.ToggleVisibility>Afficher/masquer</AM.Gizmos.DuelSpot.ToggleVisibility>
+  <AM.Gizmos.DuelSpot.ToggleVisibility.Desc>Rend cet emplacement de duel invisible, ou l'affiche à nouveau.\nAttention : il est vraiment invisible ! N'oubliez pas où vous l'avez placé, sinon vous aurez du mal à le retrouver...</AM.Gizmos.DuelSpot.ToggleVisibility.Desc>
+  <AM.Error.Grapple.Dead>{Grappler} est mort</AM.Error.Grapple.Dead>
+  <AM.Error.Grapple.Stunned>{Grappler} est étourdi</AM.Error.Grapple.Stunned>
+  <AM.Error.Grapple.DeadTarget>{Target} est mort</AM.Error.Grapple.DeadTarget>
+  <AM.Error.Grapple.Downed>{Grappler} est à terre</AM.Error.Grapple.Downed>
+  <AM.Error.Grapple.AlreadyTarget>{Target} est déjà pris au lasso</AM.Error.Grapple.AlreadyTarget>
+  <AM.Error.Grapple.AlreadyTarget.Short>Déjà pris au lasso</AM.Error.Grapple.AlreadyTarget.Short>
+  <AM.Error.Exec.FloatMenu>Impossible d'exécuter : {0}</AM.Error.Exec.FloatMenu>
+  <AM.Error.Exec.Internal>Erreur int. : {Error}</AM.Error.Exec.Internal>
+  <AM.Error.Exec.Dead>{Exec} est mort</AM.Error.Exec.Dead>
+  <AM.Error.Exec.NoWalk.Short>{Target} est inaccessible</AM.Error.Exec.NoWalk.Short>
+  <AM.Error.Exec.DeadTarget>{Target} est mort</AM.Error.Exec.DeadTarget>
+  <AM.Error.Exec.Downed>{Exec} est à terre</AM.Error.Exec.Downed>
+  <AM.Error.Exec.DownedTarget>{Target} est à terre. Les pions à terre ne peuvent pas être exécutés.</AM.Error.Exec.DownedTarget>
+  <AM.Error.Exec.DownedTarget.Short>{Target} est à terre</AM.Error.Exec.DownedTarget.Short>
+  <AM.Error.Exec.BadRace>{Target} n'est pas une cible valide.</AM.Error.Exec.BadRace>
+  <AM.Error.Exec.BadRace.Short>{Target} n'est pas une cible valide</AM.Error.Exec.BadRace.Short>
+  <AM.Error.Exec.CannotFist>{Exec} n'a pas d'arme et ne peut pas utiliser ses poings : {Additional}</AM.Error.Exec.CannotFist>
+  <AM.Error.Exec.CannotFist.Short>{Exec} ne peut pas utiliser ses poings</AM.Error.Exec.CannotFist.Short>
+  <AM.Error.Exec.SelfInAnimation>{Exec} ne peut exécuter personne pour l'instant</AM.Error.Exec.SelfInAnimation>
+  <AM.Error.Exec.InAnimation>{Target} ne peut pas être exécuté pour l'instant</AM.Error.Exec.InAnimation>
+  <AM.Error.Exec.Stunned>{Exec} est étourdi</AM.Error.Exec.Stunned>
+  <AM.Error.Exec.NoWalk>{Target} n'est pas à côté de {Exec} et ne peut être ni pris au lasso ni rejoint à pied.</AM.Error.Exec.NoWalk>
+  <AM.Error.Exec.NoWeapon>{Exec} ne tient pas d'arme de corps à corps valide</AM.Error.Exec.NoWeapon>
+  <AM.Error.Exec.NoWeapon.Short>Pas d'arme de corps à corps</AM.Error.Exec.NoWeapon.Short>
+  <AM.Error.Exec.Cooldown>L'exécution de {Exec} est en recharge</AM.Error.Exec.Cooldown>
+  <AM.Error.Exec.Cooldown.Short>Exécution en recharge</AM.Error.Exec.Cooldown.Short>
+  <AM.Error.Exec.NoAnims>{Exec} ne peut effectuer aucune animation d'exécution avec son arme ({Weapon}).\nC'est sans doute dû à un manque de compétence de corps à corps ou à la désactivation de toutes les animations dans les réglages du mod.</AM.Error.Exec.NoAnims>
+  <AM.Error.Exec.NoAnims.Short>Aucune animation disponible</AM.Error.Exec.NoAnims.Short>
+  <AM.Error.Exec.NoSpace>Pas assez de place ici pour effectuer une animation d'exécution</AM.Error.Exec.NoSpace>
+  <AM.Error.Exec.NoSpace.Short>Pas assez de place</AM.Error.Exec.NoSpace.Short>
+  <AM.Error.Exec.NoPath>{Exec} ne peut pas atteindre {Target} à pied, et son lasso est indisponible ou inutilisable.</AM.Error.Exec.NoPath>
+  <AM.Error.Exec.NoPath.Short>Aucun chemin vers la cible</AM.Error.Exec.NoPath.Short>
+  <AM.Error.Exec.BadFists>{Exec} utilise ses poings pour l'exécution : {Additional}.</AM.Error.Exec.BadFists>
+  <AM.Error.Exec.BadFists.Short>Ne peut pas utiliser ses poings pour l'exécution</AM.Error.Exec.BadFists.Short>
+  <AM.Error.Grapple.MissingLOS>Pas de ligne de vue</AM.Error.Grapple.MissingLOS>
+  <AM.Error.Grapple.TooFar>{Target} est hors de portée du lasso de {Grappler}</AM.Error.Grapple.TooFar>
+  <AM.Error.Grapple.TooFar.Short>Trop loin</AM.Error.Grapple.TooFar.Short>
+  <AM.Error.Grapple.InAnimation>{Target} ne peut pas être pris au lasso pour l'instant</AM.Error.Grapple.InAnimation>
+  <AM.Error.Grapple.SelfInAnimation>{Grappler} ne peut pas utiliser son lasso pour l'instant</AM.Error.Grapple.SelfInAnimation>
+  <AM.Error.Grapple.BadRace>{Target} n'est pas une cible valide pour le lasso.</AM.Error.Grapple.BadRace>
+  <AM.Error.Grapple.BadRace.Short>{Target} n'est pas une cible valide pour le lasso</AM.Error.Grapple.BadRace.Short>
+  <AM.Error.Grapple.Mass>{Target} est trop lourd pour que {Grappler} le prenne au lasso</AM.Error.Grapple.Mass>
+  <AM.Error.Grapple.Mass.Short>{Target} est trop lourd</AM.Error.Grapple.Mass.Short>
+  <AM.Error.Grapple.Size>{Target} est trop grand pour que {Grappler} le prenne au lasso</AM.Error.Grapple.Size>
+  <AM.Error.Grapple.Size.Short>{Target} est trop grand</AM.Error.Grapple.Size.Short>
+  <AM.Error.Grapple.Cooldown>Le lasso de {Grappler} est en recharge</AM.Error.Grapple.Cooldown>
+  <AM.Error.Grapple.Cooldown.Short>Lasso en recharge</AM.Error.Grapple.Cooldown.Short>
+  <AM.Error.Grapple.SkillIssue>{Grappler} n'a pas la compétence de corps à corps requise ({MeleeSkill}) pour utiliser son lasso</AM.Error.Grapple.SkillIssue>
+  <AM.Error.Grapple.SkillIssue.Short>Compétence de corps à corps insuffisante</AM.Error.Grapple.SkillIssue.Short>
+  <AM.Error.Grapple.Manipulation>{Grappler} n'a pas la manipulation requise pour utiliser son lasso</AM.Error.Grapple.Manipulation>
+  <AM.Error.Grapple.Manipulation.Short>Manipulation insuffisante</AM.Error.Grapple.Manipulation.Short>
+  <AM.Error.Grapple.NoDest>Il n'y a aucune case libre autour de {Grappler} où traîner {Target}</AM.Error.Grapple.NoDest>
+  <AM.Error.Grapple.NoDest.Short>Aucune case libre autour de {Grappler}</AM.Error.Grapple.NoDest.Short>
+  <AM.Stats.BaseValue>Valeur de base : {0}</AM.Stats.BaseValue>
+  <AM.Stats.MeleeSkillOffset>Effet de la compétence de corps à corps ({0}) : {1}</AM.Stats.MeleeSkillOffset>
+  <AM.Stats.ConsciousnessOffset>Effet de la conscience ({0}) : {1}</AM.Stats.ConsciousnessOffset>
+  <AM.Stats.ManipulationOffset>Effet de la manipulation ({0}) : {1}</AM.Stats.ManipulationOffset>
+  <AM.Stats.WeaponDamageTypeOffset>Effet du type de dégâts de l'arme ({0}) : {1}</AM.Stats.WeaponDamageTypeOffset>
+  <AM.Stats.WeaponDPSCoef>Effet des DPS de l'arme ({0}) : {1}</AM.Stats.WeaponDPSCoef>
+  <AM.Stats.NoWeapon>Aucune arme de corps à corps équipée : {0}</AM.Stats.NoWeapon>
+  <AM.Stats.GlobalCoef>Multiplicateur global de {0} (réglages du mod) : {1}</AM.Stats.GlobalCoef>
+  <AM.Stats.FriendlyCoef>Multiplicateur pour les pions alliés (réglages du mod) : x{0}</AM.Stats.FriendlyCoef>
+  <AM.Stats.SkillCoef>Multiplicateur de compétence de corps à corps : x{0}</AM.Stats.SkillCoef>
+  <AM.Stats.EnemyCoef>Multiplicateur pour les pions hostiles (réglages du mod) : x{0}</AM.Stats.EnemyCoef>
+  <AM.Stats.Lethality>létalité</AM.Stats.Lethality>
+  <AM.Stats.DuelAbility>capacité en duel</AM.Stats.DuelAbility>
+  <AM.Stats.FriendlyPawnBonus>Bonus pour les pions alliés (réglages du mod) : {0}</AM.Stats.FriendlyPawnBonus>
+  <AM.Skill.Cast>Lancer la compétence unique « {0} » sur {1}</AM.Skill.Cast>
+  <AM.Skill.CantCast>Impossible de lancer {0} : {1}</AM.Skill.CantCast>
+  <AM.Skill.CantCastGeneric>Impossible de lancer {0} sur {1} pour l'instant.</AM.Skill.CantCastGeneric>
+  <AM.Skill.BadTargetState>État de la cible invalide.</AM.Skill.BadTargetState>
+  <AM.Skill.AlreadyActive>La compétence est déjà active.</AM.Skill.AlreadyActive>
+  <AM.Skill.OnCooldown>En recharge pendant {0} secondes.</AM.Skill.OnCooldown>
+  <AM.Skill.OnCooldownExec>En recharge pendant {0} secondes (suite à une exécution récente).</AM.Skill.OnCooldownExec>
+  <AM.Skill.BadWeapon>Arme requise manquante.</AM.Skill.BadWeapon>
+  <AM.Skill.Gilgamesh.LowPsy>Le niveau de psylien {0} est inférieur au niveau requis {1}.</AM.Skill.Gilgamesh.LowPsy>
+  <AM.Skill.Gilgamesh.LowMelee>Le niveau de corps à corps {0} est inférieur au niveau requis {1}.</AM.Skill.Gilgamesh.LowMelee>
+  <AM.Patch.OptDisabled>L'optimisation d'invisibilité a été désactivée par le mod Melee Animation à cause de bugs visuels.</AM.Patch.OptDisabled>
+  <SimpleSettings.Preset>Préréglage :</SimpleSettings.Preset>
+  <SimpleSettings.Preset.Custom>Personnalisée</SimpleSettings.Preset.Custom>
+  <SimpleSettings.ClickToReset>Clic droit pour remettre une option à sa valeur par défaut.</SimpleSettings.ClickToReset>
+  <AM.AMSettings.Presets.Default>Par défaut</AM.AMSettings.Presets.Default>
+  <AM.AMSettings.Presets.Default.Desc>Active toutes les fonctionnalités du mod</AM.AMSettings.Presets.Default.Desc>
+  <AM.AMSettings.Presets.NoLassos>Sans lasso</AM.AMSettings.Presets.NoLassos>
+  <AM.AMSettings.Presets.NoLassos.Desc>Tout est activé sauf les lassos. Vous pouvez toujours fabriquer et utiliser des lassos manuellement, mais les ennemis n'apparaîtront pas avec et ne les utiliseront pas.\n\n* Ajoute des animations d'attaque au corps à corps\n* Ajoute des animations d'arme au repos\n* Ajoute les duels\n* Ajoute les animations d'exécution\n* Ajoute les compétences uniques</AM.AMSettings.Presets.NoLassos.Desc>
+  <AM.AMSettings.Presets.VanillaPlus>Vanilla+</AM.AMSettings.Presets.VanillaPlus>
+  <AM.AMSettings.Presets.VanillaPlus.Desc>Reste très proche du combat vanilla. Vos pions n'utilisent pas de lasso sauf si vous le leur ordonnez. Vos pions ne peuvent jamais faire d'exécution. Les ennemis ne font jamais d'exécution et n'utilisent pas de lasso.\n\n* Ajoute des animations d'attaque au corps à corps\n* Ajoute des animations d'arme au repos\n* Les lassos peuvent être utilisés par les pions alliés, mais doivent être équipés et déclenchés manuellement.</AM.AMSettings.Presets.VanillaPlus.Desc>
+  <AM.AMSettings.Settings.Header.General>Général</AM.AMSettings.Settings.Header.General>
+  <AM.AMSettings.Settings.AnimateAtIdle>Toujours animer les armes</AM.AMSettings.Settings.AnimateAtIdle>
+  <AM.AMSettings.Settings.AnimateAtIdle.Desc>Si activé, les armes de corps à corps sont animées dès qu'elles sont tenues, par exemple debout en mobilisation ou en se déplaçant au combat.\nSi désactivé, les animations sont limitées aux duels, compétences spéciales et exécutions.\n\n&lt;b&gt;Laisser cette option activée peut fortement affecter les performances sur les cartes très peuplées.\nRechargez votre sauvegarde après avoir changé ce réglage.&lt;/b&gt;</AM.AMSettings.Settings.AnimateAtIdle.Desc>
+  <AM.AMSettings.Settings.EnableUniqueSkills>Activer les compétences uniques</AM.AMSettings.Settings.EnableUniqueSkills>
+  <AM.AMSettings.Settings.EnableUniqueSkills.Desc>Active ou désactive le système de compétences uniques.\nLes compétences uniques sont des attaques ou capacités puissantes débloquées sous certaines conditions.\nSeuls vos colons peuvent les utiliser, et elles doivent être activées manuellement. Consultez la page du Steam Workshop pour plus d'infos.</AM.AMSettings.Settings.EnableUniqueSkills.Desc>
+  <AM.AMSettings.Settings.AllowInvisiblePawns>Les pions animés sont considérés comme invisibles</AM.AMSettings.Settings.AllowInvisiblePawns>
+  <AM.AMSettings.Settings.AllowInvisiblePawns.Desc>Pendant une animation, comme une exécution, les pions sont considérés comme invisibles par tous les autres pions et tourelles : ils ne sont pas activement ciblés. Les exécutions sont donc moins risquées.\nNotez que les pions en animation peuvent toujours subir des dégâts, par exemple de balles perdues ou d'explosions.</AM.AMSettings.Settings.AllowInvisiblePawns.Desc>
+  <AM.AMSettings.Settings.GlobalAnimationSpeed>Vitesse globale des animations</AM.AMSettings.Settings.GlobalAnimationSpeed>
+  <AM.AMSettings.Settings.GlobalAnimationSpeed.Desc>Un modificateur de la vitesse de toutes les animations.\nPlus c'est élevé, plus c'est rapide.</AM.AMSettings.Settings.GlobalAnimationSpeed.Desc>
+  <AM.AMSettings.Settings.animSettings>Réglages individuels des animations</AM.AMSettings.Settings.animSettings>
+  <AM.AMSettings.Settings.Header.Lasso>Lasso</AM.AMSettings.Settings.Header.Lasso>
+  <AM.AMSettings.Settings.AutoGrapple>Lasso automatique</AM.AMSettings.Settings.AutoGrapple>
+  <AM.AMSettings.Settings.AutoGrapple.Desc>Si activé, vos colons utiliseront automatiquement leur lasso contre les ennemis.\n\nCela ne change que le réglage &lt;b&gt;par défaut&lt;/b&gt;. Il peut aussi être configuré pion par pion.</AM.AMSettings.Settings.AutoGrapple.Desc>
+  <AM.AMSettings.Settings.GrappleAttemptMTBSeconds>Intervalle moyen du lasso automatique (alliés)</AM.AMSettings.Settings.GrappleAttemptMTBSeconds>
+  <AM.AMSettings.Settings.GrappleAttemptMTBSeconds.Desc>Temps moyen, en secondes, au bout duquel les pions alliés tentent d'utiliser leur lasso pour tirer un ennemi à portée de corps à corps.\nSi leur exécution n'est pas en recharge et que l'exécution automatique est activée, ils exécuteront aussi immédiatement la cible prise au lasso.</AM.AMSettings.Settings.GrappleAttemptMTBSeconds.Desc>
+  <AM.AMSettings.Settings.LassoSpawnChance>Fréquence des lassos</AM.AMSettings.Settings.LassoSpawnChance>
+  <AM.AMSettings.Settings.LassoSpawnChance.Desc>Pourcentage de chances qu'un pion &lt;b&gt;combattant au corps à corps&lt;/b&gt; apparaisse avec un lasso équipé.\nMettez 0 % pour désactiver la génération naturelle de lassos.</AM.AMSettings.Settings.LassoSpawnChance.Desc>
+  <AM.AMSettings.Settings.EnemiesCanGrapple>Les ennemis peuvent utiliser le lasso</AM.AMSettings.Settings.EnemiesCanGrapple>
+  <AM.AMSettings.Settings.EnemiesCanGrapple.Desc>Les ennemis peuvent-ils utiliser des lassos (s'ils en ont) pour tirer vos colons à portée de corps à corps ?</AM.AMSettings.Settings.EnemiesCanGrapple.Desc>
+  <AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy>Intervalle moyen du lasso automatique (ennemis)</AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy>
+  <AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy.Desc>Temps moyen, en secondes, au bout duquel les pions ennemis tentent d'utiliser leur lasso pour tirer une cible à portée de corps à corps.\nSi leur exécution n'est pas en recharge et que « Les ennemis peuvent faire des exécutions » est activé, ils exécuteront aussi immédiatement la cible prise au lasso.</AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy.Desc>
+  <AM.AMSettings.Settings.MinMeleeSkillToLasso>Compétence de corps à corps minimale</AM.AMSettings.Settings.MinMeleeSkillToLasso>
+  <AM.AMSettings.Settings.MinMeleeSkillToLasso.Desc>La compétence de corps à corps minimale requise pour utiliser un lasso.\nAffecte tous les pions.</AM.AMSettings.Settings.MinMeleeSkillToLasso.Desc>
+  <AM.AMSettings.Settings.MinManipulationToLasso>Manipulation minimale</AM.AMSettings.Settings.MinManipulationToLasso>
+  <AM.AMSettings.Settings.MinManipulationToLasso.Desc>La statistique de manipulation minimale requise pour utiliser un lasso.\nAffecte tous les pions.</AM.AMSettings.Settings.MinManipulationToLasso.Desc>
+  <AM.AMSettings.Settings.MaxLassoMass>Masse maximale du pion</AM.AMSettings.Settings.MaxLassoMass>
+  <AM.AMSettings.Settings.MaxLassoMass.Desc>La masse maximale qu'un pion peut avoir pour être pris au lasso, en kilogrammes. Vous pouvez consulter la masse des pions dans leur fiche de statistiques.\nMettez zéro pour désactiver la limite de masse.</AM.AMSettings.Settings.MaxLassoMass.Desc>
+  <AM.AMSettings.Settings.MaxLassoBodySize>Taille maximale du pion</AM.AMSettings.Settings.MaxLassoBodySize>
+  <AM.AMSettings.Settings.MaxLassoBodySize.Desc>La « taille corporelle » maximale qu'un pion peut avoir pour être pris au lasso.\nÀ titre de référence, quelques exemples de tailles :\n• Poulet : 0,3\n• Humain : 1\n• Boomalope : 2\n• Warg : 3\n• Thrumbo : 4\n\n\nMettez zéro pour désactiver la limite de taille.</AM.AMSettings.Settings.MaxLassoBodySize.Desc>
+  <AM.AMSettings.Settings.GrappleSpeed>Vitesse du lasso</AM.AMSettings.Settings.GrappleSpeed>
+  <AM.AMSettings.Settings.GrappleSpeed.Desc>Règle la vitesse &lt;b&gt;(pas le temps de recharge)&lt;/b&gt; des lassos, pour attraper et tirer un ennemi plus ou moins vite.\nPlus la valeur est élevée, plus le lasso est rapide.\nAffecte tous les pions.</AM.AMSettings.Settings.GrappleSpeed.Desc>
+  <AM.AMSettings.Settings.MaxFillPctForLasso>Remplissage max des bâtiments pour le traînage au lasso</AM.AMSettings.Settings.MaxFillPctForLasso>
+  <AM.AMSettings.Settings.MaxFillPctForLasso.Desc>Le pourcentage de « remplissage » maximal d'un bâtiment à travers lequel un pion peut être traîné au lasso.\nDes valeurs basses signifient que les pions ne peuvent &lt;b&gt;pas&lt;/b&gt; être traînés à travers/par-dessus des abris partiels comme les sacs de sable ou les embrasures. À 100 %, le lasso peut tirer les pions à travers/par-dessus tout, sauf les murs et bâtiments entièrement pleins.</AM.AMSettings.Settings.MaxFillPctForLasso.Desc>
+  <AM.AMSettings.Settings.Header.Executions___Duels>Exécutions et duels</AM.AMSettings.Settings.Header.Executions___Duels>
+  <AM.AMSettings.Settings.EnableExecutions>Activer les exécutions</AM.AMSettings.Settings.EnableExecutions>
+  <AM.AMSettings.Settings.EnableExecutions.Desc>Active ou désactive entièrement le système d'exécution. Désactivé, aucun pion ne pourra jamais faire d'exécution et l'option disparaît de l'interface.</AM.AMSettings.Settings.EnableExecutions.Desc>
+  <AM.AMSettings.Settings.AutoExecute>Exécution automatique</AM.AMSettings.Settings.AutoExecute>
+  <AM.AMSettings.Settings.AutoExecute.Desc>Si activé, vos pions exécuteront automatiquement les pions ennemis au combat, sans votre intervention.\nCela peut inclure l'utilisation opportuniste de leur lasso si l'option de lasso automatique est activée.\n\nCela ne change que le réglage &lt;b&gt;par défaut&lt;/b&gt;. Il peut aussi être configuré pion par pion.</AM.AMSettings.Settings.AutoExecute.Desc>
+  <AM.AMSettings.Settings.EnemiesCanExecute>Les ennemis peuvent faire des exécutions</AM.AMSettings.Settings.EnemiesCanExecute>
+  <AM.AMSettings.Settings.EnemiesCanExecute.Desc>Les ennemis peuvent-ils effectuer des animations d'exécution ?</AM.AMSettings.Settings.EnemiesCanExecute.Desc>
+  <AM.AMSettings.Settings.ExecuteAttemptMTBSeconds>Intervalle moyen d'exécution automatique (alliés)</AM.AMSettings.Settings.ExecuteAttemptMTBSeconds>
+  <AM.AMSettings.Settings.ExecuteAttemptMTBSeconds.Desc>Temps moyen, en secondes, au bout duquel les pions alliés tentent de lancer une animation d'exécution sur l'ennemi qu'ils combattent.\nPar exemple, à 5, si votre pion combat au corps à corps, une animation d'exécution se déclenchera en moyenne au bout de 5 secondes.\nCela n'affecte pas le temps de recharge des exécutions, qui est une statistique propre à chaque pion.\n\nDes valeurs basses peuvent fortement affecter les performances sur les cartes peuplées.</AM.AMSettings.Settings.ExecuteAttemptMTBSeconds.Desc>
+  <AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy>Intervalle moyen d'exécution automatique (ennemis)</AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy>
+  <AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy.Desc>Temps moyen, en secondes, au bout duquel les pions ennemis tentent de lancer une animation d'exécution sur la cible qu'ils combattent.\nPar exemple, à 5, si un ennemi combat au corps à corps, une animation d'exécution se déclenchera en moyenne au bout de 5 secondes.\nCela n'affecte pas le temps de recharge des exécutions, qui est une statistique propre à chaque pion.\n\nDes valeurs basses peuvent fortement affecter les performances sur les cartes peuplées.</AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy.Desc>
+  <AM.AMSettings.Settings.AnimalsCanBeExecuted>Les animaux peuvent être exécutés</AM.AMSettings.Settings.AnimalsCanBeExecuted>
+  <AM.AMSettings.Settings.AnimalsCanBeExecuted.Desc>Autorise l'exécution des animaux.\nVous êtes une mauvaise personne si vous activez ceci.</AM.AMSettings.Settings.AnimalsCanBeExecuted.Desc>
+  <AM.AMSettings.Settings.ExecutionLethalityModifier>Modificateur de létalité des exécutions</AM.AMSettings.Settings.ExecutionLethalityModifier>
+  <AM.AMSettings.Settings.ExecutionLethalityModifier.Desc>Modificateur général de la létalité des animations d'exécution. Des valeurs élevées rendent les exécutions plus mortelles. Affecte tous les pions.</AM.AMSettings.Settings.ExecutionLethalityModifier.Desc>
+  <AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal>Exécutions non létales sur les alliés</AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal>
+  <AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal.Desc>Si activé, les animations d'exécution sur les pions alliés ne sont jamais létales, quels que soient les autres réglages.\nLes prisonniers et les esclaves sont considérés comme alliés.\n\nUtile pour arrêter une crise mentale ou une révolte de prisonniers sans bain de sang.</AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal.Desc>
+  <AM.AMSettings.Settings.ExecutionArmorCoefficient>Efficacité des armures contre les exécutions</AM.AMSettings.Settings.ExecutionArmorCoefficient>
+  <AM.AMSettings.Settings.ExecutionArmorCoefficient.Desc>Multiplicateur de l'efficacité des armures dans le calcul du résultat des exécutions.\nDes valeurs basses réduisent l'effet de l'armure, des valeurs élevées le renforcent.\nMettez 0 % pour ignorer l'armure.</AM.AMSettings.Settings.ExecutionArmorCoefficient.Desc>
+  <AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts>Les exécutions peuvent détruire des parties du corps</AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts>
+  <AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts.Desc>Si activé, les exécutions peuvent détruire des parties vitales précises, comme le cœur ou la tête.\nSi désactivé, le pion est simplement tué par « magie » (aucune partie précise n'est touchée).\nRemarque : désactivé, le journal de combat ne fonctionne pas correctement pour l'exécution et affiche un message par défaut : « &lt;i&gt;nom a été tué.&lt;/i&gt; »</AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts.Desc>
+  <AM.AMSettings.Settings.MeleeSkillExecCooldownFactor>Influence de la compétence sur la recharge d'exécution</AM.AMSettings.Settings.MeleeSkillExecCooldownFactor>
+  <AM.AMSettings.Settings.MeleeSkillExecCooldownFactor.Desc>L'influence de la compétence de corps à corps sur le temps de recharge des exécutions.\nUne meilleure compétence réduit la recharge ; cette valeur augmente ou diminue cet effet.\nMettez 0 % pour ne pas tenir compte de la compétence.\n\nRemarque : n'affecte que les pions alliés.</AM.AMSettings.Settings.MeleeSkillExecCooldownFactor.Desc>
+  <AM.AMSettings.Settings.FriendlyExecCooldownFactor>Facteur de recharge d'exécution (alliés)</AM.AMSettings.Settings.FriendlyExecCooldownFactor>
+  <AM.AMSettings.Settings.FriendlyExecCooldownFactor.Desc>Règle le temps de recharge des exécutions pour les pions alliés. Des valeurs basses réduisent la recharge. Le temps final est visible dans les statistiques du pion.</AM.AMSettings.Settings.FriendlyExecCooldownFactor.Desc>
+  <AM.AMSettings.Settings.EnemyExecCooldownFactor>Facteur de recharge d'exécution (ennemis)</AM.AMSettings.Settings.EnemyExecCooldownFactor>
+  <AM.AMSettings.Settings.EnemyExecCooldownFactor.Desc>Règle le temps de recharge des exécutions pour les pions hostiles. Des valeurs basses réduisent la recharge. Le temps final est visible dans les statistiques du pion.</AM.AMSettings.Settings.EnemyExecCooldownFactor.Desc>
+  <AM.AMSettings.Settings.MinDuelDuration>Durée minimale des duels</AM.AMSettings.Settings.MinDuelDuration>
+  <AM.AMSettings.Settings.MinDuelDuration.Desc>Le nombre minimal d'attaques dans un duel. N'affecte que la durée de l'animation, pas le résultat du duel.</AM.AMSettings.Settings.MinDuelDuration.Desc>
+  <AM.AMSettings.Settings.MaxDuelDuration>Durée maximale des duels</AM.AMSettings.Settings.MaxDuelDuration>
+  <AM.AMSettings.Settings.MaxDuelDuration.Desc>Le nombre maximal d'attaques dans un duel. N'affecte que la durée de l'animation, pas le résultat du duel.</AM.AMSettings.Settings.MaxDuelDuration.Desc>
+  <AM.AMSettings.Settings.FriendlyDuelCooldown>Recharge des duels amicaux</AM.AMSettings.Settings.FriendlyDuelCooldown>
+  <AM.AMSettings.Settings.FriendlyDuelCooldown.Desc>Le temps de recharge, en secondes, après un duel amical pendant lequel un nouveau duel amical ne peut pas commencer.</AM.AMSettings.Settings.FriendlyDuelCooldown.Desc>
+  <AM.AMSettings.Settings.Header.Visuals>Visuels</AM.AMSettings.Settings.Header.Visuals>
+  <AM.AMSettings.Settings.ShowHands>Afficher les mains</AM.AMSettings.Settings.ShowHands>
+  <AM.AMSettings.Settings.ShowHands.Desc>Les mains des pions doivent-elles être affichées tenant les armes de corps à corps ?</AM.AMSettings.Settings.ShowHands.Desc>
+  <AM.AMSettings.Settings.Gore_DamageEffect>Effet de dégâts</AM.AMSettings.Settings.Gore_DamageEffect>
+  <AM.AMSettings.Settings.Gore_DamageEffect.Desc>Active ou désactive l'effet de dégâts dans les animations.\nC'est normalement une petite giclée de sang temporaire.</AM.AMSettings.Settings.Gore_DamageEffect.Desc>
+  <AM.AMSettings.Settings.Gore_FloorBlood>Sang (saleté)</AM.AMSettings.Settings.Gore_FloorBlood>
+  <AM.AMSettings.Settings.Gore_FloorBlood.Desc>Active ou désactive l'apparition de sang dans les animations.\nLe sang est une saleté qui doit être nettoyée. Inclut le sang moddé et le sang des mécanoïdes (huile).</AM.AMSettings.Settings.Gore_FloorBlood.Desc>
+  <AM.AMSettings.Settings.CorpseOffsetMode>Mode de décalage des cadavres</AM.AMSettings.Settings.CorpseOffsetMode>
+  <AM.AMSettings.Settings.CorpseOffsetMode.Desc>Pour que l'animation s'enchaîne parfaitement avec le jeu normal, les exécutions laissent le cadavre de la victime dans des positions et rotations non vanilla.\nCe décalage peut prêter à confusion, car le cadavre n'occupe plus le centre de la case.\n&lt;b&gt;Remarque :&lt;/b&gt; les cadavres décalés sont réinitialisés après un rechargement.</AM.AMSettings.Settings.CorpseOffsetMode.Desc>
+  <AM.AMSettings.Settings.MoveAnimSpeedCoef>Vitesse des animations de déplacement</AM.AMSettings.Settings.MoveAnimSpeedCoef>
+  <AM.AMSettings.Settings.MoveAnimSpeedCoef.Desc>Change la vitesse des animations de déplacement.\nDes valeurs élevées l'augmentent. C'est un changement purement visuel, qui ne change évidemment pas la vitesse de déplacement du pion.</AM.AMSettings.Settings.MoveAnimSpeedCoef.Desc>
+  <AM.AMSettings.Settings.SpeedUpAttackAnims>Accélérer l'animation quand les attaques sont rapides</AM.AMSettings.Settings.SpeedUpAttackAnims>
+  <AM.AMSettings.Settings.SpeedUpAttackAnims.Desc>Si activé, la vitesse des animations d'attaque au corps à corps est automatiquement augmentée pour correspondre à la vitesse de corps à corps du pion.\nSinon, la vitesse ne change jamais, mais l'animation peut être interrompue par la suivante avant d'être finie.\nC'est un changement purement visuel qui n'affecte pas le combat.</AM.AMSettings.Settings.SpeedUpAttackAnims.Desc>
+  <AM.AMSettings.Settings.FlavourMTB>Intervalle moyen des animations au repos</AM.AMSettings.Settings.FlavourMTB>
+  <AM.AMSettings.Settings.FlavourMTB.Desc>Les pions debout avec leur arme sortie (par exemple mobilisés) jouent parfois une animation où ils font tournoyer leur arme, font des moulinets, etc.\nCette option contrôle le temps moyen, en secondes, entre ces animations.\nMettez 0 pour les désactiver complètement.</AM.AMSettings.Settings.FlavourMTB.Desc>
+  <AM.AMSettings.Settings.AttackPauseDuration>Durée de la pause à l'impact</AM.AMSettings.Settings.AttackPauseDuration>
+  <AM.AMSettings.Settings.AttackPauseDuration.Desc>Lors d'une attaque normale au corps à corps, l'animation marque une très brève pause au moment où l'arme touche la cible.\nCela permet de savoir si l'attaque a porté et donne plus de &lt;i&gt;punch&lt;/i&gt; visuel au coup.\nCe réglage change la durée de cette pause ou la désactive. C'est un changement purement visuel qui n'affecte pas le combat.</AM.AMSettings.Settings.AttackPauseDuration.Desc>
+  <AM.AMSettings.Settings.TrailColor>Couleur des traînées d'arme</AM.AMSettings.Settings.TrailColor>
+  <AM.AMSettings.Settings.TrailColor.Desc>La couleur de base des traînées d'arme. Avec un alpha à 0, les traînées sont désactivées.</AM.AMSettings.Settings.TrailColor.Desc>
+  <AM.AMSettings.Settings.TrailLengthScale>Longueur des traînées d'arme</AM.AMSettings.Settings.TrailLengthScale>
+  <AM.AMSettings.Settings.TrailLengthScale.Desc>Multiplicateur de la longueur des traînées d'arme. À 0 %, les traînées sont désactivées.</AM.AMSettings.Settings.TrailLengthScale.Desc>
+  <AM.AMSettings.Settings.DrawNamesInAnimation>Afficher les noms pendant l'animation</AM.AMSettings.Settings.DrawNamesInAnimation>
+  <AM.AMSettings.Settings.DrawNamesInAnimation.Desc>Si activé, le nom des pions est affiché sous eux, comme dans le jeu de base.\nSinon, le nom n'est pas affiché, pour une animation plus cinématographique.</AM.AMSettings.Settings.DrawNamesInAnimation.Desc>
+  <AM.AMSettings.Settings.ShowExecutionMotes>Afficher le texte du résultat d'exécution</AM.AMSettings.Settings.ShowExecutionMotes>
+  <AM.AMSettings.Settings.ShowExecutionMotes.Desc>Active ou désactive le texte qui affiche le résultat d'une exécution (blessé, à terre ou tué) pendant l'animation.</AM.AMSettings.Settings.ShowExecutionMotes.Desc>
+  <AM.AMSettings.Settings.Header.Performance>Performances</AM.AMSettings.Settings.Header.Performance>
+  <AM.AMSettings.Settings.MaxProcessingThreads>Threads de traitement max</AM.AMSettings.Settings.MaxProcessingThreads>
+  <AM.AMSettings.Settings.MaxProcessingThreads.Desc>Le nombre maximal de threads CPU utilisés pour traiter les pions pour les exécutions et lassos automatiques.\nÀ 0, le nombre est déterminé automatiquement selon votre CPU ; à 1, le traitement multithread est désactivé.\nMettez 1 si vous avez une avalanche d'erreurs causée par un conflit de mods, mais les performances baisseront nettement.</AM.AMSettings.Settings.MaxProcessingThreads.Desc>
+  <AM.AMSettings.Settings.MultithreadedMatrixCalculations>Calculs matriciels multithread</AM.AMSettings.Settings.MultithreadedMatrixCalculations>
+  <AM.AMSettings.Settings.MultithreadedMatrixCalculations.Desc>Si activé, plusieurs threads CPU calculent les transformations matricielles complexes nécessaires aux animations.\nLe nombre de threads est défini par le réglage Threads de traitement max.</AM.AMSettings.Settings.MultithreadedMatrixCalculations.Desc>
+  <AM.AMSettings.Settings.OffscreenCulling>Masquage hors écran</AM.AMSettings.Settings.OffscreenCulling>
+  <AM.AMSettings.Settings.OffscreenCulling.Desc>Si activé, les animations hors écran ne sont pas dessinées pour gagner du temps et des FPS.\nCette option n'existe qu'au cas où ce masquage provoquerait des bugs inattendus.</AM.AMSettings.Settings.OffscreenCulling.Desc>
+  <AM.AMSettings.Settings.ScanTickInterval>Intervalle d'analyse en ticks</AM.AMSettings.Settings.ScanTickInterval>
+  <AM.AMSettings.Settings.ScanTickInterval.Desc>Le nombre de ticks entre deux analyses de tous les pions de la carte à la recherche d'opportunités d'exécution, de duel ou de lasso automatiques.\nDes valeurs élevées peuvent augmenter les FPS au détriment de la réactivité.</AM.AMSettings.Settings.ScanTickInterval.Desc>
+  <AM.AMSettings.Settings.Header.Other>Autre</AM.AMSettings.Settings.Header.Other>
+  <AM.AMSettings.Settings.FriendlyPawnLethalityBonus>Bonus de létalité des pions alliés</AM.AMSettings.Settings.FriendlyPawnLethalityBonus>
+  <AM.AMSettings.Settings.FriendlyPawnLethalityBonus.Desc>Des valeurs positives donnent un bonus de létalité aux pions alliés (esclaves compris) dans les exécutions et duels, qui seront donc mortels plus souvent.</AM.AMSettings.Settings.FriendlyPawnLethalityBonus.Desc>
+  <AM.AMSettings.Settings.FriendlyPawnDuelBonus>Bonus de capacité en duel des pions alliés</AM.AMSettings.Settings.FriendlyPawnDuelBonus>
+  <AM.AMSettings.Settings.FriendlyPawnDuelBonus.Desc>Des valeurs positives donnent un bonus de capacité en duel aux pions alliés (esclaves compris), qui gagneront donc plus souvent.</AM.AMSettings.Settings.FriendlyPawnDuelBonus.Desc>
+  <AM.AMSettings.Settings.NormalDist>Distribution normale des duels</AM.AMSettings.Settings.NormalDist>
+  <AM.AMSettings.Settings.NormalDist.Desc>Des valeurs élevées rendent le résultat des duels moins dépendant de la capacité en duel et plus du hasard ; des valeurs basses font l'inverse.\n\nTechnique : c'est l'écart-type de la courbe de distribution normale du résultat des duels.</AM.AMSettings.Settings.NormalDist.Desc>
+  <AM.AMSettings.Settings.WarnOfFriendlyExecution>Avertir avant d'exécuter un allié</AM.AMSettings.Settings.WarnOfFriendlyExecution>
+  <AM.AMSettings.Settings.WarnOfFriendlyExecution.Desc>Évite d'exécuter accidentellement un pion allié en exigeant de maintenir [Maj] lors de sa sélection pour une exécution.</AM.AMSettings.Settings.WarnOfFriendlyExecution.Desc>
+  <AM.AMSettings.Settings.SendStatistics>Envoyer des statistiques de patch anonymes</AM.AMSettings.Settings.SendStatistics>
+  <AM.AMSettings.Settings.SendStatistics.Desc>Quand un mod n'a pas de patch (permettant aux armes de corps à corps d'être animées), son ID est enregistré anonymement pour que l'auteur de ce mod sache qu'un patch est nécessaire. Les &lt;b&gt;seules&lt;/b&gt; informations enregistrées sont : ID du mod, nom du mod, nombre d'armes.\nVous pouvez refuser en désactivant cette option.\nRemarque : aucun enregistrement n'a lieu au premier lancement du jeu avec ce mod.</AM.AMSettings.Settings.SendStatistics.Desc>
+  <AM.AMSettings.Settings.ChanceToFailMinSkill>Chance d'échec d'exécution (compétence basse)</AM.AMSettings.Settings.ChanceToFailMinSkill>
+  <AM.AMSettings.Settings.ChanceToFailMinSkill.Desc>La chance qu'une tentative d'exécution échoue, étourdissant l'attaquant et le laissant vulnérable un court instant.\nC'est la chance pour un pion avec 0 en corps à corps.\nAffecte tous les pions.</AM.AMSettings.Settings.ChanceToFailMinSkill.Desc>
+  <AM.AMSettings.Settings.ChanceToFailMaxSkill>Chance d'échec d'exécution (compétence haute)</AM.AMSettings.Settings.ChanceToFailMaxSkill>
+  <AM.AMSettings.Settings.ChanceToFailMaxSkill.Desc>La chance qu'une tentative d'exécution échoue, étourdissant l'attaquant et le laissant vulnérable un court instant.\nC'est la chance pour un pion avec 20 en corps à corps.\nAffecte tous les pions.</AM.AMSettings.Settings.ChanceToFailMaxSkill.Desc>
+  <AM.ExecutionOutcome.Injured>Blessé</AM.ExecutionOutcome.Injured>
+  <AM.ExecutionOutcome.Downed>À terre</AM.ExecutionOutcome.Downed>
+  <AM.ExecutionOutcome.Killed>Tué</AM.ExecutionOutcome.Killed>
+  <AM.ExecutionOutcome.Failed>Raté !</AM.ExecutionOutcome.Failed>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MHRW_Rathalos_Encounter.label>monstre repéré</MHRW_Rathalos_Encounter.label>
+  <MHRW_Rathalos_Encounter.description>L'endroit où rôde un monstre.</MHRW_Rathalos_Encounter.description>
+  <MHRW_Rathalos_Encounter.approachOrderString>Attaquer {0}</MHRW_Rathalos_Encounter.approachOrderString>
+  <MHRW_Rathalos_Encounter.approachingReportString>Attaque {0}</MHRW_Rathalos_Encounter.approachingReportString>
+</LanguageData>

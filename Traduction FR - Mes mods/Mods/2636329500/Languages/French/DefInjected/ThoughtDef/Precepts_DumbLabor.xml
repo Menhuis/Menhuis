@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_DumbLabor_Exalted.stages.0.label>a fait du travail manuel bête</VME_DumbLabor_Exalted.stages.0.label>
+  <VME_DumbLabor_Exalted.stages.0.description>J'ai dû faire du travail manuel bête. Je suis un excellent exemple de la classe ouvrière.</VME_DumbLabor_Exalted.stages.0.description>
+  <VME_DumbLabor_Liked.stages.0.label>a fait du travail manuel bête</VME_DumbLabor_Liked.stages.0.label>
+  <VME_DumbLabor_Liked.stages.0.description>J'ai dû faire du travail manuel bête. J'ai sué, mais c'était du travail honnête.</VME_DumbLabor_Liked.stages.0.description>
+  <VME_DumbLabor_Disliked.stages.0.label>a fait du travail manuel bête</VME_DumbLabor_Disliked.stages.0.label>
+  <VME_DumbLabor_Disliked.stages.0.description>J'ai dû faire du travail manuel bête. Tellement épuisant.</VME_DumbLabor_Disliked.stages.0.description>
+  <VME_DumbLabor_Horrible.stages.0.label>a fait du travail manuel bête</VME_DumbLabor_Horrible.stages.0.label>
+  <VME_DumbLabor_Horrible.stages.0.description>J'ai dû faire du travail manuel bête. C'est horrible. Je n'en veux pas.</VME_DumbLabor_Horrible.stages.0.description>
+</LanguageData>

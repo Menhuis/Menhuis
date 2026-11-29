@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AM_Skill_Gilgamesh.label>Invocation mystique d'armes</AM_Skill_Gilgamesh.label>
+  <AM_Skill_Gilgamesh.description>Invoque une myriade d'armes d'origine inconnue pour empaler la cible.\nNe nécessite pas de ligne de vue, et le déluge d'armes tue la victime à coup sûr.\nCependant, un tel exploit psychique plonge l'invocateur dans un coma psychique pendant environ 2 jours.</AM_Skill_Gilgamesh.description>
+  <AM_Skill_Weebstick.label>Lame écarlate</AM_Skill_Weebstick.label>
+  <AM_Skill_Weebstick.description>Transpercer un ennemi unique avec la Lame écarlate, le tuant instantanément.</AM_Skill_Weebstick.description>
+  <AM_Skill_GaeBulg.label>Lance ultrakill</AM_Skill_GaeBulg.label>
+  <AM_Skill_GaeBulg.description>Tuer une cible unique dans une animation complexe et stylée qui la projette dans les airs.\nTue toujours la cible.</AM_Skill_GaeBulg.description>
+</LanguageData>

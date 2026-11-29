@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_BookReading_Desired.label>désiré</VME_BookReading_Desired.label>
+  <VME_BookReading_Desired.description>Il est important d'absorber chaque information possible, sinon comment apprendre ? La plupart des livres sont en plus très divertissants.</VME_BookReading_Desired.description>
+  <VME_BookReading_Disliked.label>détesté</VME_BookReading_Disliked.label>
+  <VME_BookReading_Disliked.description>La lecture est une telle corvée. Nous n'en retenons rien.</VME_BookReading_Disliked.description>
+</LanguageData>

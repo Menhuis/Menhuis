@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_Bolt.label>éclair</VPE_Bolt.label>
+  <VPE_Bolt.description>Projette un faible éclair qui frappe une petite zone ciblée, à une distance qui dépend de la sensibilité psychique. Brûle en cas de coup direct et inflige des dégâts IEM de zone.</VPE_Bolt.description>
+  <VPE_ChainBolt.label>éclair en chaîne</VPE_ChainBolt.label>
+  <VPE_ChainBolt.description>Tire sur une cible un éclair vivant qui peut se propager aux cibles proches, en nombre dépendant de la sensibilité psychique. Inflige de légères brûlures et des dégâts IEM.</VPE_ChainBolt.description>
+  <VPE_Thunderbolt.label>coup de foudre</VPE_Thunderbolt.label>
+  <VPE_Thunderbolt.description>Invoque un éclair qui frappe une cible, infligeant des brûlures en cas de coup direct et des dégâts IEM sur une zone plus large. Le rayon d'impact dépend de la sensibilité psychique du lanceur, jusqu'à 12 cases maximum.</VPE_Thunderbolt.description>
+  <VPE_StaticAura.label>aura statique</VPE_StaticAura.label>
+  <VPE_StaticAura.description>Le lanceur désigne une cible proche qui reçoit une aura d'électricité déferlante, infligeant des effets IEM à tout élément étranger qu'elle approche, y compris structures, pions et objets électriques.</VPE_StaticAura.description>
+  <VPE_Recharge.label>recharge</VPE_Recharge.label>
+  <VPE_Recharge.description>Règle avec soin et délicatesse un flux d'électricité vers une batterie touchée pour la charger de 100 kW, soit l'équivalent de 100 Wj/s. La durée de charge dépend de la sensibilité psychique du lanceur.</VPE_Recharge.description>
+  <VPE_BallLightning.label>boule de foudre</VPE_BallLightning.label>
+  <VPE_BallLightning.description>Le lanceur comprime une boule d'électricité condensée qui se déplace lentement vers un endroit désigné. Quelques secondes après sa libération, elle commence à décharger des éclairs vivants sur les cibles environnantes.</VPE_BallLightning.description>
+  <VPE_StaticPulse.label>impulsion statique</VPE_StaticPulse.label>
+  <VPE_StaticPulse.description>Le lanceur décharge une tension énorme dans l'air ambiant, provoquant une explosion IEM dans un immense rayon, par ailleurs inoffensive.</VPE_StaticPulse.description>
+  <VPE_Vortex.label>vortex</VPE_Vortex.label>
+  <VPE_Vortex.description>Fait apparaître un vortex béant d'électricité à haute tension, redirigé par porte de saut depuis une tempête de nébuleuse, sur une zone ciblée à large effet. Gêne fortement les déplacements et la manipulation, avec un effet maximal au centre.</VPE_Vortex.description>
+  <VPE_Hurricane.label>ouragan</VPE_Hurricane.label>
+  <VPE_Hurricane.description>Le lanceur change de force la météo, grâce à des portes de saut à pression différentielle étendues, en une averse accompagnée de vents d'ouragan qui dure tant qu'il supporte l'accumulation de chaleur, et qu'il peut arrêter instantanément à volonté. Les personnes à l'extérieur subissent des limitations de plus en plus sévères de la vue, des déplacements et de la manipulation, jusqu'à l'arrêt complet.</VPE_Hurricane.description>
+  <VPE_Flashstorm.label>tempête d'éclairs</VPE_Flashstorm.label>
+  <VPE_Flashstorm.description>Utilise des portes de saut à pression différentielle concentrées dans l'atmosphère pour générer une tempête d'éclairs localisée. La tempête frappe la zone d'éclairs pendant un moment avant de se dissiper.</VPE_Flashstorm.description>
+</LanguageData>

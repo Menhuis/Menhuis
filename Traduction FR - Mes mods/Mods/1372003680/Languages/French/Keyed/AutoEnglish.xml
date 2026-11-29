@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TD.SettingsPreferredBridge>Ordre de préférence des ponts à placer si nécessaire :</TD.SettingsPreferredBridge>
+  <TD.SettingsBridgeResources>(Priorité 1 : les ponts dont vous avez les ressources ; priorité 2 : l'ordre de cette liste - glisser-déposer pour réordonner)</TD.SettingsBridgeResources>
+  <TD.ReplacementAlreadyInProgess>Remplacement déjà en cours.</TD.ReplacementAlreadyInProgess>
+</LanguageData>

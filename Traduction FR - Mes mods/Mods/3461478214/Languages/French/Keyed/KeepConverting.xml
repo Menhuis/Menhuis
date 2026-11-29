@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <KC_GizmoKeepConvertingLabel>Keep Converting</KC_GizmoKeepConvertingLabel>
+  <KC_GizmoKeepConvertingDesc>Définir une cible sur laquelle réutiliser automatiquement Convertir, jusqu'à ce que son idéologie corresponde à la vôtre.</KC_GizmoKeepConvertingDesc>
+  <KC_GizmoKeepConvertingCancelLabel>Keep Converting : {0}</KC_GizmoKeepConvertingCancelLabel>
+  <KC_GizmoKeepConvertingCancelDesc>Cliquez pour annuler la cible de Keep Converting.</KC_GizmoKeepConvertingCancelDesc>
+  <KC_RemoveTargetNoHumanlike>Conversion auto annulée : la cible n'est pas humaine.</KC_RemoveTargetNoHumanlike>
+  <KC_RemoveTargetSelf>Conversion auto annulée : impossible sur soi-même.</KC_RemoveTargetSelf>
+  <KC_RemoveTargetDeadTarget>Conversion auto annulée : la cible est morte.</KC_RemoveTargetDeadTarget>
+  <KC_RemoveTargetCryptosleepTarget>Conversion auto annulée : la cible est en cryosommeil.</KC_RemoveTargetCryptosleepTarget>
+  <KC_RemoveTargetHostileTarget>Conversion auto annulée : la cible ne doit pas être hostile.</KC_RemoveTargetHostileTarget>
+  <KC_RemoveTargetTargetHasSameIdeology>Conversion auto annulée : la cible a désormais la même idéologie.</KC_RemoveTargetTargetHasSameIdeology>
+  <KC_SettingsTitle>Keep Converting</KC_SettingsTitle>
+  <KC_SettingsTicksBetweenChecksLabel>Ticks entre les vérifications : {0}</KC_SettingsTicksBetweenChecksLabel>
+  <KC_SettingsTicksBetweenChecksDesc>(2500 = 1 heure en jeu, 60000 = 1 jour en jeu)</KC_SettingsTicksBetweenChecksDesc>
+  <KC_SettingsEnableMaxDistanceLabel>Limiter la distance pour la conversion auto</KC_SettingsEnableMaxDistanceLabel>
+  <KC_SettingsEnableMaxDistanceDesc>Si le guide moral est plus loin de la cible que la distance indiquée, il ignore l'action Convertir pour cette vérification. Cela évite que le guide moral traverse toute la carte pour convertir.</KC_SettingsEnableMaxDistanceDesc>
+  <KC_SettingsMaxDistanceLabel>Distance max de la cible pour la conversion auto (en cases) : {0}</KC_SettingsMaxDistanceLabel>
+  <KC_SettingsAllowWakeupLabel>Autoriser à réveiller la cible</KC_SettingsAllowWakeupLabel>
+  <KC_SettingsAllowWakeupDesc>Si décoché, le guide moral ne tentera pas de convertir la cible si elle dort.</KC_SettingsAllowWakeupDesc>
+  <KC_SettingsSkipWhenConversionRitualOffPenaltyLabel>Ignorer Convertir si le rituel de conversion est prêt</KC_SettingsSkipWhenConversionRitualOffPenaltyLabel>
+  <KC_SettingsSkipWhenConversionRitualOffPenaltyDesc>Le rituel de conversion a une période de pénalité de 20 jours après avoir été organisé. Cette option désactive la conversion auto quand le rituel de conversion n'est plus en pénalité. Notez que les rituels de conversion ne sont pas automatisés.</KC_SettingsSkipWhenConversionRitualOffPenaltyDesc>
+</LanguageData>

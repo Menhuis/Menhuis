@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Traduction FR - Mes mods</name>
+  <author>Menhuis</author>
+  <packageId>Menhuis.TraductionFR.MesMods</packageId>
+  <supportedVersions>
+    <li>1.5</li>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Traduction française des mods suivants (chaque traduction ne se charge que si le mod est actif) :
+
+- [GMT] Trading Spot
+- [MUS]捕鱼装饰 FishingDecorative
+- [NL] Facial Animation - WIP
+- [sbz] Fridge
+- [sbz] Neat Storage
+- Adaptive Storage Framework
+- BetaTraps
+- Better autocasting for Vanilla Psycasts Expanded
+- Better Workbench Management
+- Biomes! Core
+- Biomes! Prehistoric
+- Blood Animations
+- Camera+
+- Camping Tent
+- Character Editor
+- Compact Hediffs
+- Defensive Positions
+- Designator Shapes
+- Dinosauria
+- Dubs Mint Menus
+- Dubs Performance Analyzer
+- Dynamic Trade Interface
+- Everybody Gets One
+- Follow Me
+- Grazing Lands
+- GUILD FACTION ADD-ON - Isekai RPG Leveling
+- Gunplay
+- Harvest Organs Post Mortem Continued
+- Hospitality
+- HugsLib
+- Injured Carry
+- JecsTools
+- KanbanStockpile
+- Keep Converting
+- LWM's Deep Storage
+- Map Preview
+- Map Reroll (1.4/1.5)
+- Map Wide Orbital Trade Beacon
+- Meals On Wheels
+- Melee Animation
+- MinifyEverything
+- Mo'Events (Continued)
+- Monster Hunter RimWorld - Continued
+- Monster Hunter Rimworld Expansion
+- Numbers
+- OgreStack
+- Performance Optimizer
+- Pharmacist: Represcribed
+- Pick Up And Haul
+- Primitive Core
+- Primitive Floors (Continued)
+- Primitive Fridge
+- Primitive Tools
+- Primitive Workbenches
+- QualityBuilder
+- QualityBuilder Unofficial 1.6
+- Quarry
+- RandomPlus
+- Range Finder
+- Realistic Rooms Rewritten
+- Replace Stuff
+- Research Reinvented
+- Research Whatever
+- Romance On The Rim
+- RPG Dialog
+- RPG Style Inventory Revamped
+- RunAndGun - Continued
+- Search and Destroy (Continued)
+- Self Dyeing
+- Simple sidearms
+- SimpleCameraSetting
+- Sky Render-Valstrax
+- Smart Speed
+- Sometimes Raids Go Wrong
+- Stonecutting Extended
+- Tainted Renaming
+- TD Find Lib
+- Therapy
+- Tilled Soil
+- Trade Ships Drop Spot
+- Tribal Warrior Set!
+- Vanilla Apparel Expanded — Accessories
+- Vanilla Events Expanded
+- Vanilla Expanded Framework
+- Vanilla Factions Expanded - Tribals
+- Vanilla Fishing Expanded
+- Vanilla Hair Expanded
+- Vanilla Ideology Expanded - Memes and Structures
+- Vanilla Landmarks Expanded
+- Vanilla Plants Expanded
+- Vanilla Psycasts Expanded
+- Vanilla Textures Expanded
+- Vanilla Weapons Expanded
+- Walk the World
+- What's That Mod
+- While You're Up (with add-on for PUAH)
+- Xeva's Rimhair
+- Yayo's Animation (Continued)</description>
+  <loadAfter>
+    <li>Grizzlemethis.TradingSpot.RW</li>
+    <li>mingtuwuxiang.FishingDecorative</li>
+    <li>Nals.FacialAnimation</li>
+    <li>sbz.NeatStorageFridge</li>
+    <li>sbz.NeatStorage</li>
+    <li>adaptive.storage.framework</li>
+    <li>Dorely.BetaTraps</li>
+    <li>dev.tobot.vpe.betterautocast</li>
+    <li>falconne.BWM</li>
+    <li>BiomesTeam.BiomesCore</li>
+    <li>BiomesTeam.BiomesPrehistoric</li>
+    <li>Fuu.BloodAnimations</li>
+    <li>brrainz.cameraplus</li>
+    <li>Aoba.Tent</li>
+    <li>void.charactereditor</li>
+    <li>PeteTimesSix.CompactHediffs</li>
+    <li>UnlimitedHugs.DefensivePositions</li>
+    <li>Merthsoft.DesignatorShapes</li>
+    <li>spincrus.dinosauria</li>
+    <li>Dubwise.DubsMintMenus</li>
+    <li>Dubwise.DubsPerformanceAnalyzer.steam</li>
+    <li>zeracronius.dynamictradeinterface</li>
+    <li>Uuugggg.EverybodyGetsOne</li>
+    <li>Fluffy.FollowMe</li>
+    <li>avilmask.GrazingLands</li>
+    <li>Poupun.GuildFactionAddon</li>
+    <li>automatic.gunplay</li>
+    <li>Smuffle.HarvestOrgansPostMortem</li>
+    <li>Orion.Hospitality</li>
+    <li>UnlimitedHugs.HugsLib</li>
+    <li>Haecriver.InjuredCarry</li>
+    <li>jecrell.jecstools</li>
+    <li>ubergarm.kanbanstockpile</li>
+    <li>Linnun.KeepConverting</li>
+    <li>LWM.DeepStorage</li>
+    <li>m00nl1ght.MapPreview</li>
+    <li>TheRealLemon.MapReroll</li>
+    <li>Supes.MapWideOrbitalTradeBeacon</li>
+    <li>Uuugggg.MealsOnWheels</li>
+    <li>co.uk.epicguru.meleeanimation</li>
+    <li>erdelf.MinifyEverything</li>
+    <li>Mlie.MoEvents</li>
+    <li>BigBone87.MHRW</li>
+    <li>Hol.MHRWE</li>
+    <li>Mehni.Numbers</li>
+    <li>Ogre.OgreStack</li>
+    <li>Taranchuk.PerformanceOptimizer</li>
+    <li>Fluffy.Pharmacist</li>
+    <li>Mehni.PickUpAndHaul</li>
+    <li>PrimitiveCore.velcroboy333</li>
+    <li>zal.PrimitiveFloors</li>
+    <li>alt4s.PrimitiveFridge</li>
+    <li>PrimitiveTools.velcroboy333</li>
+    <li>PrimitiveProduction.velcroboy333</li>
+    <li>hatti.qualitybuilder</li>
+    <li>hatti.qualitybuilder</li>
+    <li>Ogliss.TheWhiteCrayon.Quarry</li>
+    <li>mastertea.RandomPlus</li>
+    <li>brrainz.rangefinder</li>
+    <li>Lucifer.RealisticRooms</li>
+    <li>Uuugggg.ReplaceStuff</li>
+    <li>PeteTimesSix.ResearchReinvented</li>
+    <li>avilmask.ResearchWhatever</li>
+    <li>telardo.RomanceOnTheRim</li>
+    <li>esvn.RPGDialog</li>
+    <li>Sandy.RPGStyleInventory.avilmask.Revamped</li>
+    <li>MemeGoddess.RunAndGun</li>
+    <li>MemeGoddess.SearchAndDestroy</li>
+    <li>avilmask.SelfDyeing</li>
+    <li>PeteTimesSix.SimpleSidearms</li>
+    <li>ray1203.SimpleCameraSetting</li>
+    <li>sanguo.giantcreatureframework.valstrax</li>
+    <li>sarg.smartspeed</li>
+    <li>marvinkosh.sometimesraidsgowrong</li>
+    <li>Scherub.StonecuttingExtended</li>
+    <li>Divinorium.TaintedRenaming</li>
+    <li>Uuugggg.TDFindLib</li>
+    <li>Orion.Therapy</li>
+    <li>GT.Sam.TilledSoil</li>
+    <li>smashphil.dropspot</li>
+    <li>Gunmar.TribalWarriorSet</li>
+    <li>VanillaExpanded.VAEAccessories</li>
+    <li>VanillaExpanded.VEE</li>
+    <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+    <li>OskarPotocki.VFE.Tribals</li>
+    <li>VanillaExpanded.VCEF</li>
+    <li>VanillaExpanded.VHE</li>
+    <li>VanillaExpanded.VMemesE</li>
+    <li>VanillaExpanded.VExplorationE</li>
+    <li>VanillaExpanded.VPlantsE</li>
+    <li>VanillaExpanded.VPsycastsE</li>
+    <li>VanillaExpanded.VTEXE</li>
+    <li>VanillaExpanded.VWE</li>
+    <li>addvans.WalkTheWorld</li>
+    <li>co.uk.epicguru.whatsthatmod</li>
+    <li>CodeOptimist.JobsOfOpportunity</li>
+    <li>Orion.XevaRimhair</li>
+    <li>com.yayo.yayoAni.continued</li>
+  </loadAfter>
+</ModMetaData>

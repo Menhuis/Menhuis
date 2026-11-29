@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_StoneBlocksBulkAny.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkAny.jobString>
+  <Make_StoneBlocksBulkAny.label>fabriquer des blocs de pierre quelconque x3</Make_StoneBlocksBulkAny.label>
+  <Make_StoneBlocksBulkAny.description>Tailler des morceaux de roche en blocs de pierre utilisables, en lot.</Make_StoneBlocksBulkAny.description>
+  <Make_StoneBlocksBulkSandstone.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkSandstone.jobString>
+  <Make_StoneBlocksBulkSandstone.label>fabriquer des blocs de grès x3</Make_StoneBlocksBulkSandstone.label>
+  <Make_StoneBlocksBulkSandstone.description>Taille des morceaux de grès en blocs utilisables, en lot.</Make_StoneBlocksBulkSandstone.description>
+  <Make_StoneBlocksBulkGranite.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkGranite.jobString>
+  <Make_StoneBlocksBulkGranite.label>fabriquer des blocs de granite x3</Make_StoneBlocksBulkGranite.label>
+  <Make_StoneBlocksBulkGranite.description>Taille des morceaux de granite en blocs utilisables, en lot.</Make_StoneBlocksBulkGranite.description>
+  <Make_StoneBlocksBulkLimestone.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkLimestone.jobString>
+  <Make_StoneBlocksBulkLimestone.label>fabriquer des blocs de calcaire x3</Make_StoneBlocksBulkLimestone.label>
+  <Make_StoneBlocksBulkLimestone.description>Taille des morceaux de calcaire en blocs utilisables, en lot.</Make_StoneBlocksBulkLimestone.description>
+  <Make_StoneBlocksBulkSlate.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkSlate.jobString>
+  <Make_StoneBlocksBulkSlate.label>fabriquer des blocs d'ardoise x3</Make_StoneBlocksBulkSlate.label>
+  <Make_StoneBlocksBulkSlate.description>Taille des morceaux d'ardoise en blocs utilisables, en lot.</Make_StoneBlocksBulkSlate.description>
+  <Make_StoneBlocksBulkMarble.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkMarble.jobString>
+  <Make_StoneBlocksBulkMarble.label>fabriquer des blocs de marbre x3</Make_StoneBlocksBulkMarble.label>
+  <Make_StoneBlocksBulkMarble.description>Taille des morceaux de marbre en blocs utilisables, en lot.</Make_StoneBlocksBulkMarble.description>
+</LanguageData>

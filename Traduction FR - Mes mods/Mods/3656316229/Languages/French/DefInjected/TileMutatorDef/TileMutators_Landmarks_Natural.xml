@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_MeteorCrater.label>cratère de météore</VEE_MeteorCrater.label>
+  <VEE_MeteorCrater.description>Un vaste site d'impact aux bords rocheux déchiquetés et au fond jonché de débris.</VEE_MeteorCrater.description>
+  <VEE_ResurgentCaldera.label>caldeira résurgente</VEE_ResurgentCaldera.label>
+  <VEE_ResurgentCaldera.description>Une ancienne zone d'effondrement volcanique aux parois de cratère abruptes, avec un dôme rocheux central et les échos d'éruptions passées.</VEE_ResurgentCaldera.description>
+  <VEE_CraterLake.label>lac de cratère</VEE_CraterLake.label>
+  <VEE_CraterLake.description>Un vaste anneau de parois rocheuses entoure un lac paisible d'un bleu profond.</VEE_CraterLake.description>
+  <VEE_ToxicCrater.label>cratère toxique</VEE_ToxicCrater.label>
+  <VEE_ToxicCrater.description>Un anneau de pierre dévasté entoure un bassin stagnant et nauséabond. L'eau brille faiblement...</VEE_ToxicCrater.description>
+  <VEE_Volcano.label>volcan</VEE_Volcano.label>
+  <VEE_Volcano.description>Des crêtes de pierre calcinées forment le bord d'une ancienne caldeira, dont le cœur rougeoie d'une fureur en fusion.</VEE_Volcano.description>
+  <VEE_CalmBasin.label>bassin calme</VEE_CalmBasin.label>
+  <VEE_CalmBasin.description>Un cratère large et peu profond rempli de sable fin et intact. Protégé du vent par son bord en pente, le bassin reste étrangement immobile.</VEE_CalmBasin.description>
+  <VEE_LoneIsland.label>île côtière détachée</VEE_LoneIsland.label>
+  <VEE_LoneIsland.description>Une grande île séparée du rivage.</VEE_LoneIsland.description>
+  <VEE_DetachedIceberg.label>iceberg détaché</VEE_DetachedIceberg.label>
+  <VEE_DetachedIceberg.description>Une masse de glace flottante, détachée de la banquise et assez éloignée du rivage.</VEE_DetachedIceberg.description>
+  <VEE_IceAndFire.label>glace et feu</VEE_IceAndFire.label>
+  <VEE_IceAndFire.description>Une masse de glace flottante avec un lac de lave actif à l'intérieur. On ne fait pas plus metal.</VEE_IceAndFire.description>
+  <VEE_LoneIslandWithLake.label>île de lac central</VEE_LoneIslandWithLake.label>
+  <VEE_LoneIslandWithLake.description>Une grande île séparée du rivage, avec un lac d'eau douce à l'intérieur.</VEE_LoneIslandWithLake.description>
+  <VEE_LoneIslandWithMountain.label>île résurgente</VEE_LoneIslandWithMountain.label>
+  <VEE_LoneIslandWithMountain.description>Une grande île séparée du rivage, avec un haut sommet en son centre.</VEE_LoneIslandWithMountain.description>
+  <VEE_CoralReef.label>récif corallien</VEE_CoralReef.label>
+  <VEE_CoralReef.description>Un grand atoll séparé du rivage, entouré d'un anneau de coraux.</VEE_CoralReef.description>
+  <VEE_SaltPlains.label>plaines salées</VEE_SaltPlains.label>
+  <VEE_SaltPlains.description>La surface asséchée d'une mer intérieure. Stérile et difficile à traverser.</VEE_SaltPlains.description>
+  <VEE_RockRidge.label>crête rocheuse</VEE_RockRidge.label>
+  <VEE_RockRidge.description>Une crête rocheuse qui coupe cette région en deux.</VEE_RockRidge.description>
+  <VEE_JaggedRocks.label>rochers déchiquetés</VEE_JaggedRocks.label>
+  <VEE_JaggedRocks.description>De fines crêtes rocheuses sillonnent cette région.</VEE_JaggedRocks.description>
+  <VEE_DryRiver.label>rivière asséchée</VEE_DryRiver.label>
+  <VEE_DryRiver.description>Une portion de cette rivière s'est asséchée, sans doute à cause du manque de précipitations en amont.</VEE_DryRiver.description>
+  <VEE_MangroveTerrain.label>zone humide côtière</VEE_MangroveTerrain.label>
+  <VEE_MangroveTerrain.description>De grandes mares d'eau saumâtre reliées entre elles dominent la zone.</VEE_MangroveTerrain.description>
+  <VEE_SerpentineCanyons.label>canyons sinueux</VEE_SerpentineCanyons.label>
+  <VEE_SerpentineCanyons.description>Des mouvements géologiques ont creusé plusieurs fissures profondes dans cette montagne.</VEE_SerpentineCanyons.description>
+  <VEE_DustBowl.label>bassin de poussière</VEE_DustBowl.label>
+  <VEE_DustBowl.description>Une terre désolée brûlée par le soleil, étouffée par la poussière et les vents secs. La végétation a presque disparu, et d'implacables tempêtes de sable rendent la survie rude et impitoyable.</VEE_DustBowl.description>
+  <VEE_SulfuricLake.label>lac sulfureux</VEE_SulfuricLake.label>
+  <VEE_SulfuricLake.description>Un lac volcanique stagnant à la forte odeur sulfureuse nauséabonde. L'eau est très légèrement toxique, mais le sol alentour est riche en nutriments et abrite une flore robuste qui tolère le soufre.</VEE_SulfuricLake.description>
+  <VEE_SulfuricRiver.label>rivière sulfureuse</VEE_SulfuricRiver.label>
+  <VEE_SulfuricRiver.description>Une rivière nauséabonde aux eaux acides chargées de soufre, aux berges brûlées et inhospitalières pour la plupart des formes de vie.</VEE_SulfuricRiver.description>
+  <VEE_BurnedForest.label>forêt brûlée</VEE_BurnedForest.label>
+  <VEE_BurnedForest.description>Une zone boisée récemment touchée par un violent incendie de forêt.</VEE_BurnedForest.description>
+  <VEE_FloodPlains.label>plaines inondables</VEE_FloodPlains.label>
+  <VEE_FloodPlains.description>Une étendue basse façonnée par les crues saisonnières, où des eaux riches en nutriments débordent régulièrement des berges puis se retirent, laissant un sol fertile derrière elles.</VEE_FloodPlains.description>
+  <VEE_ContaminatedReservoir.label>réservoir contaminé</VEE_ContaminatedReservoir.label>
+  <VEE_ContaminatedReservoir.description>Une étendue d'eau stagnante saturée de radiations persistantes, impropre à la boisson et à la pêche, aux rives hostiles à la vie.</VEE_ContaminatedReservoir.description>
+  <VEE_ContaminatedRiver.label>rivière contaminée</VEE_ContaminatedRiver.label>
+  <VEE_ContaminatedRiver.description>Un cours d'eau souillé par des radiations persistantes, qui propage la contamination en aval et rend ses eaux inutilisables.</VEE_ContaminatedRiver.description>
+  <VEE_ContaminatedCoast.label>côte contaminée</VEE_ContaminatedCoast.label>
+  <VEE_ContaminatedCoast.description>Une portion de littoral où des eaux irradiées viennent lécher la terre, empoisonnant les hauts-fonds et perturbant toute vie alentour.</VEE_ContaminatedCoast.description>
+  <VEE_QuicksandPits.label>fosses de sables mouvants</VEE_QuicksandPits.label>
+  <VEE_QuicksandPits.description>Cette région contient des mares de sables mouvants peu profonds qui gênent les déplacements.</VEE_QuicksandPits.description>
+  <VEE_DriftwoodShore.label>bois flotté</VEE_DriftwoodShore.label>
+  <VEE_DriftwoodShore.description>Une portion de côte jonchée de troncs blanchis et de bois brisé, déposés par les marées et les tempêtes venues de rivages lointains.</VEE_DriftwoodShore.description>
+  <VEE_AlluvialFan.label>cône alluvial</VEE_AlluvialFan.label>
+  <VEE_AlluvialFan.description>Un large épandage en éventail de sédiments riches, déposés là où l'eau d'une rivière ralentit et se disperse sur les terres.</VEE_AlluvialFan.description>
+  <VEE_RelictDelta.label>delta relique</VEE_RelictDelta.label>
+  <VEE_RelictDelta.description>Un éventail de chenaux asséchés et de dépôts de limon, façonné par une rivière qui se divisait et coulait ici il y a longtemps.</VEE_RelictDelta.description>
+  <VEE_StagnantRivulet.label>ruisseau stagnant</VEE_StagnantRivulet.label>
+  <VEE_StagnantRivulet.description>Une rivière lente où l'eau coule à peine, son cours encombré de limon et de mares peu profondes.</VEE_StagnantRivulet.description>
+  <VEE_AnimaSoils.label>sols d'anima</VEE_AnimaSoils.label>
+  <VEE_AnimaSoils.description>Cette zone contient un sol imprégné d'énergie d'anima latente, qui influence subtilement les plantes, les animaux et les esprits.</VEE_AnimaSoils.description>
+  <VEE_AnimaSoils_Coast.label>sols d'anima</VEE_AnimaSoils_Coast.label>
+  <VEE_AnimaSoils_Coast.description>Cette zone contient un sol imprégné d'énergie d'anima latente, qui influence subtilement les plantes, les animaux et les esprits.</VEE_AnimaSoils_Coast.description>
+  <VEE_JadeChunks.label>morceaux de jadéite</VEE_JadeChunks.label>
+  <VEE_JadeChunks.description>Cette zone contient de petits gisements de jadéite.</VEE_JadeChunks.description>
+  <VEE_AnimaFlora.label>flore d'anima</VEE_AnimaFlora.label>
+  <VEE_AnimaFlora.description>Cette région contient une forêt dense d'arbres d'anima et de petites pousses d'anima, qui résonnent discrètement d'énergie psychique. L'air semble attentif, comme si la terre elle-même écoutait.</VEE_AnimaFlora.description>
+  <VEE_AnimaFauna.label>faune d'anima</VEE_AnimaFauna.label>
+  <VEE_AnimaFauna.description>L'environnement paisible de la forêt d'anima attire des animaux touchés par l'anima.</VEE_AnimaFauna.description>
+  <VEE_JadeiteMountains.label>montagnes de jadéite</VEE_JadeiteMountains.label>
+  <VEE_JadeiteMountains.description>La pierre de cette région est un minéral riche en jade.</VEE_JadeiteMountains.description>
+  <VEE_StoneForest.label>forêt de pierre</VEE_StoneForest.label>
+  <VEE_StoneForest.description>Une étrange étendue de hautes flèches de pierre et de formations rocheuses déchiquetées, qui s'élèvent du sol comme des arbres géants pétrifiés.</VEE_StoneForest.description>
+  <VEE_GravelBeach.label>plage de galets</VEE_GravelBeach.label>
+  <VEE_GravelBeach.description>Un rivage rude de gravier et de pierres arrondies, où les vagues broient la roche contre la roche.</VEE_GravelBeach.description>
+  <VEE_Cenotes.label>cénotes</VEE_Cenotes.label>
+  <VEE_Cenotes.description>Un réseau épars de dolines profondes remplies d'eau, formées par l'effondrement de la pierre.</VEE_Cenotes.description>
+  <VEE_BasaltCape.label>cap de basalte</VEE_BasaltCape.label>
+  <VEE_BasaltCape.description>Un promontoire de basalte sombre, fracturé en colonnes acérées par d'anciennes coulées de lave. Riche en roches volcaniques.</VEE_BasaltCape.description>
+  <VEE_ObsidianChunks.label>morceaux d'obsidienne</VEE_ObsidianChunks.label>
+  <VEE_ObsidianChunks.description>Cette zone contient de petits morceaux d'obsidienne.</VEE_ObsidianChunks.description>
+  <VEE_RedDesert.label>désert rouge</VEE_RedDesert.label>
+  <VEE_RedDesert.description>Un vaste désert de sable riche en fer, teinté de rouge par la lente érosion d'une pierre ancienne.</VEE_RedDesert.description>
+  <VEE_RedDesertPlants.label>cactus du désert rouge</VEE_RedDesertPlants.label>
+  <VEE_RedDesertPlants.description>Cette région contient des cactus adaptés aux sables rouges.</VEE_RedDesertPlants.description>
+  <VEE_VolcanicSandDesert.label>désert de sable volcanique</VEE_VolcanicSandDesert.label>
+  <VEE_VolcanicSandDesert.description>Un désert aride de sable volcanique noir, né d'éruptions éteintes depuis longtemps.</VEE_VolcanicSandDesert.description>
+  <VEE_VolcanicSandDesertFlora.label>flore du sable volcanique</VEE_VolcanicSandDesertFlora.label>
+  <VEE_VolcanicSandDesertFlora.description>Cette région contient des cactus adaptés aux sables volcaniques, et pas d'herbe.</VEE_VolcanicSandDesertFlora.description>
+  <VEE_PermafrostBasin.label>bassin de pergélisol</VEE_PermafrostBasin.label>
+  <VEE_PermafrostBasin.description>Un bassin peu profond où le sol reste gelé en permanence sous une fine couche dégelée en surface.</VEE_PermafrostBasin.description>
+  <VEE_QuicksandDunes.label>dunes de sables mouvants</VEE_QuicksandDunes.label>
+  <VEE_QuicksandDunes.description>Une étendue aride de sable et de sables mouvants peu profonds qui gênent les déplacements. Cette zone est extrêmement inhospitalière.</VEE_QuicksandDunes.description>
+  <VEE_PebbleDunes.label>dunes de galets</VEE_PebbleDunes.label>
+  <VEE_PebbleDunes.description>Des dunes basses de galets arrondis, façonnées par le vent constant et le sol mouvant.</VEE_PebbleDunes.description>
+  <VEE_LittoralDunes.label>dunes littorales</VEE_LittoralDunes.label>
+  <VEE_LittoralDunes.description>Une bande de dunes fertiles façonnées par le vent le long du rivage, formées du sable apporté par la mer.</VEE_LittoralDunes.description>
+  <VEE_RisingWaters.label>montée des eaux</VEE_RisingWaters.label>
+  <VEE_RisingWaters.description>Une plaine côtière extrêmement plate où les marées remontent loin dans les terres. De grandes étendues sont régulièrement submergées.</VEE_RisingWaters.description>
+  <VEE_FleshPits.label>fosses de chair</VEE_FleshPits.label>
+  <VEE_FleshPits.description>Un réseau épars d'entrées de grottes anormales, menant à un royaume souterrain de chair palpitante et d'abominations grotesques.</VEE_FleshPits.description>
+  <VEE_IceSpires.label>flèches de glace</VEE_IceSpires.label>
+  <VEE_IceSpires.description>De hautes et fines colonnes de glace s'élèvent du sol gelé, façonnées par le vent et le froid extrême.</VEE_IceSpires.description>
+  <VEE_GlacialMoraine.label>moraine glaciaire</VEE_GlacialMoraine.label>
+  <VEE_GlacialMoraine.description>De longues crêtes de roche et de sédiments laissées par le recul des glaces. Le sol est irrégulier et instable, plein de mares d'eau de fonte glaciaire.</VEE_GlacialMoraine.description>
+  <VEE_TropicalBeach.label>plage tropicale</VEE_TropicalBeach.label>
+  <VEE_TropicalBeach.description>Une région côtière chaude façonnée par des marées régulières et des tempêtes saisonnières. Les plages de sable et les eaux peu profondes abritent une végétation dense le long du rivage.</VEE_TropicalBeach.description>
+  <VEE_TropicalBeachFlora.label>flore de plage tropicale</VEE_TropicalBeachFlora.label>
+  <VEE_TropicalBeachFlora.description>Cette région est riche en palmiers, dont des cacaoyers, des pandanus et des palmiers dattiers.</VEE_TropicalBeachFlora.description>
+  <VEE_Mossy.label>moussu</VEE_Mossy.label>
+  <VEE_Mossy.description>Cette zone contient de grandes parcelles de sol moussu.</VEE_Mossy.description>
+  <VEE_LaurelForest.label>forêt de lauriers</VEE_LaurelForest.label>
+  <VEE_LaurelForest.description>Une forêt dense à feuilles persistantes qui prospère dans un climat doux et une humidité constante. Les arbres à larges feuilles captent l'humidité des nuages, gardant le sol ombragé et humide toute l'année.</VEE_LaurelForest.description>
+  <VEE_Moor.label>lande</VEE_Moor.label>
+  <VEE_Moor.description>Un paysage ouvert et venteux d'arbustes bas et d'herbes poussant sur un sol détrempé. Le sol est tourbeux et irrégulier, façonné par une exposition constante et un mauvais drainage.</VEE_Moor.description>
+  <VEE_MoorFlora.label>plantes de lande</VEE_MoorFlora.label>
+  <VEE_MoorFlora.description>Cette région est riche en arbustes bas et robustes et en herbes, mêlés à des pins tordus et noueux, tous adaptés au sol acide et détrempé et au vent constant.</VEE_MoorFlora.description>
+  <VEE_LushLavaFields.label>champs de lave luxuriants</VEE_LushLavaFields.label>
+  <VEE_LushLavaFields.description>D'anciennes coulées de lave fissurées et de la roche refroidie abritent désormais une végétation dense. La chaleur persiste sous la surface, créant un étrange paysage où la vie s'étend sur la pierre noire.</VEE_LushLavaFields.description>
+  <VEE_FirewoodTrees.label>arbres à bois de chauffage</VEE_FirewoodTrees.label>
+  <VEE_FirewoodTrees.description>Cette région est riche en arbres à bois de chauffage, adaptés au terrain volcanique fertile.</VEE_FirewoodTrees.description>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_WickerManBurningBehaviour.spectatorFilter.description>Les spectateurs doivent accepter d'assister au bûcher de l'homme d'osier.</VME_WickerManBurningBehaviour.spectatorFilter.description>
+  <VME_WickerManBurningBehaviour.roles.0.label>inquisiteur</VME_WickerManBurningBehaviour.roles.0.label>
+  <VME_WickerManBurningBehaviour.roles.1.label>prisonnier</VME_WickerManBurningBehaviour.roles.1.label>
+  <VME_WickerManBurningBehaviour.roles.1.missingDesc>un prisonnier</VME_WickerManBurningBehaviour.roles.1.missingDesc>
+</LanguageData>

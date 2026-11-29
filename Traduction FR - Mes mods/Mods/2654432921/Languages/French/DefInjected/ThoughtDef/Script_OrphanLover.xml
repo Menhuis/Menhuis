@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RotR_OLRecruitedMood.stages.0.label>bras ouverts</RotR_OLRecruitedMood.stages.0.label>
+  <RotR_OLRecruitedMood.stages.0.description>Cette colonie, ce sanctuaire, est l'endroit où nos chagrins passés peuvent enfin reposer.</RotR_OLRecruitedMood.stages.0.description>
+  <RotR_OLHostedMood.stages.0.label>un havre éphémère</RotR_OLHostedMood.stages.0.label>
+  <RotR_OLHostedMood.stages.0.description>Ce refuge temporaire nous offre un rare moment de paix et de sécurité. C'est un sentiment doux-amer, sachant que nous devrons bientôt partir.</RotR_OLHostedMood.stages.0.description>
+  <RotR_OLRejectedMood.stages.0.label>refoulé</RotR_OLRejectedMood.stages.0.label>
+  <RotR_OLRejectedMood.stages.0.description>Devant les portes closes, le rejet fait mal, écho familier de la solitude de notre voyage.</RotR_OLRejectedMood.stages.0.description>
+</LanguageData>

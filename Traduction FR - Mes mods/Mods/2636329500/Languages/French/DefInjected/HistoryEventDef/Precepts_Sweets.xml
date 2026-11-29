@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_AteSimpleDessert.label>a mangé un dessert simple</VME_AteSimpleDessert.label>
+  <VME_AteFineDessert.label>a mangé un dessert raffiné</VME_AteFineDessert.label>
+  <VME_AteLavishDessert.label>a mangé un dessert fastueux</VME_AteLavishDessert.label>
+  <VME_AteGourmetDessert.label>a mangé un dessert gastronomique</VME_AteGourmetDessert.label>
+  <VME_AteChocolateSweetTeeth.label>a mangé du chocolat</VME_AteChocolateSweetTeeth.label>
+</LanguageData>

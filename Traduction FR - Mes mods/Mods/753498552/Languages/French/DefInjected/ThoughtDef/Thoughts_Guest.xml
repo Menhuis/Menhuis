@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GuestClaimedBed.stages.0.label>lit gratuit</GuestClaimedBed.stages.0.label>
+  <GuestClaimedBed.stages.0.description>Mon lit était gratuit, je ne peux pas me plaindre.</GuestClaimedBed.stages.0.description>
+  <GuestClaimedBed.stages.1.label>lit extrêmement surfacturé</GuestClaimedBed.stages.1.label>
+  <GuestClaimedBed.stages.1.description>Mon lit était absurdement plus cher que ce qu'il vaut.</GuestClaimedBed.stages.1.description>
+  <GuestClaimedBed.stages.2.label>lit surfacturé</GuestClaimedBed.stages.2.label>
+  <GuestClaimedBed.stages.2.description>Mon lit était bien trop cher pour ce qu'il vaut.</GuestClaimedBed.stages.2.description>
+  <GuestClaimedBed.stages.3.label>lit minable</GuestClaimedBed.stages.3.label>
+  <GuestClaimedBed.stages.3.description>Mon lit ne valait pas son prix.</GuestClaimedBed.stages.3.description>
+  <GuestClaimedBed.stages.4.label>lit au prix correct</GuestClaimedBed.stages.4.label>
+  <GuestClaimedBed.stages.4.description>Le prix des lits est correct ici.</GuestClaimedBed.stages.4.description>
+  <GuestClaimedBed.stages.5.label>lit avantageux</GuestClaimedBed.stages.5.label>
+  <GuestClaimedBed.stages.5.description>Mon lit était une bonne affaire.</GuestClaimedBed.stages.5.description>
+  <GuestClaimedBed.stages.6.label>lit très avantageux</GuestClaimedBed.stages.6.label>
+  <GuestClaimedBed.stages.6.description>Mon lit était une excellente affaire !</GuestClaimedBed.stages.6.description>
+</LanguageData>

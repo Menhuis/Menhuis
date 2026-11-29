@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GuildFaction_DuelistTemp.label>duelliste de la guilde</GuildFaction_DuelistTemp.label>
+  <GuildFaction_DuelistTemp.description>Un aventurier solitaire qui défie la colonie pour prouver sa valeur. Utilisé en interne pour les duels de recrutement de la Guilde.</GuildFaction_DuelistTemp.description>
+  <GuildFaction_DuelistTemp.pawnSingular>duelliste</GuildFaction_DuelistTemp.pawnSingular>
+  <GuildFaction_DuelistTemp.pawnsPlural>duellistes</GuildFaction_DuelistTemp.pawnsPlural>
+</LanguageData>

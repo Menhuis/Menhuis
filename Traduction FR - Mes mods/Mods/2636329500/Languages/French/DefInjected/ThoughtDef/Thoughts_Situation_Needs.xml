@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_NeedAnonymity.stages.0.label>anonymat violé</VME_NeedAnonymity.stages.0.label>
+  <VME_NeedAnonymity.stages.0.description>Ils savent tout, je suis un livre ouvert, totalement vulnérable et sans la moindre nuance.</VME_NeedAnonymity.stages.0.description>
+  <VME_NeedAnonymity.stages.1.label>anonymat compromis</VME_NeedAnonymity.stages.1.label>
+  <VME_NeedAnonymity.stages.1.description>Mon identité a été gravement compromise, j'ai tellement honte de l'attention que j'ai attirée sur moi.</VME_NeedAnonymity.stages.1.description>
+  <VME_NeedAnonymity.stages.2.label>anonymat menacé</VME_NeedAnonymity.stages.2.label>
+  <VME_NeedAnonymity.stages.2.description>Ça ne peut pas continuer, si je persiste dans ce comportement, je serai démasqué.</VME_NeedAnonymity.stages.2.description>
+  <VME_NeedAnonymity.stages.3.label>totalement anonyme</VME_NeedAnonymity.stages.3.label>
+  <VME_NeedAnonymity.stages.3.description>Je me sens tellement plus à l'aise comme ça. Je ne crois même pas qu'ils connaissent mon nom ou mon visage.</VME_NeedAnonymity.stages.3.description>
+</LanguageData>

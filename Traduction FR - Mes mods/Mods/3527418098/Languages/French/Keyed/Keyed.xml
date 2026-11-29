@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Fluffy.Pharmacist.Population.Colonist.Desc>Membres libres de votre colonie.</Fluffy.Pharmacist.Population.Colonist.Desc>
+  <Fluffy.Pharmacist.Population.Prisoner.Desc>Prisonniers de votre colonie, quelle que soit leur faction.</Fluffy.Pharmacist.Population.Prisoner.Desc>
+  <Fluffy.Pharmacist.Population.Slave>Esclaves</Fluffy.Pharmacist.Population.Slave>
+  <Fluffy.Pharmacist.Population.Slave.Desc>Membres asservis de votre colonie.</Fluffy.Pharmacist.Population.Slave.Desc>
+  <Fluffy.Pharmacist.Population.Animal.Desc>Animaux apprivoisés par votre colonie.</Fluffy.Pharmacist.Population.Animal.Desc>
+  <Fluffy.Pharmacist.Population.Entity>Entités</Fluffy.Pharmacist.Population.Entity>
+  <Fluffy.Pharmacist.Population.Entity.Desc>Entités anormales et leurs variantes.</Fluffy.Pharmacist.Population.Entity.Desc>
+  <Fluffy.Pharmacist.Population.Guest.Desc>Tout ce qui ne rentre dans aucune autre catégorie, comme les invités ou la faune, utilisera ces règles.</Fluffy.Pharmacist.Population.Guest.Desc>
+  <Fluffy.Pharmacist.Severity.LongTerm>Affections en cours</Fluffy.Pharmacist.Severity.LongTerm>
+  <Fluffy.Pharmacist.Severity.LongTerm.Tip>Maladies non urgentes qui nécessitent des soins réguliers, comme la pourriture du sang et les vers intestinaux. Inclut aussi les affections chroniques comme l'asthme.</Fluffy.Pharmacist.Severity.LongTerm.Tip>
+  <Fluffy.Pharmacist.SearchRadius>Rayon de recherche : {0}</Fluffy.Pharmacist.SearchRadius>
+  <Fluffy.Pharmacist.SearchRadius.Tip>Les médecins ne chercheront des médicaments que dans ce rayon. S'ils n'en trouvent pas, ils utiliseront seulement ce qu'ils ont dans leur inventaire.</Fluffy.Pharmacist.SearchRadius.Tip>
+  <Fluffy.Pharmacist.SearchRadius.Unlimited>Illimité</Fluffy.Pharmacist.SearchRadius.Unlimited>
+</LanguageData>

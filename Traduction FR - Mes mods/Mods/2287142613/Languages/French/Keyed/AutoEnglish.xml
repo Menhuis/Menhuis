@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <KS.StackRefillThreshold>Seuil de réapprovisionnement {0} %</KS.StackRefillThreshold>
+  <KS.SimilarStackLimit>Piles similaires {0}</KS.SimilarStackLimit>
+  <KS.SimilarStackLimitOff>Piles similaires DÉSACTIVÉ</KS.SimilarStackLimitOff>
+  <KS.ReservedSimilarStackChecking>Vérifier les piles similaires réservées</KS.ReservedSimilarStackChecking>
+  <KS.ReservedSimilarStackCheckingTip>Si activé, analyse les tâches de transport réservées à la recherche de piles similaires pour réduire les transports redondants. Avec un processeur lent ou une très grande colonie, vous pouvez le désactiver pour gagner un peu de performance, mais vous verrez alors des transports en trop. Par défaut : activé.</KS.ReservedSimilarStackCheckingTip>
+  <KS.ConsiderDifferentMaterialSimilar>Considérer comme similaires les objets non empilables de matériaux différents</KS.ConsiderDifferentMaterialSimilar>
+  <KS.ConsiderDifferentMaterialSimilarTip>Si activé, des chapeaux melon faits de matériaux différents, par exemple, sont considérés comme similaires pour la limite de piles similaires. REMARQUE : ne s'applique qu'aux objets non empilables comme les vêtements et les armes, donc *pas* aux piles de viandes différentes. Par défaut : activé</KS.ConsiderDifferentMaterialSimilarTip>
+  <KS.PreventPickUpAndHaulOverHauling>Empêcher les transports en trop de PickUpAndHaul</KS.PreventPickUpAndHaulOverHauling>
+  <KS.PreventPickUpAndHaulOverHaulingTip>Si activé et si le mod PUAH est détecté, toutes les tâches de transport vers une zone de stockage avec limite de piles similaires utiliseront à la place les tâches vanilla HaulToStorage pour éviter les transports en trop. PUAH ne gère pas correctement les réservations, c'est donc la meilleure solution pour l'instant, recommandée pour une meilleure expérience. REMARQUE : redémarrage nécessaire si vous changez ce réglage. Par défaut : activé</KS.PreventPickUpAndHaulOverHaulingTip>
+</LanguageData>

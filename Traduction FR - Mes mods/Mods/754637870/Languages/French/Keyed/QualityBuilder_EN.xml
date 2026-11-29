@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <QualityBuilder>QualityBuilder</QualityBuilder>
+  <QualityBuilderCommand.Label>Construction de qualité</QualityBuilderCommand.Label>
+  <QualityBuilderOn.Label>Activer la construction de qualité</QualityBuilderOn.Label>
+  <QualityBuilderOn.Desc>Qualité actuelle : {0}. Réserver les bâtiments aux ouvriers compétents</QualityBuilderOn.Desc>
+  <QualityBuilderOff.Label>Désactiver la construction de qualité</QualityBuilderOff.Label>
+  <QualityBuilderOff.Desc>Qualité actuelle : {0}. Ne plus réserver les bâtiments aux ouvriers compétents</QualityBuilderOff.Desc>
+  <QualityBuilder.SelectedSettings>Réglages sélectionnés</QualityBuilder.SelectedSettings>
+  <QualityBuilder.CurrentMap>Carte actuelle</QualityBuilder.CurrentMap>
+  <QualityBuilder.Global>Réglages par défaut</QualityBuilder.Global>
+  <QualityBuilder.EnableByDefault>Activer QualityBuilder par défaut</QualityBuilder.EnableByDefault>
+  <QualityBuilder.IgnoreAtSkill>Ignorer QualityBuilder à partir de la compétence {0}</QualityBuilder.IgnoreAtSkill>
+  <QualityBuilder.MinQuality>Qualité minimale par défaut</QualityBuilder.MinQuality>
+  <QualityBuilder.OverrideBestBuilder>Remplacer le meilleur bâtisseur par</QualityBuilder.OverrideBestBuilder>
+</LanguageData>

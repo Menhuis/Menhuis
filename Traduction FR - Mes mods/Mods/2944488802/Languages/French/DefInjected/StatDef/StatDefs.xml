@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AM_GrappleRadius.label>Distance max du lasso</AM_GrappleRadius.label>
+  <AM_GrappleRadius.description>La distance maximale à laquelle ce pion peut prendre un ennemi au lasso.\nDépend du type de lasso équipé.</AM_GrappleRadius.description>
+  <AM_Lethality.label>Létalité au corps à corps</AM_Lethality.label>
+  <AM_Lethality.description>La létalité de ce pion lors des exécutions. Cette valeur représente la chance de tuer lors des animations d'exécution, y compris en gagnant un duel.</AM_Lethality.description>
+  <AM_DuelAbility.label>Capacité en duel</AM_DuelAbility.label>
+  <AM_DuelAbility.description>L'efficacité de ce pion en duel au corps à corps. Cette valeur est comparée à celle de l'adversaire et influence le résultat du duel.</AM_DuelAbility.description>
+  <AM_GrappleCooldown.label>Recharge du lasso</AM_GrappleCooldown.label>
+  <AM_GrappleCooldown.description>Le temps de recharge, en secondes, entre deux utilisations du lasso. Dépend du type de lasso et de l'état de santé du pion.</AM_GrappleCooldown.description>
+  <AM_ExecutionCooldown.label>Recharge d'exécution</AM_ExecutionCooldown.label>
+  <AM_ExecutionCooldown.description>Le temps de recharge, en secondes, entre deux exécutions au corps à corps. Dépend de la compétence de corps à corps du pion et d'autres facteurs.</AM_ExecutionCooldown.description>
+  <AM_GrappleSpeed.label>Vitesse de traction du lasso</AM_GrappleSpeed.label>
+  <AM_GrappleSpeed.description>La vitesse à laquelle le lasso attrape puis ramène un ennemi.\nDes valeurs élevées réduisent le temps pour attraper et tirer la cible à portée de corps à corps.\nCe n'est PAS la recharge du lasso.</AM_GrappleSpeed.description>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Leader_Godlike.label>divin</VME_Leader_Godlike.label>
+  <VME_Leader_Godlike.description>Notre chef doit être exalté comme un dieu.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - L'opinion envers le chef dépend de la certitude de chacun dans son idéoreligion.</VME_Leader_Godlike.description>
+  <VME_Leader_BestCrafter.label>meilleur artisan</VME_Leader_BestCrafter.label>
+  <VME_Leader_BestCrafter.description>Notre artisan le plus doué est notre chef.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Le rôle de chef sera régulièrement attribué de force au meilleur artisan de la colonie (ne fonctionne que si l'idéologie est l'idéologie principale).</VME_Leader_BestCrafter.description>
+  <VME_Leader_BestFighter.label>meilleur combattant</VME_Leader_BestFighter.label>
+  <VME_Leader_BestFighter.description>Notre combattant le plus doué sera notre chef.</VME_Leader_BestFighter.description>
+  <VME_Leader_Three.label>trois</VME_Leader_Three.label>
+  <VME_Leader_Three.description>Nous devrions placer notre confiance entre les mains de quelques-uns plutôt que d'un seul.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Jusqu'à trois personnes peuvent être désignées chefs.</VME_Leader_Three.description>
+  <VME_Leader_Moralist.label>moraliste</VME_Leader_Moralist.label>
+  <VME_Leader_Moralist.description>Notre chef est aussi un guide moral.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Le chef de la colonie peut aussi utiliser les capacités de moraliste.</VME_Leader_Moralist.description>
+</LanguageData>

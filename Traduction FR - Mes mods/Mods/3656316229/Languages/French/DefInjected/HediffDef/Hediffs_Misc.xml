@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_ColossalFauna.label>animal colossal</VEE_ColossalFauna.label>
+  <VEE_ColossalFauna.description>Cet animal est plus grand que d'habitude.</VEE_ColossalFauna.description>
+  <VEE_Microfauna.label>microfaune</VEE_Microfauna.label>
+  <VEE_Microfauna.description>Cet animal est plus petit que d'habitude.</VEE_Microfauna.description>
+  <VEE_RottenStench.label>puanteur putride</VEE_RottenStench.label>
+  <VEE_RottenStench.description>Des vapeurs âcres s'échappent du sol, recouvrant la zone d'une odeur infecte qui brûle les poumons et gâche l'humeur.</VEE_RottenStench.description>
+  <VEE_DustStorm.label>affecté par une tempête de poussière</VEE_DustStorm.label>
+  <VEE_DustStorm.description>Une tempête de poussière rend la vision pratiquement impossible dans cette région.</VEE_DustStorm.description>
+  <VEE_QuicksandHediff.label>traverse des sables mouvants</VEE_QuicksandHediff.label>
+  <VEE_QuicksandHediff.description>Se déplace dans des sables mouvants. Réduit fortement la vitesse de déplacement.</VEE_QuicksandHediff.description>
+  <VEE_AnimaPearlsHediff.label>sensibilité psychique accrue</VEE_AnimaPearlsHediff.label>
+  <VEE_AnimaPearlsHediff.description>Manger des perles d'anima a légèrement augmenté la sensibilité psychique.</VEE_AnimaPearlsHediff.description>
+</LanguageData>

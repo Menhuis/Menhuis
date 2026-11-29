@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_Plant_TreeOak_Auburn.label>chêne auburn</VEE_Plant_TreeOak_Auburn.label>
+  <VEE_Plant_TreeOak_Auburn.description>Un arbre à bois dur. Les chênes poussent lentement, mais leur bois est si solide que « chêne » est synonyme de force dans de nombreuses cultures.</VEE_Plant_TreeOak_Auburn.description>
+  <VEE_Plant_TreePoplar_Auburn.label>peuplier auburn</VEE_Plant_TreePoplar_Auburn.label>
+  <VEE_Plant_TreePoplar_Auburn.description>Un arbre à bois tendre qui pousse très vite. Malheureusement, son bois est faible et fournit moins de matière utile que les feuillus durs.</VEE_Plant_TreePoplar_Auburn.description>
+  <VEE_Plant_TreeBirch_Auburn.label>bouleau auburn</VEE_Plant_TreeBirch_Auburn.label>
+  <VEE_Plant_TreeBirch_Auburn.description>Un arbre des biomes tempérés connu pour son écorce fine, blanche et semblable à du papier.</VEE_Plant_TreeBirch_Auburn.description>
+  <VEE_Plant_TreeMaple_Auburn.label>érable auburn</VEE_Plant_TreeMaple_Auburn.label>
+  <VEE_Plant_TreeMaple_Auburn.description>Un arbre commun de taille moyenne, facile à reconnaître à sa feuille à trois pointes.</VEE_Plant_TreeMaple_Auburn.description>
+  <VEE_Plant_ScrewPine.label>pandanus</VEE_Plant_ScrewPine.label>
+  <VEE_Plant_ScrewPine.description>Un arbre côtier robuste aux feuilles en spirale et aux racines apparentes, adapté au vent, au sel et au sable mouvant.</VEE_Plant_ScrewPine.description>
+  <VEE_Plant_ScrewPine_ChoppedStump.label>souche coupée</VEE_Plant_ScrewPine_ChoppedStump.label>
+  <VEE_Plant_ScrewPine_ChoppedStump.description>Une souche laissée après l'abattage d'un pandanus. Elle peut être extraite mais fournit très peu de bois utilisable. Laissée dehors, elle se détériore avec le temps.</VEE_Plant_ScrewPine_ChoppedStump.description>
+  <VEE_Plant_ScrewPine_SmashedStump.label>souche brisée</VEE_Plant_ScrewPine_SmashedStump.label>
+  <VEE_Plant_ScrewPine_SmashedStump.description>Les restes d'un pandanus détruit par des dégâts. C'est moche. La souche peut être extraite mais fournit très peu de bois utilisable. Laissée dehors, elle se détériore avec le temps.</VEE_Plant_ScrewPine_SmashedStump.description>
+  <VEE_Plant_DatePalm.label>palmier dattier</VEE_Plant_DatePalm.label>
+  <VEE_Plant_DatePalm.description>Un grand palmier qui prospère sur les côtes chaudes et porte des grappes de fruits sucrés et énergétiques. Ses racines profondes et son tronc souple l'aident à résister aux embruns et aux vents côtiers.</VEE_Plant_DatePalm.description>
+  <VEE_Plant_Laurel.label>laurier</VEE_Plant_Laurel.label>
+  <VEE_Plant_Laurel.description>Un feuillu à feuillage persistant, dense et aux feuilles aromatiques, bien adapté aux climats doux et humides.</VEE_Plant_Laurel.description>
+  <VEE_Plant_LaurelTree_ChoppedStump.label>souche coupée</VEE_Plant_LaurelTree_ChoppedStump.label>
+  <VEE_Plant_LaurelTree_ChoppedStump.description>Une souche laissée après l'abattage d'un laurier. Elle peut être extraite mais fournit très peu de bois utilisable. Laissée dehors, elle se détériore avec le temps.</VEE_Plant_LaurelTree_ChoppedStump.description>
+  <VEE_Plant_LaurelTree_SmashedStump.label>souche brisée</VEE_Plant_LaurelTree_SmashedStump.label>
+  <VEE_Plant_LaurelTree_SmashedStump.description>Les restes d'un laurier détruit par des dégâts. C'est moche. La souche peut être extraite mais fournit très peu de bois utilisable. Laissée dehors, elle se détériore avec le temps.</VEE_Plant_LaurelTree_SmashedStump.description>
+  <VEE_Plant_GnarledPine.label>pin noueux</VEE_Plant_GnarledPine.label>
+  <VEE_Plant_GnarledPine.description>Un pin tordu et usé par le vent et un sol pauvre. Ses branches noueuses et ses aiguilles clairsemées lui donnent un aspect rude et endurant.</VEE_Plant_GnarledPine.description>
+  <VEE_Plant_Firewood.label>arbre à bois de chauffage</VEE_Plant_Firewood.label>
+  <VEE_Plant_Firewood.description>Un arbre robuste adapté aux sols volcaniques. C'est l'une des premières plantes à coloniser la lave refroidie, aidant la vie à revenir sur la pierre noire.</VEE_Plant_Firewood.description>
+  <VEE_Plant_Firewood_ChoppedStump.label>souche coupée</VEE_Plant_Firewood_ChoppedStump.label>
+  <VEE_Plant_Firewood_ChoppedStump.description>Une souche laissée après l'abattage d'un arbre à bois de chauffage. Elle peut être extraite mais fournit très peu de bois utilisable. Laissée dehors, elle se détériore avec le temps.</VEE_Plant_Firewood_ChoppedStump.description>
+  <VEE_Plant_Firewood_SmashedStump.label>souche brisée</VEE_Plant_Firewood_SmashedStump.label>
+  <VEE_Plant_Firewood_SmashedStump.description>Les restes d'un arbre à bois de chauffage détruit par des dégâts. C'est moche. La souche peut être extraite mais fournit très peu de bois utilisable. Laissée dehors, elle se détériore avec le temps.</VEE_Plant_Firewood_SmashedStump.description>
+</LanguageData>

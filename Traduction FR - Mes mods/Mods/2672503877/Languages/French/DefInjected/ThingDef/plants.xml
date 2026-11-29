@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Plant_MHBlueMushroom.label>champignon bleu</Plant_MHBlueMushroom.label>
+  <Plant_MHBlueMushroom.description>Un champignon imprégné d'effets fortifiants. Utilisé dans les objets de soin.</Plant_MHBlueMushroom.description>
+  <Plant_MHChillshroom.label>champi frais</Plant_MHChillshroom.label>
+  <Plant_MHChillshroom.description>Ce champignon est l'ingrédient principal des boissons fraîches.</Plant_MHChillshroom.description>
+  <BlueMushroom.label>champignon bleu</BlueMushroom.label>
+  <BlueMushroom.description>Un champignon imprégné d'effets fortifiants. Utilisé dans les objets de soin.</BlueMushroom.description>
+  <Chillshroom.label>champi frais</Chillshroom.label>
+  <Chillshroom.description>Ce champignon est l'ingrédient principal des boissons fraîches.</Chillshroom.description>
+  <Plant_AdamantSeed.label>graine d'armure</Plant_AdamantSeed.label>
+  <Plant_AdamantSeed.description>Augmente temporairement la défense une fois ingérée en durcissant les tissus.</Plant_AdamantSeed.description>
+  <Plant_MightSeed.label>graine de puissance</Plant_MightSeed.label>
+  <Plant_MightSeed.description>Renforce temporairement les attaques une fois ingérée en améliorant le flux d'énergie.</Plant_MightSeed.description>
+  <AdamantSeed.label>graine d'armure</AdamantSeed.label>
+  <AdamantSeed.description>Augmente temporairement la défense une fois ingérée en durcissant les tissus.</AdamantSeed.description>
+  <MightSeed.label>graine de puissance</MightSeed.label>
+  <MightSeed.description>Renforce temporairement les attaques une fois ingérée en améliorant le flux d'énergie.</MightSeed.description>
+  <Plant_Nullberry.label>baie nulle</Plant_Nullberry.label>
+  <Plant_Nullberry.description>Une baie mystérieuse qui guérit diverses altérations.</Plant_Nullberry.description>
+  <Nullberry.label>baie nulle</Nullberry.label>
+  <Nullberry.description>Une baie mystérieuse qui guérit diverses altérations.</Nullberry.description>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Shield_BaseMeleeBlockChance.label>multiplicateur de chance de blocage au corps à corps</Shield_BaseMeleeBlockChance.label>
+  <Shield_BaseMeleeBlockChance.description>La chance de blocage au corps à corps du porteur du bouclier est multipliée par cette valeur. Plus c'est élevé, mieux c'est.</Shield_BaseMeleeBlockChance.description>
+  <Shield_BaseRangedBlockChance.label>multiplicateur de chance de blocage à distance</Shield_BaseRangedBlockChance.label>
+  <Shield_BaseRangedBlockChance.description>La chance de blocage à distance du porteur du bouclier est multipliée par cette valeur. Plus c'est élevé, mieux c'est.</Shield_BaseRangedBlockChance.description>
+  <Shield_DamageAbsorbed.label>absorption des dégâts</Shield_DamageAbsorbed.label>
+  <Shield_DamageAbsorbed.description>Pourcentage des dégâts d'une attaque bloquée absorbé par les points de vie du bouclier. Remarque : une attaque bloquée n'inflige aucun dégât au porteur du bouclier.</Shield_DamageAbsorbed.description>
+  <MeleeShieldBlockChance.label>chance de blocage au bouclier au corps à corps</MeleeShieldBlockChance.label>
+  <MeleeShieldBlockChance.description>Chance de bloquer avec un bouclier une attaque au corps à corps qui aurait sinon touché.</MeleeShieldBlockChance.description>
+  <RangedShieldBlockChance.label>chance de blocage au bouclier à distance</RangedShieldBlockChance.label>
+  <RangedShieldBlockChance.description>Chance de bloquer avec un bouclier une attaque à distance qui aurait sinon touché.</RangedShieldBlockChance.description>
+</LanguageData>

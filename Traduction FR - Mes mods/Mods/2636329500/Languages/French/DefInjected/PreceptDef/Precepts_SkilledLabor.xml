@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_SkilledLabor_Slow.label>lent</VME_SkilledLabor_Slow.label>
+  <VME_SkilledLabor_Slow.description>Le travail qualifié est méticuleux et long, mieux vaut se concentrer ailleurs.</VME_SkilledLabor_Slow.description>
+  <VME_SkilledLabor_Relaxed.label>posé</VME_SkilledLabor_Relaxed.label>
+  <VME_SkilledLabor_Relaxed.description>Le travail qualifié doit être abordé avec soin et patience.</VME_SkilledLabor_Relaxed.description>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RoundedRectangles.label>Rectangles arrondis</RoundedRectangles.label>
+  <RoundedRectangles.description>Contours et remplissages de rectangles arrondis avec rayon des coins réglable.</RoundedRectangles.description>
+  <Grids.label>Grilles</Grids.label>
+  <Grids.description>Grilles.</Grids.description>
+  <Grids_Inverse.label>Grilles inversées</Grids_Inverse.label>
+  <Grids_Inverse.description>Grilles inversées.</Grids_Inverse.description>
+  <Octagons.label>Octogones</Octagons.label>
+  <Arcs.label>Arcs</Arcs.label>
+  <Checkerboards.label>Damiers</Checkerboards.label>
+  <Pentagons.label>Pentagones</Pentagons.label>
+  <Hexagons.label>Hexagones</Hexagons.label>
+  <CustomPolygons.label>Polygones personnalisés</CustomPolygons.label>
+  <Grids_Input.label>Grilles de taille personnalisée</Grids_Input.label>
+  <Grids_Input.description>Grilles de taille personnalisée</Grids_Input.description>
+  <Grids_Inverse_Input.label>Grilles inversées de taille personnalisée</Grids_Inverse_Input.label>
+  <Grids_Inverse_Input.description>Grilles inversées de taille personnalisée</Grids_Inverse_Input.description>
+</LanguageData>

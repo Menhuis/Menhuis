@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_Mindcontrol.label>contrôle mental</VPE_Mindcontrol.label>
+  <VPE_Mindcontrol.description>Domine psychiquement une cible pendant une courte durée, selon sa sensibilité psychique, donnant au lanceur un second corps. Mais il est difficile d'être deux personnes à la fois.</VPE_Mindcontrol.description>
+  <VPE_PsychicGuidance.label>guidage psychique</VPE_PsychicGuidance.label>
+  <VPE_PsychicGuidance.description>Affaiblit la vue, l'ouïe, les déplacements et la manipulation du lanceur en échange d'une surcharge des capacités physiques de la cible.</VPE_PsychicGuidance.description>
+  <VPE_TransmuteStone.label>transmutation de pierre</VPE_TransmuteStone.label>
+  <VPE_TransmuteStone.description>Désigne une zone de pierre dont les minéraux seront remplacés par un seul type aléatoire provenant d'une strate souterraine.</VPE_TransmuteStone.description>
+  <VPE_HeatFocus.label>focus de chaleur</VPE_HeatFocus.label>
+  <VPE_HeatFocus.description>Lance une méditation harmonique qui convertit toute la chaleur accumulée en psyconcentration après 10 secondes. Ne peut ni surcharger la psyconcentration ni déverser de chaleur.</VPE_HeatFocus.description>
+  <VPE_LuckTransfer.label>transfert de chance</VPE_LuckTransfer.label>
+  <VPE_LuckTransfer.description>Crée une faille dans l'équilibre karmique en transférant le karma négatif de la première cible sur la seconde, tout en recevant son karma positif. N'affecte que le combat ; la durée dépend de la sensibilité psychique de la première cible.</VPE_LuckTransfer.description>
+  <VPE_BendProbability.label>plier les probabilités</VPE_BendProbability.label>
+  <VPE_BendProbability.description>Crée une onde d'échelle cosmique qui force quelque chose à se produire.</VPE_BendProbability.description>
+  <VPE_LocationSwap.label>échange de position</VPE_LocationSwap.label>
+  <VPE_LocationSwap.description>À l'aide de portes de saut de précision, échange les positions du lanceur et d'une cible visible.</VPE_LocationSwap.description>
+  <VPE_HealthSwap.label>échange de santé</VPE_HealthSwap.label>
+  <VPE_HealthSwap.description>Par la loi de l'échange équivalent, rend à la cible principale sa vitalité d'origine, en transférant tous les corps étrangers et blessures à la cible secondaire.</VPE_HealthSwap.description>
+  <VPE_Transmutation.label>transmutation</VPE_Transmutation.label>
+  <VPE_Transmutation.description>Par la loi de l'échange équivalent, convertit un objet (ou une pile d'objets) ciblé en un objet de valeur égale ou inférieure. Totalement imprévisible.</VPE_Transmutation.description>
+  <VPE_SkillRoll.label>redistribution des compétences</VPE_SkillRoll.label>
+  <VPE_SkillRoll.description>Provoque un changement dans les connaissances et compétences acquises de la cible, tentant de les rééquilibrer de façon un peu chaotique avec quelques orientations bénéfiques. L'effort plonge le lanceur dans le coma.</VPE_SkillRoll.description>
+</LanguageData>

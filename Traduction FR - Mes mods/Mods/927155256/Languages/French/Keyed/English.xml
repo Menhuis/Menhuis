@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FirstTimeSettingsWarning>Première utilisation de Simple Sidearms ?\n\nCette icône indique que les réglages du mod n'ont pas encore été configurés. Elle disparaîtra à la première ouverture du menu des réglages.\n\nCliquez pour y aller maintenant.</FirstTimeSettingsWarning>
+  <ToolAutoSwitch_desc>Les pions doivent-ils changer d'outil/d'arme selon les bonus de stats pour leur tâche actuelle ?</ToolAutoSwitch_desc>
+  <ToolAutoSwitch_title>Changement automatique d'outil</ToolAutoSwitch_title>
+  <FumbleRecoveryChance_title>Chance d'éviter de lâcher son arme</FumbleRecoveryChance_title>
+  <FumbleRecoveryChance_hint>L'axe vertical est la chance d'éviter de lâcher son arme\nL'axe horizontal est la compétence de corps à corps ou de tir (la meilleure des deux)</FumbleRecoveryChance_hint>
+  <ReEquipOutOfCombat_desc>Après avoir lâché une arme, la rééquiper automatiquement après le combat, une fois hors de danger immédiat.</ReEquipOutOfCombat_desc>
+  <ReEquipOutOfCombat_title>Rééquiper les armes lâchées</ReEquipOutOfCombat_title>
+  <ReEquipBest_desc>Le rééquipement automatique cherchera la meilleure arme disponible (au lieu de la plus proche)</ReEquipBest_desc>
+  <ReEquipBest_title>Rééquiper la meilleure arme disponible</ReEquipBest_title>
+  <ReEquipInCombat_desc>Rééquiper automatiquement les armes même pendant un combat, quand le pion ne se bat pas activement.</ReEquipInCombat_desc>
+  <ReEquipInCombat_title>Rééquiper pendant le combat</ReEquipInCombat_title>
+  <SkipDangerousWeapons_desc>Interdire l'équipement automatique d'armes dangereuses (cocktails Molotov, grenades à fragmentation, lance-roquettes, etc.)</SkipDangerousWeapons_desc>
+  <SkipDangerousWeapons_title>Ignorer les armes dangereuses</SkipDangerousWeapons_title>
+  <SkipEMPWeapons_desc>Interdire l'équipement automatique d'armes IEM (les pions n'envisagent de toute façon de les équiper que contre des mécanoïdes).</SkipEMPWeapons_desc>
+  <SkipEMPWeapons_title>Ignorer les armes IEM</SkipEMPWeapons_title>
+  <PreserveInventoryInCaravans_desc>Garder les armes secondaires dans le bon inventaire au retour des caravanes. (Expérimental, implémenté par XT-0xFF sur GitHub)</PreserveInventoryInCaravans_desc>
+  <PreserveInventoryInCaravans_title>Conserver les armes secondaires en caravane</PreserveInventoryInCaravans_title>
+  <HideSidearmsInCaravanDialogs_desc>Masquer les armes secondaires dans les fenêtres de caravane, pour éviter de les vendre par erreur. (Expérimental, implémenté par XT-0xFF sur GitHub)</HideSidearmsInCaravanDialogs_desc>
+  <HideSidearmsInCaravanDialogs_title>Masquer les armes secondaires dans les fenêtres de caravane</HideSidearmsInCaravanDialogs_title>
+  <ShowAlertsMissingSidearm_desc>Afficher des alertes pour les colons qui se souviennent d'armes secondaires qu'ils n'ont plus et ne peuvent pas remplacer.</ShowAlertsMissingSidearm_desc>
+  <ShowAlertsMissingSidearm_title>Afficher les alertes d'armes secondaires manquantes</ShowAlertsMissingSidearm_title>
+  <SidearmsPlaySounds_desc>Jouer des sons lors du changement d'arme.</SidearmsPlaySounds_desc>
+  <SidearmsPlaySounds_title>Jouer des sons</SidearmsPlaySounds_title>
+  <ShowBrainscope_desc>Afficher un gizmo d'outil de développement qui révèle l'état interne des pions sélectionnés.</ShowBrainscope_desc>
+  <ShowBrainscope_title>Afficher le Brainscope</ShowBrainscope_title>
+  <AllowBlockedWeaponUse_desc>Autoriser l'utilisation d'armes normalement bloquées (armes à persona, armes biocodées, armes réservées à un rôle idéologique) - voir XKCD #1172</AllowBlockedWeaponUse_desc>
+  <AllowBlockedWeaponUse_title>Autoriser les armes bloquées</AllowBlockedWeaponUse_title>
+  <MaximumMassAmountRelative_hint>La liste suppose une capacité de transport standard de 35 kg</MaximumMassAmountRelative_hint>
+  <SidearmSpawnChanceDropoff_desc>La réduction de la chance d'apparition d'une arme secondaire pour chaque arme secondaire supplémentaire.</SidearmSpawnChanceDropoff_desc>
+  <SidearmSpawnChanceDropoff_title>Réduction supplémentaire de chance d'apparition</SidearmSpawnChanceDropoff_title>
+  <SidearmBudgetMultiplier_desc>La valeur maximale d'une arme secondaire, basée sur l'arme principale par défaut.</SidearmBudgetMultiplier_desc>
+  <SidearmBudgetMultiplier_title>Multiplicateur de budget des armes secondaires</SidearmBudgetMultiplier_title>
+  <SidearmBudgetDropoff_desc>La réduction du budget pour chaque arme secondaire supplémentaire.</SidearmBudgetDropoff_desc>
+  <SidearmBudgetDropoff_title>Réduction supplémentaire du budget</SidearmBudgetDropoff_title>
+  <ColonistDefaultWeaponMode_desc>Le mode de préférence d'arme par défaut des pions contrôlés par le joueur.</ColonistDefaultWeaponMode_desc>
+  <ColonistDefaultWeaponMode_title>Mode d'arme par défaut des colons</ColonistDefaultWeaponMode_title>
+  <NPCDefaultWeaponMode_desc>Le mode de préférence d'arme par défaut des pions PNJ.</NPCDefaultWeaponMode_desc>
+  <NPCDefaultWeaponMode_title>Mode d'arme par défaut des PNJ</NPCDefaultWeaponMode_title>
+  <PrimaryWeaponMode_option_Ranged>Distance</PrimaryWeaponMode_option_Ranged>
+  <PrimaryWeaponMode_option_Melee>Corps à corps</PrimaryWeaponMode_option_Melee>
+  <PrimaryWeaponMode_option_BySkill>Selon la compétence</PrimaryWeaponMode_option_BySkill>
+  <PrimaryWeaponMode_option_ByGenerated>Selon l'arme principale</PrimaryWeaponMode_option_ByGenerated>
+  <DropMode_option_InDistress>En détresse</DropMode_option_InDistress>
+  <DropMode_option_InCombat>Au combat</DropMode_option_InCombat>
+  <Fumbled>Arme lâchée !</Fumbled>
+  <Fumbled_dev>Arme lâchée ! ({0})</Fumbled_dev>
+  <SidearmPickupFail_NotAToolForPacifist>Pas un outil. {0} est incapable de violence.</SidearmPickupFail_NotAToolForPacifist>
+  <SidearmPickupFail_NotYetBladelinkBonded>Pas encore lié</SidearmPickupFail_NotYetBladelinkBonded>
+  <AsTool>comme outil</AsTool>
+  <SidearmPreference_Ranged>Utiliser les armes à distance.</SidearmPreference_Ranged>
+  <SidearmPreference_Skill>Utiliser les armes selon sa compétence ou sa passion.</SidearmPreference_Skill>
+  <SidearmPreference_Melee>Utiliser les armes de corps à corps.</SidearmPreference_Melee>
+  <DrawSidearm_gizmoTooltipRanged>Clic gauche pour définir {0} comme arme à distance par défaut.\nClic droit pour lâcher {0}.</DrawSidearm_gizmoTooltipRanged>
+  <DrawSidearm_gizmoTooltipMelee>Clic gauche pour définir {0} comme arme de corps à corps préférée.\nClic droit pour lâcher {0}.</DrawSidearm_gizmoTooltipMelee>
+  <DrawSidearm_gizmoTooltipRangedDefault>Clic gauche pour forcer l'utilisation de {0}.\nClic droit pour retirer {0} comme arme à distance par défaut.</DrawSidearm_gizmoTooltipRangedDefault>
+  <DrawSidearm_gizmoTooltipMeleePreferred>Clic gauche pour forcer l'utilisation de {0}.\nClic droit pour retirer la préférence de corps à corps pour {0}.</DrawSidearm_gizmoTooltipMeleePreferred>
+  <DrawSidearm_gizmoTooltipForced>Clic droit pour retirer l'utilisation forcée de {0}.</DrawSidearm_gizmoTooltipForced>
+  <DrawSidearm_gizmoTooltipWhileDrafted>Clic gauche pour forcer l'utilisation de {0} jusqu'à la fin du combat.</DrawSidearm_gizmoTooltipWhileDrafted>
+  <DrawSidearm_gizmoTooltipForcedWhileDrafted>Clic droit pour retirer l'utilisation forcée de {0}.</DrawSidearm_gizmoTooltipForcedWhileDrafted>
+  <DrawSidearm_gizmoTooltipMemoryWhileDrafted>Aucune interaction en mobilisation.</DrawSidearm_gizmoTooltipMemoryWhileDrafted>
+  <DrawSidearm_gizmoTooltipUnarmedPreferred>Clic gauche pour forcer le combat à mains nues.\nClic droit pour retirer le combat à mains nues comme option de corps à corps préférée.</DrawSidearm_gizmoTooltipUnarmedPreferred>
+  <DrawSidearm_gizmoTooltipUnarmedForced>Clic droit pour retirer l'utilisation forcée du combat à mains nues.</DrawSidearm_gizmoTooltipUnarmedForced>
+  <DrawSidearm_gizmoTooltipUnarmedWhileDrafted>Clic gauche pour forcer le combat à mains nues jusqu'à la fin du combat.</DrawSidearm_gizmoTooltipUnarmedWhileDrafted>
+  <DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>Clic droit pour retirer l'utilisation forcée du combat à mains nues.</DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>
+  <DrawSidearm_blocked>Arme inutilisable</DrawSidearm_blocked>
+  <SS_EquipWarning_CannotUseWithShield>Utiliser {0} empêchera d'utiliser {1}.</SS_EquipWarning_CannotUseWithShield>
+  <SS_EquipWarning_WillUnequipOffhand>Équiper {0} déséquipera l'arme secondaire {1}.</SS_EquipWarning_WillUnequipOffhand>
+  <SS_EquipOffandFail_NoPrimary>Impossible d'équiper {0} en main secondaire : il faut d'abord une arme principale à associer.</SS_EquipOffandFail_NoPrimary>
+  <SS_EquipOffandFail_PrimaryTwoHanded>Impossible d'équiper {0} en main secondaire : {1} est une arme à deux mains.</SS_EquipOffandFail_PrimaryTwoHanded>
+  <SS_EquipOffandFail_AlreadyHoldingShield>Impossible d'équiper {0} en main secondaire : tient déjà {1}.</SS_EquipOffandFail_AlreadyHoldingShield>
+  <SS_EquipAsOffand>Clic gauche sur l'icône de main secondaire pour équiper {0} en main secondaire.</SS_EquipAsOffand>
+  <SS_CanEquipAsOffand>Clic gauche sur l'icône de main secondaire pour équiper {0} en main secondaire.</SS_CanEquipAsOffand>
+</LanguageData>

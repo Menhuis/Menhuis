@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <primitive_fridge.label>réfrigérateur primitif</primitive_fridge.label>
+  <primitive_fridge.description>Un conteneur primitif hermétique sans électricité, qui sert à réfrigérer la nourriture périssable. Doit être régulièrement réapprovisionné en bois.</primitive_fridge.description>
+  <primitive_doublerefrigerator.label>réfrigérateur primitif double</primitive_doublerefrigerator.label>
+  <primitive_doublerefrigerator.description>Un conteneur primitif hermétique sans électricité, qui sert à réfrigérer la nourriture périssable. Cette unité fait deux fois la taille normale.</primitive_doublerefrigerator.description>
+  <wall_primitive_fridge.label>réfrigérateur primitif mural</wall_primitive_fridge.label>
+  <wall_primitive_fridge.description>Un conteneur primitif hermétique sans électricité, qui sert à réfrigérer la nourriture périssable. Cette unité s'installe dans un mur et est accessible des deux côtés.</wall_primitive_fridge.description>
+</LanguageData>

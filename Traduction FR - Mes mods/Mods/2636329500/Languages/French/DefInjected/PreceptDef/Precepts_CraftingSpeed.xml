@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_CraftingSpeed_Slower.label>plus lente</VME_CraftingSpeed_Slower.label>
+  <VME_CraftingSpeed_Slower.description>Un maître artisan ne doit jamais se précipiter, sous peine de nuire à la qualité du produit.</VME_CraftingSpeed_Slower.description>
+  <VME_CraftingSpeed_SlowerForManual.label>plus lente pour le manuel</VME_CraftingSpeed_SlowerForManual.label>
+  <VME_CraftingSpeed_SlowerForManual.description>Nous ne devrions pas gaspiller nos précieuses vies à trimer dans un travail manuel abrutissant.\n\n&lt;color=#E5E54C&gt;Stats :&lt;/color&gt;\n - Vitesse des établis non électriques : x75 %.</VME_CraftingSpeed_SlowerForManual.description>
+  <VME_CraftingSpeed_FasterForManual.label>plus rapide pour le manuel</VME_CraftingSpeed_FasterForManual.label>
+  <VME_CraftingSpeed_FasterForManual.description>Le travail manuel est notre spécialité et nous aimons nous y consacrer.\n\n&lt;color=#E5E54C&gt;Stats :&lt;/color&gt;\n - Vitesse des établis non électriques : x125 %.</VME_CraftingSpeed_FasterForManual.description>
+</LanguageData>

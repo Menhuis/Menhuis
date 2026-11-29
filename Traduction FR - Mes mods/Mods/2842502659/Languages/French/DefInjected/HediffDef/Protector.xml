@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_Healing.label>guérison psychique</VPE_Healing.label>
+  <VPE_Healing.description>Accélération de la guérison d'origine psychique.</VPE_Healing.description>
+  <VPE_BlockBleeding.label>stabilisation psychique</VPE_BlockBleeding.label>
+  <VPE_BlockBleeding.description>Stase d'origine psychique qui stoppe tout saignement.</VPE_BlockBleeding.description>
+  <VPE_Immunity.label>immunité psychique</VPE_Immunity.label>
+  <VPE_Immunity.description>Renforcement de l'immunité d'origine psychique.</VPE_Immunity.description>
+  <VPE_Overshield.label>surbouclier psychique</VPE_Overshield.label>
+  <VPE_Overshield.description>Barrière de saut personnelle d'origine psychique. Impénétrable aux projectiles.</VPE_Overshield.description>
+  <VPE_GuardianSkipBarrier.label>barrière de saut gardienne</VPE_GuardianSkipBarrier.label>
+  <VPE_GuardianSkipBarrier.description>Barrière défensive façonnée psychiquement, qui génère beaucoup de chaleur psychique pour se maintenir.</VPE_GuardianSkipBarrier.description>
+  <VPE_RegrowLimbs.label>coma de régénération psychique</VPE_RegrowLimbs.label>
+  <VPE_RegrowLimbs.description>Régénération des tissus d'origine psychique, capable de refermer les plaies et de régénérer les parties du corps manquantes.</VPE_RegrowLimbs.description>
+  <VPE_Regenerating.label>régénération</VPE_Regenerating.label>
+  <VPE_Regenerating.description>Régénère les blessures, nouvelles comme anciennes.</VPE_Regenerating.description>
+  <VPE_Regenerating.injuryProps.destroyedLabel>Détruit</VPE_Regenerating.injuryProps.destroyedLabel>
+</LanguageData>

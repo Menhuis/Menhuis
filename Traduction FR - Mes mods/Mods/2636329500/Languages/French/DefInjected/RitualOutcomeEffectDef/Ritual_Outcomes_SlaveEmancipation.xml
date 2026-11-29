@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_SlaveEmancipationOutcome.description>Selon la qualité du rituel, les participants auront entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.</VME_SlaveEmancipationOutcome.description>
+  <VME_SlaveEmancipationOutcome.comps.0.label>impressionnabilité de la pièce</VME_SlaveEmancipationOutcome.comps.0.label>
+  <VME_SlaveEmancipationOutcome.comps.1.label>nombre de participants</VME_SlaveEmancipationOutcome.comps.1.label>
+  <VME_SlaveEmancipationOutcome.comps.2.label>impact social de {PAWN_labelShort}</VME_SlaveEmancipationOutcome.comps.2.label>
+  <VME_SlaveEmancipationOutcome.outcomeChances.0.label>Démagogique</VME_SlaveEmancipationOutcome.outcomeChances.0.label>
+  <VME_SlaveEmancipationOutcome.outcomeChances.0.description>L'{0} était horriblement démagogique ! Au final, c'est nous qui passons pour les méchants... Avec un tel spectacle, il est peu probable que quelqu'un veuille rejoindre la colonie de son plein gré.</VME_SlaveEmancipationOutcome.outcomeChances.0.description>
+  <VME_SlaveEmancipationOutcome.outcomeChances.1.label>Libre-penseuse</VME_SlaveEmancipationOutcome.outcomeChances.1.label>
+  <VME_SlaveEmancipationOutcome.outcomeChances.1.description>L'{0} était une belle démonstration de libre pensée. Le discours de notre chef était clair et succinct, expliquant de façon concise tous les maux de l'esclavage. Les esclaves participants ont 25 % de chances de rejoindre la colonie.</VME_SlaveEmancipationOutcome.outcomeChances.1.description>
+  <VME_SlaveEmancipationOutcome.outcomeChances.2.label>Libératrice</VME_SlaveEmancipationOutcome.outcomeChances.2.label>
+  <VME_SlaveEmancipationOutcome.outcomeChances.2.description>L'{0} était libératrice. Le discours de notre chef était très inspirant, détaillant tous les maux causés par l'esclavage et les immenses avantages d'une société libre. Les esclaves participants ont 50 % de chances de rejoindre la colonie.</VME_SlaveEmancipationOutcome.outcomeChances.2.description>
+  <VME_SlaveEmancipationOutcome.outcomeChances.3.label>Salvatrice</VME_SlaveEmancipationOutcome.outcomeChances.3.label>
+  <VME_SlaveEmancipationOutcome.outcomeChances.3.description>L'{0} était salvatrice ! Le discours de notre chef était une leçon magistrale vantant les vertus d'une société libre, débarrassée des chaînes de l'esclavage. Les esclaves participants ont 75 % de chances de rejoindre la colonie.</VME_SlaveEmancipationOutcome.outcomeChances.3.description>
+  <VME_SlaveEmancipationOutcome.outcomeChances.4.label>Extraordinaire</VME_SlaveEmancipationOutcome.outcomeChances.4.label>
+  <VME_SlaveEmancipationOutcome.outcomeChances.4.description>L'{0} était extraordinaire ! On racontera des légendes sur le discours de notre chef, et ces mots résonneront dans l'avenir pour faire progresser la cause de l'émancipation. Les esclaves participants ont 100 % de chances de rejoindre la colonie.</VME_SlaveEmancipationOutcome.outcomeChances.4.description>
+</LanguageData>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TobiKadachi.label>Tobi-Kadachi</TobiKadachi.label>
+  <TobiKadachi.description>Une wyverne à crocs qui vole parmi les arbres de la Forêt ancienne. Son habitude de frôler le sol et les arbres en se déplaçant accumule de l'électricité statique dans sa fourrure.</TobiKadachi.description>
+  <TobiKadachi.tools.0.label>griffe gauche</TobiKadachi.tools.0.label>
+  <TobiKadachi.tools.1.label>griffe droite</TobiKadachi.tools.1.label>
+  <TobiKadachi.tools.3.label>tête</TobiKadachi.tools.3.label>
+  <GreatJagras.label>Grand Jagras</GreatJagras.label>
+  <GreatJagras.description>Le chef de meute des Jagras. Affamé, le Grand Jagras attaque même des monstres plus forts que lui. Il gonfle dans des proportions incroyables après avoir avalé une proie.</GreatJagras.description>
+  <GreatJagras.tools.0.label>griffe gauche</GreatJagras.tools.0.label>
+  <GreatJagras.tools.1.label>griffe droite</GreatJagras.tools.1.label>
+  <GreatJagras.tools.3.label>tête</GreatJagras.tools.3.label>
+  <GreatGirros.label>Grand Girros</GreatGirros.label>
+  <GreatGirros.description>Un monstre charognard qui récupère les restes tombés des Hauts-Plateaux coralliens. Il est le mâle alpha d'une meute de Girros et arbore des crocs géants qui paralysent ses proies.</GreatGirros.description>
+  <GreatGirros.tools.0.label>griffe gauche</GreatGirros.tools.0.label>
+  <GreatGirros.tools.1.label>griffe droite</GreatGirros.tools.1.label>
+  <GreatGirros.tools.3.label>tête</GreatGirros.tools.3.label>
+  <Dodogama.label>Dodogama</Dodogama.label>
+  <Dodogama.description>Un monstre qui se nourrit principalement de roche. Les cristaux qu'il dévore se mélangent à sa salive pour produire des minéraux explosifs qu'il peut cracher sur ses ennemis.</Dodogama.description>
+  <Dodogama.comps.3.verbProps.0.label>Bombe explosive</Dodogama.comps.3.verbProps.0.label>
+  <Dodogama.comps.3.verbProps.0.description>Une bombe explosive.</Dodogama.comps.3.verbProps.0.description>
+  <Dodogama.tools.0.label>griffe gauche</Dodogama.tools.0.label>
+  <Dodogama.tools.1.label>griffe droite</Dodogama.tools.1.label>
+  <Dodogama.tools.3.label>tête</Dodogama.tools.3.label>
+  <Dodogama.verbs.0.label>Bombe explosive</Dodogama.verbs.0.label>
+  <Odogaron.label>Odogaron</Odogaron.label>
+  <Odogaron.description>Un monstre terrifiant qui écume la Vallée putride à la recherche de charognes. Très agressif, il considère tout, monstre ou humain, comme un repas potentiel.</Odogaron.description>
+  <Odogaron.tools.0.label>griffe gauche</Odogaron.tools.0.label>
+  <Odogaron.tools.1.label>griffe droite</Odogaron.tools.1.label>
+  <Odogaron.tools.3.label>tête</Odogaron.tools.3.label>
+  <Mizutsune.label>Mizutsune</Mizutsune.label>
+  <Mizutsune.description>Un léviathan à l'évolution particulière, au corps fin et souple. Le Mizutsune sécrète un fluide particulier qui recouvre ses ennemis de bulles immobilisantes. Une fois leurs mouvements entravés, il s'approche avec des gestes vifs, comme une danse.</Mizutsune.description>
+  <Mizutsune.comps.2.verbProps.0.label>Bulles</Mizutsune.comps.2.verbProps.0.label>
+  <Mizutsune.comps.2.verbProps.0.description>Bulles étourdissantes.</Mizutsune.comps.2.verbProps.0.description>
+  <Mizutsune.tools.0.label>griffe gauche</Mizutsune.tools.0.label>
+  <Mizutsune.tools.1.label>griffe droite</Mizutsune.tools.1.label>
+  <Mizutsune.tools.3.label>tête</Mizutsune.tools.3.label>
+  <Mizutsune.verbs.0.label>Bulles</Mizutsune.verbs.0.label>
+  <Zinogre.label>Zinogre</Zinogre.label>
+  <Zinogre.description>Le Zinogre est un monstre quadrupède d'aspect vaguement lupin. Il a des membres très développés, des crocs et des griffes acérés. Ses pattes avant sont extrêmement puissantes et peuvent tuer une proie d'un seul coup brutal. Malgré sa taille imposante, il est très agile et capable de nombreuses manœuvres impressionnantes, au sol comme en l'air. Les pointes de son corps sont généralement à plat, mais se dressent verticalement quand il a accumulé une charge électrique.</Zinogre.description>
+  <Zinogre.comps.2.verbProps.0.label>Lancer la foudre</Zinogre.comps.2.verbProps.0.label>
+  <Zinogre.comps.2.verbProps.0.description>Invoquer la foudre depuis le ciel.</Zinogre.comps.2.verbProps.0.description>
+  <Zinogre.tools.0.label>griffe gauche</Zinogre.tools.0.label>
+  <Zinogre.tools.1.label>griffe droite</Zinogre.tools.1.label>
+  <Zinogre.tools.3.label>tête</Zinogre.tools.3.label>
+  <Zinogre.verbs.0.label>Lancer la foudre</Zinogre.verbs.0.label>
+  <Zamtrios.label>Zamtrios</Zamtrios.label>
+  <Zamtrios.description>Le Zamtrios est un grand monstre quadrupède à la peau gris-bleu et aux nageoires jaunes. Il ressemble vaguement à un requin, avec un long museau pointu et une gueule garnie de plusieurs rangées de dents acérées. On le voit parfois enveloppé d'une armure de glace qui forme de nombreuses pointes et cornes sur tout son corps.</Zamtrios.description>
+  <Zamtrios.tools.0.label>griffe gauche</Zamtrios.tools.0.label>
+  <Zamtrios.tools.1.label>griffe droite</Zamtrios.tools.1.label>
+  <Zamtrios.tools.3.label>tête</Zamtrios.tools.3.label>
+</LanguageData>

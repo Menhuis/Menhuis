@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HugsLib_settings_resetMod>Réinitialiser les réglages de {0}</HugsLib_settings_resetMod>
+  <HugsLib_settings_resetMod_prompt>Remettre tous les réglages de {0} à leurs valeurs d'origine ?</HugsLib_settings_resetMod_prompt>
+  <HugsLib_settings_resetIncludeHidden>Inclure les réglages cachés ({0})</HugsLib_settings_resetIncludeHidden>
+  <HugsLib_settings_hiddenSettingsHeader>Réglages cachés du mod :</HugsLib_settings_hiddenSettingsHeader>
+  <HugsLib_settings_resetSuccessMessage>Les réglages de {0} ont été réinitialisés.</HugsLib_settings_resetSuccessMessage>
+  <HugsLib_setting_expand_mod>Ouvrir</HugsLib_setting_expand_mod>
+  <HugsLib_setting_collapse_mod>Fermer</HugsLib_setting_collapse_mod>
+  <HugsLib_setting_quickstartSettings_label>Configuration de démarrage rapide</HugsLib_setting_quickstartSettings_label>
+  <HugsLib_setting_logPublisherSettings_label>Préférences d'envoi des journaux</HugsLib_setting_logPublisherSettings_label>
+  <HugsLib_setting_ignoredUpdateNews_label>Sources d'actualités de mods ignorées</HugsLib_setting_ignoredUpdateNews_label>
+  <HugsLib_features_ignoreTooltip>M'avertir des futures mises à jour de ce mod</HugsLib_features_ignoreTooltip>
+  <HugsLib_features_confirmIgnoreTitle>Confirmer</HugsLib_features_confirmIgnoreTitle>
+  <HugsLib_features_confirmIgnore>Ignorer les futures actualités de mise à jour de {0} ?\n\nPeut être réactivé dans Options des mods &gt; Toutes les actualités de mods</HugsLib_features_confirmIgnore>
+  <HugsLib_features_filterBtn>Filtrer par mod</HugsLib_features_filterBtn>
+  <HugsLib_features_filterStatus>Filtre actuel : {0}</HugsLib_features_filterStatus>
+  <HugsLib_features_filterAllMods>Tous les mods</HugsLib_features_filterAllMods>
+  <HugsLib_features_filterDropdownEntry>{0} ({1} actualités{2})</HugsLib_features_filterDropdownEntry>
+  <HugsLib_features_filterIgnoredModSuffix>, ignoré</HugsLib_features_filterIgnoredModSuffix>
+  <HugsLib_logs_useRecommendedSettings>Utiliser les réglages recommandés</HugsLib_logs_useRecommendedSettings>
+  <HugsLib_logs_shortUrls>Utiliser un raccourcisseur d'URL</HugsLib_logs_shortUrls>
+  <HugsLib_logs_shortUrls_tip>Produit un lien plus court lors de l'envoi. Déconseillé sur Steam : les liens courts y sont supprimés automatiquement.</HugsLib_logs_shortUrls_tip>
+  <HugsLib_logs_platformInfo>Inclure les informations de plateforme</HugsLib_logs_platformInfo>
+  <HugsLib_logs_platformInfo_tip>Inclut des informations sur votre processeur, votre mémoire et votre carte graphique dans le journal.</HugsLib_logs_platformInfo_tip>
+  <HugsLib_logs_unlimitedLogSize>Autoriser une taille de journal illimitée</HugsLib_logs_unlimitedLogSize>
+  <HugsLib_logs_unlimitedLogSize_tip>Si désactivé, la taille du journal est limitée à 10 000 lignes pour éviter les problèmes liés aux très longs journaux.</HugsLib_logs_unlimitedLogSize_tip>
+  <HugsLib_logs_github_token>Jeton d'accès GitHub</HugsLib_logs_github_token>
+  <HugsLib_logs_github_token_tip>Publie les journaux sur votre propre compte GitHub s'il est défini. Collez un jeton depuis GitHub &gt; Settings &gt; Developer Settings &gt; Personal access tokens. Laissez vide pour publier sur le compte public HugsLib.\n\nLes journaux publiés sur votre compte ne peuvent être consultés par d'autres que via un lien.</HugsLib_logs_github_token_tip>
+  <HugsLib_logs_toClipboardBtn>Vers le presse-papiers</HugsLib_logs_toClipboardBtn>
+  <HugsLib_logs_uploadBtn>Envoyer</HugsLib_logs_uploadBtn>
+  <HugsLib_updateRequired_title>Mise à jour de la bibliothèque nécessaire</HugsLib_updateRequired_title>
+  <HugsLib_updateRequired_text>&lt;b&gt;{0}&lt;/b&gt; nécessite la version &lt;b&gt;{1}&lt;/b&gt; de la &lt;b&gt;bibliothèque HugsLib&lt;/b&gt; pour fonctionner correctement.\n\nVoulez-vous la mettre à jour maintenant ?</HugsLib_updateRequired_text>
+  <HugsLib_updateRequired_updateBtn>Mettre à jour maintenant</HugsLib_updateRequired_updateBtn>
+</LanguageData>

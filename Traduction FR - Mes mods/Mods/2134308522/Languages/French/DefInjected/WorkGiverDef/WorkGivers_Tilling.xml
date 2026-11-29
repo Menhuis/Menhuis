@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_TillSoilWorkDeliverBp.verb>labourer</VPE_TillSoilWorkDeliverBp.verb>
+  <VPE_TillSoilWorkDeliverBp.label>labourer le sol</VPE_TillSoilWorkDeliverBp.label>
+  <VPE_TillSoilWorkBuild.verb>labourer</VPE_TillSoilWorkBuild.verb>
+  <VPE_TillSoilWorkBuild.label>labourer le sol</VPE_TillSoilWorkBuild.label>
+  <VPE_TillSoilWorkDeliverFr.verb>labourer</VPE_TillSoilWorkDeliverFr.verb>
+  <VPE_TillSoilWorkDeliverFr.label>labourer le sol</VPE_TillSoilWorkDeliverFr.label>
+</LanguageData>

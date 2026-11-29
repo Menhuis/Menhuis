@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <KushalaDaora.label>Kushala Daora</KushalaDaora.label>
+  <KushalaDaora.description>Dragon ancien revêtu de plaques de métal. Il génère des tempêtes partout où il va. S'en approcher n'est pas une mince affaire.</KushalaDaora.description>
+  <KushalaDaora.comps.2.verbProps.0.label>Souffle de vent</KushalaDaora.comps.2.verbProps.0.label>
+  <KushalaDaora.comps.2.verbProps.0.description>Un souffle de vent étourdissant.</KushalaDaora.comps.2.verbProps.0.description>
+  <KushalaDaora.comps.2.verbProps.1.label>Tornade</KushalaDaora.comps.2.verbProps.1.label>
+  <KushalaDaora.comps.2.verbProps.1.description>Un tourbillon mortel.</KushalaDaora.comps.2.verbProps.1.description>
+  <KushalaDaora.tools.0.label>griffe avant gauche</KushalaDaora.tools.0.label>
+  <KushalaDaora.tools.1.label>griffe avant droite</KushalaDaora.tools.1.label>
+  <KushalaDaora.tools.3.label>tête</KushalaDaora.tools.3.label>
+  <KushalaDaora.verbs.0.label>Tornade</KushalaDaora.verbs.0.label>
+  <KushalaDaora.verbs.1.label>Souffle de vent</KushalaDaora.verbs.1.label>
+  <Tesuka.label>Tesuka</Tesuka.label>
+  <Tesuka.description>Des dragons anciens brutaux enveloppés de flammes, qui crachent un feu ardent. Leur apparence varie selon le sexe : le Teostra mâle est rouge, la Lunastra femelle est bleue. Les Tesuka sont si féroces et mortels que la guilde surveille de près leurs déplacements. Leur présence apporte une chaleur immense.</Tesuka.description>
+  <Tesuka.comps.2.verbProps.0.label>Boule de feu</Tesuka.comps.2.verbProps.0.label>
+  <Tesuka.comps.2.verbProps.0.description>Une boule de feu enflammée.</Tesuka.comps.2.verbProps.0.description>
+  <Tesuka.tools.0.label>griffe avant gauche</Tesuka.tools.0.label>
+  <Tesuka.tools.1.label>griffe avant droite</Tesuka.tools.1.label>
+  <Tesuka.tools.3.label>tête</Tesuka.tools.3.label>
+  <Tesuka.verbs.0.label>Boule de feu</Tesuka.verbs.0.label>
+  <Nergigante.label>Nergigante</Nergigante.label>
+  <Nergigante.description>Un terrible dragon ancien qui apparaît quand d'autres dragons anciens sont dans les parages. Son penchant pour la destruction est bien connu.</Nergigante.description>
+  <Nergigante.tools.0.label>griffe avant gauche</Nergigante.tools.0.label>
+  <Nergigante.tools.1.label>griffe avant droite</Nergigante.tools.1.label>
+  <Nergigante.tools.3.label>tête</Nergigante.tools.3.label>
+  <Kirin.label>Kirin</Kirin.label>
+  <Kirin.description>Des dragons anciens si rarement aperçus qu'on sait peu de choses de leur écologie, mais tout le monde connaît le prix élevé des parties de Kirin. On dit qu'ils ne font qu'un avec la foudre et que leur corps se couvre d'électricité pure quand ils sont provoqués.</Kirin.description>
+  <Kirin.comps.1.verbProps.0.label>Lancer la foudre</Kirin.comps.1.verbProps.0.label>
+  <Kirin.comps.1.verbProps.0.description>Invoquer un éclair depuis le ciel.</Kirin.comps.1.verbProps.0.description>
+  <Kirin.tools.0.label>tête</Kirin.tools.0.label>
+  <Kirin.tools.1.label>sabot gauche</Kirin.tools.1.label>
+  <Kirin.tools.2.label>sabot droit</Kirin.tools.2.label>
+  <Kirin.verbs.0.label>Lancer la foudre</Kirin.verbs.0.label>
+  <KulveTarothNaked.label>Kulve Taroth</KulveTarothNaked.label>
+  <KulveTarothNaked.description>Kulve Taroth est un très grand dragon semblable à un lézard, couvert d'un magnifique manteau doré. Ce manteau recouvre tout son corps, avec de grosses écailles carrées sur le dos et une longue traîne sur toute la longueur de son énorme queue. Sa principale caractéristique est ses immenses cornes en spirale, qui ressemblent à du lapis-lazuli une fois l'or retiré. Sans le manteau, ses écailles sont dorées et noires avec des taches émeraude.</KulveTarothNaked.description>
+  <KulveTarothNaked.comps.2.verbProps.0.label>Boule de feu</KulveTarothNaked.comps.2.verbProps.0.label>
+  <KulveTarothNaked.comps.2.verbProps.0.description>Une boule de feu enflammée.</KulveTarothNaked.comps.2.verbProps.0.description>
+  <KulveTarothNaked.tools.0.label>griffe avant gauche</KulveTarothNaked.tools.0.label>
+  <KulveTarothNaked.tools.1.label>griffe avant droite</KulveTarothNaked.tools.1.label>
+  <KulveTarothNaked.tools.3.label>tête</KulveTarothNaked.tools.3.label>
+  <KulveTarothNaked.verbs.0.label>Boule de feu</KulveTarothNaked.verbs.0.label>
+  <Velkhana.label>Velkhana</Velkhana.label>
+  <Velkhana.description>Un dragon ancien qui gèlerait tout sur son passage. Selon la légende, il contrôle le froid et utilise son souffle glacial pour faire surgir de nulle part d'immenses flèches de glace.</Velkhana.description>
+  <Velkhana.comps.2.verbProps.0.label>Souffle de glace</Velkhana.comps.2.verbProps.0.label>
+  <Velkhana.comps.2.verbProps.0.description>Un projectile glacial.</Velkhana.comps.2.verbProps.0.description>
+  <Velkhana.tools.0.label>griffe avant gauche</Velkhana.tools.0.label>
+  <Velkhana.tools.1.label>griffe avant droite</Velkhana.tools.1.label>
+  <Velkhana.tools.3.label>tête</Velkhana.tools.3.label>
+  <Velkhana.verbs.0.label>Souffle de glace</Velkhana.verbs.0.label>
+  <VaalHazak.label>Vaal Hazak</VaalHazak.label>
+  <VaalHazak.description>Un dragon ancien couvert de la chair pourrissante de ses victimes. Il peut expulser un gaz toxique sur ses proies pour les neutraliser. Il apporte la mort et la décomposition partout où il va.</VaalHazak.description>
+  <VaalHazak.tools.0.label>griffe avant gauche</VaalHazak.tools.0.label>
+  <VaalHazak.tools.1.label>griffe avant droite</VaalHazak.tools.1.label>
+  <VaalHazak.tools.3.label>tête</VaalHazak.tools.3.label>
+</LanguageData>

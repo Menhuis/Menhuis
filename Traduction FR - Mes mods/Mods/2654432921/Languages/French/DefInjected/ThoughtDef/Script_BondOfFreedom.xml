@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RotR_BoFSpecMood.stages.0.label>tensions autour du nouveau venu</RotR_BoFSpecMood.stages.0.label>
+  <RotR_BoFSpecMood.stages.0.description>J'espère juste que cet ancien esclave ne perturbera pas l'harmonie de notre colonie.</RotR_BoFSpecMood.stages.0.description>
+  <RotR_BoFSpecMood.stages.1.label>nouveaux liens d'unité</RotR_BoFSpecMood.stages.1.label>
+  <RotR_BoFSpecMood.stages.1.description>Voir ce nouveau venu trouver la liberté et l'amour parmi nous me réchauffe vraiment le cœur.</RotR_BoFSpecMood.stages.1.description>
+  <RotR_BoFSpecMood.stages.2.label>scepticisme justifié</RotR_BoFSpecMood.stages.2.label>
+  <RotR_BoFSpecMood.stages.2.description>C'est peut-être dur, mais la stabilité et la sécurité de notre colonie passent avant tout. Leur situation, bien que malheureuse, est une position nécessaire pour maintenir l'ordre et privilégier notre bien-être collectif.</RotR_BoFSpecMood.stages.2.description>
+  <RotR_BoFSpecMood.stages.3.label>regret compatissant</RotR_BoFSpecMood.stages.3.label>
+  <RotR_BoFSpecMood.stages.3.description>C'est vraiment dommage qu'ils n'aient pas pu s'unir officiellement ici. Leur amour méritait une chance, et c'est triste qu'on n'ait pas pu la leur donner.</RotR_BoFSpecMood.stages.3.description>
+  <RotR_BoFSpecOpinion.stages.0.label>demander à l'esclave aimé de rejoindre la colonie</RotR_BoFSpecOpinion.stages.0.label>
+  <RotR_BoFSpecOpinion.stages.1.label>demander à l'esclave aimé de rejoindre la colonie</RotR_BoFSpecOpinion.stages.1.label>
+  <RotR_BoFSlaveMood.stages.0.label>ombres du doute</RotR_BoFSlaveMood.stages.0.label>
+  <RotR_BoFSlaveMood.stages.0.description>Même ici, dans ma liberté retrouvée, je sens que certains regards restent méfiants, que les murmures de mon passé me suivent.</RotR_BoFSlaveMood.stages.0.description>
+  <RotR_BoFSlaveMood.stages.1.label>amour inébranlable</RotR_BoFSlaveMood.stages.1.label>
+  <RotR_BoFSlaveMood.stages.1.description>Même ici, dans ma liberté retrouvée, je sens que certains regards restent méfiants, que les murmures de mon passé me suivent. Mais notre amour tiendra bon, même s'il faut affronter le monde seuls tous les deux.</RotR_BoFSlaveMood.stages.1.description>
+  <RotR_BoFSlaveMood.stages.2.label>accueilli par l'amour</RotR_BoFSlaveMood.stages.2.label>
+  <RotR_BoFSlaveMood.stages.2.description>Être accepté et aimé dans ce nouveau foyer, malgré mes origines, m'emplit d'espoir.</RotR_BoFSlaveMood.stages.2.description>
+  <RotR_BoFSlaveMood.stages.3.label>poids du refus</RotR_BoFSlaveMood.stages.3.label>
+  <RotR_BoFSlaveMood.stages.3.description>Le poids de ce qui aurait pu être, une vie d'amour et d'acceptation, me hante désormais, laissant un vide rempli de regrets et de « et si ».</RotR_BoFSlaveMood.stages.3.description>
+  <RotR_BoFSlaveOpinion.stages.0.label>refuser que je rejoigne la colonie</RotR_BoFSlaveOpinion.stages.0.label>
+  <RotR_BoFSlaveOpinion.stages.1.label>accepter que je rejoigne la colonie</RotR_BoFSlaveOpinion.stages.1.label>
+  <RotR_BoFLoverMood.stages.0.label>acceptation difficile</RotR_BoFLoverMood.stages.0.label>
+  <RotR_BoFLoverMood.stages.0.description>Je savais que ce ne serait pas facile pour l'être aimé d'être accepté par tous. Leurs regards méfiants me blessent plus que je ne l'imaginais.</RotR_BoFLoverMood.stages.0.description>
+  <RotR_BoFLoverMood.stages.1.label>amour inébranlable</RotR_BoFLoverMood.stages.1.label>
+  <RotR_BoFLoverMood.stages.1.description>Je savais que ce ne serait pas facile pour l'être aimé d'être accepté par tous. Leurs regards méfiants me blessent plus que je ne l'imaginais. Mais notre amour tiendra bon, même s'il faut affronter le monde seuls tous les deux.</RotR_BoFLoverMood.stages.1.description>
+  <RotR_BoFLoverMood.stages.2.label>l'amour triomphe</RotR_BoFLoverMood.stages.2.label>
+  <RotR_BoFLoverMood.stages.2.description>C'est un pari. Mais notre amour prouve que même dans les recoins les plus durs de la galaxie, la compassion peut s'épanouir.</RotR_BoFLoverMood.stages.2.description>
+  <RotR_BoFLoverMood.stages.3.label>poids du chagrin</RotR_BoFLoverMood.stages.3.label>
+  <RotR_BoFLoverMood.stages.3.description>Le rejet fait plus mal que je ne l'aurais cru. J'espérais un avenir commun, un rêve d'unité et d'amour, et me voilà à ramasser les morceaux d'un espoir brisé.</RotR_BoFLoverMood.stages.3.description>
+  <RotR_BoFLoverMood.stages.4.label>adieu à contrecœur</RotR_BoFLoverMood.stages.4.label>
+  <RotR_BoFLoverMood.stages.4.description>Après une longue introspection, j'ai compris que nos chemins devaient se séparer. Cette décision accable mon cœur de chagrin, comme si j'abandonnais une part de moi-même.</RotR_BoFLoverMood.stages.4.description>
+  <RotR_BoFLoverMood.stages.5.label>séparation pleine d'espoir</RotR_BoFLoverMood.stages.5.label>
+  <RotR_BoFLoverMood.stages.5.description>Même si la séparation a été douloureuse, elle nous donne à tous les deux la chance de trouver notre propre voie. C'est le temps des nouveaux départs.</RotR_BoFLoverMood.stages.5.description>
+  <RotR_BoFLoverOpinion.stages.0.label>refuser que l'être aimé rejoigne la colonie</RotR_BoFLoverOpinion.stages.0.label>
+  <RotR_BoFLoverOpinion.stages.1.label>accepter que l'être aimé rejoigne la colonie</RotR_BoFLoverOpinion.stages.1.label>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_HyperCapacitor.label>hyper-condensateur</VWE_HyperCapacitor.label>
+  <VWE_HyperCapacitor.description>Cette arme remplace le percuteur mécanique ou le système à gaz par un rail électronique alimenté par un énorme condensateur. Le temps de cycle mécanique entre les tirs disparaît presque entièrement, mais le condensateur met très longtemps à se charger avant le premier tir.</VWE_HyperCapacitor.description>
+  <VWE_Ultracoils.label>ultrabobines</VWE_Ultracoils.label>
+  <VWE_Ultracoils.description>Cette arme est dotée de rails d'accélération supraconducteurs allongés qui lancent les projectiles à des vitesses hypersoniques, augmentant fortement la portée et la pénétration au détriment de la cadence.</VWE_Ultracoils.description>
+  <VWE_CryptoCoatedRails.label>rails à revêtement cryogénique</VWE_CryptoCoatedRails.label>
+  <VWE_CryptoCoatedRails.description>Les rails d'accélération magnétiques sont recouverts d'une gaine de refroidissement à cryoparticules, ce qui évite la surchauffe fréquente des armes à charge et permet une cadence de tir bien plus élevée.</VWE_CryptoCoatedRails.description>
+  <VWE_VectorCompensator.label>compensateur vectoriel</VWE_VectorCompensator.label>
+  <VWE_VectorCompensator.description>Le canon est garni de micro-bobines magnétiques qui ajustent la trajectoire du projectile en vol. Ce système de « balle intelligente » corrige activement les erreurs de visée pour une précision parfaite, mais exige des projectiles plus petits et plus légers.</VWE_VectorCompensator.description>
+</LanguageData>

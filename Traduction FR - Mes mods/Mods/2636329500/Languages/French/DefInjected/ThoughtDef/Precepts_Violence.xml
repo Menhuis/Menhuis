@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Violence_Honorable.stages.0.label>a attaqué une personne</VME_Violence_Honorable.stages.0.label>
+  <VME_Violence_Honorable.stages.0.description>J'ai utilisé la force mortelle contre un adversaire.</VME_Violence_Honorable.stages.0.description>
+  <VME_Violence_Disapproved.stages.0.label>a attaqué une personne</VME_Violence_Disapproved.stages.0.label>
+  <VME_Violence_Disapproved.stages.0.description>J'ai utilisé la force mortelle contre un adversaire.</VME_Violence_Disapproved.stages.0.description>
+  <VME_Violence_Abhorrent.stages.0.label>a attaqué une personne</VME_Violence_Abhorrent.stages.0.label>
+  <VME_Violence_Abhorrent.stages.0.description>J'ai utilisé la force mortelle contre un adversaire. J'ai tellement honte.</VME_Violence_Abhorrent.stages.0.description>
+</LanguageData>

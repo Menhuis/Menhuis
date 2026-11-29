@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LWMDSVanillaShelves>Équilibrage des étagères vanilla</LWMDSVanillaShelves>
+  <LWMDSVanillaShelvesDesc>Les étagères vanilla coûtent 20 par défaut, les tabourets vanilla 25. Je trouve ça plutôt ridicule... Dans la vraie vie, les étagères bon marché coûtent nettement plus cher que les chaises bon marché. Un pion adulte pèse plus que deux armures de plates, mais les étagères sont bien plus hautes qu'un tabouret... Les étagères (20) coûtent même moins qu'une table (28), alors qu'elles ont 3 (ou 4) niveaux ! 60 matériaux me semble plus raisonnable. MAIS vous pouvez garder la valeur vanilla de 20 si vous voulez :)</LWMDSVanillaShelvesDesc>
+  <LWMDSVanillaShelvesCost>Nouveau coût des étagères vanilla (vanilla : 20, LWM conseille 60) :</LWMDSVanillaShelvesCost>
+  <LWMDSmakeAllStorageDeepStorage>Faire de tout stockage un Deep Storage ?</LWMDSmakeAllStorageDeepStorage>
+  <LWMDSmakeAllStorageDeepStorageDesc>Traiter tous les stockages (par exemple les étagères vanilla) comme du Deep Storage. En général ça ne change pas grand-chose, mais vous obtenez l'onglet d'inventaire amélioré de DS, c'est déjà ça !</LWMDSmakeAllStorageDeepStorageDesc>
+  <LWMDSdisableMassLimits>Désactiver les limites de masse</LWMDSdisableMassLimits>
+  <LWMDSdisableMassLimitsDesc>Désactive complètement la vérification des limites de masse des unités de stockage. Cela NE désactive PAS la limite des objets trop grands pour certaines unités (une petite étagère ne peut toujours pas contenir une statue de 600 kg). Nécessite un redémarrage (et estimez-vous heureux d'avoir cette option)</LWMDSdisableMassLimitsDesc>
+  <LWM_DS_VanillaHasContentsInBrackets>RimWorld 1.4 a introduit des boutons entre crochets pour sélectionner les objets sur les étagères. C'est génial, mais si vous avez 957457 objets stockés, les boutons peuvent remplir l'écran. Vous pouvez modifier ce fonctionnement ici. REMARQUE : tous les réglages nécessitent un redémarrage !</LWM_DS_VanillaHasContentsInBrackets>
+  <LWM_DS_UseVanillaContentsInBrackets>Comportement vanilla</LWM_DS_UseVanillaContentsInBrackets>
+  <LWM_DS_UseVanillaContentsInBracketsDesc>Quand un bâtiment de stockage est sélectionné, tous les objets stockés sont disponibles sous forme de boutons en bas de l'écran. REDÉMARRAGE NÉCESSAIRE</LWM_DS_UseVanillaContentsInBracketsDesc>
+  <LWM_DS_showContentsInBrackets>Afficher les [boutons d'objets] ?</LWM_DS_showContentsInBrackets>
+  <LWM_DS_showContentsInBracketsDesc>Si désactivé, aucun bouton ne sera affiché. Moins d'encombrement ! Plus rapide ! Idéal si vous avez beaucoup d'objets différents. REDÉMARRAGE NÉCESSAIRE</LWM_DS_showContentsInBracketsDesc>
+  <LWM_DS_howManyContentsInBrackets>Combien de [boutons] afficher au maximum ?</LWM_DS_howManyContentsInBrackets>
+  <LWMDSuseOldBoringStackingGraphic>Utiliser l'ancien affichage des piles (ennuyeux, mais ordonné) ?</LWMDSuseOldBoringStackingGraphic>
+  <LWMDSuseOldBoringStackingGraphicDesc>Depuis RW 1.4, les objets stockés sont empilés de façon à ce que chacun soit visible. Beaucoup trouvent ça désordonné, laid, surchargé ou agaçant. Choisissez cette option pour utiliser l'ancien affichage, où tous les objets étaient directement les uns sur les autres. REMARQUE : NÉCESSITE UN REDÉMARRAGE</LWMDSuseOldBoringStackingGraphicDesc>
+  <LWMDS_BuildingSettings>Réglages de l'unité de stockage</LWMDS_BuildingSettings>
+  <LWMDS_PerBuildingSettings>Réglages de CE {0}</LWMDS_PerBuildingSettings>
+  <LWMDS_ApplyChangesToGroup>Ces changements s'appliquent aux {0} membres du groupe</LWMDS_ApplyChangesToGroup>
+  <LWMDS_ApplyChangesToGroupDesc>Ce bâtiment de stockage fait partie d'un groupe de {0} membres : les réglages de tous les membres seront mis à jour pour correspondre à ceux-ci quand vous les modifierez !</LWMDS_ApplyChangesToGroupDesc>
+  <LWMDS_PerBuildingSettingsDesc>Modifier ces réglages n'affecte que CE bâtiment (et son groupe de stockage, s'il en a un). Les autres ne sont pas affectés ; pour modifier les réglages de toutes les unités de ce type, utilisez les options du mod</LWMDS_PerBuildingSettingsDesc>
+  <LWMDS_Remove>Retirer</LWMDS_Remove>
+  <LWMDS_DefaultRemoveNameDesc>Cette unité de stockage fait partie d'un groupe nommé. S'il n'y a qu'une unité dans le groupe, vous pouvez RETIRER le nom ici : elle n'apparaîtra plus comme destination des commandes. Sinon, vous pouvez donner au groupe un nom PAR DÉFAUT.</LWMDS_DefaultRemoveNameDesc>
+  <LWMDS_CurrentMaxNumStacksTotals>Actuellement : {0} piles/case ({1} au total)</LWMDS_CurrentMaxNumStacksTotals>
+  <LWMDS_DefaultMaxNumStacksTotals>Par défaut : {0} piles/case ({1} au total)</LWMDS_DefaultMaxNumStacksTotals>
+</LanguageData>

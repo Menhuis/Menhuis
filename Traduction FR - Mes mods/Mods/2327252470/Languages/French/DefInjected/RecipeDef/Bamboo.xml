@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VBY_BambooFiberRecipe.label>Traiter des fibres de bambou</VBY_BambooFiberRecipe.label>
+  <VBY_BambooFiberRecipe.description>Traiter des fibres de bambou à partir de bambou.\n\nProduit 5 fibres de bambou.</VBY_BambooFiberRecipe.description>
+  <VBY_BambooFiberRecipe.jobString>tisse des fibres de bambou.</VBY_BambooFiberRecipe.jobString>
+  <VBY_BambooFiberRecipeBulk.label>Traiter vingt fibres de bambou</VBY_BambooFiberRecipeBulk.label>
+  <VBY_BambooFiberRecipeBulk.description>Traiter des fibres de bambou à partir de bambou.\n\nProduit 20 fibres de bambou.</VBY_BambooFiberRecipeBulk.description>
+  <VBY_BambooFiberRecipeBulk.jobString>tisse des fibres de bambou.</VBY_BambooFiberRecipeBulk.jobString>
+</LanguageData>

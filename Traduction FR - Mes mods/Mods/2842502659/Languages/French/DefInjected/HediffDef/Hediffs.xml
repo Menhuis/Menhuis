@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_Recharge.label>recharge</VPE_Recharge.label>
+  <VPE_Recharge.description>De l'électricité est canalisée vers une batterie proche.</VPE_Recharge.description>
+  <VPE_Vortex.label>vortex</VPE_Vortex.label>
+  <VPE_Vortex.description>Un vortex électrique rend les déplacements difficiles.</VPE_Vortex.description>
+  <VPE_Hurricane.label>ouragan</VPE_Hurricane.label>
+  <VPE_Hurricane.description>Un ouragan rend les déplacements et la vision difficiles.</VPE_Hurricane.description>
+  <VPE_Bliss.label>béatitude</VPE_Bliss.label>
+  <VPE_Bliss.description>Des vagues de sérénité émanent du plus profond de soi, apportant la paix de l'esprit et réduisant la conscience.</VPE_Bliss.description>
+  <VPE_AgeSickness.label>mal de l'âge</VPE_AgeSickness.label>
+  <VPE_AgeSickness.description>Maladie psychique liée à l'âge qui réduit fortement la manipulation et la conscience.</VPE_AgeSickness.description>
+  <VPE_PsychicDrone.label>onde psychique</VPE_PsychicDrone.label>
+  <VPE_PsychicDrone.description>Une puissante force psychique qui affecte tous les ennemis humanoïdes de la zone, les rendant plus troublés, terrifiés et paranoïaques.</VPE_PsychicDrone.description>
+  <VPE_IceShield.label>bouclier de glace</VPE_IceShield.label>
+  <VPE_IceShield.description>Un bouclier psychique qui protège de l'hypothermie et gèle les ennemis qui le touchent.</VPE_IceShield.description>
+  <VPE_FrostRay.label>rayon de givre</VPE_FrostRay.label>
+  <VPE_FrostRay.description>Un rayon de givre très destructeur et glacial.</VPE_FrostRay.description>
+  <VPE_IceBlock.label>gelé</VPE_IceBlock.label>
+  <VPE_IceBlock.description>Cette entité est entièrement prise dans un bloc de glace et ne pourra pas bouger avant qu'il ne fonde.</VPE_IceBlock.description>
+  <VPE_BlizzardSource.label>lance un blizzard</VPE_BlizzardSource.label>
+  <VPE_BlizzardSource.description>Cette entité lance un blizzard.</VPE_BlizzardSource.description>
+  <VPE_Blizzard.label>blizzard</VPE_Blizzard.label>
+  <VPE_Blizzard.description>Un vent violent chargé de neige qui réduit la vue, la manipulation et la vitesse de déplacement.</VPE_Blizzard.description>
+  <VPE_Haywire.label>détraqué</VPE_Haywire.label>
+  <VPE_Haywire.description>Programmation piratée psychiquement qui perturbe les opérations IFF.</VPE_Haywire.description>
+  <VPE_InfinitePower.label>alimentation</VPE_InfinitePower.label>
+  <VPE_InfinitePower.description>Génère une alimentation électrique infinie pour une structure donnée.</VPE_InfinitePower.description>
+  <VPE_AnimalOvershield.label>bouclier animal</VPE_AnimalOvershield.label>
+  <VPE_AnimalOvershield.description>Un surbouclier qui protège l'animal de toutes les attaques à distance.</VPE_AnimalOvershield.description>
+  <VPE_Smartbuzz.label>vivacité d'esprit</VPE_Smartbuzz.label>
+  <VPE_Smartbuzz.description>Sensation de clarté et de curiosité d'origine psychique. Améliore la vitesse de recherche et d'apprentissage des compétences.</VPE_Smartbuzz.description>
+  <VPE_Essence.label>Essence de</VPE_Essence.label>
+  <VPE_Essence.description>Fragment psychiquement séparé de la personnalité de quelqu'un, insufflé dans cet être.</VPE_Essence.description>
+  <VPE_Darkvision.label>vision nocturne</VPE_Darkvision.label>
+  <VPE_Darkvision.description>Capacité d'origine psychique à voir à travers l'obscurité et les ombres.</VPE_Darkvision.description>
+  <VPE_Darkvision_Display.label>vision nocturne</VPE_Darkvision_Display.label>
+  <VPE_Darkvision_Display.description>Vision nocturne d'origine psychique.</VPE_Darkvision_Display.description>
+  <VPE_Productivity.label>productivité psychique</VPE_Productivity.label>
+  <VPE_Productivity.description>Amélioration de la vitesse de travail d'origine psychique.</VPE_Productivity.description>
+  <VPE_PsychicSoothe.label>apaisement psychique</VPE_PsychicSoothe.label>
+  <VPE_PsychicSoothe.description>Distorsions perceptives d'origine psychique, agréables, qui donnent un bonus d'humeur temporaire.</VPE_PsychicSoothe.description>
+  <VPE_GroupLink.label>lien de groupe</VPE_GroupLink.label>
+  <VPE_GroupLink.description>Lien d'origine psychique entre plusieurs entités. Tout psysort de type « parole de » résonne entre tous les individus liés.</VPE_GroupLink.description>
+  <VPE_PsychicPain.label>douleur psychique</VPE_PsychicPain.label>
+  <VPE_PsychicPain.description>Douleur physique extrême d'origine psychique.</VPE_PsychicPain.description>
+  <VPE_Protection.label>protection psychique</VPE_Protection.label>
+  <VPE_Protection.description>Protection physique d'origine psychique contre les dégâts subis.</VPE_Protection.description>
+  <VPE_Hallucination.label>hallucination</VPE_Hallucination.label>
+  <VPE_Hallucination.description>Une puissante suggestion psychique qui remodèle la réalité aux yeux des personnes affectées, leur faisant percevoir leur quotidien comme une vie de luxe.</VPE_Hallucination.description>
+  <VPE_Liferot.label>pourriture vitale</VPE_Liferot.label>
+  <VPE_Liferot.description>Nécrose de masse d'origine psychique, qui fait pourrir les membres et organes vivants et sains de la victime.</VPE_Liferot.description>
+  <VPE_Rot.label>pourriture</VPE_Rot.label>
+  <VPE_Rot.labelNoun>une pourriture</VPE_Rot.labelNoun>
+  <VPE_Rot.description>Une pourriture.</VPE_Rot.description>
+  <VPE_Rot.comps.1.labelTendedWell>bandé</VPE_Rot.comps.1.labelTendedWell>
+  <VPE_Rot.comps.1.labelTendedWellInner>soigné</VPE_Rot.comps.1.labelTendedWellInner>
+  <VPE_Rot.comps.1.labelSolidTendedWell>soigné</VPE_Rot.comps.1.labelSolidTendedWell>
+  <VPE_Rot.injuryProps.destroyedLabel>Pourri</VPE_Rot.injuryProps.destroyedLabel>
+  <VPE_Rot.injuryProps.destroyedOutLabel>Pourri</VPE_Rot.injuryProps.destroyedOutLabel>
+  <VPE_GainedVitality.label>vitalité psychique</VPE_GainedVitality.label>
+  <VPE_GainedVitality.description>Vitalité d'origine psychique volée à une autre personne.</VPE_GainedVitality.description>
+  <VPE_LostVitality.label>faiblesse psychique</VPE_LostVitality.label>
+  <VPE_LostVitality.description>Faiblesse d'origine psychique causée par le vol de vitalité par une autre personne.</VPE_LostVitality.description>
+  <VPE_Ghostwalk.label>marche fantôme</VPE_Ghostwalk.label>
+  <VPE_Ghostwalk.description>Déphasage de la matière d'origine psychique.</VPE_Ghostwalk.description>
+  <VPE_CorpseTalk.label>parole des morts</VPE_CorpseTalk.label>
+  <VPE_CorpseTalk.description>Lien d'origine psychique avec l'esprit d'une personne décédée.</VPE_CorpseTalk.description>
+  <VPE_BodiesConsumed.label>corps consommés</VPE_BodiesConsumed.label>
+  <VPE_BodiesConsumed.description>Le nombre de corps consommés grâce au psysort Consommer les corps. Chaque corps consommé augmente la chaleur neurale maximale de 1.</VPE_BodiesConsumed.description>
+  <VPE_DeathShield.label>bouclier de mort</VPE_DeathShield.label>
+  <VPE_DeathShield.description>Immortalité d'origine psychique qui dure une journée.</VPE_DeathShield.description>
+  <VPE_Obscured.label>dissimulé</VPE_Obscured.label>
+  <VPE_Obscured.description>Invisibilité d'origine psychique.</VPE_Obscured.description>
+  <VPE_Shadowfocus.label>focus d'ombre</VPE_Shadowfocus.label>
+  <VPE_Shadowfocus.description>Augmentation de la sensibilité psychique d'origine psychique, selon le manque de lumière autour du psylanceur.</VPE_Shadowfocus.description>
+  <VPE_Sacrificed.label>sacrifié</VPE_Sacrificed.label>
+  <VPE_Sacrificed.description>Ablation d'un membre d'origine psychique causée par un puissant psysort. Cette partie du corps ne repoussera en aucun cas, même avec de puissants artefacts de soin.</VPE_Sacrificed.description>
+</LanguageData>

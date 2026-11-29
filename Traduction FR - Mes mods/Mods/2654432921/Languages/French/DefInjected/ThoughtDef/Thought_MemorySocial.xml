@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RomanceOnTheRim_CommonKiss.stages.0.label>baiser</RomanceOnTheRim_CommonKiss.stages.0.label>
+  <RomanceOnTheRim_CommonKissMood.stages.0.label>Baiser</RomanceOnTheRim_CommonKissMood.stages.0.label>
+  <RomanceOnTheRim_CommonKissMood.stages.0.description>Un doux baiser, j'adore.</RomanceOnTheRim_CommonKissMood.stages.0.description>
+  <RomanceOnTheRim_RomanticKiss.stages.0.label>baiser romantique</RomanceOnTheRim_RomanticKiss.stages.0.label>
+  <RomanceOnTheRim_RomanticKissMood.stages.0.label>Baiser romantique</RomanceOnTheRim_RomanticKissMood.stages.0.label>
+  <RomanceOnTheRim_RomanticKissMood.stages.0.description>Au chaud, tout chose et étourdi : que demander de plus ?</RomanceOnTheRim_RomanticKissMood.stages.0.description>
+  <RomanceOnTheRim_PillowTalk.stages.0.label>confidences sur l'oreiller</RomanceOnTheRim_PillowTalk.stages.0.label>
+  <RomanceOnTheRim_SkygazeTogether.stages.0.label>contempler le ciel ensemble</RomanceOnTheRim_SkygazeTogether.stages.0.label>
+  <RomanceOnTheRim_MusicalPerformance.stages.0.label>apprécier un spectacle musical</RomanceOnTheRim_MusicalPerformance.stages.0.label>
+  <RomanceOnTheRim_GetJoyTogether.stages.0.label>s'amuser ensemble</RomanceOnTheRim_GetJoyTogether.stages.0.label>
+  <RotR_Memory_SharedReading.stages.0.label>partager une lecture</RotR_Memory_SharedReading.stages.0.label>
+  <RotR_Memory_ReadTogether.stages.0.label>lire ensemble</RotR_Memory_ReadTogether.stages.0.label>
+  <RotR_Memory_SnowballFight.stages.0.label>bataille de boules de neige</RotR_Memory_SnowballFight.stages.0.label>
+  <RotR_Memory_StrollTogether.stages.0.label>se promener ensemble</RotR_Memory_StrollTogether.stages.0.label>
+  <RotR_Memory_SwimTogether.stages.0.label>nager ensemble</RotR_Memory_SwimTogether.stages.0.label>
+  <RotR_Memory_Argument.stages.0.label>dispute</RotR_Memory_Argument.stages.0.label>
+  <RotR_Memory_Quarrel.stages.0.label>querelle</RotR_Memory_Quarrel.stages.0.label>
+</LanguageData>

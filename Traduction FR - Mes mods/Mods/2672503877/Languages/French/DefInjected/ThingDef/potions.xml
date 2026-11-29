@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MHBasicPotion.label>potion</MHBasicPotion.label>
+  <MHBasicPotion.description>Une potion à boire. Restaure un peu de santé.</MHBasicPotion.description>
+  <MHPotion.label>méga potion</MHPotion.label>
+  <MHPotion.description>Une potion à boire. Restaure une quantité modérée de santé.</MHPotion.description>
+  <NourishingExtract.label>extrait nutritif</NourishingExtract.label>
+  <NourishingExtract.description>S'obtient sur certains grands monstres. Peut amplifier les effets de certains médicaments.</NourishingExtract.description>
+  <MHCatalyst.label>catalyseur</MHCatalyst.label>
+  <MHCatalyst.description>S'utilise avec d'autres matériaux pour renforcer leurs effets. Inutilisable seul.</MHCatalyst.description>
+  <MHArmorskin.label>peau dure</MHArmorskin.label>
+  <MHArmorskin.description>Une potion à boire. Augmente la défense en rendant la peau aussi dure que la pierre.</MHArmorskin.description>
+  <MHMegaArmorskin.label>méga peau dure</MHMegaArmorskin.label>
+  <MHMegaArmorskin.description>Une potion à boire. Augmente la défense encore plus qu'une peau dure normale.</MHMegaArmorskin.description>
+  <MHCoolDrink.label>boisson fraîche</MHCoolDrink.label>
+  <MHCoolDrink.description>Une potion à boire. Soulage temporairement de la chaleur extrême.</MHCoolDrink.description>
+  <MHHotDrink.label>boisson chaude</MHHotDrink.label>
+  <MHHotDrink.description>Une potion à boire. Soulage temporairement du froid extrême.</MHHotDrink.description>
+  <DashJuice.label>jus d'endurance</DashJuice.label>
+  <DashJuice.description>Atténue la sensation de fatigue et augmente la vitesse de déplacement.</DashJuice.description>
+  <DashExtract.label>extrait d'endurance</DashExtract.label>
+  <DashExtract.description>Une substance mystérieuse prélevée sur certains monstres, qui augmente l'endurance.</DashExtract.description>
+  <MegaDashJuice.label>méga jus d'endurance</MegaDashJuice.label>
+  <MegaDashJuice.description>Permet de courir sans se fatiguer plus longtemps qu'un jus d'endurance normal.</MegaDashJuice.description>
+  <MHDemondrug.label>drogue démoniaque</MHDemondrug.label>
+  <MHDemondrug.description>Augmente la puissance d'attaque en vous emplissant de... devinez quoi ? Une force démoniaque.</MHDemondrug.description>
+  <MHMegaDemondrug.label>méga drogue démoniaque</MHMegaDemondrug.label>
+  <MHMegaDemondrug.description>Augmente la puissance d'attaque encore plus qu'une drogue démoniaque normale.</MHMegaDemondrug.description>
+</LanguageData>

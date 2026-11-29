@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_MeleeWeapon_Hammer.label>marteau</VWE_MeleeWeapon_Hammer.label>
+  <VWE_MeleeWeapon_Hammer.description>Une arme simple à une main avec une tête lourde, conçue pour écraser les ennemis par des coups puissants. Utiliser un marteau augmente légèrement la vitesse de construction.</VWE_MeleeWeapon_Hammer.description>
+  <VWE_MeleeWeapon_Hammer.tools.0.label>manche</VWE_MeleeWeapon_Hammer.tools.0.label>
+  <VWE_MeleeWeapon_Hammer.tools.1.label>tête</VWE_MeleeWeapon_Hammer.tools.1.label>
+  <VWE_MeleeWeapon_BattleAxe.label>hache de guerre</VWE_MeleeWeapon_BattleAxe.label>
+  <VWE_MeleeWeapon_BattleAxe.description>Une lourde hache à deux mains conçue pour fendre les ennemis. Sa large lame tranchante inflige des dégâts dévastateurs, et sa masse permet des coups puissants mais lents.</VWE_MeleeWeapon_BattleAxe.description>
+  <VWE_MeleeWeapon_BattleAxe.tools.0.label>manche</VWE_MeleeWeapon_BattleAxe.tools.0.label>
+  <VWE_MeleeWeapon_BattleAxe.tools.1.label>tranchant</VWE_MeleeWeapon_BattleAxe.tools.1.label>
+  <VWE_MeleeWeapon_Halberd.label>hache d'armes</VWE_MeleeWeapon_Halberd.label>
+  <VWE_MeleeWeapon_Halberd.description>Une arme d'hast polyvalente dotée d'une tête de hache tranchante et d'une pointe arrière, conçue pour porter des coups rapides et décisifs aux ennemis en armure. Son allonge permet de frapper des ennemis bien plus éloignés.</VWE_MeleeWeapon_Halberd.description>
+  <VWE_MeleeWeapon_Halberd.tools.0.label>hampe</VWE_MeleeWeapon_Halberd.tools.0.label>
+  <VWE_MeleeWeapon_Halberd.tools.1.label>pointe</VWE_MeleeWeapon_Halberd.tools.1.label>
+  <VWE_MeleeWeapon_Halberd.tools.2.label>tranchant</VWE_MeleeWeapon_Halberd.tools.2.label>
+</LanguageData>

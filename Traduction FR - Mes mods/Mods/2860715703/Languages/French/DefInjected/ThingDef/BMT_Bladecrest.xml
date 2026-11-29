@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Bladecrest.label>crête-lame</BMT_Bladecrest.label>
+  <BMT_Bladecrest.description>Les crêtes-lames sont des prédateurs de l'oasis chromatique qui lacèrent leurs proies avec leurs crêtes en éclats tranchants.\n\nNom scientifique : Pteranodon ferrumcalvaria</BMT_Bladecrest.description>
+  <BMT_Bladecrest.tools.0.label>pinces</BMT_Bladecrest.tools.0.label>
+  <BMT_Bladecrest.tools.1.label>bec</BMT_Bladecrest.tools.1.label>
+  <BMT_Bladecrest.tools.2.label>tête</BMT_Bladecrest.tools.2.label>
+  <BMT_BladecrestEggFertilized.label>œuf de crête-lame (féc.)</BMT_BladecrestEggFertilized.label>
+  <BMT_BladecrestEggFertilized.description>Un œuf de crête-lame fécondé. Si tout se passe bien, il devrait éclore et donner un bébé crête-lame. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_BladecrestEggFertilized.description>
+</LanguageData>

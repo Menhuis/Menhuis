@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BetterAutocastVPE.RunecircleArea>Emplacements de cercle runique</BetterAutocastVPE.RunecircleArea>
+  <BetterAutocastVPE.RunecircleArea.Expand>Ajouter des emplacements de cercle runique</BetterAutocastVPE.RunecircleArea.Expand>
+  <BetterAutocastVPE.RunecircleArea.Expand.Description>Désigner une zone où les forgerons runiques lanceront automatiquement Cercle runique.</BetterAutocastVPE.RunecircleArea.Expand.Description>
+  <BetterAutocastVPE.RunecircleArea.Remove>Retirer des emplacements de cercle runique</BetterAutocastVPE.RunecircleArea.Remove>
+  <BetterAutocastVPE.RunecircleArea.Remove.Description>Retire des emplacements de cercle runique. Les forgerons runiques ne lanceront plus automatiquement Cercle runique dans cette zone.</BetterAutocastVPE.RunecircleArea.Remove.Description>
+  <BetterAutocastVPE.ShowRunecircleArea>Afficher les désignateurs d'emplacements de cercle runique</BetterAutocastVPE.ShowRunecircleArea>
+  <BetterAutocastVPE.GreaterRunecircleArea>Emplacements de grand cercle runique</BetterAutocastVPE.GreaterRunecircleArea>
+  <BetterAutocastVPE.GreaterRunecircleArea.Expand>Ajouter des emplacements de grand cercle runique</BetterAutocastVPE.GreaterRunecircleArea.Expand>
+  <BetterAutocastVPE.GreaterRunecircleArea.Expand.Description>Désigner une zone où les forgerons runiques lanceront automatiquement Grand cercle runique.</BetterAutocastVPE.GreaterRunecircleArea.Expand.Description>
+  <BetterAutocastVPE.GreaterRunecircleArea.Remove>Retirer des emplacements de grand cercle runique</BetterAutocastVPE.GreaterRunecircleArea.Remove>
+  <BetterAutocastVPE.GreaterRunecircleArea.Remove.Description>Retire des emplacements de grand cercle runique. Les forgerons runiques ne lanceront plus automatiquement Grand cercle runique dans cette zone.</BetterAutocastVPE.GreaterRunecircleArea.Remove.Description>
+  <BetterAutocastVPE.ShowGreaterRunecircleArea>Afficher les désignateurs d'emplacements de grand cercle runique</BetterAutocastVPE.ShowGreaterRunecircleArea>
+</LanguageData>

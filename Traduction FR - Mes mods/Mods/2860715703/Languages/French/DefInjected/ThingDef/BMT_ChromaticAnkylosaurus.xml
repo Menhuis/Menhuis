@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_ChromaticAnkylosaurus.label>ankylosaure chromatique</BMT_ChromaticAnkylosaurus.label>
+  <BMT_ChromaticAnkylosaurus.description>Pour certains artistes de monde-joyau, les animaux ne sont qu'une toile de plus. On ne sait pas trop ce que l'artiste derrière l'ankylosaure chromatique voulait dire, si ce n'est peut-être que les animaux dangereux aux couleurs folles, c'est génial.</BMT_ChromaticAnkylosaurus.description>
+  <BMT_ChromaticAnkylosaurus.tools.0.label>pied avant gauche</BMT_ChromaticAnkylosaurus.tools.0.label>
+  <BMT_ChromaticAnkylosaurus.tools.1.label>pied avant droit</BMT_ChromaticAnkylosaurus.tools.1.label>
+  <BMT_ChromaticAnkylosaurus.tools.2.label>pied arrière gauche</BMT_ChromaticAnkylosaurus.tools.2.label>
+  <BMT_ChromaticAnkylosaurus.tools.3.label>pied arrière droit</BMT_ChromaticAnkylosaurus.tools.3.label>
+  <BMT_ChromaticAnkylosaurus.tools.5.label>tête</BMT_ChromaticAnkylosaurus.tools.5.label>
+  <BMT_ChromaticAnkylosaurus.tools.6.label>massue caudale</BMT_ChromaticAnkylosaurus.tools.6.label>
+  <BMT_ChromaticAnkylosaurusEggFertilized.label>œuf d'ankylosaure chromatique (féc.)</BMT_ChromaticAnkylosaurusEggFertilized.label>
+  <BMT_ChromaticAnkylosaurusEggFertilized.description>Un œuf d'ankylosaure chromatique fécondé. Si tout se passe bien, il devrait éclore et donner un bébé ankylosaure chromatique. Magnifique à regarder.</BMT_ChromaticAnkylosaurusEggFertilized.description>
+  <BMT_ChromaticAnkylosaurusEggUnfertilized.label>œuf d'ankylosaure chromatique (non féc.)</BMT_ChromaticAnkylosaurusEggUnfertilized.label>
+  <BMT_ChromaticAnkylosaurusEggUnfertilized.description>Un œuf d'ankylosaure chromatique non fécondé. Magnifique à regarder.</BMT_ChromaticAnkylosaurusEggUnfertilized.description>
+</LanguageData>

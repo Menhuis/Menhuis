@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Proselytizing_Forceful.label>par la force</VME_Proselytizing_Forceful.label>
+  <VME_Proselytizing_Forceful.description>Les gens doivent être forcés de suivre nos croyances.</VME_Proselytizing_Forceful.description>
+  <VME_Proselytizing_Never.label>jamais</VME_Proselytizing_Never.label>
+  <VME_Proselytizing_Never.description>Nous ne devrions jamais tenter de convertir les autres.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Désactive les rituels de conversion et la capacité de conversion du rôle de moraliste.</VME_Proselytizing_Never.description>
+</LanguageData>

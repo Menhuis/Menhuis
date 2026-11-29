@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_PinnipedBody.label>poisson</BMT_PinnipedBody.label>
+  <BMT_PinnipedBody.corePart.parts.0.parts.0.customLabel>nageoire caudale droite</BMT_PinnipedBody.corePart.parts.0.parts.0.customLabel>
+  <BMT_PinnipedBody.corePart.parts.0.parts.1.customLabel>nageoire caudale gauche</BMT_PinnipedBody.corePart.parts.0.parts.1.customLabel>
+  <BMT_PinnipedBody.corePart.parts.4.customLabel>poumon gauche</BMT_PinnipedBody.corePart.parts.4.customLabel>
+  <BMT_PinnipedBody.corePart.parts.5.customLabel>poumon droit</BMT_PinnipedBody.corePart.parts.5.customLabel>
+  <BMT_PinnipedBody.corePart.parts.6.customLabel>rein gauche</BMT_PinnipedBody.corePart.parts.6.customLabel>
+  <BMT_PinnipedBody.corePart.parts.7.customLabel>rein droit</BMT_PinnipedBody.corePart.parts.7.customLabel>
+  <BMT_PinnipedBody.corePart.parts.9.parts.1.customLabel>œil gauche</BMT_PinnipedBody.corePart.parts.9.parts.1.customLabel>
+  <BMT_PinnipedBody.corePart.parts.9.parts.2.customLabel>œil droit</BMT_PinnipedBody.corePart.parts.9.parts.2.customLabel>
+  <BMT_PinnipedBody.corePart.parts.10.customLabel>aileron gauche</BMT_PinnipedBody.corePart.parts.10.customLabel>
+  <BMT_PinnipedBody.corePart.parts.11.customLabel>aileron droit</BMT_PinnipedBody.corePart.parts.11.customLabel>
+  <BMT_PinnipedBody.corePart.parts.12.customLabel>nageoire dorsale</BMT_PinnipedBody.corePart.parts.12.customLabel>
+</LanguageData>

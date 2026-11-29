@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_AwkwardViolentConversion.stages.0.label>conversion violente maladroite</VME_AwkwardViolentConversion.stages.0.label>
+  <VME_AwkwardViolentConversion.stages.0.description>Cette conversion violente était maladroite. Les mots étaient vagues et peu convaincants.</VME_AwkwardViolentConversion.stages.0.description>
+  <VME_SatisfyingViolentConversion.stages.0.label>conversion violente satisfaisante</VME_SatisfyingViolentConversion.stages.0.label>
+  <VME_SatisfyingViolentConversion.stages.0.description>Cette conversion violente était satisfaisante. Le discours était émouvant et agréable à écouter.</VME_SatisfyingViolentConversion.stages.0.description>
+  <VME_SpectacularViolentConversion.stages.0.label>conversion violente spectaculaire</VME_SpectacularViolentConversion.stages.0.label>
+  <VME_SpectacularViolentConversion.stages.0.description>Cette conversion violente était électrisante ! Nos croyances l'emporteront à coup sûr sur toutes les autres !</VME_SpectacularViolentConversion.stages.0.description>
+</LanguageData>

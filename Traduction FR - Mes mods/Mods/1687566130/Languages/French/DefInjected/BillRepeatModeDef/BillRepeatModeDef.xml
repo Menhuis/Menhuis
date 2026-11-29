@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TD_ColonistCount.label>Un par colon + X</TD_ColonistCount.label>
+  <TD_XPerColonist.label>X par colon</TD_XPerColonist.label>
+  <TD_WithSurplusIng.label>Avec surplus</TD_WithSurplusIng.label>
+  <TD_SlaveCount.label>Un par esclave + X</TD_SlaveCount.label>
+  <TD_XPerSlave.label>X par esclave</TD_XPerSlave.label>
+  <TD_PersonCount.label>Un par personne (+ X)</TD_PersonCount.label>
+  <TD_XPerPerson.label>X par personne</TD_XPerPerson.label>
+</LanguageData>

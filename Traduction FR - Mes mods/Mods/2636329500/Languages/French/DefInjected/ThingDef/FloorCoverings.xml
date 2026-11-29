@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_TaoistSlab_Medium.label>dalle shintao (moyenne)</VME_TaoistSlab_Medium.label>
+  <VME_TaoistSlab_Medium.description>Un bas-relief en pierre aux motifs shintao pour décorer un sol.</VME_TaoistSlab_Medium.description>
+  <VME_TaoistSlab_Broad.label>dalle shintao (large)</VME_TaoistSlab_Broad.label>
+  <VME_TaoistSlab_Broad.description>Un bas-relief en pierre aux motifs shintao pour décorer un sol.</VME_TaoistSlab_Broad.description>
+  <VME_EsotericismSlab_Medium.label>dalle ésotérique (moyenne)</VME_EsotericismSlab_Medium.label>
+  <VME_EsotericismSlab_Medium.description>Un bas-relief en pierre aux motifs ésotériques pour décorer un sol.</VME_EsotericismSlab_Medium.description>
+  <VME_EsotericismSlab_Broad.label>dalle ésotérique (large)</VME_EsotericismSlab_Broad.label>
+  <VME_EsotericismSlab_Broad.description>Un bas-relief en pierre aux motifs ésotériques pour décorer un sol.</VME_EsotericismSlab_Broad.description>
+  <VME_EldritchSlab_Medium.label>dalle occulte (moyenne)</VME_EldritchSlab_Medium.label>
+  <VME_EldritchSlab_Medium.description>Un bas-relief en pierre aux motifs occultes pour décorer un sol.</VME_EldritchSlab_Medium.description>
+  <VME_EldritchSlab_Broad.label>dalle occulte (large)</VME_EldritchSlab_Broad.label>
+  <VME_EldritchSlab_Broad.description>Un bas-relief en pierre aux motifs occultes pour décorer un sol.</VME_EldritchSlab_Broad.description>
+  <VME_SerketistSlab_Medium.label>dalle serketiste (moyenne)</VME_SerketistSlab_Medium.label>
+  <VME_SerketistSlab_Medium.description>Un bas-relief en pierre aux motifs serketistes pour décorer un sol.</VME_SerketistSlab_Medium.description>
+  <VME_SerketistSlab_Broad.label>dalle serketiste (large)</VME_SerketistSlab_Broad.label>
+  <VME_SerketistSlab_Broad.description>Un bas-relief en pierre aux motifs serketistes pour décorer un sol.</VME_SerketistSlab_Broad.description>
+</LanguageData>

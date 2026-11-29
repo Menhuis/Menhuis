@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Serketist.label>serketiste</VME_Serketist.label>
+  <VME_Corporate.label>corporatiste</VME_Corporate.label>
+  <VME_Authoritarian.label>autoritaire</VME_Authoritarian.label>
+  <VME_Shintaoism.label>shintaoïste</VME_Shintaoism.label>
+  <VME_Esotericism.label>ésotérique</VME_Esotericism.label>
+  <VME_Eldritch.label>occulte</VME_Eldritch.label>
+  <VME_Hedonist.label>hédoniste</VME_Hedonist.label>
+  <VME_Eschatological.label>eschatologique</VME_Eschatological.label>
+  <VME_CultOfPersonality.label>culte de la personnalité</VME_CultOfPersonality.label>
+  <VME_Pantheist.label>panthéiste</VME_Pantheist.label>
+  <VME_Omnist.label>omniste</VME_Omnist.label>
+  <VME_Agnostic.label>agnostique</VME_Agnostic.label>
+  <VME_SecularSpirituality.label>spiritualité laïque</VME_SecularSpirituality.label>
+</LanguageData>

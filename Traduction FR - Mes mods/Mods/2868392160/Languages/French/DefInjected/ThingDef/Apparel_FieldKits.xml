@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RR_FieldResearchKitSimple.label>kit de recherche de terrain simple</RR_FieldResearchKitSimple.label>
+  <RR_FieldResearchKitSimple.description>Ce kit de recherche de terrain basique contient les outils nécessaires pour faire de la recherche sur le terrain, là où le chercheur n'a pas accès à un établi de recherche complet.</RR_FieldResearchKitSimple.description>
+  <RR_FieldResearchKitHiTech.label>kit de recherche de terrain</RR_FieldResearchKitHiTech.label>
+  <RR_FieldResearchKitHiTech.description>Ce kit de recherche de terrain avancé contient les outils nécessaires pour faire de la recherche sur le terrain, là où le chercheur n'a pas accès à un établi de recherche complet. Ses outils avancés permettent de rechercher des technologies qui nécessiteraient normalement un établi de recherche de haute technologie.</RR_FieldResearchKitHiTech.description>
+  <RR_FieldResearchKitMultiAnalyzer.label>kit d'analyse de recherche de terrain</RR_FieldResearchKitMultiAnalyzer.label>
+  <RR_FieldResearchKitMultiAnalyzer.description>Ce kit de recherche de terrain avancé contient les outils nécessaires pour faire de la recherche sur le terrain, là où le chercheur n'a pas accès à un établi de recherche complet. Ses outils avancés permettent de rechercher des technologies qui nécessiteraient normalement un établi de recherche de haute technologie. Un module d'extension contient un micro-analyseur portable.</RR_FieldResearchKitMultiAnalyzer.description>
+  <RR_FieldResearchKitRemote.label>kit de recherche de terrain à distance</RR_FieldResearchKitRemote.label>
+  <RR_FieldResearchKitRemote.description>Ce kit de recherche de terrain avancé contient les outils nécessaires pour faire de la recherche sur le terrain, là où le chercheur n'a pas accès à un établi de recherche complet. Ses outils avancés permettent de rechercher des technologies qui nécessiteraient normalement un établi de recherche de haute technologie. Un module d'extension contient un système de liaison qui permet d'utiliser à distance les établis de recherche locaux en se connectant à leur micro-analyseur.</RR_FieldResearchKitRemote.description>
+</LanguageData>

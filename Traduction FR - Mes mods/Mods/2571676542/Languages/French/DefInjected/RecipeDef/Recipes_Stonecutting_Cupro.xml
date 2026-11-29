@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_StoneBlocksBulkClaystoneCS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkClaystoneCS.jobString>
+  <Make_StoneBlocksBulkClaystoneCS.label>fabriquer des blocs d'argilite x3</Make_StoneBlocksBulkClaystoneCS.label>
+  <Make_StoneBlocksBulkClaystoneCS.description>Taille des morceaux d'argilite en blocs utilisables, en lot.</Make_StoneBlocksBulkClaystoneCS.description>
+  <Make_StoneBlocksBulkAndesiteCS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkAndesiteCS.jobString>
+  <Make_StoneBlocksBulkAndesiteCS.label>fabriquer des blocs d'andésite x3</Make_StoneBlocksBulkAndesiteCS.label>
+  <Make_StoneBlocksBulkAndesiteCS.description>Taille des morceaux d'andésite en blocs utilisables, en lot.</Make_StoneBlocksBulkAndesiteCS.description>
+  <Make_StoneBlocksBulkSyeniteCS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkSyeniteCS.jobString>
+  <Make_StoneBlocksBulkSyeniteCS.label>fabriquer des blocs de syénite x3</Make_StoneBlocksBulkSyeniteCS.label>
+  <Make_StoneBlocksBulkSyeniteCS.description>Taille des morceaux de syénite en blocs utilisables, en lot.</Make_StoneBlocksBulkSyeniteCS.description>
+  <Make_StoneBlocksBulkGneissCS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkGneissCS.jobString>
+  <Make_StoneBlocksBulkGneissCS.label>fabriquer des blocs de gneiss x3</Make_StoneBlocksBulkGneissCS.label>
+  <Make_StoneBlocksBulkGneissCS.description>Taille des morceaux de gneiss en blocs utilisables, en lot.</Make_StoneBlocksBulkGneissCS.description>
+  <Make_StoneBlocksBulkQuartziteCS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkQuartziteCS.jobString>
+  <Make_StoneBlocksBulkQuartziteCS.label>fabriquer des blocs de quartzite x3</Make_StoneBlocksBulkQuartziteCS.label>
+  <Make_StoneBlocksBulkQuartziteCS.description>Taille des morceaux de quartzite en blocs utilisables, en lot.</Make_StoneBlocksBulkQuartziteCS.description>
+  <Make_StoneBlocksBulkSchistCS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkSchistCS.jobString>
+  <Make_StoneBlocksBulkSchistCS.label>fabriquer des blocs de schiste x3</Make_StoneBlocksBulkSchistCS.label>
+  <Make_StoneBlocksBulkSchistCS.description>Taille des morceaux de schiste en blocs utilisables, en lot.</Make_StoneBlocksBulkSchistCS.description>
+  <Make_StoneBlocksBulkGabbroCS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkGabbroCS.jobString>
+  <Make_StoneBlocksBulkGabbroCS.label>fabriquer des blocs de gabbro x3</Make_StoneBlocksBulkGabbroCS.label>
+  <Make_StoneBlocksBulkGabbroCS.description>Taille des morceaux de gabbro en blocs utilisables, en lot.</Make_StoneBlocksBulkGabbroCS.description>
+  <Make_StoneBlocksBulkDioriteCS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkDioriteCS.jobString>
+  <Make_StoneBlocksBulkDioriteCS.label>fabriquer des blocs de diorite x3</Make_StoneBlocksBulkDioriteCS.label>
+  <Make_StoneBlocksBulkDioriteCS.description>Taille des morceaux de diorite en blocs utilisables, en lot.</Make_StoneBlocksBulkDioriteCS.description>
+  <Make_StoneBlocksBulkDuniteCS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkDuniteCS.jobString>
+  <Make_StoneBlocksBulkDuniteCS.label>fabriquer des blocs de dunite x3</Make_StoneBlocksBulkDuniteCS.label>
+  <Make_StoneBlocksBulkDuniteCS.description>Taille des morceaux de dunite en blocs utilisables, en lot.</Make_StoneBlocksBulkDuniteCS.description>
+  <Make_StoneBlocksBulkPegmatiteCS.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkPegmatiteCS.jobString>
+  <Make_StoneBlocksBulkPegmatiteCS.label>fabriquer des blocs de pegmatite x3</Make_StoneBlocksBulkPegmatiteCS.label>
+  <Make_StoneBlocksBulkPegmatiteCS.description>Taille des morceaux de pegmatite en blocs utilisables, en lot.</Make_StoneBlocksBulkPegmatiteCS.description>
+</LanguageData>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Mood_DictatedByStars.stages.0.label>les étoiles sont alignées</VME_Mood_DictatedByStars.stages.0.label>
+  <VME_Mood_DictatedByStars.stages.0.description>Les étoiles me sourient.</VME_Mood_DictatedByStars.stages.0.description>
+  <VME_Mood_DictatedByStars.stages.1.label>les étoiles sont parfaites</VME_Mood_DictatedByStars.stages.1.label>
+  <VME_Mood_DictatedByStars.stages.1.description>Les étoiles racontent une histoire de réussite.</VME_Mood_DictatedByStars.stages.1.description>
+  <VME_Mood_DictatedByStars.stages.2.label>les étoiles sont excellentes</VME_Mood_DictatedByStars.stages.2.label>
+  <VME_Mood_DictatedByStars.stages.2.description>Les étoiles me disent que mon destin est entre de bonnes mains.</VME_Mood_DictatedByStars.stages.2.description>
+  <VME_Mood_DictatedByStars.stages.3.label>les étoiles sont bonnes</VME_Mood_DictatedByStars.stages.3.label>
+  <VME_Mood_DictatedByStars.stages.3.description>Les étoiles me disent que tout va bien.</VME_Mood_DictatedByStars.stages.3.description>
+  <VME_Mood_DictatedByStars.stages.4.label>les étoiles sont indifférentes</VME_Mood_DictatedByStars.stages.4.label>
+  <VME_Mood_DictatedByStars.stages.4.description>Les étoiles ne m'ont rien dit.</VME_Mood_DictatedByStars.stages.4.description>
+  <VME_Mood_DictatedByStars.stages.5.label>les étoiles sont mauvaises</VME_Mood_DictatedByStars.stages.5.label>
+  <VME_Mood_DictatedByStars.stages.5.description>Les étoiles me disent de m'inquiéter.</VME_Mood_DictatedByStars.stages.5.description>
+  <VME_Mood_DictatedByStars.stages.6.label>les étoiles ne sont pas de mon côté</VME_Mood_DictatedByStars.stages.6.label>
+  <VME_Mood_DictatedByStars.stages.6.description>Les étoiles sont froides et distantes.</VME_Mood_DictatedByStars.stages.6.description>
+  <VME_Mood_DictatedByStars.stages.7.label>les étoiles sont de mauvais augure</VME_Mood_DictatedByStars.stages.7.label>
+  <VME_Mood_DictatedByStars.stages.7.description>Les étoiles me disent d'avoir peur.</VME_Mood_DictatedByStars.stages.7.description>
+  <VME_Mood_DictatedByStars.stages.8.label>les étoiles sont alignées... contre moi</VME_Mood_DictatedByStars.stages.8.label>
+  <VME_Mood_DictatedByStars.stages.8.description>Les étoiles se sont alignées contre moi, elles menacent ma vie même.</VME_Mood_DictatedByStars.stages.8.description>
+  <VME_Mood_Shared.stages.0.label>réjouissance</VME_Mood_Shared.stages.0.label>
+  <VME_Mood_Shared.stages.0.description>Tout le monde est de bonne humeur, moi aussi.</VME_Mood_Shared.stages.0.description>
+  <VME_Mood_Shared.stages.1.label>deuil</VME_Mood_Shared.stages.1.label>
+  <VME_Mood_Shared.stages.1.description>Tout le monde est de mauvaise humeur, moi aussi.</VME_Mood_Shared.stages.1.description>
+  <VME_Mood_LowExpectations.stages.0.label>mauvaise humeur</VME_Mood_LowExpectations.stages.0.label>
+  <VME_Mood_LowExpectations.stages.0.description>Je suis simplement de mauvaise humeur en général. La bordure est un endroit hostile.</VME_Mood_LowExpectations.stages.0.description>
+  <VME_Mood_HighExpectations.stages.0.label>bonne humeur</VME_Mood_HighExpectations.stages.0.label>
+  <VME_Mood_HighExpectations.stages.0.description>Je suis simplement de bonne humeur en général. La bordure est un endroit incroyable.</VME_Mood_HighExpectations.stages.0.description>
+</LanguageData>

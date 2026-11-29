@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GunplayTitle>Gunplay</GunplayTitle>
+  <GunplayEnableTrailsName>Activer les traînées</GunplayEnableTrailsName>
+  <GunplayEnableTrailsDesc>Afficher de longues traînées derrière les projectiles.</GunplayEnableTrailsDesc>
+  <GunplayEnableSoundsName>Activer les sons</GunplayEnableSoundsName>
+  <GunplayEnableSoundsDesc>Change les sons de tir et d'impact de certaines armes. Peut nécessiter un redémarrage.</GunplayEnableSoundsDesc>
+  <GunplayEnableWeaponAnimationsName>Activer les animations d'armes</GunplayEnableWeaponAnimationsName>
+  <GunplayEnableWeaponAnimationsDesc>Anime les armes comme les miniguns et les arcs, ainsi que le mouvement des armes quand les pions ratent leur cible.</GunplayEnableWeaponAnimationsDesc>
+  <GunplayEnableEffectsName>Activer les effets</GunplayEnableEffectsName>
+  <GunplayEnableEffectsDesc>Affiche des effets visuels quand les projectiles touchent leur cible.</GunplayEnableEffectsDesc>
+  <GunplayProjectileSpeedName>Vitesse des projectiles</GunplayProjectileSpeedName>
+  <GunplayProjectileSpeedDesc>Modifie la vitesse de tous les projectiles selon le pourcentage indiqué.</GunplayProjectileSpeedDesc>
+</LanguageData>

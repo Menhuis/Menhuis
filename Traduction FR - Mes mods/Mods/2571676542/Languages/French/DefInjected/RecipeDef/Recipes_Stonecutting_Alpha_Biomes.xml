@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_StoneBlocksBulkRoseQuartzAB.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkRoseQuartzAB.jobString>
+  <Make_StoneBlocksBulkRoseQuartzAB.label>fabriquer des blocs de quartz rose x3</Make_StoneBlocksBulkRoseQuartzAB.label>
+  <Make_StoneBlocksBulkRoseQuartzAB.description>Taille des morceaux de quartz rose en blocs utilisables, en lot.</Make_StoneBlocksBulkRoseQuartzAB.description>
+  <Make_StoneBlocksBulkCragstoneAB.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkCragstoneAB.jobString>
+  <Make_StoneBlocksBulkCragstoneAB.label>fabriquer des blocs de pierre d'escarpement x3</Make_StoneBlocksBulkCragstoneAB.label>
+  <Make_StoneBlocksBulkCragstoneAB.description>Taille des morceaux de pierre d'escarpement en blocs utilisables, en lot.</Make_StoneBlocksBulkCragstoneAB.description>
+  <Make_StoneBlocksBulkObsidianAB.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkObsidianAB.jobString>
+  <Make_StoneBlocksBulkObsidianAB.label>fabriquer des blocs d'obsidienne x3</Make_StoneBlocksBulkObsidianAB.label>
+  <Make_StoneBlocksBulkObsidianAB.description>Taille des morceaux d'obsidienne en blocs utilisables, en lot.</Make_StoneBlocksBulkObsidianAB.description>
+  <Make_StoneBlocksBulkMudstoneAB.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkMudstoneAB.jobString>
+  <Make_StoneBlocksBulkMudstoneAB.label>fabriquer des blocs de pélite x3</Make_StoneBlocksBulkMudstoneAB.label>
+  <Make_StoneBlocksBulkMudstoneAB.description>Taille des morceaux de pélite en blocs utilisables, en lot.</Make_StoneBlocksBulkMudstoneAB.description>
+</LanguageData>

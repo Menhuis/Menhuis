@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_IceBreath.label>cracher de la glace</VPE_IceBreath.label>
+  <VPE_IceBreath.description>Crache un flux d'entropie psychique ; le froid qui en résulte tranche et provoque une hypothermie selon la distance à la cible.</VPE_IceBreath.description>
+  <VPE_IceSpike.label>pic de glace</VPE_IceSpike.label>
+  <VPE_IceSpike.description>Condense de la vapeur avec de l'entropie psychique en un glaçon lancé sur une cible ; les dégâts et la précision dépendent de la sensibilité psychique.</VPE_IceSpike.description>
+  <VPE_IceShield.label>bouclier de glace</VPE_IceShield.label>
+  <VPE_IceShield.description>Crée pour un temps une aura d'entropie psychique autour de la cible, l'empêchant d'avoir froid et provoquant une hypothermie chez quiconque tente de l'attaquer au corps à corps. La durée dépend de la sensibilité psychique du lanceur.</VPE_IceShield.description>
+  <VPE_FrostRay.label>rayon de givre</VPE_FrostRay.label>
+  <VPE_FrostRay.description>Projette pendant quelques secondes un flux concentré d'entropie psychique, provoquant rapidement coupures et hypothermie. La durée dépend de la sensibilité psychique du lanceur.</VPE_FrostRay.description>
+  <VPE_IceCrystal.label>cristal de glace</VPE_IceCrystal.label>
+  <VPE_IceCrystal.description>Crée un nœud d'entropie psychique sous forme de cristal, qui absorbe la chaleur de la pièce pendant 5 jours.</VPE_IceCrystal.description>
+  <VPE_ColdZone.label>zone froide</VPE_ColdZone.label>
+  <VPE_ColdZone.description>Fait apparaître des nœuds d'entropie psychique dans une zone pendant 24 heures, abaissant fortement la température.</VPE_ColdZone.description>
+  <VPE_IceBlock.label>bloc de glace</VPE_IceBlock.label>
+  <VPE_IceBlock.description>En combinant des nœuds d'entropie psychique et une porte de saut reliée à un océan, crée un grand bloc de glace à l'endroit ciblé. Fragile, il peut fondre si la température est positive.</VPE_IceBlock.description>
+  <VPE_SnapFreeze.label>gel instantané</VPE_SnapFreeze.label>
+  <VPE_SnapFreeze.description>Crée des particules d'entropie psychique et de minuscules portes de saut vers des réservoirs d'eau au-dessus de toutes les cibles d'une petite zone, les enfermant dans la glace. Les victimes subissent une hypothermie, mais la glace peut fondre prématurément si la température est positive.</VPE_SnapFreeze.description>
+  <VPE_IceWall.label>mur de glace</VPE_IceWall.label>
+  <VPE_IceWall.description>En combinant des nœuds d'entropie psychique et de minuscules portes de saut reliées à un océan, crée un mur de glace circulaire autour du lanceur. Fragile, il peut fondre si la température est positive.</VPE_IceWall.description>
+  <VPE_Blizzard.label>blizzard</VPE_Blizzard.label>
+  <VPE_Blizzard.description>À l'aide de portes de saut à pression différentielle, de portes de saut reliées à l'eau et de nœuds d'entropie psychique, crée un blizzard tourbillonnant loin du lanceur. Ceux qui y sont exposés voient leur vue, leurs déplacements et leur manipulation réduits, subissent une hypothermie et un froid tranchant. La durée dépend de la sensibilité psychique du lanceur, qui tombe dans le coma.</VPE_Blizzard.description>
+</LanguageData>

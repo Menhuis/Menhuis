@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_Flameball.label>boule de feu</VPE_Flameball.label>
+  <VPE_Flameball.description>Une boule de feu lancée par un embraseur</VPE_Flameball.description>
+  <VPE_EyeBlast.label>rayon oculaire</VPE_EyeBlast.label>
+  <VPE_Bolt.label>éclair</VPE_Bolt.label>
+  <VPE_Bolt.description>Un éclair lancé par un seigneur statique</VPE_Bolt.description>
+  <VPE_ChainBolt.label>éclair en chaîne</VPE_ChainBolt.label>
+  <VPE_BallLightning.label>boule de foudre</VPE_BallLightning.label>
+  <VPE_IceSpike.label>pic de glace</VPE_IceSpike.label>
+  <VPE_IceSpike.description>Un pic de glace lancé par le façonneur de givre.</VPE_IceSpike.description>
+  <VPE_FrostRay.label>rayon de givre</VPE_FrostRay.label>
+</LanguageData>

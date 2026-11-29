@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Junk_Beautiful.label>magnifique</VME_Junk_Beautiful.label>
+  <VME_Junk_Beautiful.description>C'est merveilleux de vivre entouré des objets abandonnés par les autres.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Les anciens bâtiments de ferraille peuvent être désinstallés et replacés à volonté.\n - Les colons ont des malus / bonus d'humeur selon le nombre d'anciens bâtiments de ferraille dans un rayon de 20 cases autour d'eux. L'effet est vérifié environ toutes les 5 heures.</VME_Junk_Beautiful.description>
+  <VME_Junk_Preferred.label>préférée</VME_Junk_Preferred.label>
+  <VME_Junk_Preferred.description>La ferraille ancienne nous rappelle les épreuves de nos ancêtres, soumis à l'éternelle lutte de l'humanité parmi les étoiles. Étudier cette technologie abandonnée peut beaucoup nous apprendre.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Les anciens bâtiments de ferraille peuvent être désinstallés et replacés à volonté.\n - Les colons ont des malus / bonus d'humeur modérés selon le nombre d'anciens bâtiments de ferraille dans un rayon de 20 cases autour d'eux. L'effet est vérifié environ toutes les 5 heures.</VME_Junk_Preferred.description>
+</LanguageData>

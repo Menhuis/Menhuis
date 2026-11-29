@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Chlorosaurus.label>chlorosaure</BMT_Chlorosaurus.label>
+  <BMT_Chlorosaurus.description>Les chlorosaures sont des dinosaures carnivores génétiquement modifiés, apparentés au dilophosaure. Ils ont besoin de peu de nourriture car ils tirent l'essentiel de leur énergie de la chlorophylle.</BMT_Chlorosaurus.description>
+  <BMT_Chlorosaurus.tools.0.label>griffes avant gauches</BMT_Chlorosaurus.tools.0.label>
+  <BMT_Chlorosaurus.tools.1.label>griffes avant droites</BMT_Chlorosaurus.tools.1.label>
+  <BMT_Chlorosaurus.tools.3.label>tête</BMT_Chlorosaurus.tools.3.label>
+  <BMT_ChlorosaurusEggFertilized.label>œuf de chlorosaure (féc.)</BMT_ChlorosaurusEggFertilized.label>
+  <BMT_ChlorosaurusEggFertilized.description>Un œuf de chlorosaure fécondé. Si tout se passe bien, il devrait éclore et donner un bébé chlorosaure. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_ChlorosaurusEggFertilized.description>
+</LanguageData>

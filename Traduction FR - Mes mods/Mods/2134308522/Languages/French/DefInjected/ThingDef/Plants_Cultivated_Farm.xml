@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VCE_Grass.label>Herbe</VCE_Grass.label>
+  <VCE_Grass.description>Herbe cultivée. Pousse partout où il y a un peu de lumière et un sol un minimum fertile.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; l'herbe peut nourrir le bétail, comme le foin. Elle n'est pas touchée par la rouille, mais ne peut pas être récoltée et stockée comme le foin.</VCE_Grass.description>
+  <VCE_TallGrass.label>hautes herbes</VCE_TallGrass.label>
+  <VCE_TallGrass.description>Hautes herbes cultivées. Poussent partout où il y a un peu de lumière et un sol un minimum fertile. Ralentissent ceux qui les traversent.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; l'herbe peut nourrir le bétail, comme le foin. Elle n'est pas touchée par la rouille, mais ne peut pas être récoltée et stockée comme le foin.</VCE_TallGrass.description>
+  <VCE_Agave.label>agave</VCE_Agave.label>
+  <VCE_Agave.description>Une plante du désert à grandes feuilles, aux fleurs et aux tiges comestibles.</VCE_Agave.description>
+  <VCE_Onion.label>oignon</VCE_Onion.label>
+  <VCE_Onion.description>Un bulbe comestible au goût et à l'odeur piquants et savoureux, avec presque autant de variétés que d'usages en cuisine.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; l'oignon n'est pas touché par la rouille.</VCE_Onion.description>
+  <VCE_Pumpkin.label>plant de citrouille</VCE_Pumpkin.label>
+  <VCE_Pumpkin.description>Techniquement une baie géante, la citrouille est réputée pour être d'une simplicité enfantine à semer comme à récolter. Sa robustesse implique cependant du poids et du volume : trop encombrante pour les bacs hydroponiques.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; la récolte de citrouilles réussit toujours, quelle que soit la compétence en culture du colon.</VCE_Pumpkin.description>
+  <VCE_Pepper.label>plant de piment</VCE_Pepper.label>
+  <VCE_Pepper.description>De petites gousses pourpres et piquantes, souvent utilisées en sauce, condiment ou poudre. Le goût lui-même est doux, mais la capsaïcine qu'elles contiennent les rend étrangement addictives pour les humains, quoique douloureuses en grande quantité. Les animaux évitent totalement de les manger.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; les animaux ne mangent pas le plant de piment, dont la valeur nutritive est en pratique nulle. Ils mangeront cependant normalement les piments récoltés.</VCE_Pepper.description>
+  <VCE_Peas.label>plant de pois</VCE_Peas.label>
+  <VCE_Peas.description>Des graines vertes sphériques bien à l'abri dans une cosse charnue. Les plants de pois ont très soif et profitent beaucoup de la pluie. Les pois se conservent aussi potentiellement très longtemps s'ils sont bien séchés.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; normalement moins efficaces que le maïs, le riz ou les pommes de terre, les pois bénéficient d'un énorme bonus de croissance de 50 % quand il pleut.</VCE_Peas.description>
+  <VCE_Eggplant.label>aubergine</VCE_Eggplant.label>
+  <VCE_Eggplant.description>Un fruit violet et bulbeux de la famille des solanacées. L'aubergine est rarement servie en accompagnement ; elle constitue généralement l'élément principal du plat. Prospère par temps chaud.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; les aubergines poussent 30 % plus vite si la température est entre 37 et 60 ºC.</VCE_Eggplant.description>
+  <VCE_Cabbage.label>plant de chou</VCE_Cabbage.label>
+  <VCE_Cabbage.description>Un légume vert feuillu assez robuste, souvent émincé puis fermenté ou mijoté. Cette variété semble très résistante aux toxines atmosphériques et aux radiations.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; les choux ne sont pas affectés par les retombées toxiques et, contrairement aux autres plantes, n'en meurent pas.</VCE_Cabbage.description>
+  <VCE_Beet.label>plant de betterave</VCE_Beet.label>
+  <VCE_Beet.description>Un légume herbacé très cultivé pour les humains comme pour le bétail, particulièrement nutritif et utilisé autrefois pour la teinture.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; les betteraves ont besoin d'un sol riche mais sont très robustes et continuent de pousser à 10 % de leur vitesse en hiver. Elles doivent cependant être plantées pendant la saison de croissance.</VCE_Beet.description>
+  <VCE_Tomato.label>plant de tomate</VCE_Tomato.label>
+  <VCE_Tomato.description>Des fruits rouges, juteux et brillants poussant en grappes sur une vigne, couramment utilisés comme légume. Une longue cuisson libère leurs sucres naturels et adoucit leur acidité. Les tomates se détachent facilement sans déraciner la plante.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; les plants de tomate ne sont pas détruits à la récolte, comme les arbres fruitiers.</VCE_Tomato.description>
+</LanguageData>

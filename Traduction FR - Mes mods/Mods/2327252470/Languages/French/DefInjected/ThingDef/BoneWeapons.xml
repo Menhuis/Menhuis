@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VBY_BambooBoneSpear.label>lance en bambou et os</VBY_BambooBoneSpear.label>
+  <VBY_BambooBoneSpear.description>Un solide morceau de bambou avec un éclat d'os fixé au bout. Parfait pour chasser le gibier ou défendre la colonie.</VBY_BambooBoneSpear.description>
+  <VBY_BambooBoneSpear.tools.0.label>hampe</VBY_BambooBoneSpear.tools.0.label>
+  <VBY_BambooBoneSpear.tools.1.label>pointe</VBY_BambooBoneSpear.tools.1.label>
+  <VBY_BoneSpear.tools.0.label>hampe</VBY_BoneSpear.tools.0.label>
+  <VBY_BoneSpear.tools.1.label>pointe</VBY_BoneSpear.tools.1.label>
+</LanguageData>

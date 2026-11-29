@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RandomPlus.RandomEditor.Header>Éditeur aléatoire</RandomPlus.RandomEditor.Header>
+  <RandomPlus.RandomEditor.ResetAllButton>Tout réinitialiser</RandomPlus.RandomEditor.ResetAllButton>
+  <RandomPlus.RandomEditor.SaveLoadButton>Sauvegarder/Charger</RandomPlus.RandomEditor.SaveLoadButton>
+  <RandomPlus.SaveLoadDialog.SaveButton>Sauvegarder</RandomPlus.SaveLoadDialog.SaveButton>
+  <RandomPlus.SaveLoadDialog.OverwriteButton>Écraser</RandomPlus.SaveLoadDialog.OverwriteButton>
+  <RandomPlus.SaveLoadDialog.LoadButton>Charger</RandomPlus.SaveLoadDialog.LoadButton>
+  <RandomPlus.SaveLoadDialog.DeleteButton>Supprimer</RandomPlus.SaveLoadDialog.DeleteButton>
+  <RandomPlus.FilterButton>Filtre</RandomPlus.FilterButton>
+  <RandomPlus.RerollLabel>Relances :</RandomPlus.RerollLabel>
+  <RandomPlus.PanelSkills.Header>Niveau de compétence minimum</RandomPlus.PanelSkills.Header>
+  <RandomPlus.PanelSkills.PassionSlider>Passion : {0} - {1}</RandomPlus.PanelSkills.PassionSlider>
+  <RandomPlus.PanelSkills.SkillSlider>Compétence : {0} - {1}</RandomPlus.PanelSkills.SkillSlider>
+  <RandomPlus.PanelSkills.CountOnlyHighestAttack>Ne compter que l'attaque la plus haute :</RandomPlus.PanelSkills.CountOnlyHighestAttack>
+  <RandomPlus.PanelSkills.CountOnlyPassion>Ne compter que les compétences avec passion :</RandomPlus.PanelSkills.CountOnlyPassion>
+  <RandomPlus.PanelTraits.Header>Filtrer les traits</RandomPlus.PanelTraits.Header>
+  <RandomPlus.PanelTraits.NoTraits>Aucun trait</RandomPlus.PanelTraits.NoTraits>
+  <RandomPlus.PanelTraits.AddDialog.AddButton>Ajouter</RandomPlus.PanelTraits.AddDialog.AddButton>
+  <RandomPlus.PanelTraits.PoolLabel>Traits requis dans la liste :</RandomPlus.PanelTraits.PoolLabel>
+  <RandomPlus.PanelTraits.FilterType.Required>(Req)</RandomPlus.PanelTraits.FilterType.Required>
+  <RandomPlus.PanelTraits.FilterType.Pool>(Liste)</RandomPlus.PanelTraits.FilterType.Pool>
+  <RandomPlus.PanelTraits.FilterType.Excluded>(Excl)</RandomPlus.PanelTraits.FilterType.Excluded>
+  <RandomPlus.PanelTraits.Disabled>(Désactivé)</RandomPlus.PanelTraits.Disabled>
+  <RandomPlus.PanelOthers.Header>Autres options</RandomPlus.PanelOthers.Header>
+  <RandomPlus.PanelOthers.RerollAlgorithmLabel>Algorithme de relance :</RandomPlus.PanelOthers.RerollAlgorithmLabel>
+  <RandomPlus.PanelOthers.RerollAlgorithmOptionValues.Normal>Normal</RandomPlus.PanelOthers.RerollAlgorithmOptionValues.Normal>
+  <RandomPlus.PanelOthers.RerollAlgorithmOptionValues.Fast>Rapide (bêta)</RandomPlus.PanelOthers.RerollAlgorithmOptionValues.Fast>
+  <RandomPlus.PanelOthers.RerollLimitLabel>Limite de relances :</RandomPlus.PanelOthers.RerollLimitLabel>
+  <RandomPlus.PanelOthers.GenderLabel>Filtre de genre :</RandomPlus.PanelOthers.GenderLabel>
+  <RandomPlus.PanelOthers.HealthOptionLabel>Problèmes de santé :</RandomPlus.PanelOthers.HealthOptionLabel>
+  <RandomPlus.PanelOthers.HealthOptions.AllowAll>Tout autoriser</RandomPlus.PanelOthers.HealthOptions.AllowAll>
+  <RandomPlus.PanelOthers.HealthOptions.OnlyStartConditions>Seulement ceux de départ</RandomPlus.PanelOthers.HealthOptions.OnlyStartConditions>
+  <RandomPlus.PanelOthers.HealthOptions.NoPain>Sans douleur</RandomPlus.PanelOthers.HealthOptions.NoPain>
+  <RandomPlus.PanelOthers.HealthOptions.NoAddiction>Sans addiction</RandomPlus.PanelOthers.HealthOptions.NoAddiction>
+  <RandomPlus.PanelOthers.HealthOptions.AllowNone>Aucun</RandomPlus.PanelOthers.HealthOptions.AllowNone>
+  <RandomPlus.PanelOthers.HealthOptions.OnlyPositiveImplants>Seulement implants positifs</RandomPlus.PanelOthers.HealthOptions.OnlyPositiveImplants>
+  <RandomPlus.PanelOthers.IncapableOptionLabel>Incapable de :</RandomPlus.PanelOthers.IncapableOptionLabel>
+  <RandomPlus.PanelOthers.IncapableOptions.AllowAll>Tout autoriser</RandomPlus.PanelOthers.IncapableOptions.AllowAll>
+  <RandomPlus.PanelOthers.IncapableOptions.NoDumbLabor>Pas de travail manuel bête</RandomPlus.PanelOthers.IncapableOptions.NoDumbLabor>
+  <RandomPlus.PanelOthers.IncapableOptions.AllowNone>Aucun</RandomPlus.PanelOthers.IncapableOptions.AllowNone>
+  <RandomPlus.PanelOthers.AgeLabel>Âge : {0} - {1}</RandomPlus.PanelOthers.AgeLabel>
+  <RandomPlus.Debug.QuickStartButton>Test[RandomPlus]</RandomPlus.Debug.QuickStartButton>
+  <RandomPlus.Dialog.Close>Fermer</RandomPlus.Dialog.Close>
+</LanguageData>

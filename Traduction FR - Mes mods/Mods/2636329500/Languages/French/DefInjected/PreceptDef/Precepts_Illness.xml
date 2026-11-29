@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Illness_Exalted.label>exalté</VME_Illness_Exalted.label>
+  <VME_Illness_Exalted.description>Être malade, c'est être béni.</VME_Illness_Exalted.description>
+  <VME_Illness_Preferred.label>préférée</VME_Illness_Preferred.label>
+  <VME_Illness_Preferred.description>Être malade donne une excuse pour s'allonger et moins travailler.</VME_Illness_Preferred.description>
+  <VME_Illness_Indifferent.label>indifférent</VME_Illness_Indifferent.label>
+  <VME_Illness_Indifferent.description>La maladie fait partie de la vie, voilà tout.</VME_Illness_Indifferent.description>
+</LanguageData>

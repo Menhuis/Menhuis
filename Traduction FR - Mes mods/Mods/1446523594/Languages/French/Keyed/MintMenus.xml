@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Mint.PinCompareTip>Épingler la dernière commande survolée et la comparer avec celle sous la souris</Mint.PinCompareTip>
+  <Mint.CompareDifferencesOnly>Différences uniquement</Mint.CompareDifferencesOnly>
+  <Mint.CompareNoDifferences>Aucune différence</Mint.CompareNoDifferences>
+  <Mint.ConfirmDisallowBuilding>Interdire la construction de {0} ?</Mint.ConfirmDisallowBuilding>
+  <Mint.SomethingWentWrong>Oups, une erreur s'est produite !</Mint.SomethingWentWrong>
+  <Mint.ResearchTabs>Onglets</Mint.ResearchTabs>
+  <Mint.ProjectsShiftClickToQueue>Projets - Maj+clic pour mettre en file</Mint.ProjectsShiftClickToQueue>
+  <Mint.QueueCurrent>Actuel</Mint.QueueCurrent>
+  <Mint.QueueStep>Étape {0}/{1}</Mint.QueueStep>
+  <Mint.CompletionModeDialog>Dialogue</Mint.CompletionModeDialog>
+  <Mint.CompletionModeLetter>Lettre</Mint.CompletionModeLetter>
+  <Mint.SortWeapon>Arme</Mint.SortWeapon>
+  <Mint.SortColonistBar>Barre des colons</Mint.SortColonistBar>
+  <Mint.PinCompareBuildingTip>Épingler ce bâtiment et le comparer avec celui sous la souris. Maj+clic sur n'importe quel bâtiment pour l'épingler.</Mint.PinCompareBuildingTip>
+  <Mint.SortByStat>Trier par statistique</Mint.SortByStat>
+  <Mint.SortDefault>Ordre par défaut</Mint.SortDefault>
+  <Mint.SortedByHigh>{0}, plus élevé d'abord</Mint.SortedByHigh>
+  <Mint.SortedByLow>{0}, plus bas d'abord</Mint.SortedByLow>
+  <Mint.SortTip>Trie les bâtiments affichés selon une statistique et affiche la valeur de chacun. Choisissez à nouveau la même statistique pour inverser l'ordre. Sans catégorie sélectionnée, toutes les catégories sont classées ensemble et les bâtiments sans cette statistique sont exclus.</Mint.SortTip>
+  <Mint.Search>Rechercher</Mint.Search>
+  <Mint.PinCategoryTip>Épingler cette catégorie en haut de la liste</Mint.PinCategoryTip>
+  <Mint.ShowAsList>Afficher en liste</Mint.ShowAsList>
+  <Mint.ShowAsGrid>Afficher en grille</Mint.ShowAsGrid>
+  <Mint.WheelLayout>Disposition</Mint.WheelLayout>
+  <Mint.WheelLayoutTip>Roue : anneaux autour de la souris.\nGrille : lignes et colonnes autour de la souris.</Mint.WheelLayoutTip>
+  <Mint.WheelLayoutWheel>Roue</Mint.WheelLayoutWheel>
+  <Mint.WheelLayoutGrid>Grille</Mint.WheelLayoutGrid>
+  <Mint.WheelSizing>Taille</Mint.WheelSizing>
+  <Mint.WheelSizingTip>Fixe : un nombre défini d'emplacements qui restent en place, les vides étant affichés.\nAuto : la roue ou la grille s'agrandit à mesure que vous ajoutez des boutons.</Mint.WheelSizingTip>
+  <Mint.WheelSizingFixed>Fixe</Mint.WheelSizingFixed>
+  <Mint.WheelSizingAuto>Auto</Mint.WheelSizingAuto>
+  <Mint.AutoWheelEditMode>Cliquez sur des désignateurs dans le menu Architecte ou le menu de construction Mint pour les ajouter, ou cliquez sur un bouton déjà sur la roue pour le retirer. Cliquez d'abord sur un bouton pour placer les prochains désignateurs devant lui.\nFaites glisser les boutons pour les échanger, clic droit pour en retirer un.</Mint.AutoWheelEditMode>
+  <Mint.WheelColumns>Colonnes : {0}</Mint.WheelColumns>
+  <Mint.WheelGridRows>Lignes : {0}</Mint.WheelGridRows>
+  <Mint.DesignatorBars>Barres de désignateurs</Mint.DesignatorBars>
+  <Mint.ShowDesignatorBars>Afficher les barres de désignateurs</Mint.ShowDesignatorBars>
+  <Mint.DesignatorBarsTip>Rangées de boutons de désignateurs qui restent à l'écran. Configurez-les avec l'engrenage qui apparaît quand la souris survole une barre.</Mint.DesignatorBarsTip>
+  <Mint.SetUpBars>Configurer les barres</Mint.SetUpBars>
+  <Mint.BarSetupTip>Configurer les barres de désignateurs</Mint.BarSetupTip>
+  <Mint.BarSetupHelp>Cliquez sur un emplacement, puis sur des désignateurs dans le menu Architecte ou le menu de construction Mint pour le remplir.\nFaites glisser les emplacements pour les réorganiser, clic droit pour en vider un. Faites glisser une barre par son titre.</Mint.BarSetupHelp>
+  <Mint.AddBar>Ajouter une barre</Mint.AddBar>
+  <Mint.BarLabel>Barre {0} : {1}x{2}</Mint.BarLabel>
+  <Mint.BarMoveTip>Faites glisser pour déplacer la barre.</Mint.BarMoveTip>
+  <Mint.DeleteBarTip>Supprimer cette barre.</Mint.DeleteBarTip>
+  <Mint.DeleteBarConfirm>Supprimer cette barre et ses boutons ?</Mint.DeleteBarConfirm>
+  <Mint.BarBiggerTip>Boutons plus grands.</Mint.BarBiggerTip>
+  <Mint.BarSmallerTip>Boutons plus petits.</Mint.BarSmallerTip>
+  <Mint.BarAddRowTip>Ajouter une ligne.</Mint.BarAddRowTip>
+  <Mint.BarRemoveRowTip>Retirer la dernière ligne.</Mint.BarRemoveRowTip>
+  <Mint.BarAddColumnTip>Ajouter une colonne.</Mint.BarAddColumnTip>
+  <Mint.BarRemoveColumnTip>Retirer la colonne de droite.</Mint.BarRemoveColumnTip>
+  <Mint.FixedWheelEditMode>Cliquez sur un emplacement, puis sur des désignateurs dans le menu Architecte ou le menu de construction Mint pour le remplir. Sans emplacement choisi, un clic ajoute au premier emplacement vide, ou retire un désignateur déjà sur la roue.\nFaites glisser les emplacements pour les échanger, clic droit pour en vider un.</Mint.FixedWheelEditMode>
+  <Mint.WheelRings>Anneaux : {0}</Mint.WheelRings>
+  <Mint.WheelButtonSize>Taille des boutons : {0}</Mint.WheelButtonSize>
+  <Mint.AddRingTip>Ajouter un anneau d'emplacements.</Mint.AddRingTip>
+  <Mint.RemoveRingTip>Retirer l'anneau extérieur.</Mint.RemoveRingTip>
+  <Mint.WheelFull>La roue Mint est pleine. Ajoutez un anneau dans la configuration de la roue.</Mint.WheelFull>
+</LanguageData>

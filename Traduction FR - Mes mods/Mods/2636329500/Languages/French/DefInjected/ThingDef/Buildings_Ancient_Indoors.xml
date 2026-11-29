@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_AncientSystemRack.label>ancienne baie système</VME_AncientSystemRack.label>
+  <VME_AncientSystemRack.description>Une ancienne baie remplie d'appareils non identifiables. Les pièces de valeur ont disparu, et tout le reste est dégradé au point d'être inutile.</VME_AncientSystemRack.description>
+  <VME_AncientEquipmentBlocks.label>anciens blocs d'équipement</VME_AncientEquipmentBlocks.label>
+  <VME_AncientEquipmentBlocks.description>Un ensemble d'anciens blocs d'équipement à la fonction inconnue. Les pièces de valeur ont disparu, et tout le reste est dégradé au point d'être inutile.</VME_AncientEquipmentBlocks.description>
+  <VME_AncientMachine.label>ancienne machine</VME_AncientMachine.label>
+  <VME_AncientMachine.description>Un grand boîtier ancien rempli de machinerie inconnue. Les pièces de valeur ont disparu, et tout le reste est dégradé au point d'être inutile.</VME_AncientMachine.description>
+  <VME_AncientStorageCylinder.label>ancien cylindre de stockage</VME_AncientStorageCylinder.label>
+  <VME_AncientStorageCylinder.description>Un ancien appareil qui semble avoir contenu une sorte de fluide. Les pièces de valeur ont disparu, et tout le reste est dégradé au point d'être inutile.</VME_AncientStorageCylinder.description>
+  <VME_AncientLamp.label>ancienne lampe</VME_AncientLamp.label>
+  <VME_AncientLamp.description>Une ancienne lampe autonome. Sa réserve d'énergie interne est presque épuisée, mais elle émet encore une faible lueur.</VME_AncientLamp.description>
+  <VME_AncientBed.label>ancien lit</VME_AncientBed.label>
+  <VME_AncientBed.description>Un vieux matelas pourri sur un cadre rouillé. Inconfortable, il reste utilisable, mais trop délabré pour être restauré.</VME_AncientBed.description>
+  <VME_AncientDisplayBank.label>ancien panneau d'affichage</VME_AncientDisplayBank.label>
+  <VME_AncientDisplayBank.description>Une ancienne interface informatique. Les pièces de valeur ont disparu, et tout le reste est dégradé au point d'être inutile.</VME_AncientDisplayBank.description>
+  <VME_AncientLockerBank.label>anciens casiers</VME_AncientLockerBank.label>
+  <VME_AncientLockerBank.description>Une rangée de casiers anciens et rouillés. Tous ont été forcés et rien de valeur n'a été laissé.</VME_AncientLockerBank.description>
+  <VME_AncientCrate.label>ancienne caisse</VME_AncientCrate.label>
+  <VME_AncientCrate.description>Une ancienne caisse cassée. Les objets de valeur qu'elle contenait se sont dégradés au point d'être inutiles.</VME_AncientCrate.description>
+  <VME_AncientMilitaryCrate.label>ancienne caisse militaire</VME_AncientMilitaryCrate.label>
+  <VME_AncientMilitaryCrate.description>Une ancienne caisse d'aspect militaire. Elle a été forcée il y a longtemps et tout ce qu'elle contenait de valeur a été pillé.</VME_AncientMilitaryCrate.description>
+  <VME_AncientSpacerCrate.label>ancienne caisse spatiale</VME_AncientSpacerCrate.label>
+  <VME_AncientSpacerCrate.description>Une ancienne caisse cassée. Les objets de valeur qu'elle contenait ont été emportés il y a longtemps.</VME_AncientSpacerCrate.description>
+  <VME_AncientBarrel.label>ancien baril</VME_AncientBarrel.label>
+  <VME_AncientBarrel.description>Un ancien baril cassé qui semble avoir contenu des déchets. Il ne contient plus qu'une traînée de boue séchée.</VME_AncientBarrel.description>
+  <VME_AncientGenerator.label>ancien générateur</VME_AncientGenerator.label>
+  <VME_AncientGenerator.description>Un ancien générateur électrique. Ses pièces utilisables ont été détruites ou pillées il y a longtemps, et le reste a rouillé au point d'être inutile.</VME_AncientGenerator.description>
+  <VME_AncientOperatingTable.label>ancienne table d'opération</VME_AncientOperatingTable.label>
+  <VME_AncientOperatingTable.description>Une table autrefois utilisée pour les opérations chirurgicales. Elle s'est depuis longtemps dégradée au point d'être inutile.</VME_AncientOperatingTable.description>
+</LanguageData>

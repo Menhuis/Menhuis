@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Recreation_Loved.label>adorée</VME_Recreation_Loved.label>
+  <VME_Recreation_Loved.description>Les loisirs doivent être savourés pleinement.\n\n&lt;color=#E5E54C&gt;Stats :&lt;/color&gt;\n - Les colons gagnent des loisirs à 50 % de la vitesse en utilisant des bâtiments de loisirs.\n - Augmente de 50 % le bonus d'humeur obtenu par les colons après une fête.</VME_Recreation_Loved.description>
+  <VME_Recreation_Normal.label>normal</VME_Recreation_Normal.label>
+  <VME_Recreation_Normal.description>Les loisirs sont une part importante de la vie.</VME_Recreation_Normal.description>
+  <VME_Recreation_Disapproved.label>désapprouvés</VME_Recreation_Disapproved.label>
+  <VME_Recreation_Disapproved.description>Les loisirs sont une perte de temps.\n\n&lt;color=#E5E54C&gt;Stats :&lt;/color&gt;\n - Les colons ont -5 d'humeur pendant une demi-journée après une activité de loisirs.</VME_Recreation_Disapproved.description>
+</LanguageData>

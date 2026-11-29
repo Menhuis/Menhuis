@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PUAH.allowCorpses>Autoriser à mettre les cadavres dans l'inventaire</PUAH.allowCorpses>
+  <PUAH.allowCorpsesTooltip>Désactivé par défaut. Ils ne sont alors portés que directement dans les mains.</PUAH.allowCorpsesTooltip>
+  <PUAH.allowAnimals>Autoriser les animaux de bât apprivoisés à utiliser leur inventaire pour transporter</PUAH.allowAnimals>
+  <PUAH.allowAnimalsTooltip>Activé par défaut. Fonctionne mieux avec les mods qui donnent des sacoches à plus d'animaux, comme VFME Caravan Packs.</PUAH.allowAnimalsTooltip>
+  <PUAH.allowMechanoids>Autoriser les mécanoïdes piratés à utiliser leur inventaire pour transporter</PUAH.allowMechanoids>
+  <PUAH.allowMechanoidsTooltip>Nécessite What The Hack ou un mod similaire. Activé par défaut.</PUAH.allowMechanoidsTooltip>
+  <PUAH.minimumFreeInventorySpace>Espace d'inventaire libre minimum pour transporter dans l'inventaire</PUAH.minimumFreeInventorySpace>
+  <PUAH.minimumFreeInventorySpaceTooltip>Les pions ayant moins d'espace libre que cette valeur utilisent directement le transport vanilla. 0 % les fait toujours essayer de transporter dans l'inventaire, qu'ils aient de la place pour plus d'une patate ou non. 100 % oblige les pions à être complètement nus pour que PUAH fonctionne. 20 % par défaut.</PUAH.minimumFreeInventorySpaceTooltip>
+</LanguageData>

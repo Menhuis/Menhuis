@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Leather_Raptor.label>cuir de raptor</Leather_Raptor.label>
+  <Leather_Raptor.description>Le cuir semi-résistant d'un raptor, couvert de plumes de premier stade, aussi appelées « duvet de dino ». Un peu plus résistant que la plupart des cuirs, il isole contre toutes les températures, mais ce type protège mieux du froid.</Leather_Raptor.description>
+  <Leather_DinosaurFuzz.label>duvet de dinosaure</Leather_DinosaurFuzz.label>
+  <Leather_DinosaurFuzz.description>Le cuir semi-résistant d'un dinosaure duveteux, couvert de plumes de premier et de second stade, aussi appelées « duvet de dino ». Un peu plus résistant que la plupart des cuirs, il isole contre toutes les températures, mais ce type protège mieux de la chaleur.</Leather_DinosaurFuzz.description>
+  <Leather_DinosaurHide.label>peau épaisse de dinosaure</Leather_DinosaurHide.label>
+  <Leather_DinosaurHide.description>Le cuir épais d'un grand dinosaure. Ni à plumes ni à écailles, il est plutôt résistant et isole bien de la chaleur.</Leather_DinosaurHide.description>
+  <Leather_DinosaurSkin.label>peau de dinosaure</Leather_DinosaurSkin.label>
+  <Leather_DinosaurSkin.description>La peau tannée d'un dinosaure de petite taille. Assez résistante, elle isole cependant mal.</Leather_DinosaurSkin.description>
+  <Leather_PterosaurSkin.label>peau de ptérosaure</Leather_PterosaurSkin.label>
+  <Leather_PterosaurSkin.description>La peau tannée d'un ptérosaure de petite taille. Très légère, elle isole très mal.</Leather_PterosaurSkin.description>
+  <Leather_Theropod.label>cuir de théropode</Leather_Theropod.label>
+  <Leather_Theropod.description>Cuir épais partiellement couvert d'écailles et de duvet de dino. Prélevé sur un grand théropode, ce cuir épais isole et protège très bien.</Leather_Theropod.description>
+  <Leather_Sauropod.label>cuir de sauropode</Leather_Sauropod.label>
+  <Leather_Sauropod.description>Cuir très épais provenant d'un sauropode gigantesque. Ce cuir épais isole et protège très bien.</Leather_Sauropod.description>
+  <Leather_Redhide.label>peau rouge</Leather_Redhide.label>
+  <Leather_Redhide.description>Cuir écailleux et épais prélevé sur un carnotaure. Malgré son épaisseur, cette peau garde son porteur au frais tout en offrant une bonne protection.</Leather_Redhide.description>
+  <Leather_Tyrannosaurus.label>cuir de tyrannosaure</Leather_Tyrannosaurus.label>
+  <Leather_Tyrannosaurus.description>Un cuir solide, presque autant que l'animal dont il provient. Porter quoi que ce soit en cuir de tyrannosaure est un signe de prestige, un héritage de la chasse. Ce cuir isole particulièrement bien du froid.</Leather_Tyrannosaurus.description>
+  <Leather_Spinosaurus.label>cuir de spinosaure</Leather_Spinosaurus.label>
+  <Leather_Spinosaurus.description>Un cuir solide, presque autant que l'animal dont il provient. Porter quoi que ce soit en cuir de spinosaure est un signe de prestige, un héritage de la chasse. Ce cuir isole particulièrement bien de la chaleur.</Leather_Spinosaurus.description>
+  <Leather_Bluefuzz.label>duvet bleu</Leather_Bluefuzz.label>
+  <Leather_Bluefuzz.description>Cuir solide obtenu en dépeçant un yutyrannus, couvert d'un duvet de dino de densité variable (de simples plumes de dinosaure de premier et de second stade). Ce cuir isole particulièrement bien du froid.</Leather_Bluefuzz.description>
+  <Leather_ArmoredDino.label>cuir de dinosaure cuirassé</Leather_ArmoredDino.label>
+  <Leather_ArmoredDino.description>Cuir extrêmement solide obtenu sur un dinosaure lourdement cuirassé, comme un ankylosaure ou un minmi.</Leather_ArmoredDino.description>
+</LanguageData>

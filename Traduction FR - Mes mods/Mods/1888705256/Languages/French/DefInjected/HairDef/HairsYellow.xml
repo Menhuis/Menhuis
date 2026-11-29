@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VHE_Dreadlock.label>dreadlocks</VHE_Dreadlock.label>
+  <VHE_Mystic.label>mystique</VHE_Mystic.label>
+  <VHE_Straight.label>raide</VHE_Straight.label>
+  <VHE_Twisted.label>torsadé</VHE_Twisted.label>
+  <VHE_Wrap.label>enroulé</VHE_Wrap.label>
+  <VHE_Barren.label>stérile</VHE_Barren.label>
+  <VHE_BattleBraids.label>tresses de guerre</VHE_BattleBraids.label>
+  <VHE_ScorpionKing.label>roi scorpion</VHE_ScorpionKing.label>
+  <VHE_TuftHawk.label>crête touffue</VHE_TuftHawk.label>
+  <VHE_Wilderness.label>sauvage</VHE_Wilderness.label>
+  <VHE_BraidedHawk.label>crête tressée</VHE_BraidedHawk.label>
+  <VHE_FireKeeper.label>gardien du feu</VHE_FireKeeper.label>
+  <VHE_Hunter.label>chasseur</VHE_Hunter.label>
+  <VHE_Tribal.label>tribal</VHE_Tribal.label>
+  <VHE_Warrior.label>guerrier</VHE_Warrior.label>
+  <VHE_BattleBraid.label>nœud de guerre</VHE_BattleBraid.label>
+  <VHE_DoubleHawk.label>double crête</VHE_DoubleHawk.label>
+  <VHE_HalfShaved.label>à moitié rasé</VHE_HalfShaved.label>
+  <VHE_Tower.label>tour</VHE_Tower.label>
+  <VHE_Spikey.label>hérissé</VHE_Spikey.label>
+</LanguageData>

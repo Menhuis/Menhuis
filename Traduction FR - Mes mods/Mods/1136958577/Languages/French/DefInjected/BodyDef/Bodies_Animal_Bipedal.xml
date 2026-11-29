@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Theropod.label>théropode</Theropod.label>
+  <Theropod.corePart.parts.4.customLabel>poumon gauche</Theropod.corePart.parts.4.customLabel>
+  <Theropod.corePart.parts.5.customLabel>poumon droit</Theropod.corePart.parts.5.customLabel>
+  <Theropod.corePart.parts.6.customLabel>rein gauche</Theropod.corePart.parts.6.customLabel>
+  <Theropod.corePart.parts.7.customLabel>rein droit</Theropod.corePart.parts.7.customLabel>
+  <Theropod.corePart.parts.9.parts.0.parts.1.customLabel>œil gauche</Theropod.corePart.parts.9.parts.0.parts.1.customLabel>
+  <Theropod.corePart.parts.9.parts.0.parts.2.customLabel>œil droit</Theropod.corePart.parts.9.parts.0.parts.2.customLabel>
+  <Theropod.corePart.parts.10.customLabel>jambe gauche</Theropod.corePart.parts.10.customLabel>
+  <Theropod.corePart.parts.10.parts.0.customLabel>pied gauche</Theropod.corePart.parts.10.parts.0.customLabel>
+  <Theropod.corePart.parts.11.customLabel>jambe droite</Theropod.corePart.parts.11.customLabel>
+  <Theropod.corePart.parts.11.parts.0.customLabel>pied droit</Theropod.corePart.parts.11.parts.0.customLabel>
+  <TheropodWithClaws.label>théropode</TheropodWithClaws.label>
+  <TheropodWithClaws.corePart.parts.4.customLabel>poumon gauche</TheropodWithClaws.corePart.parts.4.customLabel>
+  <TheropodWithClaws.corePart.parts.5.customLabel>poumon droit</TheropodWithClaws.corePart.parts.5.customLabel>
+  <TheropodWithClaws.corePart.parts.6.customLabel>rein gauche</TheropodWithClaws.corePart.parts.6.customLabel>
+  <TheropodWithClaws.corePart.parts.7.customLabel>rein droit</TheropodWithClaws.corePart.parts.7.customLabel>
+  <TheropodWithClaws.corePart.parts.9.parts.0.parts.1.customLabel>œil gauche</TheropodWithClaws.corePart.parts.9.parts.0.parts.1.customLabel>
+  <TheropodWithClaws.corePart.parts.9.parts.0.parts.2.customLabel>œil droit</TheropodWithClaws.corePart.parts.9.parts.0.parts.2.customLabel>
+  <TheropodWithClaws.corePart.parts.10.customLabel>jambe gauche</TheropodWithClaws.corePart.parts.10.customLabel>
+  <TheropodWithClaws.corePart.parts.10.parts.0.customLabel>pied gauche</TheropodWithClaws.corePart.parts.10.parts.0.customLabel>
+  <TheropodWithClaws.corePart.parts.10.parts.1.customLabel>griffe gauche</TheropodWithClaws.corePart.parts.10.parts.1.customLabel>
+  <TheropodWithClaws.corePart.parts.11.customLabel>jambe droite</TheropodWithClaws.corePart.parts.11.customLabel>
+  <TheropodWithClaws.corePart.parts.11.parts.0.customLabel>pied droit</TheropodWithClaws.corePart.parts.11.parts.0.customLabel>
+  <TheropodWithClaws.corePart.parts.11.parts.1.customLabel>griffe droite</TheropodWithClaws.corePart.parts.11.parts.1.customLabel>
+  <Knucklehead.label>tête dure</Knucklehead.label>
+  <Knucklehead.corePart.parts.4.customLabel>poumon gauche</Knucklehead.corePart.parts.4.customLabel>
+  <Knucklehead.corePart.parts.5.customLabel>poumon droit</Knucklehead.corePart.parts.5.customLabel>
+  <Knucklehead.corePart.parts.6.customLabel>rein gauche</Knucklehead.corePart.parts.6.customLabel>
+  <Knucklehead.corePart.parts.7.customLabel>rein droit</Knucklehead.corePart.parts.7.customLabel>
+  <Knucklehead.corePart.parts.9.parts.0.parts.1.customLabel>œil gauche</Knucklehead.corePart.parts.9.parts.0.parts.1.customLabel>
+  <Knucklehead.corePart.parts.9.parts.0.parts.2.customLabel>œil droit</Knucklehead.corePart.parts.9.parts.0.parts.2.customLabel>
+  <Knucklehead.corePart.parts.10.customLabel>jambe gauche</Knucklehead.corePart.parts.10.customLabel>
+  <Knucklehead.corePart.parts.10.parts.0.customLabel>pied gauche</Knucklehead.corePart.parts.10.parts.0.customLabel>
+  <Knucklehead.corePart.parts.11.customLabel>jambe droite</Knucklehead.corePart.parts.11.customLabel>
+  <Knucklehead.corePart.parts.11.parts.0.customLabel>pied droit</Knucklehead.corePart.parts.11.parts.0.customLabel>
+  <BipedalRunner.label>coureur bipède</BipedalRunner.label>
+  <BipedalRunner.corePart.parts.4.customLabel>poumon gauche</BipedalRunner.corePart.parts.4.customLabel>
+  <BipedalRunner.corePart.parts.5.customLabel>poumon droit</BipedalRunner.corePart.parts.5.customLabel>
+  <BipedalRunner.corePart.parts.6.customLabel>rein gauche</BipedalRunner.corePart.parts.6.customLabel>
+  <BipedalRunner.corePart.parts.7.customLabel>rein droit</BipedalRunner.corePart.parts.7.customLabel>
+  <BipedalRunner.corePart.parts.9.parts.0.parts.1.customLabel>œil gauche</BipedalRunner.corePart.parts.9.parts.0.parts.1.customLabel>
+  <BipedalRunner.corePart.parts.9.parts.0.parts.2.customLabel>œil droit</BipedalRunner.corePart.parts.9.parts.0.parts.2.customLabel>
+  <BipedalRunner.corePart.parts.10.customLabel>jambe gauche</BipedalRunner.corePart.parts.10.customLabel>
+  <BipedalRunner.corePart.parts.10.parts.0.customLabel>pied gauche</BipedalRunner.corePart.parts.10.parts.0.customLabel>
+  <BipedalRunner.corePart.parts.11.customLabel>jambe droite</BipedalRunner.corePart.parts.11.customLabel>
+  <BipedalRunner.corePart.parts.11.parts.0.customLabel>pied droit</BipedalRunner.corePart.parts.11.parts.0.customLabel>
+  <BipedalOther.label>autres dinosaures bipèdes</BipedalOther.label>
+  <BipedalOther.corePart.parts.4.customLabel>poumon gauche</BipedalOther.corePart.parts.4.customLabel>
+  <BipedalOther.corePart.parts.5.customLabel>poumon droit</BipedalOther.corePart.parts.5.customLabel>
+  <BipedalOther.corePart.parts.6.customLabel>rein gauche</BipedalOther.corePart.parts.6.customLabel>
+  <BipedalOther.corePart.parts.7.customLabel>rein droit</BipedalOther.corePart.parts.7.customLabel>
+  <BipedalOther.corePart.parts.9.parts.0.parts.1.customLabel>œil gauche</BipedalOther.corePart.parts.9.parts.0.parts.1.customLabel>
+  <BipedalOther.corePart.parts.9.parts.0.parts.2.customLabel>œil droit</BipedalOther.corePart.parts.9.parts.0.parts.2.customLabel>
+  <BipedalOther.corePart.parts.10.customLabel>jambe gauche</BipedalOther.corePart.parts.10.customLabel>
+  <BipedalOther.corePart.parts.10.parts.0.customLabel>pied gauche</BipedalOther.corePart.parts.10.parts.0.customLabel>
+  <BipedalOther.corePart.parts.11.customLabel>jambe droite</BipedalOther.corePart.parts.11.customLabel>
+  <BipedalOther.corePart.parts.11.parts.0.customLabel>pied droit</BipedalOther.corePart.parts.11.parts.0.customLabel>
+  <BipedalOther.corePart.parts.12.customLabel>épaule gauche</BipedalOther.corePart.parts.12.customLabel>
+  <BipedalOther.corePart.parts.12.parts.0.customLabel>bras gauche</BipedalOther.corePart.parts.12.parts.0.customLabel>
+  <BipedalOther.corePart.parts.12.parts.0.parts.0.customLabel>griffe avant gauche</BipedalOther.corePart.parts.12.parts.0.parts.0.customLabel>
+  <BipedalOther.corePart.parts.13.customLabel>épaule droite</BipedalOther.corePart.parts.13.customLabel>
+  <BipedalOther.corePart.parts.13.parts.0.customLabel>bras droit</BipedalOther.corePart.parts.13.parts.0.customLabel>
+  <BipedalOther.corePart.parts.13.parts.0.parts.0.customLabel>griffe avant droite</BipedalOther.corePart.parts.13.parts.0.parts.0.customLabel>
+  <BirdMimic.label>mime d'oiseau</BirdMimic.label>
+  <BirdMimic.corePart.parts.4.customLabel>poumon gauche</BirdMimic.corePart.parts.4.customLabel>
+  <BirdMimic.corePart.parts.5.customLabel>poumon droit</BirdMimic.corePart.parts.5.customLabel>
+  <BirdMimic.corePart.parts.6.customLabel>rein gauche</BirdMimic.corePart.parts.6.customLabel>
+  <BirdMimic.corePart.parts.7.customLabel>rein droit</BirdMimic.corePart.parts.7.customLabel>
+  <BirdMimic.corePart.parts.9.parts.0.parts.1.customLabel>œil gauche</BirdMimic.corePart.parts.9.parts.0.parts.1.customLabel>
+  <BirdMimic.corePart.parts.9.parts.0.parts.2.customLabel>œil droit</BirdMimic.corePart.parts.9.parts.0.parts.2.customLabel>
+  <BirdMimic.corePart.parts.10.customLabel>jambe gauche</BirdMimic.corePart.parts.10.customLabel>
+  <BirdMimic.corePart.parts.10.parts.0.customLabel>pied gauche</BirdMimic.corePart.parts.10.parts.0.customLabel>
+  <BirdMimic.corePart.parts.10.parts.1.customLabel>griffe du pied gauche</BirdMimic.corePart.parts.10.parts.1.customLabel>
+  <BirdMimic.corePart.parts.11.customLabel>jambe droite</BirdMimic.corePart.parts.11.customLabel>
+  <BirdMimic.corePart.parts.11.parts.0.customLabel>pied droit</BirdMimic.corePart.parts.11.parts.0.customLabel>
+  <BirdMimic.corePart.parts.11.parts.1.customLabel>griffe du pied droit</BirdMimic.corePart.parts.11.parts.1.customLabel>
+  <BirdMimic.corePart.parts.12.customLabel>épaule gauche</BirdMimic.corePart.parts.12.customLabel>
+  <BirdMimic.corePart.parts.12.parts.0.customLabel>bras gauche</BirdMimic.corePart.parts.12.parts.0.customLabel>
+  <BirdMimic.corePart.parts.12.parts.0.parts.0.customLabel>griffe avant gauche</BirdMimic.corePart.parts.12.parts.0.parts.0.customLabel>
+  <BirdMimic.corePart.parts.13.customLabel>épaule droite</BirdMimic.corePart.parts.13.customLabel>
+  <BirdMimic.corePart.parts.13.parts.0.customLabel>bras droit</BirdMimic.corePart.parts.13.parts.0.customLabel>
+  <BirdMimic.corePart.parts.13.parts.0.parts.0.customLabel>griffe avant droite</BirdMimic.corePart.parts.13.parts.0.parts.0.customLabel>
+</LanguageData>

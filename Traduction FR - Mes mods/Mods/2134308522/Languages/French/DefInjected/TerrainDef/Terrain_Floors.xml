@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VCE_TilledSoil.label>sol labouré</VCE_TilledSoil.label>
+  <VCE_TilledSoil.description>Le labour est la préparation agricole du sol par agitation mécanique, qui augmente la fertilité du terrain. On ne peut labourer que le sol normal (pas le sol riche). Quand une plante est récoltée sur un sol labouré, il redevient un sol normal et doit être labouré à nouveau manuellement.</VCE_TilledSoil.description>
+  <VCE_TilledSoil.tools.0.label>terre</VCE_TilledSoil.tools.0.label>
+</LanguageData>

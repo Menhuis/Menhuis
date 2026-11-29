@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Hediff_ValstraxDragonEnergy.label>Cœur-de-dragon</GCF_Hediff_ValstraxDragonEnergy.label>
+  <GCF_Hediff_ValstraxDragonEnergy.description>Une énergie draconique écarlate débordante parcourt le corps du dragon ancien, assombrissant ses crêtes et ses ailes-lames tout en surchargeant sa propulsion.</GCF_Hediff_ValstraxDragonEnergy.description>
+  <GCF_Hediff_ValstraxDragonEnergy.stages.inhaling_air.label>absorption draconique</GCF_Hediff_ValstraxDragonEnergy.stages.inhaling_air.label>
+  <GCF_Hediff_ValstraxDragonEnergy.stages.active.label>actif</GCF_Hediff_ValstraxDragonEnergy.stages.active.label>
+  <GCF_Hediff_ValstraxDragonEnergy.stages.0.label>inspire de l'air</GCF_Hediff_ValstraxDragonEnergy.stages.0.label>
+  <GCF_Hediff_ValstraxDragonEnergy.stages.1.label>actif</GCF_Hediff_ValstraxDragonEnergy.stages.1.label>
+</LanguageData>

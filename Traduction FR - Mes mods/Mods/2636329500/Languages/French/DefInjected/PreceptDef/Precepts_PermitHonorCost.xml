@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_PermitHonorCost_Halved.label>divisé par deux</VME_PermitHonorCost_Halved.label>
+  <VME_PermitHonorCost_Halved.description>Les honorés ont le privilège de faire appel à leurs alliés plus souvent ; leurs demandes d'aide sont accueillies d'un signe de tête et à moitié prix, allégeant le fardeau du commandement.</VME_PermitHonorCost_Halved.description>
+  <VME_PermitHonorCost_Doubled.label>doublé</VME_PermitHonorCost_Doubled.label>
+  <VME_PermitHonorCost_Doubled.description>Chaque demande d'aide coûte cher : un prix en honneur deux fois plus élevé que d'habitude. C'est le prix de l'urgence, à ne payer que lorsque le besoin est le plus pressant.</VME_PermitHonorCost_Doubled.description>
+</LanguageData>

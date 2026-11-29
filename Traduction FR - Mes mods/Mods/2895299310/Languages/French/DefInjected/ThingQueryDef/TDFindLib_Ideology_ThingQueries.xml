@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Query_Style.label>style</Query_Style.label>
+  <Query_Ideoligion.label>idéoreligion</Query_Ideoligion.label>
+  <Query_Meme.label>l'idéoreligion a le mème</Query_Meme.label>
+  <Query_Precept.label>l'idéoreligion a le précepte</Query_Precept.label>
+  <Query_Role.label>rôle idéologique</Query_Role.label>
+  <Query_IdeoXenotype.label>xénotype préféré</Query_IdeoXenotype.label>
+  <Query_VeneratedAnimal.label>animal vénéré</Query_VeneratedAnimal.label>
+  <Query_WeaponClass.label>classe d'arme</Query_WeaponClass.label>
+  <Query_WeaponClass.tooltip>La classe d'arme des armes préférées d'une idéoreligion</Query_WeaponClass.tooltip>
+  <Query_WeaponDisposition.label>préférence d'arme</Query_WeaponDisposition.label>
+  <Query_WeaponDisposition.tooltip>Si une arme est préférée par votre idéoreligion ou celle de son porteur, ou si une personne porte une arme préférée selon son idéoreligion</Query_WeaponDisposition.tooltip>
+  <Query_Gauranlen.label>arbre de Gauranlen</Query_Gauranlen.label>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_TameInsectoid.label>apprivoiser un insectoïde</VME_TameInsectoid.label>
+  <VME_TameInsectoid.description>Cible une créature insectoïde et l'apprivoise instantanément.</VME_TameInsectoid.description>
+  <VME_ConstructANest.label>construire un nid</VME_ConstructANest.label>
+  <VME_ConstructANest.description>Construit un nid d'insectoïdes qui produit de la gelée d'insecte. Un rituel d'hymne insectoïde réussi doit être mené pour réduire le temps de recharge de cette capacité.</VME_ConstructANest.description>
+</LanguageData>

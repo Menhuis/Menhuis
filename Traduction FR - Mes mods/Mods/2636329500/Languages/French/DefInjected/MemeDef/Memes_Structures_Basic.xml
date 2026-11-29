@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Structure_Serketist.label>serketisme</VME_Structure_Serketist.label>
+  <VME_Structure_Serketist.description>Le vrai visage des dieux se trouve dans la morsure de l'araignée et la piqûre du scorpion. Laissons ceux aux nombreuses pattes ramper sur nous.</VME_Structure_Serketist.description>
+  <VME_Structure_Serketist.symbolPacks.0.adjective>serketiste</VME_Structure_Serketist.symbolPacks.0.adjective>
+  <VME_Structure_Esotericism.label>ésotérisme</VME_Structure_Esotericism.label>
+  <VME_Structure_Esotericism.description>Les forces qui guident ce monde ne sont ni pour les âmes sensibles ni pour les volontés faibles. Ce n'est que par les textes interdits, les pactes sombres et une initiation appropriée que l'on peut voir au-delà du voile.</VME_Structure_Esotericism.description>
+  <VME_Structure_Esotericism.symbolPacks.0.adjective>ésotérique</VME_Structure_Esotericism.symbolPacks.0.adjective>
+  <VME_Structure_Bacchanalianism.label>hédonisme</VME_Structure_Bacchanalianism.label>
+  <VME_Structure_Bacchanalianism.description>Le temps de l'homme sur cette terre est bref et fugace ; se priver d'un seul des plaisirs de la vie, comme la luxure ou la gourmandise, est le seul vrai péché. Ouvrons grand les portes d'une fête sans fin, vivons et respirons une splendeur éternelle.</VME_Structure_Bacchanalianism.description>
+  <VME_Structure_Bacchanalianism.symbolPacks.0.adjective>hédoniste</VME_Structure_Bacchanalianism.symbolPacks.0.adjective>
+  <VME_Structure_ChthonianCult.label>culte occulte</VME_Structure_ChthonianCult.label>
+  <VME_Structure_ChthonianCult.description>Il existe dans cet univers des entités anciennes plus puissantes que de simples dieux. Immensément puissantes et totalement indifférentes à nous, humains, qui pouvons à peine commencer à les comprendre. Seule leur adoration peut espérer apaiser leur colère.</VME_Structure_ChthonianCult.description>
+  <VME_Structure_ChthonianCult.symbolPacks.0.adjective>occulte</VME_Structure_ChthonianCult.symbolPacks.0.adjective>
+  <VME_Structure_Eschatologism.label>eschatologisme</VME_Structure_Eschatologism.label>
+  <VME_Structure_Eschatologism.description>Être condamné à arpenter cette terre est une véritable torture ; que ce soit par cataclysme, famine ou pestilence, le départ de l'âme hors de son enveloppe mortelle doit être célébré.</VME_Structure_Eschatologism.description>
+  <VME_Structure_Eschatologism.symbolPacks.0.adjective>eschatologique</VME_Structure_Eschatologism.symbolPacks.0.adjective>
+  <VME_Structure_Authoritarianism.label>autoritaire</VME_Structure_Authoritarianism.label>
+  <VME_Structure_Authoritarianism.description>La pluralité n'apporte qu'une fausse illusion de choix et engendre mécontentement, rébellion et chaos. D'une main de fer, nous gouvernerons notre peuple et apporterons la prospérité à tous.</VME_Structure_Authoritarianism.description>
+  <VME_Structure_Authoritarianism.symbolPacks.0.adjective>autoritaire</VME_Structure_Authoritarianism.symbolPacks.0.adjective>
+  <VME_Structure_CultOfPersonality.label>culte de la personnalité</VME_Structure_CultOfPersonality.label>
+  <VME_Structure_CultOfPersonality.description>Il est interdit de contester la couronne d'un roi ou d'une reine ; le sol lui-même n'est pas digne de sentir le contact des pieds divins de nos dirigeants. Notre chef ne doit manquer de rien, et grâce à son grand dessein nous prospérerons.</VME_Structure_CultOfPersonality.description>
+  <VME_Structure_CultOfPersonality.symbolPacks.0.adjective>totalitaire</VME_Structure_CultOfPersonality.symbolPacks.0.adjective>
+  <VME_Structure_Pantheism.label>panthéisme</VME_Structure_Pantheism.label>
+  <VME_Structure_Pantheism.description>L'univers est Dieu. Il n'y a de Dieu que la substance, les forces et les lois combinées qui se manifestent dans l'univers existant.</VME_Structure_Pantheism.description>
+  <VME_Structure_Pantheism.symbolPacks.0.adjective>panthéiste</VME_Structure_Pantheism.symbolPacks.0.adjective>
+  <VME_Structure_Omnism.label>omnisme</VME_Structure_Omnism.label>
+  <VME_Structure_Omnism.description>Toutes les croyances renferment à la fois des vérités et des inventions ; un esprit sain écoute attentivement et avec un œil critique ce que disent les dogmes, comme ce qu'ils choisissent de taire.</VME_Structure_Omnism.description>
+  <VME_Structure_Omnism.symbolPacks.0.adjective>omniste</VME_Structure_Omnism.symbolPacks.0.adjective>
+  <VME_Structure_Agnosticism.label>agnosticisme</VME_Structure_Agnosticism.label>
+  <VME_Structure_Agnosticism.description>L'idée que des dieux ou une force toute-puissante nous observent ou nous guident jusque dans les détails est soit absurde, soit incompréhensible pour l'homme, tout comme l'idée que tout soit venu de rien. Mieux vaut ignorer de tels dogmes et respecter la liberté de ceux qui y trouvent du réconfort.</VME_Structure_Agnosticism.description>
+  <VME_Structure_Agnosticism.symbolPacks.0.adjective>agnostique</VME_Structure_Agnosticism.symbolPacks.0.adjective>
+  <VME_Structure_SecularSpirituality.label>spiritualité laïque</VME_Structure_SecularSpirituality.label>
+  <VME_Structure_SecularSpirituality.description>Placer sa foi dans les rituels, la prière ou des puissances supérieures ne fait que retarder sa croissance personnelle. L'éveil, le bonheur et le sens de la vie se trouvent en soi et dans tout ce que l'on juge juste.</VME_Structure_SecularSpirituality.description>
+  <VME_Structure_SecularSpirituality.symbolPacks.0.adjective>laïque</VME_Structure_SecularSpirituality.symbolPacks.0.adjective>
+  <VME_Structure_Shintaoism.label>origine shintaoïste</VME_Structure_Shintaoism.label>
+  <VME_Structure_Shintaoism.description>Cette idéoreligion descend de l'ancien shintoïsme et du taoïsme. Ses préceptes peuvent être très différents de ceux d'il y a des milliers d'années, mais ses symboles sont similaires.</VME_Structure_Shintaoism.description>
+  <VME_Structure_Shintaoism.symbolPacks.0.adjective>shintaoïste</VME_Structure_Shintaoism.symbolPacks.0.adjective>
+  <VME_Structure_Corporate.label>origine corporatiste</VME_Structure_Corporate.label>
+  <VME_Structure_Corporate.description>Aucun dieu ni roi ne doit être vénéré, seulement l'homme et son insatiable désir de richesse. Les colonies doivent être gérées comme des entreprises.</VME_Structure_Corporate.description>
+  <VME_Structure_Corporate.symbolPacks.0.adjective>corporatiste</VME_Structure_Corporate.symbolPacks.0.adjective>
+</LanguageData>

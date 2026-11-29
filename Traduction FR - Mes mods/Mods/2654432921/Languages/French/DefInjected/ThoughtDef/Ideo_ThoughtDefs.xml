@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TerribleWedding.stages.0.label>mariage raté</TerribleWedding.stages.0.label>
+  <TerribleWedding.stages.0.description>La cérémonie de mariage a été un désastre ! L'organisation laissait à désirer, entraînant une série de contretemps et une ambiance décousue.</TerribleWedding.stages.0.description>
+  <UnimpressiveWedding.stages.0.label>mariage décevant</UnimpressiveWedding.stages.0.label>
+  <UnimpressiveWedding.stages.0.description>La cérémonie de mariage était un peu décevante, sans moment mémorable ou spécial. Les décorations étaient rares, sans éclat ni élégance.</UnimpressiveWedding.stages.0.description>
+  <BeautifulWedding.stages.0.label>beau mariage</BeautifulWedding.stages.0.label>
+  <BeautifulWedding.stages.0.description>La cérémonie de mariage était belle. Un mélange parfait d'élégance et de charme, qui a captivé tout le monde par ses moments émouvants et sa décoration superbe.</BeautifulWedding.stages.0.description>
+  <UnforgettableWedding.stages.0.label>mariage inoubliable</UnforgettableWedding.stages.0.label>
+  <UnforgettableWedding.stages.0.description>La cérémonie de mariage était inoubliable ! Chaque moment était un mélange harmonieux de beauté et de joie, laissant tout le monde émerveillé par cet événement enchanteur et parfaitement orchestré.</UnforgettableWedding.stages.0.description>
+</LanguageData>

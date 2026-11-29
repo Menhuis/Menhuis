@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <sbz_HorizontalWeaponRack.label>râtelier d'armes horizontal</sbz_HorizontalWeaponRack.label>
+  <sbz_HorizontalWeaponRack.description>Un râtelier horizontal pouvant exposer jusqu'à 12 armes.</sbz_HorizontalWeaponRack.description>
+  <sbz_VerticalWeaponRack.label>râtelier d'armes vertical</sbz_VerticalWeaponRack.label>
+  <sbz_VerticalWeaponRack.description>Un râtelier vertical pouvant exposer jusqu'à 12 armes.</sbz_VerticalWeaponRack.description>
+  <sbz_WeaponRack.label>râtelier d'armes</sbz_WeaponRack.label>
+  <sbz_WeaponRack.description>Un râtelier pouvant exposer jusqu'à 6 armes.</sbz_WeaponRack.description>
+</LanguageData>

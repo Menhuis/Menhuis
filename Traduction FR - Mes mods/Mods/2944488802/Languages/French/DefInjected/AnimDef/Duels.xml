@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AM_Duel_Swords.label>Duel</AM_Duel_Swords.label>
+  <AM_Duel_Swords.jobString>En duel avec [OTHER].</AM_Duel_Swords.jobString>
+  <AM_Duel_WinFriendlyDuel.label>Gagner un duel amical</AM_Duel_WinFriendlyDuel.label>
+  <AM_Duel_WinFriendlyDuel.jobString>Bat [OTHER] en duel !</AM_Duel_WinFriendlyDuel.jobString>
+  <AM_Duel_WinFriendlyDuel_Reject.label>Gagner un duel amical</AM_Duel_WinFriendlyDuel_Reject.label>
+  <AM_Duel_WinFriendlyDuel_Reject.jobString>Bat [OTHER] en duel !</AM_Duel_WinFriendlyDuel_Reject.jobString>
+  <AM_DuelBow_Medium.label>Salut de duel</AM_DuelBow_Medium.label>
+  <AM_DuelBow_Medium.jobString>Salue avant un duel.</AM_DuelBow_Medium.jobString>
+  <AM_DuelBow_Colossal.label>Salut de duel</AM_DuelBow_Colossal.label>
+  <AM_DuelBow_Colossal.jobString>Salue avant un duel.</AM_DuelBow_Colossal.jobString>
+</LanguageData>

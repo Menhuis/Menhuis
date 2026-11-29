@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MHRW_RathalosQuest.root.nodes.9.node.nodes.0.label>Quête expirée : [resolvedQuestName]</MHRW_RathalosQuest.root.nodes.9.node.nodes.0.label>
+  <MHRW_RathalosQuest.root.nodes.10.node.customLetterLabel>Paiement reçu</MHRW_RathalosQuest.root.nodes.10.node.customLetterLabel>
+  <MHRW_RathalosQuest.root.nodes.10.node.customLetterText>Vous avez vaincu les monstres !\n\nLe paiement de [asker_faction_name] est arrivé.</MHRW_RathalosQuest.root.nodes.10.node.customLetterText>
+  <MHRW_RathalosQuest.root.nodes.10.node.nodeIfChosenPawnSignalUsed.label>[asker_faction_royalFavorLabel]</MHRW_RathalosQuest.root.nodes.10.node.nodeIfChosenPawnSignalUsed.label>
+</LanguageData>

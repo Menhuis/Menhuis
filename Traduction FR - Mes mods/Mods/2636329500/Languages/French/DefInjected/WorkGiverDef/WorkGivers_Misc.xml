@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_DeconstructJunk.label>désinstaller la ferraille ancienne</VME_DeconstructJunk.label>
+  <VME_DeconstructJunk.verb>désinstaller la ferraille ancienne</VME_DeconstructJunk.verb>
+  <VME_MaintainInsectNest.label>entretenir le nid d'insectes</VME_MaintainInsectNest.label>
+  <VME_MaintainInsectNest.verb>entretenir</VME_MaintainInsectNest.verb>
+  <VFEA_Interrogate.label>interroger les prisonniers</VFEA_Interrogate.label>
+  <VFEA_Interrogate.verb>interroger</VFEA_Interrogate.verb>
+</LanguageData>

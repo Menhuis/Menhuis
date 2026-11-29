@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_StoneBlocksBulkDarkAndesiteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkDarkAndesiteESC.jobString>
+  <Make_StoneBlocksBulkDarkAndesiteESC.label>fabriquer des blocs d'andésite sombre x3</Make_StoneBlocksBulkDarkAndesiteESC.label>
+  <Make_StoneBlocksBulkDarkAndesiteESC.description>Taille des morceaux d'andésite sombre en blocs utilisables, en lot.</Make_StoneBlocksBulkDarkAndesiteESC.description>
+  <Make_StoneBlocksBulkAnorthositeESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkAnorthositeESC.jobString>
+  <Make_StoneBlocksBulkAnorthositeESC.label>fabriquer des blocs d'anorthosite x3</Make_StoneBlocksBulkAnorthositeESC.label>
+  <Make_StoneBlocksBulkAnorthositeESC.description>Taille des morceaux d'anorthosite en blocs utilisables, en lot.</Make_StoneBlocksBulkAnorthositeESC.description>
+  <Make_StoneBlocksBulkBasaltESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkBasaltESC.jobString>
+  <Make_StoneBlocksBulkBasaltESC.label>fabriquer des blocs de basalte x3</Make_StoneBlocksBulkBasaltESC.label>
+  <Make_StoneBlocksBulkBasaltESC.description>Taille des morceaux de basalte en blocs utilisables, en lot.</Make_StoneBlocksBulkBasaltESC.description>
+  <Make_StoneBlocksBulkBlueschistESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkBlueschistESC.jobString>
+  <Make_StoneBlocksBulkBlueschistESC.label>fabriquer des blocs de schiste bleu x3</Make_StoneBlocksBulkBlueschistESC.label>
+  <Make_StoneBlocksBulkBlueschistESC.description>Taille des morceaux de schiste bleu en blocs utilisables, en lot.</Make_StoneBlocksBulkBlueschistESC.description>
+  <Make_StoneBlocksBulkChalkESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkChalkESC.jobString>
+  <Make_StoneBlocksBulkChalkESC.label>fabriquer des blocs de craie x3</Make_StoneBlocksBulkChalkESC.label>
+  <Make_StoneBlocksBulkChalkESC.description>Taille des morceaux de craie en blocs utilisables, en lot.</Make_StoneBlocksBulkChalkESC.description>
+  <Make_StoneBlocksBulkCharnockiteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkCharnockiteESC.jobString>
+  <Make_StoneBlocksBulkCharnockiteESC.label>fabriquer des blocs de charnockite x3</Make_StoneBlocksBulkCharnockiteESC.label>
+  <Make_StoneBlocksBulkCharnockiteESC.description>Taille des morceaux de charnockite en blocs utilisables, en lot.</Make_StoneBlocksBulkCharnockiteESC.description>
+  <Make_StoneBlocksBulkCreoleMarbleESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkCreoleMarbleESC.jobString>
+  <Make_StoneBlocksBulkCreoleMarbleESC.label>fabriquer des blocs de créole x3</Make_StoneBlocksBulkCreoleMarbleESC.label>
+  <Make_StoneBlocksBulkCreoleMarbleESC.description>Taille des morceaux de créole en blocs utilisables, en lot.</Make_StoneBlocksBulkCreoleMarbleESC.description>
+  <Make_StoneBlocksBulkDaciteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkDaciteESC.jobString>
+  <Make_StoneBlocksBulkDaciteESC.label>fabriquer des blocs de dacite x3</Make_StoneBlocksBulkDaciteESC.label>
+  <Make_StoneBlocksBulkDaciteESC.description>Taille des morceaux de dacite en blocs utilisables, en lot.</Make_StoneBlocksBulkDaciteESC.description>
+  <Make_StoneBlocksBulkVibrantDuniteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkVibrantDuniteESC.jobString>
+  <Make_StoneBlocksBulkVibrantDuniteESC.label>fabriquer des blocs de dunite vive x3</Make_StoneBlocksBulkVibrantDuniteESC.label>
+  <Make_StoneBlocksBulkVibrantDuniteESC.description>Taille des morceaux de dunite vive en blocs utilisables, en lot.</Make_StoneBlocksBulkVibrantDuniteESC.description>
+  <Make_StoneBlocksBulkEmperadordarkESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkEmperadordarkESC.jobString>
+  <Make_StoneBlocksBulkEmperadordarkESC.label>fabriquer des blocs d'emperador sombre x3</Make_StoneBlocksBulkEmperadordarkESC.label>
+  <Make_StoneBlocksBulkEmperadordarkESC.description>Taille des morceaux d'emperador sombre en blocs utilisables, en lot.</Make_StoneBlocksBulkEmperadordarkESC.description>
+  <Make_StoneBlocksBulkEtowahMarbleESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkEtowahMarbleESC.jobString>
+  <Make_StoneBlocksBulkEtowahMarbleESC.label>fabriquer des blocs de marbre d'Etowah x3</Make_StoneBlocksBulkEtowahMarbleESC.label>
+  <Make_StoneBlocksBulkEtowahMarbleESC.description>Taille des morceaux de marbre d'Etowah en blocs utilisables, en lot.</Make_StoneBlocksBulkEtowahMarbleESC.description>
+  <Make_StoneBlocksBulkGreenGabbroESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkGreenGabbroESC.jobString>
+  <Make_StoneBlocksBulkGreenGabbroESC.label>fabriquer des blocs de gabbro vert x3</Make_StoneBlocksBulkGreenGabbroESC.label>
+  <Make_StoneBlocksBulkGreenGabbroESC.description>Taille des morceaux de gabbro vert en blocs utilisables, en lot.</Make_StoneBlocksBulkGreenGabbroESC.description>
+  <Make_StoneBlocksBulkGreenSchistESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkGreenSchistESC.jobString>
+  <Make_StoneBlocksBulkGreenSchistESC.label>fabriquer des blocs de schiste vert x3</Make_StoneBlocksBulkGreenSchistESC.label>
+  <Make_StoneBlocksBulkGreenSchistESC.description>Taille des morceaux de schiste vert en blocs utilisables, en lot.</Make_StoneBlocksBulkGreenSchistESC.description>
+  <Make_StoneBlocksBulkJaspilliteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkJaspilliteESC.jobString>
+  <Make_StoneBlocksBulkJaspilliteESC.label>fabriquer des blocs de jaspilite x3</Make_StoneBlocksBulkJaspilliteESC.label>
+  <Make_StoneBlocksBulkJaspilliteESC.description>Taille des morceaux de jaspilite en blocs utilisables, en lot.</Make_StoneBlocksBulkJaspilliteESC.description>
+  <Make_StoneBlocksBulkLepidoliteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkLepidoliteESC.jobString>
+  <Make_StoneBlocksBulkLepidoliteESC.label>fabriquer des blocs de lépidolite x3</Make_StoneBlocksBulkLepidoliteESC.label>
+  <Make_StoneBlocksBulkLepidoliteESC.description>Taille des morceaux de lépidolite en blocs utilisables, en lot.</Make_StoneBlocksBulkLepidoliteESC.description>
+  <Make_StoneBlocksBulkLherzoliteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkLherzoliteESC.jobString>
+  <Make_StoneBlocksBulkLherzoliteESC.label>fabriquer des blocs de lherzolite x3</Make_StoneBlocksBulkLherzoliteESC.label>
+  <Make_StoneBlocksBulkLherzoliteESC.description>Taille des morceaux de lherzolite en blocs utilisables, en lot.</Make_StoneBlocksBulkLherzoliteESC.description>
+  <Make_StoneBlocksBulkLigniteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkLigniteESC.jobString>
+  <Make_StoneBlocksBulkLigniteESC.label>fabriquer des blocs de lignite x3</Make_StoneBlocksBulkLigniteESC.label>
+  <Make_StoneBlocksBulkLigniteESC.description>Taille des morceaux de lignite en blocs utilisables, en lot.</Make_StoneBlocksBulkLigniteESC.description>
+  <Make_StoneBlocksBulkMigmatiteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkMigmatiteESC.jobString>
+  <Make_StoneBlocksBulkMigmatiteESC.label>fabriquer des blocs de migmatite x3</Make_StoneBlocksBulkMigmatiteESC.label>
+  <Make_StoneBlocksBulkMigmatiteESC.description>Taille des morceaux de migmatite en blocs utilisables, en lot.</Make_StoneBlocksBulkMigmatiteESC.description>
+  <Make_StoneBlocksBulkMonzoniteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkMonzoniteESC.jobString>
+  <Make_StoneBlocksBulkMonzoniteESC.label>fabriquer des blocs de monzonite x3</Make_StoneBlocksBulkMonzoniteESC.label>
+  <Make_StoneBlocksBulkMonzoniteESC.description>Taille des morceaux de monzonite en blocs utilisables, en lot.</Make_StoneBlocksBulkMonzoniteESC.description>
+  <Make_StoneBlocksBulkObsidianESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkObsidianESC.jobString>
+  <Make_StoneBlocksBulkObsidianESC.label>fabriquer des blocs d'obsidienne x3</Make_StoneBlocksBulkObsidianESC.label>
+  <Make_StoneBlocksBulkObsidianESC.description>Taille des morceaux d'obsidienne en blocs utilisables, en lot.</Make_StoneBlocksBulkObsidianESC.description>
+  <Make_StoneBlocksBulkRhyoliteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkRhyoliteESC.jobString>
+  <Make_StoneBlocksBulkRhyoliteESC.label>fabriquer des blocs de rhyolite x3</Make_StoneBlocksBulkRhyoliteESC.label>
+  <Make_StoneBlocksBulkRhyoliteESC.description>Taille des morceaux de rhyolite en blocs utilisables, en lot.</Make_StoneBlocksBulkRhyoliteESC.description>
+  <Make_StoneBlocksBulkScoriaESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkScoriaESC.jobString>
+  <Make_StoneBlocksBulkScoriaESC.label>fabriquer des blocs de scorie x3</Make_StoneBlocksBulkScoriaESC.label>
+  <Make_StoneBlocksBulkScoriaESC.description>Taille des morceaux de scorie en blocs utilisables, en lot.</Make_StoneBlocksBulkScoriaESC.description>
+  <Make_StoneBlocksBulkSerpentiniteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkSerpentiniteESC.jobString>
+  <Make_StoneBlocksBulkSerpentiniteESC.label>fabriquer des blocs de serpentinite x3</Make_StoneBlocksBulkSerpentiniteESC.label>
+  <Make_StoneBlocksBulkSerpentiniteESC.description>Taille des morceaux de serpentinite en blocs utilisables, en lot.</Make_StoneBlocksBulkSerpentiniteESC.description>
+  <Make_StoneBlocksBulkSiltstoneESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkSiltstoneESC.jobString>
+  <Make_StoneBlocksBulkSiltstoneESC.label>fabriquer des blocs de siltite x3</Make_StoneBlocksBulkSiltstoneESC.label>
+  <Make_StoneBlocksBulkSiltstoneESC.description>Taille des morceaux de siltite en blocs utilisables, en lot.</Make_StoneBlocksBulkSiltstoneESC.description>
+  <Make_StoneBlocksBulkSoviteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkSoviteESC.jobString>
+  <Make_StoneBlocksBulkSoviteESC.label>fabriquer des blocs de sövite x3</Make_StoneBlocksBulkSoviteESC.label>
+  <Make_StoneBlocksBulkSoviteESC.description>Taille des morceaux de sövite en blocs utilisables, en lot.</Make_StoneBlocksBulkSoviteESC.description>
+  <Make_StoneBlocksBulkThometzekiteESC.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkThometzekiteESC.jobString>
+  <Make_StoneBlocksBulkThometzekiteESC.label>fabriquer des blocs de thometzekite x3</Make_StoneBlocksBulkThometzekiteESC.label>
+  <Make_StoneBlocksBulkThometzekiteESC.description>Taille des morceaux de thometzekite en blocs utilisables, en lot.</Make_StoneBlocksBulkThometzekiteESC.description>
+</LanguageData>

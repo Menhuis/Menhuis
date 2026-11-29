@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WoodenCanopy.label>auvent en bois</WoodenCanopy.label>
+  <WoodenCanopy.description>Un auvent en bois temporaire ; ne vous attendez pas à y dormir confortablement.</WoodenCanopy.description>
+  <FoldingTent.label>Tente pliante</FoldingTent.label>
+  <FoldingTent.description>Une tente légère, mais un peu inconfortable.</FoldingTent.description>
+  <CampingLuggages.label>Bagages de camping</CampingLuggages.label>
+  <CampingLuggages.description>Des bagages qui rendent les tentes voisines un peu plus confortables. En placer plusieurs près de la même tente n'a aucun effet.</CampingLuggages.description>
+  <WoodPile.label>Tas de bois</WoodPile.label>
+  <WoodPile.description>Un tas de bois qui rend les tentes voisines un peu plus confortables. En placer plusieurs près de la même tente n'a aucun effet.</WoodPile.description>
+</LanguageData>

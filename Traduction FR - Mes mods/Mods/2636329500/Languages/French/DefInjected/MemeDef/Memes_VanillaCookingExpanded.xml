@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_SweetTeeth.label>becs sucrés</VME_SweetTeeth.label>
+  <VME_SweetTeeth.description>Chaque repas doit inclure un dessert, il est important de se faire plaisir.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Débloque un besoin « Desserts » qui rend les colons plus heureux s'ils mangent régulièrement des desserts et du chocolat (nécessite des attentes modérées ou plus)\n - Débloque la culture du cacaoyer nain, une plante productrice de cacao plus efficace que l'arbre, cultivable en intérieur et en hydroponie\n - La colonie reçoit 15 chocolats au départ</VME_SweetTeeth.description>
+  <VME_SweetTeeth.symbolPacks.0.adjective>gourmand</VME_SweetTeeth.symbolPacks.0.adjective>
+</LanguageData>

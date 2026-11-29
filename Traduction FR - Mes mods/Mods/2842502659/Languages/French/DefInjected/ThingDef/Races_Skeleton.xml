@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_SummonedSkeleton.label>squelette</VPE_SummonedSkeleton.label>
+  <VPE_SummonedSkeleton.description>La dépouille d'un défunt réanimée psychiquement. Extrêmement agressive, mais elle finira bientôt par se désagréger.</VPE_SummonedSkeleton.description>
+  <VPE_SummonedSkeleton.tools.0.label>poing gauche</VPE_SummonedSkeleton.tools.0.label>
+  <VPE_SummonedSkeleton.tools.1.label>poing droit</VPE_SummonedSkeleton.tools.1.label>
+</LanguageData>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Numbers_Age.label>Âge</Numbers_Age.label>
+  <Numbers_AnimalEggProgress.label>Progression de l'œuf</Numbers_AnimalEggProgress.label>
+  <Numbers_Milkfullness.label>Remplissage de lait</Numbers_Milkfullness.label>
+  <Numbers_AnimalWoolGrowth.label>Pousse de la laine</Numbers_AnimalWoolGrowth.label>
+  <Numbers_Race.label>Race</Numbers_Race.label>
+  <Numbers_Backstory.label>Titre</Numbers_Backstory.label>
+  <Numbers_Equipment.label>Équipement</Numbers_Equipment.label>
+  <Numbers_Inventory.label>Inventaire</Numbers_Inventory.label>
+  <Numbers_JobCurrent.label>Tâche actuelle</Numbers_JobCurrent.label>
+  <Numbers_JobQueued.label>Tâche en attente</Numbers_JobQueued.label>
+  <Numbers_MentalState.label>État mental</Numbers_MentalState.label>
+  <Numbers_PrisonerInteraction.label>Interaction avec le prisonnier</Numbers_PrisonerInteraction.label>
+  <Numbers_PrisonerRecruitmentDifficulty.label>Difficulté de recrutement</Numbers_PrisonerRecruitmentDifficulty.label>
+  <Numbers_PrisonerResistance.label>Résistance restante</Numbers_PrisonerResistance.label>
+  <Numbers_Pain.label>Douleur</Numbers_Pain.label>
+  <Numbers_Bleedrate.label>Saignement</Numbers_Bleedrate.label>
+  <Numbers_NeedsTreatment.label>Nécessite des soins</Numbers_NeedsTreatment.label>
+  <Numbers_Operations.label>Opérations</Numbers_Operations.label>
+  <Numbers_Forbidden.label>Interdit</Numbers_Forbidden.label>
+  <Numbers_Inspiration.label>Inspiration</Numbers_Inspiration.label>
+  <Numbers_DiseaseProgress.label>Marge d'immunité aux maladies</Numbers_DiseaseProgress.label>
+  <Numbers_Wildness.label>Sauvagerie</Numbers_Wildness.label>
+  <Numbers_TameChance.label>Chance d'apprivoisement</Numbers_TameChance.label>
+  <Numbers_Faction.label>Faction</Numbers_Faction.label>
+  <IdeoligionCertainty.label>Certitude</IdeoligionCertainty.label>
+  <Numbers_LeatherType.label>Type de cuir</Numbers_LeatherType.label>
+  <Numbers_Psyfocus.label>Psyconcentration</Numbers_Psyfocus.label>
+  <Numbers_Entropy.label>Chaleur</Numbers_Entropy.label>
+  <Numbers_PsylinkLevel.label>Niveau psychique</Numbers_PsylinkLevel.label>
+  <Numbers_InventoryDropAll.label>Lâcher tout l'inventaire</Numbers_InventoryDropAll.label>
+  <Numbers_AnimalFilthRate.label>Taux de saleté</Numbers_AnimalFilthRate.label>
+  <Numbers_Meditation.label>Concentration</Numbers_Meditation.label>
+  <Numbers_Areas.label>zone autorisée</Numbers_Areas.label>
+  <Numbers_Traits.label>Traits</Numbers_Traits.label>
+  <Numbers_Bandwidth.label>Bande passante</Numbers_Bandwidth.label>
+  <Numbers_Endogenes.label>Gènes germinaux</Numbers_Endogenes.label>
+  <Numbers_Xenogenes.label>Xénogènes</Numbers_Xenogenes.label>
+  <Numbers_GenesRegrowTime.label>Gènes en régénération</Numbers_GenesRegrowTime.label>
+  <Numbers_Guilt.label>Culpabilité</Numbers_Guilt.label>
+  <Numbers_Ideology.label>Idéologie</Numbers_Ideology.label>
+  <Numbers_Will.label>Volonté</Numbers_Will.label>
+  <Numbers_FoodConsumption.label>Consommation de nourriture</Numbers_FoodConsumption.label>
+  <Numbers_Strip.label>Déshabiller</Numbers_Strip.label>
+  <Numbers_Recruitable.label>Loyauté inébranlable</Numbers_Recruitable.label>
+  <Numbers_IdeologyCertainty.label>Certitude idéologique</Numbers_IdeologyCertainty.label>
+  <Numbers_ToxicBuildup.label>Accumulation toxique</Numbers_ToxicBuildup.label>
+  <Numbers_CaravanCarryingCapacity.label>Capacité de transport en caravane</Numbers_CaravanCarryingCapacity.label>
+  <Numbers_ExtractSkull.label>Extraire le crâne</Numbers_ExtractSkull.label>
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_LeaderConversionOutcome.description>Si tout se passe bien, la certitude idéologique de la cible baisse ou elle se convertit. Si ça tourne mal, elle gagne en certitude dans ses anciennes croyances.</VME_LeaderConversionOutcome.description>
+  <VME_LeaderConversionOutcome.comps.0.label>impressionnabilité de la pièce</VME_LeaderConversionOutcome.comps.0.label>
+  <VME_LeaderConversionOutcome.comps.1.label>nombre de participants</VME_LeaderConversionOutcome.comps.1.label>
+  <VME_LeaderConversionOutcome.comps.2.label>impact social de {PAWN_labelShort}</VME_LeaderConversionOutcome.comps.2.label>
+  <VME_LeaderConversionOutcome.comps.3.label>attentes de {PAWN_labelShort}</VME_LeaderConversionOutcome.comps.3.label>
+  <VME_LeaderConversionOutcome.outcomeChances.0.label>Raté</VME_LeaderConversionOutcome.outcomeChances.0.label>
+  <VME_LeaderConversionOutcome.outcomeChances.0.description>Le {0} était terrible ! Dès le premier mot, ce fut une dispute stérile, qui s'est éternisée de façon gênante.</VME_LeaderConversionOutcome.outcomeChances.0.description>
+  <VME_LeaderConversionOutcome.outcomeChances.1.label>Inefficace</VME_LeaderConversionOutcome.outcomeChances.1.label>
+  <VME_LeaderConversionOutcome.outcomeChances.1.description>Le {0} était inefficace. La plupart des arguments étaient confus, et le converti a contré ceux qui tenaient la route.</VME_LeaderConversionOutcome.outcomeChances.1.description>
+  <VME_LeaderConversionOutcome.outcomeChances.2.label>Efficace</VME_LeaderConversionOutcome.outcomeChances.2.label>
+  <VME_LeaderConversionOutcome.outcomeChances.2.description>Le {0} était efficace. Le discours a non seulement avancé des arguments solides et visiblement ébranlé les convictions du converti, mais a aussi diverti le public.</VME_LeaderConversionOutcome.outcomeChances.2.description>
+  <VME_LeaderConversionOutcome.outcomeChances.3.label>Magistral</VME_LeaderConversionOutcome.outcomeChances.3.label>
+  <VME_LeaderConversionOutcome.outcomeChances.3.description>Le {0} était magistral ! Les anciennes croyances semblaient se dissoudre sans effort et inévitablement, et notre vraie connaissance a été acceptée.</VME_LeaderConversionOutcome.outcomeChances.3.description>
+</LanguageData>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CommandAutoRearm>Réarmement automatique</CommandAutoRearm>
+  <CommandAutoRearmDesc>Si activé, ce piège sera automatiquement désigné pour réarmement quand il se déclenche.</CommandAutoRearmDesc>
+  <LetterFriendlyTrapSprungLabel>{1_labelShort} a déclenché un piège</LetterFriendlyTrapSprungLabel>
+  <LetterFriendlyTrapSprung>{1_labelShort} a accidentellement déclenché un piège et a été blessé.</LetterFriendlyTrapSprung>
+  <DesignatorRearmTrap>Réarmer le piège</DesignatorRearmTrap>
+  <DesignatorRearmTrapDesc>Réarmer un piège déclenché pour qu'il puisse se déclencher à nouveau.</DesignatorRearmTrapDesc>
+  <CommandRearm>Réarmer le piège</CommandRearm>
+  <CommandRearmDesc>Réarmer un piège déclenché pour qu'il puisse se déclencher à nouveau.</CommandRearmDesc>
+  <TrapArmed>Armé</TrapArmed>
+  <TrapNotArmed>Désarmé</TrapNotArmed>
+  <FriendlyFireLabel>Tirs amis activés</FriendlyFireLabel>
+  <FriendlyFireDesc>Les pièges peuvent-ils toucher les pions alliés</FriendlyFireDesc>
+  <TreatAnimalsDifferentLabel>Réduire les chances de déclenchement par les animaux</TreatAnimalsDifferentLabel>
+  <TreatAnimalsDifferentDesc>Par défaut, les animaux ont 10 fois moins de chances de déclencher un piège</TreatAnimalsDifferentDesc>
+  <UseBodySizeLabel>La taille des animaux compte</UseBodySizeLabel>
+  <UseBodySizeDesc>Par défaut, les petits animaux ont moins de chances de déclencher les pièges</UseBodySizeDesc>
+  <WildAnimalsCanTripLabel>Les animaux sauvages peuvent déclencher les pièges</WildAnimalsCanTripLabel>
+  <WildAnimalsCanTripDesc>Les animaux sauvages non hostiles ne tiennent plus compte des pièges dans leurs déplacements</WildAnimalsCanTripDesc>
+  <SuperSlowTrapsLabel>Pièges très lents</SuperSlowTrapsLabel>
+  <SuperSlowTrapsDesc>Multiplie par 10 l'effet de ralentissement</SuperSlowTrapsDesc>
+  <TrapsDontSlowLabel>Les pièges ne ralentissent pas</TrapsDontSlowLabel>
+  <TrapsDontSlowDesc>Supprime le ralentissement causé par les pièges actifs</TrapsDontSlowDesc>
+  <TrapsHonorImmunityLabel>L'immunité aux pièges compte</TrapsHonorImmunityLabel>
+  <TrapsHonorImmunityDesc>Une entité immunisée contre les pièges l'est aussi contre ceux-ci</TrapsHonorImmunityDesc>
+  <ImmunesKnowOfTrapsLabel>Les entités immunisées connaissent les pièges</ImmunesKnowOfTrapsLabel>
+  <ImmunesKnowOfTrapsDesc>Une entité immunisée contre les pièges les connaît et essaie de les éviter</ImmunesKnowOfTrapsDesc>
+  <RearmTicksLabel>Vitesse de réarmement</RearmTicksLabel>
+  <RearmTicksDesc>Nombre de ticks pour réarmer un piège</RearmTicksDesc>
+</LanguageData>

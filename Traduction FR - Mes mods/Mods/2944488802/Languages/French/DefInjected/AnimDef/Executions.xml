@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AM_Execution_Stab.jobString>Exécute [OTHER].</AM_Execution_Stab.jobString>
+  <AM_Execution_Stab.label>Exécution : estocade</AM_Execution_Stab.label>
+  <AM_Execution_Fail.jobString>Exécute [OTHER].</AM_Execution_Fail.jobString>
+  <AM_Execution_Fail.label>Exécution : échec</AM_Execution_Fail.label>
+  <AM_Execution_Shank.jobString>Exécute [OTHER].</AM_Execution_Shank.jobString>
+  <AM_Execution_Shank.label>Exécution : coup de surin</AM_Execution_Shank.label>
+  <AM_Execution_Bash.jobString>Exécute [OTHER].</AM_Execution_Bash.jobString>
+  <AM_Execution_Bash.label>Exécution : coup de massue</AM_Execution_Bash.label>
+  <AM_Execution_BashLarge.jobString>Exécute [OTHER].</AM_Execution_BashLarge.jobString>
+  <AM_Execution_BashLarge.label>Exécution : gros coup de massue</AM_Execution_BashLarge.label>
+  <AM_Execution_UpSlash.jobString>Exécute [OTHER].</AM_Execution_UpSlash.jobString>
+  <AM_Execution_UpSlash.label>Exécution : taille ascendante</AM_Execution_UpSlash.label>
+  <AM_Execution_UpSlash_Doubletap.jobString>Exécute [OTHER].</AM_Execution_UpSlash_Doubletap.jobString>
+  <AM_Execution_UpSlash_Doubletap.label>Exécution : taille ascendante (double)</AM_Execution_UpSlash_Doubletap.label>
+  <AM_Execution_UpDownSlash.jobString>Exécute [OTHER].</AM_Execution_UpDownSlash.jobString>
+  <AM_Execution_UpDownSlash.label>Exécution : taille haut et bas</AM_Execution_UpDownSlash.label>
+  <AM_Execution_SekiroBS.jobString>Exécute [OTHER].</AM_Execution_SekiroBS.jobString>
+  <AM_Execution_SekiroBS.label>Exécution : poignard acrobatique dans le dos</AM_Execution_SekiroBS.label>
+  <AM_Execution_ThrowSharp.jobString>Exécute [OTHER].</AM_Execution_ThrowSharp.jobString>
+  <AM_Execution_ThrowSharp.label>Exécution : lancer de lame</AM_Execution_ThrowSharp.label>
+  <AM_Execution_Punt.jobString>Exécute [OTHER].</AM_Execution_Punt.jobString>
+  <AM_Execution_Punt.label>Exécution : coup de pied</AM_Execution_Punt.label>
+  <AM_Execution_HeadStab.jobString>Exécute [OTHER].</AM_Execution_HeadStab.jobString>
+  <AM_Execution_HeadStab.label>Exécution : coup à la tête</AM_Execution_HeadStab.label>
+  <AM_Execution_KnockdownStab.jobString>Exécute [OTHER].</AM_Execution_KnockdownStab.jobString>
+  <AM_Execution_KnockdownStab.label>Exécution : estocade après renversement</AM_Execution_KnockdownStab.label>
+  <AM_Execution_Passover.jobString>Exécute [OTHER].</AM_Execution_Passover.jobString>
+  <AM_Execution_Passover.label>Exécution : passe</AM_Execution_Passover.label>
+  <AM_Execution_Whirlwind.jobString>Exécute [OTHER].</AM_Execution_Whirlwind.jobString>
+  <AM_Execution_Whirlwind.label>Exécution : tourbillon</AM_Execution_Whirlwind.label>
+  <AM_Execution_HeadRemoval.jobString>Exécute [OTHER].</AM_Execution_HeadRemoval.jobString>
+  <AM_Execution_HeadRemoval.label>Exécution : adieu la tête</AM_Execution_HeadRemoval.label>
+  <AM_Execution_Behead.jobString>Exécute [OTHER].</AM_Execution_Behead.jobString>
+  <AM_Execution_Behead.label>Exécution : décapitation</AM_Execution_Behead.label>
+  <AM_Execution_BeheadHigh.jobString>Exécute [OTHER].</AM_Execution_BeheadHigh.jobString>
+  <AM_Execution_BeheadHigh.label>Exécution : décapitation sautée</AM_Execution_BeheadHigh.label>
+  <AM_Execution_SpearLift.jobString>Exécute [OTHER].</AM_Execution_SpearLift.jobString>
+  <AM_Execution_SpearLift.label>Exécution : coup de lance</AM_Execution_SpearLift.label>
+  <AM_Execution_JumpThrow.jobString>Exécute [OTHER].</AM_Execution_JumpThrow.jobString>
+  <AM_Execution_JumpThrow.label>Exécution : lancer sauté</AM_Execution_JumpThrow.label>
+  <AM_Execution_PocketSand.jobString>Exécute [OTHER].</AM_Execution_PocketSand.jobString>
+  <AM_Execution_PocketSand.label>Exécution : sable de poche !</AM_Execution_PocketSand.label>
+</LanguageData>

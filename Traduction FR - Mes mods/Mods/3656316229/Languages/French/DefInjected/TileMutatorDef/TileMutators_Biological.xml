@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_NoDiseases.label>pas de maladies</VEE_NoDiseases.label>
+  <VEE_NoDiseases.description>Les maladies frappent très rarement dans cette région, au point d'être une menace presque inexistante.</VEE_NoDiseases.description>
+  <VEE_ReducedDiseases.label>maladies réduites</VEE_ReducedDiseases.label>
+  <VEE_ReducedDiseases.description>Les maladies sont 25 % moins fréquentes dans cette région.</VEE_ReducedDiseases.description>
+  <VEE_IncreasedDiseases.label>maladies accrues</VEE_IncreasedDiseases.label>
+  <VEE_IncreasedDiseases.description>Les maladies sont 25 % plus fréquentes dans cette région.</VEE_IncreasedDiseases.description>
+</LanguageData>

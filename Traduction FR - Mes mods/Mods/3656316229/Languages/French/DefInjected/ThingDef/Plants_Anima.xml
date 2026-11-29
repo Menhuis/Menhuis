@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_Plant_AnimaBell.label>cloche d'anima</VEE_Plant_AnimaBell.label>
+  <VEE_Plant_AnimaBell.description>Des touffes de lianes qui percent le sol pour s'épanouir en fleurs magnifiques. On pense qu'elles font partie de grandes racines collectives qui s'étendent profondément sous terre et percent parfois la surface pour polliniser. La beauté de ces fleurs incite les humains à ne pas les arracher.</VEE_Plant_AnimaBell.description>
+  <VEE_Plant_MysticCap.label>chapeau mystique</VEE_Plant_MysticCap.label>
+  <VEE_Plant_MysticCap.description>Un petit champignon aux couleurs vives, au chapeau légèrement irisé. Peut être récolté pour obtenir du champignon brut.</VEE_Plant_MysticCap.description>
+  <VEE_Plant_AnimaBush.label>buisson d'anima</VEE_Plant_AnimaBush.label>
+  <VEE_Plant_AnimaBush.description>Un petit arbuste. Il parle, mais seulement quand vous n'êtes pas là.</VEE_Plant_AnimaBush.description>
+  <VEE_Plant_AnimaRoot.label>racine d'anima</VEE_Plant_AnimaRoot.label>
+  <VEE_Plant_AnimaRoot.description>Des racines pâles et tortueuses parcourues d'une douce lueur intérieure, issues d'un sol touché par l'anima. Peuvent être récoltées pour obtenir du bois.</VEE_Plant_AnimaRoot.description>
+  <VEE_Plant_AnimaBrambles.label>ronces d'anima</VEE_Plant_AnimaBrambles.label>
+  <VEE_Plant_AnimaBrambles.description>Des lianes épineuses à croissance rapide, imprégnées d'une faible énergie d'anima. Leurs épines bourdonnent doucement au toucher.</VEE_Plant_AnimaBrambles.description>
+  <VEE_Plant_AnimaHeartBlossom.label>fleur-cœur d'anima</VEE_Plant_AnimaHeartBlossom.label>
+  <VEE_Plant_AnimaHeartBlossom.description>Une fleur délicate à la douce lueur, qui fleurit près des arbres d'anima et résonne faiblement d'énergie psychique. Peut être récoltée pour obtenir des perles d'anima.</VEE_Plant_AnimaHeartBlossom.description>
+  <VEE_Plant_YoungAnimaTree.label>jeune arbre d'anima</VEE_Plant_YoungAnimaTree.label>
+  <VEE_Plant_YoungAnimaTree.description>Un petit arbre touché par l'anima. Il n'a pas la puissance psychique d'un véritable arbre d'anima, mais bourdonne encore faiblement de vie psychique.</VEE_Plant_YoungAnimaTree.description>
+  <VEE_Plant_FakeAnimaTree.label>arbre d'anima</VEE_Plant_FakeAnimaTree.label>
+  <VEE_Plant_FakeAnimaTree.description>Un arbre touché par l'anima. Il n'a pas la puissance psychique d'un véritable arbre d'anima, mais bourdonne encore faiblement de vie psychique.</VEE_Plant_FakeAnimaTree.description>
+  <VEE_Plant_GrandAnimaTree.label>grand arbre d'anima</VEE_Plant_GrandAnimaTree.label>
+  <VEE_Plant_GrandAnimaTree.description>Un grand arbre touché par l'anima. Il n'a pas la puissance psychique d'un véritable arbre d'anima, mais bourdonne encore faiblement de vie psychique.</VEE_Plant_GrandAnimaTree.description>
+  <VEE_Plant_TreeAnima_Ancient.label>ancien arbre d'anima</VEE_Plant_TreeAnima_Ancient.label>
+  <VEE_Plant_TreeAnima_Ancient.description>Un arbre rare et immense à l'écorce chaude et lisse comme la peau, aux longues feuilles irisées. Imprégnés de micro-organismes bioluminescents, les anciens arbres d'anima développent une forme unique de symbiose psychique avec les formes de vie qui les entourent.\n\nSi une personne (psylanceur ou non) médite près d'un ancien arbre d'anima, de l'herbe d'anima pousse à sa base. Une fois assez d'herbe poussée, il devient possible d'accomplir un rituel de lien psychique avec l'arbre pour améliorer les pouvoirs psychiques d'une personne. Seuls les peuples tribaux connaissent le secret de ce rituel. Les psylanceurs tribaux peuvent aussi tirer de la psyconcentration des anciens arbres d'anima en méditant auprès d'eux.\n\nLes propriétés psychiques des anciens arbres d'anima s'affaiblissent si des structures artificielles sont placées à proximité. Ils refusent d'être enfermés ou étudiés et doivent rester partie intégrante de la nature.\n\nLa plupart des tribus croient que les anciens arbres d'anima ne sont pas de simples arbres, mais les extrémités physiques d'un unique esprit du monde.</VEE_Plant_TreeAnima_Ancient.description>
+  <VEE_Plant_AnimaHusk.label>enveloppe d'anima</VEE_Plant_AnimaHusk.label>
+  <VEE_Plant_AnimaHusk.description>Un arbre d'anima flétri dont l'écorce s'est durcie en une coquille grise et sans vie sous une pollution implacable. Sa présence psychique est étouffée et déformée, mais un écho obstiné d'anima reste accroché à l'enveloppe, refusant de disparaître complètement.</VEE_Plant_AnimaHusk.description>
+</LanguageData>

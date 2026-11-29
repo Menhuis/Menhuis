@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Henodus.label>henodus</BMT_Henodus.label>
+  <BMT_Henodus.description>Une petite tortue préhistorique. Ses pattes faibles l'obligent à passer très peu de temps sur terre, sans doute uniquement pour pondre. Comme les baleines, elle filtre sa nourriture grâce aux fanons de sa bouche.\n\nNom scientifique : Henodus chelyops</BMT_Henodus.description>
+  <BMT_Henodus.tools.0.label>bec</BMT_Henodus.tools.0.label>
+  <BMT_Henodus.tools.1.label>tête</BMT_Henodus.tools.1.label>
+  <BMT_EggHenodusFertilized.label>œuf d'henodus (féc.)</BMT_EggHenodusFertilized.label>
+  <BMT_EggHenodusFertilized.description>Un œuf d'henodus fécondé. Si tout se passe bien, il devrait éclore et donner un bébé henodus. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_EggHenodusFertilized.description>
+  <BMT_EggHenodusUnfertilized.label>œuf d'henodus (non féc.)</BMT_EggHenodusUnfertilized.label>
+  <BMT_EggHenodusUnfertilized.description>Un œuf d'henodus non fécondé. Il peut être mangé cru, mais il est bien, bien meilleur cuit.</BMT_EggHenodusUnfertilized.description>
+</LanguageData>

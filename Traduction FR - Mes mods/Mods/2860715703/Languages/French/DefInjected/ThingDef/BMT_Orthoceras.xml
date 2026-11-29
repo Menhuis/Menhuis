@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BMT_Orthoceras.label>orthoceras</BMT_Orthoceras.label>
+  <BMT_Orthoceras.description>Lointain parent du nautile moderne, cet animal possède une longue coquille conique. Son nom signifie « corne droite ».\n\nNom scientifique : Orthoceras regulare</BMT_Orthoceras.description>
+  <BMT_Orthoceras.tools.0.label>tentacules</BMT_Orthoceras.tools.0.label>
+  <BMT_Orthoceras.tools.1.label>tête</BMT_Orthoceras.tools.1.label>
+  <BMT_EggOrthocerasFertilized.label>œuf d'orthoceras (féc.)</BMT_EggOrthocerasFertilized.label>
+  <BMT_EggOrthocerasFertilized.description>Un œuf d'orthoceras fécondé. Si tout se passe bien, il devrait éclore et donner un bébé orthoceras. Il peut être mangé cru, mais il est bien meilleur cuit.</BMT_EggOrthocerasFertilized.description>
+  <BMT_EggOrthocerasUnfertilized.label>œuf d'orthoceras (non féc.)</BMT_EggOrthocerasUnfertilized.label>
+  <BMT_EggOrthocerasUnfertilized.description>Un œuf d'orthoceras non fécondé. Il peut être mangé cru, mais il est bien, bien meilleur cuit.</BMT_EggOrthocerasUnfertilized.description>
+</LanguageData>

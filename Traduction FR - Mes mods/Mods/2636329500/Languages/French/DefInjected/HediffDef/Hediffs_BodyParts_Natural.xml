@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_FleshcraftedArmHediff.label>bras façonné</VME_FleshcraftedArmHediff.label>
+  <VME_FleshcraftedArmHediff.labelNoun>un bras façonné</VME_FleshcraftedArmHediff.labelNoun>
+  <VME_FleshcraftedArmHediff.description>Un bras façonné installé.</VME_FleshcraftedArmHediff.description>
+  <VME_FleshcraftedArmHediff.comps.0.tools.0.label>poing</VME_FleshcraftedArmHediff.comps.0.tools.0.label>
+  <VME_FleshcraftedHandHediff.label>main façonnée</VME_FleshcraftedHandHediff.label>
+  <VME_FleshcraftedHandHediff.labelNoun>une main façonnée</VME_FleshcraftedHandHediff.labelNoun>
+  <VME_FleshcraftedHandHediff.description>Une main façonnée installée.</VME_FleshcraftedHandHediff.description>
+  <VME_FleshcraftedHandHediff.comps.0.tools.0.label>poing</VME_FleshcraftedHandHediff.comps.0.tools.0.label>
+  <VME_FleshcraftedFingerHediff.label>doigt façonné</VME_FleshcraftedFingerHediff.label>
+  <VME_FleshcraftedFingerHediff.labelNoun>un doigt façonné</VME_FleshcraftedFingerHediff.labelNoun>
+  <VME_FleshcraftedFingerHediff.description>Un doigt façonné installé.</VME_FleshcraftedFingerHediff.description>
+  <VME_FleshcraftedToeHediff.label>orteil façonné</VME_FleshcraftedToeHediff.label>
+  <VME_FleshcraftedToeHediff.labelNoun>un orteil façonné</VME_FleshcraftedToeHediff.labelNoun>
+  <VME_FleshcraftedToeHediff.description>Un orteil façonné installé.</VME_FleshcraftedToeHediff.description>
+  <VME_FleshcraftedFootHediff.label>pied façonné</VME_FleshcraftedFootHediff.label>
+  <VME_FleshcraftedFootHediff.labelNoun>un pied façonné</VME_FleshcraftedFootHediff.labelNoun>
+  <VME_FleshcraftedFootHediff.description>Un pied façonné installé.</VME_FleshcraftedFootHediff.description>
+  <VME_FleshcraftedLegHediff.label>jambe façonnée</VME_FleshcraftedLegHediff.label>
+  <VME_FleshcraftedLegHediff.labelNoun>une jambe façonnée</VME_FleshcraftedLegHediff.labelNoun>
+  <VME_FleshcraftedLegHediff.description>Une jambe façonnée installée.</VME_FleshcraftedLegHediff.description>
+  <VME_FleshcraftedHeartHediff.label>cœur façonné</VME_FleshcraftedHeartHediff.label>
+  <VME_FleshcraftedHeartHediff.labelNoun>un cœur façonné</VME_FleshcraftedHeartHediff.labelNoun>
+  <VME_FleshcraftedHeartHediff.description>Un cœur façonné installé.</VME_FleshcraftedHeartHediff.description>
+  <VME_FleshcraftedLungHediff.label>poumon façonné</VME_FleshcraftedLungHediff.label>
+  <VME_FleshcraftedLungHediff.labelNoun>un poumon façonné</VME_FleshcraftedLungHediff.labelNoun>
+  <VME_FleshcraftedLungHediff.description>Un poumon façonné installé.</VME_FleshcraftedLungHediff.description>
+  <VME_FleshcraftedKidneyHediff.label>rein façonné</VME_FleshcraftedKidneyHediff.label>
+  <VME_FleshcraftedKidneyHediff.labelNoun>un rein façonné</VME_FleshcraftedKidneyHediff.labelNoun>
+  <VME_FleshcraftedKidneyHediff.description>Un rein façonné installé.</VME_FleshcraftedKidneyHediff.description>
+  <VME_FleshcraftedLiverHediff.label>foie façonné</VME_FleshcraftedLiverHediff.label>
+  <VME_FleshcraftedLiverHediff.labelNoun>un foie façonné</VME_FleshcraftedLiverHediff.labelNoun>
+  <VME_FleshcraftedLiverHediff.description>Un foie façonné installé.</VME_FleshcraftedLiverHediff.description>
+  <VME_FleshcraftedEyeHediff.label>œil façonné</VME_FleshcraftedEyeHediff.label>
+  <VME_FleshcraftedEyeHediff.labelNoun>un œil façonné</VME_FleshcraftedEyeHediff.labelNoun>
+  <VME_FleshcraftedEyeHediff.description>Un œil façonné installé.</VME_FleshcraftedEyeHediff.description>
+  <VME_FleshcraftedEarHediff.label>oreille façonnée</VME_FleshcraftedEarHediff.label>
+  <VME_FleshcraftedEarHediff.labelNoun>une oreille façonnée</VME_FleshcraftedEarHediff.labelNoun>
+  <VME_FleshcraftedEarHediff.description>Une oreille façonnée installée.</VME_FleshcraftedEarHediff.description>
+  <VME_FleshcraftedNoseHediff.label>nez façonné</VME_FleshcraftedNoseHediff.label>
+  <VME_FleshcraftedNoseHediff.labelNoun>un nez façonné</VME_FleshcraftedNoseHediff.labelNoun>
+  <VME_FleshcraftedNoseHediff.description>Un nez façonné installé.</VME_FleshcraftedNoseHediff.description>
+  <VME_FleshcraftedJawHediff.label>mâchoire façonnée</VME_FleshcraftedJawHediff.label>
+  <VME_FleshcraftedJawHediff.labelNoun>une mâchoire façonnée</VME_FleshcraftedJawHediff.labelNoun>
+  <VME_FleshcraftedJawHediff.description>Une mâchoire façonnée installée.</VME_FleshcraftedJawHediff.description>
+  <VME_FleshcraftedStomachHediff.label>estomac façonné</VME_FleshcraftedStomachHediff.label>
+  <VME_FleshcraftedStomachHediff.labelNoun>un estomac façonné</VME_FleshcraftedStomachHediff.labelNoun>
+  <VME_FleshcraftedStomachHediff.description>Un estomac façonné installé.</VME_FleshcraftedStomachHediff.description>
+  <VME_FleshcraftedTongueHediff.label>langue façonnée</VME_FleshcraftedTongueHediff.label>
+  <VME_FleshcraftedTongueHediff.labelNoun>une langue façonnée</VME_FleshcraftedTongueHediff.labelNoun>
+  <VME_FleshcraftedTongueHediff.description>Une langue façonnée installée.</VME_FleshcraftedTongueHediff.description>
+  <VME_FleshcraftedSpineHediff.label>colonne vertébrale façonnée</VME_FleshcraftedSpineHediff.label>
+  <VME_FleshcraftedSpineHediff.labelNoun>une colonne vertébrale façonnée</VME_FleshcraftedSpineHediff.labelNoun>
+  <VME_FleshcraftedSpineHediff.description>Une colonne vertébrale façonnée installée.</VME_FleshcraftedSpineHediff.description>
+</LanguageData>

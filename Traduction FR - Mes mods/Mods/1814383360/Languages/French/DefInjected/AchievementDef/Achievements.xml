@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <napoleonBonaparty.label>Retranché</napoleonBonaparty.label>
+  <napoleonBonaparty.description>Fabriquer 10 fusils de tranchée</napoleonBonaparty.description>
+  <poshRockLobber.label>Lanceur de pierres chic</poshRockLobber.label>
+  <poshRockLobber.description>Fabriquer des pierres de jet en marbre</poshRockLobber.description>
+  <burnThemAll.label>Brûlez-les tous !</burnThemAll.label>
+  <burnThemAll.description>Fabriquer un lance-flammes</burnThemAll.description>
+  <gunsGallore.label>Des armes à gogo</gunsGallore.label>
+  <gunsGallore.description>Rechercher les armes lourdes</gunsGallore.description>
+  <superCharged.label>Surchargé !</superCharged.label>
+  <superCharged.description>Fabriquer un blaster à charge lourd légendaire</superCharged.description>
+</LanguageData>

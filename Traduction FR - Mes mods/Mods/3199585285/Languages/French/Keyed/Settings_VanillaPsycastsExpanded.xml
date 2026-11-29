@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BetterAutocastVPE.VPE_AdrenalineRush.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.</BetterAutocastVPE.VPE_AdrenalineRush.Explanation>
+  <BetterAutocastVPE.VPE_BladeFocus.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.</BetterAutocastVPE.VPE_BladeFocus.Explanation>
+  <BetterAutocastVPE.VPE_ControlledFrenzy.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.</BetterAutocastVPE.VPE_ControlledFrenzy.Explanation>
+  <BetterAutocastVPE.VPE_CraftTimeskip.Explanation>Lancera Saut temporel d'artisanat sur l'objet inachevé le plus proche dans la zone de l'atelier.\n(Les zones de stockage ne sont pas utilisées car on stocke rarement des objets inachevés.)</BetterAutocastVPE.VPE_CraftTimeskip.Explanation>
+  <BetterAutocastVPE.VPE_Darkvision.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.\nSinon, ciblera le colon sensible psychiquement et non à terre le plus proche sans le bonus à portée.</BetterAutocastVPE.VPE_Darkvision.Explanation>
+  <BetterAutocastVPE.VPE_Deathshield.Explanation>Cible le pion le plus proche sans bouclier de mort à portée, par groupe dans l'ordre ci-dessous.\nC'est-à-dire les colons d'abord, puis les animaux de la colonie s'il n'y a pas de colons, etc.</BetterAutocastVPE.VPE_Deathshield.Explanation>
+  <BetterAutocastVPE.VPE_Eclipse.Explanation>Lancera automatiquement quand il n'y a pas d'éclipse en cours</BetterAutocastVPE.VPE_Eclipse.Explanation>
+  <BetterAutocastVPE.VPE_EnchantQuality.Explanation>Cherchera des objets enchantables dans l'ordre ci-dessous.\n\nPour les endroits « bien nommés », cherchera les noms contenant le mot « enchant ».\nPar exemple : `Enchantement`, `enchant`, `L'Enchanteresse de Florence`</BetterAutocastVPE.VPE_EnchantQuality.Explanation>
+  <BetterAutocastVPE.VPE_Enthrall.Explanation>Cherchera des cadavres dans l'ordre ci-dessous.\n\nPour les endroits « bien nommés », cherchera les noms contenant le mot « thrall ».\nPar exemple : `Cadavres thrall`, `Enthralling`, `thrall`</BetterAutocastVPE.VPE_Enthrall.Explanation>
+  <BetterAutocastVPE.VPE_FireShield.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.\nSinon, ciblera le pion sensible psychiquement et non à terre le plus proche sans le bonus à portée, dans l'ordre ci-dessous.</BetterAutocastVPE.VPE_FireShield.Explanation>
+  <BetterAutocastVPE.VPE_FiringFocus.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.</BetterAutocastVPE.VPE_FiringFocus.Explanation>
+  <BetterAutocastVPE.VPE_Focus.Explanation>Cible le pion ayant la plus haute sensibilité psychique à portée, en ignorant ceux qui n'en ont pas, par groupe dans l'ordre ci-dessous.\nC'est-à-dire soi-même d'abord, puis les colons, etc.</BetterAutocastVPE.VPE_Focus.Explanation>
+  <BetterAutocastVPE.VPE_Ghostwalk.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.</BetterAutocastVPE.VPE_Ghostwalk.Explanation>
+  <BetterAutocastVPE.VPE_GuidedShot.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.</BetterAutocastVPE.VPE_GuidedShot.Explanation>
+  <BetterAutocastVPE.VPE_IceCrystal.Explanation>Créera des cristaux de glace sur une case aléatoire de la zone d'emplacements de cristal de glace.\nNe cible que les cases sans bâtiment.</BetterAutocastVPE.VPE_IceCrystal.Explanation>
+  <BetterAutocastVPE.VPE_ColdZone.Explanation>Lancera Zone froide sur une case aléatoire de la zone froide.</BetterAutocastVPE.VPE_ColdZone.Explanation>
+  <BetterAutocastVPE.VPE_IceShield.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.\nSinon, ciblera le pion sensible psychiquement et non à terre le plus proche sans le bonus à portée, dans l'ordre ci-dessous.</BetterAutocastVPE.VPE_IceShield.Explanation>
+  <BetterAutocastVPE.VPE_Invisibility.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.\nSinon, ciblera le colon sensible psychiquement et non à terre le plus proche sans le bonus à portée.</BetterAutocastVPE.VPE_Invisibility.Explanation>
+  <BetterAutocastVPE.VPE_Mend.Explanation>Cherchera des objets endommagés dans l'ordre ci-dessous.\n\nPour les endroits « bien nommés », cherchera les noms contenant le mot « mend ».\nPar exemple : `Mending`, `mend`, `The First Amendment`</BetterAutocastVPE.VPE_Mend.Explanation>
+  <BetterAutocastVPE.VPE_Overshield.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.\nSinon, ciblera le colon sensible psychiquement et non à terre le plus proche sans le bonus à portée.</BetterAutocastVPE.VPE_Overshield.Explanation>
+  <BetterAutocastVPE.VPE_Power.Explanation>Cible le bâtiment qui consomme le plus d'énergie. Si aucun bâtiment ne consomme d'énergie, cible un méca de la colonie au hasard.</BetterAutocastVPE.VPE_Power.Explanation>
+  <BetterAutocastVPE.VPE_PsychicGuidance.Explanation>Cible un colon sensible psychiquement et non à terre au hasard à portée qui n'a pas le bonus Guidage psychique.</BetterAutocastVPE.VPE_PsychicGuidance.Explanation>
+  <BetterAutocastVPE.VPE_RockConstruct.Explanation>Cherchera des morceaux de roche appropriés dans l'ordre ci-dessous, sauf si le lanceur a dépassé la limite de chaleur neurale.\n\nPour les endroits « bien nommés », cherchera les noms contenant le mot « construct ».\nPar exemple : `Construct`, `construction`, `Under Construction`</BetterAutocastVPE.VPE_RockConstruct.Explanation>
+  <BetterAutocastVPE.VPE_SolarPinhole.Explanation>Créera des trous d'épingle solaires sur une case aléatoire de la zone d'emplacements de trou d'épingle solaire.\nNe cible que les cases sans trou d'épingle solaire.</BetterAutocastVPE.VPE_SolarPinhole.Explanation>
+  <BetterAutocastVPE.VPE_SolarPinholeSunlamp.Explanation>Préféré au trou d'épingle solaire normal si les deux sont disponibles. Créera des trous d'épingle solaires sur une case aléatoire de la zone d'emplacements.\nNe cible que les cases sans trou d'épingle solaire.\nLes grands et les normaux s'empêchent mutuellement d'être créés au même endroit.</BetterAutocastVPE.VPE_SolarPinholeSunlamp.Explanation>
+  <BetterAutocastVPE.VPE_SpeedBoost.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.</BetterAutocastVPE.VPE_SpeedBoost.Explanation>
+  <BetterAutocastVPE.VPE_StaticAura.Explanation>Lancera automatiquement dès que le bonus n'est pas actif.\nSinon, ciblera le pion sensible psychiquement et non à terre le plus proche sans le bonus à portée, dans l'ordre ci-dessous.</BetterAutocastVPE.VPE_StaticAura.Explanation>
+  <BetterAutocastVPE.VPE_StealVitality.Explanation>Cible le pion ayant la plus haute sensibilité psychique à portée, en ignorant ceux qui n'en ont pas, par groupe dans l'ordre ci-dessous.\nC'est-à-dire les prisonniers d'abord, puis les esclaves s'il n'y a pas de prisonniers, etc.</BetterAutocastVPE.VPE_StealVitality.Explanation>
+  <BetterAutocastVPE.VPE_SteelConstruct.Explanation>Cherchera des scories d'acier dans l'ordre ci-dessous, sauf si le lanceur a dépassé la limite de chaleur neurale.\n\nPour les endroits « bien nommés », cherchera les noms contenant le mot « construct ».\nPar exemple : `Construct`, `construction`, `Under Construction`</BetterAutocastVPE.VPE_SteelConstruct.Explanation>
+  <BetterAutocastVPE.VPE_WordofAlliance.Explanation>Ciblera un pion de la faction ayant la plus faible bonne volonté, en priorité selon la sensibilité psychique puis la distance au lanceur.\nIgnore les factions sans bonne volonté normale, hostiles en permanence ou hors de la plage de bonne volonté ci-dessous.\nLe minimum est inclus, le maximum exclu.\nPar exemple, -20 à 20 ciblera une faction à -20 de bonne volonté, mais ignorera celles à 20.</BetterAutocastVPE.VPE_WordofAlliance.Explanation>
+  <BetterAutocastVPE.VPE_WordofImmunity.Explanation>Ciblera le pion le plus proche à portée ayant une maladie immunisable et sans le bonus Immunité psychique, par groupe dans l'ordre ci-dessous.\nC'est-à-dire les colons d'abord, puis les animaux de la colonie s'il n'y a pas de colons, etc.</BetterAutocastVPE.VPE_WordofImmunity.Explanation>
+  <BetterAutocastVPE.VPE_WordofInspiration.Explanation>Ciblera le pion sensible psychiquement et non à terre le plus proche pouvant recevoir une inspiration, par groupe dans l'ordre ci-dessous.\nC'est-à-dire les colons d'abord, puis les esclaves s'il n'y a pas de colons.</BetterAutocastVPE.VPE_WordofInspiration.Explanation>
+  <BetterAutocastVPE.VPE_WordofJoy.Explanation>Cible le colon sensible psychiquement et non à terre le plus proche à portée, sans l'effet de bonheur et sous le seuil d'humeur configuré.\nLe seuil est comparé à l'humeur « visée », pas à la valeur actuelle de l'humeur.</BetterAutocastVPE.VPE_WordofJoy.Explanation>
+  <BetterAutocastVPE.VPE_WordofProductivity.Explanation>Cible un colon non à terre au hasard à portée qui n'a pas le bonus de productivité.</BetterAutocastVPE.VPE_WordofProductivity.Explanation>
+  <BetterAutocastVPE.VPE_WordofSerenity.Explanation>Cible le pion sensible psychiquement le plus proche à portée qui est dans un état mental.</BetterAutocastVPE.VPE_WordofSerenity.Explanation>
+  <BetterAutocastVPE.ConstructHeatLimit>Chaleur neurale maximale : {0}</BetterAutocastVPE.ConstructHeatLimit>
+  <BetterAutocastVPE.ConstructInStockpile>Créer des constructions depuis les zones de stockage</BetterAutocastVPE.ConstructInStockpile>
+  <BetterAutocastVPE.ConstructInStorage>Créer des constructions depuis le stockage (ex. étagères)</BetterAutocastVPE.ConstructInStorage>
+  <BetterAutocastVPE.ConstructOnlyNamedStockpiles>Ne créer des constructions que depuis des zones de stockage bien nommées</BetterAutocastVPE.ConstructOnlyNamedStockpiles>
+  <BetterAutocastVPE.ConstructOnlyNamedStorageGroups>Ne créer des constructions que depuis des groupes de stockage bien nommés</BetterAutocastVPE.ConstructOnlyNamedStorageGroups>
+  <BetterAutocastVPE.EnchantInStockpile>Enchanter les objets des zones de stockage</BetterAutocastVPE.EnchantInStockpile>
+  <BetterAutocastVPE.EnchantInStorage>Enchanter les objets du stockage (ex. étagères)</BetterAutocastVPE.EnchantInStorage>
+  <BetterAutocastVPE.EnchantOnlyNamedStockpiles>N'enchanter que les objets des zones de stockage bien nommées</BetterAutocastVPE.EnchantOnlyNamedStockpiles>
+  <BetterAutocastVPE.EnchantOnlyNamedStorageGroups>N'enchanter que les objets des groupes de stockage bien nommés</BetterAutocastVPE.EnchantOnlyNamedStorageGroups>
+  <BetterAutocastVPE.EnthrallInStockpile>Asservir les cadavres des zones de stockage</BetterAutocastVPE.EnthrallInStockpile>
+  <BetterAutocastVPE.EnthrallInStorage>Asservir les cadavres du stockage (ex. étagères)</BetterAutocastVPE.EnthrallInStorage>
+  <BetterAutocastVPE.EnthrallOnlyNamedStockpiles>N'asservir que les cadavres des zones de stockage bien nommées</BetterAutocastVPE.EnthrallOnlyNamedStockpiles>
+  <BetterAutocastVPE.EnthrallOnlyNamedStorageGroups>N'asservir que les cadavres des groupes de stockage bien nommés</BetterAutocastVPE.EnthrallOnlyNamedStorageGroups>
+  <BetterAutocastVPE.MendHealthThreshold.Description>Santé maximale d'un objet pour être ciblé automatiquement</BetterAutocastVPE.MendHealthThreshold.Description>
+  <BetterAutocastVPE.MendHealthThreshold>Seuil de santé pour réparer (maximum) : {0}</BetterAutocastVPE.MendHealthThreshold>
+  <BetterAutocastVPE.MendInStockpile>Réparer les objets des zones de stockage</BetterAutocastVPE.MendInStockpile>
+  <BetterAutocastVPE.MendInStorage>Réparer les objets du stockage (ex. étagères)</BetterAutocastVPE.MendInStorage>
+  <BetterAutocastVPE.MendMechs>Réparer les mécas de la colonie</BetterAutocastVPE.MendMechs>
+  <BetterAutocastVPE.MendOnlyNamedStockpiles>Ne réparer que les objets des zones de stockage bien nommées</BetterAutocastVPE.MendOnlyNamedStockpiles>
+  <BetterAutocastVPE.MendOnlyNamedStorageGroups>Ne réparer que les objets des groupes de stockage bien nommés</BetterAutocastVPE.MendOnlyNamedStorageGroups>
+  <BetterAutocastVPE.MendPawns>Réparer l'équipement porté</BetterAutocastVPE.MendPawns>
+  <BetterAutocastVPE.PowerBuildings>Alimenter les bâtiments</BetterAutocastVPE.PowerBuildings>
+  <BetterAutocastVPE.PowerMechs>Alimenter les mécas de la colonie</BetterAutocastVPE.PowerMechs>
+  <BetterAutocastVPE.PowerRange>Portée maximale : {0}</BetterAutocastVPE.PowerRange>
+  <BetterAutocastVPE.PowerUseRange>Ne considérer que les cibles dans une portée maximale</BetterAutocastVPE.PowerUseRange>
+  <BetterAutocastVPE.Soothe.Explanation>Lance automatiquement si un pion de la carte est sous l'humeur indiquée et n'a pas le bonus d'apaisement psychique.\nLes pions sont ignorés si leur catégorie est désactivée.</BetterAutocastVPE.Soothe.Explanation>
+  <BetterAutocastVPE.SootheColonists>Vérifier l'humeur des colons</BetterAutocastVPE.SootheColonists>
+  <BetterAutocastVPE.SoothePrisoners>Vérifier l'humeur des prisonniers</BetterAutocastVPE.SoothePrisoners>
+  <BetterAutocastVPE.SootheSlaves>Vérifier l'humeur des esclaves</BetterAutocastVPE.SootheSlaves>
+  <BetterAutocastVPE.SootheTargetMinimumMood>Humeur minimale visée : {0}</BetterAutocastVPE.SootheTargetMinimumMood>
+  <BetterAutocastVPE.SootheVisitors>Vérifier l'humeur des visiteurs</BetterAutocastVPE.SootheVisitors>
+  <BetterAutocastVPE.WordOfAllianceCheckArea>Ne lancer que dans la zone autorisée</BetterAutocastVPE.WordOfAllianceCheckArea>
+  <BetterAutocastVPE.WordOfAllianceGoodwillRange>Plage de bonne volonté :</BetterAutocastVPE.WordOfAllianceGoodwillRange>
+  <BetterAutocastVPE.WordOfJoyMoodThreshold.Description>Humeur maximale d'un pion pour être ciblé automatiquement</BetterAutocastVPE.WordOfJoyMoodThreshold.Description>
+  <BetterAutocastVPE.WordOfJoyMoodThreshold>Seuil d'humeur : {0}</BetterAutocastVPE.WordOfJoyMoodThreshold>
+  <BetterAutocastVPE.WordOfSerenityTargetScaria>Cibler les pions atteints de scaria</BetterAutocastVPE.WordOfSerenityTargetScaria>
+</LanguageData>

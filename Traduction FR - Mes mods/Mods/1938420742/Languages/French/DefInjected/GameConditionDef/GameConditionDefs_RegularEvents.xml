@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_Drought.label>Sécheresse</VEE_Drought.label>
+  <VEE_Drought.description>Une sécheresse extrême s'est installée sur la zone. Les nuages de pluie ont disparu et le soleil cuit la terre.\n\nLes cultures extérieures et les plantes sauvages vont beaucoup souffrir du manque d'humidité : leur croissance va presque s'arrêter et elles finiront par mourir. Les incendies se propageront beaucoup plus vite.\n\nLes plantes cultivées en hydroponie ne sont pas affectées.</VEE_Drought.description>
+  <VEE_Drought.letterText>Une sécheresse extrême s'est installée sur la zone. Les nuages de pluie ont disparu et le soleil cuit la terre.\n\nLes cultures extérieures et les plantes sauvages vont beaucoup souffrir du manque d'humidité : leur croissance va presque s'arrêter et elles finiront par mourir. Les incendies se propageront beaucoup plus vite.\n\nLes plantes cultivées en hydroponie ne sont pas affectées.</VEE_Drought.letterText>
+  <SpaceBattle.label>crash d'un vaisseau orbital</SpaceBattle.label>
+  <SpaceBattle.description>Un immense vaisseau orbital a subi une défaillance structurelle catastrophique en orbite juste au-dessus de votre région !</SpaceBattle.description>
+  <VEE_PsychicStimulation.label>stimulation psychique</VEE_PsychicStimulation.label>
+  <VEE_PsychicStimulation.description>Un lointain moteur de joie a envoyé des vibrations psychiques qui ont déferlé sur la région, résonnant tout particulièrement avec l'esprit d'une certaine catégorie de personnes.</VEE_PsychicStimulation.description>
+  <VEE_PsychicStimulation.letterText>Tous les colons {0} semblent plus joyeux !\n\nUn lointain moteur de joie a envoyé des vibrations psychiques qui ont déferlé sur la région, résonnant tout particulièrement avec l'esprit d'une certaine catégorie de personnes. Vos colons ressentent un calme profond et apaisant tandis que leur esprit est stimulé par cette énergie éthérée. Cet état mental les détend énormément. Pendant quelques jours, leur besoin de loisirs sera entièrement satisfait.</VEE_PsychicStimulation.letterText>
+  <VEE_PsychicOverdrive.label>surrégime psychique</VEE_PsychicOverdrive.label>
+  <VEE_PsychicOverdrive.description>Une vague d'énergie psychique a déferlé sur la colonie, résonnant tout particulièrement avec l'esprit de certains de vos colons !</VEE_PsychicOverdrive.description>
+  <VEE_PsychicOverdrive.letterText>Tous les colons {0} se concentrent bien plus sur leur travail !\n\nUne vague d'énergie psychique a déferlé sur la colonie, résonnant tout particulièrement avec l'esprit de certains de vos colons !\n\nLeurs pensées s'emballent et leurs corps bougent avec une efficacité nouvelle. Pendant les prochains jours, leur vitesse de travail sera nettement augmentée par cette surcharge psychique.</VEE_PsychicOverdrive.letterText>
+  <VEE_PsychicHum.label>bourdonnement psychique</VEE_PsychicHum.label>
+  <VEE_PsychicHum.description>Un étrange bourdonnement psychique discordant vibre dans l'esprit de certaines personnes, apparemment choisies au hasard.</VEE_PsychicHum.description>
+  <VEE_PsychicHum.letterText>Un étrange bourdonnement psychique discordant vibre dans l'esprit de certaines personnes, apparemment choisies au hasard.\n\nElles n'arrivent ni à se reposer ni à trouver le moindre soulagement, et leur état mental se dégrade rapidement à mesure que leur fatigue et leur besoin de loisirs explosent.\n\nColons affectés :\n\n{0}.</VEE_PsychicHum.letterText>
+</LanguageData>

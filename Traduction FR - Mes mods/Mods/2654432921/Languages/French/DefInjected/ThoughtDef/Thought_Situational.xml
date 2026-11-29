@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RomanceOnTheRim_MissingLover.stages.0.label>nostalgie de {LOVER_nameDef}</RomanceOnTheRim_MissingLover.stages.0.label>
+  <RomanceOnTheRim_MissingLover.stages.0.description>Ça fait un moment que je n'ai pas vu {LOVER_nameDef}.</RomanceOnTheRim_MissingLover.stages.0.description>
+  <RomanceOnTheRim_MissingLover.stages.1.label>manque de {LOVER_nameDef}</RomanceOnTheRim_MissingLover.stages.1.label>
+  <RomanceOnTheRim_MissingLover.stages.1.description>{LOVER_nameDef} me manque tellement.</RomanceOnTheRim_MissingLover.stages.1.description>
+  <RomanceOnTheRim_MissingLover.stages.2.label>languit de {LOVER_nameDef}</RomanceOnTheRim_MissingLover.stages.2.label>
+  <RomanceOnTheRim_MissingLover.stages.2.description>J'attendrai que {LOVER_nameDef} rentre à la maison.</RomanceOnTheRim_MissingLover.stages.2.description>
+  <RomanceOnTheRim_WorryAboutLoversHealth.stages.0.label>légère inquiétude pour {LOVER_nameDef}</RomanceOnTheRim_WorryAboutLoversHealth.stages.0.label>
+  <RomanceOnTheRim_WorryAboutLoversHealth.stages.0.description>{LOVER_nameDef} est malade. J'espère un prompt rétablissement.</RomanceOnTheRim_WorryAboutLoversHealth.stages.0.description>
+  <RomanceOnTheRim_WorryAboutLoversHealth.stages.1.label>grave inquiétude pour {LOVER_nameDef}</RomanceOnTheRim_WorryAboutLoversHealth.stages.1.label>
+  <RomanceOnTheRim_WorryAboutLoversHealth.stages.1.description>{LOVER_nameDef} est malade. Tout ira bien, n'est-ce pas ?</RomanceOnTheRim_WorryAboutLoversHealth.stages.1.description>
+  <RomanceOnTheRim_Thought_RomanceNeedLevel.stages.0.label>besoin romantique insatisfait</RomanceOnTheRim_Thought_RomanceNeedLevel.stages.0.label>
+  <RomanceOnTheRim_Thought_RomanceNeedLevel.stages.0.description>J'ai besoin de moments avec l'être aimé.</RomanceOnTheRim_Thought_RomanceNeedLevel.stages.0.description>
+  <RomanceOnTheRim_Thought_RomanceNeedLevel.stages.1.label>besoin romantique satisfait</RomanceOnTheRim_Thought_RomanceNeedLevel.stages.1.label>
+  <RomanceOnTheRim_Thought_RomanceNeedLevel.stages.1.description>L'amour est ma richesse.</RomanceOnTheRim_Thought_RomanceNeedLevel.stages.1.description>
+</LanguageData>

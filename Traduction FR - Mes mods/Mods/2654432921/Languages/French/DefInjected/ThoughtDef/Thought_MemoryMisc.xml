@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RotR_Mood_Argument.stages.0.label>s'est disputé avec {LOVER_nameDef}</RotR_Mood_Argument.stages.0.label>
+  <RotR_Mood_Argument.stages.0.description>On n'arrive jamais à se mettre d'accord. J'ai l'impression d'être coincé dans un cycle de frustration.</RotR_Mood_Argument.stages.0.description>
+  <RotR_Mood_Quarrel.stages.0.label>s'est querellé avec {LOVER_nameDef}</RotR_Mood_Quarrel.stages.0.label>
+  <RotR_Mood_Quarrel.stages.0.description>Après ces montagnes russes émotionnelles, je suis épuisé. C'est ça, notre avenir ?</RotR_Mood_Quarrel.stages.0.description>
+  <RomanceOnTheRim_ReunionMood.stages.0.label>retrouvailles avec {LOVER_nameDef}</RomanceOnTheRim_ReunionMood.stages.0.label>
+  <RomanceOnTheRim_ReunionMood.stages.0.description>Ça faisait un moment, mais j'ai retrouvé {LOVER_nameDef}. Quel bonheur !</RomanceOnTheRim_ReunionMood.stages.0.description>
+  <RomanceOnTheRim_ReunionMood.stages.1.label>retrouvailles gênantes avec {LOVER_nameDef}</RomanceOnTheRim_ReunionMood.stages.1.label>
+  <RomanceOnTheRim_ReunionMood.stages.1.description>Je déteste revoir cette personne.</RomanceOnTheRim_ReunionMood.stages.1.description>
+  <RotR_LoverRecovered.stages.0.label>{LOVER_nameDef} s'est rétabli</RotR_LoverRecovered.stages.0.label>
+  <RotR_LoverRecovered.stages.0.description>Dieu merci, {LOVER_nameDef} va mieux.</RotR_LoverRecovered.stages.0.description>
+  <RotR_LoverRecovered.stages.1.label>{LOVER_nameDef} s'est rétabli</RotR_LoverRecovered.stages.1.label>
+  <RotR_LoverRecovered.stages.1.description>J'avais tellement peur de perdre {LOVER_nameDef}, mais maintenant tout va bien.</RotR_LoverRecovered.stages.1.description>
+  <RotR_LoverResurrected.stages.0.label>{LOVER_nameDef} est rentré</RotR_LoverResurrected.stages.0.label>
+  <RotR_LoverResurrected.stages.0.description>Je pensais avoir perdu {LOVER_nameDef} pour toujours.</RotR_LoverResurrected.stages.0.description>
+  <RotR_Resurrected.stages.0.label>revenu d'entre les morts</RotR_Resurrected.stages.0.label>
+  <RotR_Resurrected.stages.0.description>Content de te revoir.</RotR_Resurrected.stages.0.description>
+</LanguageData>

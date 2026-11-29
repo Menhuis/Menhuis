@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_UraniumSlug.label>balle à l'uranium</VWE_UraniumSlug.label>
+  <VWE_UraniumSlug.description>Cette arme tire des balles d'uranium ultra-denses, qui lui donnent une immense capacité de pénétration, mais le fort recul augmente le temps entre les tirs.</VWE_UraniumSlug.description>
+  <VWE_StraightPullAction.label>culasse à traction rectiligne</VWE_StraightPullAction.label>
+  <VWE_StraightPullAction.description>Cette arme utilise un mécanisme de culasse linéaire qui réduit fortement le temps de recharge, au détriment de la stabilité à longue portée.</VWE_StraightPullAction.description>
+  <VWE_AccelerationRail.label>rail d'accélération</VWE_AccelerationRail.label>
+  <VWE_AccelerationRail.description>Équipée d'un système de rail à charge pulsée, cette arme tire un unique trait d'énergie à grande vitesse qui améliore fortement les dégâts et la pénétration.</VWE_AccelerationRail.description>
+  <VWE_CantedIronSights.label>organes de visée déportés</VWE_CantedIronSights.label>
+  <VWE_CantedIronSights.description>Cette arme dispose d'un viseur secondaire monté à 45 degrés, permettant au tireur d'élite d'engager efficacement les cibles proches sans utiliser la lunette.</VWE_CantedIronSights.description>
+  <VWE_FixedTeleLens.label>télé-objectif fixe</VWE_FixedTeleLens.label>
+  <VWE_FixedTeleLens.description>Cette arme est équipée d'une optique à grossissement extrême qui augmente nettement la portée effective, mais la rend totalement incapable de viser les ennemis dans un grand rayon minimal.</VWE_FixedTeleLens.description>
+</LanguageData>

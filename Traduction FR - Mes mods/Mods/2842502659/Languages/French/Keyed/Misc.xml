@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE.MustTargetBattery>Doit cibler une batterie ou un mécanoïde allié</VPE.MustTargetBattery>
+  <VPE.StopHurricane>Arrêter l'ouragan</VPE.StopHurricane>
+  <VPE.NoChunks>Aucun morceau de roche à proximité</VPE.NoChunks>
+  <VPE.MustHaveLivingFamilyMembers>{PAWN_nameDef} doit avoir des membres de sa famille en vie.</VPE.MustHaveLivingFamilyMembers>
+  <VPE.ThingsOfLevel>{0} objets au niveau {1}</VPE.ThingsOfLevel>
+  <VPE.TooCheap>Valeur insuffisante, chaque objet doit valoir au moins 1 $.</VPE.TooCheap>
+  <VPE_BreakLink>Rompre le lien</VPE_BreakLink>
+  <VPE_BreakLinkDesc>Rompre le lien et tuer immédiatement cette construction</VPE_BreakLinkDesc>
+  <VPE.PsySetNext>Psyset suivant</VPE.PsySetNext>
+  <VPE.PsySetPrev>Psyset précédent</VPE.PsySetPrev>
+  <VPE.Nearby>À proximité</VPE.Nearby>
+  <VPE.WealthNearby>{0} de richesse à proximité sur {1} de richesse totale</VPE.WealthNearby>
+  <VPE.GroupFocus>{0} autres pions à proximité</VPE.GroupFocus>
+  <VPE.All>Tous</VPE.All>
+  <VPE.PsySetDesc>Passer au psyset suivant. Clic droit pour en choisir un précis.\nActuel : {0}, suivant : {1}</VPE.PsySetDesc>
+  <VPE.MustHaveQuality>La cible doit avoir une qualité</VPE.MustHaveQuality>
+  <VPE.QualityTooHigh>Qualité de la cible trop élevée, doit être inférieure à {0}.</VPE.QualityTooHigh>
+  <VPE.MaxQuality>Qualité maximale : {0}</VPE.MaxQuality>
+  <VPE.NotEnoughHeat>Chaleur neurale disponible insuffisante.</VPE.NotEnoughHeat>
+  <VPE.MustConsumePower>Doit consommer de l'énergie.</VPE.MustConsumePower>
+  <VPE.MustBeStoneChunk>Ciblez un morceau de roche</VPE.MustBeStoneChunk>
+  <VPE.MustBeSteelSlag>Ciblez des scories d'acier</VPE.MustBeSteelSlag>
+  <VPE.PsylinkGained>Niveau de psylien obtenu : {0}</VPE.PsylinkGained>
+  <VPE.PsylinkGained.Desc>{0} a obtenu un nouveau niveau de psylien. En atteignant ce niveau, {1} a légèrement augmenté ses stats de psysort. {1} peut aussi attribuer un point pour apprendre un nouveau psysort, améliorer encore ses stats de psysort ou débloquer un nouveau focus de méditation.\n\nExpérience de psysort nécessaire pour le prochain niveau : {2}.</VPE.PsylinkGained.Desc>
+  <VPE.UnlockedByPoints>Débloqué via les points de psylanceur</VPE.UnlockedByPoints>
+  <VPE.MustEltex>Doit cibler de l'eltex</VPE.MustEltex>
+  <VPE.NotPsycaster>N'est pas un psylanceur</VPE.NotPsycaster>
+  <VPE.AlreadyPsyring>Porte déjà un psyanneau</VPE.AlreadyPsyring>
+  <VPE.Research>Doit être recherchable</VPE.Research>
+  <VPE.AlreadyResearch>Déjà recherché</VPE.AlreadyResearch>
+  <VPE.MustBeAllyOrNeutral>La cible doit être alliée ou neutre.</VPE.MustBeAllyOrNeutral>
+  <VPE.MustBeDowned>La cible doit être à terre.</VPE.MustBeDowned>
+  <VPE.MustHavePsychicLevel>La cible doit avoir au moins un niveau de psylanceur.</VPE.MustHavePsychicLevel>
+  <VPE.MustHaveHeatAmount>Il faut au moins {0} de chaleur neurale.</VPE.MustHaveHeatAmount>
+  <VPE.MustBeCorpse>La cible doit être un cadavre.</VPE.MustBeCorpse>
+  <VPE.MustBeCorpseHumanlike>Le cadavre doit être humanoïde.</VPE.MustBeCorpseHumanlike>
+  <VPE.PackSummon>Meute invoquée !</VPE.PackSummon>
+  <VPE.PackSummon.Desc>Une meute d'animaux sauvages a été invoquée par {0} pour défendre la colonie.</VPE.PackSummon.Desc>
+  <VPE.NoAvailableFingers>Aucun doigt disponible.</VPE.NoAvailableFingers>
+  <VPE.CurrentChanneling>Canalise actuellement {0}</VPE.CurrentChanneling>
+  <VPE.MustBeInDark>La cible doit être dans l'obscurité</VPE.MustBeInDark>
+  <VPE.MustBePsycaster>Doit être un psylanceur</VPE.MustBePsycaster>
+  <VPE.AlreadyHasPsycast>Connaît déjà {0}</VPE.AlreadyHasPsycast>
+  <VPE.MustBeAlly>La cible doit être de la même faction.</VPE.MustBeAlly>
+  <VPE.MustHaveDamagedEquipment>L'équipement de la cible doit être endommagé.</VPE.MustHaveDamagedEquipment>
+  <VPE.NoAnimals>Impossible de cibler des animaux</VPE.NoAnimals>
+  <VPE.MustBeDamaged>La cible doit être endommagée</VPE.MustBeDamaged>
+</LanguageData>

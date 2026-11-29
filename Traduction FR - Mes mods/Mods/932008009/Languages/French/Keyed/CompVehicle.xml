@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CaravanVehicleNoFuelWarningDialog>Les véhicules de la caravane doivent avoir du carburant.</CaravanVehicleNoFuelWarningDialog>
+  <CompVehicle_VehicleSection>Véhicules</CompVehicle_VehicleSection>
+  <CompVehicle_LoadUnload>Charger/décharger {0}</CompVehicle_LoadUnload>
+  <CompVehicle_Unload>Décharger {0}</CompVehicle_Unload>
+  <CompVehicle_Load>Charger {0}</CompVehicle_Load>
+  <CompVehicle_LoadUnloadDesc>Charger ou éjecter un {0}.</CompVehicle_LoadUnloadDesc>
+  <CompVehicle_LoadDesc>Charger un {0}</CompVehicle_LoadDesc>
+  <CompVehicle_UnloadDesc>Décharger un {0}</CompVehicle_UnloadDesc>
+  <CompVehicle_DisabledDesc>Le véhicule est hors service, détruit ou trop endommagé et ne peut pas être chargé.</CompVehicle_DisabledDesc>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LetterLabelSmallMonsterAppear>Petit monstre</LetterLabelSmallMonsterAppear>
+  <LetterTextSmallMonsterAppear>Un groupe de {0} est arrivé dans la zone.</LetterTextSmallMonsterAppear>
+  <LetterLabelLargeMonsterAppear>Grand monstre</LetterLabelLargeMonsterAppear>
+  <LetterTextLargeMonsterAppear>Un {0} sauvage est arrivé dans la zone.</LetterTextLargeMonsterAppear>
+  <LetterTextLargeMonsterAppearWithGroup>Un {0} sauvage est arrivé dans la zone, accompagné d'un groupe de {1}.</LetterTextLargeMonsterAppearWithGroup>
+  <LetterLabelElderDragonAppear>Dragon ancien</LetterLabelElderDragonAppear>
+  <LetterTextElderDragonAppear>{0}, un dragon ancien, est arrivé dans la zone. Il a fait fuir la plupart des autres animaux.</LetterTextElderDragonAppear>
+  <LetterTextKushalaDaoraAppear>Un dragon ancien, {0}, est arrivé dans la zone. Sa présence apporte des orages sans fin. Vainquez-le, ou attendez qu'il parte pour que le temps se dégage.</LetterTextKushalaDaoraAppear>
+  <LetterTextTesukaAppear>Un dragon ancien, {0}, est arrivé dans la zone. Sa présence fait monter la température ambiante, créant une vague de chaleur qui durera jusqu'à son départ ou sa défaite.</LetterTextTesukaAppear>
+  <LetterTextNergiganteAppear>Un dragon ancien, {0}, est arrivé dans la zone. Espérons qu'il ne choisisse pas l'un de vos colons comme prochain repas.</LetterTextNergiganteAppear>
+  <LetterTextKirinAppear>Un dragon ancien, {0}, est arrivé dans la zone. Il maîtrise la foudre : si vous choisissez de le combattre, préparez-vous à être foudroyé.</LetterTextKirinAppear>
+  <LetterTextVelkhanaAppear>Un dragon ancien, {0}, est arrivé dans la zone. Sa présence fait chuter fortement la température, créant une vague de froid qui durera jusqu'à sa défaite ou son départ de son plein gré.</LetterTextVelkhanaAppear>
+  <LetterTextVaalHazakAppear>Un dragon ancien, {0}, est arrivé dans la zone. La décomposition suit ce dragon partout où il va. Des retombées toxiques recouvriront la zone tant que la créature sera présente.</LetterTextVaalHazakAppear>
+  <TurfWarLabel>Une guerre de territoire éclate !</TurfWarLabel>
+</LanguageData>

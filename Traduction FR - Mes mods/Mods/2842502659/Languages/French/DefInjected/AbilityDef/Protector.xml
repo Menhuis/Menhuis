@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_Painblock.label>blocage de la douleur</VPE_Painblock.label>
+  <VPE_Painblock.description>Limite fortement les voies de la douleur dans le cerveau de la cible pendant quelques minutes. Permet de bouger et d'agir même avec de graves blessures qui seraient normalement invalidantes.</VPE_Painblock.description>
+  <VPE_WordofHealing.label>parole de guérison</VPE_WordofHealing.label>
+  <VPE_WordofHealing.description>Stimule psychiquement les capacités de régénération d'une personne, triplant en pratique sa guérison naturelle pendant quelques jours.</VPE_WordofHealing.description>
+  <VPE_Stabilize.label>stabiliser</VPE_Stabilize.label>
+  <VPE_Stabilize.description>Met temporairement en stase le système cardiovasculaire de la cible, l'empêchant de se vider de son sang pendant un temps qui dépend de la sensibilité psychique du lanceur.</VPE_Stabilize.description>
+  <VPE_WordofImmunity.label>parole d'immunité</VPE_WordofImmunity.label>
+  <VPE_WordofImmunity.description>Stimule psychiquement le système immunitaire d'une personne, doublant presque sa vitesse de gain d'immunité pendant quelques jours.</VPE_WordofImmunity.description>
+  <VPE_Overshield.label>surbouclier</VPE_Overshield.label>
+  <VPE_Overshield.description>Génère sur une cible une porte de saut sphérique qui envoie au loin tous les projectiles entrants au niveau du sol, avec une durée qui dépend de la sensibilité psychique de la cible. Les personnes et les objets ne sont pas affectés.</VPE_Overshield.description>
+  <VPE_Focus.label>concentration</VPE_Focus.label>
+  <VPE_Focus.description>Concentre psychiquement l'esprit de la cible pendant une minute, améliorant sa vue, son ouïe et ses déplacements.</VPE_Focus.description>
+  <VPE_Skipshield.label>bouclier de saut</VPE_Skipshield.label>
+  <VPE_Skipshield.description>Génère une porte de saut sphérique qui envoie au loin tous les projectiles entrants et sortants au niveau du sol. Les personnes et les objets ne sont pas affectés. La durée dépend de la sensibilité psychique du lanceur.</VPE_Skipshield.description>
+  <VPE_Invisibility.label>invisibilité</VPE_Invisibility.label>
+  <VPE_Invisibility.description>Manipule psychiquement les centres visuels de tous ceux qui sont proches, les rendant incapables de percevoir une personne précise pendant un court moment.</VPE_Invisibility.description>
+  <VPE_RegrowLimbs.label>faire repousser les membres</VPE_RegrowLimbs.label>
+  <VPE_RegrowLimbs.description>Plonge la cible dans un coma psychique régénérateur qui dure une journée entière. L'énergie psychique aide la cible en faisant lentement repousser ses membres manquants.</VPE_RegrowLimbs.description>
+  <VPE_GuardianSkipbarrier.label>barrière de saut gardienne</VPE_GuardianSkipbarrier.label>
+  <VPE_GuardianSkipbarrier.description>Génère autour du lanceur une porte de saut sphérique qui envoie au loin tous les projectiles entrants au niveau du sol, aussi longtemps qu'il supporte l'accumulation de chaleur. Les personnes et les objets ne sont pas affectés. Le maintenir demande une immense concentration, le lanceur doit donc faire attention où il met les pieds.</VPE_GuardianSkipbarrier.description>
+</LanguageData>

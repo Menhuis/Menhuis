@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MechSerumYouth.label>sérum de jouvence</MechSerumYouth.label>
+  <MechSerumYouth.description>Une super-dose de mécanites à usage unique, réglée spécifiquement pour soigner les effets du vieillissement. Les mécanites ciblent et soignent la plupart des problèmes de santé liés à l'âge et rendent au corps un état plus jeune. Elles ne restaurent cependant pas les parties du corps manquantes et ne soignent pas les blessures.</MechSerumYouth.description>
+  <MechSerumYouth.comps.0.useLabel>Utiliser {0_label}</MechSerumYouth.comps.0.useLabel>
+</LanguageData>

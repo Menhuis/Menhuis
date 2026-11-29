@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_DivineStarsRitualOutcome.description>Les participants obtiendront des résultats totalement aléatoires, sans tenir compte de la qualité du rituel.</VME_DivineStarsRitualOutcome.description>
+  <VME_DivineStarsRitualOutcome.comps.0.label>impact social de {PAWN_labelShort}</VME_DivineStarsRitualOutcome.comps.0.label>
+  <VME_DivineStarsRitualOutcome.comps.1.label>nombre de participants</VME_DivineStarsRitualOutcome.comps.1.label>
+  <VME_DivineStarsRitualOutcome.outcomeChances.0.label>Impénétrable</VME_DivineStarsRitualOutcome.outcomeChances.0.label>
+  <VME_DivineStarsRitualOutcome.outcomeChances.0.description>Notre destin a été révélé par les étoiles.</VME_DivineStarsRitualOutcome.outcomeChances.0.description>
+  <VME_DivineStarsRitualOutcome.outcomeChances.1.label>Impénétrable</VME_DivineStarsRitualOutcome.outcomeChances.1.label>
+  <VME_DivineStarsRitualOutcome.outcomeChances.1.description>Notre destin a été révélé par les étoiles.</VME_DivineStarsRitualOutcome.outcomeChances.1.description>
+</LanguageData>

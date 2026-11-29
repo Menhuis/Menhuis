@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_EnchantQuality.label>enchanter la qualité</VPE_EnchantQuality.label>
+  <VPE_EnchantQuality.description>Manipule psychiquement un objet ou une structure pour améliorer sa qualité. La qualité maximale dépend de la sensibilité psychique.</VPE_EnchantQuality.description>
+  <VPE_Mend.label>réparer</VPE_Mend.label>
+  <VPE_Mend.description>Manipule psychiquement un objet ou une structure pour restaurer son état. Nécessite une sensibilité psychique élevée pour une restauration significative.</VPE_Mend.description>
+  <VPE_ConjureHeatPearls.label>invoquer des perles de chaleur</VPE_ConjureHeatPearls.label>
+  <VPE_ConjureHeatPearls.description>Convertit la chaleur neurale du lanceur en perles métaphysiques compressées. Totalement inoffensives, mais elles déversent une énorme quantité de chaleur neurale dans une petite zone quand elles se brisent.</VPE_ConjureHeatPearls.description>
+  <VPE_Haywire.label>détraqué</VPE_Haywire.label>
+  <VPE_Haywire.description>Soumet une zone à une interférence psychique, reconfigurant temporairement jusqu'à 3 systèmes d'armes automatisés pour protéger le lanceur et ses alliés. La durée dépend de la sensibilité psychique du lanceur.</VPE_Haywire.description>
+  <VPE_Power.label>pouvoir</VPE_Power.label>
+  <VPE_Power.description>Modifie métaphysiquement l'alimentation de l'équipement désigné pour qu'il puise directement son énergie dans les fluctuations de l'écume quantique pendant quelques jours. La durée dépend de la sensibilité psychique.</VPE_Power.description>
+  <VPE_RockConstruct.label>construction de roche</VPE_RockConstruct.label>
+  <VPE_RockConstruct.description>Comprime une partie de la tolérance à la chaleur neurale du lanceur en cristaux métaphysiques, puis les implante dans un morceau de roche. Crée une construction capable de tâches simples. Briser les cristaux restaure la tolérance à la chaleur.</VPE_RockConstruct.description>
+  <VPE_SteelConstruct.label>construction d'acier</VPE_SteelConstruct.label>
+  <VPE_SteelConstruct.description>Comprime une partie de la tolérance à la chaleur neurale du lanceur en cristaux métaphysiques, puis les implante dans des scories d'acier. Crée une construction qui protège le lanceur. Briser les cristaux restaure la tolérance à la chaleur.</VPE_SteelConstruct.description>
+  <VPE_CraftPsyRing.label>fabriquer un psyanneau</VPE_CraftPsyRing.label>
+  <VPE_CraftPsyRing.description>Modifie psychiquement un morceau d'eltex pour lui donner la forme d'un anneau imprégné du savoir de psysort du lanceur. Porté par un autre psylanceur, il lui permet temporairement d'utiliser ce savoir pour lancer le psysort stocké sans entraînement.</VPE_CraftPsyRing.description>
+  <VPE_WordofProgress.label>parole de progrès</VPE_WordofProgress.label>
+  <VPE_WordofProgress.description>Prononcer des paroles qui encouragent la résolution de problèmes tout en surchargeant psychiquement l'esprit de la cible d'intuitions vives. La cible bénéficie d'une vitesse de recherche et d'un gain de compétences intellectuelles doublés pendant 5 jours, selon sa sensibilité psychique.</VPE_WordofProgress.description>
+  <VPE_ReverseEngineer.label>rétro-ingénierie</VPE_ReverseEngineer.label>
+  <VPE_ReverseEngineer.description>Manipule psychiquement un objet ou une structure pour en apprendre l'histoire et les principes, en le détruisant au passage. Extrêmement éprouvant : le lanceur tombe dans un coma temporaire.</VPE_ReverseEngineer.description>
+</LanguageData>

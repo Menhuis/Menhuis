@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_TaintedApparel_DontCare.label>indifférent</VME_TaintedApparel_DontCare.label>
+  <VME_TaintedApparel_DontCare.description>Il n'y a rien de mal à porter des vêtements souillés.</VME_TaintedApparel_DontCare.description>
+  <VME_TaintedApparel_Disapproved.label>désapprouvés</VME_TaintedApparel_Disapproved.label>
+  <VME_TaintedApparel_Disapproved.description>Porter des vêtements souillés est répugnant.</VME_TaintedApparel_Disapproved.description>
+  <VME_TaintedApparel_Abhorrent.label>abominable</VME_TaintedApparel_Abhorrent.label>
+  <VME_TaintedApparel_Abhorrent.description>Porter des vêtements souillés est une pratique horrible.</VME_TaintedApparel_Abhorrent.description>
+</LanguageData>

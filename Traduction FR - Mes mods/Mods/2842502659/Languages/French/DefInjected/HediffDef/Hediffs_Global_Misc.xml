@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_NoPain.description>Cette créature a une sensibilité à la douleur réduite et met plus de temps à tomber à terre à cause de la douleur.</VPE_NoPain.description>
+  <VPE_NoPain.label>aucune sensibilité à la douleur</VPE_NoPain.label>
+  <VPE_PsychicShock.label>choc psychique</VPE_PsychicShock.label>
+  <VPE_PsychicShock.labelNoun>un choc psychique</VPE_PsychicShock.labelNoun>
+  <VPE_PsychicShock.description>Un état de chaos psychique dans le cerveau et l'esprit. Causé par des attaques psychiques ou un niveau critique de chaleur neurale, cet effet est invalidant jusqu'à ce qu'il se dissipe.</VPE_PsychicShock.description>
+</LanguageData>

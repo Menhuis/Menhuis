@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Concept_SidearmsDropping.label>SS : lâcher des armes secondaires</Concept_SidearmsDropping.label>
+  <Concept_SidearmsDropping.helpText>Les armes secondaires sur fond gris sont dans l'inventaire d'un colon et utilisables. Clic droit pour les lâcher.</Concept_SidearmsDropping.helpText>
+  <Concept_SimpleSidearmsPreference.label>SS : préférence d'arme</Concept_SimpleSidearmsPreference.label>
+  <Concept_SimpleSidearmsPreference.helpText>L'utilisation des armes secondaires peut être configurée pour chaque colon. Les options sont :\nUtiliser les armes à distance\nUtiliser les armes pour lesquelles le colon a une passion ou une compétence\nUtiliser les armes de corps à corps</Concept_SimpleSidearmsPreference.helpText>
+  <Concept_SimpleSidearmsAdvancedRanged.label>SS : contrôles avancés (distance)</Concept_SimpleSidearmsAdvancedRanged.label>
+  <Concept_SimpleSidearmsAdvancedRanged.helpText>Clic gauche sur une arme à distance portée pour la définir comme arme à distance par défaut. Si la préférence du colon est « distance » (ou « compétence » pour un colon plus doué à distance), c'est cette arme qu'il équipera hors combat actif. Elle servira aussi pour la chasse.\n\nCliquez à nouveau sur une arme à distance par défaut pour forcer son utilisation quelles que soient la portée et les DPS.\n\nClic droit pour retirer l'utilisation forcée / le statut par défaut.</Concept_SimpleSidearmsAdvancedRanged.helpText>
+  <Concept_SimpleSidearmsAdvancedMelee.label>SS : contrôles avancés (corps à corps)</Concept_SimpleSidearmsAdvancedMelee.label>
+  <Concept_SimpleSidearmsAdvancedMelee.helpText>Clic gauche sur une arme de corps à corps portée pour la définir comme arme préférée. Le colon utilisera toujours cette arme quand sa préférence est « corps à corps » (ou « compétence » pour un colon plus doué au corps à corps) et quand il est forcé au combat rapproché.\n\nCliquez à nouveau sur une arme de corps à corps préférée pour forcer son utilisation en permanence.\n\nClic droit pour retirer l'utilisation forcée / la préférence.</Concept_SimpleSidearmsAdvancedMelee.helpText>
+  <Concept_SimpleSidearmsAdvancedDrafted.label>SS : contrôles avancés (mobilisé)</Concept_SimpleSidearmsAdvancedDrafted.label>
+  <Concept_SimpleSidearmsAdvancedDrafted.helpText>Clic gauche sur une arme portée en mobilisation pour forcer son utilisation jusqu'à la fin du combat.\n\nNotez que la plupart des changements d'équipement secondaire nécessitent que le pion ne soit pas mobilisé.</Concept_SimpleSidearmsAdvancedDrafted.helpText>
+  <Concept_SimpleSidearmsLosingWeapons.label>SS : perte d'armes</Concept_SimpleSidearmsLosingWeapons.label>
+  <Concept_SimpleSidearmsLosingWeapons.helpText>Selon les réglages, Simple Sidearms peut faire lâcher leurs armes aux colons dans diverses situations (par défaut, lors d'attaques au corps à corps). Pas d'inquiétude : vos colons récupéreront leurs armes après le combat.\n\nC'est une fonction personnalisable — consultez les réglages du mod pour en savoir plus.</Concept_SimpleSidearmsLosingWeapons.helpText>
+</LanguageData>

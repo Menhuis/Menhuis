@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RR_no_project_selected>Aucun projet actif</RR_no_project_selected>
+  <RR_cleared_this_tick>Effacé ce tick. Reprenez le jeu pour mettre à jour.</RR_cleared_this_tick>
+  <RR_enable_compact_mode>Compact</RR_enable_compact_mode>
+  <RR_disable_compact_mode>Détails</RR_disable_compact_mode>
+  <RR_uncollapse_category>Déplier</RR_uncollapse_category>
+  <RR_collapse_category>Replier</RR_collapse_category>
+  <RR_uncollapse_all>Tout déplier</RR_uncollapse_all>
+  <RR_collapse_all>Tout replier</RR_collapse_all>
+  <RR_OpportunityBlocked_Finished_short>Terminé</RR_OpportunityBlocked_Finished_short>
+  <RR_OpportunityBlocked_CategoryFinished_short>Terminé</RR_OpportunityBlocked_CategoryFinished_short>
+  <RR_OpportunityBlocked_ResearchTooLow_short>Verrouillé</RR_OpportunityBlocked_ResearchTooLow_short>
+  <RR_OpportunityBlocked_ResearchTooHigh_short>Pas utile</RR_OpportunityBlocked_ResearchTooHigh_short>
+  <RR_OpportunityBlocked_ReasonUnknown_short>Verrouillé ???</RR_OpportunityBlocked_ReasonUnknown_short>
+  <RR_OpportunityBlocked_Finished>Fini</RR_OpportunityBlocked_Finished>
+  <RR_OpportunityBlocked_CategoryFinished>Catégorie terminée\nPlus rien à apprendre</RR_OpportunityBlocked_CategoryFinished>
+  <RR_OpportunityBlocked_ResearchTooLow>Verrouillé\nPlus de progression globale nécessaire</RR_OpportunityBlocked_ResearchTooLow>
+  <RR_OpportunityBlocked_ResearchTooHigh>Verrouillé\nImpossible d'apprendre plus pour l'instant</RR_OpportunityBlocked_ResearchTooHigh>
+  <RR_OpportunityBlocked_ReasonUnknown>Verrouillé\nRAISON INCONNUE, SIGNALEZ CE BUG</RR_OpportunityBlocked_ReasonUnknown>
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Alcohol_Demanded.stages.0.label>manque d'alcool</VME_Alcohol_Demanded.stages.0.label>
+  <VME_Alcohol_Demanded.stages.0.description>Je boirais bien un verre.</VME_Alcohol_Demanded.stages.0.description>
+  <VME_Alcohol_Demanded.stages.1.label>pas d'alcool</VME_Alcohol_Demanded.stages.1.label>
+  <VME_Alcohol_Demanded.stages.1.description>J'ai vraiment envie d'un verre, là.</VME_Alcohol_Demanded.stages.1.description>
+  <VME_Alcohol_Demanded.stages.2.label>besoin d'alcool</VME_Alcohol_Demanded.stages.2.label>
+  <VME_Alcohol_Demanded.stages.2.description>J'ai besoin d'un verre, de quelque chose de fort.</VME_Alcohol_Demanded.stages.2.description>
+  <VME_Alcohol_Demanded.stages.3.label>envie d'alcool</VME_Alcohol_Demanded.stages.3.label>
+  <VME_Alcohol_Demanded.stages.3.description>Je tuerais pour une goutte d'alcool.</VME_Alcohol_Demanded.stages.3.description>
+  <VME_Alcohol_Demanded.stages.4.label>exige de l'alcool</VME_Alcohol_Demanded.stages.4.label>
+  <VME_Alcohol_Demanded.stages.4.description>Je deviens fou sans alcool.</VME_Alcohol_Demanded.stages.4.description>
+  <VME_Alcohol_Desired.stages.0.label>manque d'alcool</VME_Alcohol_Desired.stages.0.label>
+  <VME_Alcohol_Desired.stages.0.description>Ça fait un moment que je n'ai pas bu un verre.</VME_Alcohol_Desired.stages.0.description>
+  <VME_Alcohol_Desired.stages.1.label>envie de boire un verre</VME_Alcohol_Desired.stages.1.label>
+  <VME_Alcohol_Desired.stages.1.description>Ce qu'il faut à cette colonie, c'est un bar, pour boire quelques verres entre amis après une dure journée de travail.</VME_Alcohol_Desired.stages.1.description>
+  <VME_Alcohol_Desired.stages.2.label>veut boire un verre</VME_Alcohol_Desired.stages.2.label>
+  <VME_Alcohol_Desired.stages.2.description>Travailler dur, c'est bien, mais j'apprécierais vraiment de me détendre avec un alcool fort ou une bière.</VME_Alcohol_Desired.stages.2.description>
+  <VME_Alcohol_Desired.stages.3.label>veut boire un verre</VME_Alcohol_Desired.stages.3.label>
+  <VME_Alcohol_Desired.stages.3.description>Travailler dur, c'est bien, mais j'apprécierais vraiment de me détendre avec un alcool fort ou une bière.</VME_Alcohol_Desired.stages.3.description>
+  <VME_Alcohol_Desired.stages.4.label>veut boire un verre</VME_Alcohol_Desired.stages.4.label>
+  <VME_Alcohol_Desired.stages.4.description>Travailler dur, c'est bien, mais j'apprécierais vraiment de me détendre avec un alcool fort ou une bière.</VME_Alcohol_Desired.stages.4.description>
+  <VME_Alcohol_MildAbstinence.stages.0.label>a bu de l'alcool</VME_Alcohol_MildAbstinence.stages.0.label>
+  <VME_Alcohol_MildAbstinence.stages.0.description>J'ai bu un peu d'alcool. Pas bien grave, mais j'ai la tête qui tourne un peu.</VME_Alcohol_MildAbstinence.stages.0.description>
+  <VME_Alcohol_MildAbstinence.stages.1.label>s'est abstenu d'alcool</VME_Alcohol_MildAbstinence.stages.1.label>
+  <VME_Alcohol_MildAbstinence.stages.1.description>Je n'ai pas bu d'alcool récemment.</VME_Alcohol_MildAbstinence.stages.1.description>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <KuluYaKu.label>kulu ya-ku</KuluYaKu.label>
+  <Genprey.label>genprey</Genprey.label>
+  <Genprey.lifeStages.0.labelMale>Gendrome</Genprey.lifeStages.0.labelMale>
+  <Genprey.lifeStages.1.labelMale>Gendrome</Genprey.lifeStages.1.labelMale>
+  <Genprey.lifeStages.2.labelMale>Gendrome</Genprey.lifeStages.2.labelMale>
+  <Velociprey.label>Velociprey</Velociprey.label>
+  <Velociprey.lifeStages.0.labelMale>Velocidrome</Velociprey.lifeStages.0.labelMale>
+  <Velociprey.lifeStages.1.labelMale>Velocidrome</Velociprey.lifeStages.1.labelMale>
+  <Velociprey.lifeStages.2.labelMale>Velocidrome</Velociprey.lifeStages.2.labelMale>
+  <Giaprey.label>giaprey</Giaprey.label>
+  <Giaprey.lifeStages.0.labelMale>Giadrome</Giaprey.lifeStages.0.labelMale>
+  <Giaprey.lifeStages.1.labelMale>Giadrome</Giaprey.lifeStages.1.labelMale>
+  <Giaprey.lifeStages.2.labelMale>Giadrome</Giaprey.lifeStages.2.labelMale>
+  <TzitziYaKu.label>tzitzi ya-ku</TzitziYaKu.label>
+  <PukeiPukei.label>pukei-pukei</PukeiPukei.label>
+  <YianKutKu.label>Yian Kut-Ku</YianKutKu.label>
+</LanguageData>

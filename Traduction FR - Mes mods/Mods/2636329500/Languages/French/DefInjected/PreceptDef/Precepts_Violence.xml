@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_Violence_Honorable.label>honorable</VME_Violence_Honorable.label>
+  <VME_Violence_Honorable.description>Commettre des actes de violence est honorable.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Les colons reçoivent un bonus d'humeur s'ils doivent attaquer des cibles humanoïdes non hostiles.</VME_Violence_Honorable.description>
+  <VME_Violence_Acceptable.label>acceptable</VME_Violence_Acceptable.label>
+  <VME_Violence_Acceptable.description>La violence fait partie de la vie, voilà tout.</VME_Violence_Acceptable.description>
+  <VME_Violence_Disapproved.label>désapprouvés</VME_Violence_Disapproved.label>
+  <VME_Violence_Disapproved.description>Attaquer une personne inoffensive est immoral.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Les colons reçoivent un malus d'humeur s'ils doivent attaquer des cibles humanoïdes non hostiles.</VME_Violence_Disapproved.description>
+  <VME_Violence_Abhorrent.label>abominable</VME_Violence_Abhorrent.label>
+  <VME_Violence_Abhorrent.description>Recourir à la force mortelle est barbare et répugnant, cela ne devrait jamais être permis.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Les colons reçoivent un fort malus d'humeur s'ils doivent attaquer des cibles humanoïdes non hostiles.\n - La seule crise mentale autorisée est l'errance psychotique.\n - Tous les colons mobilisés se démobilisent si un ennemi attaquant prend la fuite.</VME_Violence_Abhorrent.description>
+</LanguageData>

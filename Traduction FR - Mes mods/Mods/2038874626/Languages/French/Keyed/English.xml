@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <tab.settings>Réglages</tab.settings>
+  <tab.tick>Tick</tab.tick>
+  <tab.update>Update</tab.update>
+  <tab.gui>Interface</tab.gui>
+  <tab.modder>Moddeur</tab.modder>
+  <tab.settings.desc>Activer et désactiver des réglages optionnels qui changent les informations affichées</tab.settings.desc>
+  <tab.tick.desc>Méthodes basées sur les ticks</tab.tick.desc>
+  <tab.update.desc>Méthodes basées sur les updates</tab.update.desc>
+  <tab.gui.desc>Méthodes exécutées dans l'interface</tab.gui.desc>
+  <tab.modder.desc>Méthodes ajoutées par les moddeurs via Analyzer.xml</tab.modder.desc>
+  <settings.Overrides>Remplacements</settings.Overrides>
+  <settings.Disabling>Désactivation</settings.Disabling>
+  <settings.Optimizations>Optimisations</settings.Optimizations>
+  <settings.performance>Options de performance</settings.performance>
+  <settings.developer>Options développeur</settings.developer>
+  <settings.wiki>Wiki d'Analyzer</settings.wiki>
+  <settings.discord>Discord de Dubs</settings.discord>
+  <settings.dnspy>Chemin vers Dnspy (exe inclus)</settings.dnspy>
+  <settings.ups>Mises à jour des stats par seconde</settings.ups>
+  <settings.logging>Journalisation détaillée</settings.logging>
+  <settings.disable.tps.counter>Désactiver le compteur FPS et TPS</settings.disable.tps.counter>
+  <settings.disable.cleanup>Désactiver le nettoyage automatique</settings.disable.cleanup>
+  <settings.disable.cleanup.desc>Ne faites PAS cela si vous ne savez pas ce que vous faites. Cela empêche Analyzer de nettoyer automatiquement derrière lui. Vous pouvez forcer un nettoyage immédiat en faisant un clic droit sur le bouton de l'onglet et en choisissant « Nettoyer »</settings.disable.cleanup.desc>
+  <settings.enable.debug.log>Activer le journal sans le mode débogage</settings.enable.debug.log>
+  <settings.show.icon>Afficher l'icône de l'onglet principal dans la barre du bas</settings.show.icon>
+  <settings.long.form.names>Afficher les méthodes avec leur nom complet (paramètres inclus)</settings.long.form.names>
+  <settings.disable.threading>Désactiver le patch multithread, peut éviter des problèmes de patch d'assemblies.</settings.disable.threading>
+  <devoptions.heading>Profiler</devoptions.heading>
+  <devoptions.input.method>Méthode</devoptions.input.method>
+  <devoptions.input.methodinternal>Internes de la méthode</devoptions.input.methodinternal>
+  <devoptions.input.methodharmony>Harmony de la méthode</devoptions.input.methodharmony>
+  <devoptions.input.type>Type</devoptions.input.type>
+  <devoptions.input.subclasses>Sous-classe du type</devoptions.input.subclasses>
+  <devoptions.input.typeharmony>Harmony du type</devoptions.input.typeharmony>
+  <devoptions.input.assembly>Assembly</devoptions.input.assembly>
+  <devoptions.patchtype.tick>Tick</devoptions.patchtype.tick>
+  <devoptions.patchtype.update>Update</devoptions.patchtype.update>
+  <top.pause.analyzer>Mettre en pause/reprendre le profilage d'Analyzer ; ce n'est pas équivalent à retirer les patchs</top.pause.analyzer>
+  <top.refresh>Actualiser la liste des journaux</top.refresh>
+  <top.search>Rechercher par nom ou par temps pour filtrer les entrées affichées</top.search>
+  <top.gc.tip>Affiche une estimation de la mémoire consommée et libérée à un instant donné</top.gc.tip>
+  <top.fps.tip>Affiche vos images par seconde calculées</top.fps.tip>
+  <top.tps.tip>Affiche vos ticks par seconde. Les ticks sont l'unité de temps du jeu ; plusieurs ticks peuvent avoir lieu par seconde, le jeu vise 60 tps en vitesse 1</top.tps.tip>
+  <logs.max>Max</logs.max>
+  <logs.av>Moyenne</logs.av>
+  <logs.avpu>Moy</logs.avpu>
+  <logs.percent>Pourcentage</logs.percent>
+  <logs.avpc>Par appel</logs.avpc>
+  <logs.calls>Appels totaux</logs.calls>
+  <logs.name>Nom</logs.name>
+  <logs.total>Total</logs.total>
+  <logs.callspu>Appels</logs.callspu>
+  <logs.maxpu>Max</logs.maxpu>
+  <dpa.frame>Image</dpa.frame>
+  <logs.max.desc>Le temps maximal pris par la méthode en un seul tick ou une seule image, en millisecondes, sur les échantillons affichés en haut.</logs.max.desc>
+  <logs.av.desc>Temps moyen par tick ou par image, en millisecondes, sur les échantillons affichés en haut. Inclut les méthodes profilées qu'elle appelle.</logs.av.desc>
+  <logs.percent.desc>La part de la méthode dans la racine affichée en haut, en moyenne sur les mêmes échantillons. Inclut les méthodes profilées qu'elle appelle. La barre sous chaque ligne montre son propre temps en plein et le reste estompé, de la même couleur que la barre du haut.</logs.percent.desc>
+  <logs.avpc.desc>Temps moyen d'un seul appel, en microsecondes (us).</logs.avpc.desc>
+  <logs.calls.desc>Nombre total d'appels sur les échantillons affichés en haut.</logs.calls.desc>
+  <logs.name.desc>La méthode profilée. Un petit carré devant le nom signale un pic ; survolez le nom pour voir ce qu'il signifie.</logs.name.desc>
+  <logs.total.desc>Temps total sur tous les échantillons affichés en haut, en millisecondes.</logs.total.desc>
+  <logs.callspu.desc>Nombre moyen d'appels par {0}.</logs.callspu.desc>
+  <panel.mod.name>Nom du mod</panel.mod.name>
+  <panel.patch.type>Type de patch</panel.patch.type>
+  <panel.opengithub>Ouvrir dans GitHub</panel.opengithub>
+  <panel.opendnspy>Ouvrir dans Dnspy (le chemin local doit être défini)</panel.opendnspy>
+  <entry.gui.colonistbar>Colonist Bar OnGUI</entry.gui.colonistbar>
+  <entry.gui.colonistbar.tooltip>La barre des colons en haut de l'écran</entry.gui.colonistbar.tooltip>
+  <entry.gui.dotabs>Do Tabs</entry.gui.dotabs>
+  <entry.gui.dotabs.tooltip>Le panneau d'inspection qui s'ouvre quand on sélectionne un objet</entry.gui.dotabs.tooltip>
+  <entry.gui.gamecomponent>Game Component OnGUI</entry.gui.gamecomponent>
+  <entry.gui.gamecomponent.tooltip>Les méthodes d'interface de chaque gamecomponent</entry.gui.gamecomponent.tooltip>
+  <entry.gui.resourcereadout>Resource Readout OnGUI</entry.gui.resourcereadout>
+  <entry.gui.resourcereadout.tooltip>La fonction d'interface de la liste des ressources à gauche de l'écran</entry.gui.resourcereadout.tooltip>
+  <entry.gui.uiroot>UI Root OnGUI</entry.gui.uiroot>
+  <entry.gui.uiroot.tooltip>Diverses méthodes OnGUI de plusieurs types, dont UIRoot_Play, WindowStack, AlertsReadout, MainButtonsRoot</entry.gui.uiroot.tooltip>
+  <entry.gui.windowstack>Window Stack OnGUI</entry.gui.windowstack>
+  <entry.gui.windowstack.tooltip>La méthode OnGUI de la pile de fenêtres ; devrait afficher le profilage de toutes les fenêtres actives</entry.gui.windowstack.tooltip>
+  <entry.gui.thingoverlay.ongui>ThingOverlayONGUI</entry.gui.thingoverlay.ongui>
+  <entry.gui.thingoverlay.ongui.tooltip>Thing overlay ONGUI</entry.gui.thingoverlay.ongui.tooltip>
+  <entry.tick.jobdriver>Job Drivers</entry.tick.jobdriver>
+  <entry.tick.jobdriver.tooltip>Le détail de ce qui se passe dans chaque tâche pendant son exécution par un pion</entry.tick.jobdriver.tooltip>
+  <entry.tick.single>Single Tick</entry.tick.single>
+  <entry.tick.single.tooltip>Diverses méthodes de tick, dont World, History, FilthMonitor, Storyteller</entry.tick.single.tooltip>
+  <entry.tick.thingcomp>Thing Comps</entry.tick.thingcomp>
+  <entry.tick.thingcomp.tooltip>Les comps d'objets, qui peuvent être ajoutés à n'importe quel ThingWithComp ; cette catégorie les regroupe tous</entry.tick.thingcomp.tooltip>
+  <entry.tick.pathfinder>Recherche de chemin</entry.tick.pathfinder>
+  <entry.tick.pathfinder.tooltip>Affiche diverses méthodes utilisées pour la recherche de chemin</entry.tick.pathfinder.tooltip>
+  <entry.tick.gamecomponent>Game Component Tick</entry.tick.gamecomponent>
+  <entry.tick.gamecomponent.tooltip>Les méthodes Tick de chaque gamecomponent</entry.tick.gamecomponent.tooltip>
+  <entry.tick.lord>Lords</entry.tick.lord>
+  <entry.tick.lord.tooltip>Les Lords servent à l'IA de groupe : mariages, raids, marchands, etc.</entry.tick.lord.tooltip>
+  <entry.tick.stats>Statistiques</entry.tick.stats>
+  <entry.tick.stats.tooltip>Diverses méthodes servant à calculer et rechercher des valeurs de statistiques</entry.tick.stats.tooltip>
+  <entry.tick.mapcomponent>Map Component Tick</entry.tick.mapcomponent>
+  <entry.tick.mapcomponent.tooltip>La méthode Tick des composants de carte</entry.tick.mapcomponent.tooltip>
+  <entry.tick.needs>Besoins</entry.tick.needs>
+  <entry.tick.needs.tooltip>Affiche diverses méthodes utilisées pour le calcul des besoins</entry.tick.needs.tooltip>
+  <entry.tick.pawngen>Génération de pions</entry.tick.pawngen>
+  <entry.tick.pawngen.tooltip>Affiche les méthodes de PawnGen et de génération de pions pour les raids</entry.tick.pawngen.tooltip>
+  <entry.tick.pawn>Pawn Tick</entry.tick.pawn>
+  <entry.tick.pawn.tooltip>Les diverses méthodes appelées par Pawn:Tick, dont plusieurs trackers</entry.tick.pawn.tooltip>
+  <entry.tick.room>Pièces</entry.tick.room>
+  <entry.tick.room.tooltip>La méthode responsable de la mise à jour des statistiques des pièces</entry.tick.room.tooltip>
+  <entry.tick.storyteller>Conteur et incidents</entry.tick.storyteller>
+  <entry.tick.storyteller.tooltip>Diverses méthodes liées à la génération d'incidents et de quêtes</entry.tick.storyteller.tooltip>
+  <entry.tick.thinknodes>ThinkNodes</entry.tick.thinknodes>
+  <entry.tick.thinknodes.tooltip>Les ThinkNodes sont des ensembles de donneurs de tâches filtrés dans un arbre d'IA : satisfaire les besoins, optimiser les vêtements, fuir... Le travail est regroupé dans un seul JobGiver_Work, que l'on peut profiler en détail dans l'onglet Work Giver</entry.tick.thinknodes.tooltip>
+  <entry.tick.things>Tick Things</entry.tick.things>
+  <entry.tick.things.tooltip>Profile les méthodes de tick des divers objets de la carte</entry.tick.things.tooltip>
+  <entry.tick.jobgiver>Job Giver</entry.tick.jobgiver>
+  <entry.tick.jobgiver.tooltip>Toutes les tâches recherchées manuellement dans l'arbre de réflexion des pions, y compris satisfaire les besoins, fuir le danger, améliorer les vêtements portés, etc.</entry.tick.jobgiver.tooltip>
+  <entry.tick.workgiver>Work Giver</entry.tick.workgiver>
+  <entry.tick.workgiver.tooltip>Work Giver ne concerne que les tâches de travail, c'est-à-dire toutes celles de l'onglet Travail. Il n'inclut pas les tâches lancées par l'IA pour satisfaire les besoins ou optimiser les vêtements, qui se trouvent dans l'onglet ThinkNodes</entry.tick.workgiver.tooltip>
+  <entry.tick.world>World Tick</entry.tick.world>
+  <entry.tick.world.tooltip>Méthodes de tick de divers éléments du monde, comme WorldPawns, Factions, Caravans</entry.tick.world.tooltip>
+  <entry.update.alert>Alertes</entry.update.alert>
+  <entry.update.alert.tooltip>Les méthodes de recalcul et d'affichage des alertes</entry.update.alert.tooltip>
+  <entry.update.dynamicdraw>Draw Dynamic Things</entry.update.dynamicdraw>
+  <entry.update.dynamicdraw.tooltip>La méthode d'affichage des objets dessinés via le DynamicDrawManager</entry.update.dynamicdraw.tooltip>
+  <entry.update.gamecomponent>Game Component Update</entry.update.gamecomponent>
+  <entry.update.gamecomponent.tooltip>La méthode Update de chaque gamecomponent</entry.update.gamecomponent.tooltip>
+  <entry.update.harmonypatches>Patchs Harmony</entry.update.harmonypatches>
+  <entry.update.harmonypatches.tooltip>Patchs Harmony ajoutés par les mods (préfixes et postfixes uniquement)</entry.update.harmonypatches.tooltip>
+  <entry.update.harmonytranspilers>Transpileurs Harmony</entry.update.harmonytranspilers>
+  <entry.update.harmonytranspilers.tooltip>Profilage semi-précis de tous les transpileurs Harmony ; un article détaillé se trouve sur le wiki</entry.update.harmonytranspilers.tooltip>
+  <entry.update.infocard>Fiche d'info</entry.update.infocard>
+  <entry.update.infocard.tooltip>Diverses méthodes liées aux panneaux d'information, dont les stats et les méthodes d'interface</entry.update.infocard.tooltip>
+  <entry.update.mapcomponent>Map Component Update</entry.update.mapcomponent>
+  <entry.update.mapcomponent.tooltip>La méthode Update des composants de carte</entry.update.mapcomponent.tooltip>
+  <entry.update.transpilermethods>Méthodes transpilées par Harmony</entry.update.transpilermethods>
+  <entry.update.transpilermethods.tooltip>Profile les méthodes entières qui ont des patchs de transpileur. N'affiche pas l'impact de chaque modification, seulement la méthode entière. Un transpileur peut changer la fréquence d'exécution de certains codes, pas seulement ajouter des appels. À utiliser pour comparer une méthode avant et après l'ajout d'un mod qui la patche</entry.update.transpilermethods.tooltip>
+  <entry.update.sectionlayer.thingsdrawlayer>Draw Printed Things</entry.update.sectionlayer.thingsdrawlayer>
+  <entry.update.sectionlayer.thingsdrawlayer.tooltip>Profile le temps d'impression de chaque objet</entry.update.sectionlayer.thingsdrawlayer.tooltip>
+  <entry.update.sections>Sections</entry.update.sections>
+  <entry.update.sections.tooltip>Affiche la méthode de régénération des SectionLayers (couches comme la neige, les ombres solaires, les zones)</entry.update.sections.tooltip>
+  <entry.update.pawnrenderer>Pawn Renderer</entry.update.pawnrenderer>
+  <entry.update.pawnrenderer.tooltip>Affiche la fonction pawnrenderer, responsable de l'affichage des pions et des vêtements</entry.update.pawnrenderer.tooltip>
+  <entry.update.root>Racine</entry.update.root>
+  <entry.update.root.tooltip>Diverses méthodes racines</entry.update.root.tooltip>
+  <entry.update.sectionlayerthings>Section Layer Things</entry.update.sectionlayerthings>
+  <entry.update.sectionlayerthings.tooltip>Profilage plus détaillé des SectionLayers, dont la création de maillages et la fonction TakePrintFrom</entry.update.sectionlayerthings.tooltip>
+  <entry.update.mapdrawer>MapDrawer</entry.update.mapdrawer>
+  <entry.update.mapdrawer.tooltip>Méthode d'affichage de chaque couche de section de la carte</entry.update.mapdrawer.tooltip>
+  <entry.update.shooting>Tir et combat</entry.update.shooting>
+  <entry.update.shooting.tooltip>Affiche diverses méthodes liées au combat et au tir : verbes, tourelles, projectiles, etc.</entry.update.shooting.tooltip>
+  <entry.update.uiroot>UI Root Update</entry.update.uiroot>
+  <entry.update.uiroot.tooltip>Diverses méthodes de mise à jour liées à l'interface, comme AlertsReadout, Messages, Tutor</entry.update.uiroot.tooltip>
+  <entry.update.thoughtworker>Thought Workers</entry.update.thoughtworker>
+  <entry.update.thoughtworker.tooltip>Les Thought Workers, qui mettent à jour les pensées des pions</entry.update.thoughtworker.tooltip>
+  <entry.update.frametimes>Temps d'image</entry.update.frametimes>
+  <entry.update.frametimes.tooltip>Affiche les entrées liées aux temps d'image de votre jeu (temps nécessaire pour terminer chaque image)</entry.update.frametimes.tooltip>
+  <entry.update.custom>Update personnalisé</entry.update.custom>
+  <entry.update.custom.tooltip>Méthodes profilées personnalisées de la catégorie update</entry.update.custom.tooltip>
+  <entry.tick.custom>Tick personnalisé</entry.tick.custom>
+  <entry.tick.custom.tooltip>Méthodes profilées personnalisées de la catégorie tick</entry.tick.custom.tooltip>
+  <FixEverything>Tout corriger</FixEverything>
+  <performance.alertsoverride>Désactiver les alertes individuellement</performance.alertsoverride>
+  <performance.alertsoverride.tooltip>Choisir de désactiver les alertes coûteuses</performance.alertsoverride.tooltip>
+  <performance.alertsdisable>Désactiver toutes les alertes</performance.alertsdisable>
+  <performance.alertsdisable.tooltip>Désactiver toutes les alertes</performance.alertsdisable.tooltip>
+  <performance.sectionlayersnow>Accélérer l'affichage de la neige</performance.sectionlayersnow>
+  <performance.sectionlayersnow.tooltip>Remplace un Mathf.Lerp par une multiplication d'octets dans le calcul de la couleur de la neige</performance.sectionlayersnow.tooltip>
+  <performance.lordnotifydamage>Supprimer certains à-coups de l'IA des raids</performance.lordnotifydamage>
+  <performance.lordnotifydamage.tooltip>Retire une vérification redondante de notification de dégâts dans les toils de Lord « LordToil_AssaultColony » et « LordToil_AssaultColonySappers »</performance.lordnotifydamage.tooltip>
+  <performance.killaudio>Désactiver la musique en jeu</performance.killaudio>
+  <performance.killaudio.tooltip>Évite les bugs du lecteur de musique en préfixant de façon destructive la fonction « MusicManagerPlay:MusicUpdate »</performance.killaudio.tooltip>
+  <performance.buildingrepair>Optimiser la tâche de réparation</performance.buildingrepair>
+  <performance.buildingrepair.tooltip>Retire les objets non réparables ou sans points de vie (que le type « ListerBuildingsRepairable » ne filtre pas)</performance.buildingrepair.tooltip>
+  <performance.roof>Optimiser le donneur de tâches des toits</performance.roof>
+  <performance.roof.tooltip>Met en cache les retraits / remplacements de toits nécessaires et empêche le donneur de tâches de s'exécuter si rien n'a changé</performance.roof.tooltip>
+  <performance.wallsnconduits>Optimiser l'affichage des murs et conduits</performance.wallsnconduits>
+  <performance.wallsnconduits.tooltip>Règle le type d'affichage des murs et conduits sur « MapMeshOnly »</performance.wallsnconduits.tooltip>
+  <performance.compdeepdrill>Optimiser les foreuses profondes</performance.compdeepdrill>
+  <performance.compdeepdrill.tooltip>Saute la vérification de la « bonne » pierre sous une foreuse, améliore les performances des foreuses avec des pions très bons en minage</performance.compdeepdrill.tooltip>
+  <performance.tempcache>Mettre en cache ComfortableTemperatureRange</performance.tempcache>
+  <performance.tempcache.tooltip>Met en cache la plage de températures sûres une fois par tick, réduisant la charge CPU due aux appels répétés, par exemple pour la recherche de chemin</performance.tempcache.tooltip>
+  <performance.zoom>Réduire les à-coups lors du défilement</performance.zoom>
+  <performance.zoom.tooltip>Baisse le tps visé pendant le défilement de la caméra pour réduire les à-coups</performance.zoom.tooltip>
+  <performance.drawlabelsfix>Optimiser les noms des pions</performance.drawlabelsfix>
+  <performance.drawlabelsfix.tooltip>Optimise l'affichage des noms des pions et des animaux sur la carte</performance.drawlabelsfix.tooltip>
+  <temp.section>Optimiser le chargement des cartes</temp.section>
+  <temp.section.tooltip>Met en cache les types dans le constructeur de « Section » ; devrait être corrigé dans une future mise à jour de RW</temp.section.tooltip>
+  <fix.fixmodremoval>Corriger le retrait de mods, peut résoudre le problème d'écran gris</fix.fixmodremoval>
+  <fix.fixmodremoval.tooltip>Empêche le gestionnaire de zones de parcourir des classes de zones nulles provenant de mods manquants</fix.fixmodremoval.tooltip>
+  <fix.faction>Corriger les factions de mods manquants</fix.faction>
+  <fix.faction.tooltip>Retire toutes les références aux factions supprimées dans les objets du monde. Résout les problèmes lors du retrait de factions en cours de partie</fix.faction.tooltip>
+  <frameprofiler.button>Profileur d'images</frameprofiler.button>
+  <frameprofiler.open>Ouvrir le profileur d'images</frameprofiler.open>
+  <frameprofiler.button.tip>Ouvre le profileur d'images intégré au jeu. Activez « Mirror timings to the vanilla Frame Profiler » dans les réglages pour y voir aussi les temps d'Analyzer.</frameprofiler.button.tip>
+  <tab.patches>Patchs</tab.patches>
+  <tab.patches.desc>Patchs Harmony de tous les mods. Ils peuvent s'exécuter n'importe où ; chaque ligne indique s'ils ont tourné dans les ticks, les mises à jour d'image ou l'interface, et les pourcentages sont calculés sur l'image entière</tab.patches.desc>
+  <logs.spikes>Pics</logs.spikes>
+  <logs.spikes.desc>Nombre d'exécutions qui ont été des pics dans les échantillons affichés en haut : plus de 1 ms et plus de 5 fois l'exécution habituelle de la méthode. Survolez le nombre d'une ligne pour les détails, y compris les méthodes qui s'exécutent à intervalle régulier.</logs.spikes.desc>
+  <logs.header.percenttotal>Les lignes affichées utilisent {0} de la racine, en comptant une seule fois le temps propre de chaque ligne.</logs.header.percenttotal>
+  <logs.header.mstotal>Les lignes affichées totalisent {0} ms.</logs.header.mstotal>
+  <logs.header.maxtotal>Les lignes affichées totalisent {0} ms au maximum.</logs.header.maxtotal>
+  <logs.header.sorted>Trié par cette colonne. Cliquez à nouveau pour l'ordre par défaut.</logs.header.sorted>
+  <logs.header.clicktosort>Cliquez pour trier par cette colonne.</logs.header.clicktosort>
+  <logs.rowbar.tip>Plein : {0} ms de temps propre ({1} de la racine). Estompé : {2} ms en incluant les méthodes profilées appelées ({3}). Moyennes sur {4} échantillons, à la même échelle que la barre du haut.</logs.rowbar.tip>
+  <phase.tick>tick</phase.tick>
+  <phase.update>update</phase.update>
+  <phase.interface>interface</phase.interface>
+  <phase.threads>autres threads</phase.threads>
+  <phase.none>hors de la boucle de jeu</phase.none>
+  <unit.tick>tick</unit.tick>
+  <unit.ticks>ticks</unit.ticks>
+  <unit.frame>image</unit.frame>
+  <unit.frames>images</unit.frames>
+  <root.frame.title>Image entière</root.frame.title>
+  <root.frame.noun>image</root.frame.noun>
+  <root.tick.title>Tick de jeu (TickManager.DoSingleTick)</root.tick.title>
+  <root.tick.noun>tick de jeu</root.tick.noun>
+  <root.update.title>Mise à jour d'image (Root_Play.Update)</root.update.title>
+  <root.update.noun>mise à jour d'image</root.update.noun>
+  <root.heading>{0} : {1} ms par {2}, moyenne des {3} derniers {4}. Lignes : {5} ms ({6})</root.heading>
+  <root.heading.tip>Chaque nombre de cet onglet est une moyenne sur les {0} derniers {1} (jusqu'à 2 000), mesurée uniquement dans {2}. Les appels faits en dehors ne sont pas comptés ici.\n\nLes lignes ci-dessous en utilisent {3} ms, en comptant une seule fois le temps propre de chaque ligne.</root.heading.tip>
+  <root.segment.tip>{0}\n{1} ms par {2} de temps propre, {3} de {4}</root.segment.tip>
+  <root.otherrows>{0} autres lignes</root.otherrows>
+  <root.rest.tip>La barre entière représente {0}. Chaque partie colorée est le temps propre d'une ligne, sans compter les autres lignes qu'elle contient, donc les lignes imbriquées ne sont comptées qu'une fois. La barre sous chaque ligne utilise la même couleur et la même échelle. Cette partie sombre est du temps non couvert par cette liste.</root.rest.tip>
+  <frame.tip.poll>PollEvents : le moteur lit les événements de fenêtre, de souris et de clavier.</frame.tip.poll>
+  <frame.tip.update>GameUpdate : la mise à jour du jeu. Root_Play.Update et chaque tick de jeu s'exécutent ici.</frame.tip.update>
+  <frame.tip.capture>CaptureFrame : construction de l'image à afficher, y compris la carte, le monde et l'interface (OnGUI).</frame.tip.capture>
+  <frame.tip.other>Autre travail du moteur : tout le reste de ce que fait le moteur à chaque image, comme la mémoire GPU et la file de rendu.</frame.tip.other>
+  <frame.tip.waiting>Attente de la prochaine image : le thread principal est inactif, retenu par la synchro verticale ou la limite d'images. Ce n'est pas un coût, c'est la marge restante avant que le jeu ne passe sous cette cadence.</frame.tip.waiting>
+  <frame.waiting>attente de la prochaine image</frame.waiting>
+  <frame.segment.tip>{0}\n{1} ms par image, {2} de l'image</frame.segment.tip>
+  <frame.ticksperframe>x {0} ticks par image</frame.ticksperframe>
+  <frame.heading>Carte d'image : où le travail de cet onglet a lieu dans une image moyenne de {0} ms ({1} fps, {2} dernières images)</frame.heading>
+  <frame.heading.tip>Un graphique en flammes d'une image moyenne, tout à la même échelle. La barre du haut est le découpage du moteur : PollEvents, GameUpdate, CaptureFrame, autre travail du moteur et attente de la prochaine image. Sous la partie où s'exécute la racine de cet onglet se trouve la racine elle-même, et en dessous les lignes de cette liste, chacune selon son temps propre. Les largeurs montrent donc ce que coûte réellement ce que vous regardez par rapport à l'image entière.</frame.heading.tip>
+  <frame.label.whole>Image entière</frame.label.whole>
+  <frame.label.ticks>Ticks de jeu</frame.label.ticks>
+  <frame.label.update>Mise à jour d'image</frame.label.update>
+  <frame.label.tab>Cet onglet</frame.label.tab>
+  <frame.root.tip>{0} : {1} ms par {2}{3} = {4} ms par image, {5} de l'image. S'exécute dans GameUpdate.</frame.root.tip>
+  <frame.row.tip>{0}\n{1} ms par {2} de temps propre{3} = {4} ms par image.\n{5} de {6}, {7} de l'image entière.</frame.row.tip>
+  <frame.tab.heading>Cet onglet : {0}, {1} ms par {2}, moyenne des {3} derniers {4}. Lignes : {5} ms ({6})</frame.tab.heading>
+  <frame.tab.heading.tip>Chaque nombre de cet onglet est une moyenne sur les {0} derniers {1} (jusqu'à 2 000), mesurée uniquement dans {2}. Les appels faits en dehors ne sont pas comptés ici.\n\nLes lignes ci-dessous en utilisent {3} ms, en comptant une seule fois le temps propre de chaque ligne. La barre sous chaque ligne utilise la même couleur que sa partie du graphique en flammes ci-dessus.</frame.tab.heading.tip>
+  <spike.every>S'exécute tous les {0} {1}.</spike.every>
+  <spike.one>1 pic sur les {0} derniers {1} : pire {2} ms, exécution habituelle {3} ms.</spike.one>
+  <spike.many>{0} pics sur les {1} derniers {2} : pire {3} ms, exécution habituelle {4} ms.</spike.many>
+  <spike.notinterval>Ils sont bien au-dessus de son exécution habituelle, l'intervalle ne les explique donc pas.</spike.notinterval>
+  <spike.heavy>Chaque exécution prend environ {0} ms. C'est normal pour cette méthode, mais cela provoque un à-coup régulier.</spike.heavy>
+  <spike.light>Chaque exécution prend environ {0} ms, donc son temps arrive par salves. C'est normal.</spike.light>
+  <stack.trace>Tracer les appelants</stack.trace>
+  <stack.trace.tip>Enregistre quels chemins de code appellent cette méthode, échantillon par échantillon, pour que vous puissiez cliquer sur un point ci-dessous et voir qui a fait les appels. Recocher lance un nouvel enregistrement.</stack.trace.tip>
+  <stack.status.tracing>Traçage de {0} : {1} piles capturées, {2} chemins différents. Mettez Analyzer en pause pour figer les échantillons.</stack.status.tracing>
+  <stack.status.stopped>Arrêté : {0} piles capturées, {1} chemins différents.</stack.status.stopped>
+  <stack.status.idle>Cochez « Tracer les appelants » pour lancer l'enregistrement.</stack.status.idle>
+  <stack.splitter.tip>Faites glisser pour redimensionner les échantillons et les piles en dessous.</stack.splitter.tip>
+  <stack.samples.hint>Cliquez sur un échantillon pour voir ses piles, molette pour zoomer sur la souris, glisser pour se déplacer</stack.samples.hint>
+  <stack.samples.selected>Sélectionné : il y a {0} (cliquez à nouveau pour tout afficher)</stack.samples.selected>
+  <stack.sample.tip>Il y a {0} {1} : {2} ms, {3} appels</stack.sample.tip>
+  <stack.sample.none>Aucune pile enregistrée pour cet échantillon.</stack.sample.none>
+  <stack.sample.click>Cliquez pour voir qui a fait ces appels.</stack.sample.click>
+  <stack.title.sample>Échantillon d'il y a {0} {1} : {2} appels</stack.title.sample>
+  <stack.title.ontype>sur {0}</stack.title.ontype>
+  <stack.title.sampled>réparti par appelant d'après les piles échantillonnées</stack.title.sampled>
+  <stack.title.all>Tous les échantillons enregistrés</stack.title.all>
+  <stack.title.alltype>Tous les échantillons enregistrés, appels sur {0}</stack.title.alltype>
+  <stack.title.none>Aucune pile n'a été enregistrée pour l'échantillon sélectionné</stack.title.none>
+  <stack.col.calls>Appels</stack.col.calls>
+  <stack.col.patches>Patchs</stack.col.patches>
+  <stack.col.calledfrom>Appelé depuis</stack.col.calledfrom>
+  <stack.col.method>Méthode</stack.col.method>
+  <stack.col.mod>Mod</stack.col.mod>
+  <stack.table.tip>Chaque ligne est un chemin d'appel distinct vers cette méthode. Chaque appel est compté. Quand un échantillon contient beaucoup d'appels, les piles sont capturées pour les 128 premiers puis pour un appel sur 2, 4, 8..., et chaque pile capturée compte pour les appels qu'elle représente : la répartition entre appelants est alors une estimation dont le total correspond au vrai total. Quand la ligne sélectionnée est un type d'une méthode partagée (comme Pawn sous Tick Things), seuls les appels sur ce type sont enregistrés. « Appelé depuis » est la méthode qui a fait l'appel. « Patchs » compte les patchs Harmony sur chaque méthode du chemin. Cliquez sur une ligne pour voir sa pile d'appels complète.</stack.table.tip>
+  <stack.select>Sélectionnez une ligne pour voir sa pile d'appels complète</stack.select>
+  <stack.full>Pile d'appels complète, appelant le plus proche en premier. Cliquez sur une méthode pour la profiler</stack.full>
+  <stack.menu.profile>Profiler {0} (personnalisé {1})</stack.menu.profile>
+  <stack.menu.internal>Profiler les méthodes appelées par {0} (personnalisé {1})</stack.menu.internal>
+  <stack.menu.patches>Profiler les patchs Harmony de {0} (personnalisé {1})</stack.menu.patches>
+  <stack.menu.copy>Copier</stack.menu.copy>
+  <stack.menu.dnspy>Ouvrir dans dnSpy</stack.menu.dnspy>
+  <group.unknown>Mod inconnu</group.unknown>
+  <group.tip>Toutes les lignes de ce mod. Les valeurs sont les totaux de ses lignes, et les groupes suivent la colonne de tri. Cliquez pour replier ou déplier.</group.tip>
+</LanguageData>

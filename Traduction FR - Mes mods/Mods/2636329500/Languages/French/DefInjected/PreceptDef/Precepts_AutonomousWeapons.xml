@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VME_AutonomousWeapons_Accepted.label>accepté</VME_AutonomousWeapons_Accepted.label>
+  <VME_AutonomousWeapons_Accepted.description>Les défenses automatisées sont un bon moyen de défendre notre colonie.</VME_AutonomousWeapons_Accepted.description>
+  <VME_AutonomousWeapons_Accepted.comps.0.description>Tourelle automatique dans la colonie</VME_AutonomousWeapons_Accepted.comps.0.description>
+  <VME_AutonomousWeapons_Exalted.label>exalté</VME_AutonomousWeapons_Exalted.label>
+  <VME_AutonomousWeapons_Exalted.description>Les défenses automatisées sont essentielles pour bien défendre ce qui nous appartient.</VME_AutonomousWeapons_Exalted.description>
+  <VME_AutonomousWeapons_Exalted.comps.0.description>Tourelle automatique dans la colonie</VME_AutonomousWeapons_Exalted.comps.0.description>
+</LanguageData>

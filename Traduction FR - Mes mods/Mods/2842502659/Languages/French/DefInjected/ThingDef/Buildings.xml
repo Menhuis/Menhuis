@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPE_Skipdoor.label>porte de saut</VPE_Skipdoor.label>
+  <VPE_Skipdoor.description>Un point d'entrée psychique vers un réseau de portails.</VPE_Skipdoor.description>
+  <VPE_IceCrystal.label>cristal de glace</VPE_IceCrystal.label>
+  <VPE_IceCrystal.description>Un petit cristal de glace qui refroidit la pièce. Peut aider à congeler les denrées périssables.</VPE_IceCrystal.description>
+  <VPE_IceWall.label>mur de glace</VPE_IceWall.label>
+  <VPE_IceWall.description>Un mur fragile fait de glace. Il fond à la chaleur.</VPE_IceWall.description>
+</LanguageData>

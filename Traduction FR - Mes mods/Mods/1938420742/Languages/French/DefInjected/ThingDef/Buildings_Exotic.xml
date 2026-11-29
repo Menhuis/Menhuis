@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VEE_Shuttle.label>navette écrasée</VEE_Shuttle.label>
+  <VEE_Shuttle.description>Une navette spatiale écrasée, conçue pour faire la liaison entre la surface et l'orbite. Peut être déconstruite pour récupérer des matériaux précieux.</VEE_Shuttle.description>
+  <ShuttleChunkIncoming.label>navette écrasée (en approche)</ShuttleChunkIncoming.label>
+  <VEE_Shuttle_Combat.label>navette écrasée</VEE_Shuttle_Combat.label>
+  <VEE_Shuttle_Combat.description>Une navette spatiale écrasée, conçue pour faire la liaison entre la surface et l'orbite. Peut être déconstruite pour récupérer des matériaux précieux.</VEE_Shuttle_Combat.description>
+  <VEE_ShuttleChunkIncoming_Combat.label>navette écrasée (en approche)</VEE_ShuttleChunkIncoming_Combat.label>
+  <VEE_Shuttle_Heavy.label>navette écrasée</VEE_Shuttle_Heavy.label>
+  <VEE_Shuttle_Heavy.description>Une navette spatiale écrasée, conçue pour faire la liaison entre la surface et l'orbite. Peut être déconstruite pour récupérer des matériaux précieux.</VEE_Shuttle_Heavy.description>
+  <VEE_ShuttleChunkIncoming_Heavy.label>navette écrasée (en approche)</VEE_ShuttleChunkIncoming_Heavy.label>
+  <VEE_ShipChunkHumanIncoming.label>débris de vaisseau orbital (en approche)</VEE_ShipChunkHumanIncoming.label>
+  <VEE_ShipChunkHumanIncoming_Volatile.label>débris de vaisseau orbital (en approche)</VEE_ShipChunkHumanIncoming_Volatile.label>
+  <VEE_ShipChunkHumanIncoming_Cargo.label>débris de vaisseau orbital (en approche)</VEE_ShipChunkHumanIncoming_Cargo.label>
+  <VEE_ShipChunkHumanIncoming_DropPod.label>débris de vaisseau orbital (en approche)</VEE_ShipChunkHumanIncoming_DropPod.label>
+  <VEE_ShipChunkHuman.label>débris de vaisseau orbital</VEE_ShipChunkHuman.label>
+  <VEE_ShipChunkHuman.description>Un gros morceau de vaisseau orbital, violemment arraché lors d'une défaillance structurelle catastrophique en haute orbite. Écrasé il y a peu, il contient encore des ressources utiles que vous pouvez récupérer en le déconstruisant.</VEE_ShipChunkHuman.description>
+  <VEE_ShipChunkHuman.comps.0.inspectString>Déconstruire pour obtenir des ressources précieuses.</VEE_ShipChunkHuman.comps.0.inspectString>
+  <VEE_ShipChunkHuman_Volatile_Spawner.label>débris de vaisseau orbital</VEE_ShipChunkHuman_Volatile_Spawner.label>
+  <VEE_ShipChunkHuman_Volatile_Spawner.description>Un gros morceau de vaisseau orbital, violemment arraché lors d'une défaillance structurelle catastrophique en haute orbite. Écrasé il y a peu, il contient encore des ressources utiles que vous pouvez récupérer en le déconstruisant.</VEE_ShipChunkHuman_Volatile_Spawner.description>
+  <VEE_ShipChunkHuman_Volatile_Spawner.comps.0.inspectString>Déconstruire pour obtenir des ressources précieuses.</VEE_ShipChunkHuman_Volatile_Spawner.comps.0.inspectString>
+  <VEE_ShipChunkHuman_Cargo.label>débris de vaisseau orbital</VEE_ShipChunkHuman_Cargo.label>
+  <VEE_ShipChunkHuman_Cargo.description>Un gros morceau de vaisseau orbital, violemment arraché lors d'une défaillance structurelle catastrophique en haute orbite. Écrasé il y a peu, il contient encore des ressources utiles que vous pouvez récupérer en le déconstruisant.</VEE_ShipChunkHuman_Cargo.description>
+  <VEE_ShipChunkHuman_Cargo.comps.0.inspectString>Déconstruire pour obtenir des ressources précieuses.</VEE_ShipChunkHuman_Cargo.comps.0.inspectString>
+  <VEE_ShipChunkHuman_DropPod_Spawner.label>débris de vaisseau orbital</VEE_ShipChunkHuman_DropPod_Spawner.label>
+  <VEE_ShipChunkHuman_DropPod_Spawner.description>Un gros morceau de vaisseau orbital, violemment arraché lors d'une défaillance structurelle catastrophique en haute orbite. Écrasé il y a peu, il contient encore des ressources utiles que vous pouvez récupérer en le déconstruisant.</VEE_ShipChunkHuman_DropPod_Spawner.description>
+  <VEE_ShipChunkHuman_DropPod_Spawner.comps.0.inspectString>Déconstruire pour obtenir des ressources précieuses.</VEE_ShipChunkHuman_DropPod_Spawner.comps.0.inspectString>
+  <SlagIncoming.label>scories (en approche)</SlagIncoming.label>
+</LanguageData>

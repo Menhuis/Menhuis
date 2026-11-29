@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_SkeletonizedFrame.label>carcasse squelettisée</VWE_SkeletonizedFrame.label>
+  <VWE_SkeletonizedFrame.description>Le métal non essentiel de cette arme a été percé pour réduire fortement son poids. Elle augmente la vitesse de déplacement du porteur, mais son intégrité structurelle est compromise, ce qui réduit sa durabilité maximale.</VWE_SkeletonizedFrame.description>
+  <VWE_WeightedStock.label>crosse lestée</VWE_WeightedStock.label>
+  <VWE_WeightedStock.description>Cette arme possède une crosse lourde et renforcée conçue pour assommer. Elle augmente nettement les dégâts au corps à corps et les chances d'étourdir, mais le poids supplémentaire allonge le temps de visée.</VWE_WeightedStock.description>
+  <VWE_PortedBarrel.label>canon ventilé</VWE_PortedBarrel.label>
+  <VWE_PortedBarrel.description>Cette arme a des évents percés près de la bouche pour compenser le recul. Le temps entre les tirs est réduit, permettant un tir soutenu plus rapide, mais la portée maximale baisse légèrement.</VWE_PortedBarrel.description>
+  <VWE_IlluminatedSights.label>organes de visée lumineux</VWE_IlluminatedSights.label>
+  <VWE_IlluminatedSights.description>Cette arme est équipée d'organes de visée auto-lumineux. Ils augmentent la précision à toutes les distances, particulièrement utiles par faible luminosité.</VWE_IlluminatedSights.description>
+  <VWE_MatchTrigger.label>détente de compétition</VWE_MatchTrigger.label>
+  <VWE_MatchTrigger.description>Cette arme possède une détente sensible et finement réglée. Elle améliore la précision à moyenne et longue portée, mais demande une pression douce et délibérée qui allonge légèrement le temps de visée.</VWE_MatchTrigger.description>
+  <VWE_FireSelector.label>sélecteur de tir</VWE_FireSelector.label>
+  <VWE_FireSelector.description>Cette arme a été modifiée pour tirer en semi-automatique contrôlé plutôt qu'en rafales automatiques. Elle tire moins de coups par rafale, mais gagne énormément en précision à moyenne et longue portée.</VWE_FireSelector.description>
+  <VWE_Akimbo.label>akimbo</VWE_Akimbo.label>
+  <VWE_Akimbo.description>Cette arme est accompagnée d'un double identique, permettant au colon de tirer à deux mains. Elle double le nombre de munitions par rafale et la cadence de tir, mais viser avec deux armes à la fois réduit fortement la précision.</VWE_Akimbo.description>
+</LanguageData>

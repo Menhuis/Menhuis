@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_StoneBlocksBulkVacstone.jobString>Taille des blocs de pierre en lot.</Make_StoneBlocksBulkVacstone.jobString>
+  <Make_StoneBlocksBulkVacstone.label>fabriquer des blocs de vacpierre x3</Make_StoneBlocksBulkVacstone.label>
+  <Make_StoneBlocksBulkVacstone.description>Taille des morceaux de vacpierre en blocs utilisables, en lot.</Make_StoneBlocksBulkVacstone.description>
+</LanguageData>
