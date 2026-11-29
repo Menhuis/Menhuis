@@ -1,0 +1,115 @@
+6245	Choisir un pion pour le duel
+6246	Une erreur inattendue a empêché le duel de commencer. Merci d'envoyer les journaux à l'auteur du mod.
+6247	Afficher/masquer
+6248	Rend cet emplacement de duel invisible, ou l'affiche à nouveau.\nAttention : il est vraiment invisible ! N'oubliez pas où vous l'avez placé, sinon vous aurez du mal à le retrouver...
+6249	{Grappler} est mort
+6250	{Grappler} est étourdi
+6251	{Target} est mort
+6252	{Grappler} est à terre
+6253	{Target} est déjà pris au lasso
+6254	Déjà pris au lasso
+6255	Impossible d'exécuter : {0}
+6256	{Exec} est mort
+6257	{Target} est inaccessible
+6258	{Exec} est à terre
+6259	{Target} est à terre. Les pions à terre ne peuvent pas être exécutés.
+6260	{Target} est à terre
+6261	{Target} n'est pas une cible valide.
+6262	{Target} n'est pas une cible valide
+6263	{Exec} n'a pas d'arme et ne peut pas utiliser ses poings : {Additional}
+6264	{Exec} ne peut pas utiliser ses poings
+6265	{Exec} ne peut exécuter personne pour l'instant
+6266	{Target} ne peut pas être exécuté pour l'instant
+6267	{Exec} est étourdi
+6268	{Target} n'est pas à côté de {Exec} et ne peut être ni pris au lasso ni rejoint à pied.
+6269	{Exec} ne tient pas d'arme de corps à corps valide
+6270	Pas d'arme de corps à corps
+6271	L'exécution de {Exec} est en recharge
+6272	Exécution en recharge
+6273	{Exec} ne peut effectuer aucune animation d'exécution avec son arme ({Weapon}).\nC'est sans doute dû à un manque de compétence de corps à corps ou à la désactivation de toutes les animations dans les réglages du mod.
+6274	Aucune animation disponible
+6275	Pas assez de place ici pour effectuer une animation d'exécution
+6276	Pas assez de place
+6277	{Exec} ne peut pas atteindre {Target} à pied, et son lasso est indisponible ou inutilisable.
+6278	Aucun chemin vers la cible
+6279	{Exec} utilise ses poings pour l'exécution : {Additional}.
+6280	Ne peut pas utiliser ses poings pour l'exécution
+6281	Pas de ligne de vue
+6282	{Target} est hors de portée du lasso de {Grappler}
+6283	Trop loin
+6284	{Target} ne peut pas être pris au lasso pour l'instant
+6285	{Grappler} ne peut pas utiliser son lasso pour l'instant
+6286	{Target} n'est pas une cible valide pour le lasso.
+6287	{Target} n'est pas une cible valide pour le lasso
+6288	{Target} est trop lourd pour que {Grappler} le prenne au lasso
+6289	{Target} est trop lourd
+6290	{Target} est trop grand pour que {Grappler} le prenne au lasso
+6291	{Target} est trop grand
+6292	Le lasso de {Grappler} est en recharge
+6293	Lasso en recharge
+6294	{Grappler} n'a pas la compétence de corps à corps requise ({MeleeSkill}) pour utiliser son lasso
+6295	Compétence de corps à corps insuffisante
+6296	{Grappler} n'a pas la manipulation requise pour utiliser son lasso
+6297	Manipulation insuffisante
+6298	Il n'y a aucune case libre autour de {Grappler} où traîner {Target}
+6299	Aucune case libre autour de {Grappler}
+6300	Valeur de base : {0}
+6301	Effet de la compétence de corps à corps ({0}) : {1}
+6302	Effet de la conscience ({0}) : {1}
+6303	Effet de la manipulation ({0}) : {1}
+6304	Effet du type de dégâts de l'arme ({0}) : {1}
+6305	Effet des DPS de l'arme ({0}) : {1}
+6306	Aucune arme de corps à corps équipée : {0}
+6307	Multiplicateur global de {0} (réglages du mod) : {1}
+6308	Multiplicateur pour les pions alliés (réglages du mod) : x{0}
+6309	Multiplicateur de compétence de corps à corps : x{0}
+6310	Multiplicateur pour les pions hostiles (réglages du mod) : x{0}
+6311	létalité
+6312	capacité en duel
+6313	Bonus pour les pions alliés (réglages du mod) : {0}
+6314	Lancer la compétence unique « {0} » sur {1}
+6315	Impossible de lancer {0} : {1}
+6316	Impossible de lancer {0} sur {1} pour l'instant.
+6317	État de la cible invalide.
+6318	La compétence est déjà active.
+6319	En recharge pendant {0} secondes.
+6320	En recharge pendant {0} secondes (suite à une exécution récente).
+6321	Arme requise manquante.
+6322	Le niveau de psylien {0} est inférieur au niveau requis {1}.
+6323	Le niveau de corps à corps {0} est inférieur au niveau requis {1}.
+6324	L'optimisation d'invisibilité a été désactivée par le mod Melee Animation à cause de bugs visuels.
+6325	Préréglage :
+6326	Clic droit pour remettre une option à sa valeur par défaut.
+6327	Active toutes les fonctionnalités du mod
+6328	Sans lasso
+6329	Tout est activé sauf les lassos. Vous pouvez toujours fabriquer et utiliser des lassos manuellement, mais les ennemis n'apparaîtront pas avec et ne les utiliseront pas.\n\n* Ajoute des animations d'attaque au corps à corps\n* Ajoute des animations d'arme au repos\n* Ajoute les duels\n* Ajoute les animations d'exécution\n* Ajoute les compétences uniques
+6330	Vanilla+
+6331	Reste très proche du combat vanilla. Vos pions n'utilisent pas de lasso sauf si vous le leur ordonnez. Vos pions ne peuvent jamais faire d'exécution. Les ennemis ne font jamais d'exécution et n'utilisent pas de lasso.\n\n* Ajoute des animations d'attaque au corps à corps\n* Ajoute des animations d'arme au repos\n* Les lassos peuvent être utilisés par les pions alliés, mais doivent être équipés et déclenchés manuellement.
+6332	Toujours animer les armes
+6333	Si activé, les armes de corps à corps sont animées dès qu'elles sont tenues, par exemple debout en mobilisation ou en se déplaçant au combat.\nSi désactivé, les animations sont limitées aux duels, compétences spéciales et exécutions.\n\n<b>Laisser cette option activée peut fortement affecter les performances sur les cartes très peuplées.\nRechargez votre sauvegarde après avoir changé ce réglage.</b>
+6334	Activer les compétences uniques
+6335	Active ou désactive le système de compétences uniques.\nLes compétences uniques sont des attaques ou capacités puissantes débloquées sous certaines conditions.\nSeuls vos colons peuvent les utiliser, et elles doivent être activées manuellement. Consultez la page du Steam Workshop pour plus d'infos.
+6336	Les pions animés sont considérés comme invisibles
+6337	Pendant une animation, comme une exécution, les pions sont considérés comme invisibles par tous les autres pions et tourelles : ils ne sont pas activement ciblés. Les exécutions sont donc moins risquées.\nNotez que les pions en animation peuvent toujours subir des dégâts, par exemple de balles perdues ou d'explosions.
+6338	Vitesse globale des animations
+6339	Un modificateur de la vitesse de toutes les animations.\nPlus c'est élevé, plus c'est rapide.
+6340	Réglages individuels des animations
+6341	Lasso
+6342	Lasso automatique
+6343	Si activé, vos colons utiliseront automatiquement leur lasso contre les ennemis.\n\nCela ne change que le réglage <b>par défaut</b>. Il peut aussi être configuré pion par pion.
+6344	Intervalle moyen du lasso automatique (alliés)
+6345	Temps moyen, en secondes, au bout duquel les pions alliés tentent d'utiliser leur lasso pour tirer un ennemi à portée de corps à corps.\nSi leur exécution n'est pas en recharge et que l'exécution automatique est activée, ils exécuteront aussi immédiatement la cible prise au lasso.
+6346	Fréquence des lassos
+6347	Pourcentage de chances qu'un pion <b>combattant au corps à corps</b> apparaisse avec un lasso équipé.\nMettez 0 % pour désactiver la génération naturelle de lassos.
+6348	Les ennemis peuvent utiliser le lasso
+6349	Les ennemis peuvent-ils utiliser des lassos (s'ils en ont) pour tirer vos colons à portée de corps à corps ?
+6350	Intervalle moyen du lasso automatique (ennemis)
+6351	Temps moyen, en secondes, au bout duquel les pions ennemis tentent d'utiliser leur lasso pour tirer une cible à portée de corps à corps.\nSi leur exécution n'est pas en recharge et que « Les ennemis peuvent faire des exécutions » est activé, ils exécuteront aussi immédiatement la cible prise au lasso.
+6352	Compétence de corps à corps minimale
+6353	La compétence de corps à corps minimale requise pour utiliser un lasso.\nAffecte tous les pions.
+6354	Manipulation minimale
+6355	La statistique de manipulation minimale requise pour utiliser un lasso.\nAffecte tous les pions.
+6356	Masse maximale du pion
+6357	La masse maximale qu'un pion peut avoir pour être pris au lasso, en kilogrammes. Vous pouvez consulter la masse des pions dans leur fiche de statistiques.\nMettez zéro pour désactiver la limite de masse.
+6358	Taille maximale du pion
+6359	La « taille corporelle » maximale qu'un pion peut avoir pour être pris au lasso.\nÀ titre de référence, quelques exemples de tailles :\n• Poulet : 0,3\n• Humain : 1\n• Boomalope : 2\n• Warg : 3\n• Thrumbo : 4\n\n\nMettez zéro pour désactiver la limite de taille.

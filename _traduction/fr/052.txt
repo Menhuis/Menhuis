@@ -1,0 +1,186 @@
+6059	température
+6060	se détériore
+6061	à proximité
+6062	santé %
+6063	désigné
+6064	faction
+6065	réservation
+6066	est de l'art
+6067	Parties accessibles
+6068	Matériaux ou parties que vous pouvez potentiellement obtenir en fondant, déconstruisant, opérant ou tuant
+6069	D'un mod
+6070	actuellement à l'écran
+6071	regroupement de filtres
+6072	personnalisé (avancé)
+6073	sélectionnable
+6074	Type de classe C#
+6075	Type de drawer
+6076	sous le brouillard (il faut aussi activer le mode Dieu)
+6077	détails personnels
+6078	statistiques
+6079	statut
+6080	invités
+6081	assigner
+6082	détails de l'animal
+6083	infos de l'objet
+6084	infos du bâtiment
+6085	plantes et nourriture
+6086	emplacement
+6087	Extension/Mod
+6088	Options dév/triche
+6089	valeur marchande
+6090	Groupe LTO
+6091	Real Fog of War : visible
+6092	CAI Fog of War : visible
+6093	a un titre royal
+6094	plage de titre royal
+6095	exigence royale non satisfaite
+6096	honneur
+6097	permis
+6098	points de permis
+6099	psyconcentration
+6100	chaleur neurale
+6101	idéoreligion
+6102	style
+6103	l'idéoreligion a le mème
+6104	l'idéoreligion a le précepte
+6105	rôle idéologique
+6106	xénotype préféré
+6107	animal vénéré
+6108	classe d'arme
+6109	La classe d'arme des armes préférées d'une idéoreligion
+6110	préférence d'arme
+6111	Si une arme est préférée par votre idéoreligion ou celle de son porteur, ou si une personne porte une arme préférée selon son idéoreligion
+6112	arbre de Gauranlen
+6113	biotech
+6114	est mécanicien
+6115	est méca de travail
+6116	énergie du méca
+6117	n'a pas de xénogènes
+6118	Bande passante du mécanicien
+6119	Méca contrôlé/Superviseur
+6120	classe de poids du mécanoïde
+6121	coût en bande passante du mécanoïde
+6122	mode de travail du mécanoïde
+6123	mécanoïde incontrôlé
+6124	xénotype
+6125	gène
+6126	Relancer la carte{0}
+6127	Relancer les geysers{0}
+6128	Garder cette carte
+6129	Confirmer cette carte et masquer les commandes de relance.
+6130	Relance déjà en cours.
+6131	Ressources restantes de la carte : {0} %
+6132	Aperçus
+6133	Favoris ({0})
+6134	Page suivante{0} >
+6135	< Page précédente
+6136	Générer cette carte
+6137	Favori
+6138	Dézoomer
+6139	Génération des aperçus ({0} restants) {1}
+6140	Terminé : {0} aperçus générés.
+6141	Configurer la carte
+6142	Finalisation de l'aperçu
+6143	Map Reroll
+6144	Ressources restantes : {0} %
+6145	Le coût des relances est désactivé
+6146	Les relances coûtent des ressources
+6147	Si activé, générer des aperçus de carte et relancer les geysers coûte des ressources non minées de la carte.
+6148	Relances de carte déterministes
+6149	Si activé, relancer une carte génère toujours la même séquence de cartes pour la même graine et la même position dans le monde.
+6150	Messages de chargement personnalisés
+6151	Affiche des messages de chargement personnalisés pendant la relance d'une carte.
+6152	Taille du bouton dé
+6153	La taille du bouton dé rouge en pixels.
+6154	Journaliser les ressources consommées
+6155	Écrit dans la console les quantités de ressources consommées par les relances.
+6156	Désactiver le mal de cryosommeil
+6157	Activez ceci pour éviter que vos colons vomissent partout sur votre belle carte toute neuve.
+6158	Anti-triche
+6159	Si activé, relancer une carte détruit tout ce qui avait été généré avec l'ancienne carte, sauf vos colons.
+6160	Mode du générateur de carte
+6161	Avec « aperçus précis », le générateur produit des cartes légèrement différentes du jeu de base. « Générateur d'origine » est utile si vous utilisez une graine de monde vanilla pour obtenir une carte précise.
+6162	Aperçus précis
+6163	Générateur d'origine
+6164	Afficher les flèches des geysers
+6165	Met en évidence les nouveaux geysers avec des flèches lors de leur relance.
+6166	Révéler les grottes dans les aperçus
+6167	Si activé, les aperçus montrent les réseaux de grottes, y compris cachés. Désactivé, ils restent cachés et la génération des aperçus est un peu plus rapide.
+6168	Nouvelle taille de carte
+6169	Change la taille des cartes générées lors d'une relance ou de l'installation sur une nouvelle case du monde.\nLes tailles supérieures à 400 ne sont pas officiellement prises en charge, mais sont viables sur des PC puissants. Une carte de taille 400 est 4 fois plus grande qu'une carte de taille 200.
+6170	Chargez ou commencez une partie pour utiliser ce réglage
+6171	Réactiver les relances
+6172	Annule « Garder cette carte » pour la carte actuellement affichée.
+6173	Soudoiement du destin
+6174	Réticulation des splines
+6175	Rembobinage du temps
+6176	Pendant ce temps, au Texas
+6177	Tournage de pouces
+6178	Recréation de l'univers
+6179	Dérive des continents
+6180	Croissance des rochers
+6181	Élevage de thrumbos
+6182	Vous n'avez rien vu
+6183	Moulinage de magie
+6184	Chatouillement de Dieu
+6185	Enterrement du trésor
+6186	Provocation des mécanoïdes
+6187	Alimentation des TOC
+6188	Amélioration de l'amélioré
+6189	Violation des règles
+6190	Vidange des océans
+6191	Lancer de dés
+6192	Compactage de l'acier
+6193	Dissimulation de l'or
+6194	Destruction des preuves
+6195	Il faut creuser plus profond
+6196	Ce n'était qu'un rêve
+6197	Moquerie des pirates
+6198	Grincement des engrenages
+6199	Peignage des lapins
+6200	Ravitaillement des boomalopes
+6201	Relance des collines
+6202	Aplatissement du monde
+6203	Préparation soigneuse
+6204	Démarrage du monde
+6205	Construction de bases pirates
+6206	Dissimulation des pentagones
+6207	Tri des cailloux
+6208	Atterrissage réussi
+6209	Epicguru's Melee Animation
+6210	Chargement de Melee Animation
+6211	Animation
+6212	Impossible de lancer le lasso : {0}
+6213	Lasso sur {0}
+6214	Utiliser un lasso pour tirer {1} vers {0}.\nCela ne blesse pas {1}.
+6215	Utiliser un lasso pour tirer {1} vers {0}.\nCela ne blesse pas {1}, mais le met à portée de corps à corps/d'exécution.
+6216	Exécuter {0}
+6217	Effectuer une animation d'exécution sur {1}.\nRésultats possibles selon l'arme, la compétence de corps à corps, l'armure, les réglages du mod, etc. :\n{2}
+6218	(marcher jusqu'à la cible)
+6219	(lasso)
+6220	Erreur int. : {Error}
+6221	{Target} est déjà à portée de corps à corps
+6222	Tuer
+6223	Mettre à terre
+6224	Blesser
+6225	Échec
+6226	{Pawn} est mort
+6227	{Pawn} est à terre
+6228	{Pawn} ne peut pas être défié en duel pour l'instant
+6229	{Pawn} n'est pas disponible
+6230	{Pawn} n'a pas d'arme de corps à corps valide
+6231	Les armes portées par ces pions ne peuvent pas servir en duel.
+6232	Ces armes de corps à corps ne peuvent pas servir en duel
+6233	{0} ne peut pas atteindre {1} pour commencer un duel
+6234	Le duel de {0} est en recharge
+6235	{0} en a eu assez d'attendre que {1} arrive au duel et l'a annulé.
+6236	Commencer un duel
+6237	Lancer manuellement un duel entre deux pions alliés ayant des armes valides. Les prisonniers ne peuvent pas participer.\n\nC'est un duel amical, personne ne sera blessé.
+6238	L'emplacement de duel est déjà utilisé
+6239	L'emplacement de duel est interdit
+6240	{0} n'a pas d'arme de corps à corps valide (il faut une arme longue, pas courte)
+6241	L'arme de {0} ne peut pas servir à affronter {1} en duel, leurs armes sont incompatibles (il faut des armes longues, pas courtes)
+6242	La tâche actuelle de {0} ne peut pas être interrompue
+6243	{0} ne peut pas atteindre l'emplacement de duel
+6244	{0} ne peut pas faire de duel amical avant {2} secondes
