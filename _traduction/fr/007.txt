@@ -1,0 +1,112 @@
+748	Ceci s'appelle de nouveau {0}.
+749	réglages de l'unité de stockage
+750	Vous pouvez modifier les réglages de cette unité de stockage, par exemple la renommer ou changer le nombre maximum d'objets qu'elle contient.\n\nREMARQUE : les changements n'affectent que ce {0} précis (et son groupe de stockage)
+751	Toutes les unités de stockage doivent être dans le même groupe de stockage pour modifier les réglages
+752	beurk
+753	C'est déjà pourri
+754	Cet objet est congelé mais pourrirait dans {0} jours à {1}.
+755	Même à {0}, cet objet ne pourrirait pas avant longtemps !
+756	Cet objet pourrirait dans {0} jours à {1}.
+757	Équilibrage des étagères vanilla
+758	Les étagères vanilla coûtent 20 par défaut, les tabourets vanilla 25. Je trouve ça plutôt ridicule... Dans la vraie vie, les étagères bon marché coûtent nettement plus cher que les chaises bon marché. Un pion adulte pèse plus que deux armures de plates, mais les étagères sont bien plus hautes qu'un tabouret... Les étagères (20) coûtent même moins qu'une table (28), alors qu'elles ont 3 (ou 4) niveaux ! 60 matériaux me semble plus raisonnable. MAIS vous pouvez garder la valeur vanilla de 20 si vous voulez :)
+759	Nouveau coût des étagères vanilla (vanilla : 20, LWM conseille 60) :
+760	Faire de tout stockage un Deep Storage ?
+761	Traiter tous les stockages (par exemple les étagères vanilla) comme du Deep Storage. En général ça ne change pas grand-chose, mais vous obtenez l'onglet d'inventaire amélioré de DS, c'est déjà ça !
+762	Désactiver les limites de masse
+763	Désactive complètement la vérification des limites de masse des unités de stockage. Cela NE désactive PAS la limite des objets trop grands pour certaines unités (une petite étagère ne peut toujours pas contenir une statue de 600 kg). Nécessite un redémarrage (et estimez-vous heureux d'avoir cette option)
+764	RimWorld 1.4 a introduit des boutons entre crochets pour sélectionner les objets sur les étagères. C'est génial, mais si vous avez 957457 objets stockés, les boutons peuvent remplir l'écran. Vous pouvez modifier ce fonctionnement ici. REMARQUE : tous les réglages nécessitent un redémarrage !
+765	Comportement vanilla
+766	Quand un bâtiment de stockage est sélectionné, tous les objets stockés sont disponibles sous forme de boutons en bas de l'écran. REDÉMARRAGE NÉCESSAIRE
+767	Afficher les [boutons d'objets] ?
+768	Si désactivé, aucun bouton ne sera affiché. Moins d'encombrement ! Plus rapide ! Idéal si vous avez beaucoup d'objets différents. REDÉMARRAGE NÉCESSAIRE
+769	Combien de [boutons] afficher au maximum ?
+770	Utiliser l'ancien affichage des piles (ennuyeux, mais ordonné) ?
+771	Depuis RW 1.4, les objets stockés sont empilés de façon à ce que chacun soit visible. Beaucoup trouvent ça désordonné, laid, surchargé ou agaçant. Choisissez cette option pour utiliser l'ancien affichage, où tous les objets étaient directement les uns sur les autres. REMARQUE : NÉCESSITE UN REDÉMARRAGE
+772	Réglages de l'unité de stockage
+773	Réglages de CE {0}
+774	Ces changements s'appliquent aux {0} membres du groupe
+775	Ce bâtiment de stockage fait partie d'un groupe de {0} membres : les réglages de tous les membres seront mis à jour pour correspondre à ceux-ci quand vous les modifierez !
+776	Modifier ces réglages n'affecte que CE bâtiment (et son groupe de stockage, s'il en a un). Les autres ne sont pas affectés ; pour modifier les réglages de toutes les unités de ce type, utilisez les options du mod
+777	Retirer
+778	Cette unité de stockage fait partie d'un groupe nommé. S'il n'y a qu'une unité dans le groupe, vous pouvez RETIRER le nom ici : elle n'apparaîtra plus comme destination des commandes. Sinon, vous pouvez donner au groupe un nom PAR DÉFAUT.
+779	Actuellement : {0} piles/case ({1} au total)
+780	Par défaut : {0} piles/case ({1} au total)
+781	Réglages généraux
+782	Forcer l'absence de cache
+783	En cas de conflit avec d'autres mods qui forcent la mise à jour, désactivez cette option.
+784	Activer Facial Animation dans les portraits
+785	Si votre jeu est lent, augmentez l'intervalle de mise à jour ou désactivez cette option.
+786	Intervalle de mise à jour : {0} ticks
+787	Réglages d'affichage
+788	Inverser les yeux gauche et droit
+789	Corrige un problème où les cicatrices des yeux gauche et droit sont inversées.
+790	Masquer les textures d'yeux vanilla
+791	Masque les textures qui recouvrent les yeux de FA.
+792	Dessiner les sourcils au-dessus du chapeau.
+793	Réglages des parties liées aux gènes
+794	Activer les parties du visage spéciales liées aux gènes
+795	Si activé, des parties du visage spéciales sont ajoutées pour certains gènes.
+796	Dessiner les parties de gènes vanilla (expérimental)
+797	Dessiner les parties de gènes (expérimental)
+798	Ossature de la tête
+799	Oreilles
+800	Yeux
+801	Nez
+802	Réglages des races et xénotypes
+803	Pour ceux qui souhaitent désactiver partiellement les fonctions de FA.
+804	Choisir une race
+805	Si désactivé, l'animation faciale n'est plus appliquée à cette combinaison race + xénotype.
+806	Réglages d'animation
+807	Appliquer les têtes de Facial Animation aux hommes
+808	Appliquer les têtes de Facial Animation aux femmes
+809	Appliquer les têtes de Facial Animation aux races non binaires
+810	Activer Facial Animation pour tous les pions
+811	Si désactivé, aucune animation n'est appliquée, ce qui réduit fortement la charge de calcul. Pour ceux qui veulent seulement changer les parties du visage.
+812	Activer Facial Animation pour les non-colons.
+813	Si désactivé, les animations des non-colons ne sont plus appliquées, ce qui réduit la charge de Facial Animation.
+814	Retirer toutes les images au-dessus des yeux.
+815	Si activé, rien n'est affiché en cas de cécité, de capteurs oculaires ou d'yeux Alcotech.
+816	Corriger le décalage des barbes (expérimental)
+817	Si activé, ignore les paramètres de taille et de décalage du maillage des barbes
+818	Corriger le décalage des cheveux (expérimental)
+819	Si activé, ignore les paramètres de taille du maillage des cheveux
+820	Probabilité d'yeux vairons : {0} %
+821	Activer l'onglet principal
+822	Si désactivé, l'interface de l'onglet principal est masquée
+823	Tête
+824	Sourcils
+825	Paupière
+826	Œil
+827	Bouche
+828	Peau
+829	Cheveux
+830	Morphologie
+831	Type de tête
+832	Contrôle des animations
+833	Pris en charge
+834	Non pris en charge
+835	Simulation d'état
+836	Corriger la teinte rouge des peaux peu lumineuses
+837	L'ombrage de peau vanilla fait paraître rougeâtres les teintes de peau foncées. Cette option traite les peaux foncées comme celles des xénohumains. Un rechargement est nécessaire.
+838	Seuil de luminosité : {0} %
+839	NLFaceSelectTab
+840	[NL]Facial Animation
+841	normal
+842	Réarmement automatique
+843	Si activé, ce piège sera automatiquement désigné pour réarmement quand il se déclenche.
+844	{1_labelShort} a déclenché un piège
+845	{1_labelShort} a accidentellement déclenché un piège et a été blessé.
+846	Réarmer le piège
+847	Réarmer un piège déclenché pour qu'il puisse se déclencher à nouveau.
+848	Réarmer le piège
+849	Armé
+850	Désarmé
+851	Tirs amis activés
+852	Les pièges peuvent-ils toucher les pions alliés
+853	Réduire les chances de déclenchement par les animaux
+854	Par défaut, les animaux ont 10 fois moins de chances de déclencher un piège
+855	La taille des animaux compte
+856	Par défaut, les petits animaux ont moins de chances de déclencher les pièges
+857	Les animaux sauvages peuvent déclencher les pièges
+858	Les animaux sauvages non hostiles ne tiennent plus compte des pièges dans leurs déplacements
+859	Pièges très lents

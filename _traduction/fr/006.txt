@@ -1,0 +1,162 @@
+586	Barre {0} : {1}x{2}
+587	Faites glisser pour déplacer la barre.
+588	Supprimer cette barre.
+589	Supprimer cette barre et ses boutons ?
+590	Boutons plus grands.
+591	Boutons plus petits.
+592	Ajouter une ligne.
+593	Retirer la dernière ligne.
+594	Ajouter une colonne.
+595	Retirer la colonne de droite.
+596	Cliquez sur un emplacement, puis sur des désignateurs dans le menu Architecte ou le menu de construction Mint pour le remplir. Sans emplacement choisi, un clic ajoute au premier emplacement vide, ou retire un désignateur déjà sur la roue.\nFaites glisser les emplacements pour les échanger, clic droit pour en vider un.
+597	Anneaux : {0}
+598	Taille des boutons : {0}
+599	Ajouter un anneau d'emplacements.
+600	Retirer l'anneau extérieur.
+601	La roue Mint est pleine. Ajoutez un anneau dans la configuration de la roue.
+602	OgreStack
+603	Multiplicateur
+604	Réglages des piles
+605	Modes d'Ogre
+606	Ogre (par défaut)
+607	Ogre moyen
+608	Ogre bas
+609	Vanilla
+610	Double
+611	Triple
+612	4x
+613	5x
+614	6x
+615	7x
+616	8x
+617	9x
+618	10x
+619	Catégorie
+620	Mode
+621	Fixe : chaque objet de la catégorie aura une taille de pile égale à la valeur.\n(Idéal pour les objets similaires aux tailles de pile de base proches, comme le tissu et le cuir.)\n\nMultiplicateur : la taille de pile de base de chaque objet de la catégorie est multipliée par la valeur.\n(Idéal pour les objets différents ou aux tailles de pile de base très variées, comme les produits manufacturés.)
+622	Valeur
+623	Ressources de petit volume
+624	Or, uranium...
+625	Ressources
+626	Acier, plastacier, bois, jade...
+627	Viande crue
+628	Viande, lait, œufs...
+629	Légumes crus
+630	Maïs, baies, riz...
+631	Plantes brutes
+632	Houblon, feuilles de psychoïde, feuilles de fumeuille...
+633	Repas
+634	Repas raffiné, repas fastueux...
+635	Nourriture animale
+636	Foin, croquettes...
+637	Aliments
+638	Pemmican, chocolat...
+639	Objets
+640	Cornes, sérums mécaniques...
+641	Parties du corps et implants
+642	Organes, bras, bioniques, implants...
+643	Cuirs
+644	Cuirs...
+645	Textiles
+646	Tissus, laine...
+647	Blocs de pierre
+648	Granite, marbre...
+649	Produits manufacturés
+650	Moût, composants, neutroamine, chimicarburant...
+651	Drogues
+652	Bière, ambroisie, yayo...
+653	Médicaments
+654	Médicaments, plantes médicinales, médicaments de monde-joyau...
+655	Obus de mortier
+656	Explosif, antigrain, IEM...
+657	Artefacts
+658	Lance psychique de folie, pulseur psychique animal...
+659	Autre
+660	Tout autre objet empilable
+661	<color=#ffa500ff>(Avancé)</color> Ciblage d'objets individuels
+662	defName
+663	stackLimit
+664	Cette section s'adresse uniquement à ceux qui savent modifier un fichier XML hors de RimWorld et veulent définir des stackLimits par <color=#ffa500ff>ThingDef individuel</color>, qui remplacent les stackLimits généraux configurés ci-dessus. Le fichier Overrides.xml se trouve ici : <color=#ffa500ff><size=13>{0}</size></color>
+665	Débogage
+666	Écrire la liste CSV des defs traités
+667	Écrit tous les ThingDefs empilables, leurs tailles de pile d'origine, le fichier de mod qui les a modifiés et leurs tailles finales (informations de débogage).\n\nRemarque : cela ne se produit que lorsque les piles sont modifiées, pas simplement en cochant cette case.\n\nLe fichier s'appelle OgreStack_DefsList.csv et se trouve dans le dossier OgreStack des données de sauvegarde de RimWorld.\n\nEmplacement : {0}
+668	Vitesse lors des événements
+669	Changer la vitesse lors des événements
+670	Lent (moitié de la vitesse normale)
+671	Rapide (deux fois la vitesse normale)
+672	Moitié de la vitesse actuelle
+673	Ignorer (pas de ralentissement)
+674	Vitesse normale (vitesse 1)
+675	Multiplicateur de la vitesse normale. 1 par défaut, soit 60 ticks par seconde.
+676	Vitesse rapide (vitesse 2)
+677	Multiplicateur de la vitesse rapide. 3 par défaut, soit 180 ticks par seconde.
+678	Vitesse très rapide (vitesse 3)
+679	Multiplicateur de la vitesse très rapide. 6 par défaut, soit 360 ticks par seconde.
+680	Vitesse ultra-rapide (vitesse 4)
+681	Multiplicateur de la vitesse ultra-rapide. 15 par défaut, soit 900 ticks par seconde. Ce n'est pas magique : si votre PC peut gérer 8000 ticks par seconde, il le fera. Sinon, la vitesse sera plafonnée.
+682	Réinitialiser
+683	Sometimes Raids Go Wrong
+684	Nombre minimum sur le dé
+685	Nombre maximum sur le dé
+686	Activer/désactiver le mode débogage
+687	Option inutilisée
+688	Pour rester à jour avec la dernière version de ce mod, visitez Ryder's Mods ou ajoutez-le sur le Steam Workshop.
+689	Poids global
+690	Événements activés
+691	1 : les pillards sont infectés par des mécanites. Ils peuvent sembler vieillir rapidement.
+692	2 : les pillards sont attaqués par des animaux enragés
+693	ou les capsules de largage des pillards dysfonctionnent et s'écrasent au lieu d'atterrir.
+694	3 : des météorites tombent du ciel près des pillards
+695	ou les pillards sont plus ou moins ivres à l'atterrissage.
+696	4 : les pillards sont poursuivis par des mécanoïdes, certains en feu
+697	ou certains pillards décident de se déchaîner.
+698	Les pillards sont infectés par des mécanites. Ils peuvent sembler vieillir rapidement.
+699	Les pillards sont attaqués par des animaux enragés
+700	Les capsules de largage des pillards dysfonctionnent et s'écrasent au lieu d'atterrir.
+701	Des météorites tombent du ciel près des pillards
+702	Les pillards sont plus ou moins ivres à l'atterrissage.
+703	Les pillards sont poursuivis par des mécanoïdes, certains en feu
+704	Certains pillards décident de se déchaîner.
+705	Choisir ce qui tourne mal
+706	Événement choisi
+707	Modifier le poids des événements
+708	Poids pour
+709	Tester les poids
+710	Poids global des raids qui tournent mal
+711	Activer/désactiver
+712	Vieillissement rapide
+713	Animaux enragés
+714	Capsule défaillante
+715	Météorites
+716	Largage ivre
+717	Hommes en feu
+718	Déchaînement
+719	Vanilla Events Expanded est actif : le curseur de poids intégré est désactivé. Réglez-le dans les réglages de VEE.
+720	Réinitialiser les réglages
+721	sérum de jouvence
+722	Une super-dose de mécanites à usage unique, réglée spécifiquement pour soigner les effets du vieillissement. Les mécanites ciblent et soignent la plupart des problèmes de santé liés à l'âge et rendent au corps un état plus jeune. Elles ne restaurent cependant pas les parties du corps manquantes et ne soignent pas les blessures.
+723	Utiliser {0_label}
+724	administrer le sérum de jouvence
+725	Administre le sérum de jouvence.
+726	Administre le sérum de jouvence.
+727	vieillissement rapide
+728	Des mécanites avancées programmées pour neutraliser les ennemis. Un bug dans leur code les fait continuer à agir une fois leur tâche accomplie. Le traitement consiste à renforcer la réponse immunitaire du patient ; davantage de recherches sont nécessaires.
+729	mineur
+730	modéré
+731	important
+732	grave
+733	très grave
+734	extrême
+735	sensation de lenteur
+736	Suis-je un peu moins vif aujourd'hui ? Étrange.
+737	léthargie
+738	J'ai du mal à garder les yeux ouverts. J'ai l'impression que je pourrais m'endormir debout.
+739	douleurs articulaires
+740	Comme dirait Bones à Kirk : c'est de l'arthrite avancée, et ça se propage. C'est exactement ce que je ressens.
+741	tout fait mal
+742	J'ai mal aux pieds, et à peu près partout ailleurs. Je ne pense qu'à faire une sieste.
+743	pensées confuses
+744	Je ne me souviens plus de ce que je devais faire, et là, tout de suite, m'effondrer dans un lit semble être la meilleure chose au monde.
+745	juste allongé là
+746	Je suis tombé. Et je n'arrive pas à me relever. Je vais peut-être rester allongé un moment.
+747	raid ennemi

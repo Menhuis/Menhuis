@@ -1,0 +1,109 @@
+287	Limiter le remplissage aux cases révélées
+288	Si activé, le remplissage ne peut ni commencer ni passer dans les cases couvertes par le brouillard ou la roche naturelle cachée. La roche naturelle et le minerai doivent avoir une face exposée à une case sans brouillard qui n'est ni reliée à de la roche ni entièrement bloquée par une construction ; l'intérieur caché des filons est exclu tant qu'il n'est pas dégagé par le minage. Désactivé par défaut pour conserver le comportement actuel de repérage du minerai.
+289	Appliquer le remplissage
+290	Appliquer {0} à {1} cases ? Annuler garde l'outil sélectionné et ne change rien.
+291	Ne pas modifier la carte
+292	Activer des barrières de remplissage supplémentaires
+293	Les bâtiments sélectionnés, ainsi que leurs plans et charpentes, arrêtent aussi le remplissage de zone ordinaire. Les barrières existantes restent. Commencer sur un mur ou un minerai correspondant remplit toujours ce même type. Désactivé par défaut.
+294	Échap ou clic droit annule le tracé en cours tout en gardant l'outil
+295	Confirmer les remplissages destructeurs
+296	Demander une fois avant un remplissage qui mine, déconstruit, coupe des plantes, retire des sols, annule des désignations ou supprime des plans. L'aperçu ne change rien. Désactivé par défaut.
+297	Mémoriser une forme pour chaque désignateur
+298	Mémoriser les formes choisies par type de désignateur et par bâtiment ou sol dans cette sauvegarde (jusqu'à 512 entrées). Un choix mémorisé passe avant la sélection automatique ; les outils jamais utilisés utilisent la sélection automatique ou la forme globale. « Réinitialiser la forme à la reprise » efface aussi cette mémoire.
+299	Rechercher des noms de bâtiments pour choisir des barrières supplémentaires :
+300	Raccourcis de formes (Ctrl+Alt plus une touche). Rechercher par nom de forme :
+301	Appuyez sur Ctrl+Alt plus une touche pour le raccourci de cette forme. Échap annule ; Retour arrière efface.
+302	Appuyez sur une touche ou une combinaison pour afficher/masquer l'interface. Pour assigner Alt, Ctrl ou Maj seul, appuyez puis relâchez. Échap annule ; Retour arrière efface.
+303	Cette combinaison est déjà assignée à une autre commande. Choisissez-en une autre.
+304	Raccourci d'affichage de l'interface
+305	Activer le raccourci d'affichage de l'interface
+306	Forme précédente
+307	Épaisseur
+308	Espacement
+309	Rayon
+310	{0} coins. Cliquez pour ajouter ; Entrée ou premier coin pour terminer.\nRetour arrière : retirer un coin. Échap/clic droit : annuler.
+311	Ajoutez au moins trois coins non alignés avant de terminer.
+312	Les polygones acceptent jusqu'à 128 coins et 512 cases par axe.
+313	Inclure dans la palette vanilla
+314	Ajoute la version de cette forme fournie par ce mod aux palettes de dessin vanilla compatibles. Repliez le panneau des formes pour utiliser la palette vanilla. Les changements s'appliquent immédiatement. Les formes intégrées et celles des mods autonomes sont indépendantes.
+315	lignes parallèles
+316	Faites glisser une zone pour tracer des bandes parallèles. L'épaisseur est le nombre de cases par bande ; l'espacement est le nombre de cases vides entre les bandes. L'axe le plus long du glissement fixe la direction. La rotation inverse horizontal et vertical.
+317	rectangle arrondi
+318	Faites glisser un rectangle arrondi. Le rayon définit l'arrondi des coins en cases, limité à la zone tracée. Mettez le rayon à zéro pour des coins carrés.
+319	rectangle arrondi plein
+320	Faites glisser un rectangle arrondi plein. Le rayon définit l'arrondi des coins en cases, limité à la zone tracée. Mettez le rayon à zéro pour des coins carrés.
+321	grille 3x3
+322	Désigner selon une grille 3x3
+323	grille 4x4
+324	Désigner selon une grille 4x4
+325	grille 5x5
+326	Désigner selon une grille 5x5
+327	grille 6x6
+328	Désigner selon une grille 6x6
+329	grille 7x7
+330	Désigner selon une grille 7x7
+331	Grille personnalisée
+332	Désigner selon une grille aux dimensions personnalisées
+333	Grille inversée 3x3
+334	Désigner selon une grille inversée 3x3
+335	Grille inversée 4x4
+336	Désigner selon une grille inversée 4x4
+337	Grille inversée 5x5
+338	Désigner selon une grille inversée 5x5
+339	Grille inversée 6x6
+340	Désigner selon une grille inversée 6x6
+341	Grille inversée 7x7
+342	Désigner selon une grille inversée 7x7
+343	Grille inversée personnalisée
+344	Désigner selon une grille inversée aux dimensions personnalisées
+345	Contour octogonal
+346	Contour à huit côtés ajusté au rectangle tracé ; l'épaisseur suit celle de l'outil ligne. Le tracé est limité à 512 cases par axe.
+347	Octogone plein
+348	Remplissage à huit côtés ajusté au rectangle tracé. Le tracé est limité à 512 cases par axe.
+349	Damier : case de départ sélectionnée
+350	Cases alternées (1x1 par défaut), L/H définissant les dimensions de chaque case, ancrées sur la première case cliquée. L'épaisseur ne change pas la parité. Le tracé est limité à 512 cases par axe.
+351	Damier : case de départ ignorée
+352	Damier en phase opposée (cases 1x1 par défaut). L/H définissent les dimensions de chaque case, ancrées sur la première case cliquée. Le tracé est limité à 512 cases par axe.
+353	Coin en L
+354	Deux côtés perpendiculaires qui se rejoignent en bas à gauche. Faites pivoter pour choisir un autre coin. Le tracé est limité à 512 cases par axe.
+355	Coin en L opposé
+356	Deux côtés perpendiculaires qui se rejoignent en haut à droite. Faites pivoter pour choisir un autre coin. Le tracé est limité à 512 cases par axe.
+357	Arc de quart d'ellipse
+358	Quart d'ellipse ouvert ajusté à toute la largeur et la hauteur du tracé. Le centre par défaut est en bas à gauche ; la rotation change son orientation. Le tracé est limité à 512 cases par axe.
+359	Arc de demi-cercle / demi-ellipse
+360	Demi-ellipse ouverte ajustée au rectangle tracé. Le diamètre par défaut est le bord inférieur. Une largeur égale à deux fois la hauteur moins un donne un demi-cercle. Faites pivoter pour choisir l'orientation. Le tracé est limité à 512 cases par axe.
+361	Contour octogonal depuis le centre
+362	Trace un octogone du centre vers un bord. Le plus grand décalage X/Z définit le rayon, comme pour les hexagones depuis le centre. Le rayon est limité à 255 cases pour garder un diamètre impair symétrique.
+363	Octogone plein depuis le centre
+364	polygone personnalisé
+365	Cliquez pour ajouter des coins. Cliquez à nouveau sur le premier coin ou appuyez sur Entrée pour terminer. Retour arrière retire le dernier coin. Échap ou clic droit annule en gardant l'outil sélectionné. Accepte les polygones concaves ; limité à 128 coins et 512 cases par axe.
+366	polygone personnalisé plein
+367	pentagone depuis le centre
+368	Désigner un pentagone depuis le centre. Faites glisser vers l'extérieur pour définir le rayon ; utilisez la rotation pour changer l'orientation.
+369	pentagone plein depuis le centre
+370	Désigner un pentagone plein depuis le centre. Faites glisser vers l'extérieur pour définir le rayon ; utilisez la rotation pour changer l'orientation.
+371	Rectangles arrondis
+372	Contours et remplissages de rectangles arrondis avec rayon des coins réglable.
+373	Grilles
+374	Grilles.
+375	Grilles inversées
+376	Grilles inversées.
+377	Octogones
+378	Arcs
+379	Damiers
+380	Pentagones
+381	Hexagones
+382	Polygones personnalisés
+383	Grilles de taille personnalisée
+384	Grilles inversées de taille personnalisée
+385	Autoriser à mettre les cadavres dans l'inventaire
+386	Désactivé par défaut. Ils ne sont alors portés que directement dans les mains.
+387	Autoriser les animaux de bât apprivoisés à utiliser leur inventaire pour transporter
+388	Activé par défaut. Fonctionne mieux avec les mods qui donnent des sacoches à plus d'animaux, comme VFME Caravan Packs.
+389	Autoriser les mécanoïdes piratés à utiliser leur inventaire pour transporter
+390	Nécessite What The Hack ou un mod similaire. Activé par défaut.
+391	Espace d'inventaire libre minimum pour transporter dans l'inventaire
+392	Les pions ayant moins d'espace libre que cette valeur utilisent directement le transport vanilla. 0 % les fait toujours essayer de transporter dans l'inventaire, qu'ils aient de la place pour plus d'une patate ou non. 100 % oblige les pions à être complètement nus pour que PUAH fonctionne. 20 % par défaut.
+393	Meals On Wheels
+394	Raccourci d'affichage de la portée de l'arme
+395	Pour afficher la portée de l'arme, sélectionnez le pion puis appuyez sur ce raccourci. Une double pression affiche la portée jusqu'à ce que vous appuyiez à nouveau sur la touche.

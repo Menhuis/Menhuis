@@ -1,0 +1,190 @@
+396	Raccourci « position de la souris »
+397	Maintenez cette touche pour afficher la portée depuis la position actuelle de la souris plutôt que depuis le pion.
+398	Utiliser un code couleur
+399	Si activé, chaque cercle de portée a sa propre couleur et le pion est marqué de la même couleur.
+400	Portée maximale affichée
+401	RimWorld a son propre nombre maximal de cases pour l'affichage des contours. Une valeur trop élevée provoque des erreurs.
+402	Désactivé
+403	Alt
+404	Ctrl
+405	Maj
+406	Win/Cmd
+407	Non
+408	Oui
+409	Couleurs personnalisées
+410	Ajouter une couleur
+411	Les couleurs personnalisées remplacent toutes les couleurs existantes et sont attribuées dans l'ordre de cette liste.
+412	Ordre de préférence des ponts à placer si nécessaire :
+413	(Priorité 1 : les ponts dont vous avez les ressources ; priorité 2 : l'ordre de cette liste - glisser-déposer pour réordonner)
+414	Remplacement déjà en cours.
+415	Vue d'ensemble Numbers
+416	Nombre de lignes
+417	Cliquez pour choisir le type de pion.
+418	Clic droit pour retirer la colonne. Cliquer-glisser pour la déplacer.
+419	Préréglages
+420	Charger le préréglage {0}
+421	médical
+422	combat
+423	worktab plus
+424	besoins des colons
+425	psycasting
+426	Définir la vue actuelle par défaut
+427	Définit la vue actuelle comme vue par défaut pour ce type de vue ({0}).\n\nCette vue sera ensuite utilisée pour les nouvelles colonies.\n\nPeut être supprimée dans les réglages du mod :\n  [Menu] => [Options] => [Réglages des mods] => [Numbers].
+428	Aucune vue par défaut enregistrée pour ce type de pion.
+429	Charger la vue par défaut
+430	Afficher les besoins et tâches même là où ils seraient normalement masqués.
+431	Numbers est tout ce que j'ai toujours voulu de l'onglet Faune et je veux qu'il le remplace.
+432	Numbers est aussi tout ce que j'ai toujours voulu de l'onglet Animaux et je veux qu'il le remplace.
+433	Hauteur maximale de la fenêtre Numbers par rapport à la taille de l'écran.
+434	Les clics dans les tableaux de pions les sélectionnent. (Alt+clic pour l'ancien comportement)
+435	Doit se comporter intuitivement comme toute autre sélection. Échap ferme la fenêtre de l'onglet.\n\nMaj+clic pour sélectionner/désélectionner plusieurs pions. Double clic pour centrer la caméra. Clic droit pour sélectionner un seul pion. Alt+clic pour fermer la fenêtre, sélectionner ce pion et y aller. Remarque : s'applique à *tous* les tableaux de pions, pas seulement à Numbers.
+436	Surligner les pions sélectionnés.
+437	Remarque : s'applique à *tous* les tableaux de pions, pas seulement à Numbers.
+438	Petite police pour les en-têtes (expérimental)
+439	Réinitialiser les colonnes des tableaux.
+440	Activer le tableau des sauvages
+441	Charger une vue enregistrée
+442	Rien d'enregistré
+443	Enregistrer la vue actuelle
+444	Colons
+445	Ennemis
+446	Prisonniers
+447	Cadavres
+448	Invités
+449	Animaux
+450	Animaux sauvages
+451	Cadavres d'animaux
+452	WorkTab plus
+453	Sauvages
+454	Numbers
+455	Voir toutes les statistiques possibles de chaque colon ou prisonnier dans un seul tableau.
+456	Âge
+457	Progression de l'œuf
+458	Remplissage de lait
+459	Pousse de la laine
+460	Race
+461	Titre
+462	Équipement
+463	Inventaire
+464	Tâche actuelle
+465	Tâche en attente
+466	État mental
+467	Interaction avec le prisonnier
+468	Difficulté de recrutement
+469	Résistance restante
+470	Douleur
+471	Saignement
+472	Nécessite des soins
+473	Opérations
+474	Interdit
+475	Inspiration
+476	Marge d'immunité aux maladies
+477	Sauvagerie
+478	Chance d'apprivoisement
+479	Faction
+480	Certitude
+481	Type de cuir
+482	Psyconcentration
+483	Chaleur
+484	Niveau psychique
+485	Lâcher tout l'inventaire
+486	Taux de saleté
+487	Concentration
+488	zone autorisée
+489	Traits
+490	Bande passante
+491	Gènes germinaux
+492	Xénogènes
+493	Gènes en régénération
+494	Culpabilité
+495	Idéologie
+496	Volonté
+497	Consommation de nourriture
+498	Déshabiller
+499	Loyauté inébranlable
+500	Certitude idéologique
+501	Accumulation toxique
+502	Capacité de transport en caravane
+503	Extraire le crâne
+504	Éditeur aléatoire
+505	Tout réinitialiser
+506	Sauvegarder/Charger
+507	Sauvegarder
+508	Écraser
+509	Charger
+510	Supprimer
+511	Filtre
+512	Relances :
+513	Niveau de compétence minimum
+514	Passion : {0} - {1}
+515	Compétence : {0} - {1}
+516	Ne compter que l'attaque la plus haute :
+517	Ne compter que les compétences avec passion :
+518	Filtrer les traits
+519	Aucun trait
+520	Ajouter
+521	Traits requis dans la liste :
+522	(Req)
+523	(Liste)
+524	(Excl)
+525	(Désactivé)
+526	Autres options
+527	Algorithme de relance :
+528	Normal
+529	Rapide (bêta)
+530	Limite de relances :
+531	Filtre de genre :
+532	Problèmes de santé :
+533	Tout autoriser
+534	Seulement ceux de départ
+535	Sans douleur
+536	Sans addiction
+537	Aucun
+538	Seulement implants positifs
+539	Incapable de :
+540	Pas de travail manuel bête
+541	Âge : {0} - {1}
+542	Test[RandomPlus]
+543	Fermer
+544	aller à la page de configuration du pion
+545	Épingler la dernière commande survolée et la comparer avec celle sous la souris
+546	Différences uniquement
+547	Aucune différence
+548	Interdire la construction de {0} ?
+549	Oups, une erreur s'est produite !
+550	Onglets
+551	Projets - Maj+clic pour mettre en file
+552	Actuel
+553	Étape {0}/{1}
+554	Dialogue
+555	Lettre
+556	Arme
+557	Barre des colons
+558	Épingler ce bâtiment et le comparer avec celui sous la souris. Maj+clic sur n'importe quel bâtiment pour l'épingler.
+559	Trier par statistique
+560	Ordre par défaut
+561	{0}, plus élevé d'abord
+562	{0}, plus bas d'abord
+563	Trie les bâtiments affichés selon une statistique et affiche la valeur de chacun. Choisissez à nouveau la même statistique pour inverser l'ordre. Sans catégorie sélectionnée, toutes les catégories sont classées ensemble et les bâtiments sans cette statistique sont exclus.
+564	Rechercher
+565	Épingler cette catégorie en haut de la liste
+566	Afficher en liste
+567	Afficher en grille
+568	Disposition
+569	Roue : anneaux autour de la souris.\nGrille : lignes et colonnes autour de la souris.
+570	Roue
+571	Grille
+572	Taille
+573	Fixe : un nombre défini d'emplacements qui restent en place, les vides étant affichés.\nAuto : la roue ou la grille s'agrandit à mesure que vous ajoutez des boutons.
+574	Fixe
+575	Auto
+576	Cliquez sur des désignateurs dans le menu Architecte ou le menu de construction Mint pour les ajouter, ou cliquez sur un bouton déjà sur la roue pour le retirer. Cliquez d'abord sur un bouton pour placer les prochains désignateurs devant lui.\nFaites glisser les boutons pour les échanger, clic droit pour en retirer un.
+577	Colonnes : {0}
+578	Lignes : {0}
+579	Barres de désignateurs
+580	Afficher les barres de désignateurs
+581	Rangées de boutons de désignateurs qui restent à l'écran. Configurez-les avec l'engrenage qui apparaît quand la souris survole une barre.
+582	Configurer les barres
+583	Configurer les barres de désignateurs
+584	Cliquez sur un emplacement, puis sur des désignateurs dans le menu Architecte ou le menu de construction Mint pour le remplir.\nFaites glisser les emplacements pour les réorganiser, clic droit pour en vider un. Faites glisser une barre par son titre.
+585	Ajouter une barre
