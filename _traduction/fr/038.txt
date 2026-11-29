@@ -1,0 +1,165 @@
+4367	Je me surprends parfois à me demander si tout cela n'était pas une erreur. Ce mariage a déraciné ma vie.
+4368	mariage plein de fierté
+4369	Quitter ma colonie pour ce mariage est un grand sacrifice, mais je suis fier d'avoir été choisi pour ce rôle, sachant que je contribue à un bien plus grand.
+4370	mariage excitant
+4371	Ce mariage est un saut dans l'inconnu, mais l'idée de repartir de zéro m'enthousiasme.
+4372	appréhension du mariage
+4373	Qu'est-ce qui m'attend au-delà de nos frontières ? Trouverai-je ma place dans une nouvelle communauté, uni par le mariage à quelqu'un que je n'ai jamais rencontré ?
+4374	devoir conjugal
+4375	Je sais que ce mariage est pour le bien de notre colonie, mais j'ai du mal à ne pas me sentir sacrifié. Je suis fier de servir notre peuple, mais je ne peux pas me défaire d'un sentiment de perte.
+4376	mariage douloureux
+4377	Laisser derrière moi mes amis et ma famille me déchire. Comment dire adieu à ceux que j'aime pour un mariage qui ressemble plus à une stratégie politique qu'à un choix personnel ?
+4378	remarié à {0}
+4379	Toutes les douleurs passées semblent petites face à ce que nous avons surmonté ensemble.
+4380	remariage
+4381	Je respecte et j'aime {0} plus que jamais.
+4382	échange conclu
+4383	L'espoir est enfin à nous, mais à un prix élevé.
+4384	échange refusé
+4385	Que faire maintenant...
+4386	bras ouverts
+4387	Cette colonie, ce sanctuaire, est l'endroit où nos chagrins passés peuvent enfin reposer.
+4388	un havre éphémère
+4389	Ce refuge temporaire nous offre un rare moment de paix et de sécurité. C'est un sentiment doux-amer, sachant que nous devrons bientôt partir.
+4390	Devant les portes closes, le rejet fait mal, écho familier de la solitude de notre voyage.
+4391	mariage raté
+4392	La cérémonie de mariage a été un désastre ! L'organisation laissait à désirer, entraînant une série de contretemps et une ambiance décousue.
+4393	mariage décevant
+4394	La cérémonie de mariage était un peu décevante, sans moment mémorable ou spécial. Les décorations étaient rares, sans éclat ni élégance.
+4395	beau mariage
+4396	La cérémonie de mariage était belle. Un mélange parfait d'élégance et de charme, qui a captivé tout le monde par ses moments émouvants et sa décoration superbe.
+4397	mariage inoubliable
+4398	La cérémonie de mariage était inoubliable ! Chaque moment était un mélange harmonieux de beauté et de joie, laissant tout le monde émerveillé par cet événement enchanteur et parfaitement orchestré.
+4399	Planter {0_label}
+4400	Réglages de l'interface
+4401	Masquer la liste des ressources
+4402	Masquer la barre de boutons du bas
+4403	Masquer les boutons en bas à droite
+4404	Réduire la liste des alertes
+4405	Masquer les boutons de vitesse
+4406	Désactiver les boutons de vitesse (garder seulement les raccourcis)
+4407	Performance et ajustements divers
+4408	Remplacement plus rapide des méthodes GetComp
+4409	Mettre en cache les calculs de taille de texte
+4410	Mettre en cache les gizmos des objets sélectionnés
+4411	Désactiver les vérifications des callbacks du Steam Manager
+4412	Désactiver le calcul du balancement des plantes s'il est désactivé
+4413	Désactiver complètement les sons
+4414	Tenter de corriger les erreurs de nœuds XML en double
+4415	Mettre en cache Faction:OfPlayer
+4416	Mettre en cache StatWorker_MarketValue:CalculableRecipe
+4417	Réglages de cache et de limitation
+4418	QuestUtility:IsQuestLodger
+4419	PawnUtility:IsTeetotaler
+4420	ExpectationsUtility:CurrentExpectationForPawn
+4421	ExpectationsUtility:CurrentExpectationForMap
+4422	ThoughtHandler:TotalMoodOffset
+4423	MentalBreaker:BreakThresholdMinor
+4424	MentalBreaker:BreakThresholdMajor
+4425	MentalBreaker:BreakThresholdExtreme
+4426	Thing:AmbientTemperature
+4427	Need_Beauty:CurrentInstantBeauty
+4428	IdeoUtility:GetStyleDominance
+4429	JobDriver:CheckCurrentToilEndOrFail
+4430	InspectGizmoGrid:DrawInspectGizmoGridFor GetGizmos
+4431	BuildCopyCommandUtility:FindAllowedDesignator
+4432	GridsUtility:GetRoom
+4433	GridsUtility:Fogged
+4434	PawnCollisionTweenerUtility:PawnCollisionPosOffsetFor
+4435	fréquence d'actualisation {0}
+4436	fréquence de limitation {0}
+4437	Présentation du mod Performance Optimizer
+4438	Bonjour, vous avez installé le mod Performance Optimizer ! Vous n'avez généralement rien d'autre à faire, mais je vous conseille d'aller dans les réglages du mod, où tout est configurable. Le mod permet aussi de masquer des éléments d'interface (affichés au survol), option désactivée par défaut. Si vous voulez quelques FPS/TPS de plus, vous pouvez l'activer dans les réglages du mod.
+4439	Touche d'affichage/masquage de l'interface
+4440	Mode une touche
+4441	Mettre en cache les réflexions Traverse
+4442	Pawn_JobTracker:DetermineNextConstantThinkTreeJob
+4443	JobGiver_ConfigurableHostilityResponse:TryGiveJob
+4444	Pawn:Label
+4445	Pawn:DrawPos
+4446	Building_Door:DoorRotationAt
+4447	Mettre en cache HediffDef:PossibleToDevelopImmunityNaturally
+4448	Optimiser Thing:Spawned
+4449	Pawn_InteractionsTracker:CurrentSocialMode
+4450	Plant:TickLong
+4451	Building_Door:FreePassage
+4452	GenCelestial:CurCelestialSunGlow
+4453	PlantFallColors:GetFallColorFactor
+4454	GenTemperature:AverageTemperatureAtTileForTwelfth
+4455	Optimiser IdeoBuildingPresenceDemand:BuildingPresent
+4456	Mettre en cache WorldGrid:LongLatOf
+4457	Precept_RoleMulti:RecacheActivity
+4458	Precept_RoleSingle:RecacheActivity
+4459	SkillRecord:LearnRateFactor
+4460	Frame:WorkToBuild
+4461	Building_Door:TicksToOpenNow
+4462	PawnUtility:IsInvisible
+4463	ForbidUtility:IsForbidden
+4464	Designator:CreateReverseDesignationGizmo
+4465	FormCaravanComp:AnyActiveThreatNow
+4466	Building_Door:ClearReachabilityCache
+4467	CompOverseerSubject:CanGoFeral
+4468	Performance Optimizer
+4469	Raccourcis de Performance Optimizer.
+4470	Première touche de Performance Optimizer
+4471	Deuxième touche de Performance Optimizer
+4472	champignon bleu
+4473	Un champignon imprégné d'effets fortifiants. Utilisé dans les objets de soin.
+4474	champi frais
+4475	Ce champignon est l'ingrédient principal des boissons fraîches.
+4476	graine d'armure
+4477	Augmente temporairement la défense une fois ingérée en durcissant les tissus.
+4478	graine de puissance
+4479	Renforce temporairement les attaques une fois ingérée en améliorant le flux d'énergie.
+4480	baie nulle
+4481	Une baie mystérieuse qui guérit diverses altérations.
+4482	sous l'effet d'une graine d'armure
+4483	Défense augmentée par l'ingestion d'une graine d'armure.
+4484	sous l'effet d'une graine de puissance
+4485	Attaque augmentée par l'ingestion d'une graine de puissance.
+4486	sous l'effet d'une baie nulle
+4487	Altérations retirées par l'ingestion d'une baie nulle.
+4488	sous l'effet d'une méga potion
+4489	méga potion
+4490	Soins d'une méga potion.
+4491	sous l'effet d'une potion
+4492	Soins d'une potion.
+4493	sous l'effet d'une peau dure
+4494	peau dure
+4495	Défense augmentée par une potion de peau dure.
+4496	sous l'effet d'une méga peau dure
+4497	méga peau dure
+4498	Défense augmentée par une potion de méga peau dure.
+4499	a bu une boisson fraîche
+4500	Rafraîchi par une boisson fraîche.
+4501	a bu une boisson chaude
+4502	Réchauffé par une boisson chaude.
+4503	sous l'effet d'un jus d'endurance
+4504	jus d'endurance
+4505	Atténue la sensation de fatigue et augmente la vitesse de déplacement.
+4506	sous l'effet d'un méga jus d'endurance
+4507	méga jus d'endurance
+4508	Permet de courir sans se fatiguer plus longtemps qu'un jus d'endurance normal.
+4509	sous l'effet d'une drogue démoniaque
+4510	drogue démoniaque
+4511	Attaque augmentée par une potion de drogue démoniaque.
+4512	sous l'effet d'une méga drogue démoniaque
+4513	méga drogue démoniaque
+4514	Attaque augmentée par une potion de méga drogue démoniaque.
+4515	potion
+4516	Une potion à boire. Restaure un peu de santé.
+4517	Une potion à boire. Restaure une quantité modérée de santé.
+4518	extrait nutritif
+4519	S'obtient sur certains grands monstres. Peut amplifier les effets de certains médicaments.
+4520	catalyseur
+4521	S'utilise avec d'autres matériaux pour renforcer leurs effets. Inutilisable seul.
+4522	Une potion à boire. Augmente la défense en rendant la peau aussi dure que la pierre.
+4523	Une potion à boire. Augmente la défense encore plus qu'une peau dure normale.
+4524	boisson fraîche
+4525	Une potion à boire. Soulage temporairement de la chaleur extrême.
+4526	boisson chaude
+4527	Une potion à boire. Soulage temporairement du froid extrême.
+4528	extrait d'endurance
+4529	Une substance mystérieuse prélevée sur certains monstres, qui augmente l'endurance.
+4530	Augmente la puissance d'attaque en vous emplissant de... devinez quoi ? Une force démoniaque.
+4531	Augmente la puissance d'attaque encore plus qu'une drogue démoniaque normale.

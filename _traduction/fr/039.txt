@@ -1,0 +1,153 @@
+4532	extraire de l'extrait nutritif de parties de monstres
+4533	Extraire de l'extrait nutritif de certaines parties de grands monstres.
+4534	Extrait des parties de monstres.
+4535	vendeur de potions
+4536	marchand mystérieux
+4537	Envoyer le fichier journal et obtenir un lien à partager
+4538	Piles d'appels compactes
+4539	[Expérimental] Si activé, l'envoi tentera de raccourcir la pile d'appels de chaque message du journal, ne gardant que l'endroit de l'appel. Réduit fortement la taille du fichier journal.
+4540	Utiliser un service de partage alternatif
+4541	Utiliser une plateforme en ligne alternative (paste.gg) comme destination. Utile si GitHub ne fonctionne pas.
+4542	Utiliser le fichier journal précédent
+4543	Au lieu d'envoyer le fichier journal actuel, envoyer celui de la session de jeu précédente. Utile si le jeu s'est fermé ou a planté.
+4544	Échec de l'envoi. Le partage via GitHub semble indisponible. Vous pouvez réessayer avec un service de partage alternatif (paste.gg) en cliquant sur « Réessayer » ci-dessous.
+4545	Jeton d'accès GitHub
+4546	Publie les journaux sur votre propre compte GitHub s'il est défini. Collez un jeton depuis GitHub > Settings > Developer Settings > Personal access tokens. Laissez vide pour publier sur le compte public HugsLib.\n\nLes journaux publiés sur votre compte ne peuvent être consultés par d'autres que via un lien.
+4547	sol en bambou
+4548	sol tiki
+4549	sol en rondins
+4550	sol tressé
+4551	sol en chaume
+4552	Sol en bambou
+4553	Sol en bambou peignable
+4554	Sol tiki (bambou)
+4555	Un joli sol tiki
+4556	Bambou vert
+4557	Un joli sol en bambou
+4558	Bambou clair
+4559	Un joli sol en bambou clair
+4560	Bambou moyen
+4561	Un joli sol en bambou moyen
+4562	Bambou rouge
+4563	Un joli sol en bambou rouge
+4564	Feuille de bambou
+4565	Un joli sol en feuilles de bambou
+4566	Sol tiki
+4567	Un sol tiki peignable.
+4568	Sol tiki (sombre)
+4569	Un joli sol tiki sombre
+4570	Sol tiki (clair)
+4571	Un joli sol tiki clair
+4572	Sol tiki (élégant)
+4573	Un joli sol tiki élégant
+4574	Sol en rondins
+4575	Un joli sol en rondins
+4576	Sol en rondins rustique moyen
+4577	Un joli sol en rondins rustique
+4578	Sol en rondins rustique clair
+4579	Un autre joli sol en rondins rustique
+4580	Sol en chaume
+4581	Un joli sol en chaume
+4582	Sol en chaume bordé
+4583	Un joli sol en chaume avec une bordure
+4584	Sol tressé
+4585	Un sol tressé peignable.
+4586	Sol tressé épais
+4587	Un joli sol tressé.
+4588	Sol tressé clair
+4589	Un joli sol tressé de couleur claire.
+4590	Sol tressé moyen
+4591	Un joli sol tressé de couleur moyenne
+4592	Sol tressé sombre
+4593	Un joli sol tressé de couleur sombre.
+4594	Sol en feuilles tressées
+4595	Un joli sol en feuilles tressées.
+4596	La cible ne peut pas être un colon.
+4597	La cible doit être un prisonnier ou un colon.
+4598	La cible doit être un prisonnier ou un esclave.
+4599	Causé par le psysort Dégradation.
+4600	La cible doit avoir une sangsue cérébrale du lanceur.
+4601	La cible est déjà une marionnette.
+4602	Impossible d'avoir plus de marionnettes à cause de la limite.
+4603	Marionnettes
+4604	Un marionnettiste ne peut entretenir une marionnette que s'il a assez de capacité psychique. Gagnez de la capacité psychique pour entretenir plus de marionnettes en lançant Division de l'esprit, mais attention : cela plonge le marionnettiste et toutes ses marionnettes dans un coma de {0}.\n\nCapacité psychique : {1}
+4605	Marionnettes actuelles :
+4606	La cible doit être une marionnette du lanceur.
+4607	Aucune marionnette.
+4608	Saut d'esprit
+4609	{Puppeteer_nameDef} est mort. Avant de mourir, {Puppeteer_pronoun} a utilisé la capacité de saut d'esprit sur {NewPuppeteer_nameDef}. {NewPuppeteer_nameDef} est désormais le nouveau marionnettiste.
+4610	Doit cibler une batterie ou un mécanoïde allié
+4611	Arrêter l'ouragan
+4612	Aucun morceau de roche à proximité
+4613	{PAWN_nameDef} doit avoir des membres de sa famille en vie.
+4614	{0} objets au niveau {1}
+4615	Valeur insuffisante, chaque objet doit valoir au moins 1 $.
+4616	Rompre le lien
+4617	Rompre le lien et tuer immédiatement cette construction
+4618	Psyset suivant
+4619	Psyset précédent
+4620	À proximité
+4621	{0} de richesse à proximité sur {1} de richesse totale
+4622	{0} autres pions à proximité
+4623	Tous
+4624	Passer au psyset suivant. Clic droit pour en choisir un précis.\nActuel : {0}, suivant : {1}
+4625	La cible doit avoir une qualité
+4626	Qualité de la cible trop élevée, doit être inférieure à {0}.
+4627	Qualité maximale : {0}
+4628	Chaleur neurale disponible insuffisante.
+4629	Doit consommer de l'énergie.
+4630	Ciblez un morceau de roche
+4631	Ciblez des scories d'acier
+4632	Niveau de psylien obtenu : {0}
+4633	{0} a obtenu un nouveau niveau de psylien. En atteignant ce niveau, {1} a légèrement augmenté ses stats de psysort. {1} peut aussi attribuer un point pour apprendre un nouveau psysort, améliorer encore ses stats de psysort ou débloquer un nouveau focus de méditation.\n\nExpérience de psysort nécessaire pour le prochain niveau : {2}.
+4634	Débloqué via les points de psylanceur
+4635	Doit cibler de l'eltex
+4636	N'est pas un psylanceur
+4637	Porte déjà un psyanneau
+4638	Doit être recherchable
+4639	Déjà recherché
+4640	La cible doit être alliée ou neutre.
+4641	La cible doit être à terre.
+4642	La cible doit avoir au moins un niveau de psylanceur.
+4643	Il faut au moins {0} de chaleur neurale.
+4644	La cible doit être un cadavre.
+4645	Le cadavre doit être humanoïde.
+4646	Meute invoquée !
+4647	Une meute d'animaux sauvages a été invoquée par {0} pour défendre la colonie.
+4648	Aucun doigt disponible.
+4649	Canalise actuellement {0}
+4650	La cible doit être dans l'obscurité
+4651	Doit être un psylanceur
+4652	Connaît déjà {0}
+4653	La cible doit être de la même faction.
+4654	L'équipement de la cible doit être endommagé.
+4655	Impossible de cibler des animaux
+4656	La cible doit être endommagée
+4657	Vanilla Psycasts Expanded
+4658	XP de psylanceur par % de psyconcentration gagné
+4659	Chance d'apparition d'un Basilicus Bestower psylanceur
+4660	Facteur de puissance d'un Basilicus Bestower psylanceur
+4661	Autoriser la réduction ?
+4662	Autorise la réduction de moitié des gizmos de psysorts lorsqu'il y en a beaucoup.
+4663	Petit mode d'interface
+4664	En petit mode, les stats sont déplacées dans une infobulle et les psysets dans une fenêtre séparée. Coché : force le petit mode. Croix : interdit le petit mode. Partiel (trait jaune) : comportement par défaut (petit mode actif si votre résolution verticale est inférieure à 1080).
+4665	Couper le son des portes de saut
+4666	Niveau maximum de psylanceur
+4667	Augmenter le gain de psyconcentration de base avec les points de stats ?
+4668	Si activé, le gain de psyconcentration de base, avant tout focus, peut être augmenté en dépensant des points de stats.
+4669	Psysorts
+4670	Niveau de psylanceur : {0}
+4671	Gagnez de l'expérience de psylanceur en méditant.
+4672	Points disponibles : {0}
+4673	Dépensez des points pour débloquer de nouvelles voies, des psysorts, des focus de méditation, améliorer vos stats, etc.
+4674	Stats de psylanceur
+4675	Améliorer
+4676	Types de focus :
+4677	Personnaliser les psysets
+4678	Glissez-déposez les psysorts appris dans des psysets entre lesquels vous pourrez alterner en jeu.
+4679	Créer un psyset
+4680	Débloquer
+4681	Cliquez pour débloquer
+4682	Utiliser des fonds alternatifs
+4683	Détruire
+4684	Détruire cette porte de saut. Elle ne sera plus utilisable, mais n'affectera plus la chaleur maximale de {0}.
