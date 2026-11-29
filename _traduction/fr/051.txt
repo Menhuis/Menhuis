@@ -1,0 +1,235 @@
+5824	(En installation)
+5825	(Plan)
+5826	(Charpente)
+5827	(Plan de terrain)
+5828	(Charpente de terrain)
+5829	Divers
+5830	Vivant
+5831	Minable
+5832	(Autre)
+5833	TD Find Lib : bibliothèque de recherches
+5834	Nouveau groupe
+5835	Nom du nouveau groupe
+5836	Ajouter un groupe...
+5837	Nouvelle recherche
+5838	Nom de la nouvelle recherche
+5839	Modifier cette recherche
+5840	Recherches actives
+5841	Voir cette recherche
+5842	Ouvrir le mod qui contrôle cette recherche
+5843	Arrêter cette recherche (j'espère que vous savez ce que vous faites)
+5844	Tous les {0} ticks
+5845	Définir la période d'actualisation en ticks
+5846	Le mode Dieu vous permet de voir les objets dans les zones couvertes par le brouillard, des choses que vous ne pouvez normalement pas savoir, et diverses autres choses étranges
+5847	Modification
+5848	Lister les objets correspondant à cette recherche
+5849	Affichage
+5850	Correspondant à tous les filtres
+5851	Correspondant à n'importe quel filtre
+5852	Rechercher sur la carte actuelle uniquement
+5853	Rechercher sur toutes les cartes
+5854	Rechercher sur les cartes choisies (une fois chargées)
+5855	Un filtre force cette recherche à s'exécuter sur la carte actuelle uniquement
+5856	Renommer {0}
+5857	{0} manquant : {1} ?
+5858	Le filtre {0} : {1} nécessite une carte ; carte nulle fournie ?
+5859	{0} manquant : {1} dans {2} ?
+5860	La recherche {0} a tenté de charger le filtre {1}, mais aucune carte n'a été fournie pour trouver {2}
+5861	Aucune carte
+5862	N'importe quel agressif
+5863	Est assistant
+5864	Est pensionnaire
+5865	Prisonnier sous surveillance
+5866	Esclave sous surveillance
+5867	N'importe quel saignement
+5868	Conserver les modifications ?
+5869	N'importe quelle passion
+5870	Ignorer la passion
+5871	Ressource
+5872	Roche
+5873	Permis prêt
+5874	Détient un permis
+5875	Conteneurs
+5876	Structures
+5877	Niveau {0} : {1}
+5878	Retirer la peinture du bâtiment
+5879	Retirer la peinture du sol
+5880	Idéoreligion du joueur
+5881	Autre idéoreligion
+5882	Leur idéoreligion
+5883	Peut être
+5884	A un rôle
+5885	Veut des vêtements pour son rôle
+5886	N'importe quel rôle hors chef
+5887	N'importe quel rôle de chef
+5888	Idéoreligion du propriétaire
+5889	opinion
+5890	Chronologique
+5891	Biologique
+5892	Superviseur du méca
+5893	Mécas du mécanicien
+5894	N'importe quel commun
+5895	Aucun gène
+5896	N'importe quel gène
+5897	est
+5898	comme
+5899	Mécanoïde de travail
+5900	Le réservateur correspond
+5901	Est réservé
+5902	Addiction
+5903	Implant
+5904	Blessure
+5905	Élevé
+5906	Maladie
+5907	Ce filtre personnalisé est avancé et nécessite une connaissance du code du jeu. Il permet à la recherche d'accéder à n'importe quel champ ou propriété C# pour en comparer la valeur. Presque tout est accessible, même le contenu des mods.\n\nJe ne fournis pas de guide pour naviguer dans le code du jeu, parce que, mince alors, il est bien trop vaste pour être expliqué. Bref, vous devriez savoir ce que vous cherchez plutôt que de parcourir les possibilités infinies. Beaucoup d'options sont tout simplement inutiles, certaines sont lentes, et d'autres sont censées être cachées en jeu. C'est une liste exhaustive, non filtrée pour faciliter l'utilisation.
+5908	Écoutez, le filtre personnalisé est déjà bien avancé, mais ceci est une méthode d'extension.\n\nN'utilisez ceci que si vous savez ce que fait le code. Normalement, le filtre personnalisé ne donne accès qu'aux champs et propriétés, du code qui ne modifie rien. Les méthodes d'extension peuvent modifier des choses. Vous ne voulez pas qu'une recherche modifie des choses. Vous devez donc savoir quelle méthode vous utilisez, et qu'elle ne fait qu'accéder à des données.
+5909	.Any x => x
+5910	Impossible de trouver le def {0} pour ({1}) {2}.{3}
+5911	Impossible de trouver le type {0}
+5912	Impossible de savoir comment gérer {0}
+5913	{0} options
+5914	Aucune option !
+5915	Mod inconnu
+5916	TOUTES LES OPTIONS
+5917	Tout
+5918	Absolument tout
+5919	Ferraille
+5920	Tout le monde
+5921	Bâtiments
+5922	Naturel
+5923	Plantes
+5924	Transportables
+5925	Fusionnables
+5926	Saleté dans la zone de la colonie
+5927	Autorisé
+5928	Interdisable
+5929	Personne
+5930	Animal
+5931	Objet
+5932	Bâtiment
+5933	Plante
+5934	Mobilisé
+5935	Démobilisé
+5936	Contrôlable
+5937	Prédateur
+5938	Proie
+5939	Troupeau
+5940	Meute
+5941	Animal de compagnie
+5942	Dressabilité
+5943	Intelligence
+5944	Lait prêt
+5945	Laine prête
+5946	Progression de l'éclosion
+5947	Est colon
+5948	Est colon libre
+5949	Est votre prisonnier
+5950	Est votre esclave
+5951	Est un prisonnier
+5952	Est un esclave
+5953	Est votre méca
+5954	Est à terre
+5955	Est mort
+5956	A un psylien
+5957	Connu
+5958	En recharge
+5959	Disponible
+5960	Actif
+5961	Charges disponibles
+5962	A au moins un
+5963	Au moins un
+5964	Tous
+5965	Aucun
+5966	Actuel est
+5967	L'emploi du temps correspond
+5968	L'emploi du temps ne correspond pas
+5969	équipé ou porté
+5970	arme équipée
+5971	autre équipement
+5972	vêtements
+5973	Vengeance en cas d'échec d'apprivoisement
+5974	Vengeance si blessé
+5975	inventaire
+5976	porté en main
+5977	porté ou dans l'inventaire
+5978	Utilise des outils
+5979	Humanoïde
+5980	Sans genre
+5981	Veut des vêtements royaux spécifiques
+5982	Veut des vêtements de qualité royale
+5983	Préféré
+5984	Détesté
+5985	Sans opinion
+5986	Est connecté
+5987	La caste de dryade est
+5988	Force de connexion
+5989	Force souhaitée
+5990	Dryades max
+5991	Nombre de dryades
+5992	Jours avant une nouvelle dryade
+5993	Utilisé
+5994	n'importe quel gène
+5995	endogène
+5996	xénogène
+5997	actif
+5998	inactif
+5999	détenu
+6000	recherche par nom
+6001	objet précis
+6002	catégorie générale
+6003	statistique
+6004	meurt dans
+6005	compétence
+6006	trait
+6007	pensée
+6008	besoin
+6009	problème de santé
+6010	capacité
+6011	état mental
+6012	confort à la température
+6013	incapable
+6014	zone autorisée
+6015	équipement
+6016	capacité
+6017	mobilisé
+6018	action actuelle
+6019	emploi du temps
+6020	inspiration
+6021	statut d'invité
+6022	statut de quête
+6023	travail activé
+6024	tenue
+6025	restriction alimentaire
+6026	politique de drogues
+6027	tranche d'âge
+6028	relation
+6029	genre
+6030	partie du corps manquante
+6031	race
+6032	viande
+6033	cuir
+6034	œufs par an
+6035	lait par an
+6036	laine par an
+6037	progression
+6038	dressé
+6039	catégorie d'objet
+6040	qualité
+6041	fait de
+6042	filtre spécial
+6043	couche de vêtement
+6044	couverture du vêtement
+6045	minable
+6046	catégorie de bâtiment
+6047	état de la porte
+6048	est une culture
+6049	produit de récolte
+6050	récoltable maintenant
+6051	croissance de la plante
+6052	vitesse de croissance de la plante
+6053	fraîcheur
+6054	pourrit en jours
+6055	meurt de froid
+6056	rouillé
+6057	zone
+6058	zone

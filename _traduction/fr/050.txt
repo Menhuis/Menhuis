@@ -1,0 +1,175 @@
+5649	prototypage
+5650	Construction de prototypes. Les prototypes sont bien plus longs à produire et généralement de moindre qualité à cause de leur nature expérimentale. Le chercheur a besoin à la fois de la compétence de recherche et de la compétence de travail adaptée au produit.
+5651	clinique
+5652	Traitements et médicaments expérimentaux. Les traitements expérimentaux sont plus risqués et nécessitent des chirurgiens compétents également capables de recherche.
+5653	outillage
+5654	Analyse des outils utilisés pour produire les produits recherchés.
+5655	rétro-ingénierie
+5656	Rétro-ingénierie d'échantillons de produits existants.
+5657	expérience de production
+5658	Acquérir de l'expérience à partir de produits dont le procédé de fabrication est déjà connu.
+5659	logistique
+5660	Déterminer des moyens de ravitaillement efficaces.
+5661	géologie
+5662	Analyse d'échantillons géologiques.
+5663	biologie
+5664	Analyse d'échantillons biologiques, comme des boutures ou des graines.
+5665	chimie
+5666	Analyse d'échantillons chimiques, comme des produits pharmaceutiques ou d'autres drogues.
+5667	gastronomie
+5668	Analyse d'ingrédients comestibles ou de repas.
+5669	étude des matériaux
+5670	Étude de la viabilité des matières premières possibles pour la construction ou la production.
+5671	échange d'informations
+5672	Connaissances acquises lors d'interactions sociales entre les membres de votre faction et ceux d'autres factions.
+5673	Point de commerce
+5674	Les visiteurs vont au point de commerce
+5675	Nécessite du travail pour être placé
+5676	Animations des pions du joueur uniquement
+5677	Empêche tout pion (humain, animal ou mécanoïde) d'avoir des animations s'il n'appartient pas à la faction du joueur.
+5678	Fréquence de mise à jour (en ticks)
+5679	Niveau de zoom maximum : {0}
+5680	Détermine le niveau de zoom maximum auquel les animations sont jouées. Au-delà, elles s'arrêtent.
+5681	Le plus proche
+5682	Moyen
+5683	Loin
+5684	N'importe quel zoom
+5685	Animations de marche
+5686	Vitesse du mouvement de marche
+5687	Angle du mouvement de marche
+5688	Animations de combat
+5689	Moulinets d'arme
+5690	Désactiver les moulinets pour les armes au-delà d'une certaine masse
+5691	Masse d'arme maximale pour les moulinets
+5692	Toutes les animations de travail
+5693	Animations de sommeil
+5694	Animations d'amour
+5695	Animations de marche des mécanoïdes
+5696	Animations de travail des mécanoïdes
+5697	Animations de combat des mécanoïdes
+5698	Animations de marche des animaux
+5699	Animations de travail des animaux
+5700	Animations de combat des animaux
+5701	Nécessite aussi les animations de marche
+5702	Nécessite aussi toutes les animations de travail
+5703	Nécessite aussi les animations de combat
+5704	Mode débogage
+5705	Réinitialiser
+5706	casse des pierres.
+5707	casser des pierres d'obsidienne
+5708	Frapper deux pierres d'obsidienne l'une contre l'autre pour les briser en petits éclats de silex.
+5709	fabriquer des blocs d'obsidienne avec du silex en sous-produit
+5710	Une façon moins soignée de tailler des blocs d'obsidienne, qui produit des blocs et du silex en sous-produit.
+5711	casser des pierres de craie
+5712	Frapper deux pierres de craie l'une contre l'autre pour les briser en petits éclats de silex.
+5713	fabriquer des blocs de craie avec du silex en sous-produit
+5714	Une façon moins soignée de tailler des blocs de craie, qui produit des blocs et du silex en sous-produit.
+5715	casser des pierres de quartz rose
+5716	Frapper deux pierres de quartz rose l'une contre l'autre pour les briser en petits éclats de silex.
+5717	fabriquer des blocs de quartz rose avec du silex en sous-produit
+5718	Une façon moins soignée de tailler des blocs de quartz rose, qui produit des blocs et du silex en sous-produit.
+5719	casser des pierres de calcaire blanc
+5720	Frapper deux pierres de calcaire blanc l'une contre l'autre pour les briser en petits éclats de silex.
+5721	fabriquer des blocs de calcaire blanc avec du silex en sous-produit
+5722	Une façon moins soignée de tailler des blocs de calcaire blanc, qui produit des blocs et du silex en sous-produit.
+5723	fabriquer des blocs de calcaire avec du silex en sous-produit, en lot
+5724	Une façon moins soignée de tailler des blocs de calcaire, qui produit des blocs et du silex en sous-produit.
+5725	fabriquer des blocs d'obsidienne avec du silex en sous-produit, en lot
+5726	fabriquer des blocs de quartz rose avec du silex en sous-produit, en lot
+5727	fabriquer des blocs de craie avec du silex en sous-produit, en lot
+5728	fabriquer des blocs de calcaire avec du silex en sous-produit (x3)
+5729	fabriquer des blocs de calcaire avec du silex en sous-produit (x5)
+5730	fabriquer des blocs de calcaire avec du silex en sous-produit (x10)
+5731	fabriquer des blocs de craie avec du silex en sous-produit (x3)
+5732	fabriquer des blocs de craie avec du silex en sous-produit (x5)
+5733	fabriquer des blocs de craie avec du silex en sous-produit (x10)
+5734	fabriquer des blocs d'obsidienne avec du silex en sous-produit (x3)
+5735	fabriquer des blocs d'obsidienne avec du silex en sous-produit (x5)
+5736	fabriquer des blocs d'obsidienne avec du silex en sous-produit (x10)
+5737	fabriquer des blocs de quartz rose avec du silex en sous-produit (x3)
+5738	fabriquer des blocs de quartz rose avec du silex en sous-produit (x5)
+5739	fabriquer des blocs de quartz rose avec du silex en sous-produit (x10)
+5740	TD Find Lib
+5741	Supprimer {0} ?
+5742	Arrêter l'actualisation de {0} ?
+5743	Toutes les cartes
+5744	Carte actuelle
+5745	Cartes choisies
+5746	Inc
+5747	Exc
+5748	Supprimer ce filtre
+5749	Activer ce filtre
+5750	Inclure ou exclure les objets correspondant à ce filtre
+5751	Problème TDFindLib ! La recherche « {0} » a tenté de charger le filtre « {1} » nommé « {2} », introuvable
+5752	La recherche « {0} » a tenté de charger le filtre « {1} » nommé « {2} » sur {3}, introuvable
+5753	Périssable
+5754	Réfrigéré
+5755	Congelé
+5756	Joueur
+5757	Mécanoïde
+5758	Insectoïde
+5759	Sans faction
+5760	Pas fait d'un matériau
+5761	N'importe quelle zone de stockage
+5762	N'importe quelle zone de culture
+5763	Ouverte
+5764	Bloquée ouverte
+5765	Inclure les objets qui correspondent à
+5766	Exclure les objets qui correspondent à
+5767	de ces filtres :
+5768	L'objet qui contient ceci
+5769	Tout ce que ceci contient
+5770	correspond à
+5771	de :
+5772	N'importe quoi
+5773	pas à proximité correspond à
+5774	De
+5775	(invisible)
+5776	Froid
+5777	Un peu froid
+5778	Confortable
+5779	Un peu chaud
+5780	Chaud
+5781	Est prisonnier
+5782	En cellule
+5783	Aucune option disponible (maintenez peut-être Maj en cliquant pour afficher toutes les options)
+5784	Verrouiller la modification
+5785	Recherche dans :
+5786	Nom :
+5787	N'afficher que les objets existants en option (Maj pour inverser)
+5788	Par exemple, lors du choix des options de filtre, ne pas afficher l'option « Fait de plastacier » si rien n'est fait de plastacier.\n\nMaj+clic sur l'option pour inverser ce réglage pour ce clic.
+5789	Ajouter un filtre...
+5790	N'importe lequel
+5791	{0} objet(s)
+5792	Tout sélectionner (le jeu en autorise jusqu'à {0})
+5793	Actualiser
+5794	Actualisation continue (environ chaque seconde)
+5795	Recherches enregistrées
+5796	(Copie)
+5797	Réglages :
+5798	Ouvrir la bibliothèque de recherches enregistrées
+5799	Voir
+5800	Enregistrer dans la bibliothèque
+5801	Charger depuis la bibliothèque
+5802	Enregistrer dans {0}
+5803	Bibliothèque TD Find
+5804	Enregistrer les modifications dans {0} ?
+5805	Écraser la recherche
+5806	Enregistrer une copie
+5807	Ouvrir la bibliothèque de recherches
+5808	Importer une recherche depuis...
+5809	Exporter la recherche vers...
+5810	Importer un groupe depuis...
+5811	Exporter le groupe vers...
+5812	Importer une bibliothèque depuis...
+5813	Exporter la bibliothèque vers...
+5814	Copier dans le presse-papiers
+5815	Coller depuis le presse-papiers
+5816	ET
+5817	OU
+5818	NON
+5819	Hé, il faut bien chercher quelque part
+5820	Recherche :
+5821	Nommé :
+5822	L'hôte est
+5823	Est
