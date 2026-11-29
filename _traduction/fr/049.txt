@@ -1,0 +1,129 @@
+5520	[Prototype]
+5521	Prototype
+5522	[Expérimental]
+5523	Expérimental
+5524	Établi de recherche équivalent
+5525	Ce kit fournit des versions portables des outils disponibles sur ce type d'établi de recherche.
+5526	Installations de recherche équivalentes
+5527	Ce kit fournit des versions portables de ces installations de recherche.
+5528	Installation de connexion à distance
+5529	Établit une connexion avec les établis de recherche (et leurs installations en réseau) via cette installation.
+5530	Facteur de vitesse de recherche (par liaison)
+5531	Multiplicateur de vitesse de recherche fourni par la connexion à distance à l'installation de recherche.
+5532	Catégorie terminée
+5533	Configuration globale
+5534	Préréglages des catégories
+5535	Configuration des catégories
+5536	Intégrations de mods
+5537	Configurer les réglages globaux de Research Reinvented.
+5538	Choisir un préréglage de répartition des points de recherche entre les catégories d'opportunités.
+5539	Configurer chaque catégorie d'opportunités de recherche.
+5540	Afficher et configurer les intégrations optionnelles avec d'autres mods.
+5541	Réglages modifiés. Régénérer ?
+5542	Effacer toutes les opportunités générées ? Cela NE réinitialisera PAS la progression des recherches !
+5543	Les changements faits ici ne s'appliqueront pas correctement aux projets de recherche déjà commencés (y compris la progression obtenue en lisant des schémas).\nSi vous êtes en jeu, une correction vous sera proposée après la fermeture de cette fenêtre ; sinon, un bouton de correction sera disponible dans le menu en jeu après le chargement d'une sauvegarde avec d'anciens réglages.\n(La correction n'est pas appliquée automatiquement, au cas où vous voudriez éviter de compter deux fois.)
+5544	Afficher les messages de progression
+5545	Si activé, des messages flottants apparaissent brièvement au-dessus des pions qui ont fait des progrès de recherche significatifs.
+5546	Fenêtre de recherche en mode compact par défaut
+5547	Si activé, la fenêtre de la liste des opportunités de recherche s'ouvre en mode compact par défaut.
+5548	Autoriser la recherche de terrain sans kit
+5549	Si activé, la recherche de terrain peut se faire sans kit de recherche pour les projets qui ne nécessitent qu'une table/un kit de recherche simple.
+5550	Autoriser la recherche de terrain sans kit pour les technologies néolithiques
+5551	Si activé, la recherche de terrain peut se faire sans kit de recherche pour les projets de niveau technologique néolithique.
+5552	Désactiver l'annulation des commandes de prototypes
+5553	Chez certains, changer ou terminer une recherche annule des constructions ou des commandes. Activez ce réglage pour désactiver la fonction responsable ; notez que vous pourrez alors exploiter les commandes/constructions de prototypes en changeant de recherche !
+5554	Activer l'extraction de connaissances des prisonniers par défaut
+5555	Si activé, l'extraction de connaissances est automatiquement activée pour tous les nouveaux prisonniers.
+5556	Choisir une catégorie
+5557	Catégorie activée
+5558	Désactivez ceci pour désactiver entièrement cette catégorie d'opportunités de recherche.
+5559	Disponible à la progression globale
+5560	Contrôle pendant quelle phase de la recherche cette catégorie est disponible.
+5561	Importance statique
+5562	Importance de cette catégorie basée uniquement sur le projet lui-même, utilisée pour calculer combien de points de recherche lui sont attribués.
+5563	Importance
+5564	Importance de cette catégorie par rapport aux autres, utilisée pour calculer combien de points de recherche lui sont attribués.
+5565	Importance comptée
+5566	Importance de cette catégorie par rapport aux autres, utilisée pour calculer combien de points de recherche sont attribués aux autres catégories. Doit être inférieure ou égale au multiplicateur d'importance réel.
+5567	Itérations visées
+5568	Nombre maximum d'opportunités nécessaires pour terminer entièrement cette catégorie.
+5569	Dépassement infini
+5570	Permet à la recherche dans cette catégorie de toujours continuer s'il reste des opportunités de ce type.
+5571	Multiplicateur de vitesse de recherche
+5572	La vitesse de recherche des opportunités de cette catégorie est multipliée par le pourcentage défini.
+5573	Multiplicateur de fraction visée totale
+5574	Vitesse de recherche
+5575	Réinitialiser au préréglage par défaut
+5576	Patch {0} actif.
+5577	Échec du patch {0}.
+5578	{0} non détecté.
+5579	Combat Extended
+5580	Dubs Mint Menus
+5581	Humanoid Alien Races détecté.
+5582	Research Data détecté.
+5583	Mode de compatibilité
+5584	Théorie uniquement
+5585	Le « carburant » Research Data ne sera nécessaire et consommé que par la recherche théorique.
+5586	Toute recherche
+5587	Le « carburant » Research Data sera nécessaire et consommé par toute recherche faite sur un établi de recherche.
+5588	Activer le mode débogage
+5589	Si activé, divers affichages et visuels de développement sont actifs.
+5590	Multiplicateur de fraction visée
+5591	Les opportunités générées essaient de répartir le coût de recherche du projet selon les tailles relatives des fractions des catégories, en fonction de cette valeur.
+5592	Multiplicateur de fraction supplémentaire
+5593	Recherche supplémentaire autorisée pour cette catégorie, non incluse dans la fraction initiale qui lui est attribuée.
+5594	Research Data non détecté.
+5595	sacoche
+5596	kit de recherche de terrain simple
+5597	Ce kit de recherche de terrain basique contient les outils nécessaires pour faire de la recherche sur le terrain, là où le chercheur n'a pas accès à un établi de recherche complet.
+5598	kit de recherche de terrain
+5599	Ce kit de recherche de terrain avancé contient les outils nécessaires pour faire de la recherche sur le terrain, là où le chercheur n'a pas accès à un établi de recherche complet. Ses outils avancés permettent de rechercher des technologies qui nécessiteraient normalement un établi de recherche de haute technologie.
+5600	kit d'analyse de recherche de terrain
+5601	Ce kit de recherche de terrain avancé contient les outils nécessaires pour faire de la recherche sur le terrain, là où le chercheur n'a pas accès à un établi de recherche complet. Ses outils avancés permettent de rechercher des technologies qui nécessiteraient normalement un établi de recherche de haute technologie. Un module d'extension contient un micro-analyseur portable.
+5602	kit de recherche de terrain à distance
+5603	Ce kit de recherche de terrain avancé contient les outils nécessaires pour faire de la recherche sur le terrain, là où le chercheur n'a pas accès à un établi de recherche complet. Ses outils avancés permettent de rechercher des technologies qui nécessiteraient normalement un établi de recherche de haute technologie. Un module d'extension contient un système de liaison qui permet d'utiliser à distance les établis de recherche locaux en se connectant à leur micro-analyseur.
+5604	examine {0}.
+5605	examine {0} à {1}.
+5606	analyse le terrain.
+5607	fait de la recherche.
+5608	interroge {0}.
+5609	apprend à {0}.
+5610	projet
+5611	Gérer le projet de recherche actuel.
+5612	extraction de connaissances
+5613	Extraire des connaissances utiles liées au projet de recherche actuel.
+5614	multiplicateur de vitesse de recherche de terrain
+5615	Affecte la vitesse à laquelle cette personne fait de la recherche sur le terrain.
+5616	analyser
+5617	analyser sur place
+5618	analyser le terrain
+5619	apprendre des alliés
+5620	apprendre
+5621	faire de la recherche
+5622	recherche
+5623	science appliquée
+5624	La recherche théorique est désactivée. La progression nécessite l'expérimentation.
+5625	page blanche
+5626	Un préréglage sans valeurs par défaut.
+5627	par défaut
+5628	Préréglage par défaut. La recherche sera plus rapide si votre colonie est bien organisée et dispose de suffisamment de sujets de recherche, et plus lente sinon.
+5629	à toute vapeur
+5630	Préréglage de recherche plus rapide.
+5631	l'autoroute de l'information
+5632	Préréglage de recherche le plus rapide.
+5633	science hollywoodienne
+5634	Rechercher tout ce qui est disponible à la même vitesse, sans restriction de quantité ni vitesse variable. Privilégie l'esthétique aux mécaniques complexes.
+5635	la science avance
+5636	Aucune limite à la recherche obtenue par prototypage ou rétro-ingénierie. Vitesse de recherche théorique fortement réduite.
+5637	évalué par les pairs
+5638	Un préréglage de vitesse de recherche plus lent, proche de vanilla.
+5639	vanilla
+5640	Un préréglage qui se comporte presque exactement comme RimWorld vanilla.
+5641	parler de science
+5642	extraire des connaissances
+5643	partager des connaissances
+5644	noter des connaissances
+5645	théorie
+5646	Recherche théorique ou abstraite.
+5647	familiarisation avec le corpus
+5648	Étude des connaissances déjà consignées, comme les schémas ou les techprints.
