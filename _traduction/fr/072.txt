@@ -1,0 +1,316 @@
+8430	Valstrax décollage propulsé
+8431	Valstrax atterrissage propulsé
+8432	Valstrax absorption draconique
+8433	Valstrax balayage d'ailes tournoyant
+8434	Valstrax canon d'énergie draconique
+8435	Valstrax ruée propulsée
+8436	Valstrax Comète
+8437	Valstrax plongeon fracassant
+8438	Valstrax morsure
+8439	Valstrax griffe de la patte avant gauche
+8440	Valstrax griffe de la patte avant droite
+8441	Valstrax balayage d'aile-lance gauche
+8442	Valstrax balayage d'aile-lance droite
+8443	Valstrax balayage de queue
+8444	Valstrax à terre
+8445	Valstrax effondrement mortel
+8446	carapace de dragon argenté
+8447	crâne de dragon-faucon
+8448	crête d'échappement crânienne
+8449	organe d'absorption d'énergie draconique
+8450	membre antérieur de dragon
+8451	serre du membre antérieur
+8452	patte arrière de dragon
+8453	serre arrière
+8454	bras d'aile à réaction
+8455	capot de poignet en fer de lance
+8456	lame d'aile-lance à réaction
+8457	queue-lance en trident
+8458	cerveau de dragon ancien
+8459	cœur de dragon ancien
+8460	poumon d'absorption de dragon ancien
+8461	estomac de dragon ancien
+8462	œil cyan de dragon ancien
+8463	Un pic montagneux escarpé qui perce la mer de nuages, jonché d'anciennes ruines érodées.
+8464	approche du pinacle en ruine.
+8465	Haut au-dessus de la mer de nuages, d'anciens ponts de pierre relient les ruines érodées du pinacle en ruine. Sur le sommet nord, un Valstrax sauvage se repose en silence.
+8466	perchoir des hauts rochers du Valstrax
+8467	Un escarpement de haute altitude balayé par le vent et marqué de roche brûlée, où la Comète d'argent s'est posée.
+8468	approche du perchoir des hauts rochers du Valstrax.
+8469	Votre groupe a atteint l'escarpement venteux. Terre brûlée et étincelles écarlates flottent dans l'air raréfié de la montagne — la Comète d'argent attend au-dessus.
+8470	<li>questName-&gt;Sky Render</li>
+8471	<li>questDescription-&gt;Gérante du pub :\nEh bien, mon chou, celle-là sera corsée avec un grand C. Ta cible ? Elle déchire le ciel en laissant des traînées rouges, et tous ceux qui la voient racontent des histoires de malheur et d'infortune. Bref, c'est un Valstrax. Ne baisse pas ta garde une seule seconde.</li>
+8472	<li>questName-&gt;Pinacle en ruine</li>
+8473	<li>questDescription-&gt;Bien au-dessus de la mer de nuages se dressent des ruines de pierre érodées au sommet d'escarpements venteux : [site_label]. Loin du monde d'en bas, la Comète d'argent se repose sur son haut sommet.</li>
+8474	Étoile écarlate aux ailes d'argent / Valstrax
+8475	Balayage d'ailes tournoyant
+8476	Allume les tuyères des ailes pour faire tournoyer le corps à pleine vitesse sur un cercle complet, balayant tout ce qui est à portée de l'aile-lance déployée.
+8477	Canon d'énergie draconique
+8478	Retourne les deux ailes vers l'avant et ouvre tous les évents des ailes-lances vers la proie, libérant un barrage brûlant d'énergie draconique écarlate condensée.
+8479	Ruée propulsée
+8480	Replie les deux ailes-lances vers l'arrière en un cône effilé et allume les six évents, fusant droit devant à vitesse supersonique comme une traînée écarlate.
+8481	Comète
+8482	S'élève dans la haute atmosphère sur deux traînées flamboyantes, tourne en cercle très haut comme un présage de calamité, puis pique droit vers le sol comme une comète écarlate.
+8483	Plongeon fracassant
+8484	En vol, oriente ses deux ailes-lances flamboyantes en un coin delta supersonique et fond en diagonale sur une proie au sol, fendant la terre d'une onde de choc des deux ailes-lances à l'impact.
+8485	Squelette de dragon ancien comète Valstrax à 46 os
+8486	Barre de vie de boss de la Comète d'argent Valstrax
+8487	jetpack cœur-de-dragon inachevé
+8488	Un harnais de propulsion inachevé en cours de forge à partir de matériaux de Valstrax.
+8489	jetpack cœur-de-dragon
+8490	Un harnais de propulsion porté à la taille, façonné à l'image des ailes jumelles de la Comète d'argent. L'énergie draconique éveillée dans son cœur écarlate jaillit par deux évents d'ailes-lances, projetant son porteur dans le ciel comme une étoile rouge filante.
+8491	chimicarburant
+8492	en recharge
+8493	vol mondial
+8494	saut propulsé du dragon
+8495	jetpack cœur-de-dragon (décollage)
+8496	jetpack cœur-de-dragon (atterrissage)
+8497	bond propulsé cœur-de-dragon
+8498	épine-coque de Valstrax
+8499	Une coque de Valstrax qui protège son dos. Ses pointes acérées et scintillantes ressemblent à des lames aiguisées.
+8500	aile-lance de Valstrax
+8501	Une aile de Valstrax, capable d'une infinité de variations subtiles. Nécessite un traitement spécial pour être travaillée.
+8502	orbe de dragon rouge
+8503	La source de funestes présages célestes. Vole prestement, telle une comète traversant les cieux.
+8504	renseignements sur le Valstrax
+8505	Un dossier d'observation de dragon ancien compilé à partir des coques brûlées et des traînées écarlates laissées par le Valstrax, indiquant le pinacle en ruine au-dessus des nuages.
+8506	Lire {0_label}
+8507	Valstrax
+8508	Un dragon ancien qui vole à très haute altitude, loin de toute habitation humaine. Ses ailes rouge flamboyant sont souvent le seul signe visible de sa présence, d'où son surnom de Comète d'argent. Ces ailes ne servent pas qu'à voler : il s'en sert aisément pour transpercer, déchirer et balayer ses ennemis. On trouve parfois les coques brûlées qu'il a laissées derrière lui.
+8509	GCF_CrewRole_ElderDragonLeadRider
+8510	GCF_CrewRole_ElderDragonMidRider
+8511	GCF_CrewRole_ElderDragonAftRider
+8512	fabriquer des renseignements sur le Valstrax
+8513	Compiler les traces de haute altitude présentes sur les matériaux de Valstrax en un dossier d'observation de dragon ancien.
+8514	Compile des renseignements écologiques sur le Valstrax.
+8515	Cœur-de-dragon
+8516	Une énergie draconique écarlate débordante parcourt le corps du dragon ancien, assombrissant ses crêtes et ses ailes-lames tout en surchargeant sa propulsion.
+8517	absorption draconique
+8518	inspire de l'air
+8519	dragon ancien comète Valstrax
+8520	noyau thoracique
+8521	poumon d'absorption gauche
+8522	poumon d'absorption droit
+8523	absorption thoracique d'énergie draconique
+8524	base du cou
+8525	milieu du cou
+8526	haut du cou
+8527	crâne de faucon
+8528	œil cyan gauche
+8529	œil cyan droit
+8530	crête crânienne gauche
+8531	crête crânienne droite
+8532	thorax arrière
+8533	colonne lombaire
+8534	ceinture pelvienne
+8535	plaque sacrée
+8536	segment de queue 1
+8537	segment de queue 2
+8538	segment de queue 3
+8539	segment de queue 4
+8540	segment de queue 5
+8541	base de la queue-lance
+8542	queue-lance en trident
+8543	cuisse gauche
+8544	tibia gauche
+8545	cheville gauche
+8546	patte arrière gauche
+8547	cuisse droite
+8548	tibia droit
+8549	cheville droite
+8550	patte arrière droite
+8551	haut de la patte avant gauche
+8552	avant-bras gauche
+8553	patte avant gauche
+8554	haut de la patte avant droite
+8555	avant-bras droit
+8556	patte avant droite
+8557	épaule de l'aile gauche
+8558	humérus de l'aile gauche
+8559	avant-bras de l'aile gauche
+8560	capot de poignet en fer de lance gauche
+8561	lance à réaction extérieure gauche
+8562	lance à réaction médiane gauche
+8563	lance à réaction intérieure gauche
+8564	épaule de l'aile droite
+8565	humérus de l'aile droite
+8566	avant-bras de l'aile droite
+8567	capot de poignet en fer de lance droit
+8568	lance à réaction extérieure droite
+8569	lance à réaction médiane droite
+8570	lance à réaction intérieure droite
+8571	morsure
+8572	balayage de queue
+8573	griffe de la patte avant gauche
+8574	griffe de la patte avant droite
+8575	balayage d'aile-lance gauche
+8576	balayage d'aile-lance droite
+8577	Valstrax balayage d'ailes tournoyant
+8578	Valstrax absorption draconique
+8579	Valstrax canon d'énergie draconique
+8580	Valstrax ruée propulsée
+8581	Valstrax Comète
+8582	Valstrax EntryApproach
+8583	Valstrax EntryManeuver
+8584	Valstrax EntryCircle
+8585	Valstrax EntryDive
+8586	Rond
+8587	Hérissé
+8588	Héros
+8589	Attaché
+8590	Queue de cheval haute
+8591	Mignon
+8592	Funky
+8593	Bancal
+8594	Pieuvre
+8595	Presque lisse
+8596	En bataille
+8597	Xeva
+8598	Bouffant
+8599	sol
+8600	Sol standard. A un goût de terre.
+8601	Sol labouré, pour planter correctement les cultures.
+8602	Réhabilitation du terrain
+8603	Permet d'étaler correctement de la terre sur la roche brute et d'autres terrains pour créer des serres souterraines.
+8604	lit gratuit
+8605	Mon lit était gratuit, je ne peux pas me plaindre.
+8606	lit extrêmement surfacturé
+8607	Mon lit était absurdement plus cher que ce qu'il vaut.
+8608	lit surfacturé
+8609	Mon lit était bien trop cher pour ce qu'il vaut.
+8610	lit minable
+8611	Mon lit ne valait pas son prix.
+8612	lit au prix correct
+8613	Le prix des lits est correct ici.
+8614	lit avantageux
+8615	Mon lit était une bonne affaire.
+8616	lit très avantageux
+8617	Mon lit était une excellente affaire !
+8618	en colère contre le recrutement
+8619	Ces gens essaient de voler nos membres !
+8620	recruté contre son gré
+8621	Je ne suis pas sûr de devoir être ici.
+8622	insulté par un colon
+8623	m'a insulté
+8624	Ces gens sont des minables !
+8625	charmé par un colon
+8626	m'a charmé
+8627	Quelles gens charmants !
+8628	recommandé par le recruteur
+8629	m'a été recommandé
+8630	On m'a recommandé cette personne.
+8631	fatigué de parler
+8632	J'ai fini de parler pour l'instant. Laissez-moi tranquille.
+8633	nourriture chère
+8634	J'ai dû payer de la nourriture chère à un distributeur.
+8635	nourriture bon marché
+8636	J'ai pu acheter de la nourriture bon marché à un distributeur.
+8637	ne peut pas se payer de lit
+8638	Je n'ai pas les moyens de payer un lit.
+8639	pas de nourriture
+8640	Je n'ai rien à manger.
+8641	pas de lits pour invités
+8642	Ils n'ont même pas de lits ici.
+8643	pas assez de lits pour invités
+8644	Il devrait y avoir plus de lits pour les invités.
+8645	assez de lits
+8646	Il y a assez de lits dans notre chambre pour nous tous.
+8647	beaucoup de lits
+8648	Waouh, que de lits !
+8649	Position défensive
+8650	Envoyer le colon à sa position défensive.\nClic droit pour définir la position et d'autres options.
+8651	Positions
+8652	Envoyer le colon à la position défensive {0}.\nClic droit pour définir la position et d'autres options.
+8653	Enregistrer la position défensive{0}
+8654	Effacer la position enregistrée{0}
+8655	(emplacement {0})
+8656	Activer/désactiver le mode avancé
+8657	Aucune position défensive définie. Clic droit sur le bouton pour la définir.
+8658	Colons sans position défensive : {0}
+8659	Position défensive définie pour {0} colons.
+8660	Position défensive {0} définie pour {1} colons.
+8661	Position défensive effacée pour {0} colons.
+8662	Position défensive {0} effacée pour {1} colons.
+8663	Aucun des pions sélectionnés n'avait de position défensive à effacer.
+8664	Aucun membre assigné à l'escouade {0}. Maintenez Ctrl et appuyez à nouveau pour assigner.
+8665	Aucun membre d'escouade sélectionné. Escouade {0} vidée.
+8666	{0} membres assignés à l'escouade {1}.
+8667	Tous les colons sélectionnés.
+8668	{0} colons envoyés à la position défensive {1}.
+8669	Aucun colon n'a de position défensive définie dans l'emplacement {0}.
+8670	{0} colons démobilisés.
+8671	Tous les colons sont déjà démobilisés.
+8672	Mode des raccourcis
+8673	Définit le comportement des raccourcis clavier en mode avancé :\n<b>Premier emplacement uniquement :</b> active toujours le premier emplacement.\n<b>Dernier emplacement utilisé :</b> active le dernier emplacement cliqué.\n<b>Appuis multiples :</b> appuyez 1 à 4 fois de suite sur la touche pour activer l'emplacement correspondant.
+8674	Premier emplacement uniquement
+8675	Dernier emplacement utilisé
+8676	Appuis multiples
+8677	Mode de la touche Maj
+8678	Définit l'effet de Maj maintenu en cliquant sur un emplacement de position ou en appuyant sur le raccourci. Quand Maj sert à mettre les ordres en file, les positions des colons peuvent être assignées via le menu clic droit de l'emplacement.
+8679	Assigner la position de l'emplacement
+8680	Mettre l'ordre de déplacement en file
+8681	Distance de saut minimale
+8682	Distance maximale entre colons pour qu'ils soient considérés comme faisant partie du même groupe. Utilisé pour sauter entre les positions d'escouade en appuyant plusieurs fois sur la touche d'escouade.\nMettez une valeur basse (0+) pour sauter entre les membres un par un.\nMettez une valeur élevée comme 1000 pour ne sauter qu'entre les cartes occupées par des membres de la même escouade.
+8683	Le saut ne sélectionne que les membres proches
+8684	Affecte ce qui est sélectionné lors des sauts entre membres d'une escouade (en appuyant plusieurs fois sur la touche d'escouade).\nSi activé, seuls les autres membres proches de l'emplacement ciblé sont sélectionnés. Sinon, tous les membres de l'escouade sur la carte actuelle sont sélectionnés.
+8685	Message
+8686	Se rend à sa position défensive
+8687	Envoyer le pion à sa position défensive
+8688	Sélectionner tous les colons
+8689	Tous les colons en position défensive
+8690	Démobiliser tous les colons
+8691	Sélectionner l'escouade 1
+8692	Sélectionner l'escouade 2
+8693	Sélectionner l'escouade 3
+8694	Sélectionner l'escouade 4
+8695	Sélectionner l'escouade 5
+8696	Sélectionner l'escouade 6
+8697	Sélectionner l'escouade 7
+8698	Sélectionner l'escouade 8
+8699	Sélectionner l'escouade 9
+8700	Defensive Positions
+8701	Raccourcis des actions du mod Defensive Positions.
+8702	Réinitialiser les réglages de {0}
+8703	Remettre tous les réglages de {0} à leurs valeurs d'origine ?
+8704	Inclure les réglages cachés ({0})
+8705	Réglages cachés du mod :
+8706	Les réglages de {0} ont été réinitialisés.
+8707	Ouvrir
+8708	Configuration de démarrage rapide
+8709	Préférences d'envoi des journaux
+8710	Sources d'actualités de mods ignorées
+8711	M'avertir des futures mises à jour de ce mod
+8712	Confirmer
+8713	Ignorer les futures actualités de mise à jour de {0} ?\n\nPeut être réactivé dans Options des mods > Toutes les actualités de mods
+8714	Filtrer par mod
+8715	Filtre actuel : {0}
+8716	Tous les mods
+8717	{0} ({1} actualités{2})
+8718	, ignoré
+8719	Utiliser les réglages recommandés
+8720	Utiliser un raccourcisseur d'URL
+8721	Produit un lien plus court lors de l'envoi. Déconseillé sur Steam : les liens courts y sont supprimés automatiquement.
+8722	Inclure les informations de plateforme
+8723	Inclut des informations sur votre processeur, votre mémoire et votre carte graphique dans le journal.
+8724	Autoriser une taille de journal illimitée
+8725	Si désactivé, la taille du journal est limitée à 10 000 lignes pour éviter les problèmes liés aux très longs journaux.
+8726	Vers le presse-papiers
+8727	Envoyer
+8728	Mise à jour de la bibliothèque nécessaire
+8729	<b>{0}</b> nécessite la version <b>{1}</b> de la <b>bibliothèque HugsLib</b> pour fonctionner correctement.\n\nVoulez-vous la mettre à jour maintenant ?
+8730	Mettre à jour maintenant
+8731	Ouvrir la fenêtre des réglages des mods
+8732	Ouvrir la fenêtre des actualités de mods
+8733	Masquer le texte flottant en dézoomant
+8734	Désactivé : choisissez au moins un modificateur.
+8735	Le chargement et l'enregistrement utilisent les mêmes modificateurs.
+8736	Masque le texte flottant général de la carte en dehors du zoom le plus rapproché de RimWorld. Cela inclut les retours temporaires comme les dégâts et les textes d'événement, pas seulement les étiquettes statiques.\n\nL'option « La souris révèle les étiquettes » révèle aussi le texte flottant proche quand le masquage est activé. Désactivez-la pour garder tout le texte flottant visible.
+8737	divers
+8738	Première utilisation de Simple Sidearms ?\n\nCette icône indique que les réglages du mod n'ont pas encore été configurés. Elle disparaîtra à la première ouverture du menu des réglages.\n\nCliquez pour y aller maintenant.
+8739	Les pions doivent-ils changer d'outil/d'arme selon les bonus de stats pour leur tâche actuelle ?
+8740	Changement automatique d'outil
+8741	Chance d'éviter de lâcher son arme
+8742	L'axe vertical est la chance d'éviter de lâcher son arme\nL'axe horizontal est la compétence de corps à corps ou de tir (la meilleure des deux)
+8743	Après avoir lâché une arme, la rééquiper automatiquement après le combat, une fois hors de danger immédiat.
+8744	Rééquiper les armes lâchées
+8745	Le rééquipement automatique cherchera la meilleure arme disponible (au lieu de la plus proche)
