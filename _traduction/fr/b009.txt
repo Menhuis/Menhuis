@@ -1,0 +1,39 @@
+10006	Absorber le fragment d'étoile
+10007	Lire le parchemin d'éveil
+10008	parchemin d'éveil du héros
+10009	Un parchemin ancien rayonnant d'une lumière dorée. Une fois utilisé, il éveille le trait Protagoniste chez un pion, lui donnant un gain d'XP x10 au prix de sa réputation sociale.\n\nC'est le pouvoir de l'élu — écrasant, isolant et absolu.
+10010	Absorber le cristal de réincarnation
+10011	cristal de réincarnation
+10012	Un cristal chatoyant contenant les souvenirs d'une autre vie. Une fois utilisé, il remet le pion au niveau 1 et toutes ses stats à leur base, puis lui donne le trait Réincarné : une renaissance « nouvelle partie+ » avec un gain d'XP x5, +10 points d'étoile bonus et une croissance de constellation accélérée.\n\nLa progression de l'arbre de constellation est conservée. Le porteur recommence avec les souvenirs de sa vie passée et progresse bien plus vite la seconde fois.
+10013	Porter le masque du méchant
+10014	masque du méchant
+10015	Un masque sinistre rayonnant d'énergie malveillante. Une fois porté, il éveille le trait Antagoniste : gain d'XP x8 et puissance de combat dévastatrice, mais son porteur est haï de tous.\n\nCeux qui portent ce masque gagnent une force terrifiante au prix de tous leurs liens.
+10016	Activer le cercle d'invocation
+10017	parchemin de cercle d'invocation
+10018	Un parchemin mystique gravé de runes d'un autre monde. L'activer ouvre une faille entre les mondes et invoque un tout nouveau héros d'une autre dimension, qui rejoint votre colonie.\n\nLe héros invoqué arrive avec le trait Héros invoqué : XP x3, +1 point de stats par niveau, immunité aux crises mentales et un malus d'humeur permanent dû au déracinement dimensionnel.\n\nCe parchemin n'affecte pas l'utilisateur — il crée un nouveau colon.
+10019	Activer l'orbe de régression
+10020	orbe de régression
+10021	Un orbe temporel qui renvoie la conscience dans le passé. Donne le trait Régresseur : gain d'XP x4 et redistribution de constellation gratuite à volonté.\n\nLe régresseur sait ce qui va arriver — armé des connaissances de lignes temporelles encore à venir.
+10022	noyau de renforcement
+10023	Un noyau cristallisé dense imprégné d'une énergie magique extraordinaire. Extrait des créatures d'élite les plus puissantes, il stabilise l'équipement lors des affinages de haut niveau. Sans lui, impossible de pousser une arme ou une armure au-delà de +5.\n\nNécessaire pour affiner de +6 à +10 à la forge d'affinage.
+10024	essence de mana
+10025	Une essence de mana raffinée et purifiée, distillée à partir de noyaux de mana dans une forge d'affinage. Ce liquide chatoyant est l'ingrédient principal pour fabriquer des runes à une station runique.\n\nProduite à la forge d'affinage en distillant des noyaux de mana.
+10026	forge d'affinage
+10027	Une forge mystique imprégnée d'une énergie venue d'ailleurs. Elle sert à affiner armes et armures jusqu'à des niveaux de puissance extraordinaires, et à distiller les noyaux de mana en essence de mana pure.\n\nL'affinage renforce l'équipement de +1 à +10, avec un risque croissant aux niveaux élevés. Au-delà de +5, il faut de rares noyaux de renforcement et l'équipement risque d'être détruit en cas d'échec.
+10028	station runique
+10029	Un poste de travail arcanique gravé de runes anciennes. Il sert à fabriquer des runes magiques à partir d'essence de mana et à les sertir dans les armes et armures pour leur donner de puissants enchantements.\n\nLes armes peuvent porter jusqu'à 2 runes, les armures jusqu'à 3. Retirer une rune sertie la détruit.
+10030	distiller de petits noyaux de mana
+10031	Distiller un petit noyau de mana en 3 fioles d'essence de mana pure.
+10032	Distille des noyaux de mana.
+10033	distiller des noyaux de mana
+10034	Distiller 1 noyau de mana en 10 fioles d'essence de mana pure.
+10035	distiller un gros noyau de mana
+10036	Distiller 1 gros noyau de mana en 25 fioles d'essence de mana pure. Une bonne partie de l'énergie magique est perdue au passage, mais l'essence obtenue est précieuse pour fabriquer des runes.
+10037	Distille un gros noyau de mana.
+10038	distiller un énorme noyau de mana
+10039	Distiller 1 énorme noyau de mana en 60 fioles d'essence de mana pure. L'énergie magique écrasante qu'il contient donne un rendement extraordinaire, mais absorber directement le noyau donnerait bien plus de puissance brute.
+10040	Distille un énorme noyau de mana.
+10041	affiner à la forge
+10042	affiner
+10043	fabriquer à la station runique
+10044	fabriquer
