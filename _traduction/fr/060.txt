@@ -1,0 +1,156 @@
+7001	événements désactivés
+7002	Événement garanti toutes les {0} cartes
+7003	L'événement garanti toutes les X cartes est désactivé
+7004	Qui doit entrer sur la nouvelle case en voyageant ?
+7005	Où la caméra doit-elle aller en entrant sur la carte ?
+7006	Les événements d'exploration doivent-ils être filtrés ?
+7007	Événements filtrés : seuls les événements de caravane et du monde tenteront de se lancer sur le site d'exploration. Moins de variété, mais plus de stabilité
+7008	Événements non filtrés : n'importe quel événement du monde tentera de se lancer sur le site d'exploration. Plus de variété, mais peut être bogué
+7009	Restaurer les valeurs par défaut
+7010	Les mutateurs de carte affectent la génération de la carte : par exemple, le mutateur « Grottes » force la présence de grottes. Les sites remarquables d'Odyssey sont aussi des mutateurs.\n\nPar défaut, Walk the World retire toutes les structures en ruine quand vous quittez une carte de site remarquable, pour éviter d'abuser du butin ; c'est considéré comme l'option équitable. Vous pouvez la désactiver si vous le souhaitez, mais cela compte comme de la « triche ».\n\nChoisissez quels mutateurs retirer en quittant une carte de site remarquable. Vous pouvez aussi ajouter des mutateurs moddés pour que les ruines moddées fonctionnent bien avec Walk the World.
+7011	Vider les mutateurs
+7012	Mutateurs par défaut
+7013	Ajouter un mutateur
+7014	Cliquez sur le bouton ci-dessous pour voir quels mutateurs seront supprimés en partant. Cliquez sur un mutateur pour le retirer de la liste.
+7015	Abandonner ce site ? Vous pourrez revenir plus tard, mais tous les objets laissés ici seront perdus.
+7016	Impossible d'abandonner un site où se trouvent des pions !
+7017	Parcourir cette case
+7018	Convertir la caravane de la carte du monde en case d'exploration et parcourir le monde manuellement.
+7019	Afficher un aperçu de confirmation en quittant la carte ?
+7020	Trop loin pour accepter une quête
+7021	Demander une quête
+7022	La zone de sortie de carte est le contour vert affiché en situation de combat. Quitter la carte par cette zone force le jeu à former une caravane avec les pions en fuite.\nLes zones de sortie sont désactivées sur les sites d'exploration et peuvent aussi l'être sur toutes les autres cartes, faisant du voyage Walk the World le seul moyen de quitter la carte en plein combat.
+7023	Désactiver la zone de sortie sur toutes les cartes ?
+7024	site d'exploration
+7025	Un lieu exploré par la caravane du joueur.
+7026	Position de la fenêtre de dialogue :
+7027	Position de la fenêtre de discussion EchoColony :
+7028	Ne pas mettre en pause à l'ouverture
+7029	Si coché, le jeu ne se met PAS en pause quand une fenêtre de dialogue s'ouvre.
+7030	Ouvrir la fenêtre immédiatement lors d'un événement
+7031	Si coché, la fenêtre de dialogue s'ouvre immédiatement lors d'un événement, sans attendre que le joueur clique sur la lettre.
+7032	Activer l'effet de frappe
+7033	Si coché, le texte des dialogues apparaît avec un effet de frappe.
+7034	Activer le son de frappe
+7035	Joue un son pendant que le texte s'affiche.
+7036	Volume du son de frappe
+7037	Vitesse de frappe
+7038	car./s
+7039	Largeur de la fenêtre
+7040	Hauteur de la fenêtre
+7041	Réinitialiser tous les réglages
+7042	Voulez-vous vraiment réinitialiser tous les réglages à leurs valeurs par défaut ? C'est irréversible.
+7043	Ouvrir le dossier des sons de frappe personnalisés
+7044	Cliquez pour ouvrir le dossier des sons de frappe personnalisés.\n\nLes changements nécessitent un redémarrage du jeu.
+7045	Ouvrir le dossier des portraits personnalisés
+7046	Cliquez pour ouvrir le dossier des portraits de conteur personnalisés.\n\nLes noms d'image doivent correspondre au defName du conteur.\nLes changements nécessitent un redémarrage du jeu.
+7047	Taille de police des dialogues
+7048	Règle la taille de police des fenêtres de dialogue (en pixels).
+7049	Taille de police des boutons de dialogue
+7050	Taille de police des boutons de choix
+7051	Réglages du narrateur
+7052	Utiliser le narrateur des autres factions
+7053	Si coché, les messages des autres factions affichent leur pion comme narrateur.
+7054	Réglages du nom du conteur
+7055	Afficher le portrait du marchand
+7056	Si coché, le portrait du marchand est affiché pendant le commerce.
+7057	Afficher le portrait du négociateur
+7058	Si coché, le portrait de votre négociateur est affiché pendant le commerce.
+7059	Inconnu
+7060	Narrateur
+7061	Choix
+7062	Passer au dialogue par défaut
+7063	Passer à RPG Dialog
+7064	Réglages des sons de frappe personnalisés
+7065	Réglages des portraits personnalisés
+7066	Actualiser la liste
+7067	Recharger depuis le disque la liste des sons de frappe personnalisés.
+7068	Écouter le son
+7069	Choisir une image
+7070	Choisir le portrait de {0}
+7071	Réinitialiser
+7072	Noms
+7073	Portraits
+7074	Sons
+7075	Portrait actuel
+7076	Changer...
+7077	Aucune entité sélectionnée.
+7078	Afficher seulement en partie
+7079	Si activé, les dialogues RPG n'apparaissent que lorsqu'une partie est chargée, évitant des problèmes dans les menus ou la création de personnage.
+7080	Apparence des dialogues
+7081	Frappe
+7082	Profils audio
+7083	Réglages du mode auto
+7084	Fermer automatiquement à la fin
+7085	Si coché, le mode auto ferme automatiquement la fenêtre quand le dialogue se termine (plus de choix).
+7086	Préparer RunAndGun pour Combat Extended
+7087	Il semble que vous utilisiez pour la première fois ensemble la dernière version de Run and Gun et Combat Extended. Combat Extended fonctionne très bien avec Run and Gun, mais pas pour toutes les armes.\nPour une meilleure expérience, autorisez Combat Extended à définir les armes avec lesquelles il est interdit de courir en tirant. Si vous aviez déjà configuré des armes interdites pour Run and Gun, votre configuration (de ce seul réglage) sera écrasée.
+7088	Autoriser
+7089	Refuser
+7090	dépourvu de {MINERAL_label}
+7091	Cette zone ne contient aucun gisement de {MINERAL_label}. Les autres minerais sont en revanche deux fois plus fréquents.
+7092	Une tornade touche le sol !
+7093	Une tornade dangereuse et très destructrice s'est formée et fond sur la colonie ! Impossible de s'en débarrasser, alors accrochez-vous et préparez-vous à l'affronter !
+7094	cratère de météore
+7095	caldeira résurgente
+7096	lac de cratère
+7097	lac de cratère toxique
+7098	volcan
+7099	bassin calme
+7100	île isolée
+7101	iceberg détaché
+7102	glace et feu
+7103	île de lac central
+7104	île résurgente
+7105	récif corallien
+7106	plaines salées
+7107	crête rocheuse
+7108	rochers déchiquetés
+7109	canyons sinueux
+7110	rivière asséchée
+7111	mangrove
+7112	bassin de poussière
+7113	lac sulfureux
+7114	rivière sulfureuse
+7115	forêt brûlée
+7116	champs en fleurs
+7117	champs de cactus
+7118	plaines inondables
+7119	réservoir contaminé
+7120	rivière contaminée
+7121	côte contaminée
+7122	fosses de sables mouvants
+7123	terres agricoles abandonnées
+7124	rivage de bois flotté
+7125	cône alluvial
+7126	delta relique
+7127	ruisseau stagnant
+7128	forêt d'anima
+7129	côte d'anima
+7130	berceau de la vie
+7131	plateau venteux
+7132	forêt de pierre
+7133	plage de galets
+7134	forêt auburn
+7135	cénotes
+7136	cap de basalte
+7137	désert de sable rouge
+7138	désert de sable volcanique
+7139	bassin de pergélisol
+7140	dunes de sables mouvants
+7141	dunes de galets
+7142	dunes littorales
+7143	montée des eaux
+7144	fosses de chair
+7145	prairies tempérées
+7146	flèches de glace
+7147	moraine glaciaire
+7148	dolines
+7149	plage tropicale
+7150	forêt de lauriers
+7151	lande
+7152	champs de lave luxuriants
+7153	prédateurs abondants
+7154	Les animaux prédateurs sont plus nombreux ici.
+7155	prédateurs réduits
+7156	Les animaux prédateurs sont moins nombreux ici.
