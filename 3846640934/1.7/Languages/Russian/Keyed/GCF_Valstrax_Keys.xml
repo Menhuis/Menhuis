@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxState_Calm>Орган энергии дракона: покой</GCF_ValstraxState_Calm>
+  <GCF_ValstraxState_Charging>Орган энергии дракона: накопление ({0}/{1})</GCF_ValstraxState_Charging>
+  <GCF_ValstraxState_Intaking>Орган энергии дракона: втягивание</GCF_ValstraxState_Intaking>
+  <GCF_ValstraxState_Active>Орган энергии дракона: активность</GCF_ValstraxState_Active>
+  <GCF_ValstraxState_Comet>Орган драконьей энергии: сверхзвуковая «Комета»</GCF_ValstraxState_Comet>
+  <GCF_CometAmbushFail_ThickRoof>Невозможно пикировать сквозь толстый горный свод</GCF_CometAmbushFail_ThickRoof>
+  <GCF_CrewRole_ElderDragonLeadRider>Ведущий всадник дракона</GCF_CrewRole_ElderDragonLeadRider>
+  <GCF_CrewRole_ElderDragonMidRider>Спинной стрелок</GCF_CrewRole_ElderDragonMidRider>
+  <GCF_CrewRole_ElderDragonAftRider>Кормовой всадник</GCF_CrewRole_ElderDragonAftRider>
+  <GCF_CrewPart_ValstraxThoraxCore>Седло переднего панциря</GCF_CrewPart_ValstraxThoraxCore>
+  <GCF_CrewPart_ValstraxThoraxRearFore>Переднее седло задней груди</GCF_CrewPart_ValstraxThoraxRearFore>
+  <GCF_CrewPart_ValstraxThoraxRearAft>Кормовое седло задней груди</GCF_CrewPart_ValstraxThoraxRearAft>
+  <GCF_JetSpinSlashFail_MustBeGrounded>Недоступно в полёте</GCF_JetSpinSlashFail_MustBeGrounded>
+  <GCF_JetWingThrustFail_MustBeGrounded>Недоступно в полёте</GCF_JetWingThrustFail_MustBeGrounded>
+  <GCF_Msg_ValstraxTailSevered>Часть разрушена! Хвост Валстракса отсечён — на землю упал шипастый панцирь Валстракса!</GCF_Msg_ValstraxTailSevered>
+  <GCF_Msg_ValstraxWingOrbBroken>Редкая добыча! Из расколотого гребня Валстракса кристаллизовалась алая драконья сфера!</GCF_Msg_ValstraxWingOrbBroken>
+  <GCF_Msg_ValstraxWingBroken>Часть разрушена! Крыло-копьё Валстракса пробито — на землю упало крыло-копьё Валстракса!</GCF_Msg_ValstraxWingBroken>
+  <GCF_Msg_ValstraxHeadBroken>Часть разрушена! Головной гребень Валстракса расколот — на землю упал шипастый панцирь Валстракса!</GCF_Msg_ValstraxHeadBroken>
+  <GCF_Msg_ValstraxClawBroken>Часть разрушена! Передний коготь Валстракса сломан — на землю упал шипастый панцирь Валстракса!</GCF_Msg_ValstraxClawBroken>
+  <GCF_Msg_ValstraxKillOrbDropped>Валстракс повержен! На землю упала редкая «алая драконья сфера»!</GCF_Msg_ValstraxKillOrbDropped>
+  <GCF_Letter_ValstraxRaid_Label>Зловещая звезда, пронзающая небеса: атака Валстракса</GCF_Letter_ValstraxRaid_Label>
+  <GCF_Letter_ValstraxRaid_Text>Небо разорвал пылающий багровый след — Серебряная комета Валстракс обрушилась на поселение.</GCF_Letter_ValstraxRaid_Text>
+  <GCF_Letter_RuinedPinnacleDiscovered_Label>Обнаружено место: Разрушенная вершина</GCF_Letter_RuinedPinnacleDiscovered_Label>
+  <GCF_Letter_RuinedPinnacleDiscovered_Text>{READER} изучил(а) сводку о Валстраксе и отметил(а) на карте мира расположение Разрушенной вершины.</GCF_Letter_RuinedPinnacleDiscovered_Text>
+  <GCF_Site_RuinedPinnacle_Label>Разрушенная вершина</GCF_Site_RuinedPinnacle_Label>
+  <GCF_ValstraxIntelFail_NoTile>Поблизости нет подходящей клетки карты мира</GCF_ValstraxIntelFail_NoTile>
+  <GCF_Letter_ValstraxHuntReward_Label>Зловещая звезда, пронзающая небеса: охота завершена</GCF_Letter_ValstraxHuntReward_Label>
+  <GCF_Letter_ValstraxHuntReward_Text>Гильдия охотников подтвердила успешное выполнение поручения против Серебряной кометы!</GCF_Letter_ValstraxHuntReward_Text>
+  <GCF_Site_ValstraxLair_Label>Высокогорный утёс Валстракса</GCF_Site_ValstraxLair_Label>
+  <GCF_ValstraxState_ActiveTimed>Орган энергии дракона: активность ({0} с)</GCF_ValstraxState_ActiveTimed>
+  <GCF_ValstraxIntakeFail_AlreadyActive>«Драконье сердце» уже активно (осталось {0} с)</GCF_ValstraxIntakeFail_AlreadyActive>
+  <GCF_ValstraxIntakeFail_AlreadyIntaking>Уже идёт вдох драконьей энергии</GCF_ValstraxIntakeFail_AlreadyIntaking>
+  <GCF_ValstraxAbilityFail_RequiresDragonActive>Энергия дракона не активна</GCF_ValstraxAbilityFail_RequiresDragonActive>
+  <GCF_ValstraxTooltip_ActiveDuration>Длительность «Драконьего сердца»: {0} с</GCF_ValstraxTooltip_ActiveDuration>
+  <GCF_ValstraxTooltip_ActiveRemaining>Оставшееся время «Драконьего сердца»: {0} с</GCF_ValstraxTooltip_ActiveRemaining>
+  <GCF_Valstrax_BossSubtitle>« Серебряная комета »</GCF_Valstrax_BossSubtitle>
+  <GCF_Valstrax_HudIntakePrompt>▲ Вдох дракона {0}% · бейте в грудь для подрыва</GCF_Valstrax_HudIntakePrompt>
+  <GCF_Valstrax_HudIntakeBackfire>▲ Вдох {0}% · подрыв груди {1}/{2}</GCF_Valstrax_HudIntakeBackfire>
+  <GCF_Valstrax_Badge_Crest>Гребень</GCF_Valstrax_Badge_Crest>
+  <GCF_Valstrax_Badge_WingL>Л.крыло</GCF_Valstrax_Badge_WingL>
+  <GCF_Valstrax_Badge_WingR>П.крыло</GCF_Valstrax_Badge_WingR>
+  <GCF_Valstrax_Badge_Tail>Хвост</GCF_Valstrax_Badge_Tail>
+  <GCF_SkyDiveSlamFail_Intaking>Невозможно пикировать во время вдоха драконьей энергии</GCF_SkyDiveSlamFail_Intaking>
+  <GCF_SkyDiveSlamFail_MustBeAirborne>Валстракс должен находиться в воздухе</GCF_SkyDiveSlamFail_MustBeAirborne>
+  <GCF_OrganLabel_Valstrax_ThoracicIntake>грудной клапан драконьей энергии</GCF_OrganLabel_Valstrax_ThoracicIntake>
+  <GCF_OrganLabel_Valstrax_RightJetWing>правый узел реактивного крыла-копья</GCF_OrganLabel_Valstrax_RightJetWing>
+  <GCF_OrganLabel_Valstrax_WingLanceNozzles>реактивные сопла крыльев-копий</GCF_OrganLabel_Valstrax_WingLanceNozzles>
+  <GCF_OrganLabel_Valstrax_BilateralJetWings>целые парные реактивные крылья</GCF_OrganLabel_Valstrax_BilateralJetWings>
+  <GCF_OrganLabel_Valstrax_BilateralJetLanceWings>целые парные реактивные крылья-копья</GCF_OrganLabel_Valstrax_BilateralJetLanceWings>
+  <GCF_Valstrax_SettingsCategory>Sky Render - Валстракс</GCF_Valstrax_SettingsCategory>
+  <GCF_Valstrax_Setting_DisableMusic>Отключить боевую музыку Валстракса</GCF_Valstrax_Setting_DisableMusic>
+  <GCF_Valstrax_Setting_DisableMusic_Desc>Отключает особую фоновую боевую музыку во время охоты и сражений с Валстраксом.</GCF_Valstrax_Setting_DisableMusic_Desc>
+</LanguageData>

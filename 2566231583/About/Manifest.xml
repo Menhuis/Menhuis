@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest>
+  <identifier>TreeChoppingSpeedStat</identifier>
+  <version>1.0.2.5</version>
+  <dependencies>       
+  </dependencies>
+  <incompatibleWith>
+	<li>2159056022</li>  <!-- SeparateTreeChoppingPriority --> 
+  </incompatibleWith>
+  <loadBefore>
+  </loadBefore>
+  <loadAfter> 
+	<li>2552642571</li>  <!-- CloseQuartersCombatBrutality -->
+	<li>3372173969</li>  <!-- Axe and Pick Tools -->        
+  </loadAfter>
+  <suggests>
+  </suggests>
+  <showCrossPromotions>true</showCrossPromotions>    
+</Manifest>

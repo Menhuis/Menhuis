@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: lonely tomb -->
+<RotR_LonelyTombsSite.label>tombe isolée</RotR_LonelyTombsSite.label>
+<!-- EN: A solitary, ancient crypt. Crumbling and forgotten. -->
+<RotR_LonelyTombsSite.description>Une crypte ancienne et solitaire. En ruines et oubliée.</RotR_LonelyTombsSite.description>
+
+
+<!-- EN: meteorite impact site -->
+<RotR_MeteoriteImpactSite.label>site d'impact de météorite</RotR_MeteoriteImpactSite.label>
+<!-- EN: A recent meteorite strike. -->
+<RotR_MeteoriteImpactSite.description>Une récente chute de météorite.</RotR_MeteoriteImpactSite.description>
+
+
+<!-- EN: suspicious shambler swarm -->
+<RotR_RiotRosesSite.label>meute suspecte de zombies</RotR_RiotRosesSite.label>
+<!-- EN: Shamblers are roaming for unknown reasons. -->
+<RotR_RiotRosesSite.description>Les zombies errent pour une raison inconnue.</RotR_RiotRosesSite.description>
+
+
+</LanguageData>

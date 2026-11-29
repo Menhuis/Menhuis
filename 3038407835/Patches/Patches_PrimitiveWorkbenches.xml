@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+<Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Primitive Workbenches</li>
+    </mods>
+    
+    <match Class="PatchOperationSequence">
+
+    <operations>    
+
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_PrimitiveResearchTable"
+            or defName="VBY_PrimitiveCraftingTable"
+            or defName="VBY_PrimitiveStylingStation"
+            or defName="VBY_PrimitiveRangedWeaponTable"
+            or defName="VBY_PrimitiveStoneCuttingTable"
+            or defName="VBY_PrimitiveBrewery_HerbalistBench"
+            or defName="VBY_PrimitiveTailoringTable"
+            or defName="VBY_PrimitiveMeleeWeaponTable"
+            or defName="VBY_PrimitiveSmithingTable"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(4,2)</drawSize>
+            </value>
+        </li>
+
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_PrimitiveResearchTable"
+            or defName="VBY_PrimitiveBrewery_HerbalistBench"
+            or defName="VBY_PrimitiveButcherTable"
+            or defName="VBY_PrimitiveTailoringTable"
+            or defName="VBY_PrimitiveRangedWeaponTable"
+            or defName="VBY_PrimitiveStoneCuttingTable"
+            or defName="VBY_PrimitiveTailoringTable"
+            or defName="VBY_PrimitiveStylingStation"
+            or defName="VBY_PrimitiveCraftingTable"
+            or defName="VBY_PrimitiveMeleeWeaponTable"
+             or defName="VBY_PrimitiveKiln"
+            or defName="VBY_PrimitiveSmithingTable"]/uiIconScale</xpath>
+            <value>
+                <uiIconScale>1.3</uiIconScale>
+            </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="VBY_PrimitiveStylingStation"]</xpath>
+                <value>
+                    <uiIconScale>1.3</uiIconScale>
+                </value>
+        </li>
+                
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_PrimitiveLoom"]/uiIconScale</xpath>
+            <value>
+                <uiIconScale>0.75</uiIconScale>
+            </value>
+        </li>
+        
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_Woven_BasketWaste"
+            or defName="VBY_PrimitiveLoom"
+            or defName="VBY_HayCrib"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(1.5,1.5)</drawSize>
+            </value>
+        </li>      
+        
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_Leatherbed"
+            or defName="VBY_Haybed"
+            or defName="VBY_DoubleHaybed"
+            or defName="VBY_DoubleLeatherbed"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(2,2)</drawSize>
+            </value>
+        </li>
+                
+        <li Class="PatchOperationReplace"> 
+            <xpath>Defs/ThingDef[defName="VBY_HayCrib"]/size/text()</xpath>
+            <value>(1,1)</value>
+        </li>
+        
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_PrimitiveKiln"
+            or defName="VBY_PrimitiveToolBench"
+            or defName="VBY_PrimitiveTabletTable"
+            or defName="VBY_PrimitiveTabletTable"
+            ]/graphicData/graphicClass</xpath>
+            <value>
+                <graphicClass>Graphic_Multi</graphicClass>
+            </value>
+        </li>
+        
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_PrimitiveToolBench"
+            or defName="VBY_PrimitiveButcherTable"
+            or defName="VBY_PrimitiveTabletTable"
+            or defName="VBY_PrimitiveKiln"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(2,2)</drawSize>
+            </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="VBY_PrimitiveToolBench"
+                or defName="VBY_PrimitiveTabletTable"]</xpath>
+                <value>
+                    <uiIconScale>0.75</uiIconScale>
+                </value>
+        </li>
+
+        <li Class="PatchOperationReplace"> <xpath>Defs/ThingDef[defName="VBY_PrimitiveSmithingTable"]/comps/li[@Class="CompProperties_FireOverlay"]/offset/text()</xpath>
+            <value>(0,0,0.25)</value>
+        </li>
+        
+        <li Class="PatchOperationReplace"> <xpath>Defs/ThingDef[defName="VBY_PrimitiveTabletTable"]/rotatable/text()</xpath>
+            <value>true</value>
+        </li>  
+        
+        <li Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="VBY_PrimitiveLoom"]/graphicData/drawOffset/text()</xpath>
+            <value>(0,0,0)</value>
+        </li>
+                
+        <li Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="VBY_PrimitiveLoom"]/graphicData/shadowData/volume/text()</xpath>
+            <value>(0,0,0)</value>
+        </li>
+                        
+        <li Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="VBY_PrimitiveLoom"]/graphicData/shadowData/offset/text()</xpath>
+            <value>(0,0,0)</value>
+        </li>
+        
+        <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="VBY_PrimitiveSmithingTable"
+            or defName="VBY_PrimitiveLoom"]/graphicData</xpath>
+            <value>
+                <shaderType>CutoutComplex</shaderType>
+            </value>
+        </li>
+                
+        <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="VBY_Hay_Wall"
+            or defName="VBY_HayDoor"]/graphicData</xpath>
+            <value>
+                <color>(206, 176, 110)</color>
+            </value>
+        </li>
+        
+    </operations>
+    </match>
+</Operation>
+    
+
+    
+</Patch>

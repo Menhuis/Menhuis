@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+  <Operation Class="VFECore.PatchOperationToggableSequence">
+    <enabled>False</enabled>
+    <mods>
+      <li>HousekeeperAssistanceCat</li>
+    </mods>
+    <label>Felynes refuel</label>
+    <operations>
+	<li Class="PatchOperationAdd">
+	<xpath>Defs/ThingDef[defName="HousekeeperCat"]/comps</xpath>
+	<value>
+	<li Class="AnimalBehaviours.CompProperties_Refueling">
+		<fuelingRate>1000</fuelingRate>
+		<fuelingRadius>5</fuelingRadius>
+		<buildingsToAffect>
+			<li>TorchLamp</li>
+			<li>Campfire</li>
+			<li>MetalTorchLamp</li>
+			<li>DankPyon_WoodBurningStove</li>
+			<li>DankPyon_Candles</li>
+			<li>DankPyon_CandleStand</li>
+			<li>DankPyon_RusticHearth</li>
+			<li>DankPyon_RusticCookingTable</li>
+			<li>DankPyon_StoneOven</li>
+			<li>DankPyon_Grill</li>
+			<li>DankPyon_StewPot</li>
+			<li>DankPyon_Furnace</li>
+			<li>FueledStove</li>
+			<li>FueledSmithy</li>
+			<li>WoodFiredGenerator</li>
+			<li>Brazier</li>
+			<li>DarklightBrazier</li>
+		</buildingsToAffect>
+		<mustBeTamed>true</mustBeTamed>
+	</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+	
+</Patch>

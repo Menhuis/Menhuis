@@ -1,0 +1,548 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<TileMutatorDef>
+		<defName>VEE_PlantLife_Overgrown</defName>
+		<label>overgrown</label>
+		<description>Plant life is extremely more abundant here.</description>
+		<categories>
+			<li>PlantLife</li>
+		</categories>
+		<chanceOnNonLandmarkTile>0.02</chanceOnNonLandmarkTile>
+		<plantDensityFactor>4</plantDensityFactor>
+		<plantDensityRange>0.0001~1</plantDensityRange>
+		<pollutionRange>0~0.01</pollutionRange>
+		<biomeBlacklist>
+			<li>IceSheet</li>
+			<li>SeaIce</li>
+			<li>ExtremeDesert</li>
+			<li>Scarlands</li>
+		</biomeBlacklist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_PlantLife_Decimated</defName>
+		<label>decimated</label>
+		<description>Plant life is extremely scarce here.</description>
+		<categories>
+			<li>PlantLife</li>
+		</categories>
+		<chanceOnNonLandmarkTile>0.005</chanceOnNonLandmarkTile>
+		<plantDensityFactor>0.15</plantDensityFactor>
+		<plantDensityRange>0.3~4</plantDensityRange>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="WildPlants_Base">
+		<defName>VEE_WildRice</defName>
+		<label>wild rice</label>
+		<description>This area can grow a large number of wild {0}.</description>
+		<workerClass>TileMutatorWorker_WildPlants</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeBlacklist>
+			<li>IceSheet</li>
+			<li>SeaIce</li>
+			<li>ExtremeDesert</li>
+		</biomeBlacklist>
+		<plantKinds>
+			<li>Plant_Rice</li>
+		</plantKinds>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="WildPlants_Base" MayRequire="VanillaExpanded.VCookE">
+		<defName>VEE_WildWheat</defName>
+		<label>wild wheat</label>
+		<description>This area can grow a large number of wild {0}.</description>
+		<workerClass>TileMutatorWorker_WildPlants</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeBlacklist>
+			<li>IceSheet</li>
+			<li>SeaIce</li>
+			<li>ExtremeDesert</li>
+		</biomeBlacklist>
+		<plantKinds>
+			<li>VCE_Wheat</li>
+		</plantKinds>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="WildPlants_Base" MayRequire="VanillaExpanded.VPlantsEMore">
+		<defName>VEE_WildCereals</defName>
+		<label>wild cereals</label>
+		<description>This area can grow a large number of wild cereals.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeBlacklist>
+			<li>IceSheet</li>
+			<li>SeaIce</li>
+			<li>ExtremeDesert</li>
+		</biomeBlacklist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VCE_Buckwheat</plantDef>
+						<commonality>0.25</commonality>
+					</li>
+					<li MayRequire="VanillaExpanded.VCookE">
+						<plantDef>VCE_Barley</plantDef>
+						<commonality>0.25</commonality>
+					</li>
+					<li MayRequire="VanillaExpanded.VCookE">
+						<plantDef>VCE_Sorghum</plantDef>
+						<commonality>0.25</commonality>
+					</li>					
+					<li MayRequire="VanillaExpanded.VCookE">
+						<plantDef>VCE_Oats</plantDef>
+						<commonality>0.25</commonality>
+					</li>
+					
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_NoTrees</defName>
+		<label>lack of trees</label>
+		<description>Trees of any kind do not grow here naturally.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_RemoveTrees</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeBlacklist>
+			<li>IceSheet</li>
+			<li>SeaIce</li>
+			<li>ExtremeDesert</li>
+			<li>Glowforest</li>
+		</biomeBlacklist>
+		<categories>
+			<li>VEE_FruitTreesAndNoTrees</li>
+			<li>VEE_GroveAndNoTrees</li>
+			<li>VEE_MangroveAndNoTrees</li>
+			<li>VEE_AuburnTree_OaksAndNoTrees</li>
+			<li>VEE_AuburnTree_PoplarsAndNoTrees</li>
+			<li>VEE_AuburnTree_MaplesAndNoTrees</li>
+			<li>VEE_AuburnTree_BirchesAndNoTrees</li>
+		</categories>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_PoisonousFlora</defName>
+		<label>poisonous flora</label>
+		<description>Harvesting any flora in this area will cause toxic buildup. Crops planted by colonists won't be affected.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_PoisonousFlora</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeBlacklist>
+			<li>IceSheet</li>
+			<li>SeaIce</li>
+		</biomeBlacklist>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="WildPlants_Base">
+		<defName>VEE_MangroveTrees</defName>
+		<label>mangrove trees</label>
+		<description>This area is filled with large amounts of mangrove trees whose roots can thrive in brackish water.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<coastSidesRange>1~6</coastSidesRange>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeBlacklist>
+			<li>IceSheet</li>
+			<li>SeaIce</li>
+			<li>ExtremeDesert</li>
+		</biomeBlacklist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Mangrove</plantDef>
+						<commonality>5</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+		<categories>
+		
+			<li>VEE_MangroveAndNoTrees</li>
+		</categories>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="WildPlants_Base" MayRequire="VanillaExpanded.VPlantsE">
+		<defName>VEE_WildFruitTrees</defName>
+		<label>wild fruit trees</label>
+		<description>This area can grow a large number of wild {0}.</description>
+		<workerClass>TileMutatorWorker_WildPlants</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeBlacklist>
+			<li>IceSheet</li>
+			<li>SeaIce</li>
+			<li>ExtremeDesert</li>
+		</biomeBlacklist>
+		<plantKinds>
+			<li>VCE_AppleTree</li>
+			<li>VCE_BearBerryBush</li>
+			<li>VCE_PeachTree</li>
+			<li>VCE_Opuntia</li>
+			<li>VCE_CherryTree</li>
+			<li>VCE_PlumTree</li>
+			<li>VCE_PearTree</li>
+			<li>VCE_BananaTree</li>
+			<li>VCE_OrangeTree</li>
+		</plantKinds>
+		<categories>
+			<li>VEE_FruitTreesAndNoTrees</li>
+			
+		</categories>
+	</TileMutatorDef>
+	<TileMutatorDef Name="VEE_WildFlowers_Base" Abstract="True">
+		<label>wild flowers</label>
+		<plantDensityRange>0.3~4</plantDensityRange>
+		<pollutionRange>0~0.25</pollutionRange>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="VEE_WildFlowers_Base">
+		<defName>VEE_Blooming_Buttercup</defName>
+		<label>blooming buttercups</label>
+		<description>This area can grow a large number of colorful wild buttercups.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+			<li>TemperateSwamp</li>
+			<li>Grasslands</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_ButtercupFlower</plantDef>
+						<commonality>1</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="VEE_WildFlowers_Base">
+		<defName>VEE_Blooming_ForgetMeNot</defName>
+		<label>blooming forget-me-nots</label>
+		<description>This area can grow a large number of colorful wild forget-me-nots.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+			<li>TemperateSwamp</li>
+			<li>Grasslands</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_ForgetMeNot</plantDef>
+						<commonality>1</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="VEE_WildFlowers_Base">
+		<defName>VEE_Blooming_Knapweed</defName>
+		<label>blooming knapweed</label>
+		<description>This area can grow a large number of colorful wild knapweed.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+			<li>TemperateSwamp</li>
+			<li>Grasslands</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Knapweed</plantDef>
+						<commonality>0.5</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="VEE_WildFlowers_Base">
+		<defName>VEE_Blooming_Loosestrife</defName>
+		<label>blooming loosestrife</label>
+		<description>This area can grow a large number of colorful wild loosestrife.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+			<li>TemperateSwamp</li>
+			<li>Grasslands</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Loosestrife</plantDef>
+						<commonality>0.5</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef Name="VEE_WildCacti_Base" Abstract="True">
+		<label>wild cacti</label>
+		<plantDensityRange>0~4</plantDensityRange>
+		<pollutionRange>0~0.25</pollutionRange>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="VEE_WildCacti_Base">
+		<defName>VEE_Cactus_Barrel</defName>
+		<label>barrel cacti</label>
+		<description>This area can grow a large number of wild barrel cacti.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeWhitelist>
+			<li>Desert</li>
+			<li>AridShrubland</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_BarrelCactus</plantDef>
+						<commonality>1</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="VEE_WildCacti_Base">
+		<defName>VEE_Cactus_Beavertail</defName>
+		<label>beavertail cacti</label>
+		<description>This area can grow a large number of wild beavertail cacti.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeWhitelist>
+			<li>Desert</li>
+			<li>AridShrubland</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_BeavertailCactus</plantDef>
+						<commonality>1</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="VEE_WildCacti_Base">
+		<defName>VEE_Cactus_Hedgehog</defName>
+		<label>hedgehog cacti</label>
+		<description>This area can grow a large number of wild hedgehog cacti.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeWhitelist>
+			<li>Desert</li>
+			<li>AridShrubland</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_HedgehogCactus</plantDef>
+						<commonality>1</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="VEE_WildCacti_Base">
+		<defName>VEE_Cactus_OrganPipe</defName>
+		<label>organ pipe cacti</label>
+		<description>This area can grow a large number of wild organ pipe cacti.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeWhitelist>
+			<li>Desert</li>
+			<li>AridShrubland</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_OrganPipeCactus</plantDef>
+						<commonality>1</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="WildPlants_Base" MayRequire="VanillaExpanded.VPlantsESucculents">
+		<defName>VEE_WildSucculents</defName>
+		<label>wild succulents</label>
+		<description>This area can grow a large number of wild {0}.</description>
+		<workerClass>TileMutatorWorker_WildPlants</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeBlacklist>
+			<li>IceSheet</li>
+			<li>SeaIce</li>
+			<li>Tundra</li>
+			<li>BorealForest</li>
+			<li>ColdBog</li>
+			<li>GlacialPlain</li>
+		</biomeBlacklist>
+		<plantKinds>
+			<li>VCE_Plant_AloeVera</li>
+			<li>VCE_Plant_BunnyEarsCactus</li>
+			<li>VCE_Plant_Echeveria</li>
+			<li>VCE_Plant_FairyWashboard</li>
+			<li>VCE_Plant_JadePlant</li>
+			<li>VCE_Plant_PeyotePlant</li>
+			<li>VCE_Plant_PincushionPlant</li>
+			<li>VCE_Plant_Schlumbergera</li>
+			<li>VCE_Plant_SnakePlant</li>
+			<li>VCE_Plant_SweetheartPlant</li>
+		</plantKinds>
+	</TileMutatorDef>
+	<TileMutatorDef Name="VEE_AuburnTrees_Base" Abstract="True">
+		<label>auburn trees</label>
+		<plantDensityRange>0~4</plantDensityRange>
+		<pollutionRange>0~0.25</pollutionRange>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="VEE_AuburnTrees_Base">
+		<defName>VEE_AuburnTree_Oaks</defName>
+		<label>auburn oaks</label>
+		<description>In this forested area many trees remain locked in shades of red and gold, as if autumn never fully passes.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+			<li>TemperateSwamp</li>
+			<li>BorealForest</li>
+			<li>Tundra</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_TreeOak_Auburn</plantDef>
+						<commonality>0.25</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+		<categories>
+			<li>VEE_AuburnTree_OaksAndNoTrees</li>
+			
+		</categories>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="VEE_AuburnTrees_Base">
+		<defName>VEE_AuburnTree_Poplars</defName>
+		<label>auburn poplars</label>
+		<description>In this forested area many trees remain locked in shades of red and gold, as if autumn never fully passes.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+			<li>TemperateSwamp</li>
+			<li>BorealForest</li>
+			<li>Tundra</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_TreePoplar_Auburn</plantDef>
+						<commonality>0.25</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+		<categories>
+			<li>VEE_AuburnTree_PoplarsAndNoTrees</li>
+			
+		</categories>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="VEE_AuburnTrees_Base">
+		<defName>VEE_AuburnTree_Maples</defName>
+		<label>auburn maples</label>
+		<description>In this forested area many trees remain locked in shades of red and gold, as if autumn never fully passes.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+			<li>TemperateSwamp</li>
+			<li>BorealForest</li>
+			<li>Tundra</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_TreeMaple_Auburn</plantDef>
+						<commonality>0.25</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+		<categories>
+			<li>VEE_AuburnTree_MaplesAndNoTrees</li>
+			
+		</categories>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="VEE_AuburnTrees_Base">
+		<defName>VEE_AuburnTree_Birches</defName>
+		<label>auburn birches</label>
+		<description>In this forested area many trees remain locked in shades of red and gold, as if autumn never fully passes.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+			<li>TemperateSwamp</li>
+			<li>BorealForest</li>
+			<li>Tundra</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_TreeBirch_Auburn</plantDef>
+						<commonality>0.25</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+		<categories>
+			<li>VEE_AuburnTree_BirchesAndNoTrees</li>
+			
+		</categories>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_Mycelium</defName>
+		<label>mycelium</label>
+		<description>A variety of light-resistant mushrooms similar to the ones growing in glowforests are common in this area.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeBlacklist>
+			<li>IceSheet</li>
+			<li>SeaIce</li>
+			<li>ExtremeDesert</li>
+			<li>Glowforest</li>
+		</biomeBlacklist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_DayBoomshroom</plantDef>
+						<commonality>0.25</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_DayPsilocap</plantDef>
+						<commonality>0.25</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_DayWillowgill</plantDef>
+						<commonality>0.25</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_PlentifulGrass</defName>
+		<label>plentiful grass</label>
+		<description>Grass is very common in this region.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_PlentifulGrass</workerClass>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+		</biomeWhitelist>
+		<categories>
+			<li>VEE_LowPlantPlentifulGrass</li>
+		</categories>
+	</TileMutatorDef>
+</Defs>
+

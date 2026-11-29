@@ -1,0 +1,948 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: barbed pangolin -->
+<BMT_BarbedPangolin.label>TODO</BMT_BarbedPangolin.label>
+<!-- EN: While passive in nature, this creature still has potent defenses. Its spiky plating has barbed edges, causing pain and bleeding to anything that tries to attack it and its tongue is covered with organic neurotoxins that cause rapid paralysis. -->
+<BMT_BarbedPangolin.description>TODO</BMT_BarbedPangolin.description>
+<!-- EN: Eating bugs. -->
+<BMT_BarbedPangolin.comps.CompBottomFeeder.consumingFoodReportString>TODO</BMT_BarbedPangolin.comps.CompBottomFeeder.consumingFoodReportString>
+<!-- EN: left claw -->
+<BMT_BarbedPangolin.tools.left_claw.label>TODO</BMT_BarbedPangolin.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_BarbedPangolin.tools.right_claw.label>TODO</BMT_BarbedPangolin.tools.right_claw.label>
+<!-- EN: tonguelash -->
+<BMT_BarbedPangolin.tools.tonguelash.label>TODO</BMT_BarbedPangolin.tools.tonguelash.label>
+
+
+<!-- EN: bilious varog -->
+<BMT_BiliousVarog.label>TODO</BMT_BiliousVarog.label>
+<!-- EN: Adapted to disgustingly toxic waters, this relative of the common crocodile is highly dangerous when hungry. Alongside its razor sharp teeth, its powerful jaws also contain acid glands for drooling acid onto prey. -->
+<BMT_BiliousVarog.description>TODO</BMT_BiliousVarog.description>
+<!-- EN: left claw -->
+<BMT_BiliousVarog.tools.left_claw.label>TODO</BMT_BiliousVarog.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_BiliousVarog.tools.right_claw.label>TODO</BMT_BiliousVarog.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_BiliousVarog.tools.head.label>TODO</BMT_BiliousVarog.tools.head.label>
+
+<!-- EN: bilious varog egg (fert.) -->
+<BMT_EggBiliousVarogFertilized.label>TODO</BMT_EggBiliousVarogFertilized.label>
+<!-- EN: A fertilized bilious varog egg. If all goes well, it should hatch into a baby mire gator. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggBiliousVarogFertilized.description>TODO</BMT_EggBiliousVarogFertilized.description>
+
+<!-- EN: bilious varog egg (unfert.) -->
+<BMT_EggBiliousVarogUnfertilized.label>TODO</BMT_EggBiliousVarogUnfertilized.label>
+<!-- EN: An unfertilized bilious varog egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggBiliousVarogUnfertilized.description>TODO</BMT_EggBiliousVarogUnfertilized.description>
+
+
+<!-- EN: bloodletter petrel -->
+<BMT_BloodletterPetrel.label>TODO</BMT_BloodletterPetrel.label>
+<!-- EN: Uniquely adapted amongst the other wild creatures in polluted environments. Rather than feeding off potentially toxic flesh or plant matter, it instead prefers to feed off the blood of its prey. -->
+<BMT_BloodletterPetrel.description>TODO</BMT_BloodletterPetrel.description>
+<!-- EN: claws -->
+<BMT_BloodletterPetrel.tools.claws.label>TODO</BMT_BloodletterPetrel.tools.claws.label>
+<!-- EN: beak -->
+<BMT_BloodletterPetrel.tools.beak.label>TODO</BMT_BloodletterPetrel.tools.beak.label>
+<!-- EN: head -->
+<BMT_BloodletterPetrel.tools.head.label>TODO</BMT_BloodletterPetrel.tools.head.label>
+
+<!-- EN: bloodletter petrel egg (fert.) -->
+<BMT_EggBloodletterPetrelFertilized.label>TODO</BMT_EggBloodletterPetrelFertilized.label>
+<!-- EN: A fertilized bloodletter petrel egg. If all goes well, it should hatch into a bloodletter petrel. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggBloodletterPetrelFertilized.description>TODO</BMT_EggBloodletterPetrelFertilized.description>
+
+<!-- EN: bloodletter petrel egg (unfert.) -->
+<BMT_EggBloodletterPetrelUnfertilized.label>TODO</BMT_EggBloodletterPetrelUnfertilized.label>
+<!-- EN: An unfertilized bloodletter petrel egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggBloodletterPetrelUnfertilized.description>TODO</BMT_EggBloodletterPetrelUnfertilized.description>
+
+
+<!-- EN: bufo bile -->
+<BMT_BufoBile.label>TODO</BMT_BufoBile.label>
+<!-- EN: A potent drug procured from the skin of dead gastro toads. It is highly toxic but it gives an incredible high. -->
+<BMT_BufoBile.description>TODO</BMT_BufoBile.description>
+<!-- EN: Snort {0} -->
+<BMT_BufoBile.ingestible.ingestCommandString>TODO</BMT_BufoBile.ingestible.ingestCommandString>
+<!-- EN: Snorting {0}. -->
+<BMT_BufoBile.ingestible.ingestReportString>TODO</BMT_BufoBile.ingestible.ingestReportString>
+
+
+<!-- EN: bunker bug -->
+<BMT_BunkerBug.label>TODO</BMT_BunkerBug.label>
+<!-- EN: Whether it is engineered or mutated from a wild animal is unknown, but this massive insect-like creature can use its powerful claws to rend its way through steel almost as easily as flesh and bone. It does not breed in captivity. -->
+<BMT_BunkerBug.description>TODO</BMT_BunkerBug.description>
+<!-- EN: claw -->
+<BMT_BunkerBug.tools.claw.label>TODO</BMT_BunkerBug.tools.claw.label>
+<!-- EN: head -->
+<BMT_BunkerBug.tools.head.label>TODO</BMT_BunkerBug.tools.head.label>
+
+
+<!-- EN: bunker bug claw -->
+<BMT_BunkerClaw.label>TODO</BMT_BunkerClaw.label>
+<!-- EN: A bunker bug claw. It's razor-sharp, rock-hard, and priceless in most markets. This is a true trophy, as well as a deadly melee weapon. -->
+<BMT_BunkerClaw.description>TODO</BMT_BunkerClaw.description>
+<!-- EN: point -->
+<BMT_BunkerClaw.tools.point.label>TODO</BMT_BunkerClaw.tools.point.label>
+<!-- EN: base -->
+<BMT_BunkerClaw.tools.base.label>TODO</BMT_BunkerClaw.tools.base.label>
+
+
+<!-- EN: carrion vulture -->
+<BMT_CarrionVulture.label>TODO</BMT_CarrionVulture.label>
+<!-- EN: An eater of dead flesh, this bird will flock en masse to rotting corpses before bothering to hunt live prey. -->
+<BMT_CarrionVulture.description>TODO</BMT_CarrionVulture.description>
+<!-- EN: claws -->
+<BMT_CarrionVulture.tools.claws.label>TODO</BMT_CarrionVulture.tools.claws.label>
+<!-- EN: beak -->
+<BMT_CarrionVulture.tools.beak.label>TODO</BMT_CarrionVulture.tools.beak.label>
+<!-- EN: head -->
+<BMT_CarrionVulture.tools.head.label>TODO</BMT_CarrionVulture.tools.head.label>
+
+<!-- EN: carrion vulture egg (fert.) -->
+<BMT_EggCarrionVultureFertilized.label>TODO</BMT_EggCarrionVultureFertilized.label>
+<!-- EN: A fertilized carrion vulture egg. If all goes well, it should hatch into a baby carrion vulture. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggCarrionVultureFertilized.description>TODO</BMT_EggCarrionVultureFertilized.description>
+
+<!-- EN: carrion vulture egg (unfert.) -->
+<BMT_EggCarrionVultureUnfertilized.label>TODO</BMT_EggCarrionVultureUnfertilized.label>
+<!-- EN: An unfertilized carrion vulture egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggCarrionVultureUnfertilized.description>TODO</BMT_EggCarrionVultureUnfertilized.description>
+
+
+<!-- EN: cement slime -->
+<BMT_CementSlime.label>TODO</BMT_CementSlime.label>
+<!-- EN: Globs of semi-hardened slime produced by a type of mutant snail. It can be used to build strong structures and furniture, albeit ugly ones. -->
+<BMT_CementSlime.description>TODO</BMT_CementSlime.description>
+<!-- EN: cement slime -->
+<BMT_CementSlime.stuffProps.stuffAdjective>TODO</BMT_CementSlime.stuffProps.stuffAdjective>
+
+
+<!-- EN: famine locust egg (fert.) -->
+<BMT_EggFamineLocustFertilized.label>TODO</BMT_EggFamineLocustFertilized.label>
+<!-- EN: A fertilized famine locust egg. If all goes well, it should hatch into a baby famine locust. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggFamineLocustFertilized.description>TODO</BMT_EggFamineLocustFertilized.description>
+
+<!-- EN: famine locust egg (unfert.) -->
+<BMT_EggFamineLocustUnfertilized.label>TODO</BMT_EggFamineLocustUnfertilized.label>
+<!-- EN: An unfertilized famine locust egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggFamineLocustUnfertilized.description>TODO</BMT_EggFamineLocustUnfertilized.description>
+
+<!-- EN: famine locust -->
+<BMT_FamineLocust.label>TODO</BMT_FamineLocust.label>
+<!-- EN: While small and weak, the famine locust can devastate colonies as easily as any raiders as they devour their way through fields of crops. -->
+<BMT_FamineLocust.description>TODO</BMT_FamineLocust.description>
+<!-- EN: head -->
+<BMT_FamineLocust.tools.head.label>TODO</BMT_FamineLocust.tools.head.label>
+
+
+<!-- EN: fenrid stoat -->
+<BMT_FenridStoat.label>TODO</BMT_FenridStoat.label>
+<!-- EN: A large species of mustelid that can survive both toxic habitats as well as fights with most other native predators. Its preferred prey is varmots and they are often tamed for the express purpose of keeping varmots out of farms and granaries. It is known for digging up previously buried varmot corpses, much to the surprise of new tamers. -->
+<BMT_FenridStoat.description>TODO</BMT_FenridStoat.description>
+<!-- EN: left claw -->
+<BMT_FenridStoat.tools.left_claw.label>TODO</BMT_FenridStoat.tools.left_claw.label>
+<!-- EN: claw -->
+<BMT_FenridStoat.tools.left_claw.labelNoLocation>TODO</BMT_FenridStoat.tools.left_claw.labelNoLocation>
+<!-- EN: right claw -->
+<BMT_FenridStoat.tools.right_claw.label>TODO</BMT_FenridStoat.tools.right_claw.label>
+<!-- EN: claw -->
+<BMT_FenridStoat.tools.right_claw.labelNoLocation>TODO</BMT_FenridStoat.tools.right_claw.labelNoLocation>
+<!-- EN: razorfangs -->
+<BMT_FenridStoat.tools.razorfangs.label>TODO</BMT_FenridStoat.tools.razorfangs.label>
+<!-- EN: head -->
+<BMT_FenridStoat.tools.head.label>TODO</BMT_FenridStoat.tools.head.label>
+
+
+<!-- EN: gastro toad egg (fert.) -->
+<BMT_EggGastroToadFertilized.label>TODO</BMT_EggGastroToadFertilized.label>
+<!-- EN: A fertilized gastro toad egg. If all goes well, it should hatch into a polluwog. It can be eaten raw, but it's much better cooked. This egg needs to be kept in water to survive. -->
+<BMT_EggGastroToadFertilized.description>TODO</BMT_EggGastroToadFertilized.description>
+
+<!-- EN: gastro toad egg (unfert.) -->
+<BMT_EggGastroToadUnfertilized.label>TODO</BMT_EggGastroToadUnfertilized.label>
+<!-- EN: An unfertilized gastro toad egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggGastroToadUnfertilized.description>TODO</BMT_EggGastroToadUnfertilized.description>
+
+<!-- EN: gastro toad -->
+<BMT_GastroToad.label>TODO</BMT_GastroToad.label>
+<!-- EN: A funny looking toad bigger than some rabbits. It uses its sticky acidic tongue and wide maw to snag small prey. Some waster colonies tame and raise them for their meat as well as the drug-like bile they produce. -->
+<BMT_GastroToad.description>TODO</BMT_GastroToad.description>
+<!-- EN: Eating tiny prey. -->
+<BMT_GastroToad.comps.CompBottomFeeder.consumingFoodReportString>TODO</BMT_GastroToad.comps.CompBottomFeeder.consumingFoodReportString>
+<!-- EN: left claw -->
+<BMT_GastroToad.tools.left_claw.label>TODO</BMT_GastroToad.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_GastroToad.tools.right_claw.label>TODO</BMT_GastroToad.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_GastroToad.tools.head.label>TODO</BMT_GastroToad.tools.head.label>
+
+<!-- EN: polluwog -->
+<BMT_Polluwog.label>TODO</BMT_Polluwog.label>
+<!-- EN: The larval form of the gastro toad. It lives in the disgusting waters of polluted biomes, feeding off any detritus and plants it can reach. It often lives in large groups. -->
+<BMT_Polluwog.description>TODO</BMT_Polluwog.description>
+<!-- EN: teeth -->
+<BMT_Polluwog.tools.teeth.label>TODO</BMT_Polluwog.tools.teeth.label>
+<!-- EN: head -->
+<BMT_Polluwog.tools.head.label>TODO</BMT_Polluwog.tools.head.label>
+
+
+<!-- EN: glowtail egg (fert.) -->
+<BMT_EggGlowtailFertilized.label>TODO</BMT_EggGlowtailFertilized.label>
+<!-- EN: A fertilized glowtail egg. If all goes well, it should hatch into a baby glowtail. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggGlowtailFertilized.description>TODO</BMT_EggGlowtailFertilized.description>
+
+<!-- EN: glowtail egg (unfert.) -->
+<BMT_EggGlowtailUnfertilized.label>TODO</BMT_EggGlowtailUnfertilized.label>
+<!-- EN: An unfertilized glowtail egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggGlowtailUnfertilized.description>TODO</BMT_EggGlowtailUnfertilized.description>
+
+<!-- EN: glowtail -->
+<BMT_Glowtail.label>TODO</BMT_Glowtail.label>
+<!-- EN: A small lizard adapted to toxic environments, it uses its glowing tail tip to lure in flying insects to eat. It's considered rather cute by denizens of polluted lands and is often kept as both pet and pest control, much like a cat. -->
+<BMT_Glowtail.description>TODO</BMT_Glowtail.description>
+<!-- EN: Luring in bugs. -->
+<BMT_Glowtail.comps.CompBottomFeeder.consumingFoodReportString>TODO</BMT_Glowtail.comps.CompBottomFeeder.consumingFoodReportString>
+<!-- EN: left claw -->
+<BMT_Glowtail.tools.left_claw.label>TODO</BMT_Glowtail.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_Glowtail.tools.right_claw.label>TODO</BMT_Glowtail.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_Glowtail.tools.head.label>TODO</BMT_Glowtail.tools.head.label>
+
+
+<!-- EN: maligoat -->
+<BMT_Maligoat.label>TODO</BMT_Maligoat.label>
+<!-- EN: Naturally so hideous and maligned for its looks that it makes people flinch and cringe on sight, it is not often kept as a farm animal. For those that do so however, it produces milk of a high quality not seen elsewhere. -->
+<BMT_Maligoat.description>TODO</BMT_Maligoat.description>
+<!-- EN: head -->
+<BMT_Maligoat.tools.head.label>TODO</BMT_Maligoat.tools.head.label>
+
+
+<!-- EN: mantrap -->
+<BMT_Creature_Mantrap.label>TODO</BMT_Creature_Mantrap.label>
+<!-- EN: Massive compared to its progenitor, the venus flytrap, the mantrap is named such due to its ability to snag prey the size of humans. This variant has managed to develop proto-feet and can move very slowly to more food-rich environments. This all tends to terrify people. -->
+<BMT_Creature_Mantrap.description>TODO</BMT_Creature_Mantrap.description>
+<!-- EN: left maw -->
+<BMT_Creature_Mantrap.tools.left_maw.label>TODO</BMT_Creature_Mantrap.tools.left_maw.label>
+<!-- EN: right maw -->
+<BMT_Creature_Mantrap.tools.right_maw.label>TODO</BMT_Creature_Mantrap.tools.right_maw.label>
+
+
+<!-- EN: megakrill egg (fert.) -->
+<BMT_EggMegakrillFertilized.label>TODO</BMT_EggMegakrillFertilized.label>
+<!-- EN: A fertilized megakrill egg. If all goes well, it should hatch into a baby megakrill. It can be eaten raw, but it's much better cooked. This egg needs to be kept in water to survive. -->
+<BMT_EggMegakrillFertilized.description>TODO</BMT_EggMegakrillFertilized.description>
+
+<!-- EN: megakrill egg (unfert.) -->
+<BMT_EggMegakrillUnfertilized.label>TODO</BMT_EggMegakrillUnfertilized.label>
+<!-- EN: An unfertilized megaroach egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggMegakrillUnfertilized.description>TODO</BMT_EggMegakrillUnfertilized.description>
+
+<!-- EN: megakrill -->
+<BMT_Megakrill.label>TODO</BMT_Megakrill.label>
+<!-- EN: While much larger than traditional krill, the megakrill is nearly as harmless. It eats algae and the like from polluted ponds and rivers. Some colonies keep swarms of them in ponds as emergency food. -->
+<BMT_Megakrill.description>TODO</BMT_Megakrill.description>
+<!-- EN: head -->
+<BMT_Megakrill.tools.head.label>TODO</BMT_Megakrill.tools.head.label>
+
+
+<!-- EN: megaphorid -->
+<BMT_Megaphorid.label>TODO</BMT_Megaphorid.label>
+<!-- EN: A glass cannon of a creature, this disgusting bug attacks animals many times its size and tends to die in the process. Unbeknownst to the attacked, they have usually been injected with the phorid's young, which will slowly devour them from the inside out. It can survive in all but the most cold and barren environments. -->
+<BMT_Megaphorid.description>TODO</BMT_Megaphorid.description>
+<!-- EN: stinger -->
+<BMT_Megaphorid.tools.stinger.label>TODO</BMT_Megaphorid.tools.stinger.label>
+
+<!-- EN: megaphorid maggot -->
+<BMT_MegaphoridLarva.label>TODO</BMT_MegaphoridLarva.label>
+<!-- EN: The larval form of the megaphorid fly. It is extremely ravenous and not very dangerous on its own, but they are rarely if ever found as such. They are most often found having burst out of an infected animal. -->
+<BMT_MegaphoridLarva.description>TODO</BMT_MegaphoridLarva.description>
+<!-- EN: proboscis -->
+<BMT_MegaphoridLarva.tools.proboscis.label>TODO</BMT_MegaphoridLarva.tools.proboscis.label>
+<!-- EN: head -->
+<BMT_MegaphoridLarva.tools.head.label>TODO</BMT_MegaphoridLarva.tools.head.label>
+
+
+<!-- EN: megaroach egg (fert.) -->
+<BMT_EggMegaroachFertilized.label>TODO</BMT_EggMegaroachFertilized.label>
+<!-- EN: A fertilized megaroach egg. If all goes well, it should hatch into a baby megaroach. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggMegaroachFertilized.description>TODO</BMT_EggMegaroachFertilized.description>
+
+<!-- EN: megaroach egg (unfert.) -->
+<BMT_EggMegaroachUnfertilized.label>TODO</BMT_EggMegaroachUnfertilized.label>
+<!-- EN: An unfertilized megaroach egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggMegaroachUnfertilized.description>TODO</BMT_EggMegaroachUnfertilized.description>
+
+<!-- EN: megaroach -->
+<BMT_Megaroach.label>TODO</BMT_Megaroach.label>
+<!-- EN: This small, solitary roach can survive in nearly any polluted environment. While most roaches are considered pests, this species actually keeps colonies it lives in cleaner by chowing down on all kinds of filth. -->
+<BMT_Megaroach.description>TODO</BMT_Megaroach.description>
+<!-- EN: head -->
+<BMT_Megaroach.tools.head.label>TODO</BMT_Megaroach.tools.head.label>
+
+
+<!-- EN: mucklurker catfish egg (fert.) -->
+<BMT_EggMucklurkerCatfishFertilized.label>TODO</BMT_EggMucklurkerCatfishFertilized.label>
+<!-- EN: A fertilized mucklurker catfish egg. If all goes well, it should hatch into a baby catfish. It can be eaten raw, but it's much better cooked. This egg needs to be kept in water to survive. -->
+<BMT_EggMucklurkerCatfishFertilized.description>TODO</BMT_EggMucklurkerCatfishFertilized.description>
+
+<!-- EN: mucklurker catfish egg (unfert.) -->
+<BMT_EggMucklurkerCatfishUnfertilized.label>TODO</BMT_EggMucklurkerCatfishUnfertilized.label>
+<!-- EN: An unfertilized mucklurker catfish egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggMucklurkerCatfishUnfertilized.description>TODO</BMT_EggMucklurkerCatfishUnfertilized.description>
+
+<!-- EN: mucklurker catfish -->
+<BMT_MucklurkerCatfish.label>TODO</BMT_MucklurkerCatfish.label>
+<!-- EN: Huge yet slow, the mucklurker catfish waits along the filthy bottom of waterways for its prey to come to it, luring them in using the glowing tips of its whiskers. -->
+<BMT_MucklurkerCatfish.description>TODO</BMT_MucklurkerCatfish.description>
+<!-- EN: Digesting {PAWN_nameDef}: {SECONDS} seconds left -->
+<BMT_MucklurkerCatfish.comps.CompDevourer.digestingInspector>TODO</BMT_MucklurkerCatfish.comps.CompDevourer.digestingInspector>
+<!-- EN: A mucklurker catfish swallowed {PAWN_nameDef} whole! Kill the fish before it digests {PAWN_nameDef}. -->
+<BMT_MucklurkerCatfish.comps.CompDevourer.messageDigested>TODO</BMT_MucklurkerCatfish.comps.CompDevourer.messageDigested>
+<!-- EN: The mucklurker catfish has regurgitated {PAWN_nameDef}. -->
+<BMT_MucklurkerCatfish.comps.CompDevourer.messageDigestionCompleted>TODO</BMT_MucklurkerCatfish.comps.CompDevourer.messageDigestionCompleted>
+<!-- EN: {PAWN_nameDef} emerged from the catfish. -->
+<BMT_MucklurkerCatfish.comps.CompDevourer.messageEmerged>TODO</BMT_MucklurkerCatfish.comps.CompDevourer.messageEmerged>
+<!-- EN: {PAWN_nameDef} emerged from the catfish's corpse. -->
+<BMT_MucklurkerCatfish.comps.CompDevourer.messageEmergedCorpse>TODO</BMT_MucklurkerCatfish.comps.CompDevourer.messageEmergedCorpse>
+<!-- EN: teeth -->
+<BMT_MucklurkerCatfish.tools.teeth.label>TODO</BMT_MucklurkerCatfish.tools.teeth.label>
+<!-- EN: head -->
+<BMT_MucklurkerCatfish.tools.head.label>TODO</BMT_MucklurkerCatfish.tools.head.label>
+
+
+<!-- EN: norphea egg (fert.) -->
+<BMT_EggNorpheaFertilized.label>TODO</BMT_EggNorpheaFertilized.label>
+<!-- EN: A fertilized norphea egg. If all goes well, it should hatch into a baby norphea. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggNorpheaFertilized.description>TODO</BMT_EggNorpheaFertilized.description>
+
+<!-- EN: norphea egg (unfert.) -->
+<BMT_EggNorpheaUnfertilized.label>TODO</BMT_EggNorpheaUnfertilized.label>
+<!-- EN: An unfertilized norphea egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggNorpheaUnfertilized.description>TODO</BMT_EggNorpheaUnfertilized.description>
+
+<!-- EN: mutagenic norphea -->
+<BMT_MutagenicNorphea.label>TODO</BMT_MutagenicNorphea.label>
+<!-- EN: This unique insectoid's body is so adapted to environmental toxins that it cannot survive without them. It periodically produces a liquid that can induce mutations in humans. -->
+<BMT_MutagenicNorphea.description>TODO</BMT_MutagenicNorphea.description>
+<!-- EN: mandibles -->
+<BMT_MutagenicNorphea.tools.mandibles.label>TODO</BMT_MutagenicNorphea.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_MutagenicNorphea.tools.head.label>TODO</BMT_MutagenicNorphea.tools.head.label>
+
+
+<!-- EN: mutapox vial -->
+<BMT_MutapoxVial.label>TODO</BMT_MutapoxVial.label>
+<!-- EN: A potent liquid form of the mutapox virus. It can be milked from a strange insectoid from polluted biomes. Weirdly, it is somewhat enjoyable to consume. -->
+<BMT_MutapoxVial.description>TODO</BMT_MutapoxVial.description>
+<!-- EN: Snort {0} -->
+<BMT_MutapoxVial.ingestible.ingestCommandString>TODO</BMT_MutapoxVial.ingestible.ingestCommandString>
+<!-- EN: Snorting {0}. -->
+<BMT_MutapoxVial.ingestible.ingestReportString>TODO</BMT_MutapoxVial.ingestible.ingestReportString>
+
+
+<!-- EN: mutating tumorfish egg (fert.) -->
+<BMT_EggMutatingTumorfishFertilized.label>TODO</BMT_EggMutatingTumorfishFertilized.label>
+<!-- EN: A fertilized tumorfish egg. If all goes well, it should hatch into a baby tumorfish. It can be eaten raw, but it's much better cooked. This egg needs to be kept in water to survive. -->
+<BMT_EggMutatingTumorfishFertilized.description>TODO</BMT_EggMutatingTumorfishFertilized.description>
+
+<!-- EN: mutating tumorfish egg (unfert.) -->
+<BMT_EggMutatingTumorfishUnfertilized.label>TODO</BMT_EggMutatingTumorfishUnfertilized.label>
+<!-- EN: An unfertilized mutating tumorfish egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggMutatingTumorfishUnfertilized.description>TODO</BMT_EggMutatingTumorfishUnfertilized.description>
+
+<!-- EN: mutating tumorfish -->
+<BMT_MutatingTumorfishAdult.label>TODO</BMT_MutatingTumorfishAdult.label>
+<!-- EN: The adult form of the tumorfish. Now adapted to an amphibious lifestyle, it can hunt in water as well as on land. Despite still being quite fishy, it can move with surprising dexterity out of water. -->
+<BMT_MutatingTumorfishAdult.description>TODO</BMT_MutatingTumorfishAdult.description>
+<!-- EN: teeth -->
+<BMT_MutatingTumorfishAdult.tools.teeth.label>TODO</BMT_MutatingTumorfishAdult.tools.teeth.label>
+<!-- EN: head -->
+<BMT_MutatingTumorfishAdult.tools.head.label>TODO</BMT_MutatingTumorfishAdult.tools.head.label>
+
+<!-- EN: mutating tumorfish fry -->
+<BMT_MutatingTumorfishFry.label>TODO</BMT_MutatingTumorfishFry.label>
+<!-- EN: The second life stage of the tumorfish. It is now bigger and omnivorous, strong enough to hunt when necessary. It has limited movement outside the water. -->
+<BMT_MutatingTumorfishFry.description>TODO</BMT_MutatingTumorfishFry.description>
+<!-- EN: teeth -->
+<BMT_MutatingTumorfishFry.tools.teeth.label>TODO</BMT_MutatingTumorfishFry.tools.teeth.label>
+<!-- EN: head -->
+<BMT_MutatingTumorfishFry.tools.head.label>TODO</BMT_MutatingTumorfishFry.tools.head.label>
+
+<!-- EN: mutating tumorfish spawn -->
+<BMT_MutatingTumorfishSpawn.label>TODO</BMT_MutatingTumorfishSpawn.label>
+<!-- EN: The first stage of the tumorfish life cycle. It is still almost fully aquatic and quite weak. -->
+<BMT_MutatingTumorfishSpawn.description>TODO</BMT_MutatingTumorfishSpawn.description>
+<!-- EN: teeth -->
+<BMT_MutatingTumorfishSpawn.tools.teeth.label>TODO</BMT_MutatingTumorfishSpawn.tools.teeth.label>
+<!-- EN: head -->
+<BMT_MutatingTumorfishSpawn.tools.head.label>TODO</BMT_MutatingTumorfishSpawn.tools.head.label>
+
+
+<!-- EN: pustule hornet -->
+<BMT_ColonyPustuleHornet.label>TODO</BMT_ColonyPustuleHornet.label>
+<!-- EN: Predatory and dangerous, these hornets release toxic gas should they be harmed or killed. They defend their hives and their queen with considerable ferocity backed up by stings laced with potent neurotoxin.\n\nThey do not reproduce outside of their hives and give very little meat or chitin. This variety is loyal to the domesticated queen. -->
+<BMT_ColonyPustuleHornet.description>TODO</BMT_ColonyPustuleHornet.description>
+<!-- EN: head -->
+<BMT_ColonyPustuleHornet.tools.head.label>TODO</BMT_ColonyPustuleHornet.tools.head.label>
+<!-- EN: stinger -->
+<BMT_ColonyPustuleHornet.tools.stinger.label>TODO</BMT_ColonyPustuleHornet.tools.stinger.label>
+
+<!-- EN: pustule hornet -->
+<BMT_PustuleHornet.label>TODO</BMT_PustuleHornet.label>
+<!-- EN: Predatory and dangerous, these hornets release toxic gas should they be harmed or killed. They defend their hives and their queen with considerable ferocity backed up by stings laced with potent neurotoxin.\n\nThey do not reproduce outside of their hives and give very little meat or chitin. -->
+<BMT_PustuleHornet.description>TODO</BMT_PustuleHornet.description>
+<!-- EN: head -->
+<BMT_PustuleHornet.tools.head.label>TODO</BMT_PustuleHornet.tools.head.label>
+<!-- EN: stinger -->
+<BMT_PustuleHornet.tools.stinger.label>TODO</BMT_PustuleHornet.tools.stinger.label>
+
+<!-- EN: pustule hornet -->
+<BMT_PustuleHornetSpawned.label>TODO</BMT_PustuleHornetSpawned.label>
+<!-- EN: Predatory and dangerous, these wasps release toxic gas should they be killed. They defend their hives and their queen with considerable ferocity backed up by stings laced with potent neurotoxin.\n\nThey do not reproduce outside of their hives and give very little meat or chitin. -->
+<BMT_PustuleHornetSpawned.description>TODO</BMT_PustuleHornetSpawned.description>
+<!-- EN: head -->
+<BMT_PustuleHornetSpawned.tools.head.label>TODO</BMT_PustuleHornetSpawned.tools.head.label>
+<!-- EN: stinger -->
+<BMT_PustuleHornetSpawned.tools.stinger.label>TODO</BMT_PustuleHornetSpawned.tools.stinger.label>
+
+
+<!-- EN: pustule queen -->
+<BMT_ColonyPustuleHornetQueen.label>TODO</BMT_ColonyPustuleHornetQueen.label>
+<!-- EN: Unlike most other insect queens, this matriarch is very dangerous. She is nearly as fast as her spawn and packs a greater punch with her stings. Her stings inject a more potent version her species' neurotoxin, allowing for her swarm to quickly overpower anything living in their way. -->
+<BMT_ColonyPustuleHornetQueen.description>TODO</BMT_ColonyPustuleHornetQueen.description>
+<!-- EN: head -->
+<BMT_ColonyPustuleHornetQueen.tools.head.label>TODO</BMT_ColonyPustuleHornetQueen.tools.head.label>
+<!-- EN: stinger -->
+<BMT_ColonyPustuleHornetQueen.tools.stinger.label>TODO</BMT_ColonyPustuleHornetQueen.tools.stinger.label>
+
+<!-- EN: pustule hornet queen egg (fert.) -->
+<BMT_EggPustuleHornetQueenFertilized.label>TODO</BMT_EggPustuleHornetQueenFertilized.label>
+<!-- EN: A fertilized pustule hornet queen egg. If all goes well, it should hatch into a young queen loyal to the humans who hatched her. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggPustuleHornetQueenFertilized.description>TODO</BMT_EggPustuleHornetQueenFertilized.description>
+
+<!-- EN: pustule queen -->
+<BMT_PustuleHornetQueen.label>TODO</BMT_PustuleHornetQueen.label>
+<!-- EN: Unlike most other insect queens, this matriarch is very dangerous. She is nearly as fast as her spawn and packs a greater punch with her stings. Her stings inject a more potent version her species' neurotoxin, allowing for her swarm to quickly overpower anything living in their way. The sheer bulk of her body prevents especially long active flights, forcing her to slow her movement for longer periods than drones. -->
+<BMT_PustuleHornetQueen.description>TODO</BMT_PustuleHornetQueen.description>
+<!-- EN: head -->
+<BMT_PustuleHornetQueen.tools.head.label>TODO</BMT_PustuleHornetQueen.tools.head.label>
+<!-- EN: stinger -->
+<BMT_PustuleHornetQueen.tools.stinger.label>TODO</BMT_PustuleHornetQueen.tools.stinger.label>
+
+
+<!-- EN: pustule hornet stinger -->
+<BMT_PustuleHornetStinger.label>TODO</BMT_PustuleHornetStinger.label>
+<!-- EN: The stinger pulled from the body of a pustule hornet. It's usually not worth much, but it does make a decent unique weapon. -->
+<BMT_PustuleHornetStinger.description>TODO</BMT_PustuleHornetStinger.description>
+<!-- EN: tip -->
+<BMT_PustuleHornetStinger.tools.tip.label>TODO</BMT_PustuleHornetStinger.tools.tip.label>
+<!-- EN: base -->
+<BMT_PustuleHornetStinger.tools.base.label>TODO</BMT_PustuleHornetStinger.tools.base.label>
+
+
+<!-- EN: regal milk -->
+<BMT_RegalMilk.label>TODO</BMT_RegalMilk.label>
+<!-- EN: Regal milk from the hideous maligoat. It is delightfully delicious when eaten raw. -->
+<BMT_RegalMilk.description>TODO</BMT_RegalMilk.description>
+
+<!-- EN: tox wood -->
+<BMT_Toxwood.label>TODO</BMT_Toxwood.label>
+<!-- EN: Wood from trees or other fibrous plants that live in polluted areas. Useful for building structures and weapons. It is a good fuel for campfires and generators, and can be refined into chemfuel. In a pinch, a piece of wood can be used as a weapon or a leg. Due to its poor quality, anything made from it will be of lesser quality. -->
+<BMT_Toxwood.description>TODO</BMT_Toxwood.description>
+<!-- EN: tox-wooden -->
+<BMT_Toxwood.stuffProps.stuffAdjective>TODO</BMT_Toxwood.stuffProps.stuffAdjective>
+<!-- EN: log -->
+<BMT_Toxwood.tools.log.label>TODO</BMT_Toxwood.tools.log.label>
+
+<!-- EN: tox-sheep wool -->
+<BMT_ToxWoolSheep.label>TODO</BMT_ToxWoolSheep.label>
+<!-- EN: Tox-sheep's wool. It provides good insulation and protects against environmental toxins. -->
+<BMT_ToxWoolSheep.description>TODO</BMT_ToxWoolSheep.description>
+
+
+<!-- EN: sacapillar egg (fert.) -->
+<BMT_EggSacapillarFertilized.label>TODO</BMT_EggSacapillarFertilized.label>
+<!-- EN: A fertilized sacapillar egg. If all goes well, it should hatch into a baby sacapillar. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggSacapillarFertilized.description>TODO</BMT_EggSacapillarFertilized.description>
+
+<!-- EN: sacapillar egg (unfert.) -->
+<BMT_EggSacapillarUnfertilized.label>TODO</BMT_EggSacapillarUnfertilized.label>
+<!-- EN: An unfertilized sacapillar egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggSacapillarUnfertilized.description>TODO</BMT_EggSacapillarUnfertilized.description>
+
+<!-- EN: sacapillar -->
+<BMT_Sacapillar.label>TODO</BMT_Sacapillar.label>
+<!-- EN: Timid by nature, this larva-like bug has a large thorax filled with putrescent gasses, allowing it to move about and escape attackers while barely touching the ground. It releases these gasses when attacked, often allowing it to escape unharmed. The gasses it contains also permit it to carry large loads, and many colonies in polluted areas use them as ridable pack animals. -->
+<BMT_Sacapillar.description>TODO</BMT_Sacapillar.description>
+<!-- EN: mandibles -->
+<BMT_Sacapillar.tools.mandibles.label>TODO</BMT_Sacapillar.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_Sacapillar.tools.head.label>TODO</BMT_Sacapillar.tools.head.label>
+
+
+<!-- EN: screecher egg (fert.) -->
+<BMT_EggScreecherFertilized.label>TODO</BMT_EggScreecherFertilized.label>
+<!-- EN: A fertilized screecher egg. If all goes well, it should hatch into a screecher chick. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggScreecherFertilized.description>TODO</BMT_EggScreecherFertilized.description>
+
+<!-- EN: screecher egg (unfert.) -->
+<BMT_EggScreecherUnfertilized.label>TODO</BMT_EggScreecherUnfertilized.label>
+<!-- EN: An unfertilized screecher egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggScreecherUnfertilized.description>TODO</BMT_EggScreecherUnfertilized.description>
+
+<!-- EN: screecher -->
+<BMT_Screecher.label>TODO</BMT_Screecher.label>
+<!-- EN: Mutated by pollution, this corvid has gained the ability to stun its prey using its cries while it attacks. It tends to hunt in packs. -->
+<BMT_Screecher.description>TODO</BMT_Screecher.description>
+<!-- EN: claws -->
+<BMT_Screecher.tools.claws.label>TODO</BMT_Screecher.tools.claws.label>
+<!-- EN: beak -->
+<BMT_Screecher.tools.beak.label>TODO</BMT_Screecher.tools.beak.label>
+<!-- EN: head -->
+<BMT_Screecher.tools.head.label>TODO</BMT_Screecher.tools.head.label>
+
+
+<!-- EN: sludgecrawler egg (fert.) -->
+<BMT_EggSludgeCrawlerFertilized.label>TODO</BMT_EggSludgeCrawlerFertilized.label>
+<!-- EN: A fertilized sludgecrawler egg. If all goes well, it should hatch into a baby sludgecrawler. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggSludgeCrawlerFertilized.description>TODO</BMT_EggSludgeCrawlerFertilized.description>
+
+<!-- EN: sludgecrawler egg (unfert.) -->
+<BMT_EggSludgeCrawlerUnfertilized.label>TODO</BMT_EggSludgeCrawlerUnfertilized.label>
+<!-- EN: An unfertilized sludgecrawler egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggSludgeCrawlerUnfertilized.description>TODO</BMT_EggSludgeCrawlerUnfertilized.description>
+
+<!-- EN: sludgecrawler -->
+<BMT_SludgeCrawler.label>TODO</BMT_SludgeCrawler.label>
+<!-- EN: A gigantic mutant snail with two heads. It uses its unique slime for defense, as it rapidly hardens into something akin to biological cement. -->
+<BMT_SludgeCrawler.description>TODO</BMT_SludgeCrawler.description>
+<!-- EN: head -->
+<BMT_SludgeCrawler.tools.head.label>TODO</BMT_SludgeCrawler.tools.head.label>
+
+
+<!-- EN: smog moth -->
+<BMT_SmogMoth.label>TODO</BMT_SmogMoth.label>
+<!-- EN: A large moth with wings with markings that glow faintly in the dark. This creature uses its bioluminescent abdomen to lure in prey. -->
+<BMT_SmogMoth.description>TODO</BMT_SmogMoth.description>
+<!-- EN: proboscis -->
+<BMT_SmogMoth.tools.proboscis.label>TODO</BMT_SmogMoth.tools.proboscis.label>
+<!-- EN: wing -->
+<BMT_SmogMoth.tools.wing.label>TODO</BMT_SmogMoth.tools.wing.label>
+<!-- EN: head -->
+<BMT_SmogMoth.tools.head.label>TODO</BMT_SmogMoth.tools.head.label>
+
+<!-- EN: smog moth egg (fert.) -->
+<BMT_SmogMothEggFertilized.label>TODO</BMT_SmogMothEggFertilized.label>
+<!-- EN: A fertilized smog moth egg. If all goes well, it should hatch into a smog larvae. It can be eaten raw, but it's much better cooked. -->
+<BMT_SmogMothEggFertilized.description>TODO</BMT_SmogMothEggFertilized.description>
+
+<!-- EN: smog moth egg (unfert.) -->
+<BMT_SmogMothEggUnfertilized.label>TODO</BMT_SmogMothEggUnfertilized.label>
+<!-- EN: An unfertilized smog moth egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_SmogMothEggUnfertilized.description>TODO</BMT_SmogMothEggUnfertilized.description>
+
+<!-- EN: smog caterpillar -->
+<BMT_SmogMothLarvae.label>TODO</BMT_SmogMothLarvae.label>
+<!-- EN: The larval form of the smog moth. To deter predators, it uses toxic colors. -->
+<BMT_SmogMothLarvae.description>TODO</BMT_SmogMothLarvae.description>
+<!-- EN: proboscis -->
+<BMT_SmogMothLarvae.tools.proboscis.label>TODO</BMT_SmogMothLarvae.tools.proboscis.label>
+<!-- EN: head -->
+<BMT_SmogMothLarvae.tools.head.label>TODO</BMT_SmogMothLarvae.tools.head.label>
+
+<!-- EN: smog pupa -->
+<BMT_SmogPupa.label>TODO</BMT_SmogPupa.label>
+<!-- EN: The pupal form of the smog moth. While immobile, its hard shell and terrible taste protects it from most predators. -->
+<BMT_SmogPupa.description>TODO</BMT_SmogPupa.description>
+<!-- EN: Twitching -->
+<BMT_SmogPupa.tools.Twitching.label>TODO</BMT_SmogPupa.tools.Twitching.label>
+
+
+<!-- EN: swarmcaller egg (fert.) -->
+<BMT_EggSwarmcallerFertilized.label>TODO</BMT_EggSwarmcallerFertilized.label>
+<!-- EN: A fertilized swarmcaller egg. If all goes well, it should hatch into a baby swarmcaller. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggSwarmcallerFertilized.description>TODO</BMT_EggSwarmcallerFertilized.description>
+
+<!-- EN: swarmcaller egg (unfert.) -->
+<BMT_EggSwarmcallerUnfertilized.label>TODO</BMT_EggSwarmcallerUnfertilized.label>
+<!-- EN: An unfertilized swarmcaller egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggSwarmcallerUnfertilized.description>TODO</BMT_EggSwarmcallerUnfertilized.description>
+
+<!-- EN: swarmcaller -->
+<BMT_Swarmcaller.label>TODO</BMT_Swarmcaller.label>
+<!-- EN: Found only in polluted areas, this insectoid feeds on otherwise inedible toxic waste. Unfortunately for any humanoids around it, eating said waste tends to lure in other insectoids. -->
+<BMT_Swarmcaller.description>TODO</BMT_Swarmcaller.description>
+<!-- EN: head -->
+<BMT_Swarmcaller.tools.head.label>TODO</BMT_Swarmcaller.tools.head.label>
+
+
+<!-- EN: tainted turtle egg (fert.) -->
+<BMT_EggTaintedTurtleFertilized.label>TODO</BMT_EggTaintedTurtleFertilized.label>
+<!-- EN: A fertilized tainted turtle egg. If all goes well, it should hatch into a baby tainted turtle. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggTaintedTurtleFertilized.description>TODO</BMT_EggTaintedTurtleFertilized.description>
+
+<!-- EN: tainted turtle egg (unfert.) -->
+<BMT_EggTaintedTurtleUnfertilized.label>TODO</BMT_EggTaintedTurtleUnfertilized.label>
+<!-- EN: An unfertilized tainted turtle egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggTaintedTurtleUnfertilized.description>TODO</BMT_EggTaintedTurtleUnfertilized.description>
+
+<!-- EN: tainted turtle -->
+<BMT_TaintedTurtle.label>TODO</BMT_TaintedTurtle.label>
+<!-- EN: A mutated turtle that can withstand the noxious waters of polluted biomes. It cannot however survive its own toxin-filled sacs bursting due to high stress. -->
+<BMT_TaintedTurtle.description>TODO</BMT_TaintedTurtle.description>
+<!-- EN: beak -->
+<BMT_TaintedTurtle.tools.beak.label>TODO</BMT_TaintedTurtle.tools.beak.label>
+<!-- EN: head -->
+<BMT_TaintedTurtle.tools.head.label>TODO</BMT_TaintedTurtle.tools.head.label>
+
+
+<!-- EN: tox-clear -->
+<BMT_ToxClear.label>TODO</BMT_ToxClear.label>
+<!-- EN: A tablet containing a mixture of activated carbon and purging agents, instantly removing all traces of toxins from a body upon ingestion - often violently, causing vomiting. -->
+<BMT_ToxClear.description>TODO</BMT_ToxClear.description>
+<!-- EN: Take {0} -->
+<BMT_ToxClear.ingestible.ingestCommandString>TODO</BMT_ToxClear.ingestible.ingestCommandString>
+<!-- EN: Taking {0}. -->
+<BMT_ToxClear.ingestible.ingestReportString>TODO</BMT_ToxClear.ingestible.ingestReportString>
+
+
+<!-- EN: toxic chitin -->
+<BMT_ToxiChitin.label>TODO</BMT_ToxiChitin.label>
+<!-- EN: Chitin of a giant insect adapted to toxic environments. It's fairly durable. -->
+<BMT_ToxiChitin.description>TODO</BMT_ToxiChitin.description>
+
+
+<!-- EN: tox-wool sheep -->
+<BMT_ToxSheep.label>TODO</BMT_ToxSheep.label>
+<!-- EN: Most sheep produce wool, but only this breed produces wool that absorbs toxins, allowing unmodified humans to survive for longer in polluted lands were they to wear clothes made from it. -->
+<BMT_ToxSheep.description>TODO</BMT_ToxSheep.description>
+<!-- EN: head -->
+<BMT_ToxSheep.tools.head.label>TODO</BMT_ToxSheep.tools.head.label>
+<!-- EN: left hoof -->
+<BMT_ToxSheep.tools.left_hoof.label>TODO</BMT_ToxSheep.tools.left_hoof.label>
+<!-- EN: right hoof -->
+<BMT_ToxSheep.tools.right_hoof.label>TODO</BMT_ToxSheep.tools.right_hoof.label>
+
+
+<!-- EN: triple snapper egg (fert.) -->
+<BMT_EggTripleSnapperFertilized.label>TODO</BMT_EggTripleSnapperFertilized.label>
+<!-- EN: A fertilized triple snapper egg. If all goes well, it should hatch into a baby triple snapper. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggTripleSnapperFertilized.description>TODO</BMT_EggTripleSnapperFertilized.description>
+
+<!-- EN: triple snapper egg (unfert.) -->
+<BMT_EggTripleSnapperUnfertilized.label>TODO</BMT_EggTripleSnapperUnfertilized.label>
+<!-- EN: An unfertilized triple snapper egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggTripleSnapperUnfertilized.description>TODO</BMT_EggTripleSnapperUnfertilized.description>
+
+<!-- EN: triple snapper -->
+<BMT_TripleSnapper.label>TODO</BMT_TripleSnapper.label>
+<!-- EN: With three heads comes the ability to attack fast and see in almost every direction. The triple snapper is an apex predator of polluted waters. It cannot, however, move very fast on land. -->
+<BMT_TripleSnapper.description>TODO</BMT_TripleSnapper.description>
+<!-- EN: head -->
+<BMT_TripleSnapper.tools.head.label>TODO</BMT_TripleSnapper.tools.head.label>
+
+
+<!-- EN: varmot -->
+<BMT_Varmot.label>TODO</BMT_Varmot.label>
+<!-- EN: A small herbivore that can often be found near human settlements in colder climates. For some reason, it tries to get towards human crops and stored food before any local plants. -->
+<BMT_Varmot.description>TODO</BMT_Varmot.description>
+<!-- EN: head -->
+<BMT_Varmot.tools.head.label>TODO</BMT_Varmot.tools.head.label>
+
+
+<!-- EN: waste hound -->
+<BMT_WasteHound.label>TODO</BMT_WasteHound.label>
+<!-- EN: Despite its gaunt and somewhat haggard appearance, the wastehound is both agile and potentially dangerous for anyone that angers one, even moreso should it have a pack backing it up. Its speed is enhanced by the toxins found in pollution. -->
+<BMT_WasteHound.description>TODO</BMT_WasteHound.description>
+<!-- EN: left claw -->
+<BMT_WasteHound.tools.left_claw.label>TODO</BMT_WasteHound.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_WasteHound.tools.right_claw.label>TODO</BMT_WasteHound.tools.right_claw.label>
+<!-- EN: razorfangs -->
+<BMT_WasteHound.tools.razorfangs.label>TODO</BMT_WasteHound.tools.razorfangs.label>
+<!-- EN: head -->
+<BMT_WasteHound.tools.head.label>TODO</BMT_WasteHound.tools.head.label>
+
+
+<!-- EN: pustule hornet hive -->
+<BMT_PustuleHornetHive.label>TODO</BMT_PustuleHornetHive.label>
+<!-- EN: A hive of giant mutated insects that has been built into an ancient ruined mech. When destroyed the queen will emerge alongside her swarm. -->
+<BMT_PustuleHornetHive.description>TODO</BMT_PustuleHornetHive.description>
+
+
+<!-- EN: Mote -->
+<BMT_Mote_BloodVomitBit.label>TODO</BMT_Mote_BloodVomitBit.label>
+
+
+<!-- EN: mutated skin -->
+<BMT_Filth_MutatedShedSkin.label>TODO</BMT_Filth_MutatedShedSkin.label>
+
+
+<!-- EN: skipshield -->
+<BMT_PsychicCortexShield.label>TODO</BMT_PsychicCortexShield.label>
+
+
+<!-- EN: blooming corpse -->
+<BMT_Plant_BloomingCorpse.label>TODO</BMT_Plant_BloomingCorpse.label>
+<!-- EN: Similar to the rafflesia, this flowering plant exhudes a disgusting scent. Unlike the corpseflower, however, it also produces rotstink as a natural byproduct. -->
+<BMT_Plant_BloomingCorpse.description>TODO</BMT_Plant_BloomingCorpse.description>
+
+
+<!-- EN: cotton cap -->
+<BMT_Plant_CottonCap.label>TODO</BMT_Plant_CottonCap.label>
+<!-- EN: An engineered hybrid between fungi and plant that grows well in polluted soils. When fully grown its cap pops open to reveal curled fibers similar to cloth. -->
+<BMT_Plant_CottonCap.description>TODO</BMT_Plant_CottonCap.description>
+
+
+<!-- EN: crying berries -->
+<BMT_CryingWolfBerries.label>TODO</BMT_CryingWolfBerries.label>
+<!-- EN: Small green berries from the crying berries plant. They are sweet but make eyes water when eaten. -->
+<BMT_CryingWolfBerries.description>TODO</BMT_CryingWolfBerries.description>
+
+<!-- EN: crying wolfberry bush -->
+<BMT_Plant_CryingWolfberryBush.label>TODO</BMT_Plant_CryingWolfberryBush.label>
+<!-- EN: The color of the berries from this bush makes it look as though they would kill anyone that eats them, but they are both non-toxic and tasty. They do however have the strange effect of activating tearducts, except in canines. -->
+<BMT_Plant_CryingWolfberryBush.description>TODO</BMT_Plant_CryingWolfberryBush.description>
+
+
+<!-- EN: doomsprout -->
+<BMT_Plant_Doomsprout.label>TODO</BMT_Plant_Doomsprout.label>
+<!-- EN: Bulbous and filled with toxic gasses, this fungi spews them out when damaged. -->
+<BMT_Plant_Doomsprout.description>TODO</BMT_Plant_Doomsprout.description>
+
+
+<!-- EN: eclipsus -->
+<BMT_Plant_EclipsusFlower.label>TODO</BMT_Plant_EclipsusFlower.label>
+<!-- EN: Toxin-adapted water lillies that bloom in a beautiful pale purple color. -->
+<BMT_Plant_EclipsusFlower.description>TODO</BMT_Plant_EclipsusFlower.description>
+
+<!-- EN: eclipsus -->
+<BMT_Plant_EclipsusLeaves.label>TODO</BMT_Plant_EclipsusLeaves.label>
+<!-- EN: Water lillies adapted to horrible water conditions. -->
+<BMT_Plant_EclipsusLeaves.description>TODO</BMT_Plant_EclipsusLeaves.description>
+
+
+<!-- EN: grey fern -->
+<BMT_Plant_GreyFern.label>TODO</BMT_Plant_GreyFern.label>
+<!-- EN: A fern plant that lives in colder regions. Its name is a misnomer as its leaves are more brown than grey. -->
+<BMT_Plant_GreyFern.description>TODO</BMT_Plant_GreyFern.description>
+
+
+<!-- EN: gutter plantain -->
+<BMT_Plant_GutterPlantain.label>TODO</BMT_Plant_GutterPlantain.label>
+<!-- EN: A water plant with broad leaves like a plantain plant. It produces neither plantains nor bananas. -->
+<BMT_Plant_GutterPlantain.description>TODO</BMT_Plant_GutterPlantain.description>
+
+
+<!-- EN: mantrap -->
+<BMT_Plant_Mantrap.label>TODO</BMT_Plant_Mantrap.label>
+<!-- EN: Massive compared to its progenitor, the venus flytrap, the mantrap is named such due to its ability to snag prey the size of humans. This tends to terrify people. -->
+<BMT_Plant_Mantrap.description>TODO</BMT_Plant_Mantrap.description>
+
+
+<!-- EN: pagan thorns -->
+<BMT_Plant_PaganThorns.label>TODO</BMT_Plant_PaganThorns.label>
+<!-- EN: Pagan thorns are a thistle-like flowering plant. They are one of the few natural beauties in toxic areas. -->
+<BMT_Plant_PaganThorns.description>TODO</BMT_Plant_PaganThorns.description>
+
+<!-- EN: pagan thorns -->
+<BMT_Plant_PaganThornsPotted.label>TODO</BMT_Plant_PaganThornsPotted.label>
+<!-- EN: Pagan thorns are a thistle-like flowering plant. They are one of the few natural beauties in toxic areas. -->
+<BMT_Plant_PaganThornsPotted.description>TODO</BMT_Plant_PaganThornsPotted.description>
+
+
+<!-- EN: pestia -->
+<BMT_Plant_Pestia.label>TODO</BMT_Plant_Pestia.label>
+<!-- EN: A small water plant that still retains some green in its leaves, unlike many other plants in toxic environments. -->
+<BMT_Plant_Pestia.description>TODO</BMT_Plant_Pestia.description>
+
+
+<!-- EN: pigs ears -->
+<BMT_Plant_PigsEars.label>TODO</BMT_Plant_PigsEars.label>
+<!-- EN: A large leafy plant. It scrapes by even in areas so toxic most other plants cannot. -->
+<BMT_Plant_PigsEars.description>TODO</BMT_Plant_PigsEars.description>
+
+
+<!-- EN: plague fans -->
+<BMT_Plant_PlagueFans.label>TODO</BMT_Plant_PlagueFans.label>
+<!-- EN: A species of papyrus that lives in the foulest of waters. -->
+<BMT_Plant_PlagueFans.description>TODO</BMT_Plant_PlagueFans.description>
+
+
+<!-- EN: pox sorghum -->
+<BMT_Plant_PoxSorghum.label>TODO</BMT_Plant_PoxSorghum.label>
+<!-- EN: Able to survive despite toxic conditions, this grain plant is used on many urb worlds with highly toxic environments. -->
+<BMT_Plant_PoxSorghum.description>TODO</BMT_Plant_PoxSorghum.description>
+
+<!-- EN: pox sorghum -->
+<BMT_PoxSorghumHarvested.label>TODO</BMT_PoxSorghumHarvested.label>
+<!-- EN: Harvested pox sorghum. It looks a bit gross in color, but it is quite edible. It also takes quite a while to go bad. -->
+<BMT_PoxSorghumHarvested.description>TODO</BMT_PoxSorghumHarvested.description>
+
+
+<!-- EN: rainbow tongue -->
+<BMT_RainbowTongue.label>TODO</BMT_RainbowTongue.label>
+<!-- EN: A genetically-engineered flower which produces a vibrant and multi-colored pollen. The pollen dye can be coaxed into different colors and used to change the color of walls, buildings, and more. -->
+<BMT_RainbowTongue.description>TODO</BMT_RainbowTongue.description>
+
+
+<!-- EN: rashroot -->
+<BMT_Plant_Rashroot.label>TODO</BMT_Plant_Rashroot.label>
+<!-- EN: A shrub-like plant related to poison ivy. Touching it induces considerable itching. The oils on its leaves do however cause them to be simple antiseptic. -->
+<BMT_Plant_Rashroot.description>TODO</BMT_Plant_Rashroot.description>
+
+<!-- EN: wild rashroot -->
+<BMT_Plant_WildRashroot.label>TODO</BMT_Plant_WildRashroot.label>
+<!-- EN: A shrub-like plant related to poison ivy. Touching it induces considerable itching. The oils on its leaves do however cause them to be simple antiseptic. -->
+<BMT_Plant_WildRashroot.description>TODO</BMT_Plant_WildRashroot.description>
+
+<!-- EN: Mote -->
+<Mote_ItchyOil.label>TODO</Mote_ItchyOil.label>
+
+
+<!-- EN: scorched stars -->
+<BMT_Plant_ScorchedStars.label>TODO</BMT_Plant_ScorchedStars.label>
+<!-- EN: Rounder cacti covered in sharp spines. They are often said to look like a burnt star. -->
+<BMT_Plant_ScorchedStars.description>TODO</BMT_Plant_ScorchedStars.description>
+
+
+<!-- EN: sewer reed -->
+<BMT_Plant_SewerReed.label>TODO</BMT_Plant_SewerReed.label>
+<!-- EN: A water plant that can survive harshly toxic conditions. It tends to look half dead. -->
+<BMT_Plant_SewerReed.description>TODO</BMT_Plant_SewerReed.description>
+
+
+<!-- EN: snaketails -->
+<BMT_Plant_Snaketails.label>TODO</BMT_Plant_Snaketails.label>
+<!-- EN: A mutated relative of the cattail plant. Its seed heads rattle menacingly in the wind. -->
+<BMT_Plant_Snaketails.description>TODO</BMT_Plant_Snaketails.description>
+
+
+<!-- EN: spiny hop -->
+<BMT_SpinyHops.label>TODO</BMT_SpinyHops.label>
+<!-- EN: A flowering crop that has adapted to heavy pollution. It yields hops, an essential ingredient in beer. -->
+<BMT_SpinyHops.description>TODO</BMT_SpinyHops.description>
+
+
+<!-- EN: toxcaps -->
+<BMT_Plant_Toxcaps.label>TODO</BMT_Plant_Toxcaps.label>
+<!-- EN: Small mushrooms that can grow in heavily polluted soil. -->
+<BMT_Plant_Toxcaps.description>TODO</BMT_Plant_Toxcaps.description>
+
+
+<!-- EN: toxic ivy -->
+<BMT_Plant_ToxicIvy.label>TODO</BMT_Plant_ToxicIvy.label>
+<!-- EN: Toxic ivy is generally considered a weed to those in polluted areas, as it survives virtually anything thrown at it, barring fire. -->
+<BMT_Plant_ToxicIvy.description>TODO</BMT_Plant_ToxicIvy.description>
+
+
+<!-- EN: barbed larch tree -->
+<BMT_Plant_TreeBarbedLarch.label>TODO</BMT_Plant_TreeBarbedLarch.label>
+<!-- EN: A colder-biome tree known for its barbed needles. Much like a porcupine's quills, the needles have backwards facing barbs. -->
+<BMT_Plant_TreeBarbedLarch.description>TODO</BMT_Plant_TreeBarbedLarch.description>
+
+
+<!-- EN: blot birch tree -->
+<BMT_Plant_TreeBlotBirch.label>TODO</BMT_Plant_TreeBlotBirch.label>
+<!-- EN: A species of birch trees that have managed to survive and adapt to poisonous environments. Its bark has a blotched pattern rather than the striped of other birches. -->
+<BMT_Plant_TreeBlotBirch.description>TODO</BMT_Plant_TreeBlotBirch.description>
+
+
+<!-- EN: clawed citrons -->
+<BMT_ClawhandCitron.label>TODO</BMT_ClawhandCitron.label>
+<!-- EN: Raw clawed citrons. Pawns will happily eat them raw. They rot slightly faster than some other fruits. -->
+<BMT_ClawhandCitron.description>TODO</BMT_ClawhandCitron.description>
+
+<!-- EN: clawhand citron -->
+<BMT_Plant_TreeClawhandCitron.label>TODO</BMT_Plant_TreeClawhandCitron.label>
+<!-- EN: A fast-growing species of citrus tree. Its fruits grow in a strange clawed shape. -->
+<BMT_Plant_TreeClawhandCitron.description>TODO</BMT_Plant_TreeClawhandCitron.description>
+
+
+<!-- EN: martyr tree -->
+<BMT_Plant_TreeMartyr.label>TODO</BMT_Plant_TreeMartyr.label>
+<!-- EN: A large yucca-related plant originally native to arid Earth environments but now adapted to polluted soils. It yields a small amount of fibrous material that can be used like wood. -->
+<BMT_Plant_TreeMartyr.description>TODO</BMT_Plant_TreeMartyr.description>
+
+
+<!-- EN: scalped cypress -->
+<BMT_Plant_TreeScalpedCypress.label>TODO</BMT_Plant_TreeScalpedCypress.label>
+<!-- EN: A marsh tree that grows in water and mud, it can survive even water filled with the likes of heavy metals and other pollutants. -->
+<BMT_Plant_TreeScalpedCypress.description>TODO</BMT_Plant_TreeScalpedCypress.description>
+
+
+<!-- EN: seeping eucalyptus -->
+<BMT_Plant_TreeSeepingEucalyptus.label>TODO</BMT_Plant_TreeSeepingEucalyptus.label>
+<!-- EN: A mutant eucalyptus tree species. It seeps colorful sap from cracks in its bark throughout its life. -->
+<BMT_Plant_TreeSeepingEucalyptus.description>TODO</BMT_Plant_TreeSeepingEucalyptus.description>
+
+
+<!-- EN: snake willow -->
+<BMT_Plant_TreeSnakeWillow.label>TODO</BMT_Plant_TreeSnakeWillow.label>
+<!-- EN: A willow tree that thrives in swamps riddled with pollution and water that would poison most other plants. It does not provide much usable wood. -->
+<BMT_Plant_TreeSnakeWillow.description>TODO</BMT_Plant_TreeSnakeWillow.description>
+
+
+<!-- EN: tangleroot mangrove -->
+<BMT_Plant_TreeTanglerootMangrove.label>TODO</BMT_Plant_TreeTanglerootMangrove.label>
+<!-- EN: Adapted to survive in both toxic soil and water, the tangleroot mangrove provides a haven for many smaller animals. -->
+<BMT_Plant_TreeTanglerootMangrove.description>TODO</BMT_Plant_TreeTanglerootMangrove.description>
+
+
+<!-- EN: twisting thornwood -->
+<BMT_Plant_TreeTwistingThornwood.label>TODO</BMT_Plant_TreeTwistingThornwood.label>
+<!-- EN: A large species of tree found in polluted arid environments. It is one of three closely related species of plant, alongside the thornweed and thorngrass. It is believed that each were engineered to survive human-caused pollution. -->
+<BMT_Plant_TreeTwistingThornwood.description>TODO</BMT_Plant_TreeTwistingThornwood.description>
+
+
+<!-- EN: whistling cane -->
+<BMT_Plant_TreeWhistlingCane.label>TODO</BMT_Plant_TreeWhistlingCane.label>
+<!-- EN: Known for the soft whistling sound that occurs when the wind gusts through the holes in its stems, this species of bamboo can be found in polluted jungles. -->
+<BMT_Plant_TreeWhistlingCane.description>TODO</BMT_Plant_TreeWhistlingCane.description>
+
+
+<!-- EN: wormoak tree -->
+<BMT_Plant_TreeWormoak.label>TODO</BMT_Plant_TreeWormoak.label>
+<!-- EN: Named for the writhing worm-like patterns its branches grow in, the worm oak is a staple of any wood-using colony in more temperate polluted environments. -->
+<BMT_Plant_TreeWormoak.description>TODO</BMT_Plant_TreeWormoak.description>
+
+
+<!-- EN: tumorbulb hyacinth -->
+<BMT_Plant_TumorbulbHyacinth.label>TODO</BMT_Plant_TumorbulbHyacinth.label>
+<!-- EN: A species of hyacinth that grows in toxin-infested waters. It has been known to grow even in polluted waste dumps. -->
+<BMT_Plant_TumorbulbHyacinth.description>TODO</BMT_Plant_TumorbulbHyacinth.description>
+
+
+<!-- EN: twisted dandelion -->
+<BMT_Plant_TwistedDandelion.label>TODO</BMT_Plant_TwistedDandelion.label>
+<!-- EN: A small flower that has adapted to surviving in toxic soil. It retains much of the beauty of its normal counterpart. -->
+<BMT_Plant_TwistedDandelion.description>TODO</BMT_Plant_TwistedDandelion.description>
+
+
+<!-- EN: twisting thorngrass -->
+<BMT_Plant_TwistingThorngrass.label>TODO</BMT_Plant_TwistingThorngrass.label>
+<!-- EN: Similar to grass yet covered in small thorn-like structures. It is related in part to two similar arid plants. -->
+<BMT_Plant_TwistingThorngrass.description>TODO</BMT_Plant_TwistingThorngrass.description>
+
+
+<!-- EN: twisting thornweed -->
+<BMT_Plant_TwistingThornweed.label>TODO</BMT_Plant_TwistingThornweed.label>
+<!-- EN: A bush-sized plant related to the thornwood tree. It is thought to have been purposely engineered to survive on heavily polluted worlds. -->
+<BMT_Plant_TwistingThornweed.description>TODO</BMT_Plant_TwistingThornweed.description>
+
+
+<!-- EN: hagbloom nectar -->
+<BMT_HagbloomNectar.label>TODO</BMT_HagbloomNectar.label>
+<!-- EN: A sticky honey-like nectar. It tastes wonderful and produces a subtle mood-increasing chemical high. However, if eaten too often, it can generate a mild addiction or cause food poisoning. -->
+<BMT_HagbloomNectar.description>TODO</BMT_HagbloomNectar.description>
+
+<!-- EN: weeping hagbloom -->
+<BMT_Plant_WeepingHagbloom.label>TODO</BMT_Plant_WeepingHagbloom.label>
+<!-- EN: A rare wild plant which yields delicious nectar that produces a drug-like mood boost. Hagbloom cannot be farmed, which makes wild hagbloom groves very valuable. -->
+<BMT_Plant_WeepingHagbloom.description>TODO</BMT_Plant_WeepingHagbloom.description>
+
+
+</LanguageData>

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<RotR_WeddingCeremonyNames.rulePack.rulesStrings>
+    <li>r_ritualName->[ceremonyName]</li>
+    <li>ceremonyName->bonheur nuptial</li>
+    <li>ceremonyName->cœurs tissés</li>
+    <li>ceremonyName->vœux éternels</li>
+    <li>ceremonyName->lien d'amour</li>
+    <li>ceremonyName->tapisserie double</li>
+</RotR_WeddingCeremonyNames.rulePack.rulesStrings>
+
+<!-- V1.4.0 -->
+<RotR_Rule_Quests.rulePack.rulesStrings>
+    <li>title_bondoffreedom->Lien de liberté</li>
+    <li>desc_bondoffreedom->{slave_nameFull} et {lover_nameFull} sont amoureux. Animé par un profond sentiment de compassion, {lover_nameDef} est déterminé{lover_gender ? : e } à libérer {lover_gender ? son : sa } bien-aimé{lover_gender ? : e } des chaînes de l'esclavage.\n\nUne fois l'émancipation réussie, {slave_nameDef} rejoindra la colonie en tant que colon.\n\nCependant, cet acte de miséricorde pourrait susciter le mécontentement de vos compagnons colons et remettre en cause l'harmonie qui règne dans vos rangs. Choisissez avec sagesse.</li>
+    <li>title_orphanlover->Orphelin amoureux</li>
+    <li>desc_orphanlover->Deux jeunes vagabonds, {boy_nameFull} et {girl_nameFull}, sont arrivés aux portes de notre colonie.\n\nLiés par une histoire commune de perte et de survie, mais pas par le sang, ils ont traversé des paysages périlleux, échappant aux menaces humaines et naturelles à la recherche d'un sanctuaire.\n\nAllons-nous étendre notre compassion et nos ressources pour les aider ou donner la priorité à la sécurité et à la stabilité de notre colonie en les rejetant ?</li>
+    <li>title_crush->Béguin</li>
+    <li>desc_crush->Au milieu du cycle incessant de survie et de solidarité de la colonie, une tendresse inattendue a commencé à se manifester entre deux de ses membres.\n\n{initiator_nameFull} se trouve pris dans l'étau d'une affection nouvelle envers {other_nameFull}.\n\nCette affection naissante, délicate et inexprimée, est assombrie par une incertitude, une question persistante de savoir si les sentiments se reflètent dans son cœur.\n\nPris dans la danse entre le désir et le doute, {initiator_nameFull} hésite entre tendre la main ou battre en retraite.</li>
+    <li>title_secretadmirer->Admirateur secret</li>
+    <li>desc_secretadmirer->Dans la vie quotidienne de la colonie, {initiator_nameFull} a commencé à soupçonner que {other_nameFull} pourrait nourrir des sentiments secrets à son égard.\n\nCe soupçon découle d'une série d'interactions nuancées et d'allusions peut-être involontaires que {other_nameDef} a laissées, suscitant un mélange d'émotions chez {initiator_nameDef}, de la curiosité flattée à l'hésitation prudente.\n\n{initiator_pronoun} se trouve à la croisée des chemins pour interpréter le comportement de {other_nameDef} et décide comment y répondre.</li>
+    <li>title_kidneytrade->Marchand de reins</li>
+    <li>desc_kidneytrade->{trader_nameFull} est arrivé dans votre colonie. {trader_pronoun} a peut-être quelque chose à échanger.</li>
+    <li>title_adoptchance->Chance d'adoption</li>
+    <li>desc_adoptchance->Le bébé, {child_nameFull}, une fois sauvé et nourri avec soin, a grandi sous les yeux attentifs et les cœurs bienveillants de ses tuteurs.\n\nAujourd'hui, à l'occasion de son anniversaire, cette jeune âme a exprimé un profond désir d'officialiser ce lien, en souhaitant que {father_nameDef} et {mother_nameDef} deviennent ses parents officiels.\n\nComment allez-vous répondre à cette demande sincère ?</li>
+</RotR_Rule_Quests.rulePack.rulesStrings>
+
+
+</LanguageData>

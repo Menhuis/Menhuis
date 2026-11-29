@@ -1,0 +1,473 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: beetle-like -->
+<BMT_BeetleLike.label>forme de coléoptère</BMT_BeetleLike.label>
+<!-- EN: left eye -->
+<BMT_BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>œil gauche</BMT_BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>œil droit</BMT_BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>
+<!-- EN: left antenna -->
+<BMT_BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>antenne gauche</BMT_BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>
+<!-- EN: right antenna -->
+<BMT_BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>antenne droite</BMT_BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>
+<!-- EN: front left leg -->
+<BMT_BeetleLike.corePart.parts.front_left_leg.customLabel>patte avant gauche</BMT_BeetleLike.corePart.parts.front_left_leg.customLabel>
+<!-- EN: front right leg -->
+<BMT_BeetleLike.corePart.parts.front_right_leg.customLabel>patte avant droite</BMT_BeetleLike.corePart.parts.front_right_leg.customLabel>
+<!-- EN: middle left leg -->
+<BMT_BeetleLike.corePart.parts.middle_left_leg.customLabel>patte milieu gauche</BMT_BeetleLike.corePart.parts.middle_left_leg.customLabel>
+<!-- EN: middle right leg -->
+<BMT_BeetleLike.corePart.parts.middle_right_leg.customLabel>patte milieu droite</BMT_BeetleLike.corePart.parts.middle_right_leg.customLabel>
+<!-- EN: rear left leg -->
+<BMT_BeetleLike.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</BMT_BeetleLike.corePart.parts.rear_left_leg.customLabel>
+<!-- EN: rear right leg -->
+<BMT_BeetleLike.corePart.parts.rear_right_leg.customLabel>patte arrière droite</BMT_BeetleLike.corePart.parts.rear_right_leg.customLabel>
+
+<!-- EN: dragonfly-like -->
+<BMT_BeetleLikeWithStinger.label>forme de libellule</BMT_BeetleLikeWithStinger.label>
+<!-- EN: left eye -->
+<BMT_BeetleLikeWithStinger.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>œil gauche</BMT_BeetleLikeWithStinger.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_BeetleLikeWithStinger.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>œil droit</BMT_BeetleLikeWithStinger.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>
+<!-- EN: left antenna -->
+<BMT_BeetleLikeWithStinger.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>antenne gauche</BMT_BeetleLikeWithStinger.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>
+<!-- EN: right antenna -->
+<BMT_BeetleLikeWithStinger.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>antenne droite</BMT_BeetleLikeWithStinger.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>
+<!-- EN: front left leg -->
+<BMT_BeetleLikeWithStinger.corePart.parts.front_left_leg.customLabel>patte avant gauche</BMT_BeetleLikeWithStinger.corePart.parts.front_left_leg.customLabel>
+<!-- EN: front right leg -->
+<BMT_BeetleLikeWithStinger.corePart.parts.front_right_leg.customLabel>patte avant droite</BMT_BeetleLikeWithStinger.corePart.parts.front_right_leg.customLabel>
+<!-- EN: middle left leg -->
+<BMT_BeetleLikeWithStinger.corePart.parts.middle_left_leg.customLabel>patte milieu gauche</BMT_BeetleLikeWithStinger.corePart.parts.middle_left_leg.customLabel>
+<!-- EN: middle right leg -->
+<BMT_BeetleLikeWithStinger.corePart.parts.middle_right_leg.customLabel>patte milieu droite</BMT_BeetleLikeWithStinger.corePart.parts.middle_right_leg.customLabel>
+<!-- EN: rear left leg -->
+<BMT_BeetleLikeWithStinger.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</BMT_BeetleLikeWithStinger.corePart.parts.rear_left_leg.customLabel>
+<!-- EN: rear right leg -->
+<BMT_BeetleLikeWithStinger.corePart.parts.rear_right_leg.customLabel>patte arrière droite</BMT_BeetleLikeWithStinger.corePart.parts.rear_right_leg.customLabel>
+
+
+<!-- EN: draconic body -->
+<BMT_Dragonbody.label>corps draconique</BMT_Dragonbody.label>
+<!-- EN: left lung -->
+<BMT_Dragonbody.corePart.parts.left_lung.customLabel>poumon gauche</BMT_Dragonbody.corePart.parts.left_lung.customLabel>
+<!-- EN: right lung -->
+<BMT_Dragonbody.corePart.parts.right_lung.customLabel>poumon droit</BMT_Dragonbody.corePart.parts.right_lung.customLabel>
+<!-- EN: left kidney -->
+<BMT_Dragonbody.corePart.parts.left_kidney.customLabel>rein gauche</BMT_Dragonbody.corePart.parts.left_kidney.customLabel>
+<!-- EN: right kidney -->
+<BMT_Dragonbody.corePart.parts.right_kidney.customLabel>rein droit</BMT_Dragonbody.corePart.parts.right_kidney.customLabel>
+<!-- EN: left eye -->
+<BMT_Dragonbody.corePart.parts.Neck.parts.HeadWithEarHoles.parts.left_eye.customLabel>œil gauche</BMT_Dragonbody.corePart.parts.Neck.parts.HeadWithEarHoles.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_Dragonbody.corePart.parts.Neck.parts.HeadWithEarHoles.parts.right_eye.customLabel>œil droit</BMT_Dragonbody.corePart.parts.Neck.parts.HeadWithEarHoles.parts.right_eye.customLabel>
+<!-- EN: front left leg -->
+<BMT_Dragonbody.corePart.parts.front_left_leg.customLabel>patte avant gauche</BMT_Dragonbody.corePart.parts.front_left_leg.customLabel>
+<!-- EN: front left leg first claw -->
+<BMT_Dragonbody.corePart.parts.front_left_leg.parts.front_left_leg_first_claw.customLabel>première griffe avant gauche</BMT_Dragonbody.corePart.parts.front_left_leg.parts.front_left_leg_first_claw.customLabel>
+<!-- EN: front left leg second claw -->
+<BMT_Dragonbody.corePart.parts.front_left_leg.parts.front_left_leg_second_claw.customLabel>deuxième griffe avant gauche</BMT_Dragonbody.corePart.parts.front_left_leg.parts.front_left_leg_second_claw.customLabel>
+<!-- EN: front left leg third claw -->
+<BMT_Dragonbody.corePart.parts.front_left_leg.parts.front_left_leg_third_claw.customLabel>troisième griffe avant gauche</BMT_Dragonbody.corePart.parts.front_left_leg.parts.front_left_leg_third_claw.customLabel>
+<!-- EN: front left leg fourth claw -->
+<BMT_Dragonbody.corePart.parts.front_left_leg.parts.front_left_leg_fourth_claw.customLabel>quatrième griffe avant gauche</BMT_Dragonbody.corePart.parts.front_left_leg.parts.front_left_leg_fourth_claw.customLabel>
+<!-- EN: front left leg fifth claw -->
+<BMT_Dragonbody.corePart.parts.front_left_leg.parts.front_left_leg_fifth_claw.customLabel>cinquième griffe avant gauche</BMT_Dragonbody.corePart.parts.front_left_leg.parts.front_left_leg_fifth_claw.customLabel>
+<!-- EN: front right leg -->
+<BMT_Dragonbody.corePart.parts.front_right_leg.customLabel>patte avant droite</BMT_Dragonbody.corePart.parts.front_right_leg.customLabel>
+<!-- EN: front right leg first claw -->
+<BMT_Dragonbody.corePart.parts.front_right_leg.parts.front_right_leg_first_claw.customLabel>première griffe avant droite</BMT_Dragonbody.corePart.parts.front_right_leg.parts.front_right_leg_first_claw.customLabel>
+<!-- EN: front right leg second claw -->
+<BMT_Dragonbody.corePart.parts.front_right_leg.parts.front_right_leg_second_claw.customLabel>deuxième griffe avant droite</BMT_Dragonbody.corePart.parts.front_right_leg.parts.front_right_leg_second_claw.customLabel>
+<!-- EN: front right leg third claw -->
+<BMT_Dragonbody.corePart.parts.front_right_leg.parts.front_right_leg_third_claw.customLabel>troisième griffe avant droite</BMT_Dragonbody.corePart.parts.front_right_leg.parts.front_right_leg_third_claw.customLabel>
+<!-- EN: front right leg fourth claw -->
+<BMT_Dragonbody.corePart.parts.front_right_leg.parts.front_right_leg_fourth_claw.customLabel>quatrième griffe avant droite</BMT_Dragonbody.corePart.parts.front_right_leg.parts.front_right_leg_fourth_claw.customLabel>
+<!-- EN: front right leg fifth claw -->
+<BMT_Dragonbody.corePart.parts.front_right_leg.parts.front_right_leg_fifth_claw.customLabel>cinquième griffe avant droite</BMT_Dragonbody.corePart.parts.front_right_leg.parts.front_right_leg_fifth_claw.customLabel>
+<!-- EN: rear left leg -->
+<BMT_Dragonbody.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</BMT_Dragonbody.corePart.parts.rear_left_leg.customLabel>
+<!-- EN: rear left leg first claw -->
+<BMT_Dragonbody.corePart.parts.rear_left_leg.parts.rear_left_leg_first_claw.customLabel>première griffe arrière gauche</BMT_Dragonbody.corePart.parts.rear_left_leg.parts.rear_left_leg_first_claw.customLabel>
+<!-- EN: rear left leg second claw -->
+<BMT_Dragonbody.corePart.parts.rear_left_leg.parts.rear_left_leg_second_claw.customLabel>deuxième griffe arrière gauche</BMT_Dragonbody.corePart.parts.rear_left_leg.parts.rear_left_leg_second_claw.customLabel>
+<!-- EN: rear left leg third claw -->
+<BMT_Dragonbody.corePart.parts.rear_left_leg.parts.rear_left_leg_third_claw.customLabel>troisième griffe arrière gauche</BMT_Dragonbody.corePart.parts.rear_left_leg.parts.rear_left_leg_third_claw.customLabel>
+<!-- EN: rear left leg fourth claw -->
+<BMT_Dragonbody.corePart.parts.rear_left_leg.parts.rear_left_leg_fourth_claw.customLabel>quatrième griffe arrière gauche</BMT_Dragonbody.corePart.parts.rear_left_leg.parts.rear_left_leg_fourth_claw.customLabel>
+<!-- EN: rear left leg fifth claw -->
+<BMT_Dragonbody.corePart.parts.rear_left_leg.parts.rear_left_leg_fifth_claw.customLabel>cinquième griffe arrière gauche</BMT_Dragonbody.corePart.parts.rear_left_leg.parts.rear_left_leg_fifth_claw.customLabel>
+<!-- EN: rear right leg -->
+<BMT_Dragonbody.corePart.parts.rear_right_leg.customLabel>patte arrière droite</BMT_Dragonbody.corePart.parts.rear_right_leg.customLabel>
+<!-- EN: rear right leg first claw -->
+<BMT_Dragonbody.corePart.parts.rear_right_leg.parts.rear_right_leg_first_claw.customLabel>première griffe arrière droite</BMT_Dragonbody.corePart.parts.rear_right_leg.parts.rear_right_leg_first_claw.customLabel>
+<!-- EN: rear right leg second claw -->
+<BMT_Dragonbody.corePart.parts.rear_right_leg.parts.rear_right_leg_second_claw.customLabel>deuxième griffe arrière droite</BMT_Dragonbody.corePart.parts.rear_right_leg.parts.rear_right_leg_second_claw.customLabel>
+<!-- EN: rear right leg third claw -->
+<BMT_Dragonbody.corePart.parts.rear_right_leg.parts.rear_right_leg_third_claw.customLabel>troisième griffe arrière droite</BMT_Dragonbody.corePart.parts.rear_right_leg.parts.rear_right_leg_third_claw.customLabel>
+<!-- EN: rear right leg fourth claw -->
+<BMT_Dragonbody.corePart.parts.rear_right_leg.parts.rear_right_leg_fourth_claw.customLabel>quatrième griffe arrière droite</BMT_Dragonbody.corePart.parts.rear_right_leg.parts.rear_right_leg_fourth_claw.customLabel>
+<!-- EN: rear right leg fifth claw -->
+<BMT_Dragonbody.corePart.parts.rear_right_leg.parts.rear_right_leg_fifth_claw.customLabel>cinquième griffe arrière droite</BMT_Dragonbody.corePart.parts.rear_right_leg.parts.rear_right_leg_fifth_claw.customLabel>
+
+
+<!-- EN: fish -->
+<BMT_FishBody.label>poisson</BMT_FishBody.label>
+<!-- EN: tail fin -->
+<BMT_FishBody.corePart.parts.BMT_FishTail.parts.tail_fin.customLabel>nageoire caudale</BMT_FishBody.corePart.parts.BMT_FishTail.parts.tail_fin.customLabel>
+<!-- EN: left gill -->
+<BMT_FishBody.corePart.parts.left_gill.customLabel>branchie gauche</BMT_FishBody.corePart.parts.left_gill.customLabel>
+<!-- EN: right gill -->
+<BMT_FishBody.corePart.parts.right_gill.customLabel>branchie droite</BMT_FishBody.corePart.parts.right_gill.customLabel>
+<!-- EN: left kidney -->
+<BMT_FishBody.corePart.parts.left_kidney.customLabel>rein gauche</BMT_FishBody.corePart.parts.left_kidney.customLabel>
+<!-- EN: right kidney -->
+<BMT_FishBody.corePart.parts.right_kidney.customLabel>rein droit</BMT_FishBody.corePart.parts.right_kidney.customLabel>
+<!-- EN: left eye -->
+<BMT_FishBody.corePart.parts.Head.parts.left_eye.customLabel>œil gauche</BMT_FishBody.corePart.parts.Head.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_FishBody.corePart.parts.Head.parts.right_eye.customLabel>œil droit</BMT_FishBody.corePart.parts.Head.parts.right_eye.customLabel>
+<!-- EN: left pectoral fin -->
+<BMT_FishBody.corePart.parts.left_pectoral_fin.customLabel>nageoire pectorale gauche</BMT_FishBody.corePart.parts.left_pectoral_fin.customLabel>
+<!-- EN: right pectoral fin -->
+<BMT_FishBody.corePart.parts.right_pectoral_fin.customLabel>nageoire pectorale droite</BMT_FishBody.corePart.parts.right_pectoral_fin.customLabel>
+<!-- EN: left pelvic fin -->
+<BMT_FishBody.corePart.parts.left_pelvic_fin.customLabel>nageoire pelvienne gauche</BMT_FishBody.corePart.parts.left_pelvic_fin.customLabel>
+<!-- EN: right pelvic fin -->
+<BMT_FishBody.corePart.parts.right_pelvic_fin.customLabel>nageoire pelvienne droite</BMT_FishBody.corePart.parts.right_pelvic_fin.customLabel>
+<!-- EN: dorsal fin -->
+<BMT_FishBody.corePart.parts.dorsal_fin.customLabel>nageoire dorsale</BMT_FishBody.corePart.parts.dorsal_fin.customLabel>
+<!-- EN: anal fin -->
+<BMT_FishBody.corePart.parts.anal_fin.customLabel>nageoire anale</BMT_FishBody.corePart.parts.anal_fin.customLabel>
+
+
+<!-- EN: mothlike -->
+<BMT_MothLike.label>forme de papillon</BMT_MothLike.label>
+<!-- EN: left wing -->
+<BMT_MothLike.corePart.parts.left_wing.customLabel>aile gauche</BMT_MothLike.corePart.parts.left_wing.customLabel>
+<!-- EN: right wing -->
+<BMT_MothLike.corePart.parts.right_wing.customLabel>aile droite</BMT_MothLike.corePart.parts.right_wing.customLabel>
+<!-- EN: left eye -->
+<BMT_MothLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>œil gauche</BMT_MothLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_MothLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>œil droit</BMT_MothLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>
+<!-- EN: left antenna -->
+<BMT_MothLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>antenne gauche</BMT_MothLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>
+<!-- EN: right antenna -->
+<BMT_MothLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>antenne droite</BMT_MothLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>
+<!-- EN: proboscis -->
+<BMT_MothLike.corePart.parts.Pronotum.parts.InsectHead.parts.proboscis.customLabel>trompe</BMT_MothLike.corePart.parts.Pronotum.parts.InsectHead.parts.proboscis.customLabel>
+<!-- EN: front left leg -->
+<BMT_MothLike.corePart.parts.front_left_leg.customLabel>patte avant gauche</BMT_MothLike.corePart.parts.front_left_leg.customLabel>
+<!-- EN: front right leg -->
+<BMT_MothLike.corePart.parts.front_right_leg.customLabel>patte avant droite</BMT_MothLike.corePart.parts.front_right_leg.customLabel>
+<!-- EN: middle left leg -->
+<BMT_MothLike.corePart.parts.middle_left_leg.customLabel>patte milieu gauche</BMT_MothLike.corePart.parts.middle_left_leg.customLabel>
+<!-- EN: middle right leg -->
+<BMT_MothLike.corePart.parts.middle_right_leg.customLabel>patte milieu droite</BMT_MothLike.corePart.parts.middle_right_leg.customLabel>
+<!-- EN: rear left leg -->
+<BMT_MothLike.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</BMT_MothLike.corePart.parts.rear_left_leg.customLabel>
+<!-- EN: rear right leg -->
+<BMT_MothLike.corePart.parts.rear_right_leg.customLabel>patte arrière droite</BMT_MothLike.corePart.parts.rear_right_leg.customLabel>
+
+
+<!-- EN: giant spider -->
+<BMT_GiantSpider.label>araignée géante</BMT_GiantSpider.label>
+<!-- EN: left anterior lateral eye -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_anterior_lateral_eye.customLabel>œil latéral antérieur gauche</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_anterior_lateral_eye.customLabel>
+<!-- EN: right anterior lateral eye -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_anterior_lateral_eye.customLabel>œil latéral antérieur droit</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_anterior_lateral_eye.customLabel>
+<!-- EN: left anterior median eye -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_anterior_median_eye.customLabel>œil médian antérieur gauche</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_anterior_median_eye.customLabel>
+<!-- EN: right anterior median eye -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_anterior_median_eye.customLabel>œil médian antérieur droit</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_anterior_median_eye.customLabel>
+<!-- EN: left posterior lateral eye -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_posterior_lateral_eye.customLabel>œil latéral postérieur gauche</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_posterior_lateral_eye.customLabel>
+<!-- EN: right posterier lateral eye -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_posterier_lateral_eye.customLabel>œil latéral postérieur droit</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_posterier_lateral_eye.customLabel>
+<!-- EN: left posterior median eye -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_posterior_median_eye.customLabel>œil médian postérieur gauche</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_posterior_median_eye.customLabel>
+<!-- EN: right posterior median eye -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_posterior_median_eye.customLabel>œil médian postérieur droit</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_posterior_median_eye.customLabel>
+<!-- EN: front left leg -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.front_left_leg.customLabel>patte avant gauche</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.front_left_leg.customLabel>
+<!-- EN: front right leg -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.front_right_leg.customLabel>patte avant droite</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.front_right_leg.customLabel>
+<!-- EN: middle left leg -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.middle_left_leg.customLabel>patte milieu avant gauche</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.middle_left_leg.customLabel>
+<!-- EN: middle right leg -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.middle_right_leg.customLabel>patte milieu avant droite</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.middle_right_leg.customLabel>
+<!-- EN: second middle left leg -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.second_middle_left_leg.customLabel>patte milieu arrière gauche</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.second_middle_left_leg.customLabel>
+<!-- EN: second middle right leg -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.second_middle_right_leg.customLabel>patte milieu arrière droite</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.second_middle_right_leg.customLabel>
+<!-- EN: rear left leg -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.rear_left_leg.customLabel>patte arrière gauche</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.rear_left_leg.customLabel>
+<!-- EN: rear right leg -->
+<BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.rear_right_leg.customLabel>patte arrière droite</BMT_GiantSpider.corePart.parts.BMT_Cephalothorax.parts.rear_right_leg.customLabel>
+
+
+<!-- EN: larva-like -->
+<BMT_LarvaLike.label>forme de larve</BMT_LarvaLike.label>
+<!-- EN: larva body -->
+<BMT_LarvaLike.corePart.customLabel>corps de larve</BMT_LarvaLike.corePart.customLabel>
+<!-- EN: left eye -->
+<BMT_LarvaLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>œil gauche</BMT_LarvaLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_LarvaLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>œil droit</BMT_LarvaLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>
+<!-- EN: left antenna -->
+<BMT_LarvaLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>antenne gauche</BMT_LarvaLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>
+<!-- EN: right antenna -->
+<BMT_LarvaLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>antenne droite</BMT_LarvaLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>
+
+
+<!-- EN: mantis-like -->
+<BMT_MantisLike.label>forme de mante</BMT_MantisLike.label>
+<!-- EN: left elytra -->
+<BMT_MantisLike.corePart.parts.left_elytra.customLabel>élytre gauche</BMT_MantisLike.corePart.parts.left_elytra.customLabel>
+<!-- EN: right elytra -->
+<BMT_MantisLike.corePart.parts.right_elytra.customLabel>élytre droit</BMT_MantisLike.corePart.parts.right_elytra.customLabel>
+<!-- EN: left eye -->
+<BMT_MantisLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>œil gauche</BMT_MantisLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_MantisLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>œil droit</BMT_MantisLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>
+<!-- EN: left antenna -->
+<BMT_MantisLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>antenne gauche</BMT_MantisLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>
+<!-- EN: right antenna -->
+<BMT_MantisLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>antenne droite</BMT_MantisLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>
+<!-- EN: front left leg -->
+<BMT_MantisLike.corePart.parts.front_left_leg.customLabel>patte avant gauche</BMT_MantisLike.corePart.parts.front_left_leg.customLabel>
+<!-- EN: front left scythe -->
+<BMT_MantisLike.corePart.parts.front_left_leg.parts.front_left_scythe.customLabel>faux avant gauche</BMT_MantisLike.corePart.parts.front_left_leg.parts.front_left_scythe.customLabel>
+<!-- EN: front right leg -->
+<BMT_MantisLike.corePart.parts.front_right_leg.customLabel>patte avant droite</BMT_MantisLike.corePart.parts.front_right_leg.customLabel>
+<!-- EN: front right scythe -->
+<BMT_MantisLike.corePart.parts.front_right_leg.parts.front_right_scythe.customLabel>faux avant droite</BMT_MantisLike.corePart.parts.front_right_leg.parts.front_right_scythe.customLabel>
+<!-- EN: middle left leg -->
+<BMT_MantisLike.corePart.parts.middle_left_leg.customLabel>patte milieu gauche</BMT_MantisLike.corePart.parts.middle_left_leg.customLabel>
+<!-- EN: middle right leg -->
+<BMT_MantisLike.corePart.parts.middle_right_leg.customLabel>patte milieu droite</BMT_MantisLike.corePart.parts.middle_right_leg.customLabel>
+<!-- EN: rear left leg -->
+<BMT_MantisLike.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</BMT_MantisLike.corePart.parts.rear_left_leg.customLabel>
+<!-- EN: rear right leg -->
+<BMT_MantisLike.corePart.parts.rear_right_leg.customLabel>patte arrière droite</BMT_MantisLike.corePart.parts.rear_right_leg.customLabel>
+
+
+<!-- EN: octo-like -->
+<BMT_OctoLike.label>forme de poulpe</BMT_OctoLike.label>
+<!-- EN: left lung -->
+<BMT_OctoLike.corePart.parts.left_lung.customLabel>poumon gauche</BMT_OctoLike.corePart.parts.left_lung.customLabel>
+<!-- EN: right lung -->
+<BMT_OctoLike.corePart.parts.right_lung.customLabel>poumon droit</BMT_OctoLike.corePart.parts.right_lung.customLabel>
+<!-- EN: left kidney -->
+<BMT_OctoLike.corePart.parts.left_kidney.customLabel>rein gauche</BMT_OctoLike.corePart.parts.left_kidney.customLabel>
+<!-- EN: right kidney -->
+<BMT_OctoLike.corePart.parts.right_kidney.customLabel>rein droit</BMT_OctoLike.corePart.parts.right_kidney.customLabel>
+<!-- EN: left eye -->
+<BMT_OctoLike.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>œil gauche</BMT_OctoLike.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_OctoLike.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>œil droit</BMT_OctoLike.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+<!-- EN: left antenna -->
+<BMT_OctoLike.corePart.parts.Neck.parts.Head.parts.left_antenna.customLabel>antenne gauche</BMT_OctoLike.corePart.parts.Neck.parts.Head.parts.left_antenna.customLabel>
+<!-- EN: right antenna -->
+<BMT_OctoLike.corePart.parts.Neck.parts.Head.parts.right_antenna.customLabel>antenne droite</BMT_OctoLike.corePart.parts.Neck.parts.Head.parts.right_antenna.customLabel>
+<!-- EN: first tentacle -->
+<BMT_OctoLike.corePart.parts.first_tentacle.customLabel>premier tentacule</BMT_OctoLike.corePart.parts.first_tentacle.customLabel>
+<!-- EN: second tentacle -->
+<BMT_OctoLike.corePart.parts.second_tentacle.customLabel>deuxième tentacule</BMT_OctoLike.corePart.parts.second_tentacle.customLabel>
+<!-- EN: third tentacle -->
+<BMT_OctoLike.corePart.parts.third_tentacle.customLabel>troisième tentacule</BMT_OctoLike.corePart.parts.third_tentacle.customLabel>
+<!-- EN: fourth tentacle -->
+<BMT_OctoLike.corePart.parts.fourth_tentacle.customLabel>quatrième tentacule</BMT_OctoLike.corePart.parts.fourth_tentacle.customLabel>
+<!-- EN: fifth tentacle -->
+<BMT_OctoLike.corePart.parts.fifth_tentacle.customLabel>cinquième tentacule</BMT_OctoLike.corePart.parts.fifth_tentacle.customLabel>
+<!-- EN: sixth tentacle -->
+<BMT_OctoLike.corePart.parts.sixth_tentacle.customLabel>sixième tentacule</BMT_OctoLike.corePart.parts.sixth_tentacle.customLabel>
+<!-- EN: seventh tentacle -->
+<BMT_OctoLike.corePart.parts.seventh_tentacle.customLabel>septième tentacule</BMT_OctoLike.corePart.parts.seventh_tentacle.customLabel>
+<!-- EN: eighth tentacle -->
+<BMT_OctoLike.corePart.parts.eighth_tentacle.customLabel>huitième tentacule</BMT_OctoLike.corePart.parts.eighth_tentacle.customLabel>
+
+
+<!-- EN: hydruped animal -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.label>animal hydrupède</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.label>
+<!-- EN: left lung -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.left_lung.customLabel>poumon gauche</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.left_lung.customLabel>
+<!-- EN: right lung -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.right_lung.customLabel>poumon droit</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.right_lung.customLabel>
+<!-- EN: left kidney -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.left_kidney.customLabel>rein gauche</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.left_kidney.customLabel>
+<!-- EN: right kidney -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.right_kidney.customLabel>rein droit</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.right_kidney.customLabel>
+<!-- EN: left eye -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-0.parts.Head.parts.left_eye.customLabel>œil gauche</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-0.parts.Head.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-0.parts.Head.parts.right_eye.customLabel>œil droit</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-0.parts.Head.parts.right_eye.customLabel>
+<!-- EN: left ear -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-0.parts.Head.parts.left_ear.customLabel>oreille gauche</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-0.parts.Head.parts.left_ear.customLabel>
+<!-- EN: right ear -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-0.parts.Head.parts.right_ear.customLabel>oreille droite</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-0.parts.Head.parts.right_ear.customLabel>
+<!-- EN: left eye -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-1.parts.Head.parts.left_eye.customLabel>œil gauche</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-1.parts.Head.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-1.parts.Head.parts.right_eye.customLabel>œil droit</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-1.parts.Head.parts.right_eye.customLabel>
+<!-- EN: left ear -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-1.parts.Head.parts.left_ear.customLabel>oreille gauche</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-1.parts.Head.parts.left_ear.customLabel>
+<!-- EN: right ear -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-1.parts.Head.parts.right_ear.customLabel>oreille droite</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-1.parts.Head.parts.right_ear.customLabel>
+<!-- EN: left eye -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-2.parts.Head.parts.left_eye.customLabel>œil gauche</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-2.parts.Head.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-2.parts.Head.parts.right_eye.customLabel>œil droit</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-2.parts.Head.parts.right_eye.customLabel>
+<!-- EN: left ear -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-2.parts.Head.parts.left_ear.customLabel>oreille gauche</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-2.parts.Head.parts.left_ear.customLabel>
+<!-- EN: right ear -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-2.parts.Head.parts.right_ear.customLabel>oreille droite</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.Neck-2.parts.Head.parts.right_ear.customLabel>
+<!-- EN: front left leg -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.front_left_leg.customLabel>jambe avant gauche</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.front_left_leg.customLabel>
+<!-- EN: front left paw -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.front_left_leg.parts.front_left_paw.customLabel>patte avant gauche</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.front_left_leg.parts.front_left_paw.customLabel>
+<!-- EN: front right leg -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.front_right_leg.customLabel>jambe avant droite</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.front_right_leg.customLabel>
+<!-- EN: front right paw -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.front_right_leg.parts.front_right_paw.customLabel>patte avant droite</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.front_right_leg.parts.front_right_paw.customLabel>
+<!-- EN: rear left leg -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.rear_left_leg.customLabel>jambe arrière gauche</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.rear_left_leg.customLabel>
+<!-- EN: rear left paw -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.rear_left_leg.parts.rear_left_paw.customLabel>patte arrière gauche</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.rear_left_leg.parts.rear_left_paw.customLabel>
+<!-- EN: rear right leg -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.rear_right_leg.customLabel>jambe arrière droite</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.rear_right_leg.customLabel>
+<!-- EN: rear right paw -->
+<BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.rear_right_leg.parts.rear_right_paw.customLabel>patte arrière droite</BMT_QuadrupedAnimalWithPawsTailAndThreeHeads.corePart.parts.rear_right_leg.parts.rear_right_paw.customLabel>
+
+
+<!-- EN: quadruped animal -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.label>animal quadrupède</BMT_QuadrupedWithWingsBeakAndTailWeapon.label>
+<!-- EN: left lung -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.BMT_Osteoderm.parts.left_lung.customLabel>poumon gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.BMT_Osteoderm.parts.left_lung.customLabel>
+<!-- EN: right lung -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.BMT_Osteoderm.parts.right_lung.customLabel>poumon droit</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.BMT_Osteoderm.parts.right_lung.customLabel>
+<!-- EN: left kidney -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.BMT_Osteoderm.parts.left_kidney.customLabel>rein gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.BMT_Osteoderm.parts.left_kidney.customLabel>
+<!-- EN: right kidney -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.BMT_Osteoderm.parts.right_kidney.customLabel>rein droit</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.BMT_Osteoderm.parts.right_kidney.customLabel>
+<!-- EN: left eye -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>œil gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>œil droit</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+<!-- EN: left ear -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.Neck.parts.Head.parts.left_ear.customLabel>oreille gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.Neck.parts.Head.parts.left_ear.customLabel>
+<!-- EN: right ear -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>oreille droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>
+<!-- EN: front left leg -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.customLabel>jambe avant gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.customLabel>
+<!-- EN: front left foot -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>patte avant gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>
+<!-- EN: front left leg first claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.parts.front_left_foot.parts.front_left_leg_first_claw.customLabel>première griffe avant gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.parts.front_left_foot.parts.front_left_leg_first_claw.customLabel>
+<!-- EN: front left leg second claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.parts.front_left_foot.parts.front_left_leg_second_claw.customLabel>deuxième griffe avant gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.parts.front_left_foot.parts.front_left_leg_second_claw.customLabel>
+<!-- EN: front left leg third claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.parts.front_left_foot.parts.front_left_leg_third_claw.customLabel>troisième griffe avant gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.parts.front_left_foot.parts.front_left_leg_third_claw.customLabel>
+<!-- EN: front left leg fourth claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.parts.front_left_foot.parts.front_left_leg_fourth_claw.customLabel>quatrième griffe avant gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.parts.front_left_foot.parts.front_left_leg_fourth_claw.customLabel>
+<!-- EN: front left leg fifth claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.parts.front_left_foot.parts.front_left_leg_fifth_claw.customLabel>cinquième griffe avant gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_left_leg.parts.front_left_foot.parts.front_left_leg_fifth_claw.customLabel>
+<!-- EN: front right leg -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.customLabel>jambe avant droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.customLabel>
+<!-- EN: front right foot -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>patte avant droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>
+<!-- EN: front right leg first claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.parts.front_right_foot.parts.front_right_leg_first_claw.customLabel>première griffe avant droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.parts.front_right_foot.parts.front_right_leg_first_claw.customLabel>
+<!-- EN: front right leg second claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.parts.front_right_foot.parts.front_right_leg_second_claw.customLabel>deuxième griffe avant droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.parts.front_right_foot.parts.front_right_leg_second_claw.customLabel>
+<!-- EN: front right leg third claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.parts.front_right_foot.parts.front_right_leg_third_claw.customLabel>troisième griffe avant droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.parts.front_right_foot.parts.front_right_leg_third_claw.customLabel>
+<!-- EN: front right leg fourth claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.parts.front_right_foot.parts.front_right_leg_fourth_claw.customLabel>quatrième griffe avant droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.parts.front_right_foot.parts.front_right_leg_fourth_claw.customLabel>
+<!-- EN: front right leg fifth claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.parts.front_right_foot.parts.front_right_leg_fifth_claw.customLabel>cinquième griffe avant droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.front_right_leg.parts.front_right_foot.parts.front_right_leg_fifth_claw.customLabel>
+<!-- EN: rear left leg -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.customLabel>jambe arrière gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.customLabel>
+<!-- EN: rear left foot -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>patte arrière gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>
+<!-- EN: rear left leg first claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.parts.rear_left_foot.parts.rear_left_leg_first_claw.customLabel>première griffe arrière gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.parts.rear_left_foot.parts.rear_left_leg_first_claw.customLabel>
+<!-- EN: rear left leg second claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.parts.rear_left_foot.parts.rear_left_leg_second_claw.customLabel>deuxième griffe arrière gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.parts.rear_left_foot.parts.rear_left_leg_second_claw.customLabel>
+<!-- EN: rear left leg third claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.parts.rear_left_foot.parts.rear_left_leg_third_claw.customLabel>troisième griffe arrière gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.parts.rear_left_foot.parts.rear_left_leg_third_claw.customLabel>
+<!-- EN: rear left leg fourth claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.parts.rear_left_foot.parts.rear_left_leg_fourth_claw.customLabel>quatrième griffe arrière gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.parts.rear_left_foot.parts.rear_left_leg_fourth_claw.customLabel>
+<!-- EN: rear left leg fifth claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.parts.rear_left_foot.parts.rear_left_leg_fifth_claw.customLabel>cinquième griffe arrière gauche</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_left_leg.parts.rear_left_foot.parts.rear_left_leg_fifth_claw.customLabel>
+<!-- EN: rear right leg -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.customLabel>jambe arrière droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.customLabel>
+<!-- EN: rear right foot -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>patte arrière droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>
+<!-- EN: rear right leg first claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.parts.rear_right_foot.parts.rear_right_leg_first_claw.customLabel>première griffe arrière droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.parts.rear_right_foot.parts.rear_right_leg_first_claw.customLabel>
+<!-- EN: rear right leg second claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.parts.rear_right_foot.parts.rear_right_leg_second_claw.customLabel>deuxième griffe arrière droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.parts.rear_right_foot.parts.rear_right_leg_second_claw.customLabel>
+<!-- EN: rear right leg third claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.parts.rear_right_foot.parts.rear_right_leg_third_claw.customLabel>troisième griffe arrière droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.parts.rear_right_foot.parts.rear_right_leg_third_claw.customLabel>
+<!-- EN: rear right leg fourth claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.parts.rear_right_foot.parts.rear_right_leg_fourth_claw.customLabel>quatrième griffe arrière droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.parts.rear_right_foot.parts.rear_right_leg_fourth_claw.customLabel>
+<!-- EN: rear right leg fifth claw -->
+<BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.parts.rear_right_foot.parts.rear_right_leg_fifth_claw.customLabel>cinquième griffe arrière droite</BMT_QuadrupedWithWingsBeakAndTailWeapon.corePart.parts.rear_right_leg.parts.rear_right_foot.parts.rear_right_leg_fifth_claw.customLabel>
+
+
+<!-- EN: scorpion -->
+<BMT_Scorpion.label>scorpion</BMT_Scorpion.label>
+<!-- EN: left anterior lateral eye -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_anterior_lateral_eye.customLabel>œil latéral antérieur gauche</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_anterior_lateral_eye.customLabel>
+<!-- EN: right anterior lateral eye -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_anterior_lateral_eye.customLabel>œil latéral antérieur droit</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_anterior_lateral_eye.customLabel>
+<!-- EN: left anterior median eye -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_anterior_median_eye.customLabel>œil médian antérieur gauche</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_anterior_median_eye.customLabel>
+<!-- EN: right anterior median eye -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_anterior_median_eye.customLabel>œil médian antérieur droit</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_anterior_median_eye.customLabel>
+<!-- EN: left posterior lateral eye -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_posterior_lateral_eye.customLabel>œil latéral postérieur gauche</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_posterior_lateral_eye.customLabel>
+<!-- EN: right posterier lateral eye -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_posterier_lateral_eye.customLabel>œil latéral postérieur droit</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_posterier_lateral_eye.customLabel>
+<!-- EN: left posterior median eye -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_posterior_median_eye.customLabel>œil médian postérieur gauche</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.left_posterior_median_eye.customLabel>
+<!-- EN: right posterior median eye -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_posterior_median_eye.customLabel>œil médian postérieur droit</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.InsectHead.parts.right_posterior_median_eye.customLabel>
+<!-- EN: front left claw -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.front_left_claw.customLabel>pince avant gauche</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.front_left_claw.customLabel>
+<!-- EN: front right claw -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.front_right_claw.customLabel>pince avant droite</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.front_right_claw.customLabel>
+<!-- EN: front left leg -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.front_left_leg.customLabel>patte avant gauche</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.front_left_leg.customLabel>
+<!-- EN: front right leg -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.front_right_leg.customLabel>patte avant droite</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.front_right_leg.customLabel>
+<!-- EN: middle left leg -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.middle_left_leg.customLabel>patte milieu gauche</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.middle_left_leg.customLabel>
+<!-- EN: middle right leg -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.middle_right_leg.customLabel>patte milieu droite</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.middle_right_leg.customLabel>
+<!-- EN: rear left leg -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.rear_left_leg.customLabel>patte arrière gauche</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.rear_left_leg.customLabel>
+<!-- EN: rear right leg -->
+<BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.rear_right_leg.customLabel>patte arrière droite</BMT_Scorpion.corePart.parts.BMT_Cephalothorax.parts.rear_right_leg.customLabel>
+
+
+<!-- EN: slug -->
+<BiomesCore_Slug.label>limace</BiomesCore_Slug.label>
+<!-- EN: left eye -->
+<BiomesCore_Slug.corePart.parts.SnakeHead.parts.RWBLeftEyeStalk.parts.left_eye.customLabel>œil gauche</BiomesCore_Slug.corePart.parts.SnakeHead.parts.RWBLeftEyeStalk.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BiomesCore_Slug.corePart.parts.SnakeHead.parts.RWBRightEyeStalk.parts.right_eye.customLabel>œil droit</BiomesCore_Slug.corePart.parts.SnakeHead.parts.RWBRightEyeStalk.parts.right_eye.customLabel>
+
+
+<!-- EN: snail -->
+<BiomesCore_Snail.label>escargot</BiomesCore_Snail.label>
+<!-- EN: left eye -->
+<BiomesCore_Snail.corePart.parts.Head.parts.RWBLeftEyeStalk.parts.left_eye.customLabel>œil gauche</BiomesCore_Snail.corePart.parts.Head.parts.RWBLeftEyeStalk.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BiomesCore_Snail.corePart.parts.Head.parts.RWBRightEyeStalk.parts.right_eye.customLabel>œil droit</BiomesCore_Snail.corePart.parts.Head.parts.RWBRightEyeStalk.parts.right_eye.customLabel>
+
+
+</LanguageData>

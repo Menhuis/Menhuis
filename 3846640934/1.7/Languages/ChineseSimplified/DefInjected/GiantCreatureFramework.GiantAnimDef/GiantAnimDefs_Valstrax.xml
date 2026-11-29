@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Anim_Valstrax_Idle.label>天彗龙待机</GCF_Anim_Valstrax_Idle.label>
+  <GCF_Anim_Valstrax_Walk.label>天彗龙踏行</GCF_Anim_Valstrax_Walk.label>
+  <GCF_Anim_Valstrax_Run.label>天彗龙疾驰</GCF_Anim_Valstrax_Run.label>
+  <GCF_Anim_Valstrax_TurnLeft.label>天彗龙左旋</GCF_Anim_Valstrax_TurnLeft.label>
+  <GCF_Anim_Valstrax_TurnRight.label>天彗龙右旋</GCF_Anim_Valstrax_TurnRight.label>
+  <GCF_Anim_Valstrax_FlyMove.label>天彗龙超音速巡航</GCF_Anim_Valstrax_FlyMove.label>
+  <GCF_Anim_Valstrax_Takeoff.label>天彗龙喷气升空</GCF_Anim_Valstrax_Takeoff.label>
+  <GCF_Anim_Valstrax_Land.label>天彗龙着陆</GCF_Anim_Valstrax_Land.label>
+  <GCF_Anim_Valstrax_DragonIntake.label>天彗龙龙气吸引</GCF_Anim_Valstrax_DragonIntake.label>
+  <GCF_Anim_Valstrax_JetSpinSlash.label>天彗龙回旋翼横扫</GCF_Anim_Valstrax_JetSpinSlash.label>
+  <GCF_Anim_Valstrax_DragonCannon.label>天彗龙龙气炮</GCF_Anim_Valstrax_DragonCannon.label>
+  <GCF_Anim_Valstrax_JetWingThrust.label>天彗龙喷气突进</GCF_Anim_Valstrax_JetWingThrust.label>
+  <GCF_Anim_Valstrax_CometAmbush.label>天彗龙彗星</GCF_Anim_Valstrax_CometAmbush.label>
+  <GCF_Anim_Valstrax_SkyDiveSlam.label>天彗龙滑空俯冲·翼枪强袭</GCF_Anim_Valstrax_SkyDiveSlam.label>
+  <GCF_Anim_Valstrax_FierceBite.label>天彗龙撕咬</GCF_Anim_Valstrax_FierceBite.label>
+  <GCF_Anim_Valstrax_ClawSlashLeft.label>天彗龙左前脚挥爪</GCF_Anim_Valstrax_ClawSlashLeft.label>
+  <GCF_Anim_Valstrax_ClawSlashRight.label>天彗龙右前脚挥爪</GCF_Anim_Valstrax_ClawSlashRight.label>
+  <GCF_Anim_Valstrax_WingClawSlashLeft.label>天彗龙左枪翼横扫</GCF_Anim_Valstrax_WingClawSlashLeft.label>
+  <GCF_Anim_Valstrax_WingClawSlashRight.label>天彗龙右枪翼横扫</GCF_Anim_Valstrax_WingClawSlashRight.label>
+  <GCF_Anim_Valstrax_TailSpearSweep.label>天彗龙甩尾横扫</GCF_Anim_Valstrax_TailSpearSweep.label>
+  <GCF_Anim_Valstrax_Downed.label>天彗龙倒地硬直</GCF_Anim_Valstrax_Downed.label>
+  <GCF_Anim_Valstrax_Death.label>天彗龙讨伐倒毙</GCF_Anim_Valstrax_Death.label>
+</LanguageData>

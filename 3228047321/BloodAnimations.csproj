@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>annotations</Nullable>
+
+        <!-- Rimworld mods need these set as per wiki -->
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+        <GenerateDependencyFile>false</GenerateDependencyFile>
+    </PropertyGroup>
+
+    <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+      <OutputPath>1.7/Assemblies</OutputPath>
+    </PropertyGroup>
+
+
+    <ItemGroup>
+        <!-- Harmony 3 RC (enable prerelease in NuGet) -->
+        <PackageReference Include="Lib.Harmony.Ref" Version="3.0.0-rc.3" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <!-- Game DLL references — adjust paths for your setup -->
+        <Reference Include="Assembly-CSharp">
+        <HintPath>/run/media/nanachi/external_2/Nanachi/Games/Rimworld Modding/RimWorld 1.7/Assembly-CSharp.dll</HintPath>
+        <Private>false</Private>
+        </Reference>
+        <Reference Include="UnityStubs">
+        <HintPath>/run/media/nanachi/external_2/Nanachi/Games/Rimworld Modding/RimWorld 1.7/UnityStubs.dll</HintPath>
+        <Private>false</Private>
+        </Reference>
+        <Reference Include="Waylith">
+        <HintPath>/run/media/nanachi/external_2/Nanachi/Games/Rimworld Modding/RimWorld 1.7/Waylith.dll</HintPath>
+        <Private>false</Private>
+        </Reference>
+        <Reference Include="VEF">
+        <HintPath>/run/media/nanachi/external_2/Nanachi/Games/Rimworld Modding/Deps/2023507013/1.7/Assemblies/VEF.dll</HintPath>
+        <Private>false</Private>
+        </Reference>
+    </ItemGroup>
+</Project>

@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Therapy [Fr]</name>
+	<author>Joedox</author>
+	<supportedVersions>		
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>orion.therapy</packageId>
+			<displayName>Therapy (Continued)</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3509488682</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+    <modDependenciesByVersion>
+        <v1.5>
+			<li>
+				<packageId>orion.therapy</packageId>
+				<displayName>Therapy</displayName>
+				<steamWorkshopUrl>steam://url/CommunityFilePage/1076950211</steamWorkshopUrl>
+			</li>
+        </v1.5>
+        <v1.4>
+			<li>
+				<packageId>orion.therapy</packageId>
+				<displayName>Therapy</displayName>
+				<steamWorkshopUrl>steam://url/CommunityFilePage/1076950211</steamWorkshopUrl>
+			</li>
+        </v1.4>
+    </modDependenciesByVersion>
+	<packageId>Joedox.orion.therapy.Fr</packageId>
+	<description>
+&lt;size=18&gt;Traduction &lt;color=#3691FF&gt;fra&lt;/color&gt;&lt;color=#FFFFFF&gt;nça&lt;/color&gt;&lt;color=#E00000&gt;ise&lt;/color&gt; du mod :&lt;b&gt; Therapy &lt;/b&gt; &lt;/size&gt;
+
+
+Ce mod vous permet de laisser les colons faire un travail de "thérapeute". Construisez un divan de thérapie et une chaise pour créer une salle de thérapie.
+
+Si vous utilisez Colony Manager, vous devez commencer une nouvelle colonie si vous voulez utiliser ce mod. Nécessite HugsLib.
+	</description>
+
+	<loadBefore>
+		<li></li>
+	</loadBefore>
+
+	<loadAfter>			
+		<li>orion.therapy</li>
+	</loadAfter>
+
+	<incompatibleWith>
+		<li></li>
+	</incompatibleWith>
+
+</ModMetaData>

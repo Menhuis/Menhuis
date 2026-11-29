@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<HC_SlotMachineRed.label>Rim n Reels</HC_SlotMachineRed.label>
+<HC_SlotMachineRed.description>Une machine à sous classique, avec un jackpot plafonné à 10x la mise.</HC_SlotMachineRed.description>
+
+<HC_SlotMachineGreen.label>Rima Moolah</HC_SlotMachineGreen.label>
+<HC_SlotMachineGreen.description>Une machine à sous classique, avec un jackpot plafonné à 100x la mise.</HC_SlotMachineGreen.description>
+
+<HC_SlotMachineBlue.label>Rim of Fortune</HC_SlotMachineBlue.label>
+<HC_SlotMachineBlue.description>Une machine à sous classique, avec un jackpot progressif infini.</HC_SlotMachineBlue.description>
+
+<Mote_ReelBlurA.label>Mote</Mote_ReelBlurA.label>
+<Mote_ReelBlurB.label>Mote</Mote_ReelBlurB.label>
+<Mote_ReelBlurC.label>Mote</Mote_ReelBlurC.label>
+<Mote_ReelOutcomeSeven.label>Mote</Mote_ReelOutcomeSeven.label>
+<Mote_ReelOutcomeFruit.label>Mote</Mote_ReelOutcomeFruit.label>
+<Mote_ReelOutcomeBar.label>Mote</Mote_ReelOutcomeBar.label>
+
+
+</LanguageData>

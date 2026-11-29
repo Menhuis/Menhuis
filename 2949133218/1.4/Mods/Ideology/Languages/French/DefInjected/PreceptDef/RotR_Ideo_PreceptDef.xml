@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<RomanceOnTheRim_Breakup_Arranged.label>arrangé</RomanceOnTheRim_Breakup_Arranged.label>
+<RomanceOnTheRim_Breakup_Arranged.description>Les gens ne devraient jamais rompre avec leurs amoureux à moins que la société ne l'exige.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - Chance de rupture naturelle : 0%\n - Vous pouvez contrôler la rupture directement dans le menu contextuel.</RomanceOnTheRim_Breakup_Arranged.description>
+
+<RomanceOnTheRim_Breakup_Forbidden.label>interdit</RomanceOnTheRim_Breakup_Forbidden.label>
+<RomanceOnTheRim_Breakup_Forbidden.description>Les gens ne devraient jamais rompre avec leurs amoureux.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - Chance de rupture naturelle : 0%.</RomanceOnTheRim_Breakup_Forbidden.description>
+
+<RomanceOnTheRim_Breakup_Discouraged.label>découragé</RomanceOnTheRim_Breakup_Discouraged.label>
+<RomanceOnTheRim_Breakup_Discouraged.description>Dans la plupart des cas, les gens ne devraient pas rompre avec leurs amoureux.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - Chance de rupture -50%.</RomanceOnTheRim_Breakup_Discouraged.description>
+
+<RomanceOnTheRim_Breakup_Encouraged.label>encouragé</RomanceOnTheRim_Breakup_Encouraged.label>
+<RomanceOnTheRim_Breakup_Encouraged.description>Les gens devraient avoir le droit de rompre librement avec leurs amoureux.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - Chance de rupture +50%.</RomanceOnTheRim_Breakup_Encouraged.description>
+
+<RomanceOnTheRim_Cheat_Forbidden.label>interdit</RomanceOnTheRim_Cheat_Forbidden.label>
+<RomanceOnTheRim_Cheat_Forbidden.description>Les gens ne devraient jamais tromper les autres.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - Les colons ayant ce précepte n'essaieront pas de tromper ou l'accepteront naturellement.</RomanceOnTheRim_Cheat_Forbidden.description>
+
+<RomanceOnTheRim_Cheat_Discouraged.label>découragé</RomanceOnTheRim_Cheat_Discouraged.label>
+<RomanceOnTheRim_Cheat_Discouraged.description>Dans la plupart des cas, les gens devraient respecter leur engagement.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - (Initiateur) Chance de tromper -50% \n - (Bénéficiaire) Chance de réussite de tromper -50%</RomanceOnTheRim_Cheat_Discouraged.description>
+
+<RomanceOnTheRim_Cheat_Encouraged.label>encouragé</RomanceOnTheRim_Cheat_Encouraged.label>
+<RomanceOnTheRim_Cheat_Encouraged.description>L'amour est chaotique et fou. Les choses changeront, j'en suis désolé.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - (Initiateur) Chance de tromper +50% \n - (Bénéficiaire) Chance de réussite de tromper +50%.</RomanceOnTheRim_Cheat_Encouraged.description>
+
+<RomanceOnTheRim_MarriageProposal_Arranged.label>arrangé</RomanceOnTheRim_MarriageProposal_Arranged.label>
+<RomanceOnTheRim_MarriageProposal_Arranged.description>Le mariage ne peut être décidé que par l'ensemble de la société.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - Les colons ayant ce précepte ne le demanderont pas et ne l'accepteront pas naturellement. \n - Vous pouvez contrôler la proposition de mariage dans le menu contextuel.</RomanceOnTheRim_MarriageProposal_Arranged.description>
+
+<RomanceOnTheRim_MarriageProposal_Forbidden.label>interdit</RomanceOnTheRim_MarriageProposal_Forbidden.label>
+<RomanceOnTheRim_MarriageProposal_Forbidden.description>Le mariage est la tombe de l'amour.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - Les colons ayant ce précepte ne le demanderont pas et ne l'accepteront pas naturellement.</RomanceOnTheRim_MarriageProposal_Forbidden.description>
+
+<RomanceOnTheRim_MarriageProposal_FlashMarriage.label>mariage rapide</RomanceOnTheRim_MarriageProposal_FlashMarriage.label>
+<RomanceOnTheRim_MarriageProposal_FlashMarriage.description>Si votre penchant pour l'amour est honorable, si votre but est le mariage, envoyez-moi un message demain.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - (Initiateur) Chance de demande en mariage +50% \n - (Bénéficiaire) Chance d'accepter la demande en mariage +50%.</RomanceOnTheRim_MarriageProposal_FlashMarriage.description>
+
+<RomanceOnTheRim_MarriageProposal_LateMarriage.label>mariage tardif</RomanceOnTheRim_MarriageProposal_LateMarriage.label>
+<RomanceOnTheRim_MarriageProposal_LateMarriage.description>J'attends toujours l'âme unique au monde.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n -(Initiateur) Chance de demande en mariage -50% \n - (Bénéficiaire) Chance d'accepter la demande en mariage -50%.</RomanceOnTheRim_MarriageProposal_LateMarriage.description>
+
+<RomanceOnTheRim_RomanceAttempt_Arranged.label>arrangé</RomanceOnTheRim_RomanceAttempt_Arranged.label>
+<RomanceOnTheRim_RomanceAttempt_Arranged.description>Toutes les tentatives de romance doivent être placées sous le contrôle de l'ensemble de la société.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - Les colons ayant ce précepte n'essaieront pas ou n'accepteront pas la romance naturellement. \n - Vous pouvez contrôler la tentative de romance dans le menu contextuel.</RomanceOnTheRim_RomanceAttempt_Arranged.description>
+
+<RomanceOnTheRim_RomanceAttempt_Forbidden.label>interdit</RomanceOnTheRim_RomanceAttempt_Forbidden.label>
+<RomanceOnTheRim_RomanceAttempt_Forbidden.description>Tous les membres de notre société devraient rester strictement célibataires.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - Les colons ayant ce précepte n'essaieront pas ou n'accepteront pas la romance naturellement.</RomanceOnTheRim_RomanceAttempt_Forbidden.description>
+
+<RomanceOnTheRim_RomanceAttempt_Discouraged.label>découragé</RomanceOnTheRim_RomanceAttempt_Discouraged.label>
+<RomanceOnTheRim_RomanceAttempt_Discouraged.description>La romance sur la Bordure est morte.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - (Initiateur) Chance d'une tentative de romance -50% \n - (Bénéficiaire) Chance de réussir une tentative de romance naturelle -50%.</RomanceOnTheRim_RomanceAttempt_Discouraged.description>
+
+<RomanceOnTheRim_RomanceAttempt_Encouraged.label>encouragé</RomanceOnTheRim_RomanceAttempt_Encouraged.label>
+<RomanceOnTheRim_RomanceAttempt_Encouraged.description>L'amour est un danger, l'amour est un plaisir.\nL'amour est pur, le seul trésor.\n\n&lt;color=#E5E54C&gt;Effet :&lt;/color&gt;\n - (Initiateur) Chance d'une tentative de romance +50% \n - (Bénéficiaire) Chance de réussir une tentative de romance naturelle +50%.</RomanceOnTheRim_RomanceAttempt_Encouraged.description>
+
+
+</LanguageData>

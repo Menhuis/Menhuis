@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: sowing TargetA. -->
+<RotR_Job_PlantSowWithSeed.reportString>sème TargetA.</RotR_Job_PlantSowWithSeed.reportString>
+
+
+<!-- EN: talking with TargetA. -->
+<RotR_Job_TalkWith.reportString>parle avec TargetA.</RotR_Job_TalkWith.reportString>
+
+
+<!-- EN: attending wedding ceremony. -->
+<RotR_Job_CeremonyEntrance.reportString>assiste à la cérémonie de mariage.</RotR_Job_CeremonyEntrance.reportString>
+
+<!-- EN: hosting. -->
+<RotR_Job_HostCeremony.reportString>accueille.</RotR_Job_HostCeremony.reportString>
+
+<!-- EN: marrying. -->
+<RotR_Job_Marry.reportString>se marie.</RotR_Job_Marry.reportString>
+
+<!-- EN: processioning. -->
+<RotR_Job_Procession.reportString>procession.</RotR_Job_Procession.reportString>
+
+<!-- EN: attending wedding ceremony. -->
+<RotR_Job_SpectateCeremony.reportString>assiste à la cérémonie de mariage.</RotR_Job_SpectateCeremony.reportString>
+
+<!-- EN: preparing. -->
+<RotR_Job_WaitForProcession.reportString>se prépare.</RotR_Job_WaitForProcession.reportString>
+
+
+<!-- EN: enjoying musical performance. -->
+<RomanceOnTheRim_EnjoyPerformance.reportString>apprécie la performance musicale.</RomanceOnTheRim_EnjoyPerformance.reportString>
+
+<!-- EN: walking towards TargetA. -->
+<RomanceOnTheRim_GoToLoversPos.reportString>s'approche de TargetA.</RomanceOnTheRim_GoToLoversPos.reportString>
+
+<!-- EN: kissing TargetA. -->
+<RomanceOnTheRim_InitiateKiss.reportString>embrasse TargetA.</RomanceOnTheRim_InitiateKiss.reportString>
+
+<!-- EN: pillow talking with TargetB. -->
+<RomanceOnTheRim_PillowTalk.reportString>parle avec TargetB sur l'oreiller.</RomanceOnTheRim_PillowTalk.reportString>
+
+<!-- EN: playing instrument. -->
+<RomanceOnTheRim_PlayInstrument.reportString>joue d'un instrument.</RomanceOnTheRim_PlayInstrument.reportString>
+
+<!-- EN: kissed by TargetA. -->
+<RomanceOnTheRim_ReceiveKiss.reportString>embrassé par TargetA.</RomanceOnTheRim_ReceiveKiss.reportString>
+
+<!-- EN: skygazing with TargetB. -->
+<RomanceOnTheRim_SkygazeTogether.reportString>observe les étoiles avec TargetB.</RomanceOnTheRim_SkygazeTogether.reportString>
+
+<!-- EN: reading with lover. -->
+<RotR_Job_ReadTogether.reportString>lit avec son amoureux.</RotR_Job_ReadTogether.reportString>
+
+<!-- EN: sharing reading with TargetB. -->
+<RotR_Job_ShareReading.reportString>partage sa lecture avec TargetB.</RotR_Job_ShareReading.reportString>
+
+<!-- EN: throwing snowballs at TargetB. -->
+<RotR_Job_SnowballFight.reportString>lance des boules de neige sur son amoureux.</RotR_Job_SnowballFight.reportString>
+
+<!-- EN: strolling with TargetC. -->
+<RotR_Job_StrollTogether.reportString>se promène avec TargetC.</RotR_Job_StrollTogether.reportString>
+
+<!-- EN: swimming with TargetC. -->
+<RotR_Job_SwimTogether.reportString>nage avec TargetC.</RotR_Job_SwimTogether.reportString>
+
+<!-- EN: wearing TargetA. -->
+<RotR_Job_WearAndLinkApparel.reportString>porte TargetA.</RotR_Job_WearAndLinkApparel.reportString>
+
+
+</LanguageData>

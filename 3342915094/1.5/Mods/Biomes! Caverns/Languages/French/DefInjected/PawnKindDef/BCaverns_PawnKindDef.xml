@@ -1,0 +1,512 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: aaroxis dendoria -->
+<BMT_AaroxisDendoria.label>TODO</BMT_AaroxisDendoria.label>
+
+<!-- EN: cinnabar caterpillar -->
+<BMT_AaroxisDendoriaLarvae.label>TODO</BMT_AaroxisDendoriaLarvae.label>
+
+<!-- EN: aaroxis dendoria pupa -->
+<BMT_AaroxisDendoriaPupa.label>TODO</BMT_AaroxisDendoriaPupa.label>
+
+
+
+<!-- EN: acid slug -->
+<BMT_AcidSlug.label>TODO</BMT_AcidSlug.label>
+<!-- EN: acid slug larva -->
+<BMT_AcidSlug.lifeStages.acid_slug_larva.label>TODO</BMT_AcidSlug.lifeStages.acid_slug_larva.label>
+<!-- EN: acid slug larvae -->
+<BMT_AcidSlug.lifeStages.acid_slug_larva.labelPlural>TODO</BMT_AcidSlug.lifeStages.acid_slug_larva.labelPlural>
+
+
+
+<!-- EN: basilisk -->
+<BMT_Basilisk.label>TODO</BMT_Basilisk.label>
+
+
+
+<!-- EN: bloodrop larvae -->
+<BMT_BloodropLarvae.label>TODO</BMT_BloodropLarvae.label>
+
+<!-- EN: bloodrop moth -->
+<BMT_BloodropMoth.label>TODO</BMT_BloodropMoth.label>
+
+<!-- EN: bloodrop pupa -->
+<BMT_BloodropPupa.label>TODO</BMT_BloodropPupa.label>
+
+
+
+<!-- EN: boomapillar -->
+<BMT_Boomapillar.label>TODO</BMT_Boomapillar.label>
+
+<!-- EN: boom moth -->
+<BMT_BoomMoth.label>TODO</BMT_BoomMoth.label>
+
+<!-- EN: boom pupa -->
+<BMT_BoomPupa.label>TODO</BMT_BoomPupa.label>
+
+
+
+<!-- EN: bovine beetle -->
+<BMT_BovineBeetle.label>TODO</BMT_BovineBeetle.label>
+
+<!-- EN: bovine beetle grub -->
+<BMT_BovineBeetleLarvae.label>TODO</BMT_BovineBeetleLarvae.label>
+<!-- EN: bovine grub -->
+<BMT_BovineBeetleLarvae.lifeStages.bovine_grub-0.label>TODO</BMT_BovineBeetleLarvae.lifeStages.bovine_grub-0.label>
+<!-- EN: bovine grub -->
+<BMT_BovineBeetleLarvae.lifeStages.bovine_grub-1.label>TODO</BMT_BovineBeetleLarvae.lifeStages.bovine_grub-1.label>
+<!-- EN: bovine grub -->
+<BMT_BovineBeetleLarvae.lifeStages.bovine_grub-2.label>TODO</BMT_BovineBeetleLarvae.lifeStages.bovine_grub-2.label>
+
+<!-- EN: Bovine pupa -->
+<BMT_BovineBeetlePupa.label>TODO</BMT_BovineBeetlePupa.label>
+
+
+
+<!-- EN: bush antlered elk -->
+<BMT_BushAntleredElk.label>TODO</BMT_BushAntleredElk.label>
+<!-- EN: bush antlered elk -->
+<BMT_BushAntleredElk.labelPlural>TODO</BMT_BushAntleredElk.labelPlural>
+<!-- EN: elk calf -->
+<BMT_BushAntleredElk.lifeStages.elk_calf.label>TODO</BMT_BushAntleredElk.lifeStages.elk_calf.label>
+<!-- EN: elk calves -->
+<BMT_BushAntleredElk.lifeStages.elk_calf.labelPlural>TODO</BMT_BushAntleredElk.lifeStages.elk_calf.labelPlural>
+
+
+
+<!-- EN: cactus crab -->
+<BMT_CactusCrab.label>TODO</BMT_CactusCrab.label>
+
+
+
+<!-- EN: cave cricket -->
+<BMT_CaveCricket.label>TODO</BMT_CaveCricket.label>
+
+
+
+<!-- EN: cave lemming -->
+<BMT_CaveLemming.label>TODO</BMT_CaveLemming.label>
+
+
+
+<!-- EN: cave spider -->
+<BMT_CaveSpider.label>TODO</BMT_CaveSpider.label>
+
+
+
+<!-- EN: chem snail -->
+<BMT_ChemSnail.label>TODO</BMT_ChemSnail.label>
+
+
+
+<!-- EN: crested lizard -->
+<BMT_CrestedLizard.label>TODO</BMT_CrestedLizard.label>
+
+
+
+<!-- EN: cryo mammoth -->
+<BMT_CryoMammoth.label>TODO</BMT_CryoMammoth.label>
+<!-- EN: mammoth calf -->
+<BMT_CryoMammoth.lifeStages.mammoth_calf.label>TODO</BMT_CryoMammoth.lifeStages.mammoth_calf.label>
+
+
+
+<!-- EN: crystalback beetle -->
+<BMT_CrystalBeetle.label>TODO</BMT_CrystalBeetle.label>
+
+<!-- EN: crystalback grub -->
+<BMT_CrystalBeetleLarvae.label>TODO</BMT_CrystalBeetleLarvae.label>
+<!-- EN: crystalback grub -->
+<BMT_CrystalBeetleLarvae.lifeStages.crystalback_grub-0.label>TODO</BMT_CrystalBeetleLarvae.lifeStages.crystalback_grub-0.label>
+<!-- EN: crystalback grub -->
+<BMT_CrystalBeetleLarvae.lifeStages.crystalback_grub-1.label>TODO</BMT_CrystalBeetleLarvae.lifeStages.crystalback_grub-1.label>
+<!-- EN: crystalback grub -->
+<BMT_CrystalBeetleLarvae.lifeStages.crystalback_grub-2.label>TODO</BMT_CrystalBeetleLarvae.lifeStages.crystalback_grub-2.label>
+
+<!-- EN: crystalback pupa -->
+<BMT_CrystalBeetlePupa.label>TODO</BMT_CrystalBeetlePupa.label>
+
+
+
+<!-- EN: granite crystal crab -->
+<BMT_CrystalCrab_Granite.label>TODO</BMT_CrystalCrab_Granite.label>
+
+<!-- EN: jade crystal crab -->
+<BMT_CrystalCrab_Jade.label>TODO</BMT_CrystalCrab_Jade.label>
+
+<!-- EN: limestone crystal crab -->
+<BMT_CrystalCrab_Limestone.label>TODO</BMT_CrystalCrab_Limestone.label>
+
+<!-- EN: marble crystal crab -->
+<BMT_CrystalCrab_Marble.label>TODO</BMT_CrystalCrab_Marble.label>
+
+<!-- EN: sandstone crystal crab -->
+<BMT_CrystalCrab_Sandstone.label>TODO</BMT_CrystalCrab_Sandstone.label>
+
+<!-- EN: slate crystal crab -->
+<BMT_CrystalCrab_Slate.label>TODO</BMT_CrystalCrab_Slate.label>
+
+
+
+<!-- EN: crystal fairy mole -->
+<BMT_CrystalFairyMole.label>TODO</BMT_CrystalFairyMole.label>
+
+
+
+<!-- EN: crystal mimic mantis -->
+<BMT_CrystalMantis.label>TODO</BMT_CrystalMantis.label>
+
+
+
+<!-- EN: crystalope -->
+<BMT_Crystalope.label>TODO</BMT_Crystalope.label>
+<!-- EN: crystalope calf -->
+<BMT_Crystalope.lifeStages.crystalope_calf.label>TODO</BMT_Crystalope.lifeStages.crystalope_calf.label>
+<!-- EN: crystalope calves -->
+<BMT_Crystalope.lifeStages.crystalope_calf.labelPlural>TODO</BMT_Crystalope.lifeStages.crystalope_calf.labelPlural>
+
+
+
+<!-- EN: dark axolotl -->
+<BMT_DarkAxolotl.label>TODO</BMT_DarkAxolotl.label>
+
+
+
+<!-- EN: depths penguin -->
+<BMT_DepthsPenguin.label>TODO</BMT_DepthsPenguin.label>
+<!-- EN: depths penguins -->
+<BMT_DepthsPenguin.labelPlural>TODO</BMT_DepthsPenguin.labelPlural>
+
+
+
+<!-- EN: diggerpede -->
+<BMT_Diggerpede.label>TODO</BMT_Diggerpede.label>
+<!-- EN: Diggerpede spawn -->
+<BMT_Diggerpede.lifeStages.Diggerpede_spawn.label>TODO</BMT_Diggerpede.lifeStages.Diggerpede_spawn.label>
+<!-- EN: Diggerpede spawn -->
+<BMT_Diggerpede.lifeStages.Diggerpede_spawn.labelPlural>TODO</BMT_Diggerpede.lifeStages.Diggerpede_spawn.labelPlural>
+
+
+
+<!-- EN: facet moth -->
+<BMT_FacetMoth.label>TODO</BMT_FacetMoth.label>
+
+<!-- EN: facet larvae -->
+<BMT_FacetMothLarvae.label>TODO</BMT_FacetMothLarvae.label>
+
+<!-- EN: facet pupa -->
+<BMT_FacetMothPupa.label>TODO</BMT_FacetMothPupa.label>
+
+
+
+<!-- EN: fire salamander -->
+<BMT_FireSalamander.label>TODO</BMT_FireSalamander.label>
+
+
+
+<!-- EN: fleece spider -->
+<BMT_FleeceSpider.label>TODO</BMT_FleeceSpider.label>
+
+
+
+<!-- EN: foundry beetle -->
+<BMT_FoundryBeetle.label>TODO</BMT_FoundryBeetle.label>
+
+<!-- EN: foundry grub -->
+<BMT_FoundryBeetleLarvae.label>TODO</BMT_FoundryBeetleLarvae.label>
+<!-- EN: foundry grub -->
+<BMT_FoundryBeetleLarvae.lifeStages.foundry_grub-0.label>TODO</BMT_FoundryBeetleLarvae.lifeStages.foundry_grub-0.label>
+<!-- EN: foundry grub -->
+<BMT_FoundryBeetleLarvae.lifeStages.foundry_grub-1.label>TODO</BMT_FoundryBeetleLarvae.lifeStages.foundry_grub-1.label>
+<!-- EN: foundry grub -->
+<BMT_FoundryBeetleLarvae.lifeStages.foundry_grub-2.label>TODO</BMT_FoundryBeetleLarvae.lifeStages.foundry_grub-2.label>
+
+<!-- EN: foundry pupa -->
+<BMT_FoundryBeetlePupa.label>TODO</BMT_FoundryBeetlePupa.label>
+
+
+
+<!-- EN: frost frog -->
+<BMT_FrostFrog.label>TODO</BMT_FrostFrog.label>
+
+
+
+<!-- EN: fungal ferret -->
+<BMT_FungalFerret.label>TODO</BMT_FungalFerret.label>
+<!-- EN: Ferret kit -->
+<BMT_FungalFerret.lifeStages.Ferret_kit.label>TODO</BMT_FungalFerret.lifeStages.Ferret_kit.label>
+<!-- EN: Ferret kits -->
+<BMT_FungalFerret.lifeStages.Ferret_kit.labelPlural>TODO</BMT_FungalFerret.lifeStages.Ferret_kit.labelPlural>
+
+
+
+<!-- EN: fungal mimic mantis -->
+<BMT_FungalMantis.label>TODO</BMT_FungalMantis.label>
+
+
+
+<!-- EN: fungal weevil -->
+<BMT_FungalWeevil.label>TODO</BMT_FungalWeevil.label>
+
+
+
+<!-- EN: giant slug -->
+<BMT_GiantSlug.label>TODO</BMT_GiantSlug.label>
+
+
+
+<!-- EN: giant snail -->
+<BMT_GiantSnail.label>TODO</BMT_GiantSnail.label>
+
+
+
+<!-- EN: glowslug -->
+<BMT_GlowSlug.label>TODO</BMT_GlowSlug.label>
+
+
+
+<!-- EN: glowsnail -->
+<BMT_GlowSnail.label>TODO</BMT_GlowSnail.label>
+
+
+
+<!-- EN: goeto toad -->
+<BMT_Goeto.label>TODO</BMT_Goeto.label>
+<!-- EN: goeto toad tadpole -->
+<BMT_Goeto.lifeStages.goeto_toad_tadpole.label>TODO</BMT_Goeto.lifeStages.goeto_toad_tadpole.label>
+<!-- EN: goeto toad froglet -->
+<BMT_Goeto.lifeStages.goeto_toad_froglet.label>TODO</BMT_Goeto.lifeStages.goeto_toad_froglet.label>
+
+
+
+<!-- EN: hungering hydra -->
+<BMT_HungeringHydra.label>TODO</BMT_HungeringHydra.label>
+
+
+
+<!-- EN: jellypot -->
+<BMT_Jellypot.label>TODO</BMT_Jellypot.label>
+
+
+
+<!-- EN: jewel beetle -->
+<BMT_JewelBeetle.label>TODO</BMT_JewelBeetle.label>
+
+<!-- EN: jewel grub -->
+<BMT_JewelBeetleLarvae.label>TODO</BMT_JewelBeetleLarvae.label>
+<!-- EN: jewel grub -->
+<BMT_JewelBeetleLarvae.lifeStages.jewel_grub-0.label>TODO</BMT_JewelBeetleLarvae.lifeStages.jewel_grub-0.label>
+<!-- EN: jewel grub -->
+<BMT_JewelBeetleLarvae.lifeStages.jewel_grub-1.label>TODO</BMT_JewelBeetleLarvae.lifeStages.jewel_grub-1.label>
+<!-- EN: jewel grub -->
+<BMT_JewelBeetleLarvae.lifeStages.jewel_grub-2.label>TODO</BMT_JewelBeetleLarvae.lifeStages.jewel_grub-2.label>
+
+<!-- EN: jewel pupa -->
+<BMT_JewelBeetlePupa.label>TODO</BMT_JewelBeetlePupa.label>
+
+
+
+<!-- EN: jewelbug -->
+<BMT_Jewelbug.label>TODO</BMT_Jewelbug.label>
+
+
+
+<!-- EN: mace drake -->
+<BMT_MaceDrake.label>TODO</BMT_MaceDrake.label>
+
+
+
+<!-- EN: magma lizard -->
+<BMT_MagmaLizard.label>TODO</BMT_MagmaLizard.label>
+
+
+
+<!-- EN: megabat -->
+<BMT_Megabat.label>TODO</BMT_Megabat.label>
+
+
+
+<!-- EN: megapleura -->
+<BMT_Megapleura.label>TODO</BMT_Megapleura.label>
+
+
+
+<!-- EN: metallo snail -->
+<BMT_MetalloSnail.label>TODO</BMT_MetalloSnail.label>
+
+
+
+<!-- EN: mole -->
+<BMT_Mole.label>TODO</BMT_Mole.label>
+<!-- EN: Mole pup -->
+<BMT_Mole.lifeStages.Mole_pup.label>TODO</BMT_Mole.lifeStages.Mole_pup.label>
+<!-- EN: Mole pups -->
+<BMT_Mole.lifeStages.Mole_pup.labelPlural>TODO</BMT_Mole.lifeStages.Mole_pup.labelPlural>
+
+
+
+<!-- EN: moss beetle -->
+<BMT_MossBeetle.label>TODO</BMT_MossBeetle.label>
+
+<!-- EN: moss larva -->
+<BMT_MossBeetleLarvae.label>TODO</BMT_MossBeetleLarvae.label>
+
+<!-- EN: moss pupa -->
+<BMT_MossBeetlePupa.label>TODO</BMT_MossBeetlePupa.label>
+
+
+
+<!-- EN: mossy fennec -->
+<BMT_MossyFennec.label>TODO</BMT_MossyFennec.label>
+<!-- EN: Mossy Fennec kit -->
+<BMT_MossyFennec.lifeStages.Mossy_Fennec_kit.label>TODO</BMT_MossyFennec.lifeStages.Mossy_Fennec_kit.label>
+<!-- EN: Mossy Fennec kits -->
+<BMT_MossyFennec.lifeStages.Mossy_Fennec_kit.labelPlural>TODO</BMT_MossyFennec.lifeStages.Mossy_Fennec_kit.labelPlural>
+
+
+
+<!-- EN: owlbear -->
+<BMT_Owlbear.label>TODO</BMT_Owlbear.label>
+
+
+
+<!-- EN: pillbug -->
+<BMT_Pillbug.label>TODO</BMT_Pillbug.label>
+
+
+
+<!-- EN: pod worm -->
+<BMT_PodWorm.label>TODO</BMT_PodWorm.label>
+
+
+
+<!-- EN: rime beak -->
+<BMT_Rimebeak.label>TODO</BMT_Rimebeak.label>
+<!-- EN: rimebeaks -->
+<BMT_Rimebeak.labelPlural>TODO</BMT_Rimebeak.labelPlural>
+
+
+
+<!-- EN: royal rhino beetle -->
+<BMT_RoyalRhino.label>TODO</BMT_RoyalRhino.label>
+
+<!-- EN: royal rhino grub -->
+<BMT_RoyalRhinoLarvae.label>TODO</BMT_RoyalRhinoLarvae.label>
+
+<!-- EN: royal rhino pupa -->
+<BMT_RoyalRhinoPupa.label>TODO</BMT_RoyalRhinoPupa.label>
+
+
+
+<!-- EN: sand leaper -->
+<BMT_SandLeaper.label>TODO</BMT_SandLeaper.label>
+
+
+
+<!-- EN: sandpillar -->
+<BMT_SandPillar.label>TODO</BMT_SandPillar.label>
+
+
+
+<!-- EN: sandy toad -->
+<BMT_SandyToad.label>TODO</BMT_SandyToad.label>
+<!-- EN: sandy toad tadpole -->
+<BMT_SandyToad.lifeStages.sandy_toad_tadpole.label>TODO</BMT_SandyToad.lifeStages.sandy_toad_tadpole.label>
+<!-- EN: sandy toad froglet -->
+<BMT_SandyToad.lifeStages.sandy_toad_froglet.label>TODO</BMT_SandyToad.lifeStages.sandy_toad_froglet.label>
+
+
+
+<!-- EN: shatterjaw beetle -->
+<BMT_ShatterjawBeetle.label>TODO</BMT_ShatterjawBeetle.label>
+
+<!-- EN: shatterjaw grub -->
+<BMT_ShatterjawBeetleLarvae.label>TODO</BMT_ShatterjawBeetleLarvae.label>
+<!-- EN: shatterjaw grub -->
+<BMT_ShatterjawBeetleLarvae.lifeStages.shatterjaw_grub-0.label>TODO</BMT_ShatterjawBeetleLarvae.lifeStages.shatterjaw_grub-0.label>
+<!-- EN: shatterjaw grub -->
+<BMT_ShatterjawBeetleLarvae.lifeStages.shatterjaw_grub-1.label>TODO</BMT_ShatterjawBeetleLarvae.lifeStages.shatterjaw_grub-1.label>
+<!-- EN: shatterjaw grub -->
+<BMT_ShatterjawBeetleLarvae.lifeStages.shatterjaw_grub-2.label>TODO</BMT_ShatterjawBeetleLarvae.lifeStages.shatterjaw_grub-2.label>
+
+<!-- EN: shatterjaw pupa -->
+<BMT_ShatterjawBeetlePupa.label>TODO</BMT_ShatterjawBeetlePupa.label>
+
+
+
+<!-- EN: silver sheep -->
+<BMT_SilverSheep.label>TODO</BMT_SilverSheep.label>
+<!-- EN: silver ewe -->
+<BMT_SilverSheep.labelFemale>TODO</BMT_SilverSheep.labelFemale>
+<!-- EN: silver ram -->
+<BMT_SilverSheep.labelMale>TODO</BMT_SilverSheep.labelMale>
+<!-- EN: silver sheep -->
+<BMT_SilverSheep.labelPlural>TODO</BMT_SilverSheep.labelPlural>
+<!-- EN: lamb -->
+<BMT_SilverSheep.lifeStages.lamb.label>TODO</BMT_SilverSheep.lifeStages.lamb.label>
+<!-- EN: lambs -->
+<BMT_SilverSheep.lifeStages.lamb.labelPlural>TODO</BMT_SilverSheep.lifeStages.lamb.labelPlural>
+
+
+
+<!-- EN: snowstalker -->
+<BMT_Snowstalker.label>TODO</BMT_Snowstalker.label>
+
+
+
+<!-- EN: sonar rabbit -->
+<BMT_SonarRabbit.label>TODO</BMT_SonarRabbit.label>
+
+
+
+<!-- EN: stoneback -->
+<BMT_Stoneback.label>TODO</BMT_Stoneback.label>
+
+
+
+<!-- EN: thrumbungus -->
+<BMT_Thrumbungus.label>TODO</BMT_Thrumbungus.label>
+<!-- EN: thrumbungus fruiting body -->
+<BMT_Thrumbungus.lifeStages.thrumbungus_fruiting_body.label>TODO</BMT_Thrumbungus.lifeStages.thrumbungus_fruiting_body.label>
+<!-- EN: thrumbungus fruiting body -->
+<BMT_Thrumbungus.lifeStages.thrumbungus_fruiting_body.labelPlural>TODO</BMT_Thrumbungus.lifeStages.thrumbungus_fruiting_body.labelPlural>
+
+
+
+<!-- EN: truffle mole -->
+<BMT_TruffleMole.label>TODO</BMT_TruffleMole.label>
+<!-- EN: Truffle mole pup -->
+<BMT_TruffleMole.lifeStages.Truffle_mole_pup.label>TODO</BMT_TruffleMole.lifeStages.Truffle_mole_pup.label>
+<!-- EN: Truffle mole pups -->
+<BMT_TruffleMole.lifeStages.Truffle_mole_pup.labelPlural>TODO</BMT_TruffleMole.lifeStages.Truffle_mole_pup.labelPlural>
+
+
+
+<!-- EN: woolly spider -->
+<BMT_WoollySpider.label>TODO</BMT_WoollySpider.label>
+
+
+
+<!-- EN: wooly bat -->
+<BMT_Woolybat.label>TODO</BMT_Woolybat.label>
+
+
+
+<!-- EN: xyrion -->
+<BMT_Xyrion.label>TODO</BMT_Xyrion.label>
+<!-- EN: xyrion hatchling -->
+<BMT_Xyrion.lifeStages.xyrion_hatchling.label>TODO</BMT_Xyrion.lifeStages.xyrion_hatchling.label>
+
+
+
+<!-- EN: yooka -->
+<BMT_Yooka.label>TODO</BMT_Yooka.label>
+<!-- EN: Yooka cria -->
+<BMT_Yooka.lifeStages.Yooka_cria.label>TODO</BMT_Yooka.lifeStages.Yooka_cria.label>
+<!-- EN: Yooka crias -->
+<BMT_Yooka.lifeStages.Yooka_cria.labelPlural>TODO</BMT_Yooka.lifeStages.Yooka_cria.labelPlural>
+
+
+</LanguageData>

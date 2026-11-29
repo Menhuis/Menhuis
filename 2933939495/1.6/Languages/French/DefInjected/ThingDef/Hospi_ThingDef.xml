@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- Traduit ou non fait une erreur. -->
+
+<!-- EN: ancien lit d'invité -->
+<AncientBedGuest.label>ancien lit d'invité</AncientBedGuest.label>
+<!-- EN: Un vieux matelas pourri sur un cadre rouillé. Bien qu'inconfortable, il peut toujours être utilisé, mais il est trop délabré pour être restauré. -->
+<AncientBedGuest.description>Un vieux matelas pourri sur un cadre rouillé. Bien qu'inconfortable, il peut toujours être utilisé, mais il est trop délabré pour être restauré.</AncientBedGuest.description>
+
+
+<!-- EN: lit double rouillé d'invité -->
+<AncientDoubleBedGuest.label>lit double rouillé d'invité</AncientDoubleBedGuest.label>
+<!-- EN: Un lit double avec un cadre affaissé et rouillé. C'est mieux que de dormir par terre, mais à peine. -->
+<AncientDoubleBedGuest.description>Un lit double avec un cadre affaissé et rouillé. C'est mieux que de dormir par terre, mais à peine.</AncientDoubleBedGuest.description>
+
+<!-- EN: lit simple rouillé d'invité -->
+<AncientSingleBedGuest.label>lit simple rouillé d'invité</AncientSingleBedGuest.label>
+<!-- EN: Un cadre de lit simple avec du métal rouillé et un matelas déchiré. C'est mieux que de dormir par terre, mais à peine. -->
+<AncientSingleBedGuest.description>Un cadre de lit simple avec du métal rouillé et un matelas déchiré. C'est mieux que de dormir par terre, mais à peine.</AncientSingleBedGuest.description>
+
+
+<!-- EN: cercueil médicalisé d'invité -->
+<DeathrestCasketGuest.label>cercueil médicalisé d'invité</DeathrestCasketGuest.label>
+<!-- EN: Un caisson médicalisé clos qui accélère le processus du repos de mort. Il peut se connecter à d'autres appareils qui confèrent des bonus supplémentaires au dormeur de la mort. Le nombre d'appareils pouvant se connecter dépend de la capacité de repos de mort de la personne, qui peut être vue en la sélectionnant.\n\nSeuls ceux qui ont le gène du repos de la mort peuvent utiliser le cercueil médicalisé. -->
+<DeathrestCasketGuest.description>Un caisson médicalisé clos qui accélère le processus du repos de mort. Il peut se connecter à d'autres appareils qui confèrent des bonus supplémentaires au dormeur de la mort. Le nombre d'appareils pouvant se connecter dépend de la capacité de repos de mort de la personne, qui peut être vue en la sélectionnant.\n\nSeuls ceux qui ont le gène du repos de la mort peuvent utiliser le cercueil médicalisé.</DeathrestCasketGuest.description>
+
+
+<!-- EN: couchage pour bébé d'invité -->
+<BabySleepingSpotGuest.label>couchage pour bébé d'invité</BabySleepingSpotGuest.label>
+<!-- EN: Désigne un endroit au sol où les gens doivent laisser un bébé. Pas confortable. -->
+<BabySleepingSpotGuest.description>Désigne un endroit au sol où les gens doivent laisser un bébé. Pas confortable.</BabySleepingSpotGuest.description>
+
+<!-- EN: lit d'invité -->
+<BedGuest.label>lit d'invité</BedGuest.label>
+<!-- EN: Un matelas douillet et des draps sur un cadre de lit, pour se reposer. -->
+<BedGuest.description>Un matelas douillet et des draps sur un cadre de lit, pour se reposer.</BedGuest.description>
+
+<!-- EN: sac de couchage double d'invité -->
+<BedrollDoubleGuest.label>sac de couchage double d'invité</BedrollDoubleGuest.label>
+<!-- EN: Un simple lit pour deux personnes posé sur le sol, généralement en tissu ou en cuir, souvent doublé de fourrure. Il est léger et peut être enroulé pour faciliter le transport, mais il n'est pas aussi confortable qu'un lit normal. -->
+<BedrollDoubleGuest.description>Un simple lit pour deux personnes posé sur le sol, généralement en tissu ou en cuir, souvent doublé de fourrure. Il est léger et peut être enroulé pour faciliter le transport, mais il n'est pas aussi confortable qu'un lit normal.</BedrollDoubleGuest.description>
+
+<!-- EN: sac de couchage d'invité -->
+<BedrollGuest.label>sac de couchage d'invité</BedrollGuest.label>
+<!-- EN: Un simple lit posé sur le sol, généralement en tissu ou en cuir, souvent doublé de fourrure. Il est léger et peut être enroulé pour faciliter le transport, mais il n'est pas aussi confortable qu'un lit normal. -->
+<BedrollGuest.description>Un simple lit posé sur le sol, généralement en tissu ou en cuir, souvent doublé de fourrure. Il est léger et peut être enroulé pour faciliter le transport, mais il n'est pas aussi confortable qu'un lit normal.</BedrollGuest.description>
+
+<!-- EN: berceau d'invité -->
+<CribGuest.label>berceau d'invité</CribGuest.label>
+<!-- EN: Un lit confortable avec des barreaux, parfait pour un bébé endormi. Un berceau de haute qualité rendra un bébé heureux. Plusieurs berceaux peuvent être placés dans une chambre sans pour autant la transformer en caserne. -->
+<CribGuest.description>Un lit confortable avec des barreaux, parfait pour un bébé endormi. Un berceau de haute qualité rendra un bébé heureux. Plusieurs berceaux peuvent être placés dans une chambre sans pour autant la transformer en caserne.</CribGuest.description>
+
+<!-- EN: lit double d'invité -->
+<DoubleBedGuest.label>lit double d'invité</DoubleBedGuest.label>
+<!-- EN: Un lit simple pour deux personnes. -->
+<DoubleBedGuest.description>Un lit simple pour deux personnes.</DoubleBedGuest.description>
+
+<!-- EN: double lieu de couchage d'invité -->
+<DoubleSleepingSpotGuest.label>double lieu de couchage d'invité</DoubleSleepingSpotGuest.label>
+<!-- EN: Désigne un endroit sur le sol où deux personnes devraient dormir ensemble. Pas confortable. -->
+<DoubleSleepingSpotGuest.description>Désigne un endroit sur le sol où deux personnes devraient dormir ensemble. Pas confortable.</DoubleSleepingSpotGuest.description>
+
+<!-- EN: lit médicalisé d'invité -->
+<HospitalBedGuest.label>lit médicalisé d'invité</HospitalBedGuest.label>
+<!-- EN: Un lit spécialement conçu pour les personnes blessées. Améliore les chances d'un traitement réussi. -->
+<HospitalBedGuest.description>Un lit spécialement conçu pour les personnes blessées. Améliore les chances d'un traitement réussi.</HospitalBedGuest.description>
+
+<!-- EN: lit royal d'invité -->
+<RoyalBedGuest.label>lit royal d'invité</RoyalBedGuest.label>
+<!-- EN: Un lit luxueux, incrusté d'or, pour les personnes de haut rang. Très confortable et beau. Pour deux. -->
+<RoyalBedGuest.description>Un lit luxueux, incrusté d'or, pour les personnes de haut rang. Très confortable et beau. Pour deux.</RoyalBedGuest.description>
+
+<!-- EN: lieu de couchage d'invité -->
+<SleepingSpotGuest.label>lieu de couchage d'invité</SleepingSpotGuest.label>
+<!-- EN: Désigne un lieu au sol où une personne peut dormir. Non confortable. -->
+<SleepingSpotGuest.description>Désigne un lieu au sol où une personne peut dormir. Non confortable.</SleepingSpotGuest.description>
+
+
+<!-- EN: lit de dalle d'invité -->
+<SlabBedGuest.label>lit de dalle d'invité</SlabBedGuest.label>
+<!-- EN: Une dalle de matériau dur faite pour dormir. Les lits en dalles sont inconfortables, mais certains voient leur utilisation comme une démonstration de bien moral. -->
+<SlabBedGuest.description>Une dalle de matériau dur faite pour dormir. Les lits en dalles sont inconfortables, mais certains voient leur utilisation comme une démonstration de bien moral.</SlabBedGuest.description>
+
+<!-- EN: lit double de dalle d'invité -->
+<SlabDoubleBedGuest.label>lit double de dalle d'invité</SlabDoubleBedGuest.label>
+<!-- EN: Une dalle de matériau dur faite pour dormir. Les lits en dalles sont inconfortables, mais certains voient leur utilisation comme une démonstration de bien moral. Celui-ci est assez large pour accueillir deux personnes. -->
+<SlabDoubleBedGuest.description>Une dalle de matériau dur faite pour dormir. Les lits en dalles sont inconfortables, mais certains voient leur utilisation comme une démonstration de bien moral. Celui-ci est assez large pour accueillir deux personnes.</SlabDoubleBedGuest.description>
+
+
+</LanguageData>

@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: make hammer stone -->
+<VBY_Make_HammerStone.label>fabriquer une pierre marteau</VBY_Make_HammerStone.label>
+<!-- EN: Filter through chunks of rock for just the right stone to use as a tool. -->
+<VBY_Make_HammerStone.description>Trier les morceaux de roche pour trouver la bonne pierre à utiliser comme outil.</VBY_Make_HammerStone.description>
+<!-- EN: Making hammer stone. -->
+<VBY_Make_HammerStone.jobString>fabrique la pierre marteau.</VBY_Make_HammerStone.jobString>
+
+<!-- EN: make stone hammer -->
+<VBY_Make_StoneHammer.label>fabriquer un marteau en pierre</VBY_Make_StoneHammer.label>
+<!-- EN: Craft a stone hammer with a handle. -->
+<VBY_Make_StoneHammer.description>Fabriquer un marteau en pierre avec un manche.</VBY_Make_StoneHammer.description>
+<!-- EN: Making stone hammer. -->
+<VBY_Make_StoneHammer.jobString>fabrique le marteau en pierre.</VBY_Make_StoneHammer.jobString>
+
+<!-- EN: make stone mallet -->
+<VBY_Make_StoneMallet.label>fabriquer un maillet en pierre</VBY_Make_StoneMallet.label>
+<!-- EN: Craft a stone mallet with a handle. -->
+<VBY_Make_StoneMallet.description>Fabriquer un maillet en pierre avec un manche.</VBY_Make_StoneMallet.description>
+<!-- EN: Making stone mallet. -->
+<VBY_Make_StoneMallet.jobString>fabrique le maillet en pierre.</VBY_Make_StoneMallet.jobString>
+
+
+</LanguageData>

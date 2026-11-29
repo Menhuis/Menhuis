@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+<!-- Rimhammer Coal -->
+
+<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Rimhammer - The End Times</li>
+		</mods>
+<match Class="PatchOperationSequence">
+<success>Always</success>
+  <operations>
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[@Name = "MHSmithy"]/comps/li[@Class = "CompProperties_Refuelable"]/fuelFilter/thingDefs</xpath>
+        <order>Prepend</order>
+				<value>
+				<li>RH_TET_Coal</li>
+				</value>
+			</li>
+  </operations>
+  </match>
+	</Operation>	
+
+<!-- Simple Coal -->
+
+<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>[WD] Simple Coal</li>
+		</mods>
+<match Class="PatchOperationSequence">
+  <operations>
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[@Name = "MHSmithy"]/comps/li[@Class = "CompProperties_Refuelable"]/fuelFilter/thingDefs</xpath>
+        <order>Prepend</order>
+				<value>
+				<li>WDCoal</li>
+				</value>
+			</li>
+  </operations>
+  </match>
+</Operation>	
+
+<!-- Coal Expanded -->
+
+<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Coal Expanded</li>
+		</mods>
+<match Class="PatchOperationSequence">
+  <operations>
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[@Name = "MHSmithy"]/comps/li[@Class = "CompProperties_Refuelable"]/fuelFilter/thingDefs</xpath>
+        <order>Prepend</order>
+				<value>
+				<li>Coal</li>
+				<li>Charcoal</li>
+				</value>
+			</li>
+  </operations>
+  </match>
+</Operation>	
+
+<!-- Expanded Materials - Metals -->
+
+<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Expanded Materials - Metals</li>
+		</mods>
+<match Class="PatchOperationSequence">
+<success>Always</success>
+  <operations>
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[@Name = "MHSmithy"]/comps/li[@Class = "CompProperties_Refuelable"]/fuelFilter/thingDefs</xpath>
+        <order>Prepend</order>
+				<value>
+				<li>VMEu_Coal</li>
+				</value>
+			</li>
+  </operations>
+  </match>
+</Operation>		
+	
+</Patch>

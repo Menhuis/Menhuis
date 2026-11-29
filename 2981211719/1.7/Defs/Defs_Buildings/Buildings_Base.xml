@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+    <ThingDef ParentName="FurnitureBase" Name="MUS_BedBase" Abstract="True">
+    <thingClass>Building_Bed</thingClass> <!-- 事物类 -->
+    <altitudeLayer>Building</altitudeLayer> <!-- 高度层 -->
+    <uiIconColorTwo>(161,213,180)</uiIconColorTwo> <!-- UI图颜色 -->
+    <comps>
+      <li Class="CompProperties_AssignableToPawn"> <!-- 组件属性_可分配的 -->
+        <drawAssignmentOverlay>false</drawAssignmentOverlay> <!-- 工作优先级 -->
+        <compClass>CompAssignableToPawn_Bed</compClass> <!-- 可分配的_床 -->
+      </li>
+    </comps>
+    <drawGUIOverlay>true</drawGUIOverlay> <!-- 显示交互式覆盖层 -->
+    <canOverlapZones>false</canOverlapZones> <!-- 可重叠区域 -->
+    <placeWorkers> <!-- 放置效果 -->
+      <li>PlaceWorker_ShowFacilitiesConnections</li> <!-- 放置效果/设施连接 -->
+    </placeWorkers>
+    <passability>PassThroughOnly</passability> <!-- 通过性 -->
+    <defaultPlacingRot>South</defaultPlacingRot> <!-- 默认放置rot -->
+    <uiOrder>2020</uiOrder> <!-- UI栏顺序 -->
+    <building> <!-- 建筑 -->
+      <buildingTags> <!-- 建筑标签 -->
+        <li>Bed</li>
+      </buildingTags>
+    </building>
+    <replaceTags> <!-- 替换标签 -->
+      <li>Bed</li>
+    </replaceTags>
+  </ThingDef>
+
+  <ThingDef Name="MUS_BedWithQualityBase" ParentName="MUS_BedBase" Abstract="True">
+    <comps>
+      <li>
+        <compClass>CompQuality</compClass> <!-- Comp质量 -->
+      </li>
+    </comps>
+    <uiOrder>2020</uiOrder> <!-- UI栏顺序 -->
+  </ThingDef>
+
+  <ThingDef Name="MUS_ArtableBedBase" ParentName="MUS_BedWithQualityBase" Abstract="True">
+    <comps>
+      <li Class="CompProperties_Art"> <!-- 组件属性_艺术 -->
+        <nameMaker>NamerArtFurniture</nameMaker> <!-- 制造者_姓名 -->
+        <descriptionMaker>ArtDescription_Furniture</descriptionMaker> <!-- 制造者_描述 -->
+        <minQualityForArtistic>Excellent</minQualityForArtistic> <!-- 最低艺术品质 -->
+      </li>
+    </comps>
+    <inspectorTabs> <!-- 检查标签 -->
+      <li>ITab_Art</li>
+    </inspectorTabs>
+  </ThingDef>
+
+  <ThingDef Name="MUS_Fishing_SansComfortBedBase" ParentName="ArtableBedBase" Abstract="True">
+    <statBases>
+      <Flammability>1</Flammability> <!-- 易燃性 -->
+      <ImmunityGainSpeedFactor>1.07</ImmunityGainSpeedFactor> <!-- 免疫生成效率 -->
+      <SurgerySuccessChanceFactor>1</SurgerySuccessChanceFactor> <!-- 手术成功率 -->
+      <BirthRitualQualityOffset MayRequire="Ludeon.RimWorld.Biotech">2</BirthRitualQualityOffset> <!-- 出生仪式质量抵消 -->
+    </statBases>
+    <stuffCategories> <!-- 制造材料类型 -->
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <building> <!-- 建筑 -->
+      <bed_showSleeperBody>true</bed_showSleeperBody> <!-- 显示使用者身体 -->
+      <bed_healPerDay>4</bed_healPerDay> <!-- 伤口愈合速度 -->
+    </building>
+    <fillPercent>0.4</fillPercent> <!-- 填充百分比/掩体率 -->
+    <pathCost>30</pathCost> <!-- 路径成本 -->
+    <staticSunShadowHeight>0.17</staticSunShadowHeight> <!-- 静态太阳阴影高度 -->
+    <castEdgeShadows>True</castEdgeShadows> <!-- 投射边缘阴影 -->
+    <uiIconScale>0.90</uiIconScale> <!-- ui图标比例 -->
+  </ThingDef>
+
+  <ThingDef Name="MUS_Fishing_BasicBedBase" ParentName="MUS_Fishing_SansComfortBedBase" Abstract="True">
+    <comps> <!-- comps -->
+      <li Class="CompProperties_AffectedByFacilities"> 
+        <linkableFacilities> <!-- 可链接设施 -->
+		  <li>EndTable</li>
+          <li>Dresser</li>
+		  <li>MUS_Fishing_RattanCabinet</li>
+		  <li>MUS_Fishing_RattanLowTable</li>
+		  <li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li> <!-- 速眠装置 -->
+        </linkableFacilities>
+      </li>
+    </comps>
+    <statBases> <!-- 统计基础 -->
+      <Comfort>0.75</Comfort> <!-- 舒适 -->
+    </statBases>
+  </ThingDef>
+  
+</Defs>
+
+
+

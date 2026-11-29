@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dev.tobot.vpe.betterautocast</packageId>
+  <name>Better autocasting for Vanilla Psycasts Expanded</name>
+  <authors>
+    <li>NetzachSloth</li>
+    <li>Toby</li>
+  </authors>
+  <description>Some changes to Vanilla Psycasts Expanded to reduce Micro Management and add functional autocasts.\n\n(Because I'm lazy, this description should always be considered out of date. Mechanics should be explained in-game in the mod settings)\n\nSteal Vitality\n	Auto move to target.\n	Add sensitivity scaling.\n	~Scaling set to caster sensitivity.~\n	Show undrafted.\n	Autocasts in this order, Prisoner, Slave, Colonist\nPsychic Guidance\n	Auto move to target.\n	~Scaling set to caster sensitivity.~\n	Autocasts on colonists.\n\nIf there's any more you think I should add, let me know.\n\nHaven't tested much for performance impact, but there shouldn't be too much. This only does its thing every 600 ticks. It checks all colony pawns for abilities, checks for valid targets, then schedules the cast job.</description>
+  <supportedVersions>
+    <li>1.4</li>
+    <li>1.5</li>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion IgnoreIfNoMatchingField="True">9.0.0.4</modVersion>
+  <url>https://github.com/Toby222/vpe-better-autocast/</url>
+  <modDependencies/>
+  <modDependenciesByVersion>
+    <v1.4>
+      <li>
+        <packageId>brrainz.harmony</packageId>
+        <displayName>Harmony</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+        <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+      </li>
+      <li>
+        <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+        <displayName>Vanilla Expanded Framework</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2023507013</steamWorkshopUrl>
+        <downloadUrl>https://github.com/Vanilla-Expanded/VanillaExpandedFramework/releases/latest</downloadUrl>
+      </li>
+      <li>
+        <packageId>VanillaExpanded.VPsycastsE</packageId>
+        <displayName>Vanilla Psycasts Expanded</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2842502659</steamWorkshopUrl>
+        <downloadUrl>https://github.com/Vanilla-Expanded/VanillaPsycastsExpanded/releases/latest</downloadUrl>
+      </li>
+    </v1.4>
+    <v1.5>
+      <li>
+        <packageId>brrainz.harmony</packageId>
+        <displayName>Harmony</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+        <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+      </li>
+      <li>
+        <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+        <displayName>Vanilla Expanded Framework</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2023507013</steamWorkshopUrl>
+        <downloadUrl>https://github.com/Vanilla-Expanded/VanillaExpandedFramework/releases/latest</downloadUrl>
+      </li>
+      <li>
+        <packageId>VanillaExpanded.VPsycastsE</packageId>
+        <displayName>Vanilla Psycasts Expanded</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2842502659</steamWorkshopUrl>
+        <downloadUrl>https://github.com/Vanilla-Expanded/VanillaPsycastsExpanded/releases/latest</downloadUrl>
+      </li>
+    </v1.5>
+    <v1.6>
+      <li>
+        <packageId>brrainz.harmony</packageId>
+        <displayName>Harmony</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+        <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+      </li>
+      <li>
+        <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+        <displayName>Vanilla Expanded Framework</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2023507013</steamWorkshopUrl>
+        <downloadUrl>https://github.com/Vanilla-Expanded/VanillaExpandedFramework/releases/latest</downloadUrl>
+      </li>
+      <li>
+        <packageId>VanillaExpanded.VPsycastsE</packageId>
+        <displayName>Vanilla Psycasts Expanded</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2842502659</steamWorkshopUrl>
+        <downloadUrl>https://github.com/Vanilla-Expanded/VanillaPsycastsExpanded/releases/latest</downloadUrl>
+      </li>
+    </v1.6>
+    <v1.7>
+      <li>
+        <packageId>brrainz.harmony</packageId>
+        <displayName>Harmony</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+        <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+      </li>
+      <li>
+        <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+        <displayName>Vanilla Expanded Framework</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2023507013</steamWorkshopUrl>
+        <downloadUrl>https://github.com/Vanilla-Expanded/VanillaExpandedFramework/releases/latest</downloadUrl>
+      </li>
+      <li>
+        <packageId>VanillaExpanded.VPsycastsE</packageId>
+        <displayName>Vanilla Psycasts Expanded</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2842502659</steamWorkshopUrl>
+        <downloadUrl>https://github.com/Vanilla-Expanded/VanillaPsycastsExpanded/releases/latest</downloadUrl>
+      </li>
+    </v1.7>
+  </modDependenciesByVersion>
+  <loadAfter/>
+  <loadAfterByVersion>
+    <v1.4>
+      <li>brrainz.harmony</li>
+      <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+      <li>VanillaExpanded.VPsycastsE</li>
+      <li>VanillaExpanded.VPE.Puppeteer</li>
+    </v1.4>
+    <v1.5>
+      <li>brrainz.harmony</li>
+      <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+      <li>VanillaExpanded.VPsycastsE</li>
+      <li>VanillaExpanded.VPE.Puppeteer</li>
+      <li>dgrb.solarpinholeadditions</li>
+      <li>chairheir.vperunesmith</li>
+    </v1.5>
+    <v1.6>
+      <li>brrainz.harmony</li>
+      <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+      <li>VanillaExpanded.VPsycastsE</li>
+      <li>VanillaExpanded.VPE.Puppeteer</li>
+      <li>dgrb.solarpinholeadditions</li>
+      <li>chairheir.vperunesmith</li>
+    </v1.6>
+    <v1.7>
+      <li>brrainz.harmony</li>
+      <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+      <li>VanillaExpanded.VPsycastsE</li>
+      <li>VanillaExpanded.VPE.Puppeteer</li>
+      <li>dgrb.solarpinholeadditions</li>
+      <li>chairheir.vperunesmith</li>
+    </v1.7>
+  </loadAfterByVersion>
+  <forceLoadAfter/>
+  <loadBefore/>
+  <loadBeforeByVersion/>
+  <forceLoadBefore/>
+  <incompatibleWith/>
+  <incompatibleWithByVersion>
+    <v1.4>
+      <li>NetzachSloth.BetterAutocastVPE</li>
+    </v1.4>
+    <v1.5>
+      <li>NetzachSloth.BetterAutocastVPE</li>
+    </v1.5>
+    <v1.6>
+      <li>NetzachSloth.BetterAutocastVPE</li>
+    </v1.6>
+    <v1.7>
+      <li>NetzachSloth.BetterAutocastVPE</li>
+    </v1.7>
+  </incompatibleWithByVersion>
+</ModMetaData>

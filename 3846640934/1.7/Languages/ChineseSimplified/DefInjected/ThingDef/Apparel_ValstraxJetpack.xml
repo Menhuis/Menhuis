@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_UnfinishedValstraxJetpack.label>未完成的龙气喷射背包</GCF_UnfinishedValstraxJetpack.label>
+  <GCF_UnfinishedValstraxJetpack.description>正在使用天彗龙素材锻造中的推进装具。</GCF_UnfinishedValstraxJetpack.description>
+
+  <GCF_ValstraxJetpack.label>龙气喷射背包</GCF_ValstraxJetpack.label>
+  <GCF_ValstraxJetpack.description>仿照银翼凶星双翼打造的龙气推进装具。核心处蕴藏的赫红龙气自双侧枪翼喷口轰然迸发，令穿戴者如划破天际的赤红彗星般疾驰长空。</GCF_ValstraxJetpack.description>
+  <GCF_ValstraxJetpack.comps.CompApparelReloadable.chargeNoun>化合燃料</GCF_ValstraxJetpack.comps.CompApparelReloadable.chargeNoun>
+  <GCF_ValstraxJetpack.comps.CompApparelReloadable.cooldownGerund>冷却中</GCF_ValstraxJetpack.comps.CompApparelReloadable.cooldownGerund>
+  <GCF_ValstraxJetpack.verbs.Verb_ValstraxWorldFlight.label>龙气跨图飞行</GCF_ValstraxJetpack.verbs.Verb_ValstraxWorldFlight.label>
+  <GCF_ValstraxJetpack.verbs.Verb_ValstraxTacticalJump.label>龙气喷射跃迁</GCF_ValstraxJetpack.verbs.Verb_ValstraxTacticalJump.label>
+
+  <GCF_Skyfaller_ValstraxJetpackLeaving.label>龙气喷射背包（升空）</GCF_Skyfaller_ValstraxJetpackLeaving.label>
+  <GCF_Skyfaller_ValstraxJetpackIncoming.label>龙气喷射背包（着陆）</GCF_Skyfaller_ValstraxJetpackIncoming.label>
+  <GCF_PawnFlyer_ValstraxJetJump.label>龙气喷射跃迁</GCF_PawnFlyer_ValstraxJetJump.label>
+</LanguageData>

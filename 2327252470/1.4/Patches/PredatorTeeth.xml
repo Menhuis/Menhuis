@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+
+	<Operation Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">
+			 <xpath>Defs/ThingDef[not(butcherProducts)]/race[predator="true"]/..</xpath>
+				 <value>
+					<butcherProducts />
+				 </value>    
+			</li>
+			<li Class="PatchOperationAdd">
+			 <xpath>Defs/ThingDef/race[predator="true"]/../butcherProducts</xpath>
+				 <value>
+					 <VBY_CarnivoreTeeth>2</VBY_CarnivoreTeeth> 
+				 </value>    
+			</li>
+      </operations>
+  </Operation>
+
+</Patch> 

@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Allow everything -->
+<AllowAllDesignator.label>Autoriser tout</AllowAllDesignator.label>
+<!-- EN: Unforbids all forbidden items on the map.\nClick to activate.\n<b>Hold Ctrl/Option</b> to include buildings.\n<b>Hold Shift</b> to include skeletons and non-fresh corpses. -->
+<AllowAllDesignator.description>Autoriser tout objets sur l'ensemble de la carte.\nCliquer pour utiliser.\nMaintenir Shift pour inclure squelettes et cadavres également.</AllowAllDesignator.description>
+
+<!-- EN: Allow selection -->
+<AllowDesignator.label>Autoriser</AllowDesignator.label>
+<!-- EN: Unforbid all items in the selected area.\nClick and drag over an area to use. -->
+<AllowDesignator.description>Autoriser l'utilisation des objets sur l'ensemble de la zone sélectionnée.\nCliquer-glisser pour déterminer la zone d'action.</AllowDesignator.description>
+
+<!-- EN: Finish off -->
+<FinishOffDesignator.label>Achever</FinishOffDesignator.label>
+<!-- EN: Quickly and painlessly kill downed creatures.\n<b>Hold Shift</b> to include colonists and allies. -->
+<FinishOffDesignator.description>Tuer rapidement et sans douleur les créatures abattues.\n&lt;b&gt;Maintenir Maj&lt;/b&gt; pour inclure les colons et les alliés.</FinishOffDesignator.description>
+
+<!-- EN: Forbid selection -->
+<ForbidDesignator.label>Interdire</ForbidDesignator.label>
+<!-- EN: Forbid all items in the selected area.\nClick and drag over an area to use. -->
+<ForbidDesignator.description>Interdire l'utilisation des objets sur l'ensemble de la zone sélectionnée.\nCliquer-glisser pour déterminer la zone d'action.</ForbidDesignator.description>
+
+<!-- EN: Harvest fully grown -->
+<HarvestFullyGrownDesignator.label>Récolter à maturité</HarvestFullyGrownDesignator.label>
+<!-- EN: Orders the harvesting or chopping crops and trees that are sufficiently grown to yield their maximum amount of resources when gathered.\n<b>Hold Shift</b> to include only plants.\n<b>Hold Ctrl/Option</b> to include only trees. -->
+<HarvestFullyGrownDesignator.description>Ordonner la récolte ou la coupe des cultures et des arbres qui sont suffisamment mûrs pour donner leur quantité maximale de ressources lorsqu'ils sont cueillis.\n&lt;b&gt;Maintenir Maj&lt;/b&gt; pour récolter uniquement les plantes.\n&lt;b>Maintenir Ctrl&lt;/b> pour récolter uniquement les arbres.</HarvestFullyGrownDesignator.description>
+
+<!-- EN: Haul urgently -->
+<HaulUrgentlyDesignator.label>Transporter en urgence</HaulUrgentlyDesignator.label>
+<!-- EN: Mark things to be hauled as soon as possible. Colonists will delay other work until hauling is complete.\nConfigurable in the Work tab.\n<b>Hold Shift</b> to interrupt current colonist work. -->
+<HaulUrgentlyDesignator.description>Marquer les choses à transporter le plus tôt possible. Les colons retarderont les autres travaux jusqu'à ce que le transport soit terminé.\nConfigurable dans l'onglet Travail.\n&lt;b&gt;Maintenir Maj&lt;/b&gt; pour interrompre le travail actuel des colons.</HaulUrgentlyDesignator.description>
+
+<!-- EN: Select similar -->
+<SelectSimilarDesignator.label>Sélection similaire</SelectSimilarDesignator.label>
+<!-- EN: Selects only things similar to those already selected.\n<b>Hold Shift</b> to pick additional things.\n<b>Hold Alt</b> to ignore selection limits. -->
+<SelectSimilarDesignator.description>Sélectionner uniquement les éléments similaires à ceux déjà sélectionnés.\n&lt;b&gt;Maintenir Maj&lt;/b&gt; pour choisir des choses supplémentaires.\n&lt;b>Maintenir Alt&lt;/b> pour ignorer la limite de sélection.</SelectSimilarDesignator.description>
+
+<!-- EN: Strip mine -->
+<StripMineDesignator.label>Grille de minage</StripMineDesignator.label>
+<!-- EN: Lays out mine orders in a grid to maximize the chance to find hidden ores.\n<b>Hold Shift</b> to show settings window or designate using current settings. -->
+<StripMineDesignator.description>Grille de minage pour maximiser les chances de trouver du minerai caché.\n&lt;b&gt;Maintenir Maj&lt;/b&gt; pour afficher la fenêtre des paramètres ou désigner en utilisant les paramètres actuels.</StripMineDesignator.description>
+
+
+</LanguageData>

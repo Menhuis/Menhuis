@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- linkable item extra tooltip -->
+<!-- EN: Linked with {LOVER_nameDef}. -->
+<RotR_LinkedWith>Lié avec {LOVER_nameDef}.</RotR_LinkedWith>
+<!-- link targetter -->
+<!-- EN: Must have lover -->
+<RotR_WearerMustHaveLover>Doit avoir un amoureux</RotR_WearerMustHaveLover>
+<!-- EN: Can only target lover -->
+<RotR_CanOnlyTargetLover>Ne peut cibler que l'amoureux</RotR_CanOnlyTargetLover>
+
+<!-- rose of rebirth -->
+<!-- EN: Must be widowed. -->
+<RotR_MustBeWidowed>Doit être veuf.</RotR_MustBeWidowed>
+<!-- EN: Must be planted near lover's grave -->
+<RotR_MustPlantedNearLoversGrave>Doit être planté près de la tombe de l'être aimé.</RotR_MustPlantedNearLoversGrave>
+<!-- EN: {0} has resurrected. -->
+<RotR_ResurrectedFromRoseOfRebirth>{0} a ressuscité.</RotR_ResurrectedFromRoseOfRebirth>
+<!-- EN: The death of rose disturbs {0}'s corpse. -->
+<RotR_ResurrectedAsShamblerFromRoseOfRebirth>La fanaison de la rose perturbe le cadavre de {0}.</RotR_ResurrectedAsShamblerFromRoseOfRebirth>
+
+<!-- stardust bracelet -->
+<!-- EN: Absorb ranged damage chance -->
+<RotR_Stat_AbsorbRangedDamageLabel>Chance d'absorber les dégâts à distance</RotR_Stat_AbsorbRangedDamageLabel>
+<!-- EN: The bracelet may protect its wearer from ranged damage. -->
+<RotR_Stat_AbsorbRangedDamageDesc>Le bracelet peut protéger son porteur contre les dégâts à distance.</RotR_Stat_AbsorbRangedDamageDesc>
+
+<!-- longing ring -->
+<!-- EN: Available in {0}s -->
+<RotR_RingCoolDown>Disponible dans {0}s</RotR_RingCoolDown>
+<!-- EN: No linked lover. -->
+<RotR_NoLinkedLover>Pas d'amoureux lié.</RotR_NoLinkedLover>
+<!-- EN: Linking it with other pawns will make it unfunctional. Continue? -->
+<RotR_LinkingWillViolateReciprocity>Le lier à d'autres colons le rendra inutilisable. Voulez-vous continuer ?</RotR_LinkingWillViolateReciprocity>
+<!-- EN: The other ring not linked. -->
+<RotR_LinkedRingNotFunctional>L'autre anneau n'est pas lié.</RotR_LinkedRingNotFunctional>
+<!-- EN: Teleport to lover -->
+<RotR_LongingRingTeleportGizmoLabel>Téléporter vers l'être aimé</RotR_LongingRingTeleportGizmoLabel>
+<!-- EN: Wearers can activate the ring's magic to instantly teleport to their beloved's side. -->
+<RotR_LongingRingTeleportGizmoDesc>Le porteur peut activer la magie de l'anneau pour se téléporter instantanément auprès de l'être aimé.</RotR_LongingRingTeleportGizmoDesc>
+
+
+</LanguageData>

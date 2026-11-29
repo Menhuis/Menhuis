@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+  <RimHUD.Theme.HudPosition>Position du HUD</RimHUD.Theme.HudPosition>
+  <RimHUD.Theme.HudDocked>Fenêtre flottante</RimHUD.Theme.HudDocked>
+  <RimHUD.Theme.HudDockedDesc>Modifier l’emplacement de la fenêtre flottante.</RimHUD.Theme.HudDockedDesc>
+  <RimHUD.Theme.HudAnchor>Ancrage</RimHUD.Theme.HudAnchor>
+  <RimHUD.Theme.HudAnchors>Haut Gauche|Haut Centre|Haut Droite|Centre Gauche|Centre|Centre Droite|Bas Gauche|Bas Centre|Bas Droite</RimHUD.Theme.HudAnchors>
+  <RimHUD.Theme.HudOffsetX>X </RimHUD.Theme.HudOffsetX>
+  <RimHUD.Theme.HudOffsetY>Y </RimHUD.Theme.HudOffsetY>
+
+  <RimHUD.Theme.RefreshRate>Taux de rafraîchissement</RimHUD.Theme.RefreshRate>
+  <RimHUD.Theme.RefreshRateDesc>Taux de rafraîchissement du HUD. Augmentez la valeur en cas de chute de FPS.</RimHUD.Theme.RefreshRateDesc>
+  <RimHUD.Theme.RefreshRateUnits>ms </RimHUD.Theme.RefreshRateUnits>
+
+  <RimHUD.Theme.HudDimensions>Taille du HUD</RimHUD.Theme.HudDimensions>
+  <RimHUD.Theme.HudWidth>Largeur</RimHUD.Theme.HudWidth>
+  <RimHUD.Theme.HudHeight>Hauteur</RimHUD.Theme.HudHeight>
+
+  <RimHUD.Theme.TextOptions>Options du texte</RimHUD.Theme.TextOptions>
+
+  <RimHUD.Theme.TextStyleRegular>Texte du Panneau</RimHUD.Theme.TextStyleRegular>
+  <RimHUD.Theme.TextStyleLarge>Titre fenêtre flottante</RimHUD.Theme.TextStyleLarge>
+  <RimHUD.Theme.TextStyleSmall>Descriptif du Panneau</RimHUD.Theme.TextStyleSmall>
+  <RimHUD.Theme.LabelWidth>Taille de l'étiquette</RimHUD.Theme.LabelWidth>
+  <RimHUD.Theme.ValueWidth>Taille de la valeur</RimHUD.Theme.ValueWidth>
+  <RimHUD.TextStyle.Size>Taille</RimHUD.TextStyle.Size>
+  <RimHUD.TextStyle.Height>Hauteur</RimHUD.TextStyle.Height>
+  
+  <RimHUD.Theme.InspectPane>Panneau d'inspection</RimHUD.Theme.InspectPane>
+  <RimHUD.Theme.InspectPaneModify>Modifier</RimHUD.Theme.InspectPaneModify>
+  <RimHUD.Theme.InspectPaneModifyDesc>Requis pour la fenêtre flottante.</RimHUD.Theme.InspectPaneModifyDesc>
+  <RimHUD.Theme.InspectPaneAddLog>Afficher le journal du colon</RimHUD.Theme.InspectPaneAddLog>
+  <RimHUD.Theme.InspectPaneAddLogDesc>Rempli le panneau d'inspection avec le journal du colon sélectionné. Uniquement disponible avec la fenêtre flottante.</RimHUD.Theme.InspectPaneAddLogDesc>
+  <RimHUD.Theme.InspectPaneHeight>Hauteur</RimHUD.Theme.InspectPaneHeight>
+  <RimHUD.Theme.InspectPaneMinTabs>Onglets min.</RimHUD.Theme.InspectPaneMinTabs>
+  <RimHUD.Theme.InspectPaneTabWidth>Largeur</RimHUD.Theme.InspectPaneTabWidth>
+
+  <RimHUD.Theme.OtherOptions>Autres options</RimHUD.Theme.OtherOptions>
+
+  <RimHUD.Theme.ShowFactionIcon>Afficher l'icône de faction</RimHUD.Theme.ShowFactionIcon>
+  <RimHUD.Theme.ShowIdeoligionIcon>Afficher l'icône Idéoligion</RimHUD.Theme.ShowIdeoligionIcon>
+  <RimHUD.Theme.ShowDecimals>Afficher les décimales</RimHUD.Theme.ShowDecimals>
+  <RimHUD.Theme.LetterPadding>Contours des lettres</RimHUD.Theme.LetterPadding>
+  <RimHUD.Theme.LetterPaddingDesc>Modifie la distance entre les caractères des notifications qui apparaissent sur le côté droit de l'écran. Vanilla : 12</RimHUD.Theme.LetterPaddingDesc>
+  <RimHUD.Theme.LetterCompress>Resserrer les notifications</RimHUD.Theme.LetterCompress>
+  <RimHUD.Theme.LetterCompressDesc>Resserre les caractères des alertes à droite de l'écran s'ils chevauchent le HUD.</RimHUD.Theme.LetterCompressDesc>
+
+  <RimHUD.Theme.HudColors>Couleurs du HUD</RimHUD.Theme.HudColors>
+
+  <RimHUD.Theme.MainTextColor>Texte principal</RimHUD.Theme.MainTextColor>
+  <RimHUD.Theme.DisabledColor>Handicaps</RimHUD.Theme.DisabledColor>
+  <RimHUD.Theme.CriticalColor>Critiques</RimHUD.Theme.CriticalColor>
+  <RimHUD.Theme.WarningColor>Alertes</RimHUD.Theme.WarningColor>
+  <RimHUD.Theme.InfoColor>Informations</RimHUD.Theme.InfoColor>
+  <RimHUD.Theme.GoodColor>Infos positives</RimHUD.Theme.GoodColor>
+  <RimHUD.Theme.ExcellentColor>Infos très positives</RimHUD.Theme.ExcellentColor>
+  <RimHUD.Theme.BarBackgroundColor>Barre de fond</RimHUD.Theme.BarBackgroundColor>
+  <RimHUD.Theme.BarMainColor>Barre principale</RimHUD.Theme.BarMainColor>
+  <RimHUD.Theme.BarLowColor>Barre en bas</RimHUD.Theme.BarLowColor>
+  <RimHUD.Theme.BarThresholdColor>Soulignement</RimHUD.Theme.BarThresholdColor>
+  <RimHUD.Theme.SelectorBackgroundColor>Fond du sélecteur</RimHUD.Theme.SelectorBackgroundColor>
+  <RimHUD.Theme.SelectorTextColor>Texte du sélecteur</RimHUD.Theme.SelectorTextColor>
+  <RimHUD.Theme.LineColor>Ligne</RimHUD.Theme.LineColor>
+
+  <RimHUD.Theme.FactionColors>Couleurs des factions</RimHUD.Theme.FactionColors>
+  <RimHUD.Theme.FactionOwnColor>Vous</RimHUD.Theme.FactionOwnColor>
+  <RimHUD.Theme.FactionAlliedColor>Alliée</RimHUD.Theme.FactionAlliedColor>
+  <RimHUD.Theme.FactionIndependentColor>Neutre</RimHUD.Theme.FactionIndependentColor>
+  <RimHUD.Theme.FactionHostileColor>Hostile </RimHUD.Theme.FactionHostileColor>
+  <RimHUD.Theme.FactionWildColor>Sauvage</RimHUD.Theme.FactionWildColor>
+
+  <RimHUD.Theme.SkillColors>Couleurs des compétences</RimHUD.Theme.SkillColors>
+  <RimHUD.Theme.SkillMinorPassionColor>Passion : intéressé</RimHUD.Theme.SkillMinorPassionColor>
+  <RimHUD.Theme.SkillMajorPassionColor>Passion : passionné</RimHUD.Theme.SkillMajorPassionColor>
+<RimHUD.Theme.SkillSaturatedColor>Apprentissage Max</RimHUD.Theme.SkillSaturatedColor>
+<RimHUD.Theme.SkillActiveColor>Activité actuelle</RimHUD.Theme.SkillActiveColor>
+
+</LanguageData>

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: flamingo -->
+<BiomesIslands_Flamingo.label>flamant rose</BiomesIslands_Flamingo.label>
+
+
+<!-- EN: terrestrial octopus -->
+<BMT_LandOctopus.label>poulpe terrestre</BMT_LandOctopus.label>
+
+
+<!-- EN: maxolotl -->
+<BMT_Maxolotl.label>maxolotl</BMT_Maxolotl.label>
+<BMT_Maxolotl.lifeStages.0.label>axolittle</BMT_Maxolotl.lifeStages.0.label>
+<BMT_Maxolotl.lifeStages.1.label>awolotl</BMT_Maxolotl.lifeStages.1.label>
+
+
+</LanguageData>

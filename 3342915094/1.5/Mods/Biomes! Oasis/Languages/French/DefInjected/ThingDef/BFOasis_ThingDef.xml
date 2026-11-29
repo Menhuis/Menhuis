@@ -1,0 +1,235 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: aquamelon -->
+<BMT_AquamelonPlant.label>pastèque</BMT_AquamelonPlant.label>
+<!-- EN: A large melon that grows near water. -->
+<BMT_AquamelonPlant.description>Une pastèque qui pousse près de l'eau.</BMT_AquamelonPlant.description>
+
+
+<!-- EN: dune delight -->
+<BMT_DuneDelightPlant.label>délice des dunes</BMT_DuneDelightPlant.label>
+<!-- EN: A rare plant that produces a particularly delicious fruit. Impossible to cultivate. -->
+<BMT_DuneDelightPlant.description>Une plante rare qui produit un fruit particulièrement délicieux. Impossible à cultiver.</BMT_DuneDelightPlant.description>
+
+
+<!-- EN: dune strider -->
+<BMT_DuneStrider.label>chevaucheur des dunes</BMT_DuneStrider.label>
+<!-- EN: A hulking, genetically-modified goat relative adapted for life in the harshest environments. Dune striders sport a shaggy fold of skin that helps them regulate their body temperature, as well as a furry coating on their hump which can be trimmed for a small amount of woolly hair. These animals are often seen accompanying desert nomads in their planet-wide journeys, their long necks announcing the caravan's presence over the desertic landscape.\n\nWhen in a caravan, people can ride dune striders to increase the caravan's speed. -->
+<BMT_DuneStrider.description>Il s'agit d'une chèvre géante, génétiquement modifiée, adaptée à la vie dans les environnements les plus rudes. Les chevaucheurs des dunes arborent une peau hirsute qui les aide à réguler leur température corporelle, ainsi qu'une couche de fourrure sur leur bosse, qui peut être tondue pour obtenir une petite quantité de poils laineux. Ces animaux accompagnent souvent les nomades du désert dans leurs voyages à travers la planète, leur long cou annonçant la présence de la caravane dans le paysage désertique.\n\nLorsqu'ils sont dans une caravane, les gens peuvent monter sur les chevaucheurs de dunes pour augmenter la vitesse de la caravane.</BMT_DuneStrider.description>
+<!-- EN: left hoof -->
+<BMT_DuneStrider.tools.left_hoof.label>sabot gauche</BMT_DuneStrider.tools.left_hoof.label>
+<!-- EN: right hoof -->
+<BMT_DuneStrider.tools.right_hoof.label>sabot droit</BMT_DuneStrider.tools.right_hoof.label>
+<!-- EN: head -->
+<BMT_DuneStrider.tools.head.label>tête</BMT_DuneStrider.tools.head.label>
+
+<!-- EN: dune strider wool -->
+<BMT_WoolStrider.label>laine de chevaucheur des dunes</BMT_WoolStrider.label>
+<!-- EN: The dune strider's wool is somewhat tough. It also insulates well against the desert heat. -->
+<BMT_WoolStrider.description>La laine du chevaucheur des dunes est assez résistante. Elle isole également bien de la chaleur du désert.</BMT_WoolStrider.description>
+
+
+<!-- EN: flowering cactus -->
+<BMT_FloweringCactus.label>cactus à fleurs</BMT_FloweringCactus.label>
+<!-- EN: A flowering cactus, common to oases. -->
+<BMT_FloweringCactus.description>Cactus à fleurs, commun dans les oasis.</BMT_FloweringCactus.description>
+
+
+<!-- EN: aquamelon -->
+<BMT_Aquamelon.label>pastèque</BMT_Aquamelon.label>
+<!-- EN: Aquamelons. -->
+<BMT_Aquamelon.description>Une pastèque.</BMT_Aquamelon.description>
+
+<!-- EN: dune delight -->
+<BMT_DuneDelight.label>délice des dunes</BMT_DuneDelight.label>
+<!-- EN: Delightful. -->
+<BMT_DuneDelight.description>Un délice des dunes.</BMT_DuneDelight.description>
+
+
+<!-- EN: gem scorpion egg (fert.) -->
+<BMT_EggGemScorpionFertilized.label>œuf de scorpion gemme (fécondé)</BMT_EggGemScorpionFertilized.label>
+<!-- EN: A fertilized gem scorpion egg. If all goes well, it should hatch into a baby gem scorpion. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggGemScorpionFertilized.description>Un œuf de scorpion gemme fécondé. Si tout se passe bien, il devrait éclore et donner naissance à un bébé scorpion gemme. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</BMT_EggGemScorpionFertilized.description>
+
+<!-- EN: gem scorpion -->
+<BMT_GemScorpion.label>scorpion gemme</BMT_GemScorpion.label>
+<!-- EN: This small scorpion is found in many colors. Its stinger is toxic. -->
+<BMT_GemScorpion.description>Ce petit scorpion existe en plusieurs couleurs. Son dard est toxique.</BMT_GemScorpion.description>
+<!-- EN: left claw -->
+<BMT_GemScorpion.tools.left_claw.label>pince gauche</BMT_GemScorpion.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_GemScorpion.tools.right_claw.label>pince droite</BMT_GemScorpion.tools.right_claw.label>
+<!-- EN: stinger -->
+<BMT_GemScorpion.tools.stinger.label>dard</BMT_GemScorpion.tools.stinger.label>
+<!-- EN: head -->
+<BMT_GemScorpion.tools.head.label>tête</BMT_GemScorpion.tools.head.label>
+
+
+<!-- EN: heron egg (fert.) -->
+<BMT_EggHeronFertilized.label>œuf d'héron (fécondé)</BMT_EggHeronFertilized.label>
+<!-- EN: A fertilized heron egg. If all goes well, it should hatch into a baby heron. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggHeronFertilized.description>Un œuf d'héron fécondé. Si tout se passe bien, il devrait éclore et donner naissance à un bébé héron. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</BMT_EggHeronFertilized.description>
+
+<!-- EN: heron -->
+<BMT_Heron.label>héron</BMT_Heron.label>
+<!-- EN: A white bird with a long neck and sharp beak for impaling prey. -->
+<BMT_Heron.description>Oiseau blanc au long cou et au bec acéré pour empaler ses proies.</BMT_Heron.description>
+<!-- EN: claws -->
+<BMT_Heron.tools.claws.label>griffes</BMT_Heron.tools.claws.label>
+<!-- EN: beak -->
+<BMT_Heron.tools.beak.label>bec</BMT_Heron.tools.beak.label>
+<!-- EN: head -->
+<BMT_Heron.tools.head.label>tête</BMT_Heron.tools.head.label>
+
+
+<!-- EN: orchid okapi -->
+<BMT_OrchidOkapi.label>okapi</BMT_OrchidOkapi.label>
+<!-- EN: A medium-sized mammal, closely related to giraffes. This one has adapted to a colorful environment by being equally colorful itself. -->
+<BMT_OrchidOkapi.description>Mammifère de taille moyenne, proche des girafes. Celui-ci s'est adapté à un environnement coloré en étant lui-même coloré.</BMT_OrchidOkapi.description>
+<!-- EN: head -->
+<BMT_OrchidOkapi.tools.head.label>tête</BMT_OrchidOkapi.tools.head.label>
+<!-- EN: left hoof -->
+<BMT_OrchidOkapi.tools.left_hoof.label>sabot gauche</BMT_OrchidOkapi.tools.left_hoof.label>
+<!-- EN: right hoof -->
+<BMT_OrchidOkapi.tools.right_hoof.label>sabot droit</BMT_OrchidOkapi.tools.right_hoof.label>
+
+
+<!-- EN: palm warbler egg (fert.) -->
+<BMT_EggPalmWarblerFertilized.label>œuf de fauvette d'oasis (fécondé)</BMT_EggPalmWarblerFertilized.label>
+<!-- EN: A fertilized palm warbler egg. If all goes well, it should hatch into a baby palm warbler. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggPalmWarblerFertilized.description>Un œuf de fauvette d'oasis fécondé. Si tout se passe bien, il devrait éclore et donner naissance à un bébé fauvette d'oasis. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</BMT_EggPalmWarblerFertilized.description>
+
+<!-- EN: palm warbler -->
+<BMT_PalmWarbler.label>fauvette d'oasis</BMT_PalmWarbler.label>
+<!-- EN: A small bird commonly found in oases. -->
+<BMT_PalmWarbler.description>Petit oiseau que l'on trouve communément dans les oasis.</BMT_PalmWarbler.description>
+<!-- EN: claws -->
+<BMT_PalmWarbler.tools.claws.label>griffes</BMT_PalmWarbler.tools.claws.label>
+<!-- EN: beak -->
+<BMT_PalmWarbler.tools.beak.label>bec</BMT_PalmWarbler.tools.beak.label>
+<!-- EN: head -->
+<BMT_PalmWarbler.tools.head.label>tête</BMT_PalmWarbler.tools.head.label>
+
+
+<!-- EN: anemone -->
+<BMT_Anemone.label>anémone</BMT_Anemone.label>
+<!-- EN: A small, brightly colored flower. -->
+<BMT_Anemone.description>Petite fleur de couleur vive.</BMT_Anemone.description>
+
+<!-- EN: caladium -->
+<BMT_Caladium.label>caladium</BMT_Caladium.label>
+<!-- EN: A decorative plant with broad leaves. -->
+<BMT_Caladium.description>Plante décorative à larges feuilles.</BMT_Caladium.description>
+
+<!-- EN: lilypad -->
+<BMT_Lilypad.label>nénuphar</BMT_Lilypad.label>
+<!-- EN: A flowering water lily. -->
+<BMT_Lilypad.description>Un nénuphar en fleur.</BMT_Lilypad.description>
+
+<!-- EN: palm bush -->
+<BMT_PalmBush.label>buisson palmier</BMT_PalmBush.label>
+<!-- EN: A short shrub with broad leaves. -->
+<BMT_PalmBush.description>Arbuste court à feuilles larges.</BMT_PalmBush.description>
+
+<!-- EN: sundew -->
+<BMT_Sundew.label>rossolis</BMT_Sundew.label>
+<!-- EN: A large sundew that thrives in moist environments. Its sticky leaves sparkle in the sun, luring small insects for the plant to feed on. -->
+<BMT_Sundew.description>Un grand rossolis qui prospère dans les environnements humides. Ses feuilles collantes brillent au soleil, attirant de petits insectes dont la plante se nourrit.</BMT_Sundew.description>
+
+
+<!-- EN: prism palm tree -->
+<BMT_PrismPalm.label>palmier à prisme</BMT_PrismPalm.label>
+<!-- EN: A colorful tree with a tall, naked trunk topped by a cluster of very broad leaves. Unfortunately, this variety doesn't produce any edible coconuts. -->
+<BMT_PrismPalm.description>Arbre coloré au tronc haut et nu surmonté d'une grappe de feuilles très larges. Malheureusement, cette variété ne produit pas de noix de coco comestibles.</BMT_PrismPalm.description>
+
+
+<!-- EN: cattail -->
+<BMT_Cattail.label>quenouille</BMT_Cattail.label>
+<!-- EN: A wetland plant with a large, sausage-shaped spike of flowers at the top. -->
+<BMT_Cattail.description>Plante des zones humides avec un grand épi de fleurs en forme de saucisse au sommet.</BMT_Cattail.description>
+
+<!-- EN: papyrus -->
+<BMT_Papyrus.label>papyrus</BMT_Papyrus.label>
+<!-- EN: A tall, aquatic sedge that forms large stands in shallow water. -->
+<BMT_Papyrus.description>Carex aquatique de grande taille qui forme de grands peuplements dans les eaux peu profondes.</BMT_Papyrus.description>
+
+
+<!-- EN: scarab egg (fert.) -->
+<BMT_EggScarabFertilized.label>œuf de scarabée (fécondé)</BMT_EggScarabFertilized.label>
+<!-- EN: A scarab egg. If all goes well, it should hatch into a baby scarab. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggScarabFertilized.description>Un œuf de scarabée fécondé. Si tout se passe bien, il devrait éclore et donner naissance à un bébé scarabée. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</BMT_EggScarabFertilized.description>
+
+<!-- EN: scarab -->
+<BMT_Scarab.label>scarabée</BMT_Scarab.label>
+<!-- EN: A large, brightly colored beetle. -->
+<BMT_Scarab.description>Un gros coléoptère aux couleurs vives.</BMT_Scarab.description>
+<!-- EN: mandibles -->
+<BMT_Scarab.tools.mandibles.label>mandibules</BMT_Scarab.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_Scarab.tools.head.label>tête</BMT_Scarab.tools.head.label>
+
+
+<!-- EN: sunsnake egg (fert.) -->
+<BMT_EggSunsnakeFertilized.label>œuf de serpent soleil (fécondé)</BMT_EggSunsnakeFertilized.label>
+<!-- EN: A fertilized sunsnake egg. If all goes well, it should hatch into a baby sunsnake. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggSunsnakeFertilized.description>Un œuf de serpent soleil fécondé. Si tout se passe bien, il devrait éclore et donner naissance à un bébé serpent soleil. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</BMT_EggSunsnakeFertilized.description>
+
+<!-- EN: sunsnake -->
+<BMT_Sunsnake.label>serpent soleil</BMT_Sunsnake.label>
+<!-- EN: A large, brilliantly-colored snake. Despite being nonvenomous, its powerful jaws still pose a threat to unarmed colonists. -->
+<BMT_Sunsnake.description>Un grand serpent aux couleurs vives. Bien qu'il ne soit pas venimeux, sa puissante mâchoire constitue une menace pour les colons désarmés.</BMT_Sunsnake.description>
+<!-- EN: fangs -->
+<BMT_Sunsnake.tools.fangs.label>crocs</BMT_Sunsnake.tools.fangs.label>
+<!-- EN: head -->
+<BMT_Sunsnake.tools.head.label>tête</BMT_Sunsnake.tools.head.label>
+
+
+<!-- EN: sutekh -->
+<BMT_Sutekh.label>sutekh</BMT_Sutekh.label>
+<!-- EN: A large canine genetically engineered to resemble the Set Animal in ancient Egyptian mythology. -->
+<BMT_Sutekh.description>Un grand canidé génétiquement modifié pour ressembler à l'animal de la mythologie égyptienne.</BMT_Sutekh.description>
+<!-- EN: left claw -->
+<BMT_Sutekh.tools.left_claw-0.label>griffe gauche</BMT_Sutekh.tools.left_claw-0.label>
+<!-- EN: claw -->
+<BMT_Sutekh.tools.left_claw-0.labelNoLocation>griffe</BMT_Sutekh.tools.left_claw-0.labelNoLocation>
+<!-- EN: right claw -->
+<BMT_Sutekh.tools.right_claw-0.label>griffe droite</BMT_Sutekh.tools.right_claw-0.label>
+<!-- EN: claw -->
+<BMT_Sutekh.tools.right_claw-0.labelNoLocation>griffe</BMT_Sutekh.tools.right_claw-0.labelNoLocation>
+<!-- EN: head -->
+<BMT_Sutekh.tools.head-0.label>tête</BMT_Sutekh.tools.head-0.label>
+<!-- EN: left claw -->
+<BMT_Sutekh.tools.left_claw-1.label>griffe gauche</BMT_Sutekh.tools.left_claw-1.label>
+<!-- EN: right claw -->
+<BMT_Sutekh.tools.right_claw-1.label>griffe droite</BMT_Sutekh.tools.right_claw-1.label>
+<!-- EN: head -->
+<BMT_Sutekh.tools.head-1.label>tête</BMT_Sutekh.tools.head-1.label>
+
+
+<!-- EN: tamarin -->
+<BMT_Tamarin.label>tamarin doré</BMT_Tamarin.label>
+<!-- EN: A small primate with golden fur and a distinctive mane, the tamarin can use its curly tail to grab on to branches, leaving its hands free to do other things. Tamarins are selfish but clever, and can be trained to carry out fairly complex tasks. -->
+<BMT_Tamarin.description>Petit primate à la fourrure dorée et à la crinière caractéristique, le tamarin doré peut utiliser sa queue frisée pour s'accrocher aux branches, ce qui lui laisse les mains libres pour faire autre chose. Les tamarins dorés sont égoïstes mais intelligents et peuvent être entraînés à effectuer des tâches relativement complexes.</BMT_Tamarin.description>
+<!-- EN: left fist -->
+<BMT_Tamarin.tools.left_fist.label>poing gauche</BMT_Tamarin.tools.left_fist.label>
+<!-- EN: right fist -->
+<BMT_Tamarin.tools.right_fist.label>poing droit</BMT_Tamarin.tools.right_fist.label>
+<!-- EN: head -->
+<BMT_Tamarin.tools.head.label>tête</BMT_Tamarin.tools.head.label>
+
+
+<!-- EN: tarimtula egg sac (fert.) -->
+<BMT_EggsacTarimtulaFertilized.label>sac d'œufs de tarentule cobalt (fécondé)</BMT_EggsacTarimtulaFertilized.label>
+<!-- EN: A tarimtula egg sac. If all goes well, it should hatch into several baby tarimtulas. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggsacTarimtulaFertilized.description>Sac d'œufs de tarentule cobalt fécondé. Si tout se passe bien, il devrait éclore et donner naissance à plusieurs bébés tarentules cobalts. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</BMT_EggsacTarimtulaFertilized.description>
+
+<!-- EN: tarimtula -->
+<BMT_Tarimtula.label>tarentule cobalt</BMT_Tarimtula.label>
+<!-- EN: A giant, genetically-engineered version of the cobalt tarantula. -->
+<BMT_Tarimtula.description>Une version géante et génétiquement modifiée de la mygale bleu cobalt.</BMT_Tarimtula.description>
+<!-- EN: head -->
+<BMT_Tarimtula.tools.head.label>tête</BMT_Tarimtula.tools.head.label>
+
+
+</LanguageData>

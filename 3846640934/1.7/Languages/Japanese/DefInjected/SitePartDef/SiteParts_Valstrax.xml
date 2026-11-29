@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_SitePart_RuinedPinnacle.label>遺群嶺</GCF_SitePart_RuinedPinnacle.label>
+  <GCF_SitePart_RuinedPinnacle.description>雲海を突き抜ける険しい山嶺。風化した古代の遺跡が点在している。</GCF_SitePart_RuinedPinnacle.description>
+  <GCF_SitePart_RuinedPinnacle.approachingReportString>遺群嶺へ接近中。</GCF_SitePart_RuinedPinnacle.approachingReportString>
+  <GCF_SitePart_RuinedPinnacle.arrivedLetter>雲海の彼方にそびえる遺群嶺。古びた石橋の先に広がる北の頂にて、野生のバルファルクが静かに翼を休めている。</GCF_SitePart_RuinedPinnacle.arrivedLetter>
+
+  <GCF_SitePart_ValstraxLair.label>バルファルクの高嶺棲域</GCF_SitePart_ValstraxLair.label>
+  <GCF_SitePart_ValstraxLair.description>強風吹き荒ぶ焦げた高所の断崖。銀翼の凶星バルファルクが舞い降りている。</GCF_SitePart_ValstraxLair.description>
+  <GCF_SitePart_ValstraxLair.approachingReportString>バルファルクの高嶺棲域へ接近中。</GCF_SitePart_ValstraxLair.approachingReportString>
+  <GCF_SitePart_ValstraxLair.arrivedLetter>調査隊は風の吹き抜ける断崖に到着した。乾いた山風に焼け焦げた匂いと赫き残光が漂う――銀翼の凶星が待ち受けている。</GCF_SitePart_ValstraxLair.arrivedLetter>
+</LanguageData>

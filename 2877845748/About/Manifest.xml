@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest>
+    <identifier>Primitive Core</identifier>
+	<version>1.0.0.7</version>
+    <dependencies>
+    </dependencies>
+    <incompatibleWith>
+    </incompatibleWith>
+    <loadBefore>
+		<li>PrimitiveProduction.velcroboy333</li>
+		<li>PrimitiveTools.velcroboy333</li>
+    </loadBefore>
+    <loadAfter>
+		<li>2018388116</li>     <!-- 2018388116 -->
+		<li>1820484592</li>  <!-- 1820484592 -->
+		<li>2597790751</li>  <!-- 2597790751 -->
+		<li>1672676409</li>   <!-- 1672676409 -->
+		<li>1180573408</li>   <!-- 1180573408 -->
+		<li>2007061826</li>   <!-- 2007061826 -->
+		<li>1819265371</li>   <!-- 1819265371 -->
+		<li>2025987215</li>   <!-- 2025987215 -->
+		<li>2787850474</li>   <!-- 2787850474 -->
+		<li>1882432197</li>   <!-- 1882432197 -->
+		<li>2553700067</li>   <!-- 2553700067 -->
+    </loadAfter>
+    <suggests>
+		<li>2249071438</li>
+		<li>2352893469</li>
+		<li>2532255863</li>
+    </suggests>
+    <showCrossPromotions>true</showCrossPromotions>
+    <manifestUri></manifestUri>
+    <downloadUri></downloadUri>
+</Manifest>

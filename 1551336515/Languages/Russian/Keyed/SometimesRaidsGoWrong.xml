@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<SRGW_ModName>Sometimes Raids Go Wrong</SRGW_ModName>
+	<SRGW_Low>Минимальное число на кости</SRGW_Low> // Deprecated in 1.4
+	<SRGW_High>Максимальное число на кости</SRGW_High> // Deprecated in 1.4
+	<SRGW_Debug>Переключить режим разработчика</SRGW_Debug>
+	<SRGW_Time>Unused toggle</SRGW_Time>
+	<SRGW_OfficialSites>В поисках последней версии мода добавьте его в Мастерской Steam или зайдите на официальный сайт Ryder's Mods.</SRGW_OfficialSites>
+	<SRGW_OverallWeightLabel>Общий приоритет</SRGW_OverallWeightLabel>
+	<SRGW_EventListingTitle>Активные события</SRGW_EventListingTitle>
+	<SRGW_Event_1>1: Рейдеры, заражённые механитами. Могут очень быстро стареть.</SRGW_Event_1> //Deprecated in 1.4
+	<SRGW_Event_2>2: Рейдеры, атакованные сошедшими с ума животными</SRGW_Event_2> // Deprecated in 1.4
+	<SRGW_Event_2_Alt>или рейдеры, капсулы которых разбиваются вместо посадки.</SRGW_Event_2_Alt> // Deprecated in 1.4
+	<SRGW_Event_3>3: Метеориты падают неподалеку то рейдеров</SRGW_Event_3> // Deprecated in 1.4
+	<SRGW_Event_3_Alt>или рейдеры приземляются под действием наркотиков.</SRGW_Event_3_Alt> // Deprecated in 1.4
+	<SRGW_Event_4>4: Рейдеров преследуют механоиды, некоторые из них горят</SRGW_Event_4> // Deprecated in 1.4
+	<SRGW_Event_4_Alt>или некоторые рейдеры решают просто одичать.</SRGW_Event_4_Alt> // Deprecated in 1.4
+	<SRGW_Event_RapidAgeing>Рейдеры, заражённые механитами. Могут очень быстро стареть.</SRGW_Event_RapidAgeing> // NEW. Added in 1.4
+	<SRGW_Event_Manhunters>Рейдеры, атакованные сошедшими с ума животными.</SRGW_Event_Manhunters>  // NEW. Added in 1.4
+	<SRGW_Event_PodMalfunction>Капсулы некоторых рейдеров разбиваются вместо посадки.</SRGW_Event_PodMalfunction> // NEW. Added in 1.4
+	<SRGW_Event_Meteorites>Метеориты падают неподалеку то рейдеров.</SRGW_Event_Meteorites> // NEW. Added in 1.4
+	<SRGW_Event_DrunkDrop>Рейдеры приземляются под действием наркотиков.</SRGW_Event_DrunkDrop>
+	<SRGW_Event_BurningMen>Рейдеров преследуют механоиды, некоторые из них горят.</SRGW_Event_BurningMen> // NEW. Added in 1.4
+	<SRGW_Event_RunWild>Некоторые рейдеры решают просто одичать.</SRGW_Event_RunWild> // NEW. Added in 1.4
+	<SRGW_Debug_Can_Choose>Выберите что пойдёт не так</SRGW_Debug_Can_Choose> // NEW. Added in 1.4
+	<SRGW_Debug_Choice>Выбранное событие</SRGW_Debug_Choice> // Deprecated
+	<SRGW_Show_Weights>Измените приоритет событий</SRGW_Show_Weights> // NEW. Added in 1.4
+	<SRGW_Weight_This>Приоритет</SRGW_Weight_This> //NEW. Added in 1.4
+	<SRGW_Weight_Test>Протестировать</SRGW_Weight_Test> //NEW. Added in 1.4
+	<SRGW_WeightGoWrong>Общий приоритет рейдов, которые идут не так</SRGW_WeightGoWrong> //NEW. Added in 1.4
+	<SRGW_Toggle>Переключить</SRGW_Toggle> //NEW. Added in 1.4
+	<SRGW_ShortName_RapidAgeing>Быстрое старение</SRGW_ShortName_RapidAgeing> //NEW. Added in 1.5
+	<SRGW_ShortName_Manhunters>Животные-людоеды</SRGW_ShortName_Manhunters> //NEW. Added in 1.5
+	<SRGW_ShortName_PodMalfunction>Нейсправность капсул</SRGW_ShortName_PodMalfunction> //NEW. Added in 1.5
+	<SRGW_ShortName_Meteorites>Метеориты</SRGW_ShortName_Meteorites> //NEW. Added in 1.5
+	<SRGW_ShortName_DrunkDrop>Пьяное приземеление</SRGW_ShortName_DrunkDrop> //NEW. Added in 1.5
+	<SRGW_ShortName_BurningMen>Горящие</SRGW_ShortName_BurningMen> //NEW. Added in 1.5
+	<SRGW_ShortName_RunWild>Сбежать на природу</SRGW_ShortName_RunWild> //NEW. Added in 1.5
+	
+</LanguageData>

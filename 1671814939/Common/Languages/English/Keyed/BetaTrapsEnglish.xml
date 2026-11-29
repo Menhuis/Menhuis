@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <CommandAutoRearm>Auto Rearm</CommandAutoRearm>
+  <CommandAutoRearmDesc>If this is on, this trap will automatically be designated for rearming when it springs.</CommandAutoRearmDesc>
+  <LetterFriendlyTrapSprungLabel>{1_labelShort} hit trap</LetterFriendlyTrapSprungLabel>
+  <LetterFriendlyTrapSprung>{1_labelShort} has accidentally sprung a trap and taken damage from it.</LetterFriendlyTrapSprung>
+  <DesignatorRearmTrap>Rearm trap</DesignatorRearmTrap>
+  <DesignatorRearmTrapDesc>Rearm a sprung trap so it can be triggered again.</DesignatorRearmTrapDesc>
+  <CommandRearm>Rearm Trap</CommandRearm>
+  <CommandRearmDesc>Rearm a sprung trap so it can be triggered again.</CommandRearmDesc>
+  <TrapArmed>Armed</TrapArmed>
+  <TrapNotArmed>Not armed</TrapNotArmed>
+  <FriendlyFireLabel>Friendly Fire Enabled</FriendlyFireLabel>
+  <FriendlyFireDesc>If traps should be able to hit friendly pawns</FriendlyFireDesc>
+  <TreatAnimalsDifferentLabel>Reduce Animal Spring Chance</TreatAnimalsDifferentLabel>
+  <TreatAnimalsDifferentDesc>By default animals are 10x less likely to spring a trap</TreatAnimalsDifferentDesc>
+  <UseBodySizeLabel>Animal Body Size Matters</UseBodySizeLabel>
+  <UseBodySizeDesc>By default smaller animals have a lower chance to spring the traps</UseBodySizeDesc>
+  <WildAnimalsCanTripLabel>Wild Animals Can Hit Traps</WildAnimalsCanTripLabel>
+  <WildAnimalsCanTripDesc>Let non hostile wild animals no longer be aware of the traps for pathing</WildAnimalsCanTripDesc>
+  <SuperSlowTrapsLabel>Super Slow Traps</SuperSlowTrapsLabel>
+  <SuperSlowTrapsDesc>Increase the speed reduction effect by 10x</SuperSlowTrapsDesc>
+  <TrapsDontSlowLabel>Traps Don't slow</TrapsDontSlowLabel>
+  <TrapsDontSlowDesc>Removes the speed reduction caused by active traps</TrapsDontSlowDesc>
+  <TrapsHonorImmunityLabel>Traps Immunity Matters</TrapsHonorImmunityLabel>
+  <TrapsHonorImmunityDesc>If an entity that is immune to traps should be immune to these traps too</TrapsHonorImmunityDesc>
+  <ImmunesKnowOfTrapsLabel>Trap Immune Entities Know About Traps</ImmunesKnowOfTrapsLabel>
+  <ImmunesKnowOfTrapsDesc>If an entity that is immune to traps should know about them and try to avoid them</ImmunesKnowOfTrapsDesc>
+  <RearmTicksLabel>Rearm Speed</RearmTicksLabel>
+  <RearmTicksDesc>Amount of ticks taken to rearm a trap</RearmTicksDesc>
+</LanguageData>

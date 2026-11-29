@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<!--0
+  <RimHUD.Integration.GetMod>Lien du mod</RimHUD.Integration.GetMod>
+
+  <RimHUD.Integration.General>Paramètres généraux</RimHUD.Integration.General>
+  <RimHUD.Integration.Bubbles>Bulles d'interaction</RimHUD.Integration.Bubbles>
+
+  <RimHUD.Integration.Bubbles.Activated>Activées</RimHUD.Integration.Bubbles.Activated>
+  <RimHUD.Integration.Bubbles.DoNonPlayer>Afficher les interaction des autres factions</RimHUD.Integration.Bubbles.DoNonPlayer>
+  <RimHUD.Integration.Bubbles.DoAnimals>Afficher les interactions avec les animaux</RimHUD.Integration.Bubbles.DoAnimals>
+
+  <RimHUD.Integration.Bubbles.MinScale>Zoom minimum de visibilité</RimHUD.Integration.Bubbles.MinScale>
+  <RimHUD.Integration.Bubbles.ScaleStart>Zoom de mise à l'échelle</RimHUD.Integration.Bubbles.ScaleStart>
+  <RimHUD.Integration.Bubbles.MaxWidth>Largeur max</RimHUD.Integration.Bubbles.MaxWidth>
+  <RimHUD.Integration.Bubbles.Spacing>Espacement</RimHUD.Integration.Bubbles.Spacing>
+  <RimHUD.Integration.Bubbles.StartOffset>Décalage du bandeau</RimHUD.Integration.Bubbles.StartOffset>
+  <RimHUD.Integration.Bubbles.OffsetDirection>Direction du bandeau</RimHUD.Integration.Bubbles.OffsetDirection>
+  <RimHUD.Integration.Bubbles.OffsetDirections>Bas|Gauche|Haut|Droite</RimHUD.Integration.Bubbles.OffsetDirections>
+  <RimHUD.Integration.Bubbles.StartOpacity>Opacité</RimHUD.Integration.Bubbles.StartOpacity>
+  <RimHUD.Integration.Bubbles.MouseOverOpacity>Opacité au passage de la souris</RimHUD.Integration.Bubbles.MouseOverOpacity>
+
+  <RimHUD.Integration.Bubbles.MinTime>Durée min. avant disparition</RimHUD.Integration.Bubbles.MinTime>
+  <RimHUD.Integration.Bubbles.FadeStart>Cocher pour commencer à faire disparaître</RimHUD.Integration.Bubbles.FadeStart>
+  <RimHUD.Integration.Bubbles.FadeLength>Cocher pour faire disparaître</RimHUD.Integration.Bubbles.FadeLength>
+  <RimHUD.Integration.Bubbles.MaxPerPawn>Maximum par colon</RimHUD.Integration.Bubbles.MaxPerPawn>
+
+  <RimHUD.Integration.Bubbles.FontSize>Taille de la police</RimHUD.Integration.Bubbles.FontSize>
+  <RimHUD.Integration.Bubbles.PaddingX>Espacement du texte X</RimHUD.Integration.Bubbles.PaddingX>
+  <RimHUD.Integration.Bubbles.PaddingY>Espacement du texte Y</RimHUD.Integration.Bubbles.PaddingY>
+
+  <RimHUD.Integration.Bubbles.Colors>Couleurs des bulles</RimHUD.Integration.Bubbles.Colors>
+  <RimHUD.Integration.Bubbles.ForeColor>Couleur du texte</RimHUD.Integration.Bubbles.ForeColor>
+  <RimHUD.Integration.Bubbles.BackColor>Couleur du fond</RimHUD.Integration.Bubbles.BackColor>
+  <RimHUD.Integration.Bubbles.SelectedForeColor>Couleur du texte sélectionné</RimHUD.Integration.Bubbles.SelectedForeColor>
+  <RimHUD.Integration.Bubbles.SelectedBackColor>Couleur du fond sélectionné</RimHUD.Integration.Bubbles.SelectedBackColor>
+
+  <RimHUD.Integration.PawnRules>Règles des colons</RimHUD.Integration.PawnRules>
+-->
+  <RimHUD.Integration.PawnRules.RuleNameFormat>Règles : {0}</RimHUD.Integration.PawnRules.RuleNameFormat>
+<!--
+  <RimHUD.Integration.PawnRules.ReplaceFoodSelector>Remplacer le sélecteur de nourriture</RimHUD.Integration.PawnRules.ReplaceFoodSelector>
+  <RimHUD.Integration.PawnRules.ReplaceFoodSelectorDesc>Si activé, le sélecteur de nourriture sera remplacé par les règles de sélection.</RimHUD.Integration.PawnRules.ReplaceFoodSelectorDesc>
+  <RimHUD.Integration.PawnRules.HideGizmo>Cacher Gizmo</RimHUD.Integration.PawnRules.HideGizmo>
+  <RimHUD.Integration.PawnRules.HideGizmoDesc>Désactive les règles Gizmo qui apparaissent à côté du bouton Brouillon car RimHUD ajoute un bouton de règles dans le panneau d'inspection.</RimHUD.Integration.PawnRules.HideGizmoDesc>
+-->
+</LanguageData>

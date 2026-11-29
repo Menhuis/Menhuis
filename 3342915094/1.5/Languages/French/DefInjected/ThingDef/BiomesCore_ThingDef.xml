@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: coral coconut tree -->
+<BiomesIslands_CoconutPalm.label>cocotier corail</BiomesIslands_CoconutPalm.label>
+<!-- EN: A tropical tree with a tall, naked trunk topped by a cluster of very broad leaves. This variety produces coconuts. -->
+<BiomesIslands_CoconutPalm.description>Arbre tropical au tronc haut et nu surmonté de longues feuilles pennées. Cette variété produit des noix de coco.</BiomesIslands_CoconutPalm.description>
+
+<!-- EN: coral coconuts -->
+<BiomesIslands_Coconuts.label>noix de coco corail</BiomesIslands_Coconuts.label>
+<!-- EN: Big round fruit with a hard shell and a milky center -->
+<BiomesIslands_Coconuts.description>Gros fruit rond avec une coquille dure et un centre laiteux.</BiomesIslands_Coconuts.description>
+
+
+<!-- EN: slime -->
+<BMT_Filth_Snail_Slime.label>slime</BMT_Filth_Snail_Slime.label>
+
+
+<!-- EN: flamingo egg (fert.) -->
+<BiomesIslands_EggFlamingoFertilized.label>œuf de flamant rose (fécondé)</BiomesIslands_EggFlamingoFertilized.label>
+<!-- EN: A fertilized flamingo egg. If all goes well, it should hatch into a baby flamingo. It can be eaten raw, but it's much better cooked. -->
+<BiomesIslands_EggFlamingoFertilized.description>Un œuf de flamant rose fécondé. Si tout se passe bien, il devrait éclore et donner naissance à un bébé flamant rose. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</BiomesIslands_EggFlamingoFertilized.description>
+
+<!-- EN: flamingo -->
+<BiomesIslands_Flamingo.label>flamant rose</BiomesIslands_Flamingo.label>
+<!-- EN: Wading birds that get their color from the krill they eat by filtering food out of the water with their beaks. They thrive anywhere with warm, shallow water. -->
+<BiomesIslands_Flamingo.description>Les échassiers tirent leur couleur des crustacés qu'ils mangent en filtrant la nourriture dans l'eau à l'aide de leur bec. Ils se développent partout où l'eau est chaude et peu profonde.</BiomesIslands_Flamingo.description>
+<!-- EN: claws -->
+<BiomesIslands_Flamingo.tools.claws.label>griffes</BiomesIslands_Flamingo.tools.claws.label>
+<!-- EN: beak -->
+<BiomesIslands_Flamingo.tools.beak.label>bec</BiomesIslands_Flamingo.tools.beak.label>
+<!-- EN: head -->
+<BiomesIslands_Flamingo.tools.head.label>tête</BiomesIslands_Flamingo.tools.head.label>
+
+<!-- EN: flamingo leather -->
+<BiomesIslands_Leather_Flamingo.label>cuir de flamant rose</BiomesIslands_Leather_Flamingo.label>
+<!-- EN: Bright pink leather from a flamingo. It's somewhat stronger than your typical birdskin. -->
+<BiomesIslands_Leather_Flamingo.description>Cuir rose vif provenant d'un flamant rose. Il est un peu plus résistant que le cuir d'oiseau classique.</BiomesIslands_Leather_Flamingo.description>
+
+
+<!-- EN: gastropod meat -->
+<BMT_GastropodMeat.label>viande de gastéropode</BMT_GastropodMeat.label>
+<!-- EN: Meat from snail or slug-like creatures. -->
+<BMT_GastropodMeat.description>Viande d'escargot ou de limace.</BMT_GastropodMeat.description>
+
+
+<!-- EN: terrestrial octopus egg (fert.) -->
+<BMT_EggLandOctopusFertilized.label>œuf de poulpe terrestre (fécondé)</BMT_EggLandOctopusFertilized.label>
+<!-- EN: A fertilized terrestrial octopus egg. If all goes well, it should hatch into a baby octopus. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggLandOctopusFertilized.description>Un œuf de poulpe terrestre fécondé. Si tout se passe bien, il devrait éclore et donner naissance à un bébé poulpe. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</BMT_EggLandOctopusFertilized.description>
+
+<!-- EN: terrestrial octopus -->
+<BMT_LandOctopus.label>poulpe terrestre</BMT_LandOctopus.label>
+<!-- EN: This land-dwelling octopus has somehow adapted to being fully amphibious, able to survive for long periods out of the water. Much like other octopi, it predates on anything small enough. -->
+<BMT_LandOctopus.description>Ce poulpe terrestre s'est en quelque sorte adapté pour devenir complètement amphibie, capable de survivre pendant de longues périodes hors de l'eau. Comme les autres poulpes, il se nourrit de tout ce qui est assez petit.</BMT_LandOctopus.description>
+<!-- EN: head -->
+<BMT_LandOctopus.tools.head.label>tête</BMT_LandOctopus.tools.head.label>
+
+
+<!-- EN: lava generator -->
+<BMT_LavaGenerator.label>générateur de lave</BMT_LavaGenerator.label>
+<!-- EN: Produces electricity from the intense heat of lava and magma. It pipes must be placed within the molten rock to function. If lava generators are placed too close together, the turbulence they generate will interfere and reduce power generation. -->
+<BMT_LavaGenerator.description>Produit de l'électricité à partir de la chaleur intense de la lave et du magma. Pour fonctionner, les tuyaux doivent être placés dans la roche en fusion. Si les générateurs de lave sont placés trop près les uns des autres, les turbulences qu'ils génèrent interfèrent et réduisent la production d'électricité.</BMT_LavaGenerator.description>
+
+
+<!-- EN: maxolotl egg (fert.) -->
+<BMT_EggMaxolotlFertilized.label>œuf de maxolotl (fécondé)</BMT_EggMaxolotlFertilized.label>
+<!-- EN: A fertilized maxolotl egg. If all goes well, it should hatch into a maxolotl. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggMaxolotlFertilized.description>Un œuf de maxolotl fécondé. Si tout se passe bien, il devrait éclore et donner naissance à un axolittle. Il peut être mangé cru, mais il est bien meilleur lorsqu'il est cuit.</BMT_EggMaxolotlFertilized.description>
+
+<!-- EN: maxolotl -->
+<BMT_Maxolotl.label>maxolotl</BMT_Maxolotl.label>
+<!-- EN: These large salamanders prefer wet environments with pools of water they can comfortably slip into. While they lack teeth, their strong jaws can crush the shells of most insects. They are capable of fertilizing multiple batches of eggs in one go. -->
+<BMT_Maxolotl.description>Ces grandes salamandres préfèrent les milieux humides avec des mares dans lesquelles elles peuvent se glisser confortablement. Bien qu'elles n'aient pas de dents, leurs mâchoires puissantes peuvent écraser la carapace de la plupart des insectes. Elles sont capables de féconder plusieurs lots d'œufs en une seule fois.</BMT_Maxolotl.description>
+<!-- EN: amphibian meat -->
+<BMT_Maxolotl.race.meatLabel>viande d'amphibien</BMT_Maxolotl.race.meatLabel>
+<!-- EN: left claw -->
+<BMT_Maxolotl.tools.left_claw.label>griffe gauche</BMT_Maxolotl.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_Maxolotl.tools.right_claw.label>griffe droite</BMT_Maxolotl.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_Maxolotl.tools.head.label>tête</BMT_Maxolotl.tools.head.label>
+
+
+<!-- EN: crabshell -->
+<BiomesCore_CrabShell.label>coquille de crabe</BiomesCore_CrabShell.label>
+<!-- EN: A strong chitinous shell taken from a crustacean. -->
+<BiomesCore_CrabShell.description>Coquille chitineuse solide provenant d'un crustacé.</BiomesCore_CrabShell.description>
+
+<!-- EN: green shell -->
+<BiomesCore_GreenChitin.label>coquille verte</BiomesCore_GreenChitin.label>
+<!-- EN: A strong, green, chitinous shell. -->
+<BiomesCore_GreenChitin.description>Une coquille solide, verte et chitineuse.</BiomesCore_GreenChitin.description>
+
+<!-- EN: gray shell -->
+<BMT_GrayChitin.label>coquille grise</BMT_GrayChitin.label>
+<!-- EN: A strong, gray, chitinous shell. -->
+<BMT_GrayChitin.description>Une coquille solide, grise et chitineuse.</BMT_GrayChitin.description>
+
+<!-- EN: amphibianskin -->
+<BMT_Leather_Amphibian.label>cuir d'amphibien</BMT_Leather_Amphibian.label>
+<!-- EN: The tanned skin of an amphibian, like a frog or salamander. Amphibianskin feels moist and soft at the same time. -->
+<BMT_Leather_Amphibian.description>La peau tannée d'un amphibien, comme une grenouille ou une salamandre. Le cuir d'amphibien est à la fois humide et doux.</BMT_Leather_Amphibian.description>
+
+<!-- EN: gastropodskin -->
+<BMT_Leather_Gastropoda.label>cuir de gastéropode</BMT_Leather_Gastropoda.label>
+<!-- EN: The tanned skin of a gastropod, like a slug or snail. Gastropodskin feels crumbly and mushy at the same time. -->
+<BMT_Leather_Gastropoda.description>La peau tannée d'un gastéropode, comme une limace ou un escargot. Le cuir de gastéropode est à la fois friable et mou.</BMT_Leather_Gastropoda.description>
+
+<!-- EN: flame-proof leather -->
+<BMT_Leather_Magma.label>cuir ignifuge</BMT_Leather_Magma.label>
+<!-- EN: The tanned skin of a fireproof creature. It feels hardy and tough but doesn't protect against cold well. -->
+<BMT_Leather_Magma.description>La peau tannée d'une créature résistante au feu. Elle est robuste et résistante, mais ne protège pas bien du froid.</BMT_Leather_Magma.description>
+
+<!-- EN: molluskshell -->
+<BMT_Molluskshell.label>coquille de mollusque</BMT_Molluskshell.label>
+<!-- EN: Hard shell plates from Mollusks like snails or clams. -->
+<BMT_Molluskshell.description>Plaques de coquilles dures de mollusques comme les escargots ou les palourdes.</BMT_Molluskshell.description>
+
+<!-- EN: tough leather -->
+<BMT_ToughLeather.label>cuir résistant</BMT_ToughLeather.label>
+<!-- EN: Tanned, dried, scraped skin. It is exceptionally durable in combat, but provides little protection from weather. -->
+<BMT_ToughLeather.description>Peau tannée, séchée, grattée. Elle est exceptionnellement résistante au combat, mais offre peu de protection contre les intempéries.</BMT_ToughLeather.description>
+
+<!-- EN: brittle chitin -->
+<BMT_WeakChitin.label>chitine fragile</BMT_WeakChitin.label>
+<!-- EN: Chitin of a giant insect. It doesn't protect very well. -->
+<BMT_WeakChitin.description>Chitine d'un insecte géant. Elle ne protège pas très bien.</BMT_WeakChitin.description>
+
+
+</LanguageData>

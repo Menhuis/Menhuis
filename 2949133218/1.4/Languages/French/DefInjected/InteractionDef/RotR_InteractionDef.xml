@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- V1.4.0 -->
+<RotR_Argument.label>dispute</RotR_Argument.label>
+<RotR_Argument.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [argueVerb] [RECIPIENT_nameDef] à propos [argumentTopicA].</li>
+    <li>r_logentry->[INITIATOR_nameDef] et [RECIPIENT_nameDef] [argumentIntensity] sur [argumentTopic]. [RECIPIENT_nameDef] [emotionalReaction].</li>
+    <li>argueVerb->s'est disputé avec</li>
+    <li>argueVerb->s'est chamaillé avec</li>
+    <li>argueVerb->s'est plaint à</li>
+    <li>argueVerb->s'est emporté contre</li>
+    <li>argueVerb->s'est moqué de</li>
+    <li>argueVerb->a critiqué</li>
+    <li>argumentIntensity->ont eu un débat animé</li>
+    <li>argumentIntensity->ont eu une brève altercation</li>
+    <li>argumentIntensity->se sont longuement disputés</li>
+    <li>argumentIntensity->ont eu un léger désaccord</li>
+    <li>argumentIntensity->ont eu une discussion tendue</li>
+
+    <!-- Ajouté -->
+    <li>argumentTopicA->de [argumentTopicD]</li>
+    <li>argumentTopicA->des [argumentTopicS]</li>
+    <li>argumentTopicA->du [argumentTopicU]</li>
+        <li>argumentTopicD->leurs vices personnels</li>
+        <li>argumentTopicS->pratiques en matière de santé et de bien-être</li>
+        <li>argumentTopicS->philosophies parentales</li>
+        <li>argumentTopicS->niveaux d'engagement</li>
+        <li>argumentTopicS->limites de la vie privée</li>
+        <li>argumentTopicD->la gestion du temps</li>
+        <li>argumentTopicU->manque d'attention</li>
+        <li>argumentTopicS->problèmes de jalousie</li>
+        <li>argumentTopicS->tâches ménagères</li>
+        <li>argumentTopicD->leurs projets d'avenir</li>
+        <li>argumentTopicS->erreurs du passé</li>
+        <li>argumentTopicD->leurs attentes</li>
+        <li>argumentTopic->leurs opinions concernant les événements</li>
+        <li>argumentTopicS->différences de prise de risque</li>
+        <li>argumentTopicD->leurs propres insécurités</li>
+        <li>argumentTopicD->leurs relations passées</li>
+        <li>argumentTopicS->différences culturelles</li>
+        <li>argumentTopicD->leurs choix de vie</li>
+        <li>argumentTopicD->leurs problèmes d'intimité</li>
+        <li>argumentTopicD->leurs croyances spirituelles</li>
+        <li>argumentTopicD->la meilleure bière de la Bordure</li>
+    <!-- Fin de l'ajout -->
+
+    <li>argumentTopic->leurs vices personnels</li>
+    <li>argumentTopic->les pratiques en matière de santé et de bien-être</li>
+    <li>argumentTopic->les philosophies parentales</li>
+    <li>argumentTopic->les niveaux d'engagement</li>
+    <li>argumentTopic->les limites de la vie privée</li>
+    <li>argumentTopic->la gestion du temps</li>
+    <li>argumentTopic->le manque d'attention</li>
+    <li>argumentTopic->des problèmes de jalousie</li>
+    <li>argumentTopic->les tâches ménagères</li>
+    <li>argumentTopic->leurs projets d'avenir</li>
+    <li>argumentTopic->les erreurs du passé</li>
+    <li>argumentTopic->leurs attentes</li>
+    <li>argumentTopic->leurs opinions concernant les événements</li>
+    <li>argumentTopic->les différences de prise de risque</li>
+    <li>argumentTopic->leurs propres insécurités</li>
+    <li>argumentTopic->leurs relations passées</li>
+    <li>argumentTopic->les différences culturelles</li>
+    <li>argumentTopic->leurs choix de vie</li>
+    <li>argumentTopic->leurs problèmes d'intimité</li>
+    <li>argumentTopic->leurs croyances spirituelles</li>
+    <li>argumentTopic->la meilleure bière de la Bordure</li>
+    <li>emotionalReaction->sanglote en silence.</li>
+    <li>emotionalReaction->tremble de colère</li>
+    <li>emotionalReaction->rit nerveusement</li>
+    <li>emotionalReaction->détourne le regard</li>
+    <li>emotionalReaction->claque la porte</li>
+    <li>emotionalReaction->fait les cent pas</li>
+    <li>emotionalReaction->inspire profondément pour se calmer</li>
+    <li>emotionalReaction->regarde au loin</li>
+    <li>emotionalReaction->essuie ses larmes</li>
+    <li>emotionalReaction->se force à sourire</li>
+    <li>emotionalReaction->serre les poings</li>
+    <li>emotionalReaction->s'éloigne</li>
+</RotR_Argument.logRulesInitiator.rulesStrings>
+
+
+<RotR_Quarrel.label>querelle</RotR_Quarrel.label>
+<RotR_Quarrel.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [argueVerb] [RECIPIENT_nameDef] à propos [quarrelTopicA].</li>
+    <li>r_logentry->[INITIATOR_nameDef] et [RECIPIENT_nameDef] [argumentIntensity] sur [quarrelTopic]. [RECIPIENT_nameDef] [emotionalReaction].</li>
+    <li>argueVerb->a fait part de ses sentiments</li>
+    <li>argueVerb->a engueulé</li>
+    <li>argueVerb->a critiqué</li>
+    <li>argueVerb->a hurlé sur</li>
+    <li>argueVerb->a exigé des réponses de</li>
+    <li>argumentIntensity->ont eu une confrontation explosive</li>
+    <li>argumentIntensity->ont eu une triste dispute</li>
+    <li>argumentIntensity->ont eu une querelle passionnée</li>
+    <li>argumentIntensity->ont eu un échange profondément blessant</li>
+    <li>argumentIntensity->ont eu un conflit émotionnel intense</li>
+    <li>argumentIntensity->se sont affrontés sans ménagement</li>
+    <li>argumentIntensity->se sont livrés à une bataille acharnée</li>
+    <li>argumentIntensity->ont eu un désaccord froid et distant</li>
+
+    <!-- Ajouté -->
+    <li>quarrelTopicA->de [quarrelTopicD]</li>
+    <li>quarrelTopicA->[quarrelTopicS]</li>
+    <li>quarrelTopicA->du [quarrelTopicU]</li>
+    <li>quarrelTopicA->d'une [quarrelTopicDu]</li>
+        <li>quarrelTopicS->des promesses non tenues</li>
+        <li>quarrelTopicD->la trahison de la confiance</li>
+        <li>quarrelTopicS->des sentiments négligés</li>
+        <li>quarrelTopicS->des besoins non satisfaits</li>
+        <li>quarrelTopicD->la peur de l'abandon</li>
+        <li>quarrelTopicD->la jalousie et l'insécurité</li>
+        <li>quarrelTopicU->manque d'empathie</li>
+        <li>quarrelTopicS->des différences de valeurs</li>
+        <li>quarrelTopicD->l'absence de soutien</li>
+        <li>quarrelTopicDu->mauvaise communication</li>
+        <li>quarrelTopicS->des limites personnelles</li>
+        <li>quarrelTopicS->des erreurs du passé qui ont été évoquées</li>
+        <li>quarrelTopicS->des incertitudes de l'avenir</li>
+        <li>quarrelTopicS->des styles d'éducation</li>
+        <li>quarrelTopicD->leurs relations passées</li>
+    <!-- Fin de l'ajout -->
+
+    <li>quarrelTopic->des promesses non tenues</li>
+    <li>quarrelTopic->la trahison de la confiance</li>
+    <li>quarrelTopic->les sentiments négligés</li>
+    <li>quarrelTopic->des besoins non satisfaits</li>
+    <li>quarrelTopic->la peur de l'abandon</li>
+    <li>quarrelTopic->la jalousie et l'insécurité</li>
+    <li>quarrelTopic->le manque d'empathie</li>
+    <li>quarrelTopic->des différences de valeurs</li>
+    <li>quarrelTopic->l'absence de soutien</li>
+    <li>quarrelTopic->une mauvaise communication</li>
+    <li>quarrelTopic->les limites personnelles</li>
+    <li>quarrelTopic->les erreurs du passé qui ont été évoquées</li>
+    <li>quarrelTopic->les incertitudes de l'avenir</li>
+    <li>quarrelTopic->les styles d'éducation</li>
+    <li>quarrelTopic->leurs relations passées</li>
+    <li>emotionalReaction->s'effondre en larmes</li>
+    <li>emotionalReaction->s'éloigne en colère</li>
+    <li>emotionalReaction->a crié à en perdre la voix</li>
+    <li>emotionalReaction->a le cœur brisé</li>
+    <li>emotionalReaction->a gardé de la rancœur</li>
+    <li>emotionalReaction->a du mal à pardonner</li>
+    <li>emotionalReaction->cherche du réconfort auprès des autres</li>
+    <li>emotionalReaction->s'est mis en colère de façon incontrôlable</li>
+    <li>emotionalReaction->recule dans le silence</li>
+    <li>emotionalReaction->est rongé par la culpabilité</li>
+    <li>emotionalReaction->lutte contre le doute</li>
+    <li>emotionalReaction->souffre d'anxiété</li>
+    <li>emotionalReaction->a ressenti une profonde solitude</li>
+    <li>emotionalReaction->aspire à la compréhension</li>
+    <li>emotionalReaction->s'accroche à l'espoir d'une solution</li>
+</RotR_Quarrel.logRulesInitiator.rulesStrings>
+
+
+</LanguageData>

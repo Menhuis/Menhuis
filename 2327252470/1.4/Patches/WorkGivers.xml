@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+
+	<Operation Class="PatchOperationSequence">
+		<success>Always</success>
+		<operations>
+			<li Class="PatchOperationTest">
+				<xpath>Defs/WorkGiverDef[defName="DoBillsButcherFlesh"]/fixedBillGiverDefs</xpath>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/WorkGiverDef[defName="DoBillsButcherFlesh"]/fixedBillGiverDefs</xpath>
+				<value>
+					<li>VBY_PrimitiveButcherTable</li>				
+				</value>
+			</li>
+		</operations>
+	</Operation>
+
+  <Operation Class="PatchOperationAdd">
+        <xpath>Defs/WorkGiverDef[defName = "DoBillsMakeApparel"]/fixedBillGiverDefs</xpath>
+            <value>
+                <li>VBY_PrimitiveTailoringTable</li>
+            </value>    
+  </Operation>
+  
+  <Operation Class="PatchOperationAdd">
+        <xpath>Defs/WorkGiverDef[defName = "DoBillsProduceDrugs"]/fixedBillGiverDefs</xpath>
+            <value>
+                <li>VBY_PrimitiveBrewery_HerbalistBench</li>
+            </value>    
+  </Operation>
+  
+  <Operation Class="PatchOperationAdd">
+        <xpath>Defs/WorkGiverDef[defName = "DoBillsStonecut"]/fixedBillGiverDefs</xpath>
+            <value>
+                <li>VBY_PrimitiveStoneCuttingTable</li>
+            </value>    
+  </Operation>
+ 
+  <Operation Class="PatchOperationAdd">
+        <xpath>Defs/WorkGiverDef[defName = "DoBillsMakeWeapons"]/fixedBillGiverDefs</xpath>
+            <value>
+                <li>VBY_PrimitiveSmithingTable</li>
+            </value>    
+  </Operation>
+  
+</Patch>  

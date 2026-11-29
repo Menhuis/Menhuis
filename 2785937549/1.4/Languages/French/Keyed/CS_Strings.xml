@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+<!-- settings -->
+<fulfill_outdoors_head>Besoin de prendre l'air</fulfill_outdoors_head>
+<fulfill_outdoors_label>Les colons sont encouragés à satisfaire leur besoin de prendre l'air en cherchant des loisirs à l'extérieur.</fulfill_outdoors_label>
+<fulfill_outdoors_note>NOTE : Ne placez pas les mêmes sources de loisir à l'intérieur et à l'extérieur, pour éviter l'indécision.</fulfill_outdoors_note>
+<clean_head>Emplois d'opportunité :</clean_head>
+<clean_before_working_label>Les colons sont encouragés à nettoyer la pièce avant d'utiliser la station de travail.</clean_before_working_label>
+<clean_before_working_note>NOTE : Ne vous attendez pas à ce que les colons qui ne peuvent pas nettoyer commencent soudainement à le faire.</clean_before_working_note>
+<bill_job_pathing_label>Calculer le chemin exact vers le bâtiment pour les tâches de travail.</bill_job_pathing_label>
+<bill_job_pathing_note>Cela permettra d'éviter de faire des détours inutiles lorsque vos colons doivent apporter des ressources en premier, mais peut être pénible pour votre processeur.</bill_job_pathing_note>
+<clean_after_tending_label>Les colons sont encouragés à nettoyer la chambre après s'être occupés d'un patient.</clean_after_tending_label>
+<clean_after_tending_note>NOTE : Ne vous attendez pas à ce que les colons qui ne peuvent pas nettoyer commencent soudainement à le faire.</clean_after_tending_note>
+<meal_stacking_head>Empiler les repas :</meal_stacking_head>
+<meal_stacking_label>Les colons évitent de mélanger des choses négatives lorsqu'ils empilent des repas.</meal_stacking_label>
+<meal_stacking_note>Cela permet aux colons de ne jamais mélanger des repas dégoûtants avec des repas normaux.</meal_stacking_note>
+<dont_count_odd_label>La viande bizarre (ex. : insecte) est considérée comme normale, ce qui permet de la mélanger aux repas normaux.</dont_count_odd_label>
+<dont_count_odd_note>La viande d'insecte n'est pas si mauvaise...</dont_count_odd_note>
+<gen_ingredients_head>Génération de repas</gen_ingredients_head>
+<gen_ingredients_label>Ajouter des ingrédients aléatoires à des repas générés de façon aléatoire.</gen_ingredients_label>
+<gen_ingredients_note>Ex. : cadeau du conteur, vente par un commerçant, pillage d'un cadavre. Seuls les ingrédients d'humeur neutre sont utilisés. Avec cette option activée, le jeu ne sera plus jamais le même.</gen_ingredients_note>
+<add_to_que_label>Ajouter une ancienne tâche à la file d'attente</add_to_que_label>
+<add_to_que_note>Cela permet aux colons de ne pas changer d'avis après avoir effectué une tâche opportuniste, mais parfois cela peut causer une confusion si une tâche a déjà été prise.</add_to_que_note>
+<hauling_over_bills_label>Les colons sont encouragés à transporter les ingrédients d'une tâche vers un stockage.</hauling_over_bills_label>
+<hauling_over_bills_note>Quand les colons travaillent sur un projet, ils préfèrent transporter les ingrédients vers le stockage, plutôt que d'en prendre une petite partie, nécessaire pour la recette.</hauling_over_bills_note>
+<fulfill_needs_head>Satisfaire les besoins :</fulfill_needs_head>
+<drugs_use_potential_mood_label>Les colons sont encouragés à tenir compte de l'humeur potentielle des politiques en matière de drogues.</drugs_use_potential_mood_label>
+<drugs_use_potential_mood_note>Les colons n'utiliseront pas de drogues si l'humeur "potentielle" est supérieure à la limite fixée, ce qui empêche la surconsommation de drogues pour atteindre un niveau d'humeur donné.</drugs_use_potential_mood_note>
+<miscellaneous_head>Divers :</miscellaneous_head>
+<extended_recipe_label>Les recettes affichent la liste complète des ingrédients.</extended_recipe_label>
+<extended_recipe_note>Au lieu de se contenter d' "ingrédients" vagues.</extended_recipe_note>
+<advanced_head>Comportements avancés :</advanced_head>
+<advanced_inbetween_cleaning_label>Les colons nettoieront la pièce entre le transport des ingrédients et la fabrication des produits.</advanced_inbetween_cleaning_label>
+<advanced_inbetween_cleaning_note>Un comportement de base leur permettrait de nettoyer avant de transporter.</advanced_inbetween_cleaning_note>
+<advanced_haul_all_ings_label>Les colons sont encouragés à ramasser tous les ingrédients avant de les transporter vers le lieu de fabrication.</advanced_haul_all_ings_label>
+<advanced_haul_all_ings_note>Les colons prendront tous les ingrédients nécessaires dans leur inventaire avant de les transporter vers le lieu de fabrication.</advanced_haul_all_ings_note>
+<prefer_spoiling_ingredients_label>Les colons sont encouragés à utiliser des ingrédients et des matériaux qui sont sur le point de se détériorer.</prefer_spoiling_ingredients_label>
+<prefer_spoiling_ingredients_note>AVERTISSEMENT : Un grand nombre d'éléments à choisir peut provoquer un ralentissement lorsque cette option est activée.</prefer_spoiling_ingredients_note>
+<UnloadThing>Ranger dans un stockage.</UnloadThing>
+<UnloadThingCancel>Annuler le stockage.</UnloadThingCancel>
+<manual_unload_label>Activer un bouton dans l'inventaire du colon pour marquer les objets à transporter vers un stockage.</manual_unload_label>
+<manual_unload_note>S'il n'y a pas de stockage, le colon déposera l'objet près de lui.</manual_unload_note>
+<put_back_to_inv_label>Les colons rangent les objets dans leur inventaire lorsqu'ils sont interrompus.</put_back_to_inv_label>
+<put_back_to_inv_note>Lorsque les colons tiennent un objet d'inventaire dans leurs mains, ils le rangent dans celui-ci si l'action a été interrompue.</put_back_to_inv_note>
+<pick_proper_amount_label>Les colons cesseront de consommer plus de sucreries qu'ils ne peuvent en manger.</pick_proper_amount_label>
+<pick_proper_amount_note>Fini le chocolat qui traîne.</pick_proper_amount_note>
+<Category>Catégorie</Category>
+<fun_police_label>Les colons sont encouragés à satisfaire leurs besoins pendant leur période de loisir, ou s'ils sont réveillés tôt.</fun_police_label>
+<fun_police_note>Les colons cherchent à satisfaire leur besoin de loisir seulement lorsqu'il est inférieur à 80 %, ils préfèrent ajouter un repas supplémentaire à leur inventaire et satisfaire tous leurs besoins d'hygiène (si le mod dubs est présent).</fun_police_note>
+<numbers_head>Nombre modifiable (0 = illimité)</numbers_head>
+<op_clean_number_label>Limite de nettoyage avant une tâche  </op_clean_number_label>
+<adv_clean_number_label>Limite de nettoyage entre le transport et une tâche  </adv_clean_number_label>
+<doc_clean_number_label>Limite de nettoyage de la chambre du patient  </doc_clean_number_label>
+<skip_snow_clean_label>Les colons sont découragés de déneiger les zones lorsqu'il neige ou qu'il pleut.</skip_snow_clean_label>
+<skip_snow_clean_note>Lorsqu'il pleut, juste au cas où le temps serait capricieux.</skip_snow_clean_note>
+<prefer_spoiling_meals_label>Les colons sont encouragés à manger des repas qui sont plus proches de se gâter.</prefer_spoiling_meals_label>
+<prefer_spoiling_meals_note>AVERTISSEMENT : Un grand nombre d'éléments à choisir peut provoquer un ralentissement lorsque cette option est activée.</prefer_spoiling_meals_note>
+<allow_feeding_with_plants_label>Permettre et encourager les colons à nourrir les animaux avec du foin.</allow_feeding_with_plants_label>
+<allow_feeding_with_plants_note>Les animaux seront également encouragés à préférer la nourriture non humaine.</allow_feeding_with_plants_note>
+<give_sick_joy_drugs_label>Les colons sont encouragés à donner des drogues sociales ou de la nourriture qui donne de la joie aux colons malades.</give_sick_joy_drugs_label>
+<give_sick_joy_drugs_note>Pourquoi parler si vous pouvez leur donner une barre de chocolat ?</give_sick_joy_drugs_note>
+<social_relax_economy_label>Modifier la façon dont les colons utilisent les drogues lorsqu'ils se détendent pour les empêcher de "gaspiller la joie".</social_relax_economy_label>
+<social_relax_economy_note>Normalement, les colons s'assoient pendant une heure ou deux avant de consommer réellement la drogue, ce qui réduit l'effet.</social_relax_economy_note>
+<advanced_cleaning_ingest_label>Les colons sont encouragés à nettoyer avant de manger à une table ou de se détendre socialement.</advanced_cleaning_ingest_label>
+<advanced_cleaning_ingest_note>Les colons nettoieront autour de la table où ils ont l'intention de s'asseoir.</advanced_cleaning_ingest_note>
+<mood_regen_label>L'humeur des colons évolue lentement vers 50% pendant qu'ils dorment si possible.</mood_regen_label>
+<mood_regen_note>Laisser les colons "dormir dessus" et ils devraient s'en remettre.</mood_regen_note>
+<safe_wander_label>Les colons sont encouragés à éviter le mauvais temps lorsqu'ils errent sans but.</safe_wander_label>
+<safe_wander_note>Arrêter de marcher dans les retombées toxiques, bande d'idiots.</safe_wander_note>
+<pathing_head>Chemins d'accès :</pathing_head>
+<polite_wander_label>Les colons alliés sont invités à éviter de s'aventurer dans les chambres, les cellules de prison et les casernes.</polite_wander_label>
+<polite_wander_note>C'est juste indécent ou même dangereux, n'est-ce pas ?</polite_wander_note>
+<ingest_any_drugs_label>Permettre de prendre n'importe quel drogue de l'inventaire.</ingest_any_drugs_label>
+<ingest_any_drugs_note>S'il est ingérable, il devrait être possible de le consommer sans tomber par terre.</ingest_any_drugs_note>
+<DoCleanCompToggleLabel>Nettoyer autour</DoCleanCompToggleLabel>
+<DoCleanCompToggleDescActive>Les colons vont nettoyer autour de cet établi.</DoCleanCompToggleDescActive>
+<DoCleanCompToggleDescInactive>Les colons ne nettoieront PAS autour de cet établi.</DoCleanCompToggleDescInactive>
+<advanced_inbetween_cleaning_gizmo_label>Afficher un bouton pour Activer / Désactiver le nettoyage autour des établis.</advanced_inbetween_cleaning_gizmo_label>
+<advanced_inbetween_cleaning_gizmo_note>Il est possible de désactiver le nettoyage autour de certains établis.</advanced_inbetween_cleaning_gizmo_note>
+
+
+</LanguageData>

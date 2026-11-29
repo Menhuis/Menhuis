@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="SkyfallerBase">
+    <defName>GCF_Skyfaller_ValstraxJetpackLeaving</defName>
+    <label>dragonheart jetpack (launching)</label>
+    <thingClass>GiantCreatureFramework.Skyfaller_ValstraxJetpackLeaving</thingClass>
+    <useHitPoints>false</useHitPoints>
+    <drawOffscreen>true</drawOffscreen>
+    <skyfaller>
+      <reversed>true</reversed>
+      <anticipationSound>GCF_Sound_Valstrax_JetTakeoff</anticipationSound>
+      <anticipationSoundTicks>-10</anticipationSoundTicks>
+      <ticksToImpactRange>-40~-20</ticksToImpactRange>
+      <shadow>Things/Skyfaller/SkyfallerShadowRectangle</shadow>
+      <shadowSize>(2.2, 2.2)</shadowSize>
+    </skyfaller>
+  </ThingDef>
+
+  <ThingDef ParentName="SkyfallerBase">
+    <defName>GCF_Skyfaller_ValstraxJetpackIncoming</defName>
+    <label>dragonheart jetpack (landing)</label>
+    <thingClass>GiantCreatureFramework.Skyfaller_ValstraxJetpackIncoming</thingClass>
+    <useHitPoints>false</useHitPoints>
+    <drawOffscreen>true</drawOffscreen>
+    <skyfaller>
+      <anticipationSound>GCF_Sound_Valstrax_JetLand</anticipationSound>
+      <anticipationSoundTicks>36</anticipationSoundTicks>
+      <ticksToImpactRange>44~52</ticksToImpactRange>
+      <shadow>Things/Skyfaller/SkyfallerShadowRectangle</shadow>
+      <shadowSize>(2.2, 2.2)</shadowSize>
+      <angleCurve>
+        <points>
+          <li>(0, 76)</li>
+          <li>(1, 90)</li>
+        </points>
+      </angleCurve>
+      <zPositionCurve>
+        <points>
+          <li>(0, 26)</li>
+          <li>(0.75, 4)</li>
+          <li>(1, 0)</li>
+        </points>
+      </zPositionCurve>
+      <speedCurve>
+        <points>
+          <li>(0, 2.6)</li>
+          <li>(0.7, 1.2)</li>
+          <li>(1, 0.5)</li>
+        </points>
+      </speedCurve>
+    </skyfaller>
+  </ThingDef>
+
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>GCF_PawnFlyer_ValstraxJetJump</defName>
+    <label>dragonheart jet leap</label>
+    <thingClass>GiantCreatureFramework.PawnFlyer_ValstraxJetJump</thingClass>
+    <pawnFlyer>
+      <flightDurationMin>0.38</flightDurationMin>
+      <flightSpeed>22</flightSpeed>
+      <heightFactor>1.65</heightFactor>
+    </pawnFlyer>
+  </ThingDef>
+</Defs>

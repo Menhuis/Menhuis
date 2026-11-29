@@ -1,0 +1,1139 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+    <RecipeDef Name="SmashStoneBlocksBase" Abstract="True">
+		<jobString>smashing rocks.</jobString>	
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>  <!--Patch in stonecutting  -->
+		<effectWorking>CutStone</effectWorking>
+		<soundWorking>Recipe_MakeStoneBlocks</soundWorking>
+		<workAmount>1800</workAmount>
+		<descriptionHyperlinks>
+		  <ThingDef>VBY_PrimitiveFlint</ThingDef>
+		</descriptionHyperlinks>
+		<recipeUsers>                                <!-- patch in other Stone Spots  -->
+		  <li>VBY_PrimitiveStoneCuttingSpot</li>
+		  <li MayRequire="PrimitiveProduction.velcroboy333">VBY_PrimitiveStoneCuttingTable</li>
+		  <li>TableStonecutter</li>
+		</recipeUsers>			
+	</RecipeDef>
+
+    <RecipeDef Name="MakeStoneBlocksPlusFlintBase" Abstract="True">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <effectWorking>CutStone</effectWorking>
+      <soundWorking>Recipe_MakeStoneBlocks</soundWorking>
+      <workAmount>1300</workAmount>
+	    <descriptionHyperlinks>
+		  <ThingDef>VBY_PrimitiveFlint</ThingDef>
+	    </descriptionHyperlinks>
+	    <recipeUsers>                                <!-- patch in other Stone Spots  -->
+		  <li>VBY_PrimitiveStoneCuttingSpot</li>
+		  <li MayRequire="PrimitiveProduction.velcroboy333">VBY_PrimitiveStoneCuttingTable</li>
+		  <li>TableStonecutter</li>
+	    </recipeUsers>
+    </RecipeDef>
+
+<!-- ========================================  -->
+
+	<RecipeDef ParentName="SmashStoneBlocksBase">
+		<defName>VBY_SmashRocks</defName>
+		<label>smash limestone rocks</label>
+		<description>Smash two limestone rocks together to break into smaller fragments of flint.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ChunkLimestone</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>ChunkLimestone</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<VBY_PrimitiveFlint>20</VBY_PrimitiveFlint>
+		</products>
+		<workSkill>Crafting</workSkill>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase">
+	  <defName>VBY_MakeLimestoneBlocksPlusFlint</defName>
+	  <label>make limestone blocks w/ flint byproduct</label>
+	  <description>A less careful way of cutting limestone blocks that results in both blocks and a flint by-product.</description>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkLimestone</li>
+			</thingDefs>
+		  </filter>
+		  <count>1</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkLimestone</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksLimestone>10</BlocksLimestone>
+		<VBY_PrimitiveFlint>5</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+<!--  ===============================  From Mods  ===========================  -->
+<!-- Extra Stone -->
+
+	<RecipeDef ParentName="SmashStoneBlocksBase" MayRequire="Kura.ExtraStone">
+		<defName>VBY_SmashRocksObsidian</defName>
+		<label>smash obsidian rocks</label>
+		<description>Smash two obsidian rocks together to break into smaller fragments of flint.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ChunkObsidian</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>ChunkObsidian</li>
+				</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<VBY_PrimitiveFlint>20</VBY_PrimitiveFlint>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Kura.ExtraStone">
+	  <defName>VBY_MakeObsidianBlocksPlusFlint</defName>
+	  <label>make obsidian blocks w/ flint byproduct</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>1</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksObsidian>10</BlocksObsidian>
+		<VBY_PrimitiveFlint>5</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="SmashStoneBlocksBase" MayRequire="Kura.ExtraStone">
+		<defName>VBY_SmashRocksChalk</defName>
+		<label>smash chalk rocks</label>
+		<description>Smash two chalk rocks together to break into smaller fragments of flint.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ChunkChalk</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>ChunkChalk</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<VBY_PrimitiveFlint>25</VBY_PrimitiveFlint>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Kura.ExtraStone">
+	  <defName>VBY_MakeChalkBlocksPlusFlint</defName>
+	  <label>make chalk blocks w/ flint byproduct</label>
+	  <description>A less careful way of cutting chalk blocks that results in both blocks and a flint by-product.</description>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkChalk</li>
+			</thingDefs>
+		  </filter>
+		  <count>1</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkChalk</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksChalk>10</BlocksChalk>
+		<VBY_PrimitiveFlint>5</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="SmashStoneBlocksBase" MayRequire="Kura.ExtraStoneCupro">
+		<defName>VBY_SmashRocksObsidian</defName>
+		<label>smash obsidian rocks</label>
+		<description>Smash two obsidian rocks together to break into smaller fragments of flint.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ChunkObsidian</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>ChunkObsidian</li>
+				</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<VBY_PrimitiveFlint>20</VBY_PrimitiveFlint>
+		</products>	
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Kura.ExtraStoneCupro">
+	  <defName>VBY_MakeObsidianBlocksPlusFlint</defName>
+	  <label>make obsidian blocks w/ flint byproduct</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>1</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksObsidian>10</BlocksObsidian>
+		<VBY_PrimitiveFlint>5</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="SmashStoneBlocksBase" MayRequire="Kura.ExtraStoneCupro">
+		<defName>VBY_SmashRocksChalk</defName>
+		<label>smash chalk rocks</label>
+		<description>Smash two chalk rocks together to break into smaller fragments of flint.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ChunkChalk</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>ChunkChalk</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<VBY_PrimitiveFlint>20</VBY_PrimitiveFlint>
+		</products>	
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Kura.ExtraStoneCupro">
+	  <defName>VBY_MakeChalkBlocksPlusFlint</defName>
+	  <label>make chalk blocks w/ flint byproduct</label>
+	  <description>A less careful way of cutting chalk blocks that results in both blocks and a flint by-product.</description>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkChalk</li>
+			</thingDefs>
+		  </filter>
+		  <count>1</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkChalk</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksChalk>10</BlocksChalk>
+		<VBY_PrimitiveFlint>5</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+<!-- Alpha Biomes -->
+
+	<RecipeDef ParentName="SmashStoneBlocksBase" MayRequire="sarg.alphabiomes">
+		<defName>VBY_SmashRocksObsidianAlpha</defName>
+		<label>smash obsidian rocks</label>
+		<description>Smash two obsidian rocks together to break into smaller fragments of flint.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>AB_ChunkObsidian</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>AB_ChunkObsidian</li>
+				</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<VBY_PrimitiveFlint>20</VBY_PrimitiveFlint>
+		</products>	
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="sarg.alphabiomes">
+	  <defName>VBY_MakeObsidianBlocksPlusFlintAlpha</defName>
+	  <label>make obsidian blocks w/ flint byproduct</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>AB_ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>1</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>AB_ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<AB_BlocksObsidian>10</AB_BlocksObsidian>
+		<VBY_PrimitiveFlint>5</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="SmashStoneBlocksBase" MayRequire="sarg.alphabiomes">
+		<defName>VBY_SmashRocksQuartz</defName>
+		<label>smash rose quartz rocks</label>
+		<description>Smash two rose quartz rocks together to break into smaller fragments of flint.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>GU_ChunkRoseQuartz</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>GU_ChunkRoseQuartz</li>
+				</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<VBY_PrimitiveFlint>20</VBY_PrimitiveFlint>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="sarg.alphabiomes">
+	  <defName>VBY_MakeRoseQuartzBlocksPlusFlintAlpha</defName>
+	  <label>make rose quartz blocks w/ flint byproduct</label>
+	  <description>A less careful way of cutting rose quartz blocks that results in both blocks and a flint by-product.</description>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>GU_ChunkRoseQuartz</li>
+			</thingDefs>
+		  </filter>
+		  <count>1</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>GU_ChunkRoseQuartz</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<GU_BlocksRoseQuartz>10</GU_BlocksRoseQuartz>
+		<VBY_PrimitiveFlint>5</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+<!-- stones and terrains -->
+
+	<RecipeDef ParentName="SmashStoneBlocksBase" MayRequire="void.szstonesandterrains">
+		<defName>VBY_SmashRocksObsidianSZ</defName>
+		<label>smash obsidian rocks</label>
+		<description>Smash two obsidian rocks together to break into smaller fragments of flint.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ChunkObsidian</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>ChunkObsidian</li>
+				</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<VBY_PrimitiveFlint>20</VBY_PrimitiveFlint>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="void.szstonesandterrains">
+	  <defName>VBY_MakeObsidianBlocksPlusFlintSZ</defName>
+	  <label>make obsidian blocks w/ flint byproduct</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>1</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksObsidian>10</BlocksObsidian>
+		<VBY_PrimitiveFlint>5</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="SmashStoneBlocksBase" MayRequire="void.szstonesandterrains">
+		<defName>VBY_SmashRocksLimestoneSZ</defName>
+		<label>smash white limestone rocks</label>
+		<description>Smash two white limestone rocks together to break into smaller fragments of flint.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ChunkWhiteLimestone</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>ChunkWhiteLimestone</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<VBY_PrimitiveFlint>20</VBY_PrimitiveFlint>
+		</products>		
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="void.szstonesandterrains">
+	  <defName>VBY_MakeWhiteLimestoneBlocksPlusFlintSZ</defName>
+	  <label>make white limestone blocks w/ flint byproduct</label>
+	  <description>A less careful way of cutting white limestone blocks that results in both blocks and a flint by-product.</description>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkWhiteLimestone</li>
+			</thingDefs>
+		  </filter>
+		  <count>1</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkWhiteLimestone</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksWhiteLimestone>10</BlocksWhiteLimestone>
+		<VBY_PrimitiveFlint>5</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+<!-- Obsidia Expansion -->
+
+	<RecipeDef ParentName="SmashStoneBlocksBase" MayRequire="ObsidiaExpansion.Core">
+		<defName>VBY_SmashRocksObsidianOE</defName>
+		<label>smash obsidian rocks</label>
+		<description>Smash two obsidian rocks together to break into smaller fragments of flint.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>OE_Obsidian</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>OE_Obsidian</li>
+				</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<VBY_PrimitiveFlint>20</VBY_PrimitiveFlint>
+		</products>	
+	</RecipeDef>
+
+<!-- Bulk -->
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Jexa.bulkstonecutting">
+	  <defName>VBY_MakeLimestoneBlocksPlusFlintBulk</defName>
+	  <label>make limestone blocks w/ flint byproduct in bulk</label>
+	  <description>A less careful way of cutting limestone blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>3305</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkLimestone</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkLimestone</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksLimestone>30</BlocksLimestone>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Scherub.bulkstonecutting">
+	  <defName>VBY_MakeLimestoneBlocksPlusFlintBulk</defName>
+	  <label>make limestone blocks w/ flint byproduct in bulk</label>
+	  <description>A less careful way of cutting limestone blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>3305</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkLimestone</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkLimestone</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksLimestone>30</BlocksLimestone>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Scherub.StonecuttingExtended">
+	  <defName>VBY_MakeLimestoneBlocksPlusFlintBulk</defName>
+	  <label>make limestone blocks w/ flint byproduct in bulk</label>
+	  <description>A less careful way of cutting limestone blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>3900</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkLimestone</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkLimestone</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksLimestone>30</BlocksLimestone>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Scherub.StonecuttingExtended,Sarg.alphabiomes">
+	  <defName>VBY_MakeObsidianBlocksPlusFlintBulk</defName>
+	  <label>make obsidian blocks w/ flint byproduct in bulk</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>3900</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>AB_ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>AB_ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<AB_BlocksObsidian>30</AB_BlocksObsidian>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Scherub.StonecuttingExtended,Sarg.alphabiomes">
+	  <defName>VBY_MakeRoseQuartzBlocksPlusFlintBulk</defName>
+	  <label>make rose quartz blocks w/ flint byproduct in bulk</label>
+	  <description>A less careful way of cutting rose quartz blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>3900</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>GU_ChunkRoseQuartz</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>GU_ChunkRoseQuartz</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<GU_BlocksRoseQuartz>30</GU_BlocksRoseQuartz>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Scherub.StonecuttingExtended,Kura.ExtraStone">
+	  <defName>VBY_MakeObsidianBlocksPlusFlintBulkES</defName>
+	  <label>make obsidian blocks w/ flint byproduct in bulk</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>3900</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksObsidian>30</BlocksObsidian>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Scherub.StonecuttingExtended,Kura.ExtraStoneCupro">
+	  <defName>VBY_MakeObsidianBlocksPlusFlintBulkES</defName>
+	  <label>make obsidian blocks w/ flint byproduct in bulk</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>3900</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksObsidian>30</BlocksObsidian>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Scherub.StonecuttingExtended,Kura.ExtraStone">
+	  <defName>VBY_MakeChalkBlocksPlusFlintBulkES</defName>
+	  <label>make chalk blocks w/ flint byproduct in bulk</label>
+	  <description>A less careful way of cutting chalk blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>3900</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkChalk</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkChalk</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksChalk>30</BlocksChalk>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Scherub.StonecuttingExtended,Kura.ExtraStoneCupro">
+	  <defName>VBY_MakeChalkBlocksPlusFlintBulkES</defName>
+	  <label>make chalk blocks w/ flint byproduct in bulk</label>
+	  <description>A less careful way of cutting chalk blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>3900</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkChalk</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkChalk</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksChalk>30</BlocksChalk>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC">
+	  <defName>VBY_MakeLimestoneBlocksPlusFlintBulkF</defName>
+	  <label>make limestone blocks w/ flint byproduct (x3)</label>
+	  <description>A less careful way of cutting limestone blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>2925</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkLimestone</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkLimestone</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksLimestone>30</BlocksLimestone>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC">
+	  <defName>VBY_MakeLimestoneBlocksPlusFlintBulkFive</defName>
+	  <label>make limestone blocks w/ flint byproduct (x5)</label>
+	  <description>A less careful way of cutting limestone blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>4875</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkLimestone</li>
+			</thingDefs>
+		  </filter>
+		  <count>5</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkLimestone</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksLimestone>50</BlocksLimestone>
+		<VBY_PrimitiveFlint>25</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC">
+	  <defName>VBY_MakeLimestoneBlocksPlusFlintBulkTen</defName>
+	  <label>make limestone blocks w/ flint byproduct (x10)</label>
+	  <description>A less careful way of cutting limestone blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>9750</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkLimestone</li>
+			</thingDefs>
+		  </filter>
+		  <count>10</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkLimestone</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksLimestone>100</BlocksLimestone>
+		<VBY_PrimitiveFlint>50</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC,Kura.ExtraStone">
+	  <defName>VBY_MakeChalkBlocksPlusFlintBulkF</defName>
+	  <label>make chalk blocks w/ flint byproduct (x3)</label>
+	  <description>A less careful way of cutting chalk blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>2925</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkChalk</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkChalk</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksChalk>30</BlocksChalk>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC,Kura.ExtraStone">
+	  <defName>VBY_MakeChalkBlocksPlusFlintBulkFive</defName>
+	  <label>make chalk blocks w/ flint byproduct (x5)</label>
+	  <description>A less careful way of cutting chalk blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>4875</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkChalk</li>
+			</thingDefs>
+		  </filter>
+		  <count>5</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkChalk</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksChalk>50</BlocksChalk>
+		<VBY_PrimitiveFlint>25</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC,Kura.ExtraStone">
+	  <defName>VBY_MakeChalkBlocksPlusFlintBulkTen</defName>
+	  <label>make chalk blocks w/ flint byproduct (x10)</label>
+	  <description>A less careful way of cutting chalk blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>9750</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkChalk</li>
+			</thingDefs>
+		  </filter>
+		  <count>10</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkChalk</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksChalk>100</BlocksChalk>
+		<VBY_PrimitiveFlint>50</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC,Kura.ExtraStone">
+	  <defName>VBY_MakeChalkBlocksPlusObsidianBulkF</defName>
+	  <label>make obsidian blocks w/ flint byproduct (x3)</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>2925</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksObsidian>30</BlocksObsidian>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC,Kura.ExtraStone">
+	  <defName>VBY_MakeChalkBlocksPlusObsidianBulkFive</defName>
+	  <label>make obsidian blocks w/ flint byproduct (x5)</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>4875</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>5</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksObsidian>50</BlocksObsidian>
+		<VBY_PrimitiveFlint>25</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC,Kura.ExtraStone">
+	  <defName>VBY_MakeChalkBlocksPlusObsidianBulkTen</defName>
+	  <label>make obsidian blocks w/ flint byproduct (x10)</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>9750</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>10</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<BlocksObsidian>100</BlocksObsidian>
+		<VBY_PrimitiveFlint>50</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC,sarg.alphabiomes">
+	  <defName>VBY_MakeChalkBlocksPlusObsidianBulkFAA</defName>
+	  <label>make obsidian blocks w/ flint byproduct (x3)</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>2925</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>AB_ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>AB_ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<AB_BlocksObsidian>30</AB_BlocksObsidian>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC,sarg.alphabiomes">
+	  <defName>VBY_MakeChalkBlocksPlusObsidianBulkFiveAA</defName>
+	  <label>make obsidian blocks w/ flint byproduct (x5)</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>4875</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>AB_ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>5</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>AB_ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<AB_BlocksObsidian>50</AB_BlocksObsidian>
+		<VBY_PrimitiveFlint>25</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC,sarg.alphabiomes">
+	  <defName>VBY_MakeChalkBlocksPlusObsidianBulkTenAA</defName>
+	  <label>make obsidian blocks w/ flint byproduct (x10)</label>
+	  <description>A less careful way of cutting obsidian blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>9750</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>AB_ChunkObsidian</li>
+			</thingDefs>
+		  </filter>
+		  <count>10</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>AB_ChunkObsidian</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<AB_BlocksObsidian>100</AB_BlocksObsidian>
+		<VBY_PrimitiveFlint>50</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC,sarg.alphabiomes">
+	  <defName>VBY_MakeRoseQuartzBlocksPlusObsidianBulkFAA</defName>
+	  <label>make rose quartz blocks w/ flint byproduct (x3)</label>
+	  <description>A less careful way of cutting rose quartz blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>2925</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>GU_ChunkRoseQuartz</li>
+			</thingDefs>
+		  </filter>
+		  <count>3</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>GU_ChunkRoseQuartz</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<GU_BlocksRoseQuartz>30</GU_BlocksRoseQuartz>
+		<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC,sarg.alphabiomes">
+	  <defName>VBY_MakeRoseQuartzBlocksPlusObsidianBulkFiveAA</defName>
+	  <label>make rose quartz blocks w/ flint byproduct (x5)</label>
+	  <description>A less careful way of cutting rose quartz blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>4875</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>GU_ChunkRoseQuartz</li>
+			</thingDefs>
+		  </filter>
+		  <count>5</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>GU_ChunkRoseQuartz</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<GU_BlocksRoseQuartz>50</GU_BlocksRoseQuartz>
+		<VBY_PrimitiveFlint>25</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksPlusFlintBase" MayRequire="Hol.BSC,sarg.alphabiomes">
+	  <defName>VBY_MakeRoseQuartzBlocksPlusObsidianBulkTenAA</defName>
+	  <label>make rose quartz blocks w/ flint byproduct (x10)</label>
+	  <description>A less careful way of cutting rose quartz blocks that results in both blocks and a flint by-product.</description>
+	  <workAmount>9750</workAmount>
+	  <ingredients>
+	    <li>
+	      <filter>
+			<thingDefs>
+			  <li>GU_ChunkRoseQuartz</li>
+			</thingDefs>
+		  </filter>
+		  <count>10</count>
+		</li>
+	  </ingredients>
+	  <fixedIngredientFilter>
+	    <thingDefs>
+		  <li>GU_ChunkRoseQuartz</li>
+		</thingDefs>
+	  </fixedIngredientFilter>
+	  <products>
+		<GU_BlocksRoseQuartz>100</GU_BlocksRoseQuartz>
+		<VBY_PrimitiveFlint>50</VBY_PrimitiveFlint> <!-- ??  -->
+	  </products>
+	</RecipeDef>
+	
+</Defs>	

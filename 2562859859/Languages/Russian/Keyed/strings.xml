@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<CommandSelfDyeingToggleLabel>Самопокраска</CommandSelfDyeingToggleLabel>
+	<CommandSelfDyeingToggleDescActive>Включено — поселенцы будут окрашивать свою одежду самостоятельно.</CommandSelfDyeingToggleDescActive>
+	<CommandSelfDyeingToggleDescInactive>Отключено — поселенцы не будут окрашивать свою одежду самостоятельно.</CommandSelfDyeingToggleDescInactive>
+	
+	<CommandSelfDyeingIdeoToggleLabel>Предпочтения</CommandSelfDyeingIdeoToggleLabel>
+	<CommandSelfDyeingIdeoToggleDescActive>Предпочитать цвет идеологии. Любимый цвет поселенца будет вторичным.</CommandSelfDyeingIdeoToggleDescActive>
+	<CommandSelfDyeingIdeoToggleDescInactive>Предпочитать любимый цвет поселенца. Цвет идеологии будет вторичным.</CommandSelfDyeingIdeoToggleDescInactive>
+	
+	<CommandSelfDyeingModeLabel>Режим окрашивания</CommandSelfDyeingModeLabel>
+	<CommandSelfDyeingPartialLabel>Неполный</CommandSelfDyeingPartialLabel>
+	<CommandSelfDyeingPartialDesc>Поселенцы будут окрашивать предпочтительным цветом столько одежды, сколько нужно для улучшения настроения.</CommandSelfDyeingPartialDesc>
+	
+	<CommandSelfDyeingFullLabel>Полный</CommandSelfDyeingFullLabel>
+	<CommandSelfDyeingFullDesc>Поселенцы будут окрашивать предпочтительным цветом всю свою одежду</CommandSelfDyeingFullDesc>
+	
+	<CommandSelfDyeingTwoColorLabel>Двухцветный</CommandSelfDyeingTwoColorLabel>
+	<CommandSelfDyeingTwoColorDesc>Поселенцы будут окрашивать двумя цветами всю свою одежду, используя предпочтительный цвет в качестве основного.</CommandSelfDyeingTwoColorDesc>
+	
+	<CommandSelfDyeingOverridingToggleLabel>Перекрашивание</CommandSelfDyeingOverridingToggleLabel>
+	<CommandSelfDyeingOverridingToggleDescActive>Включено — всегда окрашивать одежду с неактивной окраской.</CommandSelfDyeingOverridingToggleDescActive>
+	<CommandSelfDyeingOverridingToggleDescInactive>Отключено — не окрашивать одежду с неактивной окраской, если в этом нет необходимости.</CommandSelfDyeingOverridingToggleDescInactive>
+	<CommandSelfDyeingOverridingNote>Большинство артефактов, найденной и некоторой созданной одежды (например, «простой шлем» или «бронешлем») имеют неактивную окраску (то есть не окрашены).</CommandSelfDyeingOverridingNote>
+	
+	<CommandSelfDyeingPatternsToggleLabel>Шаблоны окрашивания</CommandSelfDyeingPatternsToggleLabel>
+	<CommandSelfDyeingPatternsToggleDescActive>Включено — окрашивать одежду согласно шаблонам окрашивания.</CommandSelfDyeingPatternsToggleDescActive>
+	<CommandSelfDyeingPatternsToggleDescInactive>Отключено — не использовать шаблоны окрашивания.</CommandSelfDyeingPatternsToggleDescInactive>
+	<CommandSelfDyeingPatternsToggleDesc>Если опции "шаблоны" и "Самопокраска" включны вместе, опция "шаблоны" будет иметь приоритет над второй опцией.</CommandSelfDyeingPatternsToggleDesc>
+	
+	<SelfDyeingEnabled>Включено</SelfDyeingEnabled>
+	<SelfDyeingDisabled>Отключено</SelfDyeingDisabled>
+	
+	<CommandSelfDyeingPatternColorLabel>Цвет шаблона</CommandSelfDyeingPatternColorLabel>
+	<CommandSelfDyeingPatternColorPrimaryLabel>Основной цвет</CommandSelfDyeingPatternColorPrimaryLabel>
+	<CommandSelfDyeingPatternColorSecondaryLabel>Вторичный цвет</CommandSelfDyeingPatternColorSecondaryLabel>
+	<CommandSelfDyeingPatternColorCustomLabel>Пользовательский</CommandSelfDyeingPatternColorCustomLabel>
+	<CommandSelfDyeingPatternColorNoneLabel>Не окрашивать</CommandSelfDyeingPatternColorNoneLabel>
+	<CommandSelfDyeingPatternDelete>Удалить шаблон</CommandSelfDyeingPatternDelete>
+	<CommandSelfDyeingAddPatternLabel>+ Добавить шаблон</CommandSelfDyeingAddPatternLabel>
+	<SelfDyeingPawnOutfitLabel>Снаряжение поселенца</SelfDyeingPawnOutfitLabel>
+	<SelfDyeingApparelOutfitLabel>Часть снаряжения</SelfDyeingApparelOutfitLabel>
+	<SelfDyeingApparelLayerLabel>Слой снаряжения</SelfDyeingApparelLayerLabel>
+	<SelfDyeingApparelBodyPartLabel>Часть тела укрываемая одеждой</SelfDyeingApparelBodyPartLabel>
+	<CommandSelfDyeingAddRuleLabel>+ Добавить правило шаблона</CommandSelfDyeingAddRuleLabel>
+	
+	<SelfDyeingPawnOutfitShort>Снаряжение поселенца</SelfDyeingPawnOutfitShort>
+	<SelfDyeingApparelOutfitShort>Часть снаряжения</SelfDyeingApparelOutfitShort>
+	<SelfDyeingApparelLayerShort>Слой</SelfDyeingApparelLayerShort>
+	<SelfDyeingApparelBodyPartShort>Часть тела</SelfDyeingApparelBodyPartShort>
+	<SelfDyeingListItemLabel>{0}: {1}</SelfDyeingListItemLabel>
+	
+	<SelfDyeingPrimary>Цвет идеологии</SelfDyeingPrimary>
+	<SelfDyeingSecondary>Любимый цвет</SelfDyeingSecondary>
+	
+	<CommandSelfDyeingOverridngAlwaysLabel>Всегда</CommandSelfDyeingOverridngAlwaysLabel>
+	<CommandSelfDyeingOverridingAlwaysDesc>Всегда — поселенцы будут игнорировать факт присутствия у одежды неактивной окраски.</CommandSelfDyeingOverridingAlwaysDesc>
+	<CommandSelfDyeingOverridingRequiredLabel>При необходимости</CommandSelfDyeingOverridingRequiredLabel>
+	<CommandSelfDyeingOverridingRequiredDesc>При необходимости — поселенцы будут игнорировать факт присутствия у одежды неактивной окраски, только если это нужно для улучшения настроения.</CommandSelfDyeingOverridingRequiredDesc>
+	<CommandSelfDyeingOverridingNeverLabel>Никогда</CommandSelfDyeingOverridingNeverLabel>
+	<CommandSelfDyeingOverridingNeverDesc>Никогда — поселенцы не будут окрашивать одежду, имеющую неактивную окраску.</CommandSelfDyeingOverridingNeverDesc>
+
+</LanguageData>

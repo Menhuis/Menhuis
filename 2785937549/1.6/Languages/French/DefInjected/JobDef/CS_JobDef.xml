@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: relaxing socially. -->
+<SocialRelaxCommonSense.reportString>se détend socialement.</SocialRelaxCommonSense.reportString>
+
+<!-- EN: unloading inventory. -->
+<UnloadMarkedItems.reportString>range TargetA dans le stockage.</UnloadMarkedItems.reportString>
+
+
+</LanguageData>

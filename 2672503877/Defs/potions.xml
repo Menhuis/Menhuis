@@ -1,0 +1,1066 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!-- <totalBleedFactor>0.0</totalBleedFactor> -->
+<!-- <naturalHealingFactor>60</naturalHealingFactor> -->
+<ThingDef ParentName="ResourceBase" Name="MHPotionBase" Abstract="True">
+    <thingClass>ThingWithComps</thingClass>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Mass>0.2</Mass>
+      <DeteriorationRate>2.0</DeteriorationRate>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>Items</li>
+    </thingCategories>
+    <techLevel>Medieval</techLevel>
+    <tradeTags>
+      <li>ExoticMisc</li>
+    </tradeTags>
+  </ThingDef>
+  
+   <HediffDef>
+    <defName>MHMegaPotion</defName>
+    <label>affected by mega potion</label>
+    <labelNoun>mega potion</labelNoun>
+    <description>Healing from a mega potion.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-8</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+      <stages>
+      <li>
+<totalBleedFactor>0.25</totalBleedFactor>
+<naturalHealingFactor>50</naturalHealingFactor>
+		</li>
+		</stages>
+  </HediffDef>  
+  
+     <HediffDef>
+    <defName>MHBasicPotion</defName>
+    <label>affected by potion</label>
+    <labelNoun>mega potion</labelNoun>
+    <description>Healing from a potion.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-8</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+      <stages>
+      <li>
+<totalBleedFactor>0.5</totalBleedFactor>
+<naturalHealingFactor>25</naturalHealingFactor>
+		</li>
+		</stages>
+  </HediffDef>  
+  
+  <ThingDef ParentName="MakeableDrugBase">
+    <defName>MHBasicPotion</defName>
+    <label>potion</label>
+    <description>An ingestible potion. Restores a small amount of health.</description>
+    <graphicData>
+      <texPath>BasicPotion</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+	<Mass>0.2</Mass>
+      <MarketValue>250</MarketValue>
+    </statBases>
+<costList>
+      <MedicineHerbal>25</MedicineHerbal>
+      <BlueMushroom>20</BlueMushroom>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      
+      <skillRequirements>
+        <Crafting>5</Crafting>
+        <Intellectual>5</Intellectual>	
+	</skillRequirements>
+	</recipeMaker>
+    <tradeability>Buyable</tradeability>
+	<techLevel>Medieval</techLevel>
+    <ingestible>
+	<foodType>Fluid, Processed</foodType>
+			<drugCategory>Medical</drugCategory>
+	<outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>MHBasicPotion</hediffDef>
+          <severity>0.75</severity>
+        </li>
+	</outcomeDoers>	
+	</ingestible>	
+    <comps>
+<!--       <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Drink potion</useLabel>
+        <useDuration>600</useDuration>
+      </li>
+      <li Class="CompProperties_UseEffect">
+        <compClass>CompUseEffect_FixWorstHealthCondition</compClass>
+      </li>
+      <li Class="CompProperties_UseEffect">
+        <compClass>CompUseEffect_DestroySelf</compClass>
+      </li> -->  
+	  
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<minToleranceToAddict>0.2</minToleranceToAddict>
+				<existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+				<needLevelOffset>0.1</needLevelOffset>
+				<isCombatEnhancingDrug>true</isCombatEnhancingDrug>
+				<listOrder>2999</listOrder>
+				<overdoseSeverityOffset>
+					<min>0.18</min>
+					<max>0.35</max>
+				</overdoseSeverityOffset>
+				<largeOverdoseChance>0</largeOverdoseChance>
+			</li>
+ </comps>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  
+  <ThingDef ParentName="MakeableDrugBase">
+    <defName>MHPotion</defName>
+    <label>mega potion</label>
+    <description>An ingestible potion. Restores a moderate amount of health.</description>
+    <graphicData>
+      <texPath>Potion</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+	<Mass>0.2</Mass>
+      <MarketValue>500</MarketValue>
+    </statBases>
+<costList>
+      <MedicineHerbal>50</MedicineHerbal>
+      <BlueMushroom>20</BlueMushroom>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      
+      <skillRequirements>
+        <Crafting>5</Crafting>
+        <Intellectual>5</Intellectual>	
+	</skillRequirements>
+	</recipeMaker>
+    <tradeability>Buyable</tradeability>
+	<techLevel>Medieval</techLevel>
+    <ingestible>
+	<foodType>Fluid, Processed</foodType>
+			<drugCategory>Medical</drugCategory>
+	<outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>MHMegaPotion</hediffDef>
+          <severity>0.75</severity>
+        </li>
+	</outcomeDoers>	
+	</ingestible>	
+    <comps>
+<!--       <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Drink potion</useLabel>
+        <useDuration>600</useDuration>
+      </li>
+      <li Class="CompProperties_UseEffect">
+        <compClass>CompUseEffect_FixWorstHealthCondition</compClass>
+      </li>
+      <li Class="CompProperties_UseEffect">
+        <compClass>CompUseEffect_DestroySelf</compClass>
+      </li> -->  
+	  
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<minToleranceToAddict>0.2</minToleranceToAddict>
+				<existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+				<needLevelOffset>0.1</needLevelOffset>
+				<isCombatEnhancingDrug>true</isCombatEnhancingDrug>
+				<listOrder>2999</listOrder>
+				<overdoseSeverityOffset>
+					<min>0.18</min>
+					<max>0.35</max>
+				</overdoseSeverityOffset>
+				<largeOverdoseChance>0</largeOverdoseChance>
+			</li>
+ </comps>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  
+  <ThingDef ParentName="MHPotionBase">
+    <defName>NourishingExtract</defName>
+    <label>nourishing extract</label>
+    <description>Can be obtained from certain large monsters. Has the ability to amplify the effects of certain medicines.</description>
+    <graphicData>
+      <texPath>NourishingExtract</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <MarketValue>500</MarketValue>
+    </statBases>
+    <tradeability>Buyable</tradeability>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  
+  <ThingDef ParentName="MHPotionBase">
+    <defName>MHCatalyst</defName>
+    <label>catalyst</label>
+    <description>Works with other materials to enhance their effects. Cannot be used by itself.</description>
+    <graphicData>
+      <texPath>MHCatalyst</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <MarketValue>500</MarketValue>
+    </statBases>
+	<costList>
+      <MedicineHerbal>5</MedicineHerbal>
+      <BlueMushroom>5</BlueMushroom>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      
+      <skillRequirements>
+        <Crafting>3</Crafting>
+        <Intellectual>3</Intellectual>	
+	</skillRequirements>
+	</recipeMaker>
+
+    <tradeability>Buyable</tradeability>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  
+ <HediffDef>
+    <defName>MHArmorskin</defName>
+    <label>affected by armorskin</label>
+    <labelNoun>armorskin</labelNoun>
+    <description>Defense boosted by armorskin potion.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-5</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+      <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.52</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.4</ArmorRating_Heat>
+        </statOffsets>
+		</li>
+		</stages>
+  </HediffDef> 
+  
+ <HediffDef>
+    <defName>MHMegaArmorskin</defName>
+    <label>affected by mega armorskin</label>
+    <labelNoun>mega armorskin</labelNoun>
+    <description>Defense boosted by mega armorskin potion.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-5</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+      <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.70</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.5</ArmorRating_Heat>
+        </statOffsets>
+		</li>
+		</stages>
+  </HediffDef>  
+  
+  <ThingDef ParentName="MakeableDrugBase">
+    <defName>MHArmorskin</defName>
+    <label>armorskin</label>
+    <description>An ingestible potion. Boosts your defense by turning your skin as hard as rock.</description>
+	<descriptionHyperlinks>
+      <HediffDef>MHArmorskin</HediffDef>
+	  </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Armorskin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+			<WorkToMake>800</WorkToMake>
+			<MarketValue>1300</MarketValue>
+			<Mass>0.2</Mass>
+			<Nutrition>0.05</Nutrition>
+    </statBases>
+	<costList>
+      <MHCatalyst>10</MHCatalyst>
+      <AdamantSeed>10</AdamantSeed>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      
+      <skillRequirements>
+        <Crafting>4</Crafting>
+        <Intellectual>4</Intellectual>	
+	</skillRequirements>
+	</recipeMaker>
+
+	
+	<techLevel>Medieval</techLevel>
+    <ingestible>
+	<foodType>Fluid, Processed</foodType>
+			<drugCategory>Medical</drugCategory>
+	<outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>MHArmorskin</hediffDef>
+          <severity>0.75</severity>
+        </li>
+	</outcomeDoers>	
+	</ingestible>	
+	<comps>
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<minToleranceToAddict>0.2</minToleranceToAddict>
+				<existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+				<needLevelOffset>0.1</needLevelOffset>
+				<isCombatEnhancingDrug>true</isCombatEnhancingDrug>
+				<listOrder>2998</listOrder>
+				<overdoseSeverityOffset>
+					<min>0.18</min>
+					<max>0.35</max>
+				</overdoseSeverityOffset>
+				<largeOverdoseChance>0</largeOverdoseChance>
+			</li>
+		</comps>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+  </ThingDef> 
+  
+ <ThingDef ParentName="MakeableDrugBase">
+    <defName>MHMegaArmorskin</defName>
+    <label>mega armorskin</label>
+    <description>An ingestible potion. Boosts your defense even more than a regular armorskin.</description>
+	<descriptionHyperlinks>
+      <HediffDef>MHMegaArmorskin</HediffDef>
+	  </descriptionHyperlinks>
+    <graphicData>
+      <texPath>MegaArmorskin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+	<WorkToMake>1000</WorkToMake>
+			<Mass>0.2</Mass>
+			<Nutrition>0.05</Nutrition>
+      <MarketValue>1600</MarketValue>
+    </statBases>
+		<costList>
+      <MHArmorskin>1</MHArmorskin>
+      <NourishingExtract>20</NourishingExtract>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      
+      <skillRequirements>
+        <Crafting>7</Crafting>
+        <Intellectual>7</Intellectual>	
+		</skillRequirements>
+		</recipeMaker>
+	<techLevel>Medieval</techLevel>
+    <ingestible>
+	<foodType>Fluid, Processed</foodType>
+			<drugCategory>Medical</drugCategory>
+	<outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>MHMegaArmorskin</hediffDef>
+          <severity>0.75</severity>
+        </li>
+	</outcomeDoers>	
+	</ingestible>	
+	<comps>
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<minToleranceToAddict>0.2</minToleranceToAddict>
+				<existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+				<needLevelOffset>0.1</needLevelOffset>
+				<isCombatEnhancingDrug>true</isCombatEnhancingDrug>
+				<listOrder>2999</listOrder>
+				<overdoseSeverityOffset>
+					<min>0.18</min>
+					<max>0.35</max>
+				</overdoseSeverityOffset>
+				<largeOverdoseChance>0</largeOverdoseChance>
+			</li>
+		</comps>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+  </ThingDef> 
+ 
+<HediffDef>
+		<defName>MHCoolDrink</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<label>had a cool drink</label>
+		<description>Cooled from drinking a cool drink.</description>
+		<defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+		<scenarioCanAdd>true</scenarioCanAdd>
+		<maxSeverity>1.0</maxSeverity>
+		<isBad>false</isBad>
+		<comps>
+			<li Class="HediffCompProperties_SeverityPerDay">
+				<severityPerDay>-0.7</severityPerDay>
+				<showHoursToRecover>true</showHoursToRecover>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<statOffsets>
+					<ComfyTemperatureMax>15</ComfyTemperatureMax>
+				</statOffsets>
+			</li>
+		</stages>
+	</HediffDef>
+
+<HediffDef>
+		<defName>MHHotDrink</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<label>had a hot drink</label>
+		<description>Warmed from drinking a hot drink.</description>
+		<defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+		<scenarioCanAdd>true</scenarioCanAdd>
+		<maxSeverity>1.0</maxSeverity>
+		<isBad>false</isBad>
+		<comps>
+			<li Class="HediffCompProperties_SeverityPerDay">
+				<severityPerDay>-0.7</severityPerDay>
+				<showHoursToRecover>true</showHoursToRecover>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<statOffsets>
+					<ComfyTemperatureMin>-15</ComfyTemperatureMin>
+				</statOffsets>
+			</li>
+		</stages>
+	</HediffDef>
+ 
+ <ThingDef ParentName="MakeableDrugBase">
+    <defName>MHCoolDrink</defName>
+    <label>cool drink</label>
+    <description>An ingestible potion. Provides temporary relief from extreme heat.</description>
+	<descriptionHyperlinks>
+      <HediffDef>MHCoolDrink</HediffDef>
+	  </descriptionHyperlinks>
+    <graphicData>
+      <texPath>CoolDrink</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+	<WorkToMake>500</WorkToMake>
+			<MarketValue>300</MarketValue>
+			<Mass>0.2</Mass>
+			<Nutrition>0.05</Nutrition>
+    </statBases>
+	<costList>
+      <Chillshroom>5</Chillshroom>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      
+      <skillRequirements>
+        <Crafting>2</Crafting>
+        <Intellectual>2</Intellectual>	
+	</skillRequirements>
+	</recipeMaker>
+
+	<techLevel>Medieval</techLevel>
+    <ingestible>
+	<foodType>Fluid, Processed</foodType>
+			<drugCategory>Medical</drugCategory>
+	<outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>MHCoolDrink</hediffDef>
+          <severity>0.75</severity>
+        </li>
+	</outcomeDoers>	
+	</ingestible>	
+	<comps>
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<minToleranceToAddict>0.2</minToleranceToAddict>
+				<existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+				<needLevelOffset>0.1</needLevelOffset>
+				<isCombatEnhancingDrug>true</isCombatEnhancingDrug>
+				<listOrder>3000</listOrder>
+				<overdoseSeverityOffset>
+					<min>0.18</min>
+					<max>0.35</max>
+				</overdoseSeverityOffset>
+				<largeOverdoseChance>0</largeOverdoseChance>
+			</li>
+		</comps>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+  </ThingDef> 
+  
+ <ThingDef ParentName="MakeableDrugBase">
+    <defName>MHHotDrink</defName>
+    <label>hot drink</label>
+    <description>An ingestible potion. Provides temporary relief from extreme cold.</description>
+	<descriptionHyperlinks>
+      <HediffDef>MHHotDrink</HediffDef>
+	  </descriptionHyperlinks>
+    <graphicData>
+      <texPath>HotDrink</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+	<WorkToMake>500</WorkToMake>
+			<MarketValue>300</MarketValue>
+			<Mass>0.2</Mass>
+			<Nutrition>0.05</Nutrition>
+    </statBases>
+	<costList>
+      <MedicineHerbal>10</MedicineHerbal>
+      <BlueMushroom>2</BlueMushroom>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      
+      <skillRequirements>
+        <Crafting>2</Crafting>
+        <Intellectual>2</Intellectual>	
+	</skillRequirements>
+	</recipeMaker>
+
+	<techLevel>Medieval</techLevel>
+    <ingestible>
+	<foodType>Fluid, Processed</foodType>
+			<drugCategory>Medical</drugCategory>
+	<outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>MHHotDrink</hediffDef>
+          <severity>0.75</severity>
+        </li>
+	</outcomeDoers>	
+	</ingestible>	
+	<comps>
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<minToleranceToAddict>0.2</minToleranceToAddict>
+				<existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+				<needLevelOffset>0.1</needLevelOffset>
+				<isCombatEnhancingDrug>true</isCombatEnhancingDrug>
+				<listOrder>3002</listOrder>
+				<overdoseSeverityOffset>
+					<min>0.18</min>
+					<max>0.35</max>
+				</overdoseSeverityOffset>
+				<largeOverdoseChance>0</largeOverdoseChance>
+			</li>
+		</comps>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+  </ThingDef> 
+
+<HediffDef>
+    <defName>DashJuice</defName>
+    <hediffClass>Hediff_High</hediffClass>
+    <label>affected by dash juice</label>
+    <labelNoun>dash juice</labelNoun>
+    <description>Dulls one's sense of exhaustion and increases movement speed.</description>
+    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.75</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+      <stages>
+        <li>
+          <restFallFactor>0.8</restFallFactor>
+          <capMods>
+            <li>
+              <capacity>Moving</capacity>
+              <offset>1</offset>
+            </li>
+          </capMods>
+        </li>
+      </stages>
+  </HediffDef>
+ 
+ <ThingDef ParentName="MakeableDrugBase">
+    <defName>DashJuice</defName>
+    <label>dash juice</label>
+    <description>Dulls one's sense of exhaustion and increases movement speed.</description>
+	<descriptionHyperlinks>
+      <HediffDef>DashJuice</HediffDef>
+	  </descriptionHyperlinks>
+    <graphicData>
+      <texPath>DashJuice</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+	<WorkToMake>700</WorkToMake>
+			<MarketValue>250</MarketValue>
+			<Mass>0.2</Mass>
+			<Nutrition>0.05</Nutrition>
+    </statBases>
+	<costList>
+      <DashExtract>5</DashExtract>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+        <Intellectual>4</Intellectual>	
+	</skillRequirements>
+	</recipeMaker>
+	<techLevel>Medieval</techLevel>
+    <ingestible>
+	<foodType>Fluid, Processed</foodType>
+			<drugCategory>Medical</drugCategory>
+	<outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>DashJuice</hediffDef>
+          <severity>0.75</severity>
+        </li>
+	</outcomeDoers>	
+	</ingestible>	
+	<comps>
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<minToleranceToAddict>0.2</minToleranceToAddict>
+				<existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+				<needLevelOffset>0.1</needLevelOffset>
+				<isCombatEnhancingDrug>true</isCombatEnhancingDrug>
+				<listOrder>3001</listOrder>
+				<overdoseSeverityOffset>
+					<min>0.18</min>
+					<max>0.35</max>
+				</overdoseSeverityOffset>
+				<largeOverdoseChance>0</largeOverdoseChance>
+			</li>
+		</comps>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+  </ThingDef> 
+ 
+   <ThingDef ParentName="ResourceBase">
+    <defName>DashExtract</defName>
+    <label>dash extract</label>
+    <description>A mysterious substance culled from certain monsters that increases endurance.</description>
+    <graphicData>
+      <texPath>DashExtract</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>50</MarketValue>
+	  <Mass>0.1</Mass>
+    </statBases>
+	<thingCategories>
+      <li>Items</li>
+    </thingCategories>
+	<thingSetMakerTags><li>RewardStandardMidFreq</li></thingSetMakerTags>
+  </ThingDef>
+ 
+ <HediffDef>
+    <defName>MegaDashJuice</defName>
+    <hediffClass>Hediff_High</hediffClass>
+    <label>affected by mega dash juice</label>
+    <labelNoun>mega dash juice</labelNoun>
+    <description>Lets you run without tiring for longer than regular Dash Juice does.</description>
+    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.5</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+      <stages>
+        <li>
+          <restFallFactor>0.6</restFallFactor>
+          <capMods>
+            <li>
+              <capacity>Moving</capacity>
+              <offset>1</offset>
+            </li>
+          </capMods>
+        </li>
+      </stages>
+  </HediffDef>
+ 
+  <ThingDef ParentName="MakeableDrugBase">
+    <defName>MegaDashJuice</defName>
+    <label>mega dash juice</label>
+    <description>Lets you run without tiring for longer than regular Dash Juice does.</description>
+	<descriptionHyperlinks>
+      <HediffDef>MegaDashJuice</HediffDef>
+	  </descriptionHyperlinks>
+    <graphicData>
+      <texPath>MegaDashJuice</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+	<WorkToMake>700</WorkToMake>
+			<MarketValue>250</MarketValue>
+			<Mass>0.2</Mass>
+			<Nutrition>0.05</Nutrition>
+    </statBases>
+	<costList>
+      <DashExtract>10</DashExtract>
+	  <MealCookedMeat>10</MealCookedMeat>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+        <Intellectual>5</Intellectual>	
+	</skillRequirements>
+	</recipeMaker>
+	<techLevel>Medieval</techLevel>
+    <ingestible>
+	<foodType>Fluid, Processed</foodType>
+			<drugCategory>Medical</drugCategory>
+	<outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>MegaDashJuice</hediffDef>
+          <severity>0.75</severity>
+        </li>
+	</outcomeDoers>	
+	</ingestible>	
+	<comps>
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<minToleranceToAddict>0.2</minToleranceToAddict>
+				<existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+				<needLevelOffset>0.1</needLevelOffset>
+				<isCombatEnhancingDrug>true</isCombatEnhancingDrug>
+				<listOrder>3001</listOrder>
+				<overdoseSeverityOffset>
+					<min>0.18</min>
+					<max>0.35</max>
+				</overdoseSeverityOffset>
+				<largeOverdoseChance>0</largeOverdoseChance>
+			</li>
+		</comps>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+  </ThingDef> 
+
+  
+  <ThingDef ParentName="MakeableDrugBase">
+    <defName>MHDemondrug</defName>
+    <label>demondrug</label>
+    <description>Boosts your attack power by filling you with - guess what? - demonic strength.</description>
+	<descriptionHyperlinks>
+      <HediffDef>MHDemondrug</HediffDef>
+	  </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Demondrug</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+			<WorkToMake>800</WorkToMake>
+			<MarketValue>1300</MarketValue>
+			<Mass>0.2</Mass>
+			<Nutrition>0.05</Nutrition>
+    </statBases>
+	<costList>
+      <MHCatalyst>10</MHCatalyst>
+      <MightSeed>10</MightSeed>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      
+      <skillRequirements>
+        <Crafting>4</Crafting>
+        <Intellectual>4</Intellectual>	
+	</skillRequirements>
+	</recipeMaker>
+
+	
+	<techLevel>Medieval</techLevel>
+    <ingestible>
+	<foodType>Fluid, Processed</foodType>
+			<drugCategory>Medical</drugCategory>
+	<outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>MHDemondrug</hediffDef>
+          <severity>0.75</severity>
+        </li>
+	</outcomeDoers>	
+	</ingestible>	
+	<comps>
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<minToleranceToAddict>0.2</minToleranceToAddict>
+				<existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+				<needLevelOffset>0.1</needLevelOffset>
+				<isCombatEnhancingDrug>true</isCombatEnhancingDrug>
+				<listOrder>2998</listOrder>
+				<overdoseSeverityOffset>
+					<min>0.18</min>
+					<max>0.35</max>
+				</overdoseSeverityOffset>
+				<largeOverdoseChance>0</largeOverdoseChance>
+			</li>
+		</comps>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+  </ThingDef> 
+ 
+ 
+ <HediffDef>
+    <defName>MHDemondrug</defName>
+    <label>affected by demondrug</label>
+    <labelNoun>demondrug</labelNoun>
+    <description>Attack boosted by demondrug potion.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-5</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+      <stages>
+      <li>
+        <statOffsets>
+          <SharpDamageMultiplier>0.3</SharpDamageMultiplier>
+          <BluntDamageMultiplier>0.2</BluntDamageMultiplier>
+        </statOffsets>
+		</li>
+		</stages>
+  </HediffDef> 
+  
+   
+ <HediffDef>
+    <defName>MHMegaDemondrug</defName>
+    <label>affected by mega demondrug</label>
+    <labelNoun>mega demondrug</labelNoun>
+    <description>Attack boosted by mega demondrug potion.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-5</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+      <stages>
+      <li>
+        <statOffsets>
+          <SharpDamageMultiplier>0.5</SharpDamageMultiplier>
+          <BluntDamageMultiplier>0.4</BluntDamageMultiplier>
+        </statOffsets>
+		</li>
+		</stages>
+  </HediffDef> 
+
+  <ThingDef ParentName="MakeableDrugBase">
+    <defName>MHMegaDemondrug</defName>
+    <label>mega demondrug</label>
+    <description>Boosts your attack power even more than a regular Demondrug.</description>
+	<descriptionHyperlinks>
+      <HediffDef>MHMegaDemondrug</HediffDef>
+	  </descriptionHyperlinks>
+    <graphicData>
+      <texPath>MegaDemondrug</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+			<WorkToMake>800</WorkToMake>
+			<MarketValue>1300</MarketValue>
+			<Mass>0.2</Mass>
+			<Nutrition>0.05</Nutrition>
+    </statBases>
+	<costList>
+      <MHDemondrug>1</MHDemondrug>
+      <NourishingExtract>20</NourishingExtract>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      
+      <skillRequirements>
+        <Crafting>7</Crafting>
+        <Intellectual>7</Intellectual>	
+	</skillRequirements>
+	</recipeMaker>
+
+	
+	<techLevel>Medieval</techLevel>
+    <ingestible>
+	<foodType>Fluid, Processed</foodType>
+			<drugCategory>Medical</drugCategory>
+	<outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>MHMegaDemondrug</hediffDef>
+          <severity>0.75</severity>
+        </li>
+	</outcomeDoers>	
+	</ingestible>	
+	<comps>
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<minToleranceToAddict>0.2</minToleranceToAddict>
+				<existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+				<needLevelOffset>0.1</needLevelOffset>
+				<isCombatEnhancingDrug>true</isCombatEnhancingDrug>
+				<listOrder>2998</listOrder>
+				<overdoseSeverityOffset>
+					<min>0.18</min>
+					<max>0.35</max>
+				</overdoseSeverityOffset>
+				<largeOverdoseChance>0</largeOverdoseChance>
+			</li>
+		</comps>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+  </ThingDef> 
+ 
+   <RecipeDef>
+    <defName>Extract_Nourishment</defName>
+    <label>extract nourishing extract from monster parts</label>
+    <description>Extract nourishing extract from certain large monster parts.</description>
+    <jobString>Extracting from monster parts.</jobString>
+    <!-- <effectWorking>Cremate</effectWorking> -->
+    <!-- <soundWorking>Recipe_Cremate</soundWorking> -->
+    <workAmount>500</workAmount>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+	  <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Leather_Paolumu</li>
+			<li>Leather_Odogaron</li>
+			<li>Leather_Dodogama</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+        <thingDefs>
+            <li>Leather_Paolumu</li>
+			<li>Leather_Odogaron</li>
+			<li>Leather_Dodogama</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <NourishingExtract>5</NourishingExtract>
+    </products>
+  </RecipeDef>
+ 
+</Defs>

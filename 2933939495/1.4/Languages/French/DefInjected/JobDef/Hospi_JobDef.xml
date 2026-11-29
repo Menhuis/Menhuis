@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<CharmGuest.reportString>essaie de recruter TargetA.</CharmGuest.reportString>
+<GuestImproveRelationship.reportString>essaie d'améliorer les relations avec la faction de TargetA.</GuestImproveRelationship.reportString>
+<BuyItem.reportString>achète TargetA.</BuyItem.reportString>
+<BrowseItems.reportString>regarde les marchandises.</BrowseItems.reportString>
+<ClaimGuestBed.reportString>revendique le lit.</ClaimGuestBed.reportString>
+<VendingMachine_EmptyVendingMachine.reportString>vide le distributeur automatique.</VendingMachine_EmptyVendingMachine.reportString>
+<ScroungeFood.reportString>récupère de la nourriture dans TargetA.</ScroungeFood.reportString>
+<SwipeFood.reportString>vole la nourriture de TargetA.</SwipeFood.reportString>
+
+
+</LanguageData>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Hero's Party Visit — fires only at very high goodwill (>= 75) with the
+    Adventurer's Guild and only when the canonical Hero, Guild Master, and
+    enough S-rank companions are alive in the roster. Rare prestige milestone.
+  -->
+  <!--
+    NOTE: as with GuildFaction_RecruitmentDuel, the storyteller never selects
+    this incident on its own (GiveQuest + Map_PlayerHome is not in any random
+    pool). Cadence is owned by
+    GuildHeroVisitGameComponent.TickVisitScheduler, which offers a visit every
+    25-45 days after day 30, gated by IncidentWorker.CanFireNow.
+  -->
+  <IncidentDef>
+    <defName>GuildFaction_HeroVisit</defName>
+    <label>hero's visit</label>
+    <category>GiveQuest</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>GuildFactionAddon.IncidentWorker_GuildHeroVisit</workerClass>
+    <baseChance>0.35</baseChance>
+    <minRefireDays>30</minRefireDays>
+    <earliestDay>30</earliestDay>
+    <pointsScaleable>false</pointsScaleable>
+  </IncidentDef>
+
+  <QuestScriptDef>
+    <defName>GuildFaction_HeroVisitQuestScript</defName>
+    <label>hero's visit</label>
+    <isRootSpecial>true</isRootSpecial>
+    <autoAccept>false</autoAccept>
+    <expireDaysRange>3~3</expireDaysRange>
+    <defaultChallengeRating>4</defaultChallengeRating>
+    <root Class="QuestNode_Sequence">
+      <nodes />
+    </root>
+  </QuestScriptDef>
+
+</Defs>

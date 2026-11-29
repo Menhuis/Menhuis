@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN:
+  <li>questDescription->Nesting dinosaurs have set up near [map_definite]! They will remain until their eggs hatch. You can ignore them, hunt them, or sneak in to steal fertilized eggs!</li>
+-->
+<OpportunitySite_NestingSite.questDescriptionRules.rulesStrings>
+  <li>questDescription->Une nidification de dinosaures s'est installée près de [map_definite] ! Ils y resteront jusqu'à l'éclosion de leurs œufs. Vous pouvez les ignorer, les chasser ou vous faufiler pour voler les œufs fécondés !</li>
+</OpportunitySite_NestingSite.questDescriptionRules.rulesStrings>
+<!-- EN:
+  <li>questName->Dinosaur Nesting Site</li>
+-->
+<OpportunitySite_NestingSite.questNameRules.rulesStrings>
+  <li>questName->Site de nidification de dinosaures</li>
+</OpportunitySite_NestingSite.questNameRules.rulesStrings>
+<!-- EN: Quest expired: [resolvedQuestName] -->
+<OpportunitySite_NestingSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_NestingSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+<!-- EN: The dinosaurs have moved on from the nesting site. The quest [resolvedQuestName] has expired. -->
+<OpportunitySite_NestingSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Les dinosaures ont quitté le site de nidification. La quête [resolvedQuestName] a expiré.</OpportunitySite_NestingSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+
+</LanguageData>

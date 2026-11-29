@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: make wet clay clumps -->
+<VBY_MakeClumpsFromClay_Base.label>fabriquer de l'argile humide</VBY_MakeClumpsFromClay_Base.label>
+<!-- EN: Make wet clay clumps from mud and haygrass.\n\nMakes 20 clumps of wet clay. -->
+<VBY_MakeClumpsFromClay_Base.description>Fabrique de l'argile humide avec de la boue et du foin.\n\nPermet d'obtenir 20 d'argile humide.</VBY_MakeClumpsFromClay_Base.description>
+<!-- EN: Making wet clay clumps. -->
+<VBY_MakeClumpsFromClay_Base.jobString>fabrique l'argile humide.</VBY_MakeClumpsFromClay_Base.jobString>
+
+<!-- EN: make fired adobe blocks -->
+<VBYMake_FiredAdobe.label>fabriquer des blocs d'adobe</VBYMake_FiredAdobe.label>
+<!-- EN: Fires wet clay paste into usable adobe blocks.\n\nMakes 20 bricks. -->
+<VBYMake_FiredAdobe.description>Cuire de l'argile humide pour en faire des blocs d'adobe utilisables.\n\nPermet de fabriquer 20 blocs d'adobe.</VBYMake_FiredAdobe.description>
+<!-- EN: Cutting stone blocks from chunk. -->
+<VBYMake_FiredAdobe.jobString>fabrique les blocs d'adobe.</VBYMake_FiredAdobe.jobString>
+
+
+<!-- EN: weave five haycloths -->
+<VBY_HayclothRecipe.label>tisser du tissefoin x5</VBY_HayclothRecipe.label>
+<!-- EN: weave haycloth from hay. \n\nMakes 5 haycloth. -->
+<VBY_HayclothRecipe.description>Tisser du foin en tissefoin.\n\nPermet de fabriquer 5 tissefoins.</VBY_HayclothRecipe.description>
+<!-- EN: weaving fabric. -->
+<VBY_HayclothRecipe.jobString>tisse le tissefoin.</VBY_HayclothRecipe.jobString>
+
+<!-- EN: weave twenty haycloths -->
+<VBY_HayclothRecipeBulk.label>tisser du tissefoin x20</VBY_HayclothRecipeBulk.label>
+<!-- EN: weave haycloth from hay. \n\nMakes 20 haycloth. -->
+<VBY_HayclothRecipeBulk.description>Tisser du foin en tissefoin.\n\nPermet de fabriquer 20 tissefoins.</VBY_HayclothRecipeBulk.description>
+<!-- EN: weaving fabric. -->
+<VBY_HayclothRecipeBulk.jobString>tisse le tissefoin.</VBY_HayclothRecipeBulk.jobString>
+
+
+<!-- EN: make throwing rocks -->
+<VBY_Make_ThrowingRocks.label>fabriquer des pierres de lancer</VBY_Make_ThrowingRocks.label>
+<!-- EN: Filter through chunks of rock for proper sized throwing rocks. -->
+<VBY_Make_ThrowingRocks.description>Trier les morceaux de roches pour obtenir des pierres de lancer de taille appropriée.</VBY_Make_ThrowingRocks.description>
+<!-- EN: Collecting throwing rocks. -->
+<VBY_Make_ThrowingRocks.jobString>fabrique les pierres de lancer.</VBY_Make_ThrowingRocks.jobString>
+
+
+</LanguageData>

@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Mint Gear Menu (Experimental) -->
+<Mint.GearMenu>Mint Gear Menu (Expérimental)</Mint.GearMenu>
+<!-- EN: Main button visible -->
+<Mint.GearMenuVisible>Bouton principal visible</Mint.GearMenuVisible>
+<!-- EN: Activate a button to open a gear management menu which allows you to drag and drop available gear onto any pawn -->
+<Mint.GearMenuDesc>Activer un bouton pour ouvrir un menu de gestion des équipements qui vous permet de glisser et déposer les équipements disponibles sur n'importe quel colon</Mint.GearMenuDesc>
+<!-- EN: Setup -->
+<Mint.Setup>Configurer</Mint.Setup>
+<!-- EN: Mint Assign Menu -->
+<Mint.AssignMenu>Attribuer Mint Menu</Mint.AssignMenu>
+<!-- EN: Replace the default assign menu with a mint version -->
+<Mint.AssignMenuDesc>Remplacer le menu d'affectation par défaut par Mint Menu</Mint.AssignMenuDesc>
+<!-- EN: Can't equip while downed -->
+<MessageCantEquipWhileDowned>On ne peut pas s'équiper quand on est à terre</MessageCantEquipWhileDowned>
+<!-- EN: Show mint bills main button -->
+<Mint.ShowMintBillsButton>Afficher Mint Menu barre du bas</Mint.ShowMintBillsButton>
+<!-- EN: Show the mint bills button on the main tabs list along the bottom of the screen -->
+<Mint.ShowMintBillsButtonTip>Afficher le bouton "Mint Menu" dans la liste des onglets principaux en bas de l'écran.</Mint.ShowMintBillsButtonTip>
+<!-- EN: Open the mint plant menu instead of vanilla drop down, if disabled you can ctrl click to open the mint menu instead -->
+<ReplacePlantMenuTip>Ouvrir le menu Mint Menu au lieu du menu déroulant de la vanilla, si désactivé, vous pouvez faire un Ctrl-Clic pour ouvrir Mint Menu à la place.</ReplacePlantMenuTip>
+<!-- EN: Show work to make icons -->
+<Mint.ShowBillWorkIcons>Montrer le travail pour faire des icônes</Mint.ShowBillWorkIcons>
+<!-- EN: Show ingredient icons -->
+<Mint.ShowBillIngredientIcons>Afficher les icônes des ingrédients</Mint.ShowBillIngredientIcons>
+<!-- EN: Confirm delete clone -->
+<Mint.ConfirmDeleteTemplate>Confirmer la suppression du clone</Mint.ConfirmDeleteTemplate>
+<!-- EN: Rename -->
+<Mint.RenameTemplateTip>Renommer</Mint.RenameTemplateTip>
+<!-- EN: Clones -->
+<Mint.Clones>Dupliquer</Mint.Clones>
+<!-- EN: Bills -->
+<Mint.Bills>Tâches</Mint.Bills>
+<!-- EN: Paste bill stack to table -->
+<Mint.PasteTemplateTip>Coller la liste des projets dans les tâches</Mint.PasteTemplateTip>
+<!-- EN: Clone Bills -->
+<Mint.CloneBills>Dupliquer</Mint.CloneBills>
+<!-- EN: Delete Template -->
+<Mint.DeleteTemplate>Supprimer</Mint.DeleteTemplate>
+<!-- EN: Clone the bill stack from this worktable -->
+<Mint.CloneWorktable>Dupliquer la liste des projets de cet atelier</Mint.CloneWorktable>
+<!-- EN: Select a bench to add a bill -->
+<Mint.SelectABenchToAddBills>Sélectionner un atelier pour ajouter un projet</Mint.SelectABenchToAddBills>
+<!-- EN: Close on select -->
+<AutoCloseArchitect>Fermer la sélection</AutoCloseArchitect>
+<!-- EN: Closes the architect menu when a designator is selected -->
+<AutoCloseArchitectDesc>Ferme le menu architecte lorsqu'un désignateur est sélectionné.</AutoCloseArchitectDesc>
+<!-- EN: Research Queue - Drag to order -->
+<ResearchQueueTip>File d'attente Recherche - Glisser pour commander</ResearchQueueTip>
+<!-- EN: Queue -->
+<QueueResearchProj>File d'attente</QueueResearchProj>
+<!-- EN: Enable Resource pinning -->
+<EnablePinningResources>Activer épingler ressource</EnablePinningResources>
+<!-- EN: Ctrl click on things in the resource readout to pin them to the top (category mode only) -->
+<EnablePinningResourcesTip>Ctrl clic sur les éléments de la ressource affichée pour les placer en haut de la liste (mode catégorie uniquement)</EnablePinningResourcesTip>
+<!-- EN: Hide resource readout -->
+<ShowHideResourceList>Cacher affichage ressources</ShowHideResourceList>
+<!-- EN: Hide the resource readout on the left of the screen -->
+<ShowHideResourceListTip>Cacher l'affichage des ressources à gauche de l'écran</ShowHideResourceListTip>
+<!-- EN: Drag\n&\nDrop -->
+<dragdropdes>Glisser\n&amp;\nDéposer</dragdropdes>
+<!-- EN: Mint Plant Menu -->
+<ReplacePlantMenu>Menu Icônes Plantes</ReplacePlantMenu>
+<!-- EN: Research Completion Mode -->
+<ResearchCompletionMode>Recherche terminée</ResearchCompletionMode>
+<!-- EN: Support Links -->
+<MintHelpLinks>Liens de Support</MintHelpLinks>
+<!-- EN: Dubs Mods Discord -->
+<MintDiscord>Discord Mods Dubs</MintDiscord>
+<!-- EN: Research project requirements are not met -->
+<ProjectStalled>Les exigences du projet de recherche ne sont pas respectées</ProjectStalled>
+<!-- EN: Project stopped -->
+<ProjectStopped>Recherche arrêté</ProjectStopped>
+<!-- EN: Mint Menus Wiki -->
+<MintWiki>Menus Wiki Mint</MintWiki>
+<!-- EN: Add buttons using the Mint build menu (ctrl click architect menu) -->
+<SetButtonsFromBuildo>Ajouter des boutons à l'aide du menu de construction Mint (ctrl clic sur le menu architecte)</SetButtonsFromBuildo>
+<!-- EN: Searchable words include:\n\nAny words in bill labels or product labels e.g. pants\n\nStuff catagories e.g. leather\n\nBody part groups e.g. head\n\nTags e.g. industrial\n\nLayers e.g. overhead -->
+<BillSearchTip>Les mots consultables comprennent:\n\nTous les mots dans les étiquettes notes produits, ex. un pantalon\n\nCatégories d'objets, ex. cuir\n\nGroupes de parties du corps, par ex. tête\n\nTags, ex. industriel\n\nCouches, ex. plafond</BillSearchTip>
+<!-- EN: No Active Project -->
+<NoActiveProject>Aucune recherche sélectionnée</NoActiveProject>
+<!-- EN: Target Project: {0} -->
+<TargetProject>Recherche cible: {0}</TargetProject>
+<!-- EN: Click designators in the architect menu to add them to the wheel\nDrag and drop to arrange in the wheel -->
+<MintWheelEditMode>Cliquer sur les désignateurs dans le menu de l'architecte pour les ajouter à la roue.\nGlisser-déposer pour les ajouter à la roue</MintWheelEditMode>
+<!-- EN: Mint Wheel {0}/{1} Ctrl+Click to assign -->
+<MintWheelDesc>Mint Roue {0}/{1} Ctrl + Clic pour assigner</MintWheelDesc>
+<!-- EN: Mint Wheel Menu -->
+<MintWheelMenu>Menu Icône Roue</MintWheelMenu>
+<!-- EN: Mint Wheel on right click -->
+<MintWheelonrightclick>Menu Roue sur clic droit</MintWheelonrightclick>
+<!-- EN: Open the Mint wheel on right click instead of opening the architect menu -->
+<MintWheelRightClickDesc>Ouvrir Icône Roue sur un clic droit au lieu d'ouvrir le menu d'architecte</MintWheelRightClickDesc>
+<!-- EN: Mint wheel -->
+<MintWheel>Mint roue</MintWheel>
+<!-- EN: Build menu -->
+<MintBuildMenu>Menu Construction</MintBuildMenu>
+<!-- EN: Auto focus search box -->
+<AutoFocusSearch>Zone de recherche mise au point auto</AutoFocusSearch>
+<!-- EN: Automatically focus the search box to start typing each time the build menu is opened -->
+<AutoFocusSearchDesc>Concentrer automatiquement la zone de recherche pour commencer à taper chaque fois que le menu de construction est ouvert</AutoFocusSearchDesc>
+<!-- EN: Override architect tab -->
+<OverrideArchitectTab>Remplacer l'onglet architecte</OverrideArchitectTab>
+<!-- EN: Make the mint build menu the default architect tab (hold ctrl for default) -->
+<OverrideArchitectTabDesc>Faire du menu de construction l'onglet par défaut de architecte (maintener la touche ctrl pour la valeur par défaut)</OverrideArchitectTabDesc>
+<!-- EN: Research -->
+<ResearchMenu>Menu Recherche</ResearchMenu>
+<!-- EN: List width -->
+<MintListWidth>Largeur de la liste</MintListWidth>
+<!-- EN: Override research tab -->
+<OverrideResearchTab>Remplacer l'onglet de recherche</OverrideResearchTab>
+<!-- EN: Make the mint research menu the default research tab (hold ctrl for default) -->
+<OverrideResearchTabDesc>Faire du menu de recherche Mint l'onglet de recherche par défaut (maintener la touche Ctrl pour la valeur par défaut)</OverrideResearchTabDesc>
+<!-- EN: Unlocks Things -->
+<UnlockedThings>Débloquer les choses</UnlockedThings>
+<!-- EN: Hide finished research projects -->
+<HideFinishedProjects>Masquer recherche terminée</HideFinishedProjects>
+<!-- EN: Hide locked research projects -->
+<HideLockedProjects>Masquer recherche verrouillée</HideLockedProjects>
+<!-- EN: Pinned -->
+<PinnedRes>Epinglé</PinnedRes>
+<!-- EN: Mint Resource Readout -->
+<MintResourceReadout>Lecture données Mint</MintResourceReadout>
+<!-- EN: Extras -->
+<MintExperimental>Extras </MintExperimental>
+<!-- EN: Auto project step -->
+<Autoprojectstep>Étape de projet automatique</Autoprojectstep>
+<!-- EN: Automatically start the next research project step to complete the target project -->
+<AutoprojectstepDesc>Lancer automatiquement la prochaine étape du projet de recherche pour terminer le projet cible</AutoprojectstepDesc>
+<!-- EN: Bills -->
+<MintBills>Menu Tâches :</MintBills>
+<!-- EN: List Width -->
+<ListWidth>Largeur de liste</ListWidth>
+<!-- EN: Row Height -->
+<RowHeight>Hauteur de ligne</RowHeight>
+<!-- EN: Infocard Width -->
+<InfocardWidth>Largeur liste information</InfocardWidth>
+<!-- EN: Top Offset -->
+<TopOffset>Décalage supérieur</TopOffset>
+<!-- EN: Max Height -->
+<MaxHeight>Hauteur maximum</MaxHeight>
+<!-- EN: Plants -->
+<MintPlants>Menu Plantes :</MintPlants>
+<!-- EN: Box Width -->
+<BoxSizeX>Largeur icône</BoxSizeX>
+<!-- EN: Box Height -->
+<BoxSizeY>Hauteur icône</BoxSizeY>
+<!-- EN: Reset All -->
+<MintResetAll>Réinitialiser</MintResetAll>
+
+
+</LanguageData>

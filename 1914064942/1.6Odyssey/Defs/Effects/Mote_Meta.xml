@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef ParentName="MoteBase">
+		<defName>VCEF_Mote_FishingRod_MechAncient</defName>
+		<thingClass>MoteAttached</thingClass>
+		<altitudeLayer>Pawn</altitudeLayer>
+		<drawOffscreen>true</drawOffscreen>
+		<mote>
+			<updateOffsetToMatchTargetRotation>True</updateOffsetToMatchTargetRotation>
+			<solidTime>600</solidTime>
+			<rotateTowardsTarget>true</rotateTowardsTarget>
+			<yFightingOffsetScalar01>0</yFightingOffsetScalar01>
+		</mote>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Mote/Odyssey/VCEF_FishingPole_Mech</texPath>
+		</graphicData>
+	</ThingDef>
+	<ThingDef ParentName="MoteBase">
+		<defName>VCEF_Mote_FishingRod_MechNew</defName>
+		<thingClass>MoteAttached</thingClass>
+		<altitudeLayer>Pawn</altitudeLayer>
+		<drawOffscreen>true</drawOffscreen>
+		<mote>
+			<updateOffsetToMatchTargetRotation>True</updateOffsetToMatchTargetRotation>
+			<solidTime>600</solidTime>
+			<rotateTowardsTarget>true</rotateTowardsTarget>
+			<yFightingOffsetScalar01>0</yFightingOffsetScalar01>
+		</mote>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Mote/Odyssey/VCEF_FishingPole_MechNew</texPath>
+		</graphicData>
+	</ThingDef>
+</Defs>

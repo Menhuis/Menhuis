@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<RomanceOnTheRim_Interaction_Kiss.label>Embrasser</RomanceOnTheRim_Interaction_Kiss.label>
+<RomanceOnTheRim_Interaction_Kiss.logRulesInitiator.rulesStrings>
+    <li>r_interaction(Kiss_type==Common)->[common_desc].</li>
+    <li>r_interaction(Kiss_type==Romantic)->[romantic_desc].</li>
+    <li>common_desc->[INITIATOR_nameDef] a embrassé [RECIPIENT_nameDef] chaleureusement</li>
+    <li>common_desc->[INITIATOR_nameDef] a donné un doux baiser à [RECIPIENT_nameDef]</li>
+    <li>common_desc->[INITIATOR_nameDef] a embrassé [RECIPIENT_nameDef] sur la joue</li>
+    <li>common_desc->[INITIATOR_nameDef] a embrassé [RECIPIENT_nameDef] sur le front</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a embrassé langoureusement [RECIPIENT_nameDef]</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a échangé un baiser papillon avec [RECIPIENT_nameDef]</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a pris [RECIPIENT_nameDef] dans ses bras et lui a donné un bisou</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a fait une moue et a donné à [RECIPIENT_nameDef] un gros bisou</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a serré [RECIPIENT_nameDef] contre [INITIATOR_objective] pendant que ses mains se baladaient sur [RECIPIENT_objective]</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a respiré le parfum de [RECIPIENT_nameDef] avec avidité</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a attrapé la lèvre inférieure de [RECIPIENT_nameDef] et l'a mordillée légèrement</li>
+</RomanceOnTheRim_Interaction_Kiss.logRulesInitiator.rulesStrings>
+<RomanceOnTheRim_Interaction_Kiss.logRulesRecipient.rulesStrings>
+    <li>r_interaction(Kiss_type==Common)->[common_desc], [common_reaction].</li>
+    <li>r_interaction(Kiss_type==Romantic)->[romantic_desc], [romantic_reaction].</li>
+    <li>common_desc->[INITIATOR_nameDef] a embrassé [RECIPIENT_nameDef] chaleureusement</li>
+    <li>common_desc->[INITIATOR_nameDef] a donné un doux baiser à [RECIPIENT_nameDef]</li>
+    <li>common_desc->[INITIATOR_nameDef] a embrassé [RECIPIENT_nameDef] sur la joue</li>
+    <li>common_desc->[INITIATOR_nameDef] a embrassé [RECIPIENT_nameDef] sur le front</li>
+    <li>common_reaction->le cœur de [RECIPIENT_nameDef] s'est mis à battre la chamade</li>
+    <li>common_reaction->les doigts de [RECIPIENT_nameDef] se sont noués dans les cheveux de [INITIATOR_nameDef]</li>
+    <li>common_reaction->[RECIPIENT_nameDef] a respiré son parfum distinctif</li>
+    <li>common_reaction->[RECIPIENT_nameDef] a entendu son cœur battre plus vite</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a embrassé langoureusement [RECIPIENT_nameDef]</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a échangé un baiser papillon avec [RECIPIENT_nameDef]</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a pris [RECIPIENT_nameDef] dans ses bras et lui a donné un bisou</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a fait une moue et a donné à [RECIPIENT_nameDef] un gros bisou</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a serré [RECIPIENT_nameDef] contre [INITIATOR_objective] pendant que ses mains se baladaient sur [RECIPIENT_objective]</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a respiré le parfum de [RECIPIENT_nameDef] avec gourmandise</li>
+    <li>romantic_desc->[INITIATOR_nameDef] a attrapé la lèvre inférieure de [RECIPIENT_nameDef] et l'a mordillée légèrement</li>
+    <li>romantic_reaction->jusqu'à ce que [RECIPIENT_nameDef] ne puisse plus respirer et qu'[INITIATOR_pronoun] repousse [RECIPIENT_nameDef] doucement</li>
+    <li>romantic_reaction->[RECIPIENT_nameDef] lui a rendu avec passion</li>
+    <li>romantic_reaction->[RECIPIENT_nameDef] a recroquevillé ses orteils</li>
+    <li>romantic_reaction->le cœur de [RECIPIENT_nameDef] a fondu</li>
+    <li>romantic_reaction->le cœur de [RECIPIENT_nameDef] bat de manière incontrôlée</li>
+    <li>romantic_reaction->a laissé les genoux de [RECIPIENT_nameDef] tremblant, et [RECIPIENT_pronoun] s'est effondré(e) dans ses bras</li>
+    <li>romantic_reaction->[RECIPIENT_nameDef] se lèche les lèvres avec satisfaction</li>
+</RomanceOnTheRim_Interaction_Kiss.logRulesRecipient.rulesStrings>
+
+
+<RomanceOnTheRim_Interaction_PillowTalk.label>Conversation sur l'oreiller</RomanceOnTheRim_Interaction_PillowTalk.label>
+<RomanceOnTheRim_Interaction_PillowTalk.logRulesInitiator.rulesStrings>
+    <li>r_interaction->[gesture_desc]. [action_desc], [reaction_desc].</li>
+    <li>r_interaction(p=0.5)->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont eu une conversation sur l'oreiller à propos [TalkTopicAny].</li>
+    <li>gesture_desc->[INITIATOR_nameDef] a appuyé sa tête contre [RECIPIENT_nameDef]</li>
+    <li>gesture_desc->[INITIATOR_nameDef] a glissé sa cuisse sur celle de [RECIPIENT_nameDef]'s</li>
+    <li>gesture_desc->[INITIATOR_nameDef] a remonté la couverture</li>
+    <li>gesture_desc->[INITIATOR_nameDef] s'est retourné(e) dans le lit</li>
+    <li>gesture_desc->[INITIATOR_nameDef] a serré [RECIPIENT_nameDef] contre [INITIATOR_objective]</li>
+    <li>gesture_desc->[INITIATOR_nameDef] a caressé les cheveux de [RECIPIENT_nameDef]</li>
+    <li>gesture_desc->[INITIATOR_nameDef] et [RECIPIENT_nameDef] s'étirent et regardent le plafond</li>
+    <li>action_desc->[INITIATOR_pronoun] a posé des questions sur l'enfance de [RECIPIENT_nameDef]</li>
+    <li>action_desc->[INITIATOR_pronoun] a commencé à se plaindre de son travail d'aujourd'hui</li>
+    <li>action_desc->[INITIATOR_pronoun] était curieux de connaître les rêves de [RECIPIENT_nameDef]</li>
+    <li>action_desc->[INITIATOR_pronoun] a raconté une blague à [RECIPIENT_nameDef]</li>
+    <li>action_desc->[INITIATOR_pronoun] s'est confié(e) à [RECIPIENT_nameDef] au sujet de son passé</li>
+    <li>action_desc->[INITIATOR_pronoun] a demandé à [RECIPIENT_nameDef] pourquoi [RECIPIENT_pronoun] l'aimait</li>
+    <li>action_desc->[INITIATOR_pronoun] a partagé un moment d'amour avec [RECIPIENT_nameDef]</li>
+    <li>reaction_desc->ce qui a laissé [RECIPIENT_nameDef] dans une profonde réflexion</li>
+    <li>reaction_desc->[RECIPIENT_nameDef] a fixé son regard sur [INITIATOR_objective]</li>
+    <li>reaction_desc->mais [RECIPIENT_nameDef] semble dormir</li>
+    <li>reaction_desc->[RECIPIENT_nameDef] a écouté attentivement et a fait part de ses réflexions</li>
+    <li>reaction_desc->et [RECIPIENT_nameDef] lui a chuchoté à l'oreille</li>
+    <li>reaction_desc->[RECIPIENT_nameDef] a cligné des yeux et lui a raconté son histoire</li>
+</RomanceOnTheRim_Interaction_PillowTalk.logRulesInitiator.rulesStrings>
+
+
+<RomanceOnTheRim_Interaction_GetJoyTogether.label>La joie de vivre ensemble</RomanceOnTheRim_Interaction_GetJoyTogether.label>
+<RomanceOnTheRim_Interaction_GetJoyTogether.logRulesInitiator.rulesStrings>
+    <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont eu des loisirs ensemble.</li>
+    <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont profité de leur temps libre.</li>
+    <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont pris le temps de jouer ensemble.</li>
+</RomanceOnTheRim_Interaction_GetJoyTogether.logRulesInitiator.rulesStrings>
+
+
+<RomanceOnTheRim_Interaction_MusicPerformance.label>Spectacle musical</RomanceOnTheRim_Interaction_MusicPerformance.label>
+<RomanceOnTheRim_Interaction_MusicPerformance.logRulesInitiator.rulesStrings>
+    <li>r_interaction->[performance_desc].</li>
+    <li>performance_desc->[INITIATOR_nameDef] a recréé quelques vieux tubes pour [RECIPIENT_nameDef]</li>
+    <li>performance_desc->[INITIATOR_nameDef] a joué un air de sa ville natale pour [RECIPIENT_nameDef]</li>
+    <li>performance_desc->[INITIATOR_nameDef] a partagé ses chansons préférées avec [RECIPIENT_nameDef]</li>
+    <li>performance_desc->[INITIATOR_nameDef] a joué une mélodie de ses rêves pour [RECIPIENT_nameDef]</li>
+    <li>performance_desc->[INITIATOR_nameDef] a donné une sérénade à [RECIPIENT_nameDef]</li>
+    <li>performance_desc->[INITIATOR_nameDef] a joué un solo improvisé pour [RECIPIENT_nameDef]</li>
+</RomanceOnTheRim_Interaction_MusicPerformance.logRulesInitiator.rulesStrings>
+<RomanceOnTheRim_Interaction_MusicPerformance.logRulesRecipient.rulesStrings>
+    <li>r_interaction->[performance_desc], [reaction_desc].</li>
+    <li>performance_desc->[INITIATOR_nameDef] a recréé quelques vieux tubes pour [RECIPIENT_nameDef]</li>
+    <li>performance_desc->[INITIATOR_nameDef] a joué un air de sa ville natale pour [RECIPIENT_nameDef]</li>
+    <li>performance_desc->[INITIATOR_nameDef] a partagé ses chansons préférées avec [RECIPIENT_nameDef]</li>
+    <li>performance_desc->[INITIATOR_nameDef] a joué une mélodie de ses rêves pour [RECIPIENT_nameDef]</li>
+    <li>performance_desc->[INITIATOR_nameDef] a donné une sérénade à [RECIPIENT_nameDef]</li>
+    <li>performance_desc->[INITIATOR_nameDef] a joué un solo improvisé pour [RECIPIENT_nameDef]</li>
+    <li>reaction_desc->[RECIPIENT_nameDef] a fermé ses yeux et a écouté en silence</li>
+    <li>reaction_desc->[RECIPIENT_nameDef] a regardé passionnément le visage de [INITIATOR_nameDef]</li>
+    <li>reaction_desc->[RECIPIENT_nameDef] a fredonné tendrement</li>
+    <li>reaction_desc->[RECIPIENT_nameDef] a battu la mesure avec ses doigts à côté</li>
+    <li>reaction_desc->[RECIPIENT_nameDef] s'est enivré(e) de la mélodie</li>
+    <li>reaction_desc->[RECIPIENT_nameDef] a été profondément ému(e)</li>
+</RomanceOnTheRim_Interaction_MusicPerformance.logRulesRecipient.rulesStrings>
+
+
+<RomanceOnTheRim_Interaction_SkygazeTogether.label>Regarde les étoiles</RomanceOnTheRim_Interaction_SkygazeTogether.label>
+<RomanceOnTheRim_Interaction_SkygazeTogether.logRulesInitiator.rulesStrings>
+    <li>r_interaction(Happen_time==Day)->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont contemplé [day_object], [day_desc].</li>
+    <li>r_interaction(Happen_time==Night)->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont regardé [night_object], [night_desc].</li>
+    <li>day_object->les nuages</li>
+    <li>day_object->le ciel</li>
+    <li>night_object->les étoiles</li>
+    <li>night_object->le ciel nocturne</li>
+    <li>night_object->le ciel étoilé</li>
+    <li>day_desc->tandis qu'une brise fraîche soufflait dans leurs cheveux</li>
+    <li>day_desc->tandis que le soleil les réchauffait doucement</li>
+    <li>day_desc->tandis que le soleil embrassait les nuages pour leur donner une teinte enivrante</li>
+    <li>day_desc->lavant leurs âmes de sa clarté</li>
+    <li>day_desc->en respirant le parfum de la terre</li>
+    <li>day_desc(p=1.5)->en divaguant [TalkTopicAny]</li>
+    <li>night_desc->tandis que des météorites volaient au bout de leurs doigts</li>
+    <li>night_desc->alors que la lune planait au-dessus d'eux en silence</li>
+    <li>night_desc->en bavardant sur les affaires des autres colons</li>
+    <li>night_desc->pour abandonner les pressions quotidiennes dans une nuit éternelle</li>
+    <li>night_desc->et ont partagé les mythologies des constellations</li>
+    <li>night_desc(p=1.5)->en divaguant [TalkTopicLight]</li>
+</RomanceOnTheRim_Interaction_SkygazeTogether.logRulesInitiator.rulesStrings>
+
+
+</LanguageData>

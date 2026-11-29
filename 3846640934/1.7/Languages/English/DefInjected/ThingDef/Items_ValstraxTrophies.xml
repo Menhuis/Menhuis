@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxSpineShell.label>Valstrax Spineshell</GCF_ValstraxSpineShell.label>
+  <GCF_ValstraxSpineShell.description>A Valstrax shell used to protect its back. Its sharp, glittering points look like sharpened blades.</GCF_ValstraxSpineShell.description>
+  <GCF_ValstraxLancewing.label>Valstrax Lancewing</GCF_ValstraxLancewing.label>
+  <GCF_ValstraxLancewing.description>A Valstrax wing, capable of infinite subtle variety. Requires special handling to work with.</GCF_ValstraxLancewing.description>
+  <GCF_ValstraxCrimsonOrb.label>Red Dragon Orb</GCF_ValstraxCrimsonOrb.label>
+  <GCF_ValstraxCrimsonOrb.description>The source of evil heavenly omens. Fly fleetly, as a comet 'cross the skies.</GCF_ValstraxCrimsonOrb.description>
+  <GCF_ValstraxIntel.label>Valstrax intel</GCF_ValstraxIntel.label>
+  <GCF_ValstraxIntel.description>An Elder Dragon observation dossier compiled from scorched shells and crimson trails left by Valstrax, pointing toward the Ruined Pinnacle above the clouds.</GCF_ValstraxIntel.description>
+  <GCF_ValstraxIntel.comps.CompUsable.useLabel>Read {0_label}</GCF_ValstraxIntel.comps.CompUsable.useLabel>
+</LanguageData>

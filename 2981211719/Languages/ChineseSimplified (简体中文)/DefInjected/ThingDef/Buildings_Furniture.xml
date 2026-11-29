@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Fish Pile -->
+  <MUS_Fishing_DecorativeA.label>鱼获 鱼堆</MUS_Fishing_DecorativeA.label>
+  <!-- EN: Since the Neolithic Age, fishing has always played an important role in the food production activities of the human world. -->
+  <MUS_Fishing_DecorativeA.description>自新石器时代以来，捕鱼一直在人类世界的粮食生产活动中发挥着重要作用。</MUS_Fishing_DecorativeA.description>
+  
+  <!-- EN: Fish Shelf -->
+  <MUS_Fishing_DecorativeB.label>鱼获 晾晒杆</MUS_Fishing_DecorativeB.label>
+  <!-- EN: The ancients used coarse cloth and hemp as raw materials to make fishing nets by tying them together, which greatly improved their fishing efficiency. -->
+  <MUS_Fishing_DecorativeB.description>古人使用粗布加上麻作为原料，通过捆卷的方法制成鱼网，其捕鱼效率已经大大提高。</MUS_Fishing_DecorativeB.description>
+  
+  <!-- EN: Boat Oars -->
+  <MUS_Fishing_DecorativeC.label>船 船桨</MUS_Fishing_DecorativeC.label>
+  <!-- EN: Boat oars have appeared alongside canoes since the Neolithic Age. -->
+  <MUS_Fishing_DecorativeC.description>自新石器时代以来，船桨就伴随着独木舟一起出现。</MUS_Fishing_DecorativeC.description>
+  
+  <!-- EN: Boat Canoe -->
+  <MUS_Fishing_DecorativeD.label>船 独木舟</MUS_Fishing_DecorativeD.label>
+  <!-- EN: Humans began with canoes, created wooden boats, and today's various types of ships. -->
+  <MUS_Fishing_DecorativeD.description>人类从独木舟开始，创造了木船，以及今天的各种船只。</MUS_Fishing_DecorativeD.description>
+  
+  <!-- EN: Fish Hanging -->
+  <MUS_Fishing_DecorativeE.label>鱼获 吊台</MUS_Fishing_DecorativeE.label>
+  <!-- EN: On Earth, there were at least 12000 species of fish in the ocean. -->
+  <MUS_Fishing_DecorativeE.description>在地球上，海洋中至少有一万两千种鱼类。</MUS_Fishing_DecorativeE.description>
+  
+  <!-- EN: Boat Wooden boat -->
+  <MUS_Fishing_DecorativeF.label>船 小木船</MUS_Fishing_DecorativeF.label>
+  <!-- EN: Adding contact plates on both sides of the canoe and adding lateral supports inside the hull, the initial form of a wooden boat is formed. -->
+  <MUS_Fishing_DecorativeF.description>在独木船两侧增加接触板，并在船体内部增加横向支撑，形成了木船的初始形状。</MUS_Fishing_DecorativeF.description>
+  
+  <!-- EN: Fish Seafood -->
+  <MUS_Fishing_DecorativeG.label>鱼获 海鲜</MUS_Fishing_DecorativeG.label>
+  <!-- EN: Seafood includes fish, shrimp, crabs, shellfish, mollusks, and other categories. -->
+  <MUS_Fishing_DecorativeG.description>海鲜包括鱼、虾、蟹、贝类、软体动物等类别。</MUS_Fishing_DecorativeG.description>
+  
+  <!-- EN: Fish box -->
+  <MUS_Fishing_DecorativeH.label>鱼获 箱子</MUS_Fishing_DecorativeH.label>
+  <!-- EN: The protein content of most fish can reach 18 to 20%, which is higher than the protein content in meat, poultry, eggs, and milk. -->
+  <MUS_Fishing_DecorativeH.description>大多数鱼类的蛋白质含量可达18%至20%，高于肉、禽、蛋和奶中的蛋白质含量。</MUS_Fishing_DecorativeH.description>
+  
+  <!-- EN: Fish specimen Shark head -->
+  <MUS_Fishing_DecorativeI.label>鱼类标本 鲨鱼头</MUS_Fishing_DecorativeI.label>
+  <!-- EN: Sharks have lived on Earth for about 180 million years, and they existed over 300 million years ago. -->
+  <MUS_Fishing_DecorativeI.description>鲨鱼在地球上生活了约1.8亿年，它早在3亿多年前就已经存在。</MUS_Fishing_DecorativeI.description>
+  
+  <!-- EN: Fish specimen Ordinary -->
+  <MUS_Fishing_DecorativeJ.label>鱼类标本 普通</MUS_Fishing_DecorativeJ.label>
+  <!-- EN: Fish are the oldest vertebrates that breathe through their gills, move through their fins, and maintain body balance. -->
+  <MUS_Fishing_DecorativeJ.description>鱼类，是最古老的脊椎动物，以鳃呼吸,用鳍运动并维持身体平衡。</MUS_Fishing_DecorativeJ.description>
+  
+  <!-- EN: Fish specimen Large -->
+  <MUS_Fishing_DecorativeK.label>鱼类标本 大型</MUS_Fishing_DecorativeK.label>
+  <!-- EN: Large fish species play an important role in marine ecosystems, feeding on small fish and other aquatic organisms, and are an important component of the ocean. -->
+  <MUS_Fishing_DecorativeK.description>大型鱼类在海洋生态系统中发挥着重要作用，以小鱼和其他水生生物为食，是海洋中的重要组成部分。</MUS_Fishing_DecorativeK.description>
+  
+  <!-- EN: Fish specimen Tropical -->
+  <MUS_Fishing_DecorativeL.label>鱼类标本 热带</MUS_Fishing_DecorativeL.label>
+  <!-- EN: Tropical fish is a species of fish that is born in tropical waters and has ornamental value. -->
+  <MUS_Fishing_DecorativeL.description>热带鱼是那些生长在热带水域的鱼类，具有观赏价值。</MUS_Fishing_DecorativeL.description>
+  
+  <!-- EN: Fish specimen Rare -->
+  <MUS_Fishing_DecorativeM.label>鱼类标本 珍奇</MUS_Fishing_DecorativeM.label>
+  <!-- EN: From warm waters to the icy seabed, there are various peculiar looking fish species. -->
+  <MUS_Fishing_DecorativeM.description>从温暖的水域到冰冷的海底，有各种奇特的鱼类 。</MUS_Fishing_DecorativeM.description>
+  
+  <!-- EN: Fish specimen special -->
+  <MUS_Fishing_DecorativeN.label>鱼类标本 特殊</MUS_Fishing_DecorativeN.label>
+  <!-- EN: Although they all live in the ocean, nautilus are mollusks, crabs and lobsters are arthropods, and seahorses are fish. -->
+  <MUS_Fishing_DecorativeN.description>虽然都生活在海洋里，但鹦鹉螺是软体动物，螃蟹和龙虾是节肢动物，海马则是鱼类 。</MUS_Fishing_DecorativeN.description>
+  
+  <!--========================= 结构 =============================-->
+  
+  <!-- EN: Tropical style wall -->
+  <MUS_Fishingstyle_wall.label>热带风格墙</MUS_Fishingstyle_wall.label>
+  <!-- EN: Tropical style walls, more aesthetically pleasing but also more fragile than regular walls. -->
+  <MUS_Fishingstyle_wall.description>热带风格的墙壁，比普通墙壁更美观，但也更脆弱 。</MUS_Fishingstyle_wall.description>
+  
+  <!-- EN: Tropical style Column -->
+  <MUS_Fishingstyle_Column.label>热带风格柱</MUS_Fishingstyle_Column.label>
+  <!-- EN: Tropical style columns consume less material but are also more fragile than regular columns. -->
+  <MUS_Fishingstyle_Column.description>热带风格柱，比普通柱消耗材料更少但也更脆弱 。</MUS_Fishingstyle_Column.description>
+  
+  <!-- EN: Tropical style Decorative Column -->
+  <MUS_Fishingstyle_DecorativeColumn.label>热带风格装饰柱</MUS_Fishingstyle_DecorativeColumn.label>
+  <!-- EN: A wall mounted pillar with fish shaped carving. -->
+  <MUS_Fishingstyle_DecorativeColumn.description>一种有鱼型雕刻的贴墙柱子 。</MUS_Fishingstyle_DecorativeColumn.description>
+  
+  <!-- EN: Fish Tank Decorative Column -->
+  <MUS_Fishingstyle_FishTankDecorativeColumn.label>鱼缸装饰柱</MUS_Fishingstyle_FishTankDecorativeColumn.label>
+  <!-- EN: Combination of fish tank and decorative column, illuminated by fluorescent algae. -->
+  <MUS_Fishingstyle_FishTankDecorativeColumn.description>鱼缸和装饰柱的组合，由荧光藻类提供照明。</MUS_Fishingstyle_FishTankDecorativeColumn.description>
+  
+  <!--========================= 桌椅 =============================-->
+
+  <!-- EN: Rattan chair -->
+  <MUS_Fishing_CaneChair.label>藤椅</MUS_Fishing_CaneChair.label>
+  <!-- EN: A rattan chair, comfortable and environmentally friendly. -->
+  <MUS_Fishing_CaneChair.description>一张藤制的椅子，舒适环保 。</MUS_Fishing_CaneChair.description>
+
+  <!-- EN: Rattan sofa -->
+  <MUS_Fishing_CaneBench.label>双人藤椅</MUS_Fishing_CaneBench.label>
+  <!-- EN: A double sofa made of rattan, suitable for placing on the balcony to enjoy the sea breeze. -->
+  <MUS_Fishing_CaneBench.description>一张藤制的双人沙发，适合放在阳台享受海风 。</MUS_Fishing_CaneBench.description>
+  
+  <!-- EN: Rattan Table -->
+  <MUS_Fishing_RattanTable.label>藤桌</MUS_Fishing_RattanTable.label>
+  <!-- EN: A table decorated with a rattan mat for easy cleaning. -->
+  <MUS_Fishing_RattanTable.description>放着张藤席装饰的桌子，方便清洁 。</MUS_Fishing_RattanTable.description>
+ 
+  <!--========================= 衣柜 =============================-->
+ 
+  <!-- EN: Rattan cabinet -->
+  <MUS_Fishing_RattanLowTable.label>藤柜</MUS_Fishing_RattanLowTable.label>
+  <!-- EN: Cabinets woven into various shapes using rattan. -->
+  <MUS_Fishing_RattanLowTable.description>用藤条编制成各种形状的柜子 。</MUS_Fishing_RattanLowTable.description>
+  
+  <!-- EN: Rattan wardrobe -->
+  <MUS_Fishing_RattanCabinet.label>藤衣柜</MUS_Fishing_RattanCabinet.label>
+  <!-- EN: The wardrobe woven with rattan strips emits a plant fragrance that helps with sleep. -->
+  <MUS_Fishing_RattanCabinet.description>用藤条编制的衣柜，散发的这股植物清香有助睡眠 。</MUS_Fishing_RattanCabinet.description>
+  
+  <!--========================= 床 =============================-->
+  
+  <!-- EN: rattan bed -->
+  <MUS_Fishing_RattanBed.label>藤床</MUS_Fishing_RattanBed.label>
+  <!-- EN: A bed covered in rattan mats, although it feels a bit cold to the touch. -->
+  <MUS_Fishing_RattanBed.description>一张铺着藤制席子的床，虽然摸起来有点冷 。</MUS_Fishing_RattanBed.description>
+  
+  <!-- EN: Rattan double bed -->
+  <MUS_Fishing_RattanDoubleBed.label>双人藤床</MUS_Fishing_RattanDoubleBed.label>
+  <!-- EN: A double bed with a rattan mat and a blanket for more comfort. -->
+  <MUS_Fishing_RattanDoubleBed.description>一张铺着藤制席子的双人床，铺了条毯子更加舒适 。</MUS_Fishing_RattanDoubleBed.description>
+  
+  <!--========================= 装饰物 =============================-->
+  
+  <!-- EN: Tropical decoration small -->
+  <MUS_Fishing_Trinketry.label>热带装饰 小</MUS_Fishing_Trinketry.label>
+  <!-- EN: Several tropical flower pots, pineapple baskets, and coconut juice make up your vacation plan. -->
+  <MUS_Fishing_Trinketry.description>几个热带花盆，菠萝果篮和椰子汁，构成你的度假计划 。</MUS_Fishing_Trinketry.description>
+  
+  <!-- EN: Tropical decoration large -->
+  <MUS_Fishing_Potting.label>热带装饰 大</MUS_Fishing_Potting.label>
+  <!-- EN: Tropical potted plants composed of plants such as Fusang and pineapple. -->
+  <MUS_Fishing_Potting.description>扶桑和凤梨等植物组成的热带盆栽 。</MUS_Fishing_Potting.description>
+  
+  <!-- EN: Rattan carpet -->
+  <MUS_Fishing_RattanCarpet.label>藤制地毯</MUS_Fishing_RattanCarpet.label>
+  <!-- EN: A cool and comfortable rattan carpet with fringes on the edges. -->
+  <MUS_Fishing_RattanCarpet.description>一张冰凉舒适的藤条地毯，边缘装饰了些流苏 。</MUS_Fishing_RattanCarpet.description>
+  
+  <!-- EN: Fish Tank -->
+  <MUS_Fishingstyle_FishTank.label>鱼缸</MUS_Fishingstyle_FishTank.label>
+  <!-- EN: Large decorative fish tank, illuminated by fluorescent algae. -->
+  <MUS_Fishingstyle_FishTank.description>大型装饰鱼缸，由荧光藻类提供照明。</MUS_Fishingstyle_FishTank.description>
+  
+  <!-- EN: Small Fish Tank -->
+  <MUS_Fishingstyle_SmallFishTank.label>小型鱼缸</MUS_Fishingstyle_SmallFishTank.label>
+  <!-- EN: Small decorative fish tank, illuminated by fluorescent algae. -->
+  <MUS_Fishingstyle_SmallFishTank.description>小型装饰鱼缸，由荧光藻类提供照明。</MUS_Fishingstyle_SmallFishTank.description>
+  
+</LanguageData>

@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!--base-->
+	<ThingDef Name="sbzArtShelfBase" ParentName="AdaptiveStorageMinifiableBase" Abstract="True">
+		<graphicData>
+			<damageData>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+			</damageData>
+		</graphicData>
+		<rotatable>false</rotatable>
+		<castEdgeShadows>true</castEdgeShadows>
+		<staticSunShadowHeight>0.5</staticSunShadowHeight>
+		<researchPrerequisites>
+			<li>ComplexFurniture</li>
+		</researchPrerequisites>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Woody</li>
+			<li>Stony</li>
+		</stuffCategories>
+		<statBases>
+			<Flammability>1.0</Flammability>
+			<Beauty>10</Beauty>
+		</statBases>
+		<building>
+			<ignoreStoredThingsBeauty>false</ignoreStoredThingsBeauty>
+			<maxItemsInCell>1</maxItemsInCell>
+			<fixedStorageSettings>
+				<filter>
+					<disallowNotEverStorable>true</disallowNotEverStorable>
+					<categories>
+						<li>Foods</li>
+						<li>Manufactured</li>
+						<li>ResourcesRaw</li>
+						<li>Items</li>
+						<li>Weapons</li>
+						<li>Apparel</li>
+					</categories>
+				</filter>
+			</fixedStorageSettings>
+			<defaultStorageSettings>
+				<priority>Preferred</priority>
+			</defaultStorageSettings>
+			<paintable>true</paintable>
+		</building>
+		<tradeability>Sellable</tradeability>
+	</ThingDef>
+
+	<!--round pedestal-->
+	<ThingDef ParentName="sbzArtShelfBase">
+		<defName>sbz_DisplayTable</defName>
+		<label>display case</label>
+		<description>A display case that can showcase a single item. Colonists can admire it like a work of art.</description>
+		<graphicData>
+			<texPath>Things/Building/Storage/Art/sbz_DisplayTable</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(4,4)</drawSize>
+			<drawRotated>false</drawRotated>
+		</graphicData>
+		<uiIconPath>Things/Building/Storage/Art/sbz_DisplayTableUI</uiIconPath>
+		<uiOrder>240</uiOrder>
+		<size>(1,1)</size>
+		<statBases>
+			<MaxHitPoints>50</MaxHitPoints>
+			<Mass>4</Mass>
+			<WorkToBuild>250</WorkToBuild>
+		</statBases>
+		<costStuffCount>10</costStuffCount>
+		<comps>
+			<li Class="CompProperties_Art">
+				<nameMaker>NamerArtFurniture</nameMaker>
+				<descriptionMaker>ArtDescription_Furniture</descriptionMaker>
+				<canBeEnjoyedAsArt>true</canBeEnjoyedAsArt>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<AdaptiveStorage.GraphicsDef>
+		<defName>sbz_DisplayTableASF</defName>
+		<targetDef>sbz_DisplayTable</targetDef>
+		<graphics>
+			<li>
+				<showBaseGraphic>true</showBaseGraphic>
+				<graphicDatas>
+					<li>
+						<texPath>Things/Building/Storage/Art/sbz_DisplayTableLayer</texPath>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>Cutout</shaderType>
+						<drawSize>(4,4)</drawSize>
+						<drawRotated>false</drawRotated>
+						<renderQueue>2945</renderQueue>
+						<altitudeLayer>Item</altitudeLayer>
+						<drawOffset>(0,0.3,0)</drawOffset>
+					</li>
+					<li>
+						<texPath>Things/Building/Storage/Art/sbz_DisplayTableGlass</texPath>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>Transparent</shaderType>
+						<colorOneSource>White</colorOneSource>
+						<drawSize>(4,4)</drawSize>
+						<drawRotated>false</drawRotated>
+						<renderQueue>2948</renderQueue>
+						<altitudeLayer>Item</altitudeLayer>
+						<drawOffset>(0,0.39,0)</drawOffset>
+					</li>
+				</graphicDatas>
+			</li>
+		</graphics>
+		<itemGraphics>
+			<columns>
+				<c0>
+					<rows>
+						<r0>
+							<stackBehaviour>Stack</stackBehaviour>
+							<drawOffset>(0,0.33,0.43)</drawOffset>
+							<stackOffset>(0,0,0)</stackOffset>
+							<drawScale>0.85</drawScale>
+							<multipleItemsDrawSizeFactor>1</multipleItemsDrawSizeFactor>
+						</r0>
+					</rows>
+				</c0>
+			</columns>
+		</itemGraphics>
+	</AdaptiveStorage.GraphicsDef>
+
+	<!--round pedestal-->
+	<ThingDef ParentName="sbzArtShelfBase">
+		<defName>sbz_RoundPedestal</defName>
+		<label>round pedestal</label>
+		<description>A round pedestal that can showcase a single item. Colonists can admire it like a work of art.</description>
+		<graphicData>
+			<texPath>Things/Building/Storage/Art/sbz_RoundPedestal</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(4,4)</drawSize>
+			<drawRotated>false</drawRotated>
+		</graphicData>
+		<uiIconPath>Things/Building/Storage/Art/sbz_RoundPedestalUI</uiIconPath>
+		<uiOrder>250</uiOrder>
+		<size>(1,1)</size>
+		<statBases>
+			<MaxHitPoints>50</MaxHitPoints>
+			<Mass>4</Mass>
+			<WorkToBuild>250</WorkToBuild>
+		</statBases>
+		<costStuffCount>10</costStuffCount>
+		<comps>
+			<li Class="CompProperties_Art">
+				<nameMaker>NamerArtFurniture</nameMaker>
+				<descriptionMaker>ArtDescription_Furniture</descriptionMaker>
+				<canBeEnjoyedAsArt>true</canBeEnjoyedAsArt>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<AdaptiveStorage.GraphicsDef>
+		<defName>sbz_RoundPedestalASF</defName>
+		<targetDef>sbz_RoundPedestal</targetDef>
+		<graphics>
+			<li>
+				<showBaseGraphic>true</showBaseGraphic>
+				<graphicDatas>
+					<li>
+						<texPath>Things/Building/Storage/Art/sbz_RoundPedestalLayer</texPath>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>Cutout</shaderType>
+						<drawSize>(4,4)</drawSize>
+						<drawRotated>false</drawRotated>
+						<renderQueue>2945</renderQueue>
+						<altitudeLayer>Item</altitudeLayer>
+						<drawOffset>(0,0.3,0)</drawOffset>
+					</li>
+				</graphicDatas>
+			</li>
+		</graphics>
+		<itemGraphics>
+			<columns>
+				<c0>
+					<rows>
+						<r0>
+							<stackBehaviour>Stack</stackBehaviour>
+							<drawOffset>(0,0.33,0.34)</drawOffset>
+							<stackOffset>(0,0,0)</stackOffset>
+							<drawScale>1</drawScale>
+							<multipleItemsDrawSizeFactor>1</multipleItemsDrawSizeFactor>
+						</r0>
+					</rows>
+				</c0>
+			</columns>
+		</itemGraphics>
+	</AdaptiveStorage.GraphicsDef>
+</Defs>

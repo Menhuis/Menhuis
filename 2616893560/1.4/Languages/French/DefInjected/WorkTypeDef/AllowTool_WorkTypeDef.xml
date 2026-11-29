@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HaulingUrgent.label>Transport+</HaulingUrgent.label>
+  <HaulingUrgent.description>Transporter en haute priorité. Fonctionne comme le type ordinaire, mais uniquement pour les éléments désignés manuellement. Utilisation &lt;b&gt;Architecte &gt; Ordres &gt; Transporter en urgence&lt;/b&gt; pour désigner des choses à transporter.\nAjouté par le mod Allow Tool. Peut être désactivé dans les options &gt; Paramètres.</HaulingUrgent.description>
+  <HaulingUrgent.labelShort>Transport+</HaulingUrgent.labelShort>
+  <HaulingUrgent.pawnLabel>Transporteur urgent</HaulingUrgent.pawnLabel>
+  <HaulingUrgent.gerundLabel>Transport urgent</HaulingUrgent.gerundLabel>
+  <HaulingUrgent.verb>Transporter en urgence</HaulingUrgent.verb>
+
+  <FinishingOff.label>Achever</FinishingOff.label>
+  <FinishingOff.description>Tuez rapidement et sans douleur les créatures abattues.\nAjouté par le mod Allow Tool. Peut être désactivé dans les options &gt; Paramètres.</FinishingOff.description>
+  <FinishingOff.labelShort>Achever</FinishingOff.labelShort>
+  <FinishingOff.pawnLabel>Exécuteur</FinishingOff.pawnLabel>
+  <FinishingOff.gerundLabel>Achever</FinishingOff.gerundLabel>
+  <FinishingOff.verb>Achève</FinishingOff.verb>
+
+
+</LanguageData>

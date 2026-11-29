@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: tally stick -->
+<VBY_CountingStick.label>bâton de comptage</VBY_CountingStick.label>
+<!-- EN: A short polished stick of wood with notches in it. Helps a researcher quantify basic experiments. -->
+<VBY_CountingStick.description>Un court bâton de bois poli avec des encoches. Aide le chercheur à quantifier les expériences de base.</VBY_CountingStick.description>
+<!-- EN: handle -->
+<VBY_CountingStick.tools.handle.label>manche</VBY_CountingStick.tools.handle.label>
+<!-- EN: stick -->
+<VBY_CountingStick.tools.stick.label>bâton</VBY_CountingStick.tools.stick.label>
+
+<!-- EN: flint adze -->
+<VBY_FlintAdze.label>herminette en silex</VBY_FlintAdze.label>
+<!-- EN: Similar to the axe, the adze has a chunk of sharpened flint attached to a short handle. However, the flint is positioned perpendicular to the handle making it ideal for digging or carving. -->
+<VBY_FlintAdze.description>Comme la hache, l'herminette est constituée d'un morceau de silex aiguisé attaché à un manche court. Cependant, le silex est placé perpendiculairement au manche, ce qui en fait un outil idéal pour creuser ou sculpter.</VBY_FlintAdze.description>
+<!-- EN: handle -->
+<VBY_FlintAdze.tools.handle.label>manche</VBY_FlintAdze.tools.handle.label>
+<!-- EN: back side -->
+<VBY_FlintAdze.tools.back_side.label>côté arrière</VBY_FlintAdze.tools.back_side.label>
+<!-- EN: edge -->
+<VBY_FlintAdze.tools.edge.label>tranchant</VBY_FlintAdze.tools.edge.label>
+
+<!-- EN: flint axe -->
+<VBY_FlintAxe.label>hache en silex</VBY_FlintAxe.label>
+<!-- EN: A chunk of sharpened flint attached to a short handle, designed to be swung with force. Can both crush and slash. -->
+<VBY_FlintAxe.description>Un morceau de silex aiguisé attaché à un manche court, conçu pour être balancé avec force. Peut à la fois écraser et trancher.</VBY_FlintAxe.description>
+<!-- EN: handle -->
+<VBY_FlintAxe.tools.handle.label>manche</VBY_FlintAxe.tools.handle.label>
+<!-- EN: back side -->
+<VBY_FlintAxe.tools.back_side.label>côté arrière</VBY_FlintAxe.tools.back_side.label>
+<!-- EN: edge -->
+<VBY_FlintAxe.tools.edge.label>tranchant</VBY_FlintAxe.tools.edge.label>
+
+<!-- EN: flint hand axe -->
+<VBY_FlintHandAxe.label>silex taillé</VBY_FlintHandAxe.label>
+<!-- EN: A chunk of sharpened flint held in the palm of the hand and used for chopping. -->
+<VBY_FlintHandAxe.description>Un morceau de silex aiguisé tenu dans la paume de la main et utilisé pour couper.</VBY_FlintHandAxe.description>
+<!-- EN: back side -->
+<VBY_FlintHandAxe.tools.back_side.label>côté arrière</VBY_FlintHandAxe.tools.back_side.label>
+<!-- EN: edge -->
+<VBY_FlintHandAxe.tools.edge.label>tranchant</VBY_FlintHandAxe.tools.edge.label>
+
+<!-- EN: flint scraper -->
+<VBY_FlintScraper.label>grattoir en silex</VBY_FlintScraper.label>
+<!-- EN: A piece of sharp flint used primarily for scraping flesh from animal hides. -->
+<VBY_FlintScraper.description>Un morceau de silex tranchant utilisé principalement pour gratter la chair des peaux d'animaux.</VBY_FlintScraper.description>
+<!-- EN: rounded side -->
+<VBY_FlintScraper.tools.rounded_side.label>côté arrondi</VBY_FlintScraper.tools.rounded_side.label>
+<!-- EN: sharp side -->
+<VBY_FlintScraper.tools.sharp_side.label>côté tranchant</VBY_FlintScraper.tools.sharp_side.label>
+<!-- EN: perfect edge -->
+<VBY_FlintScraper.tools.perfect_edge.label>tranchant</VBY_FlintScraper.tools.perfect_edge.label>
+
+<!-- EN: flint sickle -->
+<VBY_FlintSickle.label>faucille en silex</VBY_FlintSickle.label>
+<!-- EN: A curved piece of wood with a row of sharpened flint worked into it. Used primarily for harvesting grain crops and cutting back weeds. -->
+<VBY_FlintSickle.description>Pièce de bois courbée dans laquelle une rangée de silex aiguisés a été insérée. Utilisé principalement pour la récolte des céréales et pour couper les mauvaises herbes.</VBY_FlintSickle.description>
+<!-- EN: handle -->
+<VBY_FlintSickle.tools.handle.label>manche</VBY_FlintSickle.tools.handle.label>
+<!-- EN: back side -->
+<VBY_FlintSickle.tools.back_side.label>côté arrière</VBY_FlintSickle.tools.back_side.label>
+<!-- EN: edge -->
+<VBY_FlintSickle.tools.edge.label>tranchant</VBY_FlintSickle.tools.edge.label>
+
+<!-- EN: hammer Stone -->
+<VBY_HammerStone.label>pierre marteau</VBY_HammerStone.label>
+<!-- EN: A chunk of rock that fits in the hand and can be used to pound on things. -->
+<VBY_HammerStone.description>Un morceau de pierre qui tient dans la main et qui peut être utilisé pour frapper des objets.</VBY_HammerStone.description>
+<!-- EN: rock -->
+<VBY_HammerStone.tools.rock.label>pierre</VBY_HammerStone.tools.rock.label>
+
+<!-- EN: broom -->
+<VBY_NeoBroom.label>balai</VBY_NeoBroom.label>
+<!-- EN: A long, solid piece of wood with a head of straw fibers attached. It is used for cleaning. -->
+<VBY_NeoBroom.description>Un long morceau de bois solide auquel est attachée une tête en fibres de paille. Il est utilisé pour le nettoyage.</VBY_NeoBroom.description>
+<!-- EN: handle -->
+<VBY_NeoBroom.tools.handle-0.label>manche</VBY_NeoBroom.tools.handle-0.label>
+<!-- EN: handle -->
+<VBY_NeoBroom.tools.handle-1.label>manche</VBY_NeoBroom.tools.handle-1.label>
+<!-- EN: dirty broom head -->
+<VBY_NeoBroom.tools.dirty_broom_head-0.label>tête de balai sale</VBY_NeoBroom.tools.dirty_broom_head-0.label>
+<!-- EN: dirty broom head -->
+<VBY_NeoBroom.tools.dirty_broom_head-1.label>tête de balai sale</VBY_NeoBroom.tools.dirty_broom_head-1.label>
+
+<!-- EN: stone hammer -->
+<VBY_StoneHammer.label>marteau en pierre</VBY_StoneHammer.label>
+<!-- EN: A chunk of stone attached to a short handle, designed to be swung with force. -->
+<VBY_StoneHammer.description>Un morceau de pierre attaché à un manche court, conçu pour être balancé avec force.</VBY_StoneHammer.description>
+<!-- EN: handle -->
+<VBY_StoneHammer.tools.handle.label>manche</VBY_StoneHammer.tools.handle.label>
+<!-- EN: back side -->
+<VBY_StoneHammer.tools.back_side.label>côté arrière</VBY_StoneHammer.tools.back_side.label>
+<!-- EN: front side -->
+<VBY_StoneHammer.tools.front_side.label>côté avant</VBY_StoneHammer.tools.front_side.label>
+
+<!-- EN: stone mallet -->
+<VBY_StoneMallet.label>maillet en pierre</VBY_StoneMallet.label>
+<!-- EN: A large chunk of stone attached to a handle, designed to be swung with force. The mallet is heavier than the hammer and has a larger flatter striking surface. -->
+<VBY_StoneMallet.description>Un gros morceau de pierre attaché à un manche, conçu pour être balancé avec force. Le maillet est plus lourd que le marteau et présente une surface de frappe plus large et plus plate.</VBY_StoneMallet.description>
+<!-- EN: handle -->
+<VBY_StoneMallet.tools.handle.label>manche</VBY_StoneMallet.tools.handle.label>
+<!-- EN: head -->
+<VBY_StoneMallet.tools.head.label>tête</VBY_StoneMallet.tools.head.label>
+
+<!-- EN: walking stick -->
+<VBY_WalkingStick.label>bâton de marche</VBY_WalkingStick.label>
+<!-- EN: A long solid, well-balanced stick of wood. Makes walking on rough terrain slightly easier, and you can whack people with it. -->
+<VBY_WalkingStick.description>Un long bâton de bois solide et bien équilibré. Il facilite la marche sur les terrains accidentés et permet de frapper les gens.</VBY_WalkingStick.description>
+<!-- EN: handle -->
+<VBY_WalkingStick.tools.handle.label>manche</VBY_WalkingStick.tools.handle.label>
+<!-- EN: stick -->
+<VBY_WalkingStick.tools.stick.label>bâton</VBY_WalkingStick.tools.stick.label>
+
+
+</LanguageData>

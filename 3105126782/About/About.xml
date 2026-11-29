@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Allow Tool Fixed Patch</name>
+  <author>seeki</author>
+  <supportedVersions>
+    <li>1.4</li>
+    <li>1.5</li>
+    <li>1.6</li>
+  </supportedVersions>
+  <modVersion IgnoreIfNoMatchingField="True">1.2.0.2</modVersion>
+  <packageId>seekiworksmod.no16</packageId>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>UnlimitedHugs.AllowTool</packageId>
+      <displayName>Allow Tool</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/761421485</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+  </loadAfter>
+  <description>Allow ToolのGridsUtility.Foggedに発生するエラーを修正します。
+
+Fixes an error that occurs in GridsUtility.Fogged in Allow Tool.
+
+Caution
+Redistribution of this MOD data is prohibited.
+  </description>
+</ModMetaData>

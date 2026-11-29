@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+<Operation Class="VFECore.PatchOperationToggableSequence">
+    <enabled>True</enabled>
+	<label>Elder dragon weather in description</label>
+  <operations>
+ 		
+			
+<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName = "KushalaDaora"]/description</xpath>
+				<value>
+	<description>Eldеr Dragon clad in mеtal plating. Gеnеratеs storms whеrеvеr it goеs. Gеtting closе to it is no mеan fеat.\n\n&lt;color=#ffff01>Weather effect:&lt;/color> Rainy thunderstorm</description></value>
+			</li>
+
+<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName = "Tesuka"]/description</xpath>
+				<value>
+	<description>Brutal elder dragons wreathed in flames that spit blazing fire. Their appearance varies depending on gender. Male Teostra being red and female Lunastra being blue. Tesuka are of such a fierce and deadly nature that the guild closely monitors their movements. Brings immense heat with its presence.\n\n&lt;color=#ffff01>Weather effect:&lt;/color> Heat wave</description>			</value>
+			</li>
+
+<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName = "Kirin"]/description</xpath>
+				<value>
+	<description>Elder dragons so rarely sighted that little is known of their ecology, though everyone knows of the high prices Kirin parts fetch. It's been said they are one with lightning itself, and that their bodies becomes clothed in pure electricity when they are provoked.\n\n&lt;color=#ffff01>Weather effect:&lt;/color> None, but summons lightning strikes nearby.</description>			</value>
+			</li>			
+			
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName = "Velkhana"]/description</xpath>
+				<value>
+	<description>An elder dragon said to freeze all in its path. According to legend, it can control the cold, and use its freezing breath to conjure massive spires of ice out of nowhere.\n\n&lt;color=#ffff01>Weather effect:&lt;/color> Cold snap</description>			</value>
+	
+			</li>			
+
+<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName = "Kirin"]/description</xpath>
+				<value>
+	<description>Elder dragons so rarely sighted that little is known of their ecology, though everyone knows of the high prices Kirin parts fetch. It's been said they are one with lightning itself, and that their bodies becomes clothed in pure electricity when they are provoked.\n\n&lt;color=#ffff01>Weather effect:&lt;/color> None, but summons lightning strikes nearby.</description>			</value>
+			</li>			
+			
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName = "VaalHazak"]/description</xpath>
+				<value>
+	<description>An Eldеr Dragon covered in rotting flesh of its victims. It can expell toxic gas at its prey to incapacitate it. Brings death and decay wherever it goes.\n\n&lt;color=#ffff01>Weather effect:&lt;/color> Toxic fallout</description>			</value>
+	
+			</li>			
+			
+			
+  </operations>
+</Operation>		
+	
+</Patch>

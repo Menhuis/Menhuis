@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_SitePart_RuinedPinnacle.label>Разрушенная вершина</GCF_SitePart_RuinedPinnacle.label>
+  <GCF_SitePart_RuinedPinnacle.description>Скалистая горная вершина, пронзающая море облаков и усеянная древними руинами.</GCF_SitePart_RuinedPinnacle.description>
+  <GCF_SitePart_RuinedPinnacle.approachingReportString>Приближается к Разрушенной вершине.</GCF_SitePart_RuinedPinnacle.approachingReportString>
+  <GCF_SitePart_RuinedPinnacle.arrivedLetter>Высоко над морем облаков древние каменные мосты соединяют выветренные уступы Разрушенной вершины. На северном пике безмолвно покоится дикий Валстракс.</GCF_SitePart_RuinedPinnacle.arrivedLetter>
+
+  <GCF_SitePart_ValstraxLair.label>высокогорный утёс Валстракса</GCF_SitePart_ValstraxLair.label>
+  <GCF_SitePart_ValstraxLair.description>Продуваемый ветрами высокогорный утёс с опалёнными скалами, где опустилась Серебряная комета.</GCF_SitePart_ValstraxLair.description>
+  <GCF_SitePart_ValstraxLair.approachingReportString>Приближается к высокогорному утёсу Валстракса.</GCF_SitePart_ValstraxLair.approachingReportString>
+  <GCF_SitePart_ValstraxLair.arrivedLetter>Отряд достиг продуваемого ветрами утёса. В разреженном горном воздухе витает запах гари и багровые искры — впереди ждёт Серебряная комета.</GCF_SitePart_ValstraxLair.arrivedLetter>
+</LanguageData>

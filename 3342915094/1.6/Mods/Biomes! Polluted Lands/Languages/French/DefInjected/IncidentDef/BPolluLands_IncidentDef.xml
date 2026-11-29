@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: bunker bug pass -->
+<BMT_BunkerBugPasses.label>TODO</BMT_BunkerBugPasses.label>
+
+<!-- EN: mutapox -->
+<BMT_Disease_Mutapox.label>TODO</BMT_Disease_Mutapox.label>
+<!-- EN: Disease: Mutapox -->
+<BMT_Disease_Mutapox.letterLabel>TODO</BMT_Disease_Mutapox.letterLabel>
+<!-- EN: Due to excessive pollution of the region {0} of your {1} have gotten sick from {2}.\n\nThis is a very dangerous disease and without proper treatment it is guaranteed to lead to death. However, it can provide some benefits if the patient can survive.\n\nThe following {1} have gotten sick -->
+<BMT_Disease_Mutapox.letterText>TODO</BMT_Disease_Mutapox.letterText>
+
+<!-- EN: hagbloom sprout -->
+<BMT_HagbloomSprout.label>TODO</BMT_HagbloomSprout.label>
+<!-- EN: Hagbloom sprout -->
+<BMT_HagbloomSprout.letterLabel>TODO</BMT_HagbloomSprout.letterLabel>
+<!-- EN: A grove of the mysterious hagbloom has sprouted nearby! If you wait for the plants to grow, you'll be able to harvest the delicious, pleasurable, and slightly addictive fruit. -->
+<BMT_HagbloomSprout.letterText>TODO</BMT_HagbloomSprout.letterText>
+
+
+</LanguageData>

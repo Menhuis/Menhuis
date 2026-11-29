@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Diplomats entertain guests and build friendships. -->
+<Diplomat.description>Les diplomates reçoivent les invités et nouent des amitiés.</Diplomat.description>
+<!-- EN: Entertaining -->
+<Diplomat.gerundLabel>Recevoir</Diplomat.gerundLabel>
+<!-- EN: Entertain -->
+<Diplomat.labelShort>Divertir</Diplomat.labelShort>
+<!-- EN: Diplomat -->
+<Diplomat.pawnLabel>Diplomate</Diplomat.pawnLabel>
+<!-- EN: Entertain -->
+<Diplomat.verb>Divertir</Diplomat.verb>
+
+
+</LanguageData>

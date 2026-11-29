@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- TreeChopping -->
+
+  <TreesChop.label>Abattre les arbres</TreesChop.label>
+  <TreesChop.verb>abattre</TreesChop.verb>
+  <TreesChop.gerund>abat</TreesChop.gerund>
+
+
+  <!-- PlantCutting -->
+
+  <PlantsCut.label>Tailler les plantes</PlantsCut.label>
+  <PlantsCut.verb>tailler</PlantsCut.verb>
+  <PlantsCut.gerund>taille</PlantsCut.gerund>
+
+
+</LanguageData>

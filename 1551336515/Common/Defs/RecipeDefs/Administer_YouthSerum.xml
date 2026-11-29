@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  
+  	<RecipeDef>
+		<defName>AdministerMechSerumYouth</defName>
+		<label>administer youth serum</label>
+		<description>Administers youth serum.</description>
+		<workerClass>Recipe_AdministerUsableItem</workerClass>
+		<jobString>Administering youth serum.</jobString>
+		<targetsBodyPart>false</targetsBodyPart>
+		<anesthetize>false</anesthetize>
+		<workAmount>600</workAmount>
+		<dontShowIfAnyIngredientMissing>true</dontShowIfAnyIngredientMissing>
+		<surgerySuccessChanceFactor>99999</surgerySuccessChanceFactor>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>MechSerumYouth</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>MechSerumYouth</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<recipeUsers>
+			<li>Human</li>
+      </recipeUsers>
+	</RecipeDef>
+  
+  
+</Defs>

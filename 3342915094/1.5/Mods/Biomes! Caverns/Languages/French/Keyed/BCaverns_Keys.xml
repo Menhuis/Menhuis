@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Tail regrown -->
+  <BMT_XyrionTailGrowth>TODO</BMT_XyrionTailGrowth>
+  <!-- EN: Metal shell regrown -->
+  <BMT_MetalloSnailShellGrowth>TODO</BMT_MetalloSnailShellGrowth>
+  <!-- EN: Boom spores produced -->
+  <BMT_BoomSporeGrowth>TODO</BMT_BoomSporeGrowth>
+  
+  <!-- EN: fungal forest -->
+  <GeologicalLandforms.Landform.BMT_FungalForest>TODO</GeologicalLandforms.Landform.BMT_FungalForest>
+  <!-- EN: crystal caverns -->
+  <GeologicalLandforms.Landform.BMT_CrystalCaverns>TODO</GeologicalLandforms.Landform.BMT_CrystalCaverns>
+  <!-- EN: earthen depths -->
+  <GeologicalLandforms.Landform.BMT_EarthenDepths>TODO</GeologicalLandforms.Landform.BMT_EarthenDepths>
+  <!-- EN: mineshaft -->
+  <GeologicalLandforms.Landform.BMT_Mineshaft>TODO</GeologicalLandforms.Landform.BMT_Mineshaft>
+  <!-- EN: aquifer -->
+  <GeologicalLandforms.Landform.BMT_Aquifer>TODO</GeologicalLandforms.Landform.BMT_Aquifer>
+
+  <!-- EN: must be build on lava or magma. -->
+  <MustBeOnLava>TODO</MustBeOnLava>
+  <!-- EN: Flow reduced: Turbulence from other lava generator -->
+  <LavaGeneratoor_lavaUsedTwice>TODO</LavaGeneratoor_lavaUsedTwice>
+  <!-- EN: Must be placed at a distance larger than {0} from another {1_label} -->
+  <BMT_FungalPowerGenerator_MustNotBePlacedCloseToAnother>TODO</BMT_FungalPowerGenerator_MustNotBePlacedCloseToAnother>
+  <!-- EN: Create a growing zone around one or more powergen fungi, exactly matching their power gathering radius. -->
+  <BMT_FungalPowerGenerator_MakeGrowingZoneDesc>TODO</BMT_FungalPowerGenerator_MakeGrowingZoneDesc>
+
+</LanguageData>

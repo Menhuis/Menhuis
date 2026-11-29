@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="TreeBase">
+		<defName>VEE_Plant_BarrelCactus</defName>
+		<label>barrel cactus</label>
+		<description>A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood.</description>
+		<minifiedDef IsNull="True"/>
+		<statBases>
+			<MaxHitPoints>130</MaxHitPoints>
+			<Nutrition>2.0</Nutrition>
+			<Mass>100</Mass>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Plant/BarrelCactus</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<shadowData>
+				<volume>(0.24, 0.3, 0.15)</volume>
+				<offset>(0,0,-0.38)</offset>
+			</shadowData>
+		</graphicData>
+		<fillPercent>0.35</fillPercent>
+		<plant>
+			<lifespanDaysPerGrowDays>40</lifespanDaysPerGrowDays>
+			<fertilityMin>0.05</fertilityMin>
+			<fertilitySensitivity>0</fertilitySensitivity>
+			<growDays>5</growDays>
+			<harvestWork>210</harvestWork>
+			<harvestYield>15</harvestYield>
+			<harvestMinGrowth>0.2</harvestMinGrowth>
+			<topWindExposure>0.08</topWindExposure>
+			<wildClusterRadius>-1</wildClusterRadius>
+			<treeLoversCareIfChopped>false</treeLoversCareIfChopped>
+			<maxGrowthTemperature>75</maxGrowthTemperature>
+		</plant>
+	</ThingDef>
+	<ThingDef ParentName="TreeBase">
+		<defName>VEE_Plant_BeavertailCactus</defName>
+		<label>beavertail cactus</label>
+		<description>A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood.</description>
+		<minifiedDef IsNull="True"/>
+		<statBases>
+			<MaxHitPoints>130</MaxHitPoints>
+			<Nutrition>2.0</Nutrition>
+			<Mass>100</Mass>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Plant/BeavertailCactus</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<shadowData>
+				<volume>(0.24, 0.3, 0.15)</volume>
+				<offset>(0,0,-0.38)</offset>
+			</shadowData>
+		</graphicData>
+		<fillPercent>0.35</fillPercent>
+		<plant>
+			<lifespanDaysPerGrowDays>40</lifespanDaysPerGrowDays>
+			<fertilityMin>0.05</fertilityMin>
+			<fertilitySensitivity>0</fertilitySensitivity>
+			<growDays>5</growDays>
+			<harvestWork>210</harvestWork>
+			<harvestYield>15</harvestYield>
+			<harvestMinGrowth>0.2</harvestMinGrowth>
+			<topWindExposure>0.08</topWindExposure>
+			<wildClusterRadius>-1</wildClusterRadius>
+			<treeLoversCareIfChopped>false</treeLoversCareIfChopped>
+			<maxGrowthTemperature>75</maxGrowthTemperature>
+		</plant>
+	</ThingDef>
+	<ThingDef ParentName="TreeBase">
+		<defName>VEE_Plant_HedgehogCactus</defName>
+		<label>hedgehog cactus</label>
+		<description>A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood.</description>
+		<minifiedDef IsNull="True"/>
+		<statBases>
+			<MaxHitPoints>130</MaxHitPoints>
+			<Nutrition>2.0</Nutrition>
+			<Mass>100</Mass>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Plant/HedgehogCactus</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<shadowData>
+				<volume>(0.24, 0.3, 0.15)</volume>
+				<offset>(0,0,-0.38)</offset>
+			</shadowData>
+		</graphicData>
+		<fillPercent>0.35</fillPercent>
+		<plant>
+			<lifespanDaysPerGrowDays>40</lifespanDaysPerGrowDays>
+			<fertilityMin>0.05</fertilityMin>
+			<fertilitySensitivity>0</fertilitySensitivity>
+			<growDays>5</growDays>
+			<harvestWork>210</harvestWork>
+			<harvestYield>7</harvestYield>
+			<harvestMinGrowth>0.2</harvestMinGrowth>
+			<topWindExposure>0.08</topWindExposure>
+			<wildClusterRadius>-1</wildClusterRadius>
+			<treeLoversCareIfChopped>false</treeLoversCareIfChopped>
+			<maxGrowthTemperature>75</maxGrowthTemperature>
+		</plant>
+	</ThingDef>
+	<ThingDef ParentName="TreeBase">
+		<defName>VEE_Plant_OrganPipeCactus</defName>
+		<label>organ pipe cactus</label>
+		<description>A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood.</description>
+		<minifiedDef IsNull="True"/>
+		<statBases>
+			<MaxHitPoints>130</MaxHitPoints>
+			<Nutrition>2.0</Nutrition>
+			<Mass>100</Mass>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Plant/OrganPipeCactus</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<shadowData>
+				<volume>(0.24, 0.3, 0.15)</volume>
+				<offset>(0,0,-0.38)</offset>
+			</shadowData>
+		</graphicData>
+		<fillPercent>0.35</fillPercent>
+		<plant>
+			<lifespanDaysPerGrowDays>40</lifespanDaysPerGrowDays>
+			<fertilityMin>0.05</fertilityMin>
+			<fertilitySensitivity>0</fertilitySensitivity>
+			<growDays>5</growDays>
+			<harvestWork>210</harvestWork>
+			<harvestYield>15</harvestYield>
+			<harvestMinGrowth>0.2</harvestMinGrowth>
+			<topWindExposure>0.08</topWindExposure>
+			<wildClusterRadius>-1</wildClusterRadius>
+			<treeLoversCareIfChopped>false</treeLoversCareIfChopped>
+			<maxGrowthTemperature>75</maxGrowthTemperature>
+		</plant>
+	</ThingDef>
+	
+	<ThingDef ParentName="TreeBase">
+		<defName>VEE_Plant_ChollaCactus</defName>
+		<label>cholla cactus</label>
+		<description>A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood.</description>
+		<minifiedDef IsNull="True"/>
+		<statBases>
+			<MaxHitPoints>130</MaxHitPoints>
+			<Nutrition>2.0</Nutrition>
+			<Mass>100</Mass>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Plant/ChollaCactus</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<shadowData>
+				<volume>(0.24, 0.3, 0.15)</volume>
+				<offset>(0,0,-0.38)</offset>
+			</shadowData>
+		</graphicData>
+		<fillPercent>0.35</fillPercent>
+		<plant>
+			<lifespanDaysPerGrowDays>40</lifespanDaysPerGrowDays>
+			<fertilityMin>0.05</fertilityMin>
+			<fertilitySensitivity>0</fertilitySensitivity>
+			<growDays>5</growDays>
+			<harvestWork>210</harvestWork>
+			<harvestYield>15</harvestYield>
+			<harvestMinGrowth>0.2</harvestMinGrowth>
+			<topWindExposure>0.08</topWindExposure>
+			<wildClusterRadius>-1</wildClusterRadius>
+			<treeLoversCareIfChopped>false</treeLoversCareIfChopped>
+			<maxGrowthTemperature>75</maxGrowthTemperature>
+		</plant>
+	</ThingDef>
+	<ThingDef ParentName="TreeBase">
+		<defName>VEE_Plant_HoodiaCactus</defName>
+		<label>hoodia cactus</label>
+		<description>A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood.</description>
+		<minifiedDef IsNull="True"/>
+		<statBases>
+			<MaxHitPoints>130</MaxHitPoints>
+			<Nutrition>2.0</Nutrition>
+			<Mass>100</Mass>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Plant/HoodiaCactus</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<shadowData>
+				<volume>(0.24, 0.3, 0.15)</volume>
+				<offset>(0,0,-0.38)</offset>
+			</shadowData>
+		</graphicData>
+		<fillPercent>0.35</fillPercent>
+		<plant>
+			<lifespanDaysPerGrowDays>40</lifespanDaysPerGrowDays>
+			<fertilityMin>0.05</fertilityMin>
+			<fertilitySensitivity>0</fertilitySensitivity>
+			<growDays>5</growDays>
+			<harvestWork>210</harvestWork>
+			<harvestYield>15</harvestYield>
+			<harvestMinGrowth>0.2</harvestMinGrowth>
+			<topWindExposure>0.08</topWindExposure>
+			<wildClusterRadius>-1</wildClusterRadius>
+			<treeLoversCareIfChopped>false</treeLoversCareIfChopped>
+			<maxGrowthTemperature>75</maxGrowthTemperature>
+		</plant>
+	</ThingDef>
+</Defs>

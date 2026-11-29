@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ScenarioDef[defName = "LostTribe"]/scenario/parts/li[@Class = "ScenPart_StartingThing_Defined"]/thingDef [text() = "Bow_Short"]</xpath>
+            <value>
+				<thingDef>VBY_Boomerang</thingDef>
+            </value>    
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+	  <li Class="PatchOperationReplace">
+        <xpath>Defs/ScenarioDef[defName = "LostTribe"]/scenario/parts/li[@Class = "ScenPart_StartingThing_Defined"]/thingDef [text() = "MeleeWeapon_Ikwa"]</xpath>
+            <value>
+				<thingDef>VBY_FlintSpear</thingDef>
+            </value>    
+	  </li>
+	</operations>  
+  </Operation>
+  
+  <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ScenarioDef[defName = "LostTribe"]/scenario/parts/li[@Class = "ScenPart_StartingThing_Defined"]/thingDef [text() = "Pila"]</xpath>
+            <value>
+				<thingDef>VBY_Atlatl</thingDef>
+            </value>    
+  </Operation>
+
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Playable Savage Tribe</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+			  <li Class="PatchOperationReplace">
+					<xpath>Defs/ScenarioDef[defName = "Player_Savage_Tribe"]/scenario/parts/li[@Class = "ScenPart_StartingThing_Defined"]/thingDef [text() = "Bow_Short"]</xpath>
+						<value>
+							<thingDef>VBY_Boomerang</thingDef>
+						</value>    
+			  </li>
+			  <li Class="PatchOperationSequence">
+					<operations>
+					  <li Class="PatchOperationRemove">  
+						<xpath>Defs/ScenarioDef[defName = "Player_Savage_Tribe"]/scenario/parts/li[@Class = "ScenPart_StartingThing_Defined"]/thingDef [text() = "MeleeWeapon_Ikwa"]/../stuff</xpath>
+					  </li>
+					  <li Class="PatchOperationReplace">
+						<xpath>Defs/ScenarioDef[defName = "Player_Savage_Tribe"]/scenario/parts/li[@Class = "ScenPart_StartingThing_Defined"]/thingDef [text() = "MeleeWeapon_Ikwa"]</xpath>
+							<value>
+								<thingDef>VBY_SharpStick</thingDef>
+							</value>    
+					  </li>
+					</operations>  
+			  </li>
+			  <li Class="PatchOperationSequence">
+					<operations>
+					  <li Class="PatchOperationRemove">  
+						<xpath>Defs/ScenarioDef[defName = "Player_Savage_Tribe"]/scenario/parts/li[@Class = "ScenPart_StartingThing_Defined"]/thingDef [text() = "MeleeWeapon_Spear"]/../stuff</xpath>
+					  </li>
+					  <li Class="PatchOperationReplace">
+						<xpath>Defs/ScenarioDef[defName = "Player_Savage_Tribe"]/scenario/parts/li[@Class = "ScenPart_StartingThing_Defined"]/thingDef [text() = "MeleeWeapon_Spear"]</xpath>
+							<value>
+								<thingDef>VBY_FlintSpear</thingDef>
+							</value>    
+					  </li>
+					</operations>  
+			  </li>
+			  <li Class="PatchOperationReplace">
+					<xpath>Defs/ScenarioDef[defName = "Player_Savage_Tribe"]/scenario/parts/li[@Class = "ScenPart_StartingThing_Defined"]/thingDef [text() = "Pila"]</xpath>
+						<value>
+							<thingDef>VBY_Atlatl</thingDef>
+						</value>    
+			  </li>
+			</operations>
+	   </match>
+	</Operation>
+  
+</Patch> 

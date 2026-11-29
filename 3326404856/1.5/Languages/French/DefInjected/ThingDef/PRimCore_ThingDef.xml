@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: flint -->
+<VBY_PrimitiveFlint.label>silex</VBY_PrimitiveFlint.label>
+<!-- EN: Flint is a sedimentary cryptocrystalline form of the mineral quartz. Flint was widely used historically to make stone tools and start fires. It occurs chiefly as nodules and masses in sedimentary rocks, such as chalks and limestones. Inside the nodule, flint is usually dark grey, black, green, white or brown in colour, and often has a glassy or waxy appearance. Flint breaks and chips into sharp-edged pieces, making it useful for knife blades and other cutting tools. -->
+<VBY_PrimitiveFlint.description>Le silex est une forme cryptocristalline sédimentaire du minéral de quartz. Historiquement, le silex était largement utilisé pour fabriquer des outils en pierre et allumer des feux. Il se présente principalement sous forme de nodules et de masses dans les roches sédimentaires, telles que les craies et les calcaires. À l'intérieur du nodule, le silex est généralement gris foncé, noir, vert, blanc ou brun et présente souvent un aspect vitreux ou cireux. Le silex se brise et s'ébrèche en morceaux aux arêtes saillantes, ce qui le rend utile pour la fabrication de lames et d'autres outils tranchants.</VBY_PrimitiveFlint.description>
+
+
+<!-- EN: primitive stone cutting spot -->
+<VBY_PrimitiveStoneCuttingSpot.label>lieu de taille primitif</VBY_PrimitiveStoneCuttingSpot.label>
+<!-- EN: A place to bang large rocks together to make smaller rocks. -->
+<VBY_PrimitiveStoneCuttingSpot.description>Un endroit où l'on peut fracasser des gravats pour en faire de plus petits morceaux.</VBY_PrimitiveStoneCuttingSpot.description>
+
+
+</LanguageData>

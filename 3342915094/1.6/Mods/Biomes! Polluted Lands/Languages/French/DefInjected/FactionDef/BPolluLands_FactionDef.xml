@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: pustule hornets -->
+<BMT_PustuleHornets.label>TODO</BMT_PustuleHornets.label>
+<!-- EN: These giant insect-like creatures live in hives and attack without hestitation should humanoids approach. Believed to originally be a species of hornet that survived a nuclear apocalypse or other environment-altering disaster, these creatures can survive in the most toxic of environments. Their hives conceal a queen that can produce more of their kind. -->
+<BMT_PustuleHornets.description>TODO</BMT_PustuleHornets.description>
+<!-- EN: Pustule Hornets -->
+<BMT_PustuleHornets.fixedName>TODO</BMT_PustuleHornets.fixedName>
+<!-- EN: leader -->
+<BMT_PustuleHornets.leaderTitle>TODO</BMT_PustuleHornets.leaderTitle>
+<!-- EN: {0} from {1} are attacking your {2}. -->
+<BMT_PustuleHornets.messageDefendersAttacking>TODO</BMT_PustuleHornets.messageDefendersAttacking>
+<!-- EN: pustule hornet -->
+<BMT_PustuleHornets.pawnSingular>TODO</BMT_PustuleHornets.pawnSingular>
+<!-- EN: pustule hornets -->
+<BMT_PustuleHornets.pawnsPlural>TODO</BMT_PustuleHornets.pawnsPlural>
+
+
+</LanguageData>

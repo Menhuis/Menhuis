@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef>
+    <defName>GCF_Ability_Valstrax_JetSpinSlash</defName>
+    <label>Spinning Wing Sweep</label>
+    <description>Ignite the wing nozzles to whip the body through a blistering full-circle spin, sweeping aside everything within reach of the extended lancewing.</description>
+    <iconPath>UI/Icons/Abilities/GCF_Valstrax_JetSpinSlash</iconPath>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <aiCanUse>true</aiCanUse>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>true</hostile>
+    <targetRequired>false</targetRequired>
+    <canUseAoeToGetTargets>false</canUseAoeToGetTargets>
+    <statBases>
+      <Ability_EffectRadius>7.2</Ability_EffectRadius>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <label>Spinning Wing Sweep</label>
+      <warmupTime>0.16</warmupTime>
+      <range>8.4</range>
+      <drawAimPie>false</drawAimPie>
+      <requireLineOfSight>false</requireLineOfSight>
+      <soundCast>GCF_Sound_Valstrax_JetSpinSlash</soundCast>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="GiantCreatureFramework.CompProperties_AbilityRequiresGiantBone">
+        <requiredBoneIds>
+          <li>wing_humerus_right</li>
+          <li>wing_forearm_right</li>
+          <li>wing_lance_mid_right</li>
+        </requiredBoneIds>
+        <requireAll>true</requireAll>
+        <organLabel>right jet-wing lance assembly</organLabel>
+        <organLabelKey>GCF_OrganLabel_Valstrax_RightJetWing</organLabelKey>
+      </li>
+      <li Class="GiantCreatureFramework.CompProperties_AbilityValstraxJetSpinSlash">
+        <slashRadius>7.2</slashRadius>
+        <slashDamage>110</slashDamage>
+        <pulseCount>1</pulseCount>
+        <armorPenetration>1.15</armorPenetration>
+        <knockbackDistance>2.8</knockbackDistance>
+        <stunTicks>84</stunTicks>
+        <durationTicks>88</durationTicks>
+        <firstImpactTick>38</firstImpactTick>
+        <ticksBetweenPulses>10</ticksBetweenPulses>
+        <animDefName>GCF_Anim_Valstrax_JetSpinSlash</animDefName>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>GCF_Ability_Valstrax_DragonCannon</defName>
+    <label>Dragon Energy Cannon</label>
+    <description>Invert both wings forward and open every lancewing vent toward the quarry, unleashing a searing barrage of condensed crimson dragon energy.</description>
+    <iconPath>UI/Icons/Abilities/GCF_Valstrax_DragonCannon</iconPath>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <aiCanUse>true</aiCanUse>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>true</hostile>
+    <canUseAoeToGetTargets>false</canUseAoeToGetTargets>
+    <statBases>
+      <Ability_EffectRadius>3.4</Ability_EffectRadius>
+    </statBases>
+    <verbProperties>
+      <verbClass>GiantCreatureFramework.Verb_CastGiantAbility</verbClass>
+      <label>Dragon Energy Cannon</label>
+      <warmupTime>0.18</warmupTime>
+      <range>68.0</range>
+      <minRange>3.0</minRange>
+      <requireLineOfSight>true</requireLineOfSight>
+      <soundCast>GCF_Sound_Valstrax_DragonCannon</soundCast>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="GiantCreatureFramework.CompProperties_AbilityRequiresGiantBone">
+        <requiredBoneIds>
+          <li>wing_forearm_left</li>
+          <li>wing_lance_mid_left</li>
+          <li>wing_forearm_right</li>
+          <li>wing_lance_mid_right</li>
+        </requiredBoneIds>
+        <requireAll>false</requireAll>
+        <organLabel>jet-wing lance nozzles</organLabel>
+        <organLabelKey>GCF_OrganLabel_Valstrax_WingLanceNozzles</organLabelKey>
+      </li>
+      <li Class="GiantCreatureFramework.CompProperties_AbilityValstraxDragonCannon">
+        <minDistance>3.0</minDistance>
+        <maxDistance>68.0</maxDistance>
+        <windupTicks>56</windupTicks>
+        <projectileSpeedCellsPerSecond>52.0</projectileSpeedCellsPerSecond>
+        <explosionRadius>3.4</explosionRadius>
+        <cannonDamage>58</cannonDamage>
+        <armorPenetration>1.20</armorPenetration>
+        <stunTicks>90</stunTicks>
+        <animDefName>GCF_Anim_Valstrax_DragonCannon</animDefName>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>GCF_Ability_Valstrax_JetWingThrust</defName>
+    <label>Jet Rush</label>
+    <description>Fold both lancewings aft into a razor-sleek cone and ignite all six vents, rocketing straight ahead at supersonic speed like a crimson streak.</description>
+    <iconPath>UI/Icons/Abilities/GCF_Valstrax_JetWingThrust</iconPath>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <aiCanUse>true</aiCanUse>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>true</hostile>
+    <verbProperties>
+      <verbClass>GiantCreatureFramework.Verb_CastGiantAbility</verbClass>
+      <label>Jet Rush</label>
+      <warmupTime>0.18</warmupTime>
+      <range>60.0</range>
+      <minRange>1.0</minRange>
+      <requireLineOfSight>false</requireLineOfSight>
+      <soundCast>GCF_Sound_Valstrax_JetWingThrust</soundCast>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="GiantCreatureFramework.CompProperties_AbilityRequiresGiantBone">
+        <requiredBoneIds>
+          <li>wing_shoulder_left</li>
+          <li>wing_forearm_left</li>
+          <li>wing_shoulder_right</li>
+          <li>wing_forearm_right</li>
+        </requiredBoneIds>
+        <requireAll>true</requireAll>
+        <organLabel>intact bilateral jet-wings</organLabel>
+        <organLabelKey>GCF_OrganLabel_Valstrax_BilateralJetWings</organLabelKey>
+      </li>
+      <li Class="GiantCreatureFramework.CompProperties_AbilityValstraxJetWingThrust">
+        <minDistance>1.0</minDistance>
+        <maxDistance>60.0</maxDistance>
+        <fixedDashDistance>28.0</fixedDashDistance>
+        <rushDurationTicks>48</rushDurationTicks>
+        <rushSpeedCellsPerSecond>62.0</rushSpeedCellsPerSecond>
+        <corridorHalfWidth>2.75</corridorHalfWidth>
+        <rushDamage>62</rushDamage>
+        <lanceFinisherDamage>54</lanceFinisherDamage>
+        <armorPenetration>1.25</armorPenetration>
+        <knockbackDistance>3.4</knockbackDistance>
+        <stunTicks>96</stunTicks>
+        <animDefName>GCF_Anim_Valstrax_JetWingThrust</animDefName>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>GCF_Ability_Valstrax_CometAmbush</defName>
+    <label>Comet</label>
+    <description>Soar into the upper atmosphere on twin blazing trails, circle high above like an omen of calamity, and plummet straight down as a streaking crimson comet.</description>
+    <iconPath>UI/Icons/Abilities/GCF_Valstrax_CometAmbush</iconPath>
+    <cooldownTicksRange>3000</cooldownTicksRange>
+    <aiCanUse>true</aiCanUse>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>true</hostile>
+    <canUseAoeToGetTargets>false</canUseAoeToGetTargets>
+    <statBases>
+      <Ability_EffectRadius>9.8</Ability_EffectRadius>
+    </statBases>
+    <verbProperties>
+      <verbClass>GiantCreatureFramework.Verb_CastGiantAbility</verbClass>
+      <label>Comet</label>
+      <warmupTime>0.20</warmupTime>
+      <range>82.0</range>
+      <minRange>4.0</minRange>
+      <requireLineOfSight>false</requireLineOfSight>
+      <soundCast>GCF_Sound_Valstrax_CometLiftoff</soundCast>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="GiantCreatureFramework.CompProperties_AbilityRequiresGiantBone">
+        <requiredBoneIds>
+          <li>wing_humerus_left</li>
+          <li>wing_forearm_left</li>
+          <li>wing_lance_mid_left</li>
+          <li>wing_humerus_right</li>
+          <li>wing_forearm_right</li>
+          <li>wing_lance_mid_right</li>
+        </requiredBoneIds>
+        <requireAll>true</requireAll>
+        <organLabel>intact bilateral jet-lance wings</organLabel>
+        <organLabelKey>GCF_OrganLabel_Valstrax_BilateralJetLanceWings</organLabelKey>
+      </li>
+      <li Class="GiantCreatureFramework.CompProperties_AbilityValstraxCometAmbush">
+        <minDistance>4.0</minDistance>
+        <maxDistance>82.0</maxDistance>
+        <crouchTicks>28</crouchTicks>
+        <ascentTicks>24</ascentTicks>
+        <orbitTicks>46</orbitTicks>
+        <diveTicks>14</diveTicks>
+        <followThroughTicks>44</followThroughTicks>
+        <liftoffBlastRadius>5.4</liftoffBlastRadius>
+        <liftoffBlastDamage>52</liftoffBlastDamage>
+        <impactRadius>9.8</impactRadius>
+        <cometImpactDamage>210</cometImpactDamage>
+        <fissureRadius>4.0</fissureRadius>
+        <fissureDamage>80</fissureDamage>
+        <armorPenetration>1.50</armorPenetration>
+        <stunTicks>132</stunTicks>
+        <animDefName>GCF_Anim_Valstrax_CometAmbush</animDefName>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>GCF_Ability_Valstrax_SkyDiveSlam</defName>
+    <label>Sky-Render Dive Slam</label>
+    <description>While airborne, angle both blazing lancewings into a supersonic delta wedge and rocket diagonally onto ground prey, cleaving the earth with a twin wing-lance shockwave on touchdown.</description>
+    <iconPath>UI/Icons/Abilities/GCF_Valstrax_JetWingThrust</iconPath>
+    <cooldownTicksRange>540</cooldownTicksRange>
+    <aiCanUse>true</aiCanUse>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>true</hostile>
+    <canUseAoeToGetTargets>false</canUseAoeToGetTargets>
+    <statBases>
+      <Ability_EffectRadius>6.2</Ability_EffectRadius>
+    </statBases>
+    <verbProperties>
+      <verbClass>GiantCreatureFramework.Verb_CastGiantAbility</verbClass>
+      <label>Sky-Render Dive Slam</label>
+      <warmupTime>0.10</warmupTime>
+      <range>58.0</range>
+      <minRange>3.0</minRange>
+      <requireLineOfSight>false</requireLineOfSight>
+      <soundCast>GCF_Sound_Valstrax_JetWingThrust</soundCast>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="GiantCreatureFramework.CompProperties_AbilityRequiresGiantBone">
+        <requiredBoneIds>
+          <li>wing_shoulder_left</li>
+          <li>wing_forearm_left</li>
+          <li>wing_shoulder_right</li>
+          <li>wing_forearm_right</li>
+        </requiredBoneIds>
+        <requireAll>true</requireAll>
+        <organLabel>intact bilateral jet-wings</organLabel>
+        <organLabelKey>GCF_OrganLabel_Valstrax_BilateralJetWings</organLabelKey>
+      </li>
+      <li Class="GiantCreatureFramework.CompProperties_AbilityValstraxSkyDiveSlam">
+        <minDistance>3.0</minDistance>
+        <maxDistance>58.0</maxDistance>
+        <windupTicks>9</windupTicks>
+        <diveTicks>17</diveTicks>
+        <followThroughTicks>18</followThroughTicks>
+        <impactRadius>6.2</impactRadius>
+        <diveImpactDamage>78</diveImpactDamage>
+        <corridorHalfWidth>2.6</corridorHalfWidth>
+        <corridorDamage>46</corridorDamage>
+        <armorPenetration>1.30</armorPenetration>
+        <stunTicks>66</stunTicks>
+        <animDefName>GCF_Anim_Valstrax_SkyDiveSlam</animDefName>
+      </li>
+    </comps>
+  </AbilityDef>
+</Defs>

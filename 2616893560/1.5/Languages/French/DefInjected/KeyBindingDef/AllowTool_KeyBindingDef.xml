@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Designator: Allow -->
+<DesignatorAllow.label>Icône: Autoriser</DesignatorAllow.label>
+
+<!-- EN: Designator: Allow all -->
+<DesignatorAllowAll.label>Icône: Autoriser tout</DesignatorAllowAll.label>
+
+<!-- EN: Designator: Finish off -->
+<DesignatorFinishOff.label>Désignation: Achever</DesignatorFinishOff.label>
+
+<!-- EN: Designator: Forbid -->
+<DesignatorForbid.label>Icône: Interdire</DesignatorForbid.label>
+
+<!-- EN: Designator: Harvest fully grown -->
+<DesignatorHarvestFullyGrown.label>Désignation: Récolte à maturité</DesignatorHarvestFullyGrown.label>
+
+<!-- EN: Designator: Haul urgently -->
+<DesignatorHaulUrgently.label>Désignation: Transporter en urgence</DesignatorHaulUrgently.label>
+
+<!-- EN: Designator: Select similar -->
+<DesignatorSelectSimilar.label>Désignation: Sélection similaire</DesignatorSelectSimilar.label>
+
+<!-- EN: Designator: Strip mine -->
+<DesignatorStripMine.label>Désignation: Mine à ciel ouvert</DesignatorStripMine.label>
+
+<!-- EN: Current tool: context menu action -->
+<ToolContextMenuAction.label>Outil actuel: Action du menu contextuel</ToolContextMenuAction.label>
+
+
+</LanguageData>

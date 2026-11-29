@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: water of any depth -->
+<BMT_DeepWaterBridgeable.label>eau (toute profondeur)</BMT_DeepWaterBridgeable.label>
+
+
+<!-- EN: Lava -->
+<BMT_TerrainAffordance_Lava.label>lave</BMT_TerrainAffordance_Lava.label>
+
+
+</LanguageData>

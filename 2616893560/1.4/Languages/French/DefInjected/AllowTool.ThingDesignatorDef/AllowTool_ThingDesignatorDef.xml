@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<AllowDesignator.label>Autoriser</AllowDesignator.label>
+<AllowDesignator.description>Autoriser l'utilisation des objets sur l'ensemble de la zone sélectionnée.
+Cliquer-glisser pour déterminer la zone d'action.</AllowDesignator.description>
+
+<ForbidDesignator.label>Interdire</ForbidDesignator.label>
+<ForbidDesignator.description>Interdire l'utilisation des objets sur l'ensemble de la zone sélectionnée.
+Cliquer-glisser pour déterminer la zone d'action.</ForbidDesignator.description>
+
+<AllowAllDesignator.label>Autoriser tout</AllowAllDesignator.label>
+<AllowAllDesignator.description>Autoriser tout objets sur l'ensemble de la carte.
+Cliquer pour utiliser.
+Maintenir Shift pour inclure squelettes et cadavres également.</AllowAllDesignator.description>
+
+<SelectSimilarDesignator.label>Sélection similaire</SelectSimilarDesignator.label>
+<SelectSimilarDesignator.description>Sélectionner uniquement les éléments similaires à ceux déjà sélectionnés.
+&lt;b&gt;Maintenir Maj&lt;/b&gt; pour choisir des choses supplémentaires.
+&lt;b&gt;Maintenir Alt&lt;/b&gt; pour ignorer la limite de sélection.</SelectSimilarDesignator.description>
+
+<HaulUrgentlyDesignator.label>Transporter en urgence</HaulUrgentlyDesignator.label>
+<HaulUrgentlyDesignator.description>Marquer les choses à transporter le plus tôt possible. Les colons retarderont les autres travaux jusqu'à ce que le transport soit terminé.
+Configurable dans l'onglet Travail.
+&lt;b&gt;Maintenir Maj&lt;/b&gt; pour interrompre le travail actuel des colons.</HaulUrgentlyDesignator.description>
+
+<FinishOffDesignator.label>Achever</FinishOffDesignator.label>
+<FinishOffDesignator.description>Tuer rapidement et sans douleur les créatures abattues.
+&lt;b&gt;Maintenir Maj&lt;/b&gt; pour inclure les colons et les alliés.</FinishOffDesignator.description>
+
+<HarvestFullyGrownDesignator.label>Récolte à maturité</HarvestFullyGrownDesignator.label>
+<HarvestFullyGrownDesignator.description>Ordonner la récolte ou la coupe des cultures et des arbres qui sont suffisamment mûrs pour donner leur quantité maximale de ressources lorsqu'ils sont cueillis.
+&lt;b&gt;Maintenir Maj&lt;/b&gt; pour récolter uniquement les plantes.
+&lt;b&gt;Maintenir Ctrl&lt;/b&gt; pour récolter uniquement les arbres.</HarvestFullyGrownDesignator.description>
+
+<StripMineDesignator.label>Grille de minage</StripMineDesignator.label>
+<StripMineDesignator.description>Grille de minage pour maximiser les chances de trouver du minerai caché.
+&lt;b&gt;Maintenir Maj&lt;/b&gt; pour afficher la fenêtre des paramètres ou désigner en utilisant les paramètres actuels.</StripMineDesignator.description>
+
+
+</LanguageData>

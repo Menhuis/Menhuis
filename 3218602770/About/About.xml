@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Primitive Fridge</name>
+	<author>alt4s</author>
+	<supportedVersions>
+		<li>1.4</li>
+		<li>1.5</li>
+	</supportedVersions>
+	<packageId>alt4s.PrimitiveFridge</packageId>
+	<description>A primitive variant of Owlchemist's Simple Utilities: Fridge mod.</description>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadBefore>
+		<li>vanillaexpanded.vpsycastse</li>
+	</loadBefore>
+	<loadAfter>
+		<li>lat.rimstro</li>
+		<li>Dubwise.DubsBadHygiene</li>
+	</loadAfter>
+</ModMetaData>

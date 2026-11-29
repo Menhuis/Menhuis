@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HaulUrgently.label>transporter les choses en urgence</HaulUrgently.label>
+  <HaulUrgently.verb>transporte d'urgence</HaulUrgently.verb>
+  <HaulUrgently.gerund>le transport urgent</HaulUrgently.gerund>
+
+  <FinishOff.label>achever la créature</FinishOff.label>
+  <FinishOff.verb>achève</FinishOff.verb>
+  <FinishOff.gerund>l'achèvement</FinishOff.gerund>
+<!--
+<ExtractTree.label>déraciner arbre</ExtractTree.label>
+<ExtractTree.gerund>en déracinant</ExtractTree.gerund>
+<ExtractTree.verb>déracine</ExtractTree.verb>
+
+<Replant.label>replanter arbre</Replant.label>
+<Replant.gerund>en replantant</Replant.gerund>
+<Replant.verb>replant</Replant.verb>
+-->
+
+</LanguageData>

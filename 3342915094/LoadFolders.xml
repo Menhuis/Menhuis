@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<loadFolders>
+	<v1.5>
+		<li>1.5</li>
+
+		<!-- Biomes! -->
+			<li IfModActive="biomesteam.biomescaverns">1.5/Mods/Biomes! Caverns</li>
+			<li IfModActive="biomesteam.biomesfossils">1.5/Mods/Biomes! Fossils</li>
+			<li IfModActive="biomesteam.oasis">1.5/Mods/Biomes! Oasis</li>
+			<li IfModActive="biomesteam.biomesprehistoric">1.5/Mods/Biomes! Prehistoric</li>
+
+	</v1.5>
+	<v1.6>
+		<li>1.6</li>
+
+		<!-- Biomes! -->
+			<li IfModActive="biomesteam.biomesfossils">1.6/Mods/Biomes! Fossils</li>
+			<li IfModActive="biomesteam.biomesprehistoric">1.6/Mods/Biomes! Prehistoric</li>
+
+	</v1.6>
+</loadFolders>

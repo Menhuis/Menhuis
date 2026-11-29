@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: granite chinampa -->
+<BMT_Chinampa_Granite.label>chinampa en granite</BMT_Chinampa_Granite.label>
+<!-- EN: A stationary artificial island used to cultivate crops in water. -->
+<BMT_Chinampa_Granite.description>Une île artificielle stationnaire utilisée pour cultiver dans l'eau.</BMT_Chinampa_Granite.description>
+
+<!-- EN: limestone chinampa -->
+<BMT_Chinampa_Limestone.label>chinampa en calcaire</BMT_Chinampa_Limestone.label>
+<!-- EN: A stationary artificial island used to cultivate crops in water. -->
+<BMT_Chinampa_Limestone.description>Une île artificielle stationnaire utilisée pour cultiver dans l'eau.</BMT_Chinampa_Limestone.description>
+
+<!-- EN: marble chinampa -->
+<BMT_Chinampa_Marble.label>chinampa en marbre</BMT_Chinampa_Marble.label>
+<!-- EN: A stationary artificial island used to cultivate crops in water. -->
+<BMT_Chinampa_Marble.description>Une île artificielle stationnaire utilisée pour cultiver dans l'eau.</BMT_Chinampa_Marble.description>
+
+<!-- EN: sandstone chinampa -->
+<BMT_Chinampa_Sandstone.label>chinampa en grès</BMT_Chinampa_Sandstone.label>
+<!-- EN: A stationary artificial island used to cultivate crops in water. -->
+<BMT_Chinampa_Sandstone.description>Une île artificielle stationnaire utilisée pour cultiver dans l'eau.</BMT_Chinampa_Sandstone.description>
+
+<!-- EN: slate chinampa -->
+<BMT_Chinampa_Slate.label>chinampa en ardoise</BMT_Chinampa_Slate.label>
+<!-- EN: A stationary artificial island used to cultivate crops in water. -->
+<BMT_Chinampa_Slate.description>Une île artificielle stationnaire utilisée pour cultiver dans l'eau.</BMT_Chinampa_Slate.description>
+
+
+<!-- EN: pebbles -->
+<BiomesCore_Pebbles.label>galets</BiomesCore_Pebbles.label>
+<!-- EN: sand -->
+<BiomesCore_Pebbles.tools.sand.label>sable</BiomesCore_Pebbles.tools.sand.label>
+
+
+<!-- EN: pontoon bridge -->
+<BMT_PontoonBridge.label>ponton</BMT_PontoonBridge.label>
+<!-- EN: A flat wooden surface on supportive beams which can be built over any water. -->
+<BMT_PontoonBridge.description>Une surface plane en bois sur des poutres de soutien qui peut être construite au-dessus de n'importe quel plan d'eau.</BMT_PontoonBridge.description>
+
+
+<!-- EN: lava -->
+<BiomeCore_Lava.label>lave</BiomeCore_Lava.label>
+
+<!-- EN: magma -->
+<BiomeCore_Magma.label>magma</BiomeCore_Magma.label>
+
+<!-- EN: tachylite -->
+<BMT_Terrain_Tachylite.label>tachylite</BMT_Terrain_Tachylite.label>
+
+
+<!-- EN: abyssal deep water -->
+<BiomesCore_WaterAbyssalDeep.label>eaux profondes abyssales</BiomesCore_WaterAbyssalDeep.label>
+<!-- EN: water -->
+<BiomesCore_WaterAbyssalDeep.tools.water.label>eau</BiomesCore_WaterAbyssalDeep.tools.water.label>
+
+
+<!-- EN: lagoon water -->
+<BiomesCore_WaterShallowLagoon.label>lagune</BiomesCore_WaterShallowLagoon.label>
+<!-- EN: water -->
+<BiomesCore_WaterShallowLagoon.tools.water.label>eau</BiomesCore_WaterShallowLagoon.tools.water.label>
+
+
+</LanguageData>

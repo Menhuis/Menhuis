@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: batbird -->
+<BMT_BatBird.label>TODO</BMT_BatBird.label>
+<!-- EN: left clavicle -->
+<BMT_BatBird.corePart.parts.left_clavicle.customLabel>TODO</BMT_BatBird.corePart.parts.left_clavicle.customLabel>
+<!-- EN: right clavicle -->
+<BMT_BatBird.corePart.parts.right_clavicle.customLabel>TODO</BMT_BatBird.corePart.parts.right_clavicle.customLabel>
+<!-- EN: left lung -->
+<BMT_BatBird.corePart.parts.left_lung.customLabel>TODO</BMT_BatBird.corePart.parts.left_lung.customLabel>
+<!-- EN: right lung -->
+<BMT_BatBird.corePart.parts.right_lung.customLabel>TODO</BMT_BatBird.corePart.parts.right_lung.customLabel>
+<!-- EN: left kidney -->
+<BMT_BatBird.corePart.parts.left_kidney.customLabel>TODO</BMT_BatBird.corePart.parts.left_kidney.customLabel>
+<!-- EN: right kidney -->
+<BMT_BatBird.corePart.parts.right_kidney.customLabel>TODO</BMT_BatBird.corePart.parts.right_kidney.customLabel>
+<!-- EN: left eye -->
+<BMT_BatBird.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>TODO</BMT_BatBird.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_BatBird.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>TODO</BMT_BatBird.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+<!-- EN: left ear -->
+<BMT_BatBird.corePart.parts.Neck.parts.Head.parts.left_ear.customLabel>TODO</BMT_BatBird.corePart.parts.Neck.parts.Head.parts.left_ear.customLabel>
+<!-- EN: right ear -->
+<BMT_BatBird.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>TODO</BMT_BatBird.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>
+<!-- EN: left shoulder -->
+<BMT_BatBird.corePart.parts.left_shoulder.customLabel>TODO</BMT_BatBird.corePart.parts.left_shoulder.customLabel>
+<!-- EN: left arm -->
+<BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.customLabel>TODO</BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.customLabel>
+<!-- EN: left humerus -->
+<BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_humerus.customLabel>TODO</BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_humerus.customLabel>
+<!-- EN: left radius -->
+<BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_radius.customLabel>TODO</BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_radius.customLabel>
+<!-- EN: left hand -->
+<BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>TODO</BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>
+<!-- EN: left pinky -->
+<BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>TODO</BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>
+<!-- EN: left ring finger -->
+<BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_ring_finger.customLabel>TODO</BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_ring_finger.customLabel>
+<!-- EN: left middle finger -->
+<BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>TODO</BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>
+<!-- EN: left index finger -->
+<BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>TODO</BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>
+<!-- EN: left thumb -->
+<BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>TODO</BMT_BatBird.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>
+<!-- EN: right shoulder -->
+<BMT_BatBird.corePart.parts.right_shoulder.customLabel>TODO</BMT_BatBird.corePart.parts.right_shoulder.customLabel>
+<!-- EN: right arm -->
+<BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.customLabel>TODO</BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.customLabel>
+<!-- EN: right humerus -->
+<BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_humerus.customLabel>TODO</BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_humerus.customLabel>
+<!-- EN: right radius -->
+<BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_radius.customLabel>TODO</BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_radius.customLabel>
+<!-- EN: right hand -->
+<BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.customLabel>TODO</BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.customLabel>
+<!-- EN: right pinky -->
+<BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>TODO</BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>
+<!-- EN: right ring finger -->
+<BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_ring_finger.customLabel>TODO</BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_ring_finger.customLabel>
+<!-- EN: right middle finger -->
+<BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>TODO</BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>
+<!-- EN: right index finger -->
+<BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>TODO</BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>
+<!-- EN: right thumb -->
+<BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>TODO</BMT_BatBird.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>
+<!-- EN: left leg -->
+<BMT_BatBird.corePart.parts.left_leg.customLabel>TODO</BMT_BatBird.corePart.parts.left_leg.customLabel>
+<!-- EN: left femur -->
+<BMT_BatBird.corePart.parts.left_leg.parts.left_femur.customLabel>TODO</BMT_BatBird.corePart.parts.left_leg.parts.left_femur.customLabel>
+<!-- EN: left tibia -->
+<BMT_BatBird.corePart.parts.left_leg.parts.left_tibia.customLabel>TODO</BMT_BatBird.corePart.parts.left_leg.parts.left_tibia.customLabel>
+<!-- EN: left foot -->
+<BMT_BatBird.corePart.parts.left_leg.parts.left_foot.customLabel>TODO</BMT_BatBird.corePart.parts.left_leg.parts.left_foot.customLabel>
+<!-- EN: left little toe -->
+<BMT_BatBird.corePart.parts.left_leg.parts.left_foot.parts.left_little_toe.customLabel>TODO</BMT_BatBird.corePart.parts.left_leg.parts.left_foot.parts.left_little_toe.customLabel>
+<!-- EN: left fourth toe -->
+<BMT_BatBird.corePart.parts.left_leg.parts.left_foot.parts.left_fourth_toe.customLabel>TODO</BMT_BatBird.corePart.parts.left_leg.parts.left_foot.parts.left_fourth_toe.customLabel>
+<!-- EN: left middle toe -->
+<BMT_BatBird.corePart.parts.left_leg.parts.left_foot.parts.left_middle_toe.customLabel>TODO</BMT_BatBird.corePart.parts.left_leg.parts.left_foot.parts.left_middle_toe.customLabel>
+<!-- EN: left second toe -->
+<BMT_BatBird.corePart.parts.left_leg.parts.left_foot.parts.left_second_toe.customLabel>TODO</BMT_BatBird.corePart.parts.left_leg.parts.left_foot.parts.left_second_toe.customLabel>
+<!-- EN: left big toe -->
+<BMT_BatBird.corePart.parts.left_leg.parts.left_foot.parts.left_big_toe.customLabel>TODO</BMT_BatBird.corePart.parts.left_leg.parts.left_foot.parts.left_big_toe.customLabel>
+<!-- EN: right leg -->
+<BMT_BatBird.corePart.parts.right_leg.customLabel>TODO</BMT_BatBird.corePart.parts.right_leg.customLabel>
+<!-- EN: right femur -->
+<BMT_BatBird.corePart.parts.right_leg.parts.right_femur.customLabel>TODO</BMT_BatBird.corePart.parts.right_leg.parts.right_femur.customLabel>
+<!-- EN: right tibia -->
+<BMT_BatBird.corePart.parts.right_leg.parts.right_tibia.customLabel>TODO</BMT_BatBird.corePart.parts.right_leg.parts.right_tibia.customLabel>
+<!-- EN: right foot -->
+<BMT_BatBird.corePart.parts.right_leg.parts.right_foot.customLabel>TODO</BMT_BatBird.corePart.parts.right_leg.parts.right_foot.customLabel>
+<!-- EN: right little toe -->
+<BMT_BatBird.corePart.parts.right_leg.parts.right_foot.parts.right_little_toe.customLabel>TODO</BMT_BatBird.corePart.parts.right_leg.parts.right_foot.parts.right_little_toe.customLabel>
+<!-- EN: right fourth toe -->
+<BMT_BatBird.corePart.parts.right_leg.parts.right_foot.parts.right_fourth_toe.customLabel>TODO</BMT_BatBird.corePart.parts.right_leg.parts.right_foot.parts.right_fourth_toe.customLabel>
+<!-- EN: right middle toe -->
+<BMT_BatBird.corePart.parts.right_leg.parts.right_foot.parts.right_middle_toe.customLabel>TODO</BMT_BatBird.corePart.parts.right_leg.parts.right_foot.parts.right_middle_toe.customLabel>
+<!-- EN: right second toe -->
+<BMT_BatBird.corePart.parts.right_leg.parts.right_foot.parts.right_second_toe.customLabel>TODO</BMT_BatBird.corePart.parts.right_leg.parts.right_foot.parts.right_second_toe.customLabel>
+<!-- EN: right big toe -->
+<BMT_BatBird.corePart.parts.right_leg.parts.right_foot.parts.right_big_toe.customLabel>TODO</BMT_BatBird.corePart.parts.right_leg.parts.right_foot.parts.right_big_toe.customLabel>
+
+
+<!-- EN: beetle-like with horn -->
+<BeetleLikeWithHorn.label>TODO</BeetleLikeWithHorn.label>
+<!-- EN: left elytra -->
+<BeetleLikeWithHorn.corePart.parts.left_elytra.customLabel>TODO</BeetleLikeWithHorn.corePart.parts.left_elytra.customLabel>
+<!-- EN: right elytra -->
+<BeetleLikeWithHorn.corePart.parts.right_elytra.customLabel>TODO</BeetleLikeWithHorn.corePart.parts.right_elytra.customLabel>
+<!-- EN: left eye -->
+<BeetleLikeWithHorn.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>TODO</BeetleLikeWithHorn.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BeetleLikeWithHorn.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>TODO</BeetleLikeWithHorn.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>
+<!-- EN: left antenna -->
+<BeetleLikeWithHorn.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>TODO</BeetleLikeWithHorn.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>
+<!-- EN: right antenna -->
+<BeetleLikeWithHorn.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>TODO</BeetleLikeWithHorn.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>
+<!-- EN: front left leg -->
+<BeetleLikeWithHorn.corePart.parts.front_left_leg.customLabel>TODO</BeetleLikeWithHorn.corePart.parts.front_left_leg.customLabel>
+<!-- EN: front right leg -->
+<BeetleLikeWithHorn.corePart.parts.front_right_leg.customLabel>TODO</BeetleLikeWithHorn.corePart.parts.front_right_leg.customLabel>
+<!-- EN: middle left leg -->
+<BeetleLikeWithHorn.corePart.parts.middle_left_leg.customLabel>TODO</BeetleLikeWithHorn.corePart.parts.middle_left_leg.customLabel>
+<!-- EN: middle right leg -->
+<BeetleLikeWithHorn.corePart.parts.middle_right_leg.customLabel>TODO</BeetleLikeWithHorn.corePart.parts.middle_right_leg.customLabel>
+<!-- EN: rear left leg -->
+<BeetleLikeWithHorn.corePart.parts.rear_left_leg.customLabel>TODO</BeetleLikeWithHorn.corePart.parts.rear_left_leg.customLabel>
+<!-- EN: rear right leg -->
+<BeetleLikeWithHorn.corePart.parts.rear_right_leg.customLabel>TODO</BeetleLikeWithHorn.corePart.parts.rear_right_leg.customLabel>
+
+
+<!-- EN: hunched animal -->
+<HunchedBipedWithTail.label>TODO</HunchedBipedWithTail.label>
+<!-- EN: left lung -->
+<HunchedBipedWithTail.corePart.parts.left_lung.customLabel>TODO</HunchedBipedWithTail.corePart.parts.left_lung.customLabel>
+<!-- EN: right lung -->
+<HunchedBipedWithTail.corePart.parts.right_lung.customLabel>TODO</HunchedBipedWithTail.corePart.parts.right_lung.customLabel>
+<!-- EN: left kidney -->
+<HunchedBipedWithTail.corePart.parts.left_kidney.customLabel>TODO</HunchedBipedWithTail.corePart.parts.left_kidney.customLabel>
+<!-- EN: right kidney -->
+<HunchedBipedWithTail.corePart.parts.right_kidney.customLabel>TODO</HunchedBipedWithTail.corePart.parts.right_kidney.customLabel>
+<!-- EN: left eye -->
+<HunchedBipedWithTail.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>TODO</HunchedBipedWithTail.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<HunchedBipedWithTail.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>TODO</HunchedBipedWithTail.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+<!-- EN: left ear -->
+<HunchedBipedWithTail.corePart.parts.Neck.parts.Head.parts.left_ear.customLabel>TODO</HunchedBipedWithTail.corePart.parts.Neck.parts.Head.parts.left_ear.customLabel>
+<!-- EN: right ear -->
+<HunchedBipedWithTail.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>TODO</HunchedBipedWithTail.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>
+<!-- EN: left arm -->
+<HunchedBipedWithTail.corePart.parts.left_arm.customLabel>TODO</HunchedBipedWithTail.corePart.parts.left_arm.customLabel>
+<!-- EN: front left paw -->
+<HunchedBipedWithTail.corePart.parts.left_arm.parts.front_left_paw.customLabel>TODO</HunchedBipedWithTail.corePart.parts.left_arm.parts.front_left_paw.customLabel>
+<!-- EN: right arm -->
+<HunchedBipedWithTail.corePart.parts.right_arm.customLabel>TODO</HunchedBipedWithTail.corePart.parts.right_arm.customLabel>
+<!-- EN: front right paw -->
+<HunchedBipedWithTail.corePart.parts.right_arm.parts.front_right_paw.customLabel>TODO</HunchedBipedWithTail.corePart.parts.right_arm.parts.front_right_paw.customLabel>
+<!-- EN: rear left leg -->
+<HunchedBipedWithTail.corePart.parts.rear_left_leg.customLabel>TODO</HunchedBipedWithTail.corePart.parts.rear_left_leg.customLabel>
+<!-- EN: rear left paw -->
+<HunchedBipedWithTail.corePart.parts.rear_left_leg.parts.rear_left_paw.customLabel>TODO</HunchedBipedWithTail.corePart.parts.rear_left_leg.parts.rear_left_paw.customLabel>
+<!-- EN: rear right leg -->
+<HunchedBipedWithTail.corePart.parts.rear_right_leg.customLabel>TODO</HunchedBipedWithTail.corePart.parts.rear_right_leg.customLabel>
+<!-- EN: rear right paw -->
+<HunchedBipedWithTail.corePart.parts.rear_right_leg.parts.rear_right_paw.customLabel>TODO</HunchedBipedWithTail.corePart.parts.rear_right_leg.parts.rear_right_paw.customLabel>
+
+
+</LanguageData>

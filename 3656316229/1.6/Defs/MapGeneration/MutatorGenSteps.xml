@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<GenStepDef>
+		<defName>VEE_Sinkholes</defName>
+		<order>950</order>
+		<genStep Class="GenStep_ScatterThings">
+			<thingDef>VEE_Sinkhole</thingDef>
+			<createUsedRect>true</createUsedRect>
+			<skipRoofed>true</skipRoofed>
+			<countPer10kCellsRange>1~4</countPer10kCellsRange>
+			<warnOnFail>false</warnOnFail>
+		</genStep>
+	</GenStepDef>
+	<GenStepDef>
+		<defName>VEE_DriftwoodShore</defName>
+		<order>970</order>
+		<genStep Class="VanillaExplorationExpanded.GenStep_Driftwood"/>
+	</GenStepDef>
+	<GenStepDef>
+		<defName>VEE_JadeChunks</defName>
+		<order>970</order>
+		<genStep Class="VanillaExplorationExpanded.GenStep_JadeChunks"/>
+	</GenStepDef>
+	<GenStepDef>
+		<defName>VEE_ObsidianChunks</defName>
+		<order>970</order>
+		<genStep Class="VanillaExplorationExpanded.GenStep_ObsidianChunks"/>
+	</GenStepDef>
+	<GenStepDef>
+		<defName>VEE_Cenotes_Large</defName>
+		<order>950</order>
+		<genStep Class="GenStep_ScatterThings">
+			<thingDef>VEE_Cenote</thingDef>
+			<createUsedRect>true</createUsedRect>
+			<skipRoofed>true</skipRoofed>
+			<countPer10kCellsRange>1~4</countPer10kCellsRange>
+			<warnOnFail>false</warnOnFail>
+		</genStep>
+	</GenStepDef>
+	<GenStepDef>
+		<defName>VEE_Cenotes_Small</defName>
+		<order>950</order>
+		<genStep Class="GenStep_ScatterThings">
+			<thingDef>VEE_Cenote_Small</thingDef>
+			<createUsedRect>true</createUsedRect>
+			<skipRoofed>true</skipRoofed>
+			<countPer10kCellsRange>1~4</countPer10kCellsRange>
+			<warnOnFail>false</warnOnFail>
+		</genStep>
+	</GenStepDef>
+	<GenStepDef>
+		<defName>VEE_SulfurVents</defName>
+		<order>950</order>
+		<genStep Class="GenStep_ScatterThings">
+			<thingDef>VEE_SulfurVent</thingDef>
+			<createUsedRect>true</createUsedRect>
+			<skipRoofed>true</skipRoofed>
+			<countPer10kCellsRange>1~4</countPer10kCellsRange>
+			<warnOnFail>false</warnOnFail>
+		</genStep>
+	</GenStepDef>
+	<GenStepDef MayRequire="Ludeon.RimWorld.Anomaly">
+		<defName>VEE_FleshPits_Large</defName>
+		<order>950</order>
+		<genStep Class="GenStep_ScatterThings">
+			<thingDef>VEE_InertPitGate</thingDef>
+			<createUsedRect>true</createUsedRect>
+			<skipRoofed>true</skipRoofed>
+			<count>7</count>
+			<warnOnFail>false</warnOnFail>
+		</genStep>
+	</GenStepDef>
+	<GenStepDef MayRequire="Ludeon.RimWorld.Anomaly">
+		<defName>VEE_FleshPits_Small</defName>
+		<order>950</order>
+		<genStep Class="GenStep_ScatterThings">
+			<thingDef>PitBurrow</thingDef>
+			<createUsedRect>true</createUsedRect>
+			<skipRoofed>true</skipRoofed>
+			<count>7</count>
+			<warnOnFail>false</warnOnFail>
+		</genStep>
+	</GenStepDef>
+	<GenStepDef>
+		<defName>VEE_MechanoidShipChunks</defName>
+		<order>950</order>
+		<genStep Class="GenStep_ScatterThings">
+			<thingDef>ShipChunk_Mech</thingDef>
+			<createUsedRect>true</createUsedRect>
+			<skipRoofed>true</skipRoofed>
+			<count>5</count>
+			<warnOnFail>false</warnOnFail>
+		</genStep>
+	</GenStepDef>
+	<GenStepDef MayRequire="Ludeon.RimWorld.Royalty">
+		<defName>VEE_AncientAnimaTree</defName>
+		<order>950</order>
+		<genStep Class="VanillaExplorationExpanded.GenStep_ScatterThingsClearPlants">
+			<thingDef>VEE_Plant_TreeAnima_Ancient</thingDef>
+			<createUsedRect>true</createUsedRect>
+			<skipRoofed>true</skipRoofed>
+			<count>1</count>
+			<clearSpaceSize>10</clearSpaceSize>
+			<minEdgeDist>30</minEdgeDist>
+			<warnOnFail>false</warnOnFail>
+			<nearMapCenter>true</nearMapCenter>
+		</genStep>
+	</GenStepDef>
+	
+</Defs>

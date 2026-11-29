@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Guest beds -->
+<GuestBeds.label>lits d'invités</GuestBeds.label>
+<!-- EN: Visitors prefer to sleep in beds.\n\nYou can convert beds to guest beds using the "For guests" button. -->
+<GuestBeds.helpText>Les visiteurs préfèrent dormir dans des lits.\n\nVous pouvez convertir les lits en lits d'invités en utilisant le bouton "Pour les invités".</GuestBeds.helpText>
+
+<!-- EN: Guests help out -->
+<GuestWork.label>les invités apportent leur aide</GuestWork.label>
+<!-- EN: Happy guests will help with work inside of their area if they are skilled enough. You can disable this or raise the required skill in the mod options. -->
+<GuestWork.helpText>Les invités heureux aideront à effectuer des travaux à l'intérieur de leur zone s'ils sont suffisamment qualifiés. Vous pouvez désactiver cette fonction ou augmenter le niveau de compétence requis dans les options du mod.</GuestWork.helpText>
+
+<!-- EN: Recruiting guests -->
+<RecruitGuest.label>recruter des invités</RecruitGuest.label>
+<!-- EN: You can recruit guests.\n\nRecruiting a guest will cost you goodwill with the guest's faction. Make sure you have a colonist with good social skills assigned for negotiation. -->
+<RecruitGuest.helpText>Vous pouvez recruter des invités.\n\nLe recrutement d'un invité vous coûtera de la bonne volonté avec la faction de l'invité. Assurez-vous d'avoir un colon avec de bonnes compétences sociales assigné pour la négociation.</RecruitGuest.helpText>
+
+<!-- EN: Hospitality -->
+<Hospitality.label>hospitalité</Hospitality.label>
+<!-- EN: When a group of visitors arrives, they will use your joy facilities, sleep in guest beds and buy items in their allowed area.\n\nIf they enjoyed their visit, this will increase your reputation with their faction. -->
+<Hospitality.helpText>Lorsqu'un groupe de visiteurs arrive, ils utilisent vos installations de loisirs, dorment dans des lits d'invités et achètent des articles dans leur zone autorisée.\n\nS'ils ont apprécié leur visite, cela augmentera votre réputation auprès de leur faction.</Hospitality.helpText>
+
+
+</LanguageData>

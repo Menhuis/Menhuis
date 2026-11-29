@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: cut plants -->
+<PlantsCut.label>couper les plantes</PlantsCut.label>
+<!-- EN: cutting -->
+<PlantsCut.gerund>coupe</PlantsCut.gerund>
+<!-- EN: cut -->
+<PlantsCut.verb>couper</PlantsCut.verb>
+
+<!-- EN: chop trees -->
+<TreesChop.label>abattre les arbres</TreesChop.label>
+<!-- EN: chopping -->
+<TreesChop.gerund>abat</TreesChop.gerund>
+<!-- EN: chop trees -->
+<TreesChop.verb>abattre</TreesChop.verb>
+
+
+</LanguageData>

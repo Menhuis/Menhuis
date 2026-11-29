@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<RomanceOnTheRim_Tale_Kiss.label>kiss tale</RomanceOnTheRim_Tale_Kiss.label>
+<RomanceOnTheRim_Tale_Kiss.rulePack.rulesStrings>
+    <li>tale_noun->Le baiser de [INITIATOR_nameDef] avec [RECIPIENT_nameDef]</li>
+    <li>image->[INITIATOR_nameFull] enroule ses bras autour de la taille de [RECIPIENT_nameFull] [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] tient le visage de [RECIPIENT_nameFull] [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] se penche en avant [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] fait un câlin à [RECIPIENT_nameFull] dans le dos de cette dernière [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] appuie son front contre [RECIPIENT_nameFull] [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] prend le menton de [RECIPIENT_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase->tout en regardant les yeux embrumés de [RECIPIENT_nameDef]</li>
+    <li>circumstance_phrase->avec une respiration lourde</li>
+    <li>circumstance_phrase->avec un sentiment de force</li>
+    <li>circumstance_phrase->avec un sentiment de tendresse</li>
+    <li>circumstance_phrase->tout en fixant [RECIPIENT_nameFull] du regard</li>
+    <li>circumstance_phrase->pendant que d'autres rient gaiement</li>
+    <li>desc_sentence->[RECIPIENT_nameDef] rend le baiser de [INITIATOR_nameDef] avec passion.</li>
+    <li>desc_sentence->[RECIPIENT_nameDef] ferme ses yeux.</li>
+    <li>desc_sentence->[RECIPIENT_nameDef] passe ses bras autour du cou de [INITIATOR_nameDef].</li>
+    <li>desc_sentence->[RECIPIENT_nameDef] se tient sur la pointe des pieds.</li>
+    <li>desc_sentence->[RECIPIENT_nameDef] sourit doucement.</li>
+    <li>desc_sentence->[RECIPIENT_nameDef] cache timidement les yeux de [INITIATOR_nameDef].</li>
+</RomanceOnTheRim_Tale_Kiss.rulePack.rulesStrings>
+
+
+</LanguageData>

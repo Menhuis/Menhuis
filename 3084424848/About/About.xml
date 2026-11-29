@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Vanilla Factions Expanded - Tribals [Fr]</name>
+	<author>Joedox</author>
+	<supportedVersions>		
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>oskarpotocki.vfe.tribals</packageId>
+			<displayName>Vanilla Factions Expanded - Tribals</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3079786283</steamWorkshopUrl>
+		</li>
+	</modDependencies>	
+	<packageId>Joedox.oskarpotocki.vfe.tribals.Fr</packageId>
+	<description>
+&lt;size=18&gt;Traduction &lt;color=#3691FF&gt;fra&lt;/color&gt;&lt;color=#FFFFFF&gt;nça&lt;/color&gt;&lt;color=#E00000&gt;ise&lt;/color&gt; du mod :&lt;b&gt; Vanilla Factions Expanded - Tribals &lt;/b&gt; &lt;/size&gt;
+
+
+Aventurez-vous au cœur de la survie primitive avec Vanilla Factions Expanded - Tribals. En commençant comme des hommes sauvages sans sophistication avec rien d'autre que du feu à votre disposition, faites face à la dure réalité de la nature sauvage en vous efforçant de former une nouvelle tribu. Faites l'expérience des regroupements tribaux cruciaux qui débloquent un chemin allant de la médecine de base à la fabrication d'armes simplistes, jusqu'à l'essence de la culture, de l'idéologie et bien plus encore.
+
+Au fur et à mesure que vous progressez laborieusement dans les niveaux technologiques, les points de pierre angulaire vous permettent de choisir l'éthique de votre faction et d'améliorer considérablement les capacités de votre peuple. Le défi supplémentaire de la survie fait que chaque progrès technologique est perçu comme un accomplissement monumental.
+
+Ce mod introduit de nouvelles armes, telles que des pieux et des piques, ainsi que des structures communes telles que de grands feux et des places assises, enrichissant à la fois votre expérience en début et en fin de partie. Votre voyage, de la simple survie aux avancées ultratech, se déroule comme un récit rempli d'épreuves, d'unité et de l'essence même de la civilisation.
+
+Je vous encourage à vous abonner à Vanilla Factions Expanded - Tribals si vous cherchez à redéfinir votre expérience de RimWorld, d'un début brut et authentique à une fin satisfaisante et technologiquement avancée. L'histoire de vos humbles débuts jusqu'à l'atteinte de la gloire ultratech est là pour que vous la preniez.
+	</description>
+
+	<loadBefore>
+		<li></li>
+	</loadBefore>
+
+	<loadAfter>			
+		<li>oskarpotocki.vfe.tribals</li>
+	</loadAfter>
+
+	<incompatibleWith>
+		<li>joedox.vanillamegapack.fr</li>
+	</incompatibleWith>
+
+</ModMetaData>

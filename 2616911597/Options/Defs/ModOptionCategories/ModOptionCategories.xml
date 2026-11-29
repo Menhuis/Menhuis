@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ModSettingsFramework.ModOptionCategoryDef Name="VE_ModOptionsBase" Abstract="True">
+		<modSettingsName>Vanilla Expanded [Fr]</modSettingsName>
+		<modPackageSettingsID>joedox.oskarpotocki.vanillafactionsexpanded.core.fr</modPackageSettingsID>
+	</ModSettingsFramework.ModOptionCategoryDef>
+
+	<ModSettingsFramework.ModOptionCategoryDef ParentName="VE_ModOptionsBase">
+		<defName>VanillaOption</defName>
+		<label>  &lt;color=#E5E54C&gt;Vanilla Expanded&lt;/color&gt;</label>
+		<order>0</order>
+	</ModSettingsFramework.ModOptionCategoryDef>
+
+
+</Defs>

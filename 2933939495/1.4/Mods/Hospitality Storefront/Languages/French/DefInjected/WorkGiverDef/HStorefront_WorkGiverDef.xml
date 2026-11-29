@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<CashRegister_EmptyRegister.label>vider la caisse enregistreuse</CashRegister_EmptyRegister.label>
+<CashRegister_EmptyRegister.gerund>collecte des fonds</CashRegister_EmptyRegister.gerund>
+<CashRegister_EmptyRegister.verb>vider la caisse</CashRegister_EmptyRegister.verb>
+
+<Storefront_StandBy.label>attendre les clients (magasin)</Storefront_StandBy.label>
+<Storefront_StandBy.gerund>attente</Storefront_StandBy.gerund>
+<Storefront_StandBy.verb>attendre</Storefront_StandBy.verb>
+
+<Storefront_Sell.label>vendre</Storefront_Sell.label>
+<Storefront_Sell.gerund>vente</Storefront_Sell.gerund>
+<Storefront_Sell.verb>vendre</Storefront_Sell.verb>
+
+
+</LanguageData>

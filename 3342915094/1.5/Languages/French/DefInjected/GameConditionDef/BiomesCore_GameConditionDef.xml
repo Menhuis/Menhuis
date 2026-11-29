@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: earthquake -->
+<Earthquake.label>tremblement de terre</Earthquake.label>
+<!-- EN: An earthquake has begun! The cavern may destabilize and pawns will have trouble moving around and may be stunned! -->
+<Earthquake.description>Un tremblement de terre a commencé ! La caverne peut se déstabiliser et les colons auront du mal à se déplacer et pourront être assommés !</Earthquake.description>
+<!-- EN: The earthquake is subsiding. -->
+<Earthquake.endMessage>Le tremblement de terre s'est arrêté.</Earthquake.endMessage>
+<!-- EN: An earthquake has begun! The cavern may destabilize and pawns will have trouble moving around and may be stunned! -->
+<Earthquake.letterText>Un tremblement de terre a commencé ! La caverne peut se déstabiliser et les colons auront du mal à se déplacer et pourront être assommés !</Earthquake.letterText>
+
+
+</LanguageData>

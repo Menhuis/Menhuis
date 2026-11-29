@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: bile high -->
+<BMT_BileThought.stages.bile_high.label>TODO</BMT_BileThought.stages.bile_high.label>
+<!-- EN: I may not be able to feel my fingers, but I can hear colors now. -->
+<BMT_BileThought.stages.bile_high.description>TODO</BMT_BileThought.stages.bile_high.description>
+
+
+<!-- EN: megaphorid parasitic infection -->
+<BMT_PhoridInfection.stages.megaphorid_parasitic_infection.label>TODO</BMT_PhoridInfection.stages.megaphorid_parasitic_infection.label>
+<!-- EN: I can feel them wriggling under my skin, eating me alive. It's driving me mad! -->
+<BMT_PhoridInfection.stages.megaphorid_parasitic_infection.description>TODO</BMT_PhoridInfection.stages.megaphorid_parasitic_infection.description>
+
+
+<!-- EN: drank regal milk -->
+<BMT_DrankRegalMilk.stages.drank_regal_milk.label>TODO</BMT_DrankRegalMilk.stages.drank_regal_milk.label>
+<!-- EN: That milk was amazing. It was like a fine meal unto itself. -->
+<BMT_DrankRegalMilk.stages.drank_regal_milk.description>TODO</BMT_DrankRegalMilk.stages.drank_regal_milk.description>
+
+
+<!-- EN: intense itching -->
+<BMT_ItchinessThought.stages.intense_itching.label>TODO</BMT_ItchinessThought.stages.intense_itching.label>
+<!-- EN: My skin itches so bad. I hate it! -->
+<BMT_ItchinessThought.stages.intense_itching.description>TODO</BMT_ItchinessThought.stages.intense_itching.description>
+
+
+<!-- EN: observed maligoat -->
+<BMT_ObservedMaligoat.stages.observed_maligoat.label>TODO</BMT_ObservedMaligoat.stages.observed_maligoat.label>
+<!-- EN: What in the FUCK is that thing?! -->
+<BMT_ObservedMaligoat.stages.observed_maligoat.description>TODO</BMT_ObservedMaligoat.stages.observed_maligoat.description>
+
+
+</LanguageData>

@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: barbed pangolin -->
+<BMT_BarbedPangolin.label>TODO</BMT_BarbedPangolin.label>
+<!-- EN: pangopup -->
+<BMT_BarbedPangolin.lifeStages.pangopup.label>TODO</BMT_BarbedPangolin.lifeStages.pangopup.label>
+<!-- EN: pangopups -->
+<BMT_BarbedPangolin.lifeStages.pangopup.labelPlural>TODO</BMT_BarbedPangolin.lifeStages.pangopup.labelPlural>
+
+
+<!-- EN: bilious varog -->
+<BMT_BiliousVarog.label>TODO</BMT_BiliousVarog.label>
+
+
+<!-- EN: bloodletter petrel -->
+<BMT_BloodletterPetrel.label>TODO</BMT_BloodletterPetrel.label>
+<!-- EN: bloodletter petrel chick -->
+<BMT_BloodletterPetrel.lifeStages.bloodletter_petrel_chick.label>TODO</BMT_BloodletterPetrel.lifeStages.bloodletter_petrel_chick.label>
+
+
+<!-- EN: bunkerbug -->
+<BMT_BunkerBug.label>TODO</BMT_BunkerBug.label>
+
+
+<!-- EN: carrion vulture -->
+<BMT_CarrionVulture.label>TODO</BMT_CarrionVulture.label>
+<!-- EN: carrion vulture chick -->
+<BMT_CarrionVulture.lifeStages.carrion_vulture_chick.label>TODO</BMT_CarrionVulture.lifeStages.carrion_vulture_chick.label>
+
+
+<!-- EN: famine locust -->
+<BMT_FamineLocust.label>TODO</BMT_FamineLocust.label>
+
+
+<!-- EN: fenrid stoat -->
+<BMT_FenridStoat.label>TODO</BMT_FenridStoat.label>
+<!-- EN: stoat puppy -->
+<BMT_FenridStoat.lifeStages.stoat_puppy.label>TODO</BMT_FenridStoat.lifeStages.stoat_puppy.label>
+<!-- EN: stoat puppies -->
+<BMT_FenridStoat.lifeStages.stoat_puppy.labelPlural>TODO</BMT_FenridStoat.lifeStages.stoat_puppy.labelPlural>
+
+
+<!-- EN: gastro toad -->
+<BMT_GastroToad.label>TODO</BMT_GastroToad.label>
+<!-- EN: gastro toadlet -->
+<BMT_GastroToad.lifeStages.gastro_toadlet-0.label>TODO</BMT_GastroToad.lifeStages.gastro_toadlet-0.label>
+<!-- EN: gastro toadlet -->
+<BMT_GastroToad.lifeStages.gastro_toadlet-1.label>TODO</BMT_GastroToad.lifeStages.gastro_toadlet-1.label>
+
+<!-- EN: polluwog -->
+<BMT_Polluwog.label>TODO</BMT_Polluwog.label>
+
+
+<!-- EN: glowtail -->
+<BMT_Glowtail.label>TODO</BMT_Glowtail.label>
+
+
+<!-- EN: maligoat -->
+<BMT_Maligoat.label>TODO</BMT_Maligoat.label>
+<!-- EN: maligoat doe -->
+<BMT_Maligoat.labelFemale>TODO</BMT_Maligoat.labelFemale>
+<!-- EN: baby maligoat -->
+<BMT_Maligoat.lifeStages.baby_maligoat.label>TODO</BMT_Maligoat.lifeStages.baby_maligoat.label>
+
+
+<!-- EN: mantrap -->
+<BMT_Creature_Mantrap.label>TODO</BMT_Creature_Mantrap.label>
+
+
+<!-- EN: megakrill -->
+<BMT_Megakrill.label>TODO</BMT_Megakrill.label>
+
+
+<!-- EN: megaphorid -->
+<BMT_Megaphorid.label>TODO</BMT_Megaphorid.label>
+
+<!-- EN: megaphorid maggot -->
+<BMT_MegaphoridLarva.label>TODO</BMT_MegaphoridLarva.label>
+
+
+<!-- EN: megaroach -->
+<BMT_Megaroach.label>TODO</BMT_Megaroach.label>
+
+
+<!-- EN: mucklurker catfish -->
+<BMT_MucklurkerCatfish.label>TODO</BMT_MucklurkerCatfish.label>
+
+
+<!-- EN: mutagenic norphea -->
+<BMT_MutagenicNorphea.label>TODO</BMT_MutagenicNorphea.label>
+<!-- EN: norphea nymph -->
+<BMT_MutagenicNorphea.lifeStages.norphea_nymph.label>TODO</BMT_MutagenicNorphea.lifeStages.norphea_nymph.label>
+
+
+<!-- EN: mutating tumorfish -->
+<BMT_MutatingTumorfishAdult.label>TODO</BMT_MutatingTumorfishAdult.label>
+
+<!-- EN: mutating tumorfish fry -->
+<BMT_MutatingTumorfishFry.label>TODO</BMT_MutatingTumorfishFry.label>
+
+<!-- EN: mutating tumorfish spawn -->
+<BMT_MutatingTumorfishSpawn.label>TODO</BMT_MutatingTumorfishSpawn.label>
+
+
+<!-- EN: pustule hornet -->
+<BMT_ColonyPustuleHornet.label>TODO</BMT_ColonyPustuleHornet.label>
+
+<!-- EN: pustule hornet -->
+<BMT_PustuleHornet.label>TODO</BMT_PustuleHornet.label>
+
+<!-- EN: pustule hornet -->
+<BMT_PustuleHornetSpawned.label>TODO</BMT_PustuleHornetSpawned.label>
+
+
+<!-- EN: pustule queen -->
+<BMT_ColonyPustuleHornetQueen.label>TODO</BMT_ColonyPustuleHornetQueen.label>
+
+<!-- EN: pustule queen -->
+<BMT_PustuleHornetQueen.label>TODO</BMT_PustuleHornetQueen.label>
+
+
+<!-- EN: sacapillar -->
+<BMT_Sacapillar.label>TODO</BMT_Sacapillar.label>
+
+
+<!-- EN: screecher -->
+<BMT_Screecher.label>TODO</BMT_Screecher.label>
+<!-- EN: screecher chick -->
+<BMT_Screecher.lifeStages.screecher_chick.label>TODO</BMT_Screecher.lifeStages.screecher_chick.label>
+
+
+<!-- EN: sludge crawler -->
+<BMT_SludgeCrawler.label>TODO</BMT_SludgeCrawler.label>
+
+
+<!-- EN: smog moth -->
+<BMT_SmogMoth.label>TODO</BMT_SmogMoth.label>
+
+<!-- EN: smog caterpillar -->
+<BMT_SmogMothLarvae.label>TODO</BMT_SmogMothLarvae.label>
+
+<!-- EN: smog pupa -->
+<BMT_SmogPupa.label>TODO</BMT_SmogPupa.label>
+
+
+<!-- EN: swarmcaller -->
+<BMT_Swarmcaller.label>TODO</BMT_Swarmcaller.label>
+
+
+<!-- EN: tainted turtle -->
+<BMT_TaintedTurtle.label>TODO</BMT_TaintedTurtle.label>
+
+
+<!-- EN: tox-wool sheep -->
+<BMT_ToxSheep.label>TODO</BMT_ToxSheep.label>
+<!-- EN: tox ewe -->
+<BMT_ToxSheep.labelFemale>TODO</BMT_ToxSheep.labelFemale>
+<!-- EN: tox ram -->
+<BMT_ToxSheep.labelMale>TODO</BMT_ToxSheep.labelMale>
+<!-- EN: tox sheeps -->
+<BMT_ToxSheep.labelPlural>TODO</BMT_ToxSheep.labelPlural>
+<!-- EN: tox lamb -->
+<BMT_ToxSheep.lifeStages.tox_lamb.label>TODO</BMT_ToxSheep.lifeStages.tox_lamb.label>
+<!-- EN: tox lambs -->
+<BMT_ToxSheep.lifeStages.tox_lamb.labelPlural>TODO</BMT_ToxSheep.lifeStages.tox_lamb.labelPlural>
+
+
+<!-- EN: triple snapper -->
+<BMT_TripleSnapper.label>TODO</BMT_TripleSnapper.label>
+
+
+<!-- EN: varmot -->
+<BMT_Varmot.label>TODO</BMT_Varmot.label>
+
+
+<!-- EN: waste hound -->
+<BMT_WasteHound.label>TODO</BMT_WasteHound.label>
+<!-- EN: hound puppy -->
+<BMT_WasteHound.lifeStages.hound_puppy.label>TODO</BMT_WasteHound.lifeStages.hound_puppy.label>
+<!-- EN: warg puppies -->
+<BMT_WasteHound.lifeStages.hound_puppy.labelPlural>TODO</BMT_WasteHound.lifeStages.hound_puppy.labelPlural>
+
+
+</LanguageData>

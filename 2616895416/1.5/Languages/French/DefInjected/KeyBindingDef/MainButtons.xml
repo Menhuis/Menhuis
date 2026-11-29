@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <MintMenus_BuildMenu.label>Menu Construire de Mint</MintMenus_BuildMenu.label>
+  <MintMenus_MintResearch.label>Menu Recherche de Mint</MintMenus_MintResearch.label>
+  <MintMenus_MintWheel.label>Roue de Mint</MintMenus_MintWheel.label>
+
+<MintMenus_MintBillMenu.label>Menu projet Mint</MintMenus_MintBillMenu.label>
+<!--EN MintMenus_MintBillMenu.label>Mint Bill Menu</MintMenus_MintBillMenu.label-->
+<MintMenus_PinningHide.label>Cacher la lecture des ressources (sauf les broches)</MintMenus_PinningHide.label>
+<!--EN MintMenus_PinningHide.label>Hide resource readout (except pins)</MintMenus_PinningHide.label-->
+<MintMenus_MintGearMenu.label>Roue de Mint</MintMenus_MintGearMenu.label>
+
+
+</LanguageData>

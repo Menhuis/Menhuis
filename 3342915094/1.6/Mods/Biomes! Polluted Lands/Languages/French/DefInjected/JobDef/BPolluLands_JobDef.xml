@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: digging up a {0}. -->
+<BMT_DigUpCorpse.reportString>TODO</BMT_DigUpCorpse.reportString>
+
+
+<!-- EN: vomiting. -->
+<BMT_BloodVomit.reportString>TODO</BMT_BloodVomit.reportString>
+
+
+<!-- EN: Doing something. -->
+<BMT_CastAbilityMeleeWithReservation.reportString>TODO</BMT_CastAbilityMeleeWithReservation.reportString>
+
+
+</LanguageData>

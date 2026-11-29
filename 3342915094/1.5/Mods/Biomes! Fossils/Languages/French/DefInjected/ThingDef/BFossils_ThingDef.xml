@@ -1,0 +1,389 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: large amber -->
+<BMT_AmberSculptureLarge.label>ambre (grand)</BMT_AmberSculptureLarge.label>
+<!-- EN: A large piece of amber sculpted into an artistic form. -->
+<BMT_AmberSculptureLarge.description>Un grand morceau d'ambre sculpté dans une forme artistique.</BMT_AmberSculptureLarge.description>
+
+<!-- EN: medium amber -->
+<BMT_AmberSculptureMedium.label>ambre</BMT_AmberSculptureMedium.label>
+<!-- EN: A torso-sized piece of amber sculpted into an artistic form. -->
+<BMT_AmberSculptureMedium.description>Un morceau d'ambre de la taille d'un torse, sculpté dans une forme artistique.</BMT_AmberSculptureMedium.description>
+
+
+<!-- EN: dino hat carni -->
+<BMT_Apparel_DinoHatCarni.label>capuchon de dino (carnivore)</BMT_Apparel_DinoHatCarni.label>
+<!-- EN: A soft, thick cap. Great for keeping warm in winter. -->
+<BMT_Apparel_DinoHatCarni.description>Un capuchon doux et épais. Idéal pour rester au chaud en hiver.</BMT_Apparel_DinoHatCarni.description>
+
+<!-- EN: dino hat herbi -->
+<BMT_Apparel_DinoHatHerbi.label>capuchon de dino (herbivore)</BMT_Apparel_DinoHatHerbi.label>
+<!-- EN: A soft, thick cap. Great for keeping warm in winter. -->
+<BMT_Apparel_DinoHatHerbi.description>Un capuchon doux et épais. Idéal pour rester au chaud en hiver.</BMT_Apparel_DinoHatHerbi.description>
+
+<!-- EN: dino hat mascot -->
+<BMT_Apparel_DinoHatMascot.label>capuchon de dino (mascotte)</BMT_Apparel_DinoHatMascot.label>
+<!-- EN: A soft, thick cap. Great for keeping warm in winter. -->
+<BMT_Apparel_DinoHatMascot.description>Un capuchon doux et épais. Idéal pour rester au chaud en hiver.</BMT_Apparel_DinoHatMascot.description>
+
+
+<!-- EN: dino mascot -->
+<BMT_Apparel_MascotOutfit.label>costume de dino (mascotte)</BMT_Apparel_MascotOutfit.label>
+<!-- EN: A dino-parka for staying warm in even the coldest of temperatures. -->
+<BMT_Apparel_MascotOutfit.description>Une parka de dinosaure pour rester au chaud même par les températures les plus froides.</BMT_Apparel_MascotOutfit.description>
+
+
+<!-- EN: dino footprints table slab -->
+<BMT_DinoFootprintsTableSlab.label>table dalle d'empreintes de dino</BMT_DinoFootprintsTableSlab.label>
+<!-- EN: An ordinary footprint. -->
+<BMT_DinoFootprintsTableSlab.description>Une empreinte ordinaire.</BMT_DinoFootprintsTableSlab.description>
+
+<!-- EN: kaiju footprint table slab -->
+<BMT_KaijuFootprintTableSlab.label>table dalle d'empreinte de Kaiju</BMT_KaijuFootprintTableSlab.label>
+<!-- EN: An ordinary footprint. -->
+<BMT_KaijuFootprintTableSlab.description>Une empreinte ordinaire.</BMT_KaijuFootprintTableSlab.description>
+
+<!-- EN: nest table slab -->
+<BMT_NestTableSlab.label>table dalle de nid</BMT_NestTableSlab.label>
+<!-- EN: An ordinary footprint. -->
+<BMT_NestTableSlab.description>Une empreinte ordinaire.</BMT_NestTableSlab.description>
+
+
+<!-- EN: diorama coast -->
+<BMT_DioramaCoast.label>diorama d'un littoral</BMT_DioramaCoast.label>
+<!-- EN: A large diorama of a prehistoric environment reproduced in immaculate detail. -->
+<BMT_DioramaCoast.description>Un grand diorama d'un environnement préhistorique reproduit dans les moindres détails.</BMT_DioramaCoast.description>
+
+<!-- EN: diorama plains -->
+<BMT_DioramaPlains.label>diorama d'une plaine</BMT_DioramaPlains.label>
+<!-- EN: A large diorama of a prehistoric environment reproduced in immaculate detail. -->
+<BMT_DioramaPlains.description>Un grand diorama d'un environnement préhistorique reproduit dans les moindres détails.</BMT_DioramaPlains.description>
+
+<!-- EN: diorama valley -->
+<BMT_DioramaValley.label>diorama d'une vallée</BMT_DioramaValley.label>
+<!-- EN: A large diorama of a prehistoric environment reproduced in immaculate detail. -->
+<BMT_DioramaValley.description>Un grand diorama d'un environnement préhistorique reproduit dans les moindres détails.</BMT_DioramaValley.description>
+
+
+<!-- EN: chungkingosaurus sign -->
+<BMT_FossilInfo1Chungking.label>panneau chungkingosaure</BMT_FossilInfo1Chungking.label>
+<!-- EN: A sign about chungkingosaurus, a relative of stegosaurus. -->
+<BMT_FossilInfo1Chungking.description>Un panneau sur le chungkingosaure, un parent du stégosaure.</BMT_FossilInfo1Chungking.description>
+
+<!-- EN: cloning sign -->
+<BMT_FossilInfo1Dna.label>panneau de clonage</BMT_FossilInfo1Dna.label>
+<!-- EN: A sign about cloning dinosaurs. -->
+<BMT_FossilInfo1Dna.description>Un panneau sur le clonage des dinosaures.</BMT_FossilInfo1Dna.description>
+
+<!-- EN: fern sign -->
+<BMT_FossilInfo1Fern.label>panneau de fougère</BMT_FossilInfo1Fern.label>
+<!-- EN: A sign about ancient plants. -->
+<BMT_FossilInfo1Fern.description>Un panneau sur des anciennes plantes.</BMT_FossilInfo1Fern.description>
+
+<!-- EN: fish sign -->
+<BMT_FossilInfo1Fish.label>panneau de poisson</BMT_FossilInfo1Fish.label>
+<!-- EN: A sign about prehistoric fish. -->
+<BMT_FossilInfo1Fish.description>Un panneau sur les poissons préhistoriques.</BMT_FossilInfo1Fish.description>
+
+<!-- EN: footprints sign -->
+<BMT_FossilInfo1Footprints.label>panneau d'empreintes</BMT_FossilInfo1Footprints.label>
+<!-- EN: A sign explaining how much we can learn from fossil footprints. -->
+<BMT_FossilInfo1Footprints.description>Un panneau expliquant tout ce que nous pouvons apprendre des empreintes fossilisées.</BMT_FossilInfo1Footprints.description>
+
+<!-- EN: skeleton sign -->
+<BMT_FossilInfo1Leaelly.label>panneau de squelette</BMT_FossilInfo1Leaelly.label>
+<!-- EN: A sign showcasing an ancient creature. -->
+<BMT_FossilInfo1Leaelly.description>Un panneau présentant une ancienne créature.</BMT_FossilInfo1Leaelly.description>
+
+<!-- EN: shell sign -->
+<BMT_FossilInfo1Shell.label>panneau de coquille</BMT_FossilInfo1Shell.label>
+<!-- EN: A sign about fossilized ammonites. -->
+<BMT_FossilInfo1Shell.description>Un panneau sur les ammonites fossilisées.</BMT_FossilInfo1Shell.description>
+
+<!-- EN: text sign -->
+<BMT_FossilInfo1Text.label>panneau de texte</BMT_FossilInfo1Text.label>
+<!-- EN: A sign about dinosaurs. -->
+<BMT_FossilInfo1Text.description>Un panneau sur les dinosaures.</BMT_FossilInfo1Text.description>
+
+<!-- EN: triceratops sign -->
+<BMT_FossilInfo1TriSkull.label>panneau tricératops</BMT_FossilInfo1TriSkull.label>
+<!-- EN: A sign about triceratops. -->
+<BMT_FossilInfo1TriSkull.description>Un panneau sur les tricératops.</BMT_FossilInfo1TriSkull.description>
+
+<!-- EN: cloning sign -->
+<BMT_FossilInfo2Dna.label>panneau de clonage</BMT_FossilInfo2Dna.label>
+<!-- EN: A sign showing how the first genespliced dinosaurs were made. -->
+<BMT_FossilInfo2Dna.description>Un panneau montrant comment les premiers dinosaures génépliqués ont été créés.</BMT_FossilInfo2Dna.description>
+
+<!-- EN: footprints sign -->
+<BMT_FossilInfo2Footprints.label>panneau d'empreintes</BMT_FossilInfo2Footprints.label>
+<!-- EN: A sign comparing different dinosaur footprints. -->
+<BMT_FossilInfo2Footprints.description>Un panneau comparant différentes empreintes de dinosaures.</BMT_FossilInfo2Footprints.description>
+
+<!-- EN: gallimimus sign -->
+<BMT_FossilInfo2Gallimimus.label>panneau gallimimus</BMT_FossilInfo2Gallimimus.label>
+<!-- EN: A sign all about the gallimimus. -->
+<BMT_FossilInfo2Gallimimus.description>Un panneau sur le gallimimus.</BMT_FossilInfo2Gallimimus.description>
+
+<!-- EN: iguanodon sign -->
+<BMT_FossilInfo2Iguanodon.label>panneau iguanodon</BMT_FossilInfo2Iguanodon.label>
+<!-- EN: A sign about ancient iguanodons. -->
+<BMT_FossilInfo2Iguanodon.description>Un panneau sur les anciens iguanodons.</BMT_FossilInfo2Iguanodon.description>
+
+<!-- EN: mosasaurus sign -->
+<BMT_FossilInfo2Mosa.label>panneau mosasaure</BMT_FossilInfo2Mosa.label>
+<!-- EN: A sign about a huge prehistoric sea creature. -->
+<BMT_FossilInfo2Mosa.description>Un panneau sur une énorme créature marine préhistorique.</BMT_FossilInfo2Mosa.description>
+
+<!-- EN: plants sign -->
+<BMT_FossilInfo2Plants.label>panneau de plantes</BMT_FossilInfo2Plants.label>
+<!-- EN: A sign all about ancient plants. -->
+<BMT_FossilInfo2Plants.description>Un panneau sur les anciennes plantes.</BMT_FossilInfo2Plants.description>
+
+<!-- EN: pteranodon sign -->
+<BMT_FossilInfo2Ptero.label>panneau ptéranodon</BMT_FossilInfo2Ptero.label>
+<!-- EN: A sign about flying dinosaurs. -->
+<BMT_FossilInfo2Ptero.description>Un panneau sur les dinosaures volants.</BMT_FossilInfo2Ptero.description>
+
+<!-- EN: evolution sign -->
+<BMT_FossilInfo2Road.label>panneau d'évolution</BMT_FossilInfo2Road.label>
+<!-- EN: An infographic about dinosaur evolution. -->
+<BMT_FossilInfo2Road.description>Une infographie sur l'évolution des dinosaures.</BMT_FossilInfo2Road.description>
+
+<!-- EN: spinosaurus sign -->
+<BMT_FossilInfo2Spino.label>panneau spinosaure</BMT_FossilInfo2Spino.label>
+<!-- EN: A sign about ancient spinosaurus. -->
+<BMT_FossilInfo2Spino.description>Un panneau sur les anciens spinosaures.</BMT_FossilInfo2Spino.description>
+
+<!-- EN: t-rex sign -->
+<BMT_FossilInfo2Trex.label>panneau tyrannosaure</BMT_FossilInfo2Trex.label>
+<!-- EN: A sign all about the fearsome tyrannosaurus rex. -->
+<BMT_FossilInfo2Trex.description>Un panneau sur le redoutable tyrannosaure rex.</BMT_FossilInfo2Trex.description>
+
+<!-- EN: allosaurus sign -->
+<BMT_FossilInfo3Allosaurus.label>panneau allosaure</BMT_FossilInfo3Allosaurus.label>
+<!-- EN: A sign about allosaurus. -->
+<BMT_FossilInfo3Allosaurus.description>Un panneau sur les allosaures.</BMT_FossilInfo3Allosaurus.description>
+
+<!-- EN: ankylosaur sign -->
+<BMT_FossilInfo3Ankleo.label>panneau ankylosaure</BMT_FossilInfo3Ankleo.label>
+<!-- EN: A sign showing the ankylosaur and related dinosaurs. -->
+<BMT_FossilInfo3Ankleo.description>Un panneau montrant l'ankylosaure et les dinosaures apparentés.</BMT_FossilInfo3Ankleo.description>
+
+<!-- EN: chlorosaurus sign -->
+<BMT_FossilInfo3Chlorosaurus.label>panneau centrosaurinés</BMT_FossilInfo3Chlorosaurus.label>
+<!-- EN: A sign about a frilled dinosaur and its relatives. -->
+<BMT_FossilInfo3Chlorosaurus.description>Un panneau sur un dinosaure à collerette et ses congénères.</BMT_FossilInfo3Chlorosaurus.description>
+
+<!-- EN: cloning sign -->
+<BMT_FossilInfo3Cloning.label>panneau de clonage</BMT_FossilInfo3Cloning.label>
+<!-- EN: A sign explaining the cloning process. -->
+<BMT_FossilInfo3Cloning.description>Un panneau expliquant le processus de clonage.</BMT_FossilInfo3Cloning.description>
+
+<!-- EN: life cycle sign -->
+<BMT_FossilInfo3Cycle.label>panneau du cycle de vie</BMT_FossilInfo3Cycle.label>
+<!-- EN: A sign showing the life cycle of a dinosaur. -->
+<BMT_FossilInfo3Cycle.description>Un panneau montrant le cycle de vie d'un dinosaure.</BMT_FossilInfo3Cycle.description>
+
+<!-- EN: fossilization sign -->
+<BMT_FossilInfo3Dying.label>panneau de fossilisation</BMT_FossilInfo3Dying.label>
+<!-- EN: A sign showing how a dinosaur becomes a fossil. -->
+<BMT_FossilInfo3Dying.description>Un panneau montrant comment un dinosaure devient un fossile.</BMT_FossilInfo3Dying.description>
+
+<!-- EN: footprints sign -->
+<BMT_FossilInfo3Footprints.label>panneau d'empreintes</BMT_FossilInfo3Footprints.label>
+<!-- EN: A sign showing evolution of dinosaur feet. -->
+<BMT_FossilInfo3Footprints.description>Un panneau montrant l'évolution des pattes de dinosaures.</BMT_FossilInfo3Footprints.description>
+
+<!-- EN: brachiosaur sign -->
+<BMT_FossilInfo3Measured.label>panneau brachiosaure</BMT_FossilInfo3Measured.label>
+<!-- EN: A sign showing one of the biggest dinosaurs. -->
+<BMT_FossilInfo3Measured.description>Un panneau montrant l'un des plus grands dinosaures.</BMT_FossilInfo3Measured.description>
+
+<!-- EN: raptors sign -->
+<BMT_FossilInfo3Raptors.label>panneau raptors</BMT_FossilInfo3Raptors.label>
+<!-- EN: A sign showing members of the raptor family. -->
+<BMT_FossilInfo3Raptors.description>Un panneau montrant les membres de la famille des raptors.</BMT_FossilInfo3Raptors.description>
+
+<!-- EN: triceratops sign -->
+<BMT_FossilInfo3Triceratops.label>panneau tricératops</BMT_FossilInfo3Triceratops.label>
+<!-- EN: A sign explaining triceratops fossils. -->
+<BMT_FossilInfo3Triceratops.description>Un panneau expliquant les fossiles de tricératops.</BMT_FossilInfo3Triceratops.description>
+
+
+<!-- EN: amber -->
+<BMT_MineableAmber.label>ambre</BMT_MineableAmber.label>
+<!-- EN: Rock containing bits of amber. -->
+<BMT_MineableAmber.description>Roche contenant des morceaux d'ambre.</BMT_MineableAmber.description>
+
+<!-- EN: fossils -->
+<BMT_MineableFossils.label>fossile</BMT_MineableFossils.label>
+<!-- EN: Rock containing fossils. -->
+<BMT_MineableFossils.description>Roche contenant des fossiles.</BMT_MineableFossils.description>
+
+
+<!-- EN: ceratops plush -->
+<BMT_CeratopsPlush.label>peluche ceratops</BMT_CeratopsPlush.label>
+<!-- EN: A cute plush dinosaur. -->
+<BMT_CeratopsPlush.description>Une peluche très mignonne en forme de dinosaure.</BMT_CeratopsPlush.description>
+
+<!-- EN: rexy plush -->
+<BMT_RexyPlush.label>peluche réxy</BMT_RexyPlush.label>
+<!-- EN: A cute plush dinosaur. -->
+<BMT_RexyPlush.description>Une peluche très mignonne en forme de dinosaure.</BMT_RexyPlush.description>
+
+<!-- EN: sauropod plush -->
+<BMT_SauropodPlush.label>peluche sauropode</BMT_SauropodPlush.label>
+<!-- EN: A cute plush dinosaur. -->
+<BMT_SauropodPlush.description>Une peluche très mignonne en forme de dinosaure.</BMT_SauropodPlush.description>
+
+<!-- EN: stego plush -->
+<BMT_StegoPlush.label>peluche stégo</BMT_StegoPlush.label>
+<!-- EN: A cute plush dinosaur. -->
+<BMT_StegoPlush.description>Une peluche très mignonne en forme de dinosaure.</BMT_StegoPlush.description>
+
+
+<!-- EN: paleontology bench -->
+<BMT_TablePaleontology.label>établi de paléontologie</BMT_TablePaleontology.label>
+<!-- EN: A workbench equipped for creating art. -->
+<BMT_TablePaleontology.description>Un établi équipé pour la création artistique.</BMT_TablePaleontology.description>
+
+
+<!-- EN: large display -->
+<BMT_DisplayLarge.label>grand support d'exposition</BMT_DisplayLarge.label>
+<!-- EN: A common display for displaying fossils. -->
+<BMT_DisplayLarge.description>Un présentoir commun pour exposer des fossiles.</BMT_DisplayLarge.description>
+
+<!-- EN: medium display -->
+<BMT_DisplayMedium.label>support d'exposition</BMT_DisplayMedium.label>
+<!-- EN: A common display for displaying fossils. -->
+<BMT_DisplayMedium.description>Un présentoir commun pour exposer des fossiles.</BMT_DisplayMedium.description>
+
+<!-- EN: small display -->
+<BMT_DisplaySmall.label>petit support d'exposition</BMT_DisplaySmall.label>
+<!-- EN: A common display for displaying fossils. -->
+<BMT_DisplaySmall.description>Un présentoir commun pour exposer des fossiles.</BMT_DisplaySmall.description>
+
+
+<!-- EN: simple display case -->
+<BMT_DisplayCase.label>simple vitrine</BMT_DisplayCase.label>
+<!-- EN: A simple display case, for displaying an item behind glass. -->
+<BMT_DisplayCase.description>Une simple vitrine, pour présenter un objet derrière une vitre.</BMT_DisplayCase.description>
+
+
+<!-- EN: medium fossil -->
+<BMT_FossilSculptureMedium.label>fossile</BMT_FossilSculptureMedium.label>
+<!-- EN: A torso-sized piece of fossil sculpted into an artistic form. -->
+<BMT_FossilSculptureMedium.description>Un morceau de fossile de la taille d'un torse sculpté dans une forme artistique.</BMT_FossilSculptureMedium.description>
+
+<!-- EN: brachiosaurus skeleton -->
+<BMT_SkeleLargeBrachiosaurus.label>squelette de brachiosaure</BMT_SkeleLargeBrachiosaurus.label>
+<!-- EN: A huge herbivorous dinosaur. Their long necks are better suited to being held upright than those of other sauropods, in large part due to their body posture, making them efficient defoliators of trees. \n\nScientific name: Brachiosaurus altithorax (Arm lizard with a deep chest) \n\nAs with many dinosaurs excavated during the bone wars, the site where Brachiosaurus was discovered had to be guarded to prevent sabotage and looting. -->
+<BMT_SkeleLargeBrachiosaurus.description>Un énorme dinosaure herbivore. Leur long cou est mieux adapté au maintien en position verticale que celui des autres sauropodes, en grande partie grâce à la posture de leur corps, ce qui fait d'eux d'efficaces défoliateurs d'arbres.\n\nNom scientifique : Brachiosaurus altithorax (lézard à bras)\n\nComme pour de nombreux dinosaures déterrés pendant la guerre des os, le site où le brachiosaure a été découvert a dû être gardé pour éviter le sabotage et le pillage.</BMT_SkeleLargeBrachiosaurus.description>
+
+<!-- EN: mosasaurus skeleton -->
+<BMT_SkeleLargeMosasaurus.label>squelette de mosasaure</BMT_SkeleLargeMosasaurus.label>
+<!-- EN: Mosasaurus swam using its long crocodile-like body in an undulating motion to swim and devoured all kinds of prey with its massive jaws and sharp, cone-shaped teeth. It lives and hunts the well-lit surface waters of the oceans.\n\nScientific name: Mosasaurus hoffmannii -->
+<BMT_SkeleLargeMosasaurus.description>Le mosasaure nageait en utilisant son long corps de crocodile dans un mouvement ondulatoire pour nager et dévorait toutes sortes de proies avec ses mâchoires massives et ses dents pointues en forme de cône. Il vit et chasse dans les eaux de surface bien éclairées des océans.\n\nNom scientifique : Mosasauroidea</BMT_SkeleLargeMosasaurus.description>
+
+<!-- EN: spino skeleton -->
+<BMT_SkeleLargeSpino.label>squelette de spinosaure</BMT_SkeleLargeSpino.label>
+<!-- EN: A sail-backed, semi-aquatic theropod with a paddle-like tail, larger in size than any other known theropod. It prowls wetlands and waterways searching for fish and other prey, much like modern crocodilians.\n\nScientific name: Spinosaurus aegyptiacus -->
+<BMT_SkeleLargeSpino.description>Il s'agit d'un théropode semi-aquatique à dos voilé, doté d'une queue en forme de pagaie, plus grand que tout autre théropode connu. Il rôde dans les zones humides et les cours d'eau à la recherche de poissons et d'autres proies, un peu comme les crocodiliens modernes.\n\nNom scientifique : Spinosaurus aegyptiacus</BMT_SkeleLargeSpino.description>
+
+<!-- EN: t-rex skeleton -->
+<BMT_SkeleLargeTrex.label>squelette de tyrannosaure</BMT_SkeleLargeTrex.label>
+<!-- EN: Known as the “Tyrant Lizard”, it was a very large predatory dinosaur that was widespread throughout North America. It had an extremely powerful bite force. Worn tooth tips and bone fragments in their feces indicated that they commonly crushed and swallowed bones.\n\nScientific name: Tyrannosaurus Rex -->
+<BMT_SkeleLargeTrex.description>Connu sous le nom de "roi des lézards tyrans", il s'agissait d'un très grand dinosaure prédateur répandu dans toute l'Amérique du Nord. Sa force de morsure était extrêmement puissante. Des pointes de dents usées et des fragments d'os dans leurs excréments indiquent qu'ils écrasaient et avalaient couramment des os.\n\nNom scientifique : Tyrannosaurus (roi des lézards tyrans)</BMT_SkeleLargeTrex.description>
+
+<!-- EN: allosaurus skeleton -->
+<BMT_SkeleMedAllosaurus.label>squelette d'allosaure</BMT_SkeleMedAllosaurus.label>
+<!-- EN: The loosely jointed jaws of Allosaurus allow it to open its jaws extremely wide, similar to snakes. While they lack the bone crushing abilities of the Tyrannosaurs, their teeth are very effective at tearing away chunks of flesh as they attack. \n\nScientific name: Allosaurus fragilis (Fragile different lizard) \n\nThe first Allosaurus fossils found were vertebrae, which locals has assumed were petrified horse hooves. -->
+<BMT_SkeleMedAllosaurus.description>La mâchoire articulée de l'allosaure lui permet d'ouvrir très largement sa gueule, à la manière des serpents. Bien qu'ils n'aient pas la capacité de broyer les os comme les tyrannosaures, leurs dents sont très efficaces pour arracher des morceaux de chair lorsqu'ils attaquent.\n\nNom scientifique : Allosaurus (lézard différent)\n\nLes premiers fossiles d'allosaure découverts étaient des vertèbres, que les gens du pays ont pris pour des sabots de cheval pétrifiés.</BMT_SkeleMedAllosaurus.description>
+
+<!-- EN: ankylosaurus skeleton -->
+<BMT_SkeleMedAnkylosaurus.label>squelette d'ankylosaure</BMT_SkeleMedAnkylosaurus.label>
+<!-- EN: Ankylosaurus is perhaps the largest of its kind and has formidible defences, with a thick skull, bony plates covering its back and a collar of bone protecting its neck. If any predators do try to find a gap in its armour the dense club on its tail is more than capable of shattering the bones of large therapods - and the bodies of smaller ones. \n\nScientific name: Ankylosaurus magniventris (Fused lizard with a wide belly) \n\nThere have been relatively few fossils found of Ankylosaurus compared to other related dinosaurs, it owes its fame largely to a scale model of it being displayed at the 1964 World's Fair. -->
+<BMT_SkeleMedAnkylosaurus.description>L'ankylosaure est peut-être le plus grand de son espèce et possède de formidables défenses, avec un crâne épais, des plaques osseuses couvrant son dos et une collerette d'os protégeant son cou. Si un prédateur tente de trouver une faille dans son armure, la massue dense de sa queue est tout à fait capable de briser les os des grands thérapodes et les corps des plus petits.\n\nNom scientifique : Ankylosaurus magniventris (lézard rigide)\n\nOn a trouvé relativement peu de fossiles d'ankylosaure par rapport à d'autres dinosaures apparentés. Il doit sa célébrité en grande partie à la présentation d'une maquette de lui à l'exposition universelle de 1964.</BMT_SkeleMedAnkylosaurus.description>
+
+<!-- EN: elasmosaurus skeleton -->
+<BMT_SkeleMedElasmosaurus.label>squelette d'élasmosaure</BMT_SkeleMedElasmosaurus.label>
+<!-- EN: Elasmosaurus used its long neck to get close to prey without them noticing. A swift flick of the neck could catch them unawares. Its long, narrow teeth were perfect for piercing and trapping small, soft prey. Scientific name: Elasmosaurus platyurus -->
+<BMT_SkeleMedElasmosaurus.description>L'élasmosaure utilisait son long cou pour s'approcher de ses proies sans qu'elles ne le remarquent. Un simple mouvement du cou pouvait les prendre au dépourvu. Ses dents longues et étroites étaient parfaites pour percer et piéger les petites proies tendres.\n\nNom scientifique : Elasmosaurus platyurus (reptile à plaque mince)</BMT_SkeleMedElasmosaurus.description>
+
+<!-- EN: iguanodon skeleton -->
+<BMT_SkeleMedIguanodon.label>squelette d'iguanodon</BMT_SkeleMedIguanodon.label>
+<!-- EN: A plant-eating dinosaur that mostly walked on all fours but could stand on two legs if need be, primarily for feeding purposes. Its large thumb spikes are used in defense.\n\nScienfitic name: Iguanodon bernissartensis -->
+<BMT_SkeleMedIguanodon.description>Un dinosaure mangeur de plantes qui marchait le plus souvent à quatre pattes, mais qui pouvait se tenir sur deux pattes si nécessaire, principalement pour se nourrir. Ses grands pouces pointus sont utilisés pour se défendre.\n\nNom scientifique : Iguanodon</BMT_SkeleMedIguanodon.description>
+
+<!-- EN: parasaur skeleton -->
+<BMT_SkeleMedParasaur.label>squelette de parasaurolophus</BMT_SkeleMedParasaur.label>
+<!-- EN: A docile herbivore that lives in large groups. They are best known for the tubular crest on the back of its skull. This crest was used in the production of long, resonating calls for various purposes, from warning others nearby of threats, to communicating between mates.\n\nScientific name: Parasaurolophus walkeri -->
+<BMT_SkeleMedParasaur.description>Herbivore docile qui vit en grands groupes. Il est surtout connu pour la crête tubulaire située à l'arrière de son crâne. Cette crête était utilisée pour produire de longs cris résonnants à des fins diverses, allant de l'avertissement de menaces à la communication entre partenaires.\n\nNom scientifique : Parasaurolophus (lézard à crêtes à cloisons parallèles)</BMT_SkeleMedParasaur.description>
+
+<!-- EN: stegosaurus skeleton -->
+<BMT_SkeleMedStegosaurus.label>squelette de stégosaure</BMT_SkeleMedStegosaurus.label>
+<!-- EN: One of the more well known dinosaurs, it is a grazing animal with distinctive staggered plates along its back and a dangerous spiked tail. This dinosaur has one of the smallest brains relative to its body size. They are also often found in family groups.\n\nScientific name: Stegosaurus stenops -->
+<BMT_SkeleMedStegosaurus.description>L'un des dinosaures les plus connus, il s'agit d'un animal herbivore qui se distingue par des plaques décalées le long de son dos et une dangereuse queue en épi. Ce dinosaure possède l'un des plus petits cerveaux par rapport à la taille de son corps. On le trouve souvent en groupes familiaux.\n\nNom scientifique : Stegosaurus (lézard à toit)</BMT_SkeleMedStegosaurus.description>
+
+<!-- EN: triceratops skeleton -->
+<BMT_SkeleMedTriceratops.label>squelette de tricératops</BMT_SkeleMedTriceratops.label>
+<!-- EN: One of the most well-known dinosaurs to even the least educated on the Rim, Triceratops had a large neck frill, two large brow horns, and a smaller nasal horn. They sometimes fought among themselves, whether it be for mates or territory and some remains even showed signs of having fought Tyrannosaurs.\n\nScientific name: Triceratops horridus -->
+<BMT_SkeleMedTriceratops.description>L'un des dinosaures les plus connus, même des moins érudits, le tricératops avait une grande collerette, deux grandes cornes sourcilières et une plus petite corne nasale. Ils se battaient parfois entre eux, que ce soit pour des partenaires ou pour un territoire, et certains restes montrent même des signes de combat contre des tyrannosaures.\n\nNom scientifique : Triceratops (tête à trois cornes)</BMT_SkeleMedTriceratops.description>
+
+<!-- EN: gallimimus skeleton -->
+<BMT_SkeleSmallGallimimus.label>squelette de gallimimus</BMT_SkeleSmallGallimimus.label>
+<!-- EN: One of the largest of its kind, the Gallimimus had long tails and slender legs, allowing for fast running. It is usually found in small herds and can be used as a swift pack animal on caravans. \n\nScientific name: Gallimimus bullatus -->
+<BMT_SkeleSmallGallimimus.description>Le gallimimus, l'un des plus grands de son espèce, avait une longue queue et des pattes fines, ce qui lui permettait de courir rapidement. On le trouve généralement en petits troupeaux et il peut être utilisé comme animal de bât rapide dans les caravanes.\n\nNom scientifique : Gallimimus bullatus</BMT_SkeleSmallGallimimus.description>
+
+<!-- EN: oviraptor skeleton -->
+<BMT_SkeleSmallOviraptor.label>squelette d'oviraptor</BMT_SkeleSmallOviraptor.label>
+<!-- EN: While it was originally thought to be an egg thief, hence its name, it was discovered later to not be one at all, instead being a caring parent who took care of its young in a nest. It uses its jaws to crush hard foods such as fruits and seeds.\n\nScientific name: Oviraptor philoceratops -->
+<BMT_SkeleSmallOviraptor.description>On pensait à l'origine qu'il s'agissait d'un voleur d'œufs, d'où son nom, mais on a découvert par la suite qu'il n'en était rien et qu'il s'agissait plutôt d'un parent attentionné qui s'occupait de ses petits dans un nid. Il utilise ses mâchoires pour broyer des aliments durs comme les fruits et les graines.\n\nNom scientifique : Oviraptor philoceratops</BMT_SkeleSmallOviraptor.description>
+
+<!-- EN: pteranodon skeleton -->
+<BMT_SkeleSmallPteranodon.label>squelette de ptéranodon</BMT_SkeleSmallPteranodon.label>
+<!-- EN: Pteranodon flies and hunts like modern albatross. Its streamlined skull and toothless jaws made diving into the water for fish an easy task.\n\nScientific name: Pteranodon longiceps -->
+<BMT_SkeleSmallPteranodon.description>Le ptéranodon vole et chasse comme l'albatros moderne. Son crâne profilé et ses mâchoires édentées lui permettaient de plonger dans l'eau à la recherche de poissons.\n\nNom scientifique : Pteranodon (aile sans dents)</BMT_SkeleSmallPteranodon.description>
+
+<!-- EN: raptor skeleton -->
+<BMT_SkeleSmallRaptor.label>squelette de vélociraptor</BMT_SkeleSmallRaptor.label>
+<!-- EN: A small raptor with a downy hide. It is an expert hunter and can be used as a speedy attack animal. Its down can be shed once a year.\n\nScientific name: Velociraptor mongoliensis -->
+<BMT_SkeleSmallRaptor.description>Petit rapace au pelage duveteux. C'est un chasseur expert et il peut être utilisé comme animal d'attaque rapide. Il peut perdre son duvet une fois par an.\n\nNom scientifique : Velociraptor (voleur rapide)</BMT_SkeleSmallRaptor.description>
+
+
+<!-- EN: small amber -->
+<BMT_PaleontologyItemSmall_Amber.label>petit ambre</BMT_PaleontologyItemSmall_Amber.label>
+<!-- EN: A small piece of amber. -->
+<BMT_PaleontologyItemSmall_Amber.description>Un petit morceau d'ambre.</BMT_PaleontologyItemSmall_Amber.description>
+
+<!-- EN: small fossil -->
+<BMT_PaleontologyItemSmall_Fossil.label>petit fossile</BMT_PaleontologyItemSmall_Fossil.label>
+<!-- EN: A small piece of fossil. -->
+<BMT_PaleontologyItemSmall_Fossil.description>Un petit morceau de fossile.</BMT_PaleontologyItemSmall_Fossil.description>
+
+
+<!-- EN: amber -->
+<BMT_AmberResource.label>ambre</BMT_AmberResource.label>
+<!-- EN: Fossilized tree sap. -->
+<BMT_AmberResource.description>Sève d'arbre fossilisée.</BMT_AmberResource.description>
+
+<!-- EN: fossils -->
+<BMT_FossilResource.label>fossile</BMT_FossilResource.label>
+<!-- EN: Fossilized remains of ancient creatures. -->
+<BMT_FossilResource.description>Reste fossilisé d'une créature ancienne.</BMT_FossilResource.description>
+
+
+<!-- EN: display light -->
+<BMT_DisplayLight.label>spot projecteur</BMT_DisplayLight.label>
+<!-- EN: A small light for hilighting museum displays. Not suitable for lighting a room, but very cheap to power. -->
+<BMT_DisplayLight.description>Une petite lampe pour éclairer les vitrines des musées. Elle n'est pas adaptée à l'éclairage d'une pièce, mais sa consommation d'énergie est très faible.</BMT_DisplayLight.description>
+
+<!-- EN: velvet rope -->
+<BMT_VelvetRope.label>poteau de guidage</BMT_VelvetRope.label>
+<!-- EN: A lightweight velvet rope, to discourage visitors from getting too close to the displays. Not very sturdy. -->
+<BMT_VelvetRope.description>Une corde de velours légère, pour dissuader les visiteurs de s'approcher trop près des objets exposés. Pas très solide.</BMT_VelvetRope.description>
+
+
+</LanguageData>

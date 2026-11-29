@@ -1,0 +1,2466 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: mushroom must -->
+<BMT_MushroomMust.label>TODO</BMT_MushroomMust.label>
+<!-- EN: Un-fermented mushroom wine. This substance needs to ferment in a mushroom fermenting barrel before it becomes drinkable. -->
+<BMT_MushroomMust.description>TODO</BMT_MushroomMust.description>
+
+<!-- EN: mushroom wine -->
+<BMT_MushroomWine.label>TODO</BMT_MushroomWine.label>
+<!-- EN: Fungi fermented into an alcoholic beverage not entirely unlike wine. It's an acquired taste, tangy with a hint of agar. -->
+<BMT_MushroomWine.description>TODO</BMT_MushroomWine.description>
+<!-- EN: Drink {0} -->
+<BMT_MushroomWine.ingestible.ingestCommandString>TODO</BMT_MushroomWine.ingestible.ingestCommandString>
+<!-- EN: Drinking {0}. -->
+<BMT_MushroomWine.ingestible.ingestReportString>TODO</BMT_MushroomWine.ingestible.ingestReportString>
+<!-- EN: bottle -->
+<BMT_MushroomWine.tools.bottle.label>TODO</BMT_MushroomWine.tools.bottle.label>
+<!-- EN: neck -->
+<BMT_MushroomWine.tools.neck.label>TODO</BMT_MushroomWine.tools.neck.label>
+
+
+
+<!-- EN: aaroxis dendoria -->
+<BMT_AaroxisDendoria.label>TODO</BMT_AaroxisDendoria.label>
+<!-- EN: Uniquely engineered for life in an underground environment, this moth has been altered to produce silk even in adulthood, at the cost of remaining wingless. -->
+<BMT_AaroxisDendoria.description>TODO</BMT_AaroxisDendoria.description>
+<!-- EN: mandibles -->
+<BMT_AaroxisDendoria.tools.mandibles.label>TODO</BMT_AaroxisDendoria.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_AaroxisDendoria.tools.head.label>TODO</BMT_AaroxisDendoria.tools.head.label>
+
+<!-- EN: cinnabar caterpillar -->
+<BMT_AaroxisDendoriaLarvae.label>TODO</BMT_AaroxisDendoriaLarvae.label>
+<!-- EN: A unique species of moth larva with a spiraling body pattern rather than the normal segmented. It is thought to be a genetic anomaly from its engineered creation. The crimson-colored silk it produces is luxuriously soft. -->
+<BMT_AaroxisDendoriaLarvae.description>TODO</BMT_AaroxisDendoriaLarvae.description>
+<!-- EN: mandibles -->
+<BMT_AaroxisDendoriaLarvae.tools.mandibles.label>TODO</BMT_AaroxisDendoriaLarvae.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_AaroxisDendoriaLarvae.tools.head.label>TODO</BMT_AaroxisDendoriaLarvae.tools.head.label>
+
+<!-- EN: aaroxis dendoria pupa -->
+<BMT_AaroxisDendoriaPupa.label>TODO</BMT_AaroxisDendoriaPupa.label>
+<!-- EN: Even in their pupal stage, their red abdomen can be seen as they metamorphose. They are almost entirely immobile in this stage. -->
+<BMT_AaroxisDendoriaPupa.description>TODO</BMT_AaroxisDendoriaPupa.description>
+<!-- EN: Twitching -->
+<BMT_AaroxisDendoriaPupa.tools.Twitching.label>TODO</BMT_AaroxisDendoriaPupa.tools.Twitching.label>
+
+<!-- EN: crimson silk -->
+<BMT_CrimsonSilk.label>TODO</BMT_CrimsonSilk.label>
+<!-- EN: A blood red silk produced by a species of subterranean moth. It is luxuriously soft. -->
+<BMT_CrimsonSilk.description>TODO</BMT_CrimsonSilk.description>
+
+<!-- EN: aaroxis dendoria egg (fert.) -->
+<BMT_EggAaroxisDendoriaFertilized.label>TODO</BMT_EggAaroxisDendoriaFertilized.label>
+<!-- EN: A fertilized aaroxis dendoria egg. If all goes well, it should hatch into an aaroxis dendoria larvae. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggAaroxisDendoriaFertilized.description>TODO</BMT_EggAaroxisDendoriaFertilized.description>
+
+
+
+<!-- EN: abyssal grapes -->
+<BMT_AbyssalGrapes.label>TODO</BMT_AbyssalGrapes.label>
+<!-- EN: Raw abyssal grapes. Nice to eat, even when raw. -->
+<BMT_AbyssalGrapes.description>TODO</BMT_AbyssalGrapes.description>
+
+<!-- EN: abyssal grapes -->
+<BMT_AbyssalGrapesVine.label>TODO</BMT_AbyssalGrapesVine.label>
+<!-- EN: Although not actually forming grapes, the abyssal grapes are an attempt at creating the perfect nutrient for travelers and mining expeditions. Almost as big as a melon, the fruit is known for having longer lifespans and almost never rotting away when harvested. -->
+<BMT_AbyssalGrapesVine.description>TODO</BMT_AbyssalGrapesVine.description>
+
+
+
+<!-- EN: acid slug -->
+<BMT_AcidSlug.label>TODO</BMT_AcidSlug.label>
+<!-- EN: Originally designed for combat, the acid slug is one of the most dangerous predators in the earthen depths due to its highly acidic slime and flesh. The bodies of its prey are melted down to the bone within its gelatinous flesh. -->
+<BMT_AcidSlug.description>TODO</BMT_AcidSlug.description>
+<!-- EN: head -->
+<BMT_AcidSlug.tools.head.label>TODO</BMT_AcidSlug.tools.head.label>
+
+<!-- EN: acid slug egg (fert.) -->
+<BMT_EggAcidSlugFertilized.label>TODO</BMT_EggAcidSlugFertilized.label>
+<!-- EN: A fertilized acid slug egg. If all goes well, it should hatch into a baby acid slug. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggAcidSlugFertilized.description>TODO</BMT_EggAcidSlugFertilized.description>
+
+<!-- EN: acidic slime -->
+<BMT_Filth_Acidic_Snail_Slime.label>TODO</BMT_Filth_Acidic_Snail_Slime.label>
+
+
+
+<!-- EN: advanced fungiponics basin -->
+<BMT_AdvancedFungiponicsBasin.label>TODO</BMT_AdvancedFungiponicsBasin.label>
+<!-- EN: An artificial nutrient bath for growing fungi. The nutrients pumps must work continuously; the plants will die if power is cut. -->
+<BMT_AdvancedFungiponicsBasin.description>TODO</BMT_AdvancedFungiponicsBasin.description>
+
+
+
+<!-- EN: ambrosyx fungus -->
+<BMT_AmbrosyxFungus.label>TODO</BMT_AmbrosyxFungus.label>
+<!-- EN: A rare wild fungus which yields ambrosyx shrooms. Similar to ambrosia, this shroom is delicious and produces a drug-like mood boost. This fungus cannot be farmed, which makes it very valuable. -->
+<BMT_AmbrosyxFungus.description>TODO</BMT_AmbrosyxFungus.description>
+
+
+
+<!-- EN: ambrosyx shroom -->
+<BMT_AmbrosyxShroom.label>TODO</BMT_AmbrosyxShroom.label>
+<!-- EN: A soft, rare shroom. Ambrosyx tastes wonderful and produces a subtle mood-increasing chemical high. However, if eaten too often, it can generate a mild addiction. -->
+<BMT_AmbrosyxShroom.description>TODO</BMT_AmbrosyxShroom.description>
+
+
+
+<!-- EN: prestige beetlephract armor -->
+<BMT_Apparel_ArmorBeetlephractPrestige.label>TODO</BMT_Apparel_ArmorBeetlephractPrestige.label>
+<!-- EN: A suit of heavy powered armor, built for maximum protection at the cost of mobility. Heavy layered chitin-weave plates with solid ablative coatings stop all but the most well-aimed or powerful attacks. Neuro-memetic assistors prevent the suit's massive weight from immobilizing the wearer entirely, but the suit is still quite cumbersome.\n\nExpensive and beautiful, prestige armor like this is usually made for those of high status. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+<BMT_Apparel_ArmorBeetlephractPrestige.description>TODO</BMT_Apparel_ArmorBeetlephractPrestige.description>
+
+<!-- EN: chitinphract armor -->
+<BMT_Apparel_ArmorChitinphract.label>TODO</BMT_Apparel_ArmorChitinphract.label>
+<!-- EN: A suit of heavy powered armor, built for maximum protection at the cost of mobility. Heavy layered chitin-weave plates with solid ablative coatings stop all but the most well-aimed or powerful attacks. Neuro-memetic assistors prevent the suit's massive weight from immobilizing the wearer entirely, but the suit is still quite cumbersome.\n\nArmor like this is used by imperial cataphracts to break heavily fortified positions in frontal assaults when no other option is available. -->
+<BMT_Apparel_ArmorChitinphract.description>TODO</BMT_Apparel_ArmorChitinphract.description>
+
+<!-- EN: prestige chitinphract armor -->
+<BMT_Apparel_ArmorChitinphractPrestige.label>TODO</BMT_Apparel_ArmorChitinphractPrestige.label>
+<!-- EN: A suit of heavy powered armor, built for maximum protection at the cost of mobility. Heavy layered chitin-weave plates with solid ablative coatings stop all but the most well-aimed or powerful attacks. Neuro-memetic assistors prevent the suit's massive weight from immobilizing the wearer entirely, but the suit is still quite cumbersome.\n\nExpensive and beautiful, prestige armor like this is usually made for those of high status. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+<BMT_Apparel_ArmorChitinphractPrestige.description>TODO</BMT_Apparel_ArmorChitinphractPrestige.description>
+
+<!-- EN: prestige beetlephract helmet -->
+<BMT_Apparel_ArmorHelmetBeetlephractPrestige.label>TODO</BMT_Apparel_ArmorHelmetBeetlephractPrestige.label>
+<!-- EN: A heavily-armored high-tech helmet, with a solid chitin-weave shell and indirect visual system for non-frontal view angles. It protects against all but the most powerful or luckily-aimed shots.\n\nExpensive and beautiful, prestige armor like this is usually made for those of high status. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+<BMT_Apparel_ArmorHelmetBeetlephractPrestige.description>TODO</BMT_Apparel_ArmorHelmetBeetlephractPrestige.description>
+
+<!-- EN: chitinphract helmet -->
+<BMT_Apparel_ArmorHelmetChitinphract.label>TODO</BMT_Apparel_ArmorHelmetChitinphract.label>
+<!-- EN: A heavily-armored high-tech helmet, with a solid chitin-weave shell and indirect visual system for non-frontal view angles. It protects against all but the most powerful or luckily-aimed shots.\n\nArmor like this is used by imperial cataphracts to break heavily fortified positions in frontal assaults when no other option is available. -->
+<BMT_Apparel_ArmorHelmetChitinphract.description>TODO</BMT_Apparel_ArmorHelmetChitinphract.description>
+
+<!-- EN: prestige chitinphract helmet -->
+<BMT_Apparel_ArmorHelmetChitinphractPrestige.label>TODO</BMT_Apparel_ArmorHelmetChitinphractPrestige.label>
+<!-- EN: A heavily-armored high-tech helmet, with a solid chitin-weave shell and indirect visual system for non-frontal view angles. It protects against all but the most powerful or luckily-aimed shots.\n\nExpensive and beautiful, prestige armor like this is usually made for those of high status. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+<BMT_Apparel_ArmorHelmetChitinphractPrestige.description>TODO</BMT_Apparel_ArmorHelmetChitinphractPrestige.description>
+
+<!-- EN: prestige spiderphract helmet -->
+<BMT_Apparel_ArmorHelmetSpidrephractPrestige.label>TODO</BMT_Apparel_ArmorHelmetSpidrephractPrestige.label>
+<!-- EN: A heavily-armored high-tech helmet, with a solid chitin-weave shell and indirect visual system for non-frontal view angles. It protects against all but the most powerful or luckily-aimed shots.\n\nExpensive and beautiful, prestige armor like this is usually made for those of high status. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+<BMT_Apparel_ArmorHelmetSpidrephractPrestige.description>TODO</BMT_Apparel_ArmorHelmetSpidrephractPrestige.description>
+
+
+
+<!-- EN: arpeau -->
+<BMT_Arpeau.label>TODO</BMT_Arpeau.label>
+<!-- EN: Fast-growing, but doesn't yield much usable material. Aquatic fungus. -->
+<BMT_Arpeau.description>TODO</BMT_Arpeau.description>
+
+<!-- EN: arpeau -->
+<BMT_GreenArpeau.label>TODO</BMT_GreenArpeau.label>
+<!-- EN: Fast-growing, but doesn't yield much usable material. Aquatic fungus. -->
+<BMT_GreenArpeau.description>TODO</BMT_GreenArpeau.description>
+
+
+
+<!-- EN: baleful bolete -->
+<BMT_BalefulBolete.label>TODO</BMT_BalefulBolete.label>
+<!-- EN: A big blue capped mushroom that grows to roughly the size of a bush. It's often used as growable decor. -->
+<BMT_BalefulBolete.description>TODO</BMT_BalefulBolete.description>
+
+
+
+<!-- EN: basilisk -->
+<BMT_Basilisk.label>TODO</BMT_Basilisk.label>
+<!-- EN: With eyes that enrapture its prey should they gaze into them, the six-legged basilisk is both designed and named after its mythological predecessor. -->
+<BMT_Basilisk.description>TODO</BMT_Basilisk.description>
+<!-- EN: left claw -->
+<BMT_Basilisk.tools.left_claw.label>TODO</BMT_Basilisk.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_Basilisk.tools.right_claw.label>TODO</BMT_Basilisk.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_Basilisk.tools.head.label>TODO</BMT_Basilisk.tools.head.label>
+
+<!-- EN: basilisk egg (fert.) -->
+<BMT_BasiliskEggFertilized.label>TODO</BMT_BasiliskEggFertilized.label>
+<!-- EN: A fertilized basilisk egg. If all goes well, it should hatch into a baby basilisk. It can be eaten raw, but it's much better cooked. -->
+<BMT_BasiliskEggFertilized.description>TODO</BMT_BasiliskEggFertilized.description>
+
+
+
+<!-- EN: bioluminescence algae -->
+<BMT_BiolumiAlgaeCarnelian.label>TODO</BMT_BiolumiAlgaeCarnelian.label>
+<!-- EN: A bioluminescence algae that grows in underground water. -->
+<BMT_BiolumiAlgaeCarnelian.description>TODO</BMT_BiolumiAlgaeCarnelian.description>
+
+<!-- EN: bioluminescence algae -->
+<BMT_BiolumiAlgaeChrysoberyl.label>TODO</BMT_BiolumiAlgaeChrysoberyl.label>
+<!-- EN: A bioluminescence algae that grows in underground water. -->
+<BMT_BiolumiAlgaeChrysoberyl.description>TODO</BMT_BiolumiAlgaeChrysoberyl.description>
+
+<!-- EN: bioluminescence algae -->
+<BMT_BiolumiAlgaeCitrine.label>TODO</BMT_BiolumiAlgaeCitrine.label>
+<!-- EN: A bioluminescence algae that grows in underground water. -->
+<BMT_BiolumiAlgaeCitrine.description>TODO</BMT_BiolumiAlgaeCitrine.description>
+
+<!-- EN: bioluminescence algae -->
+<BMT_BiolumiAlgaeKunzite.label>TODO</BMT_BiolumiAlgaeKunzite.label>
+<!-- EN: A bioluminescence algae that grows in underground water. -->
+<BMT_BiolumiAlgaeKunzite.description>TODO</BMT_BiolumiAlgaeKunzite.description>
+
+<!-- EN: bioluminescence algae -->
+<BMT_BiolumiAlgaeTanzanite.label>TODO</BMT_BiolumiAlgaeTanzanite.label>
+<!-- EN: A bioluminescence algae that grows in underground water. -->
+<BMT_BiolumiAlgaeTanzanite.description>TODO</BMT_BiolumiAlgaeTanzanite.description>
+
+<!-- EN: bioluminescence algae -->
+<BMT_BiolumiAlgaeTurquoise.label>TODO</BMT_BiolumiAlgaeTurquoise.label>
+<!-- EN: A bioluminescence algae that grows in underground water. -->
+<BMT_BiolumiAlgaeTurquoise.description>TODO</BMT_BiolumiAlgaeTurquoise.description>
+
+
+
+<!-- EN: black lily -->
+<BMT_BlackLily.label>TODO</BMT_BlackLily.label>
+<!-- EN: A large flower that has adapted to near-lightless conditions. It can often be found in the light of glowing fungi. -->
+<BMT_BlackLily.description>TODO</BMT_BlackLily.description>
+
+
+
+<!-- EN: bleeding tooth -->
+<BMT_BleedingTooth.label>TODO</BMT_BleedingTooth.label>
+<!-- EN: A huge mushroom that secretes a red, blood-like fluid. -->
+<BMT_BleedingTooth.description>TODO</BMT_BleedingTooth.description>
+
+
+
+<!-- EN: bloodrop larvae -->
+<BMT_BloodropLarvae.label>TODO</BMT_BloodropLarvae.label>
+<!-- EN: The larval form of the bloodrop moth. It gains nutrients for growth by feeding on the blood of any large creature. A small group of them can drain even an elephant to death in minutes. -->
+<BMT_BloodropLarvae.description>TODO</BMT_BloodropLarvae.description>
+<!-- EN: mandibles -->
+<BMT_BloodropLarvae.tools.mandibles.label>TODO</BMT_BloodropLarvae.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_BloodropLarvae.tools.head.label>TODO</BMT_BloodropLarvae.tools.head.label>
+
+<!-- EN: bloodrop moth -->
+<BMT_BloodropMoth.label>TODO</BMT_BloodropMoth.label>
+<!-- EN: The adult form of this species. It flies near silently through cave systems in search of blood it can drain from prey using its razor sharp proboscis. Much like bats, they live in large groups.\n\nEven a small group of them can drain a large animal to death in mere minutes. -->
+<BMT_BloodropMoth.description>TODO</BMT_BloodropMoth.description>
+<!-- EN: proboscis -->
+<BMT_BloodropMoth.tools.proboscis.label>TODO</BMT_BloodropMoth.tools.proboscis.label>
+<!-- EN: head -->
+<BMT_BloodropMoth.tools.head.label>TODO</BMT_BloodropMoth.tools.head.label>
+
+<!-- EN: bloodrop moth egg (fert.) -->
+<BMT_BloodropMothEggFertilized.label>TODO</BMT_BloodropMothEggFertilized.label>
+<!-- EN: A fertilized bloodrop moth egg. If all goes well, it should hatch into a bloodrop larva. It can be eaten raw, but it's much better cooked. -->
+<BMT_BloodropMothEggFertilized.description>TODO</BMT_BloodropMothEggFertilized.description>
+
+<!-- EN: bloodrop pupa -->
+<BMT_BloodropPupa.label>TODO</BMT_BloodropPupa.label>
+<!-- EN: The pupal stage of the bloodrop moth. It uses the nutrients it gained from blood as a larvae to survive, which also causes its deep red color. While quite vulnerable in this life stage, they are not entirely defenseless, as their pupa exterior is quite hardened. -->
+<BMT_BloodropPupa.description>TODO</BMT_BloodropPupa.description>
+<!-- EN: Twitching -->
+<BMT_BloodropPupa.tools.Twitching.label>TODO</BMT_BloodropPupa.tools.Twitching.label>
+
+
+
+<!-- EN: blooming cactus -->
+<BMT_BloomingCactus.label>TODO</BMT_BloomingCactus.label>
+<!-- EN: A stunted in size yet pretty cactus that had adapted to live in cave systems below deserts. -->
+<BMT_BloomingCactus.description>TODO</BMT_BloomingCactus.description>
+
+
+
+<!-- EN: boomapillar -->
+<BMT_Boomapillar.label>TODO</BMT_Boomapillar.label>
+<!-- EN: Born out of the same genetic engineering research as the boomalope and boomasaurolophus, the boomapillar, though more buggy, is just as explosive. It takes a long time to mature, but produces volatile chemicals while young. -->
+<BMT_Boomapillar.description>TODO</BMT_Boomapillar.description>
+<!-- EN: head -->
+<BMT_Boomapillar.tools.head.label>TODO</BMT_Boomapillar.tools.head.label>
+
+<!-- EN: boom moth -->
+<BMT_BoomMoth.label>TODO</BMT_BoomMoth.label>
+<!-- EN: The adult form of the boomapillar. Despite being flightless and less volatile than its larval state it is still dangerous as its body continues to refine dangerous chemicals. It excretes these chemicals as waste. -->
+<BMT_BoomMoth.description>TODO</BMT_BoomMoth.description>
+<!-- EN: proboscis -->
+<BMT_BoomMoth.tools.proboscis.label>TODO</BMT_BoomMoth.tools.proboscis.label>
+<!-- EN: head -->
+<BMT_BoomMoth.tools.head.label>TODO</BMT_BoomMoth.tools.head.label>
+
+<!-- EN: boom pupa -->
+<BMT_BoomPupa.label>TODO</BMT_BoomPupa.label>
+<!-- EN: The pupal stage of the boom moth. The chemicals contained within its shell while it metamorphoses are quite volatile, leading to deadly explosions if killed. Unlike most other pupa, it is actually quite weak and depends on its explosivity to deter predators. It explodes violently when the adult form hatches. -->
+<BMT_BoomPupa.description>TODO</BMT_BoomPupa.description>
+<!-- EN: Twitching -->
+<BMT_BoomPupa.tools.Twitching.label>TODO</BMT_BoomPupa.tools.Twitching.label>
+
+<!-- EN: boomapillar egg (fert.) -->
+<BMT_EggBoomapillarFertilized.label>TODO</BMT_EggBoomapillarFertilized.label>
+<!-- EN: A fertilized boomapillar egg. If all goes well, it should hatch into a baby boomapillar. -->
+<BMT_EggBoomapillarFertilized.description>TODO</BMT_EggBoomapillarFertilized.description>
+
+
+
+<!-- EN: boomspore shroom -->
+<BMT_Boomshroom.label>TODO</BMT_Boomshroom.label>
+<!-- EN: A fungus grown by cavern dwelling populace for its dangerously volatile pods which can be refined into chemfuel. -->
+<BMT_Boomshroom.description>TODO</BMT_Boomshroom.description>
+
+<!-- EN: boom spore sac -->
+<BMT_BoomSpore.label>TODO</BMT_BoomSpore.label>
+<!-- EN: The spore sac of a boomspore shroom. It's a good fuel for campfires and generators, and can be refined into chemfuel. -->
+<BMT_BoomSpore.description>TODO</BMT_BoomSpore.description>
+<!-- EN: throw spore sac -->
+<BMT_BoomSpore.verbs.throw_spore_sac.label>TODO</BMT_BoomSpore.verbs.throw_spore_sac.label>
+
+<!-- EN: boom spore sac -->
+<Proj_BMT_BoomSporeSac.label>TODO</Proj_BMT_BoomSporeSac.label>
+
+
+
+<!-- EN: bovine beetle -->
+<BMT_BovineBeetle.label>TODO</BMT_BovineBeetle.label>
+<!-- EN: A large beetle originally from Caveworlds, this bug is often kept in farms for its production of a milk-like substance and flakes of chitin. -->
+<BMT_BovineBeetle.description>TODO</BMT_BovineBeetle.description>
+<!-- EN: mandibles -->
+<BMT_BovineBeetle.tools.mandibles.label>TODO</BMT_BovineBeetle.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_BovineBeetle.tools.head.label>TODO</BMT_BovineBeetle.tools.head.label>
+
+<!-- EN: bovine grub -->
+<BMT_BovineBeetleLarvae.label>TODO</BMT_BovineBeetleLarvae.label>
+<!-- EN: A large grub originally from Caveworlds, this bug is often kept in farms for the milk-like substance it produces as an adult. It is the larval form of the bovine beetle. -->
+<BMT_BovineBeetleLarvae.description>TODO</BMT_BovineBeetleLarvae.description>
+<!-- EN: mandibles -->
+<BMT_BovineBeetleLarvae.tools.mandibles.label>TODO</BMT_BovineBeetleLarvae.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_BovineBeetleLarvae.tools.head.label>TODO</BMT_BovineBeetleLarvae.tools.head.label>
+
+<!-- EN: bovine pupa -->
+<BMT_BovineBeetlePupa.label>TODO</BMT_BovineBeetlePupa.label>
+<!-- EN: A large beetle, commonly found in dark, damp places. Milkable.\n\nA large beetle originally from Caveworlds, this bug is often kept in farms for its production of a milk-like substance. -->
+<BMT_BovineBeetlePupa.description>TODO</BMT_BovineBeetlePupa.description>
+<!-- EN: Twitching -->
+<BMT_BovineBeetlePupa.tools.Twitching.label>TODO</BMT_BovineBeetlePupa.tools.Twitching.label>
+
+<!-- EN: bovine beetle egg (fert.) -->
+<BMT_EggBovineBeetleFertilized.label>TODO</BMT_EggBovineBeetleFertilized.label>
+<!-- EN: A bovine beetle egg. If all goes well, it should hatch into a bovine grub. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggBovineBeetleFertilized.description>TODO</BMT_EggBovineBeetleFertilized.description>
+
+
+
+<!-- EN: shinebell -->
+<BMT_Brightbell.label>TODO</BMT_Brightbell.label>
+<!-- EN: A small pretty mushroom that glows in the dark. -->
+<BMT_Brightbell.description>TODO</BMT_Brightbell.description>
+
+
+
+<!-- EN: brightcap -->
+<BMT_Brightcap.label>TODO</BMT_Brightcap.label>
+<!-- EN: A brightly-glowing mushroom. It was engineered during early caveworld colonization efforts to provide constant natural light. -->
+<BMT_Brightcap.description>TODO</BMT_Brightcap.description>
+
+
+
+<!-- EN: powergen fungus -->
+<BMT_FungalPowerGenerator.label>TODO</BMT_FungalPowerGenerator.label>
+<!-- EN: Produces power using special fungus planted nearby. The efficiency depends on the amount of fungus. -->
+<BMT_FungalPowerGenerator.description>TODO</BMT_FungalPowerGenerator.description>
+
+
+
+<!-- EN: burned shroom -->
+<BMT_BurnedMushroom.label>TODO</BMT_BurnedMushroom.label>
+<!-- EN: A burned mushroom stump. It's ugly and yields very little usable logs. -->
+<BMT_BurnedMushroom.description>TODO</BMT_BurnedMushroom.description>
+
+
+
+<!-- EN: bush antlered elk -->
+<BMT_BushAntleredElk.label>TODO</BMT_BushAntleredElk.label>
+<!-- EN: A large member of the deer family, well-adapted to life in cold climates. Domesticated elk can be milked, but refuse to carry packs. -->
+<BMT_BushAntleredElk.description>TODO</BMT_BushAntleredElk.description>
+<!-- EN: left hoof -->
+<BMT_BushAntleredElk.tools.left_hoof.label>TODO</BMT_BushAntleredElk.tools.left_hoof.label>
+<!-- EN: right hoof -->
+<BMT_BushAntleredElk.tools.right_hoof.label>TODO</BMT_BushAntleredElk.tools.right_hoof.label>
+<!-- EN: head -->
+<BMT_BushAntleredElk.tools.head.label>TODO</BMT_BushAntleredElk.tools.head.label>
+
+
+
+<!-- EN: cactus crab -->
+<BMT_CactusCrab.label>TODO</BMT_CactusCrab.label>
+<!-- EN: A smaller relative of the crystal crab, adapted to desert-like underground environments. They grow cacti on their shell for camoflauge and defense. From birth, they find a rock and settle into it as their shell. -->
+<BMT_CactusCrab.description>TODO</BMT_CactusCrab.description>
+<!-- EN: claw -->
+<BMT_CactusCrab.tools.claw.label>TODO</BMT_CactusCrab.tools.claw.label>
+<!-- EN: head -->
+<BMT_CactusCrab.tools.head.label>TODO</BMT_CactusCrab.tools.head.label>
+
+<!-- EN: cactus crab egg (fert.) -->
+<BMT_EggCactusCrabFertilized.label>TODO</BMT_EggCactusCrabFertilized.label>
+<!-- EN: A fertilized cactus crab egg. If all goes well, it should hatch into a cactus crab. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggCactusCrabFertilized.description>TODO</BMT_EggCactusCrabFertilized.description>
+
+
+
+<!-- EN: candlesnuff -->
+<BMT_Candlesnuff.label>TODO</BMT_Candlesnuff.label>
+<!-- EN: An ash pale mushroom tree. It is slow-growing but can survive the intense heat of the nearby magma. -->
+<BMT_Candlesnuff.description>TODO</BMT_Candlesnuff.description>
+
+
+
+<!-- EN: capscool -->
+<BMT_CapscoolFungus.label>TODO</BMT_CapscoolFungus.label>
+<!-- EN: A strange mushroom that grows in extremely hot environments underground. When harvested, it gives a gooey salve that protects against the heat. -->
+<BMT_CapscoolFungus.description>TODO</BMT_CapscoolFungus.description>
+
+<!-- EN: cooling salve -->
+<BMT_CoolingSalve.label>TODO</BMT_CoolingSalve.label>
+<!-- EN: A package of cooling salve gathered from a strange mushroom. This salve grants considerably higher heat tolerance. -->
+<BMT_CoolingSalve.description>TODO</BMT_CoolingSalve.description>
+<!-- EN: Take {0} -->
+<BMT_CoolingSalve.ingestible.ingestCommandString>TODO</BMT_CoolingSalve.ingestible.ingestCommandString>
+<!-- EN: Taking {0}. -->
+<BMT_CoolingSalve.ingestible.ingestReportString>TODO</BMT_CoolingSalve.ingestible.ingestReportString>
+
+
+
+<!-- EN: carvefungus -->
+<BMT_CarveShroom.label>TODO</BMT_CarveShroom.label>
+<!-- EN: Large and adapted to utter darkness, this fungus thrives in freezing cold temperatures. -->
+<BMT_CarveShroom.description>TODO</BMT_CarveShroom.description>
+
+
+
+<!-- EN: cave cricket -->
+<BMT_CaveCricket.label>TODO</BMT_CaveCricket.label>
+<!-- EN: While often considered a pest to cave-dwellers, some have domesticated these meaty crickets for their own use as disgusting but hearty food. They grow fast and lay a multitude of eggs in mere days. -->
+<BMT_CaveCricket.description>TODO</BMT_CaveCricket.description>
+<!-- EN: mandibles -->
+<BMT_CaveCricket.tools.mandibles.label>TODO</BMT_CaveCricket.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_CaveCricket.tools.head.label>TODO</BMT_CaveCricket.tools.head.label>
+
+<!-- EN: cave cricket egg (fert.) -->
+<BMT_EggCaveCricketFertilized.label>TODO</BMT_EggCaveCricketFertilized.label>
+<!-- EN: A fertilized cave cricket egg. If all goes well, it should hatch into a cave cricket. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggCaveCricketFertilized.description>TODO</BMT_EggCaveCricketFertilized.description>
+
+<!-- EN: cave cricket egg (unfert.) -->
+<BMT_EggCaveCricketUnfertilized.label>TODO</BMT_EggCaveCricketUnfertilized.label>
+<!-- EN: An unfertilized cave cricket egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggCaveCricketUnfertilized.description>TODO</BMT_EggCaveCricketUnfertilized.description>
+
+
+
+<!-- EN: cave lemming -->
+<BMT_CaveLemming.label>TODO</BMT_CaveLemming.label>
+<!-- EN: This big, solitary herbivore can swiftly hop away from danger. -->
+<BMT_CaveLemming.description>TODO</BMT_CaveLemming.description>
+<!-- EN: head -->
+<BMT_CaveLemming.tools.head.label>TODO</BMT_CaveLemming.tools.head.label>
+
+
+
+<!-- EN: mycelium -->
+<BMT_CavernMycelium.label>TODO</BMT_CavernMycelium.label>
+<!-- EN: Extremely wide-spread mycelium of many different species that have spread throughout the caverns of the Rim. Herbivores tend to eat it in the wild. -->
+<BMT_CavernMycelium.description>TODO</BMT_CavernMycelium.description>
+
+
+
+<!-- EN: cave spider -->
+<BMT_CaveSpider.label>TODO</BMT_CaveSpider.label>
+<!-- EN: Huge and horrifying, these spiders are one of the most dangerous predators in the UnderRim. They are fiercely territorial and intelligent, with a tendency to lay claim to commonly traveled tunnels for easy prey, including humanoids. Their powerful bite injects potent venom into their victims. -->
+<BMT_CaveSpider.description>TODO</BMT_CaveSpider.description>
+<!-- EN: venom-fangs -->
+<BMT_CaveSpider.tools.venomfangs.label>TODO</BMT_CaveSpider.tools.venomfangs.label>
+<!-- EN: head -->
+<BMT_CaveSpider.tools.head.label>TODO</BMT_CaveSpider.tools.head.label>
+<!-- EN: legs -->
+<BMT_CaveSpider.tools.legs-0.label>TODO</BMT_CaveSpider.tools.legs-0.label>
+<!-- EN: legs -->
+<BMT_CaveSpider.tools.legs-1.label>TODO</BMT_CaveSpider.tools.legs-1.label>
+
+<!-- EN: cave spider egg (fert.) -->
+<BMT_EggCaveSpiderFertilized.label>TODO</BMT_EggCaveSpiderFertilized.label>
+<!-- EN: A cave spider egg. If all goes well, it should hatch into a horrifying baby spider. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggCaveSpiderFertilized.description>TODO</BMT_EggCaveSpiderFertilized.description>
+
+<!-- EN: giant spider silk -->
+<BMT_SpiderSilk.label>TODO</BMT_SpiderSilk.label>
+<!-- EN: A type of silk produced by a species of massive spider. It is weirdly sticky, but quite strong. -->
+<BMT_SpiderSilk.description>TODO</BMT_SpiderSilk.description>
+
+
+
+<!-- EN: cave spider head -->
+<BMT_CaveSpiderHead.label>TODO</BMT_CaveSpiderHead.label>
+<!-- EN: The head of a giant cave spider. It's priceless in most markets. This is a true trophy and needed for special items. It can also be used as a weird weapon. -->
+<BMT_CaveSpiderHead.description>TODO</BMT_CaveSpiderHead.description>
+<!-- EN: venom-fangs -->
+<BMT_CaveSpiderHead.tools.venomfangs.label>TODO</BMT_CaveSpiderHead.tools.venomfangs.label>
+<!-- EN: base -->
+<BMT_CaveSpiderHead.tools.base.label>TODO</BMT_CaveSpiderHead.tools.base.label>
+
+
+
+<!-- EN: chem snail -->
+<BMT_ChemSnail.label>TODO</BMT_ChemSnail.label>
+<!-- EN: Engineered much like the surface-dwelling Boomalope, this snail produces volatile chemicals within its shell. Even the strongest predators of the caverns have learned to avoid it, as the chemsnail explodes upon death. Its slime can be carefully harvested for chemfuel. -->
+<BMT_ChemSnail.description>TODO</BMT_ChemSnail.description>
+<!-- EN: head -->
+<BMT_ChemSnail.tools.head.label>TODO</BMT_ChemSnail.tools.head.label>
+
+<!-- EN: chem snail egg (fert.) -->
+<BMT_EggChemSnailFertilized.label>TODO</BMT_EggChemSnailFertilized.label>
+<!-- EN: A fertilized chem snail egg. If all goes well, it should hatch into a baby chemsnail. It can be used as fuel. -->
+<BMT_EggChemSnailFertilized.description>TODO</BMT_EggChemSnailFertilized.description>
+
+<!-- EN: chem snail egg (unfert.) -->
+<BMT_EggChemSnailUnfertilized.label>TODO</BMT_EggChemSnailUnfertilized.label>
+<!-- EN: An unfertilized chem snail egg. It can be eaten raw, but it's much, much better cooked. It can be used as fuel. -->
+<BMT_EggChemSnailUnfertilized.description>TODO</BMT_EggChemSnailUnfertilized.description>
+
+<!-- EN: chemfuel trail -->
+<BMT_Filth_Snail_FuelTrail.label>TODO</BMT_Filth_Snail_FuelTrail.label>
+<!-- EN: A trail of hardened flammable chemslime left from a chem snail. -->
+<BMT_Filth_Snail_FuelTrail.description>TODO</BMT_Filth_Snail_FuelTrail.description>
+
+
+
+<!-- EN: crystal carapace -->
+<BMT_CrystalChitin.label>TODO</BMT_CrystalChitin.label>
+<!-- EN: A crystallized carapace that is commonly found on arthropods in crystal-heavy caverns. -->
+<BMT_CrystalChitin.description>TODO</BMT_CrystalChitin.description>
+
+<!-- EN: deep chitin -->
+<BMT_DeepChitin.label>TODO</BMT_DeepChitin.label>
+<!-- EN: A nearly inflammable and heat-proof chitin. It is only found on the creatures from the deepest and hottest environments within the UnderRim. -->
+<BMT_DeepChitin.description>TODO</BMT_DeepChitin.description>
+
+<!-- EN: tough chitin -->
+<BMT_MediumChitin.label>TODO</BMT_MediumChitin.label>
+<!-- EN: Chitin of a giant insect. It's quite durable. -->
+<BMT_MediumChitin.description>TODO</BMT_MediumChitin.description>
+
+<!-- EN: royal chitin -->
+<BMT_RoyalChitin.label>TODO</BMT_RoyalChitin.label>
+<!-- EN: A legendary, royal, chitinous shell. It is only found on the strongest and or rarest creatures from within the bowels of the earth. -->
+<BMT_RoyalChitin.description>TODO</BMT_RoyalChitin.description>
+
+
+
+<!-- EN: chitin beetle helmet -->
+<BMT_Apparel_ChitinBeetleHelmet.label>TODO</BMT_Apparel_ChitinBeetleHelmet.label>
+<!-- EN: A chitin helmet which gives moderate protection. It is themed around a rhino beetle. -->
+<BMT_Apparel_ChitinBeetleHelmet.description>TODO</BMT_Apparel_ChitinBeetleHelmet.description>
+
+<!-- EN: chitin full armor -->
+<BMT_Apparel_ChitinFullArmor.label>TODO</BMT_Apparel_ChitinFullArmor.label>
+<!-- EN: Overlapping chitin plates of armor covering the entire body from neck to feet. Thick chitin plates offer more protection, but at the cost of mobility. -->
+<BMT_Apparel_ChitinFullArmor.description>TODO</BMT_Apparel_ChitinFullArmor.description>
+
+<!-- EN: chitin full helmet -->
+<BMT_Apparel_ChitinFullHelmet.label>TODO</BMT_Apparel_ChitinFullHelmet.label>
+<!-- EN: A chitin helmet which gives moderate protection. A true testament to your strength. -->
+<BMT_Apparel_ChitinFullHelmet.description>TODO</BMT_Apparel_ChitinFullHelmet.description>
+
+<!-- EN: chitin heavy armor -->
+<BMT_Apparel_ChitinHeavyArmor.label>TODO</BMT_Apparel_ChitinHeavyArmor.label>
+<!-- EN: Overlapping chitin plates of armor covering the entire body from neck to feet. -->
+<BMT_Apparel_ChitinHeavyArmor.description>TODO</BMT_Apparel_ChitinHeavyArmor.description>
+
+<!-- EN: chitin light armor -->
+<BMT_Apparel_ChitinLightArmor.label>TODO</BMT_Apparel_ChitinLightArmor.label>
+<!-- EN: Overlapping chitin plates of armor only covering shoulders and legs. -->
+<BMT_Apparel_ChitinLightArmor.description>TODO</BMT_Apparel_ChitinLightArmor.description>
+
+<!-- EN: chitin medium armor -->
+<BMT_Apparel_ChitinMediumArmor.label>TODO</BMT_Apparel_ChitinMediumArmor.label>
+<!-- EN: Overlapping chitin plates of armor covering the entire body from neck to feet, without shoulders. -->
+<BMT_Apparel_ChitinMediumArmor.description>TODO</BMT_Apparel_ChitinMediumArmor.description>
+
+<!-- EN: chitin spider helmet -->
+<BMT_Apparel_ChitinSpiderHelmet.label>TODO</BMT_Apparel_ChitinSpiderHelmet.label>
+<!-- EN: A chitin helmet which gives moderate protection. It is themed around a cave spider. -->
+<BMT_Apparel_ChitinSpiderHelmet.description>TODO</BMT_Apparel_ChitinSpiderHelmet.description>
+
+
+
+<!-- EN: chromacap -->
+<BMT_Chromacap.label>TODO</BMT_Chromacap.label>
+<!-- EN: A genetically engineered mushroom-like crop reminescent of Tinctoria. It secretes a self-altering dye which can be coaxed into different colors and used to change the color of walls, buildings, and more. -->
+<BMT_Chromacap.description>TODO</BMT_Chromacap.description>
+
+
+
+<!-- EN: chubshroom -->
+<BMT_Chubshroom.label>TODO</BMT_Chubshroom.label>
+<!-- EN: A stubby mushroom that remains surprisingly soft despite the freezing cold temperatures of its home biome. -->
+<BMT_Chubshroom.description>TODO</BMT_Chubshroom.description>
+
+
+
+<!-- EN: ice chunk -->
+<BMT_ChunkIce.label>TODO</BMT_ChunkIce.label>
+<!-- EN: A chunk of ice. Can be cut into usable ice blocks. -->
+<BMT_ChunkIce.description>TODO</BMT_ChunkIce.description>
+
+<!-- EN: sand chunk -->
+<BMT_ChunkSand.label>TODO</BMT_ChunkSand.label>
+<!-- EN: A chunk of sand. Can be cut into usable sand. -->
+<BMT_ChunkSand.description>TODO</BMT_ChunkSand.description>
+
+
+
+<!-- EN: coral club -->
+<BMT_CoralClub.label>TODO</BMT_CoralClub.label>
+<!-- EN: A fungus that grows in a shape much like some corals. -->
+<BMT_CoralClub.description>TODO</BMT_CoralClub.description>
+
+
+
+<!-- EN: crested lizard -->
+<BMT_CrestedLizard.label>TODO</BMT_CrestedLizard.label>
+<!-- EN: Much like the prehistoric Parasaur, this lizard has a crest. The purpose is largely for display, but it also allows them to make cute squeaky noises. -->
+<BMT_CrestedLizard.description>TODO</BMT_CrestedLizard.description>
+<!-- EN: left claw -->
+<BMT_CrestedLizard.tools.left_claw.label>TODO</BMT_CrestedLizard.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_CrestedLizard.tools.right_claw.label>TODO</BMT_CrestedLizard.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_CrestedLizard.tools.head.label>TODO</BMT_CrestedLizard.tools.head.label>
+
+<!-- EN: crested lizard egg (fert.) -->
+<BMT_EggCrestedLizardFertilized.label>TODO</BMT_EggCrestedLizardFertilized.label>
+<!-- EN: A fertilized crested lizard egg. If all goes well, it should hatch into a tiny lizard. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggCrestedLizardFertilized.description>TODO</BMT_EggCrestedLizardFertilized.description>
+
+
+
+<!-- EN: crimson cap -->
+<BMT_CrimsonCap.label>TODO</BMT_CrimsonCap.label>
+<!-- EN: A big crimson-capped mushroom. It is sometimes mistakenly identified as Dulcis by inexperienced mushroom pickers. -->
+<BMT_CrimsonCap.description>TODO</BMT_CrimsonCap.description>
+
+
+
+<!-- EN: cryo mammoth -->
+<BMT_CryoMammoth.label>TODO</BMT_CryoMammoth.label>
+<!-- EN: The largest unmodified land animal. Cryo mammoth has a long trunk they use to manipulate objects, and sharp tusks they use to gore attackers. A dead cryo mammoth's valuable tusks can be recovered by butchering it.\n\nIntelligent creatures with complex social relationships, cryo mammoth can be used as pack animals or trained to carry out the most complex of tasks. They live a long time, and are known to remember events and relationships from many decades before. -->
+<BMT_CryoMammoth.description>TODO</BMT_CryoMammoth.description>
+<!-- EN: tusk -->
+<BMT_CryoMammoth.tools.tusk.label>TODO</BMT_CryoMammoth.tools.tusk.label>
+<!-- EN: left foot -->
+<BMT_CryoMammoth.tools.left_foot.label>TODO</BMT_CryoMammoth.tools.left_foot.label>
+<!-- EN: right foot -->
+<BMT_CryoMammoth.tools.right_foot.label>TODO</BMT_CryoMammoth.tools.right_foot.label>
+<!-- EN: head -->
+<BMT_CryoMammoth.tools.head.label>TODO</BMT_CryoMammoth.tools.head.label>
+
+
+
+<!-- EN: crystalback beetle -->
+<BMT_CrystalBeetle.label>TODO</BMT_CrystalBeetle.label>
+<!-- EN: A small and quick beetle adapted to the crystal-laden caverns. It secretes a sticky goo from its mouth to glue shards of crystal to its shell for defense and camouflage. -->
+<BMT_CrystalBeetle.description>TODO</BMT_CrystalBeetle.description>
+<!-- EN: mandibles -->
+<BMT_CrystalBeetle.tools.mandibles.label>TODO</BMT_CrystalBeetle.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_CrystalBeetle.tools.head.label>TODO</BMT_CrystalBeetle.tools.head.label>
+
+<!-- EN: crystalback grub -->
+<BMT_CrystalBeetleLarvae.label>TODO</BMT_CrystalBeetleLarvae.label>
+<!-- EN: Small and relatively slow, this chubby grub hides among crystals to avoid predators. Its main defense is spewing sticky goo at their eyes. -->
+<BMT_CrystalBeetleLarvae.description>TODO</BMT_CrystalBeetleLarvae.description>
+<!-- EN: mandibles -->
+<BMT_CrystalBeetleLarvae.tools.mandibles.label>TODO</BMT_CrystalBeetleLarvae.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_CrystalBeetleLarvae.tools.head.label>TODO</BMT_CrystalBeetleLarvae.tools.head.label>
+
+<!-- EN: crystalback pupa -->
+<BMT_CrystalBeetlePupa.label>TODO</BMT_CrystalBeetlePupa.label>
+<!-- EN: The pupal form of the crystalback beetle. Its body has largely liquified as it metamorphoses within. -->
+<BMT_CrystalBeetlePupa.description>TODO</BMT_CrystalBeetlePupa.description>
+<!-- EN: Twitching -->
+<BMT_CrystalBeetlePupa.tools.Twitching.label>TODO</BMT_CrystalBeetlePupa.tools.Twitching.label>
+
+<!-- EN: crystalback beetle egg (fert.) -->
+<BMT_EggCrystalbackBeetleFertilized.label>TODO</BMT_EggCrystalbackBeetleFertilized.label>
+<!-- EN: A fertilized crystalback beetle egg. If all goes well, it should hatch into a crystalback beetle larvae. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggCrystalbackBeetleFertilized.description>TODO</BMT_EggCrystalbackBeetleFertilized.description>
+
+
+
+<!-- EN: crystalcap -->
+<BMT_Crystalcap.label>TODO</BMT_Crystalcap.label>
+<!-- EN: A strong crystal caped mushroom tree. Slow-growing, but this woody fungus is very strong and attractive. -->
+<BMT_Crystalcap.description>TODO</BMT_Crystalcap.description>
+
+
+
+<!-- EN: crystal crab -->
+<BMT_CrystalCrab_Granite.label>TODO</BMT_CrystalCrab_Granite.label>
+<!-- EN: A large and powerful relative of the decorator crab, cavern crystals grow from the minerals on this crab's rocky shell. Despite its strong exoskeleton, the crystal crab hauls around this heavy shell, the reason for which is unknown. They are not known to breed in captivity. -->
+<BMT_CrystalCrab_Granite.description>TODO</BMT_CrystalCrab_Granite.description>
+<!-- EN: cave crab meat -->
+<BMT_CrystalCrab_Granite.race.meatLabel>TODO</BMT_CrystalCrab_Granite.race.meatLabel>
+<!-- EN: claw -->
+<BMT_CrystalCrab_Granite.tools.claw.label>TODO</BMT_CrystalCrab_Granite.tools.claw.label>
+<!-- EN: head -->
+<BMT_CrystalCrab_Granite.tools.head.label>TODO</BMT_CrystalCrab_Granite.tools.head.label>
+
+<!-- EN: crystal crab -->
+<BMT_CrystalCrab_Jade.label>TODO</BMT_CrystalCrab_Jade.label>
+<!-- EN: A large and powerful relative of the decorator crab, cavern crystals grow from the minerals on this crab's rocky shell. Despite its strong exoskeleton, the crystal crab hauls around this heavy shell, the reason for which is unknown. They are not known to breed in captivity. -->
+<BMT_CrystalCrab_Jade.description>TODO</BMT_CrystalCrab_Jade.description>
+<!-- EN: cave crab meat -->
+<BMT_CrystalCrab_Jade.race.meatLabel>TODO</BMT_CrystalCrab_Jade.race.meatLabel>
+<!-- EN: claw -->
+<BMT_CrystalCrab_Jade.tools.claw.label>TODO</BMT_CrystalCrab_Jade.tools.claw.label>
+<!-- EN: head -->
+<BMT_CrystalCrab_Jade.tools.head.label>TODO</BMT_CrystalCrab_Jade.tools.head.label>
+
+<!-- EN: crystal crab -->
+<BMT_CrystalCrab_Limestone.label>TODO</BMT_CrystalCrab_Limestone.label>
+<!-- EN: A large and powerful relative of the decorator crab, cavern crystals grow from the minerals on this crab's rocky shell. Despite its strong exoskeleton, the crystal crab hauls around this heavy shell, the reason for which is unknown. They are not known to breed in captivity. -->
+<BMT_CrystalCrab_Limestone.description>TODO</BMT_CrystalCrab_Limestone.description>
+<!-- EN: cave crab meat -->
+<BMT_CrystalCrab_Limestone.race.meatLabel>TODO</BMT_CrystalCrab_Limestone.race.meatLabel>
+<!-- EN: claw -->
+<BMT_CrystalCrab_Limestone.tools.claw.label>TODO</BMT_CrystalCrab_Limestone.tools.claw.label>
+<!-- EN: head -->
+<BMT_CrystalCrab_Limestone.tools.head.label>TODO</BMT_CrystalCrab_Limestone.tools.head.label>
+
+<!-- EN: crystal crab -->
+<BMT_CrystalCrab_Marble.label>TODO</BMT_CrystalCrab_Marble.label>
+<!-- EN: A large and powerful relative of the decorator crab, cavern crystals grow from the minerals on this crab's rocky shell. Despite its strong exoskeleton, the crystal crab hauls around this heavy shell, the reason for which is unknown. They are not known to breed in captivity. -->
+<BMT_CrystalCrab_Marble.description>TODO</BMT_CrystalCrab_Marble.description>
+<!-- EN: cave crab meat -->
+<BMT_CrystalCrab_Marble.race.meatLabel>TODO</BMT_CrystalCrab_Marble.race.meatLabel>
+<!-- EN: claw -->
+<BMT_CrystalCrab_Marble.tools.claw.label>TODO</BMT_CrystalCrab_Marble.tools.claw.label>
+<!-- EN: head -->
+<BMT_CrystalCrab_Marble.tools.head.label>TODO</BMT_CrystalCrab_Marble.tools.head.label>
+
+<!-- EN: crystal crab -->
+<BMT_CrystalCrab_Sandstone.label>TODO</BMT_CrystalCrab_Sandstone.label>
+<!-- EN: A large and powerful relative of the decorator crab, cavern crystals grow from the minerals on this crab's rocky shell. Despite its strong exoskeleton, the crystal crab hauls around this heavy shell, the reason for which is unknown. They are not known to breed in captivity. -->
+<BMT_CrystalCrab_Sandstone.description>TODO</BMT_CrystalCrab_Sandstone.description>
+<!-- EN: cave crab meat -->
+<BMT_CrystalCrab_Sandstone.race.meatLabel>TODO</BMT_CrystalCrab_Sandstone.race.meatLabel>
+<!-- EN: claw -->
+<BMT_CrystalCrab_Sandstone.tools.claw.label>TODO</BMT_CrystalCrab_Sandstone.tools.claw.label>
+<!-- EN: head -->
+<BMT_CrystalCrab_Sandstone.tools.head.label>TODO</BMT_CrystalCrab_Sandstone.tools.head.label>
+
+<!-- EN: crystal crab -->
+<BMT_CrystalCrab_Slate.label>TODO</BMT_CrystalCrab_Slate.label>
+<!-- EN: A large and powerful relative of the decorator crab, cavern crystals grow from the minerals on this crab's rocky shell. Despite its strong exoskeleton, the crystal crab hauls around this heavy shell, the reason for which is unknown. They are not known to breed in captivity. -->
+<BMT_CrystalCrab_Slate.description>TODO</BMT_CrystalCrab_Slate.description>
+<!-- EN: cave crab meat -->
+<BMT_CrystalCrab_Slate.race.meatLabel>TODO</BMT_CrystalCrab_Slate.race.meatLabel>
+<!-- EN: claw -->
+<BMT_CrystalCrab_Slate.tools.claw.label>TODO</BMT_CrystalCrab_Slate.tools.claw.label>
+<!-- EN: head -->
+<BMT_CrystalCrab_Slate.tools.head.label>TODO</BMT_CrystalCrab_Slate.tools.head.label>
+
+
+
+<!-- EN: crystal fairy mole -->
+<BMT_CrystalFairyMole.label>TODO</BMT_CrystalFairyMole.label>
+<!-- EN: Crystal plating covers the back of this mole species, offering protection from predators and hunters. -->
+<BMT_CrystalFairyMole.description>TODO</BMT_CrystalFairyMole.description>
+<!-- EN: left claw -->
+<BMT_CrystalFairyMole.tools.left_claw.label>TODO</BMT_CrystalFairyMole.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_CrystalFairyMole.tools.right_claw.label>TODO</BMT_CrystalFairyMole.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_CrystalFairyMole.tools.head.label>TODO</BMT_CrystalFairyMole.tools.head.label>
+
+
+
+<!-- EN: crystal incubator -->
+<BMT_CrystalIncubator.label>TODO</BMT_CrystalIncubator.label>
+<!-- EN: Slowly generates crystals by a complex series of chemical reactions, using atoms extracted from the air. Very volatile. Capable of holding a roof. -->
+<BMT_CrystalIncubator.description>TODO</BMT_CrystalIncubator.description>
+
+
+
+<!-- EN: crystal mimic mantis -->
+<BMT_CrystalMantis.label>TODO</BMT_CrystalMantis.label>
+<!-- EN: A native to the crystal caverns, this mantis is nearly the size of a person. It uses its crystal-like carapace as camouflage while hunting prey. -->
+<BMT_CrystalMantis.description>TODO</BMT_CrystalMantis.description>
+<!-- EN: mandibles -->
+<BMT_CrystalMantis.tools.mandibles.label>TODO</BMT_CrystalMantis.tools.mandibles.label>
+<!-- EN: left scythe -->
+<BMT_CrystalMantis.tools.left_scythe.label>TODO</BMT_CrystalMantis.tools.left_scythe.label>
+<!-- EN: right scythe -->
+<BMT_CrystalMantis.tools.right_scythe.label>TODO</BMT_CrystalMantis.tools.right_scythe.label>
+<!-- EN: head -->
+<BMT_CrystalMantis.tools.head.label>TODO</BMT_CrystalMantis.tools.head.label>
+
+<!-- EN: crystal mimic mantis claw -->
+<BMT_CrystalMantisClaw.label>TODO</BMT_CrystalMantisClaw.label>
+<!-- EN: A claw from a crystal mimic mantis. It's priceless in most markets. This is a true trophy and needed for special weapons. -->
+<BMT_CrystalMantisClaw.description>TODO</BMT_CrystalMantisClaw.description>
+<!-- EN: point -->
+<BMT_CrystalMantisClaw.tools.point.label>TODO</BMT_CrystalMantisClaw.tools.point.label>
+<!-- EN: base -->
+<BMT_CrystalMantisClaw.tools.base.label>TODO</BMT_CrystalMantisClaw.tools.base.label>
+
+<!-- EN: crystal mimic mantis egg (fert.) -->
+<BMT_MimicMantisEggFertilized.label>TODO</BMT_MimicMantisEggFertilized.label>
+<!-- EN: A fertilized crystal mantis egg. If all goes well, it should hatch into a mantis larvae. It can be eaten raw, but it's much better cooked. -->
+<BMT_MimicMantisEggFertilized.description>TODO</BMT_MimicMantisEggFertilized.description>
+
+
+
+<!-- EN: crystalope -->
+<BMT_Crystalope.label>TODO</BMT_Crystalope.label>
+<!-- EN: Though weak and fragile, the crystalope was engineered to grow large crystals on its back. Other animals have learned to avoid it because of the huge explosion it produces upon death. Its crystal can be harvested. -->
+<BMT_Crystalope.description>TODO</BMT_Crystalope.description>
+<!-- EN: head -->
+<BMT_Crystalope.tools.head.label>TODO</BMT_Crystalope.tools.head.label>
+<!-- EN: left hoof -->
+<BMT_Crystalope.tools.left_hoof.label>TODO</BMT_Crystalope.tools.left_hoof.label>
+<!-- EN: right hoof -->
+<BMT_Crystalope.tools.right_hoof.label>TODO</BMT_Crystalope.tools.right_hoof.label>
+
+
+
+<!-- EN: huge blue crystal -->
+<BMT_Crystal_BlueHuge.label>TODO</BMT_Crystal_BlueHuge.label>
+<!-- EN: A blue crystal from the depths of the crystal cave. This crystal is large enough that a smaller crystal could break off from it. It is surprisingly volatile. -->
+<BMT_Crystal_BlueHuge.description>TODO</BMT_Crystal_BlueHuge.description>
+
+
+
+<!-- EN: large blue crystal -->
+<BMT_Crystal_BlueLarge.label>TODO</BMT_Crystal_BlueLarge.label>
+<!-- EN: A blue crystal from the depths of the crystal cave. It is surprisingly volatile. -->
+<BMT_Crystal_BlueLarge.description>TODO</BMT_Crystal_BlueLarge.description>
+
+
+
+<!-- EN: medium blue crystal -->
+<BMT_Crystal_BlueMedium.label>TODO</BMT_Crystal_BlueMedium.label>
+<!-- EN: A blue crystal from the depths of the crystal cave. It is surprisingly volatile. -->
+<BMT_Crystal_BlueMedium.description>TODO</BMT_Crystal_BlueMedium.description>
+
+
+
+<!-- EN: fast growing crystal -->
+<BMT_Crystal_BlueSowable.label>TODO</BMT_Crystal_BlueSowable.label>
+<!-- EN: Unlike its more unstable counterparts, this crystals grows very fast and does not explode when damaged. However, in this regard, they require fertile soil. -->
+<BMT_Crystal_BlueSowable.description>TODO</BMT_Crystal_BlueSowable.description>
+
+
+
+<!-- EN: small blue crystal -->
+<BMT_Crystal_BlueSmall.label>TODO</BMT_Crystal_BlueSmall.label>
+<!-- EN: A blue crystal from the depths of the crystal cave. It is surprisingly volatile. -->
+<BMT_Crystal_BlueSmall.description>TODO</BMT_Crystal_BlueSmall.description>
+
+
+
+<!-- EN: blue crystal -->
+<BMT_ResourceBlueCrystal.label>TODO</BMT_ResourceBlueCrystal.label>
+<!-- EN: Blue crystal mined from crystal caves. -->
+<BMT_ResourceBlueCrystal.description>TODO</BMT_ResourceBlueCrystal.description>
+
+
+
+<!-- EN: crystaltip brambles -->
+<BMT_CrystaltipBrambles.label>TODO</BMT_CrystaltipBrambles.label>
+<!-- EN: Tangled, thorny, crystaline shoots covered with leaves. Crystaltip brambles grow in clusters, and slow down anyone moving over them. -->
+<BMT_CrystaltipBrambles.description>TODO</BMT_CrystaltipBrambles.description>
+
+
+
+<!-- EN: curlbranch -->
+<BMT_Curlbranch.label>TODO</BMT_Curlbranch.label>
+<!-- EN: Thought to be a genetically engineered tree-fungus hybrid, this gloomy yet beautiful plant thing thrives in both sheer darkness and bitter cold. -->
+<BMT_Curlbranch.description>TODO</BMT_Curlbranch.description>
+
+
+
+<!-- EN: dark axolotl -->
+<BMT_DarkAxolotl.label>TODO</BMT_DarkAxolotl.label>
+<!-- EN: A large yet peaceful inhabitant of the shallow caves. Hunts only small animals. A good pet, though weak in combat. -->
+<BMT_DarkAxolotl.description>TODO</BMT_DarkAxolotl.description>
+<!-- EN: left claw -->
+<BMT_DarkAxolotl.tools.left_claw.label>TODO</BMT_DarkAxolotl.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_DarkAxolotl.tools.right_claw.label>TODO</BMT_DarkAxolotl.tools.right_claw.label>
+<!-- EN: jaw -->
+<BMT_DarkAxolotl.tools.jaw.label>TODO</BMT_DarkAxolotl.tools.jaw.label>
+<!-- EN: head -->
+<BMT_DarkAxolotl.tools.head.label>TODO</BMT_DarkAxolotl.tools.head.label>
+
+<!-- EN: dark axolotl egg (fert.) -->
+<BMT_EggDarkAxolotlFertilized.label>TODO</BMT_EggDarkAxolotlFertilized.label>
+<!-- EN: A fertilized dark axolotl egg. If all goes well, it should hatch into an axolotl. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggDarkAxolotlFertilized.description>TODO</BMT_EggDarkAxolotlFertilized.description>
+
+
+
+<!-- EN: depths penguin -->
+<BMT_DepthsPenguin.label>TODO</BMT_DepthsPenguin.label>
+<!-- EN: A fairly large penguin species that lives in the hollowed out tunnels inside of massive glaciers and permanently frozen areas. -->
+<BMT_DepthsPenguin.description>TODO</BMT_DepthsPenguin.description>
+<!-- EN: claws -->
+<BMT_DepthsPenguin.tools.claws.label>TODO</BMT_DepthsPenguin.tools.claws.label>
+<!-- EN: beak -->
+<BMT_DepthsPenguin.tools.beak.label>TODO</BMT_DepthsPenguin.tools.beak.label>
+<!-- EN: head -->
+<BMT_DepthsPenguin.tools.head.label>TODO</BMT_DepthsPenguin.tools.head.label>
+
+<!-- EN: depths penguin egg (fert.) -->
+<BMT_EggDepthsPenguinFertilized.label>TODO</BMT_EggDepthsPenguinFertilized.label>
+<!-- EN: A fertilized depths penguin egg. If all goes well, it should hatch into a baby depths penguin. -->
+<BMT_EggDepthsPenguinFertilized.description>TODO</BMT_EggDepthsPenguinFertilized.description>
+
+
+
+<!-- EN: diggerpede -->
+<BMT_Diggerpede.label>TODO</BMT_Diggerpede.label>
+<!-- EN: The predatory diggerpede is found below the desert surface, burrowing in the sand and soil faster than most can run. It hunts anything it can lay its mandibles on when it hungers.\n\nDespite being similar to other arthropods, it gives live birth rather than lay eggs. -->
+<BMT_Diggerpede.description>TODO</BMT_Diggerpede.description>
+<!-- EN: mandibles -->
+<BMT_Diggerpede.tools.mandibles.label>TODO</BMT_Diggerpede.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_Diggerpede.tools.head.label>TODO</BMT_Diggerpede.tools.head.label>
+
+
+
+<!-- EN: dish cap -->
+<BMT_Dishcap.label>TODO</BMT_Dishcap.label>
+<!-- EN: A twisty fungal tree. Slow-growing, but yields a lot of usable material. -->
+<BMT_Dishcap.description>TODO</BMT_Dishcap.description>
+
+
+
+<!-- EN: drill pod -->
+<BMT_DrillPod.label>TODO</BMT_DrillPod.label>
+<!-- EN: A launchable subterranean cargo pod capable of carrying people, items, or animals. Can be used for sending gifts, transporting people or supplies, surprise attacks, or reinforcing battles. -->
+<BMT_DrillPod.description>TODO</BMT_DrillPod.description>
+
+<!-- EN: drop pod -->
+<BMT_DrillPodActive.label>TODO</BMT_DrillPodActive.label>
+
+<!-- EN: drop pod (incoming) -->
+<BMT_DrillPodIncoming.label>TODO</BMT_DrillPodIncoming.label>
+
+<!-- EN: drop pod (leaving) -->
+<BMT_DrillPodLeaving.label>TODO</BMT_DrillPodLeaving.label>
+
+
+
+<!-- EN: dulcis -->
+<BMT_DulcisPlant.label>TODO</BMT_DulcisPlant.label>
+<!-- EN: An oddly sweet mushroom grown by cave dwellers in place of berries. It can survive in a wide range of temperatures. -->
+<BMT_DulcisPlant.description>TODO</BMT_DulcisPlant.description>
+
+<!-- EN: dulcis -->
+<BMT_RawDulcis.label>TODO</BMT_RawDulcis.label>
+<!-- EN: Dulcis mushrooms. Nice to eat, even when raw, if you like fungus. -->
+<BMT_RawDulcis.description>TODO</BMT_RawDulcis.description>
+
+
+
+<!-- EN: embrun -->
+<BMT_Embrun.label>TODO</BMT_Embrun.label>
+<!-- EN: A strong brown mushroom tree. Slow-growing, but this woody fungus is very strong and attractive. -->
+<BMT_Embrun.description>TODO</BMT_Embrun.description>
+
+
+
+<!-- EN: exploding angel -->
+<BMT_ExplodingAngel.label>TODO</BMT_ExplodingAngel.label>
+<!-- EN: A mushroom filled with volatile natural chemicals. This volatility makes it explode when impacted. -->
+<BMT_ExplodingAngel.description>TODO</BMT_ExplodingAngel.description>
+
+
+
+<!-- EN: facet moth -->
+<BMT_FacetMoth.label>TODO</BMT_FacetMoth.label>
+<!-- EN: A large moth with wings that glimmer like the facets of crystal. It flits about in dark caverns and is often captured and kept as a pet for its beauty. The females are capable of producing multiple batches of fertilized eggs from one mating period. -->
+<BMT_FacetMoth.description>TODO</BMT_FacetMoth.description>
+<!-- EN: proboscis -->
+<BMT_FacetMoth.tools.proboscis.label>TODO</BMT_FacetMoth.tools.proboscis.label>
+<!-- EN: head -->
+<BMT_FacetMoth.tools.head.label>TODO</BMT_FacetMoth.tools.head.label>
+
+<!-- EN: facet moth egg (fert.) -->
+<BMT_FacetMothEggFertilized.label>TODO</BMT_FacetMothEggFertilized.label>
+<!-- EN: A fertilized facet moth egg. If all goes well, it should hatch into a facet larvae. It can be eaten raw, but it's much better cooked. -->
+<BMT_FacetMothEggFertilized.description>TODO</BMT_FacetMothEggFertilized.description>
+
+<!-- EN: crystalline caterpillar -->
+<BMT_FacetMothLarvae.label>TODO</BMT_FacetMothLarvae.label>
+<!-- EN: The larval form of the facet moth. To deter predators, its body appears spiky and hard through a form of natural mimicry. -->
+<BMT_FacetMothLarvae.description>TODO</BMT_FacetMothLarvae.description>
+<!-- EN: proboscis -->
+<BMT_FacetMothLarvae.tools.proboscis.label>TODO</BMT_FacetMothLarvae.tools.proboscis.label>
+<!-- EN: head -->
+<BMT_FacetMothLarvae.tools.head.label>TODO</BMT_FacetMothLarvae.tools.head.label>
+
+<!-- EN: facet pupa -->
+<BMT_FacetMothPupa.label>TODO</BMT_FacetMothPupa.label>
+<!-- EN: The pupal form of the facet moth. While immobile, its hard shell protects it from most predators. -->
+<BMT_FacetMothPupa.description>TODO</BMT_FacetMothPupa.description>
+<!-- EN: Twitching -->
+<BMT_FacetMothPupa.tools.Twitching.label>TODO</BMT_FacetMothPupa.tools.Twitching.label>
+
+
+
+<!-- EN: fibershroom -->
+<BMT_Fibershroom.label>TODO</BMT_Fibershroom.label>
+<!-- EN: An inedible, fibrous fungus which produces a small amount of a fungalwood-like substance. -->
+<BMT_Fibershroom.description>TODO</BMT_Fibershroom.description>
+
+
+
+<!-- EN: fire lavender -->
+<BMT_FireLavender.label>TODO</BMT_FireLavender.label>
+<!-- EN: This type of lavender originated in volcanic areas on the surface but adapted to surviving off the glow of magma deep underground. It is well loved by cavern-dwelling botanists for its beauty. -->
+<BMT_FireLavender.description>TODO</BMT_FireLavender.description>
+
+
+
+<!-- EN: fire salamander egg (fert.) -->
+<BMT_EggFireSalamanderFertilized.label>TODO</BMT_EggFireSalamanderFertilized.label>
+<!-- EN: A fertilized fire salamander egg. If all goes well, it should hatch into a fire salamander. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggFireSalamanderFertilized.description>TODO</BMT_EggFireSalamanderFertilized.description>
+
+<!-- EN: fire salamander egg (unfert.) -->
+<BMT_EggFireSalamanderUnfertilized.label>TODO</BMT_EggFireSalamanderUnfertilized.label>
+<!-- EN: An unfertilized fire salamander egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggFireSalamanderUnfertilized.description>TODO</BMT_EggFireSalamanderUnfertilized.description>
+
+<!-- EN: fire salamander -->
+<BMT_FireSalamander.label>TODO</BMT_FireSalamander.label>
+<!-- EN: Though commonly called a salamander, it is more closely related to reptiles than amphibians. Its luminous skin is reminiscent of hot lava. Normally this would deter its natural predators if it weren't for their poor vision. -->
+<BMT_FireSalamander.description>TODO</BMT_FireSalamander.description>
+<!-- EN: left claw -->
+<BMT_FireSalamander.tools.left_claw.label>TODO</BMT_FireSalamander.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_FireSalamander.tools.right_claw.label>TODO</BMT_FireSalamander.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_FireSalamander.tools.head.label>TODO</BMT_FireSalamander.tools.head.label>
+
+
+
+<!-- EN: fleece spider egg (fert.) -->
+<BMT_EggFleeceSpiderFertilized.label>TODO</BMT_EggFleeceSpiderFertilized.label>
+<!-- EN: A fleece spider egg. If all goes well, it should hatch into a baby spider. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggFleeceSpiderFertilized.description>TODO</BMT_EggFleeceSpiderFertilized.description>
+
+<!-- EN: fleece spider -->
+<BMT_FleeceSpider.label>TODO</BMT_FleeceSpider.label>
+<!-- EN: Small and fluffy, these spiders have become a popular pet amongst the cavern-dwelling populace. It can be easily fed from whatever food falls onto the ground. -->
+<BMT_FleeceSpider.description>TODO</BMT_FleeceSpider.description>
+<!-- EN: mandibles -->
+<BMT_FleeceSpider.tools.mandibles.label>TODO</BMT_FleeceSpider.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_FleeceSpider.tools.head.label>TODO</BMT_FleeceSpider.tools.head.label>
+
+
+
+<!-- EN: floor mold -->
+<BMT_FloorMold.label>TODO</BMT_FloorMold.label>
+<!-- EN: A wiggly looking mold that grows underground. -->
+<BMT_FloorMold.description>TODO</BMT_FloorMold.description>
+
+
+
+<!-- EN: foundry beetle -->
+<BMT_FoundryBeetle.label>TODO</BMT_FoundryBeetle.label>
+<!-- EN: While herbivorous, this beetle is no easy prey. It uses its massive mandibles to crush both rival mates and anything that tries to hunt it. These beetles are often bred as war bugs by the more vicious cave dwellers. -->
+<BMT_FoundryBeetle.description>TODO</BMT_FoundryBeetle.description>
+<!-- EN: head claw -->
+<BMT_FoundryBeetle.tools.head_claw.label>TODO</BMT_FoundryBeetle.tools.head_claw.label>
+<!-- EN: head -->
+<BMT_FoundryBeetle.tools.head.label>TODO</BMT_FoundryBeetle.tools.head.label>
+
+<!-- EN: foundry beetle egg (fert.) -->
+<BMT_FoundryBeetleEggFertilized.label>TODO</BMT_FoundryBeetleEggFertilized.label>
+<!-- EN: A fertilized foundry beetle egg. If all goes well, it should hatch into a baby foundry beetle. It can be eaten raw, but it's much better cooked. -->
+<BMT_FoundryBeetleEggFertilized.description>TODO</BMT_FoundryBeetleEggFertilized.description>
+
+<!-- EN: foundry grub -->
+<BMT_FoundryBeetleLarvae.label>TODO</BMT_FoundryBeetleLarvae.label>
+<!-- EN: A small and soft grub with inflammable chitin. Unfortunately this does not last once the grub is dead. -->
+<BMT_FoundryBeetleLarvae.description>TODO</BMT_FoundryBeetleLarvae.description>
+<!-- EN: mandibles -->
+<BMT_FoundryBeetleLarvae.tools.mandibles.label>TODO</BMT_FoundryBeetleLarvae.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_FoundryBeetleLarvae.tools.head.label>TODO</BMT_FoundryBeetleLarvae.tools.head.label>
+
+<!-- EN: foundry pupa -->
+<BMT_FoundryBeetlePupa.label>TODO</BMT_FoundryBeetlePupa.label>
+<!-- EN: The pupal form of the foundry beetle. Its body has largely liquified as it metamorphoses within. It is completely inflammable in nature. -->
+<BMT_FoundryBeetlePupa.description>TODO</BMT_FoundryBeetlePupa.description>
+<!-- EN: Twitching -->
+<BMT_FoundryBeetlePupa.tools.Twitching.label>TODO</BMT_FoundryBeetlePupa.tools.Twitching.label>
+
+
+
+<!-- EN: frigu -->
+<BMT_Frigu.label>TODO</BMT_Frigu.label>
+<!-- EN: A frail but hardy mushroom tree. Slow-growing, but this fungus is well adapted to the cold. -->
+<BMT_Frigu.description>TODO</BMT_Frigu.description>
+
+
+
+<!-- EN: frost frog -->
+<BMT_FrostFrog.label>TODO</BMT_FrostFrog.label>
+<!-- EN: This small, solitary herbivore can swiftly hop away from danger. -->
+<BMT_FrostFrog.description>TODO</BMT_FrostFrog.description>
+<!-- EN: head -->
+<BMT_FrostFrog.tools.head.label>TODO</BMT_FrostFrog.tools.head.label>
+
+
+
+<!-- EN: mold fruiting bodies -->
+<BMT_FruitingBodies.label>TODO</BMT_FruitingBodies.label>
+<!-- EN: The fruiting bodies of a mold that grows in caverns. -->
+<BMT_FruitingBodies.description>TODO</BMT_FruitingBodies.description>
+
+
+
+<!-- EN: fungal ferret -->
+<BMT_FungalFerret.label>TODO</BMT_FungalFerret.label>
+<!-- EN: The fungus growing on the back of this small mammal has formed a mutual bond with its host, living primarily within and on its fur. -->
+<BMT_FungalFerret.description>TODO</BMT_FungalFerret.description>
+<!-- EN: left claw -->
+<BMT_FungalFerret.tools.left_claw.label>TODO</BMT_FungalFerret.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_FungalFerret.tools.right_claw.label>TODO</BMT_FungalFerret.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_FungalFerret.tools.head.label>TODO</BMT_FungalFerret.tools.head.label>
+
+
+
+<!-- EN: fungal mimic mantis -->
+<BMT_FungalMantis.label>TODO</BMT_FungalMantis.label>
+<!-- EN: A native to the fungal forest caverns, this mantis is larger than a person. It uses its fungus-covered carapace as camouflage while hunting. Unlike other mantises, they rely on their attacks injecting anesthetic and poisonous chemicals into prey. -->
+<BMT_FungalMantis.description>TODO</BMT_FungalMantis.description>
+<!-- EN: mandibles -->
+<BMT_FungalMantis.tools.mandibles.label>TODO</BMT_FungalMantis.tools.mandibles.label>
+<!-- EN: left scythe -->
+<BMT_FungalMantis.tools.left_scythe.label>TODO</BMT_FungalMantis.tools.left_scythe.label>
+<!-- EN: right scythe -->
+<BMT_FungalMantis.tools.right_scythe.label>TODO</BMT_FungalMantis.tools.right_scythe.label>
+<!-- EN: head -->
+<BMT_FungalMantis.tools.head.label>TODO</BMT_FungalMantis.tools.head.label>
+
+<!-- EN: fungal mimic mantis claw -->
+<BMT_FungalMantisClaw.label>TODO</BMT_FungalMantisClaw.label>
+<!-- EN: A claw from a fungal mimic mantis. It's priceless in most markets. This is a true trophy and needed for special weapons. -->
+<BMT_FungalMantisClaw.description>TODO</BMT_FungalMantisClaw.description>
+<!-- EN: point -->
+<BMT_FungalMantisClaw.tools.point.label>TODO</BMT_FungalMantisClaw.tools.point.label>
+<!-- EN: base -->
+<BMT_FungalMantisClaw.tools.base.label>TODO</BMT_FungalMantisClaw.tools.base.label>
+
+<!-- EN: fungal mimic mantis egg (fert.) -->
+<BMT_FungalMantisEggFertilized.label>TODO</BMT_FungalMantisEggFertilized.label>
+<!-- EN: A fertilized fungal mantis egg. If all goes well, it should hatch into a mantis larvae. It can be eaten raw, but it's much better cooked. -->
+<BMT_FungalMantisEggFertilized.description>TODO</BMT_FungalMantisEggFertilized.description>
+
+
+
+<!-- EN: tendralus -->
+<BMT_FungalTendril.label>TODO</BMT_FungalTendril.label>
+<!-- EN: Shaped differently than normal fungi, this tendril-like fungus spreads its spores from the small nodes along its length. -->
+<BMT_FungalTendril.description>TODO</BMT_FungalTendril.description>
+
+
+
+<!-- EN: fungal weevil egg (fert.) -->
+<BMT_EggFungalWeevilFertilized.label>TODO</BMT_EggFungalWeevilFertilized.label>
+<!-- EN: A fertilized fungal weevil egg. If all goes well, it should hatch into a baby weevil. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggFungalWeevilFertilized.description>TODO</BMT_EggFungalWeevilFertilized.description>
+
+<!-- EN: fungal weevil -->
+<BMT_FungalWeevil.label>TODO</BMT_FungalWeevil.label>
+<!-- EN: Unlike normal fungal infestations within insects, this infestation has somehow grown into a healthy symbiosis. The insect's movements help to spread the fungal spores while its body provides the fungus a home. In return, the fungus helps its host hide within the fungal growths of the biome. -->
+<BMT_FungalWeevil.description>TODO</BMT_FungalWeevil.description>
+<!-- EN: mandibles -->
+<BMT_FungalWeevil.tools.mandibles.label>TODO</BMT_FungalWeevil.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_FungalWeevil.tools.head.label>TODO</BMT_FungalWeevil.tools.head.label>
+
+
+
+<!-- EN: fungusfern -->
+<BMT_Fungusfern.label>TODO</BMT_Fungusfern.label>
+<!-- EN: A symbiosis between two species of mushroom and fern that lives in crystal caverns. -->
+<BMT_Fungusfern.description>TODO</BMT_Fungusfern.description>
+
+
+
+<!-- EN: glacialleather -->
+<BMT_Leather_GlacialPlain.label>TODO</BMT_Leather_GlacialPlain.label>
+<!-- EN: Tanned, dried, scraped skin. A good traditional material for making clothes and bags. -->
+<BMT_Leather_GlacialPlain.description>TODO</BMT_Leather_GlacialPlain.description>
+
+
+
+<!-- EN: giant leaf -->
+<BMT_GiantLeaf.label>TODO</BMT_GiantLeaf.label>
+<!-- EN: A giant and very impressive edible leaf that has adapted to darkness. Gathers water and mineral elements from the ground. -->
+<BMT_GiantLeaf.description>TODO</BMT_GiantLeaf.description>
+
+<!-- EN: giant leaf -->
+<BMT_RawGiantLeaf.label>TODO</BMT_RawGiantLeaf.label>
+<!-- EN: A giant and very impressive leaf. -->
+<BMT_RawGiantLeaf.description>TODO</BMT_RawGiantLeaf.description>
+
+
+
+<!-- EN: giant slug egg (fert.) -->
+<BMT_EggGiantSlugFertilized.label>TODO</BMT_EggGiantSlugFertilized.label>
+<!-- EN: A fertilized giant slug egg. If all goes well, it should hatch into a baby slug. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggGiantSlugFertilized.description>TODO</BMT_EggGiantSlugFertilized.description>
+
+<!-- EN: giant slug egg (unfert.) -->
+<BMT_EggGiantSlugUnfertilized.label>TODO</BMT_EggGiantSlugUnfertilized.label>
+<!-- EN: An unfertilized giant slug egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggGiantSlugUnfertilized.description>TODO</BMT_EggGiantSlugUnfertilized.description>
+
+<!-- EN: giant slug -->
+<BMT_GiantSlug.label>TODO</BMT_GiantSlug.label>
+<!-- EN: A huge slug, roughly the size of a pig. It is often used as a meat source for underground colonies. -->
+<BMT_GiantSlug.description>TODO</BMT_GiantSlug.description>
+<!-- EN: head -->
+<BMT_GiantSlug.tools.head.label>TODO</BMT_GiantSlug.tools.head.label>
+
+
+
+<!-- EN: giant snail egg (fert.) -->
+<BMT_EggGiantSnailFertilized.label>TODO</BMT_EggGiantSnailFertilized.label>
+<!-- EN: A fertilized giant snail egg. If all goes well, it should hatch into a baby snail. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggGiantSnailFertilized.description>TODO</BMT_EggGiantSnailFertilized.description>
+
+<!-- EN: giant snail -->
+<BMT_GiantSnail.label>TODO</BMT_GiantSnail.label>
+<!-- EN: A gigantic herd snail used as a pack animal by many cavern-dwelling societies. Its ability to adhere to and climb virtually any surface makes it invaluable for traders or travelers underground. -->
+<BMT_GiantSnail.description>TODO</BMT_GiantSnail.description>
+<!-- EN: head -->
+<BMT_GiantSnail.tools.head.label>TODO</BMT_GiantSnail.tools.head.label>
+
+
+
+<!-- EN: gleamplum -->
+<BMT_GleamPlum.label>TODO</BMT_GleamPlum.label>
+<!-- EN: A strong yellow mushroom tree. Slow-growing, but this woody fungus is very strong and attractive. -->
+<BMT_GleamPlum.description>TODO</BMT_GleamPlum.description>
+
+
+
+<!-- EN: gleamtip -->
+<BMT_Gleamtip.label>TODO</BMT_Gleamtip.label>
+<!-- EN: A mushroom species with long narrow glowing caps. They are considered an alternative to flowers by cave dwellers. -->
+<BMT_Gleamtip.description>TODO</BMT_Gleamtip.description>
+
+
+
+<!-- EN: glittercap -->
+<BMT_Glittercap.label>TODO</BMT_Glittercap.label>
+<!-- EN: Able to survive below-freezing temperatures for extended periods of time, this mushroom is considered a beauty of the glacial hollows. -->
+<BMT_Glittercap.description>TODO</BMT_Glittercap.description>
+
+
+
+<!-- EN: gloomcap -->
+<BMT_Gloomcap.label>TODO</BMT_Gloomcap.label>
+<!-- EN: A darklight-like mushroom. It was engineered during early caveworld colonization efforts to provide a constant source of darklight for those with light sensitivity. -->
+<BMT_Gloomcap.description>TODO</BMT_Gloomcap.description>
+
+
+
+<!-- EN: glow goo -->
+<BMT_GlowGoo.label>TODO</BMT_GlowGoo.label>
+<!-- EN: An organic glowing goo. Produced most often by a specific caste of insectoid. When used properly, it can be used to illuminate dark areas. -->
+<BMT_GlowGoo.description>TODO</BMT_GlowGoo.description>
+
+
+
+<!-- EN: glimmering cactus -->
+<BMT_GlowingSucculent.label>TODO</BMT_GlowingSucculent.label>
+<!-- EN: A bioluminescent succulent species that grows in the caverns below deserts. -->
+<BMT_GlowingSucculent.description>TODO</BMT_GlowingSucculent.description>
+
+
+
+<!-- EN: glowslug egg (fert.) -->
+<BMT_EggGlowSlugFertilized.label>TODO</BMT_EggGlowSlugFertilized.label>
+<!-- EN: A fertilized glowslug egg. If all goes well, it should hatch into a baby slug. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggGlowSlugFertilized.description>TODO</BMT_EggGlowSlugFertilized.description>
+
+<!-- EN: glowslug -->
+<BMT_GlowSlug.label>TODO</BMT_GlowSlug.label>
+<!-- EN: This bioluminescent slug is easily spotted in any dark environment, both by its own species and by predators. It is a wonder how they have survived this long, let alone to such a large size. -->
+<BMT_GlowSlug.description>TODO</BMT_GlowSlug.description>
+<!-- EN: head -->
+<BMT_GlowSlug.tools.head.label>TODO</BMT_GlowSlug.tools.head.label>
+
+
+
+<!-- EN: glowsnail egg (fert.) -->
+<BMT_EggGlowSnailFertilized.label>TODO</BMT_EggGlowSnailFertilized.label>
+<!-- EN: A fertilized glowsnail egg. If all goes well, it should hatch into a baby snail. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggGlowSnailFertilized.description>TODO</BMT_EggGlowSnailFertilized.description>
+
+<!-- EN: glowsnail -->
+<BMT_GlowSnail.label>TODO</BMT_GlowSnail.label>
+<!-- EN: Similar to the other gigantic snail species found underground and on Caveworlds, this species has been modified to bioluminesce. -->
+<BMT_GlowSnail.description>TODO</BMT_GlowSnail.description>
+<!-- EN: head -->
+<BMT_GlowSnail.tools.head.label>TODO</BMT_GlowSnail.tools.head.label>
+
+
+
+<!-- EN: goeto toad egg (fert.) -->
+<BMT_EggGoetoFertilized.label>TODO</BMT_EggGoetoFertilized.label>
+<!-- EN: A fertilized goeto egg. If all goes well, it should hatch into a goeto toad. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggGoetoFertilized.description>TODO</BMT_EggGoetoFertilized.description>
+
+<!-- EN: goeto toad egg (unfert.) -->
+<BMT_EggGoetoUnfertilized.label>TODO</BMT_EggGoetoUnfertilized.label>
+<!-- EN: An unfertilized goeto egg. It can be eaten raw, but it's much, much better cooked. -->
+<BMT_EggGoetoUnfertilized.description>TODO</BMT_EggGoetoUnfertilized.description>
+
+<!-- EN: goeto toad -->
+<BMT_Goeto.label>TODO</BMT_Goeto.label>
+<!-- EN: The goeto toad is another attempt at creating a meat and egg source for mining exportation centers and underground colonies. The project rapidly got out of hand, and the specimens quickly adapted to the caves which became its new 'natural' habitat. -->
+<BMT_Goeto.description>TODO</BMT_Goeto.description>
+<!-- EN: left claw -->
+<BMT_Goeto.tools.left_claw.label>TODO</BMT_Goeto.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_Goeto.tools.right_claw.label>TODO</BMT_Goeto.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_Goeto.tools.head.label>TODO</BMT_Goeto.tools.head.label>
+
+
+
+<!-- EN: greatbulb -->
+<BMT_Greatbulb.label>TODO</BMT_Greatbulb.label>
+<!-- EN: A larger and hardier version of the glowbulb that grow in smaller cave systems. -->
+<BMT_Greatbulb.description>TODO</BMT_Greatbulb.description>
+
+
+
+<!-- EN: Grey Lady -->
+<BMT_GreyLady.label>TODO</BMT_GreyLady.label>
+<!-- EN: A grey fungus that grows cloth-like lace from its cap. -->
+<BMT_GreyLady.description>TODO</BMT_GreyLady.description>
+
+
+
+<!-- EN: healroot grass -->
+<BMT_HealrootGrass.label>TODO</BMT_HealrootGrass.label>
+<!-- EN: Grass that produces healing stalks similar to healroot. -->
+<BMT_HealrootGrass.description>TODO</BMT_HealrootGrass.description>
+
+
+
+<!-- EN: heatsink fungus -->
+<BMT_HeatsinkFungus.label>TODO</BMT_HeatsinkFungus.label>
+<!-- EN: Using a complex mix of chemical reactions, this fungus draws in heat to help fuel its growth. Deep-dwelling troglodytes use its heat-drawing ability to cool off their homes, often by building around it or moving it indoors. -->
+<BMT_HeatsinkFungus.description>TODO</BMT_HeatsinkFungus.description>
+
+
+
+<!-- EN: hungering hydra -->
+<BMT_HungeringHydra.label>TODO</BMT_HungeringHydra.label>
+<!-- EN: With three heads and just as many stomachs, this massive ravenous beast almost constantly scours cave systems for food. They are protected by strong natural armor and their razor sharp teeth, with any injuries they do sustain healing rapidly. -->
+<BMT_HungeringHydra.description>TODO</BMT_HungeringHydra.description>
+<!-- EN: head -->
+<BMT_HungeringHydra.tools.head.label>TODO</BMT_HungeringHydra.tools.head.label>
+
+<!-- EN: hungering hydra egg (fert.) -->
+<BMT_HungeringHydraEggFertilized.label>TODO</BMT_HungeringHydraEggFertilized.label>
+<!-- EN: A fertilized hydra egg. If all goes well, it should hatch into a baby hydra. It can be eaten raw, but it's much better cooked. -->
+<BMT_HungeringHydraEggFertilized.description>TODO</BMT_HungeringHydraEggFertilized.description>
+
+
+
+<!-- EN: ice block -->
+<BMT_IceBlock.label>TODO</BMT_IceBlock.label>
+<!-- EN: A block of ultra-cold, ultra-dense ice. Its special molecular structure makes it immune to melting. -->
+<BMT_IceBlock.description>TODO</BMT_IceBlock.description>
+
+<!-- EN: ice -->
+<BMT_IceWall.label>TODO</BMT_IceWall.label>
+<!-- EN: A wall of ultra-cold, ultra-dense ice. Its special molecular structure makes it immune to melting. -->
+<BMT_IceWall.description>TODO</BMT_IceWall.description>
+
+
+
+<!-- EN: glitter -->
+<BMT_Glitter.label>TODO</BMT_Glitter.label>
+<!-- EN: A crystalized version of the jade glint juices. When snorted, it makes the user better at physical labor and affects their mood, making them feel as though they are not indoors. Like many drugs, it is addictive, though it is only half as addictive as yayo.\n\nWhile the fungus was originally designed for beauty, the drug made from it is now used to control mining corp workers at the cost of their health. -->
+<BMT_Glitter.description>TODO</BMT_Glitter.description>
+<!-- EN: Snort {0} -->
+<BMT_Glitter.ingestible.ingestCommandString>TODO</BMT_Glitter.ingestible.ingestCommandString>
+<!-- EN: Snorting {0}. -->
+<BMT_Glitter.ingestible.ingestReportString>TODO</BMT_Glitter.ingestible.ingestReportString>
+
+<!-- EN: jade glints -->
+<BMT_JadeGlints.label>TODO</BMT_JadeGlints.label>
+<!-- EN: A harvested form of the jade glint fungus. In its base form, it can give a tiny but non-addictive bodily high with much weaker effects than its refined state. It can be refined into a drug known as Glitter. -->
+<BMT_JadeGlints.description>TODO</BMT_JadeGlints.description>
+
+<!-- EN: jade glint fungus -->
+<BMT_JadeGlintsCrop.label>TODO</BMT_JadeGlintsCrop.label>
+<!-- EN: A weird yet strangely beautiful fungus capable of surviving most anywhere dark. First engineered as a decorative mushroom it was then later found its real psychite-like proprieties. While it can be eaten raw for a tiny high, its fluids are more often refined and crystalized into a powerful drug known as Glitter, well used in illegal mining companies to keep their assets working on extra shifts. -->
+<BMT_JadeGlintsCrop.description>TODO</BMT_JadeGlintsCrop.description>
+
+
+
+<!-- EN: jellycap -->
+<BMT_Jellycap.label>TODO</BMT_Jellycap.label>
+<!-- EN: A strong purple mushroom tree. Slow-growing, but this woody fungus is very strong and attractive. -->
+<BMT_Jellycap.description>TODO</BMT_Jellycap.description>
+
+
+
+<!-- EN: jellypot -->
+<BMT_Jellypot.label>TODO</BMT_Jellypot.label>
+<!-- EN: Named the jellypot for its ability to produce insect jelly in its large thoracic sac, this rare animal is almost exclusively found near insectoid hives. Despite being farmed much like ants do with aphids, it does not seem capable of breeding in captivity. -->
+<BMT_Jellypot.description>TODO</BMT_Jellypot.description>
+<!-- EN: mandibles -->
+<BMT_Jellypot.tools.mandibles.label>TODO</BMT_Jellypot.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_Jellypot.tools.head.label>TODO</BMT_Jellypot.tools.head.label>
+
+
+
+<!-- EN: jewel beetle egg (fert.) -->
+<BMT_EggJewelBeetleFertilized.label>TODO</BMT_EggJewelBeetleFertilized.label>
+<!-- EN: A fertilized jewel beetle egg. If all goes well, it should hatch into a jewel beetle larvae. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggJewelBeetleFertilized.description>TODO</BMT_EggJewelBeetleFertilized.description>
+
+<!-- EN: jewel beetle -->
+<BMT_JewelBeetle.label>TODO</BMT_JewelBeetle.label>
+<!-- EN: A small yet pretty beetle native to the desert shallows. Its brightly colored shell makes it valuable for its looks. -->
+<BMT_JewelBeetle.description>TODO</BMT_JewelBeetle.description>
+<!-- EN: mandibles -->
+<BMT_JewelBeetle.tools.mandibles.label>TODO</BMT_JewelBeetle.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_JewelBeetle.tools.head.label>TODO</BMT_JewelBeetle.tools.head.label>
+
+<!-- EN: jewel grub -->
+<BMT_JewelBeetleLarvae.label>TODO</BMT_JewelBeetleLarvae.label>
+<!-- EN: Small and relatively ugly, this little grub hides among sand and rocks to avoid potential predators. It lacks any proper defenses. -->
+<BMT_JewelBeetleLarvae.description>TODO</BMT_JewelBeetleLarvae.description>
+<!-- EN: mandibles -->
+<BMT_JewelBeetleLarvae.tools.mandibles.label>TODO</BMT_JewelBeetleLarvae.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_JewelBeetleLarvae.tools.head.label>TODO</BMT_JewelBeetleLarvae.tools.head.label>
+
+<!-- EN: jewel pupa -->
+<BMT_JewelBeetlePupa.label>TODO</BMT_JewelBeetlePupa.label>
+<!-- EN: The pupal form of the jewel beetle. Its body has largely liquified as it metamorphoses within. -->
+<BMT_JewelBeetlePupa.description>TODO</BMT_JewelBeetlePupa.description>
+<!-- EN: Twitching -->
+<BMT_JewelBeetlePupa.tools.Twitching.label>TODO</BMT_JewelBeetlePupa.tools.Twitching.label>
+
+
+
+<!-- EN: jewelbug egg (fert.) -->
+<BMT_EggJewelbugFertilized.label>TODO</BMT_EggJewelbugFertilized.label>
+<!-- EN: A jewelbug egg. If all goes well, it should hatch into a baby jewelbug. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggJewelbugFertilized.description>TODO</BMT_EggJewelbugFertilized.description>
+
+<!-- EN: jewelbug -->
+<BMT_Jewelbug.label>TODO</BMT_Jewelbug.label>
+<!-- EN: Commonly found in crystal caverns, this isopod is smaller than its pillbug cousin. -->
+<BMT_Jewelbug.description>TODO</BMT_Jewelbug.description>
+<!-- EN: mandibles -->
+<BMT_Jewelbug.tools.mandibles.label>TODO</BMT_Jewelbug.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_Jewelbug.tools.head.label>TODO</BMT_Jewelbug.tools.head.label>
+
+
+
+<!-- EN: cactus juice -->
+<BMT_CactusJuice.label>TODO</BMT_CactusJuice.label>
+<!-- EN: Juicy flesh from a subterranean cactus. It's surprisingly tasty and filling. -->
+<BMT_CactusJuice.description>TODO</BMT_CactusJuice.description>
+
+<!-- EN: juice cactus -->
+<BMT_JuiceCactus.label>TODO</BMT_JuiceCactus.label>
+<!-- EN: A pretty flowering cactus whose insides are filled with a rather tasty juice. -->
+<BMT_JuiceCactus.description>TODO</BMT_JuiceCactus.description>
+
+
+
+<!-- EN: kessinger -->
+<BMT_Kessinger.label>TODO</BMT_Kessinger.label>
+<!-- EN: Nutrient-rich fungal body, harvested and compacted for storage. Kessinger is good animal feed, but inedible for humans. -->
+<BMT_Kessinger.description>TODO</BMT_Kessinger.description>
+
+<!-- EN: kessinger -->
+<BMT_KessingerPlant.label>TODO</BMT_KessingerPlant.label>
+<!-- EN: A very tough frill-like fungus. It is largely inedible to humans, but its tough fruiting body can be eaten by animals. -->
+<BMT_KessingerPlant.description>TODO</BMT_KessingerPlant.description>
+
+
+
+<!-- EN: luminous spout -->
+<BMT_LuminousSpout.label>TODO</BMT_LuminousSpout.label>
+<!-- EN: Aquatic fungus that grows in the shape of an upside down cone. It visibly glows in the dark. -->
+<BMT_LuminousSpout.description>TODO</BMT_LuminousSpout.description>
+
+
+
+<!-- EN: mace drake -->
+<BMT_MaceDrake.label>TODO</BMT_MaceDrake.label>
+<!-- EN: Despite their fierce draconic appearance, the mace drake is actually a fairly passive herbivore. However, it willingly uses its clubbed tail as a weapon if harassed. -->
+<BMT_MaceDrake.description>TODO</BMT_MaceDrake.description>
+<!-- EN: left wing -->
+<BMT_MaceDrake.tools.left_wing.label>TODO</BMT_MaceDrake.tools.left_wing.label>
+<!-- EN: right wing -->
+<BMT_MaceDrake.tools.right_wing.label>TODO</BMT_MaceDrake.tools.right_wing.label>
+<!-- EN: rear left foot -->
+<BMT_MaceDrake.tools.rear_left_foot.label>TODO</BMT_MaceDrake.tools.rear_left_foot.label>
+<!-- EN: rear right foot -->
+<BMT_MaceDrake.tools.rear_right_foot.label>TODO</BMT_MaceDrake.tools.rear_right_foot.label>
+<!-- EN: head -->
+<BMT_MaceDrake.tools.head.label>TODO</BMT_MaceDrake.tools.head.label>
+<!-- EN: tail-club -->
+<BMT_MaceDrake.tools.tailclub.label>TODO</BMT_MaceDrake.tools.tailclub.label>
+
+<!-- EN: mace drake egg (fert.) -->
+<BMT_MaceDrakeEggFertilized.label>TODO</BMT_MaceDrakeEggFertilized.label>
+<!-- EN: A fertilized mace drake egg. If all goes well, it should hatch into a baby drake. It can be eaten raw, but it's much better cooked. -->
+<BMT_MaceDrakeEggFertilized.description>TODO</BMT_MaceDrakeEggFertilized.description>
+
+
+
+<!-- EN: magma lizard -->
+<BMT_MagmaLizard.label>TODO</BMT_MagmaLizard.label>
+<!-- EN: The patterning on its skin resembles that of both cooled and hot magma, seemingly to blend in with the volatile environment within the cavern systems. -->
+<BMT_MagmaLizard.description>TODO</BMT_MagmaLizard.description>
+<!-- EN: left claw -->
+<BMT_MagmaLizard.tools.left_claw.label>TODO</BMT_MagmaLizard.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_MagmaLizard.tools.right_claw.label>TODO</BMT_MagmaLizard.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_MagmaLizard.tools.head.label>TODO</BMT_MagmaLizard.tools.head.label>
+
+<!-- EN: magma lizard egg (fert.) -->
+<BMT_MagmaLizardEggFertilized.label>TODO</BMT_MagmaLizardEggFertilized.label>
+<!-- EN: A fertilized magma lizard egg. If all goes well, it should hatch into a baby magma lizard. It can be eaten raw, but it's much better cooked. -->
+<BMT_MagmaLizardEggFertilized.description>TODO</BMT_MagmaLizardEggFertilized.description>
+
+
+
+<!-- EN: crystal mantis scythe -->
+<BMT_CrystalMantisScythe.label>TODO</BMT_CrystalMantisScythe.label>
+<!-- EN: A chitinous weapon made from the claws of a giant mantis. It excells at stunning and slicing open enemies. -->
+<BMT_CrystalMantisScythe.description>TODO</BMT_CrystalMantisScythe.description>
+<!-- EN: handle -->
+<BMT_CrystalMantisScythe.tools.handle.label>TODO</BMT_CrystalMantisScythe.tools.handle.label>
+<!-- EN: edge -->
+<BMT_CrystalMantisScythe.tools.edge.label>TODO</BMT_CrystalMantisScythe.tools.edge.label>
+
+<!-- EN: fungal mantis scythe -->
+<BMT_FungalMantisScythe.label>TODO</BMT_FungalMantisScythe.label>
+<!-- EN: A chitinous weapon made from the claws of a giant mantis. It excells at slashing at enemies while injecting two types of fungal spores into enemies. -->
+<BMT_FungalMantisScythe.description>TODO</BMT_FungalMantisScythe.description>
+<!-- EN: handle -->
+<BMT_FungalMantisScythe.tools.handle.label>TODO</BMT_FungalMantisScythe.tools.handle.label>
+<!-- EN: edge -->
+<BMT_FungalMantisScythe.tools.edge.label>TODO</BMT_FungalMantisScythe.tools.edge.label>
+
+
+
+<!-- EN: megabat -->
+<BMT_Megabat.label>TODO</BMT_Megabat.label>
+<!-- EN: This massive species of bat has become largely flightless, instead walking on its wings. It has learned to use its echolocation as a weapon to disorient prey. -->
+<BMT_Megabat.description>TODO</BMT_Megabat.description>
+<!-- EN: bat meat -->
+<BMT_Megabat.race.meatLabel>TODO</BMT_Megabat.race.meatLabel>
+<!-- EN: wing -->
+<BMT_Megabat.tools.wing-0.label>TODO</BMT_Megabat.tools.wing-0.label>
+<!-- EN: wing -->
+<BMT_Megabat.tools.wing-1.label>TODO</BMT_Megabat.tools.wing-1.label>
+<!-- EN: head -->
+<BMT_Megabat.tools.head.label>TODO</BMT_Megabat.tools.head.label>
+
+
+
+<!-- EN: megapleura -->
+<BMT_Megapleura.label>TODO</BMT_Megapleura.label>
+<!-- EN: A relative of the trilobite beetle, the megapleura has grown to massive proportions while living deep within the Rim's crust. While odd in appearance, it is largely harmless. -->
+<BMT_Megapleura.description>TODO</BMT_Megapleura.description>
+<!-- EN: mandibles -->
+<BMT_Megapleura.tools.mandibles.label>TODO</BMT_Megapleura.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_Megapleura.tools.head.label>TODO</BMT_Megapleura.tools.head.label>
+
+<!-- EN: megapleura egg (fert.) -->
+<BMT_MegapleuraEggFertilized.label>TODO</BMT_MegapleuraEggFertilized.label>
+<!-- EN: A fertilized megapleura egg. If all goes well, it should hatch into a baby megapleura. It can be eaten raw, but it's much better cooked. -->
+<BMT_MegapleuraEggFertilized.description>TODO</BMT_MegapleuraEggFertilized.description>
+
+
+
+<!-- EN: metallo snail egg (fert.) -->
+<BMT_EggMetalloSnailFertilized.label>TODO</BMT_EggMetalloSnailFertilized.label>
+<!-- EN: A fertilized metallosnail egg. If all goes well, it should hatch into a baby snail. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggMetalloSnailFertilized.description>TODO</BMT_EggMetalloSnailFertilized.description>
+
+<!-- EN: firefoam -->
+<BMT_Filth_Snail_FireFoam.label>TODO</BMT_Filth_Snail_FireFoam.label>
+
+<!-- EN: metallosnail -->
+<BMT_MetalloSnail.label>TODO</BMT_MetalloSnail.label>
+<!-- EN: Adapted or engineered to survive the considerable heat and volatility near the molten layer, the metallosnail has gained the ability to grow metal for its shell. It also produces thin plates of metal to protect its softer bits. -->
+<BMT_MetalloSnail.description>TODO</BMT_MetalloSnail.description>
+<!-- EN: head -->
+<BMT_MetalloSnail.tools.head.label>TODO</BMT_MetalloSnail.tools.head.label>
+
+
+
+<!-- EN: mole -->
+<BMT_Mole.label>TODO</BMT_Mole.label>
+<!-- EN: The mole is usually found within shallower caverns, digging through terrain faster than it otherwise walks. -->
+<BMT_Mole.description>TODO</BMT_Mole.description>
+<!-- EN: left claw -->
+<BMT_Mole.tools.left_claw.label>TODO</BMT_Mole.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_Mole.tools.right_claw.label>TODO</BMT_Mole.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_Mole.tools.head.label>TODO</BMT_Mole.tools.head.label>
+
+
+
+<!-- EN: moonless leather -->
+<BMT_MoonlessSilk.label>TODO</BMT_MoonlessSilk.label>
+<!-- EN: Tanned, dried, scraped mushroom layers. A good underground material for making clothes and bags. -->
+<BMT_MoonlessSilk.description>TODO</BMT_MoonlessSilk.description>
+
+<!-- EN: moonless stripes -->
+<BMT_MoonlessStripesPlant.label>TODO</BMT_MoonlessStripesPlant.label>
+<!-- EN: Heat-loving and durable, this bizzare fungus thrives in the depths of the earth. While it can be grown anywhere, it requires high heat to grow properly. Its sturdy layered stalk can be used as a leathery textile. -->
+<BMT_MoonlessStripesPlant.description>TODO</BMT_MoonlessStripesPlant.description>
+
+
+
+<!-- EN: fungal medicine -->
+<BMT_MedicineFungal.label>TODO</BMT_MedicineFungal.label>
+<!-- EN: A pack of fungal concoctions extracted from the mortal morel. It is less potent than industrial pharmaceuticals, but much better than nothing. -->
+<BMT_MedicineFungal.description>TODO</BMT_MedicineFungal.description>
+
+<!-- EN: mortal morel -->
+<BMT_MortalMorelPlant.label>TODO</BMT_MortalMorelPlant.label>
+<!-- EN: A slow-growing mushroom which yields fungal medicine when harvested. Sowing and harvesting this fungus is both very labor-intensive tasks because of its delicate structure. -->
+<BMT_MortalMorelPlant.description>TODO</BMT_MortalMorelPlant.description>
+
+
+
+<!-- EN: moss beetle egg (fert.) -->
+<BMT_EggMossBeetleFertilized.label>TODO</BMT_EggMossBeetleFertilized.label>
+<!-- EN: A moss beetle egg. If all goes well, it should hatch into a moss grub. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggMossBeetleFertilized.description>TODO</BMT_EggMossBeetleFertilized.description>
+
+<!-- EN: moss beetle -->
+<BMT_MossBeetle.label>TODO</BMT_MossBeetle.label>
+<!-- EN: A large beetle, commonly found in dark, damp places.\n\nIt feeds off low underbrush in fungal forests and while not the best source of meat, it works when little else is available. -->
+<BMT_MossBeetle.description>TODO</BMT_MossBeetle.description>
+<!-- EN: mandibles -->
+<BMT_MossBeetle.tools.mandibles.label>TODO</BMT_MossBeetle.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_MossBeetle.tools.head.label>TODO</BMT_MossBeetle.tools.head.label>
+
+<!-- EN: moss grub -->
+<BMT_MossBeetleLarvae.label>TODO</BMT_MossBeetleLarvae.label>
+<!-- EN: A large beetle commonly found in dark, damp places, it feeds off low underbrush in caverns. While not the best source of meat, it works when little else is available. -->
+<BMT_MossBeetleLarvae.description>TODO</BMT_MossBeetleLarvae.description>
+<!-- EN: mandibles -->
+<BMT_MossBeetleLarvae.tools.mandibles.label>TODO</BMT_MossBeetleLarvae.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_MossBeetleLarvae.tools.head.label>TODO</BMT_MossBeetleLarvae.tools.head.label>
+
+<!-- EN: moss pupa -->
+<BMT_MossBeetlePupa.label>TODO</BMT_MossBeetlePupa.label>
+<!-- EN: A large beetle, commonly found in dark, damp places.\n\nIt feeds off low underbrush in fungal forests and while not the best source of meat, it works when little else is available. -->
+<BMT_MossBeetlePupa.description>TODO</BMT_MossBeetlePupa.description>
+<!-- EN: Twitching -->
+<BMT_MossBeetlePupa.tools.Twitching.label>TODO</BMT_MossBeetlePupa.tools.Twitching.label>
+
+
+
+<!-- EN: mossy fennec -->
+<BMT_MossyFennec.label>TODO</BMT_MossyFennec.label>
+<!-- EN: This fox species has formed a unique mutual bond with a type of symbiotic moss, providing the moss with motility and access to water and nutrients. In return, the moss provides energy via contact with the fox's skin. -->
+<BMT_MossyFennec.description>TODO</BMT_MossyFennec.description>
+<!-- EN: left claw -->
+<BMT_MossyFennec.tools.left_claw.label>TODO</BMT_MossyFennec.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_MossyFennec.tools.right_claw.label>TODO</BMT_MossyFennec.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_MossyFennec.tools.head.label>TODO</BMT_MossyFennec.tools.head.label>
+
+
+
+<!-- EN: mushroom leather -->
+<BMT_Leather_Mushroom.label>TODO</BMT_Leather_Mushroom.label>
+<!-- EN: A squishy damp fabric, not really leather. -->
+<BMT_Leather_Mushroom.description>TODO</BMT_Leather_Mushroom.description>
+
+<!-- EN: mushroom log -->
+<BMT_MushroomLog.label>TODO</BMT_MushroomLog.label>
+<!-- EN: Material from large fibrous fungi. Useful for building structures and weapons. Good animal feed, but largely inedible for humans. \n\nDoes not burn easily and cannot be used as fuel for normal burning but can be used for darklight sources. -->
+<BMT_MushroomLog.description>TODO</BMT_MushroomLog.description>
+<!-- EN: mushroom log -->
+<BMT_MushroomLog.tools.mushroom_log.label>TODO</BMT_MushroomLog.tools.mushroom_log.label>
+
+
+
+<!-- EN: nogtyl -->
+<BMT_Nogtyl.label>TODO</BMT_Nogtyl.label>
+<!-- EN: A strong wood-like mushroom. Fast-growing, but doesn't yield much usable material. It can only be grown by people on marshy soil. -->
+<BMT_Nogtyl.description>TODO</BMT_Nogtyl.description>
+
+
+
+<!-- EN: nuitae -->
+<BMT_Nuitae.label>TODO</BMT_Nuitae.label>
+<!-- EN: While its cap's exterior is largely dark in color, its underside glows brightly. It grows most often in water or extremely wet environments. -->
+<BMT_Nuitae.description>TODO</BMT_Nuitae.description>
+
+
+
+<!-- EN: Owlbear -->
+<BMT_Owlbear.label>TODO</BMT_Owlbear.label>
+<!-- EN: Originally created by scientists enamored with a tabletop game from Earth, it was released into the wild and has found a home within caverns near the surface. It comes and goes as it pleases. -->
+<BMT_Owlbear.description>TODO</BMT_Owlbear.description>
+<!-- EN: owlbear meat -->
+<BMT_Owlbear.race.meatLabel>TODO</BMT_Owlbear.race.meatLabel>
+<!-- EN: left claw -->
+<BMT_Owlbear.tools.left_claw-0.label>TODO</BMT_Owlbear.tools.left_claw-0.label>
+<!-- EN: claw -->
+<BMT_Owlbear.tools.left_claw-0.labelNoLocation>TODO</BMT_Owlbear.tools.left_claw-0.labelNoLocation>
+<!-- EN: right claw -->
+<BMT_Owlbear.tools.right_claw-0.label>TODO</BMT_Owlbear.tools.right_claw-0.label>
+<!-- EN: claw -->
+<BMT_Owlbear.tools.right_claw-0.labelNoLocation>TODO</BMT_Owlbear.tools.right_claw-0.labelNoLocation>
+<!-- EN: head -->
+<BMT_Owlbear.tools.head-0.label>TODO</BMT_Owlbear.tools.head-0.label>
+<!-- EN: left claw -->
+<BMT_Owlbear.tools.left_claw-1.label>TODO</BMT_Owlbear.tools.left_claw-1.label>
+<!-- EN: right claw -->
+<BMT_Owlbear.tools.right_claw-1.label>TODO</BMT_Owlbear.tools.right_claw-1.label>
+<!-- EN: head -->
+<BMT_Owlbear.tools.head-1.label>TODO</BMT_Owlbear.tools.head-1.label>
+
+<!-- EN: owlbear egg (fert.) -->
+<BMT_OwlbearEggFertilized.label>TODO</BMT_OwlbearEggFertilized.label>
+<!-- EN: A fertilized owlbear egg. If all goes well, it should hatch into a baby owlbear. It can be eaten raw, but it's much better cooked. -->
+<BMT_OwlbearEggFertilized.description>TODO</BMT_OwlbearEggFertilized.description>
+
+
+
+<!-- EN: pillbug egg (fert.) -->
+<BMT_EggPillbugFertilized.label>TODO</BMT_EggPillbugFertilized.label>
+<!-- EN: A pillbug egg. If all goes well, it should hatch into a baby pillbug. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggPillbugFertilized.description>TODO</BMT_EggPillbugFertilized.description>
+
+<!-- EN: pillbug -->
+<BMT_Pillbug.label>TODO</BMT_Pillbug.label>
+<!-- EN: The large isopod inhabits the bottom of the cavern food chain. It feeds on virtually any filth it finds, keeping the tunnels and catacombs clean. -->
+<BMT_Pillbug.description>TODO</BMT_Pillbug.description>
+<!-- EN: mandibles -->
+<BMT_Pillbug.tools.mandibles.label>TODO</BMT_Pillbug.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_Pillbug.tools.head.label>TODO</BMT_Pillbug.tools.head.label>
+
+
+
+<!-- EN: pod worm egg (fert.) -->
+<BMT_EggPodWormFertilized.label>TODO</BMT_EggPodWormFertilized.label>
+<!-- EN: A pod worm egg. If all goes well, it should hatch into a baby pod worm. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggPodWormFertilized.description>TODO</BMT_EggPodWormFertilized.description>
+
+<!-- EN: pod worm -->
+<BMT_PodWorm.label>TODO</BMT_PodWorm.label>
+<!-- EN: Though large and intimidating, the appearance of this strange insectoid-like creature does not match with its otherwise passive nature. While it typically lives in insectoid hives as a part of the glow pod producing caste, it occasionally wanders off or gets captured and sold by humanoids. -->
+<BMT_PodWorm.description>TODO</BMT_PodWorm.description>
+<!-- EN: mandibles -->
+<BMT_PodWorm.tools.mandibles.label>TODO</BMT_PodWorm.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_PodWorm.tools.head.label>TODO</BMT_PodWorm.tools.head.label>
+
+
+
+<!-- EN: poptop -->
+<BMT_Poptop.label>TODO</BMT_Poptop.label>
+<!-- EN: A spongy mushroom sprout that releases goo-covered spores when exposed to fire. These spores act much like water or firefoam. -->
+<BMT_Poptop.description>TODO</BMT_Poptop.description>
+
+
+
+<!-- EN: power fungus -->
+<BMT_PowerFungus.label>TODO</BMT_PowerFungus.label>
+<!-- EN: Electro-potential mushroom. If you have a suitable device, you can get energy from it. Power potential 60. -->
+<BMT_PowerFungus.description>TODO</BMT_PowerFungus.description>
+
+
+
+<!-- EN: pusmelon -->
+<BMT_Pusmelon.label>TODO</BMT_Pusmelon.label>
+<!-- EN: A green, gourd-like fungus that produces sacs of foul-smelling liquid. -->
+<BMT_Pusmelon.description>TODO</BMT_Pusmelon.description>
+
+
+
+<!-- EN: ravelmush -->
+<BMT_Ravelmush.label>TODO</BMT_Ravelmush.label>
+<!-- EN: The Ravelmush is a strange mushroom that spreads its mycelium wide, digesting filth to fuel its own growth. -->
+<BMT_Ravelmush.description>TODO</BMT_Ravelmush.description>
+
+
+
+<!-- EN: reindeer moss -->
+<BMT_ReindeerMoss.label>TODO</BMT_ReindeerMoss.label>
+<!-- EN: With a color befitting frozen tunnels, this moss has adapted to darkness. It survives off whatever it can. -->
+<BMT_ReindeerMoss.description>TODO</BMT_ReindeerMoss.description>
+
+
+
+<!-- EN: rimebeak egg(fert.) -->
+<BMT_EggRimebeakFertilized.label>TODO</BMT_EggRimebeakFertilized.label>
+<!-- EN: A fertilized rimebeak egg. If all goes well, it should hatch into a baby rimebeak. -->
+<BMT_EggRimebeakFertilized.description>TODO</BMT_EggRimebeakFertilized.description>
+
+<!-- EN: rimebeak -->
+<BMT_Rimebeak.label>TODO</BMT_Rimebeak.label>
+<!-- EN: As big and tough as a warg, this avian creature hosts a blade-sharp beak. Its two sets of eyes allow it to expertly see in near-absolute darkness. -->
+<BMT_Rimebeak.description>TODO</BMT_Rimebeak.description>
+<!-- EN: claws -->
+<BMT_Rimebeak.tools.claws.label>TODO</BMT_Rimebeak.tools.claws.label>
+<!-- EN: beak -->
+<BMT_Rimebeak.tools.beak.label>TODO</BMT_Rimebeak.tools.beak.label>
+<!-- EN: head -->
+<BMT_Rimebeak.tools.head.label>TODO</BMT_Rimebeak.tools.head.label>
+
+
+
+<!-- EN: rime flower -->
+<BMT_RimeFlower.label>TODO</BMT_RimeFlower.label>
+<!-- EN: While this beautiful, cold adapted flower can survive with hardly any light, it grows best with at least a little illumination. -->
+<BMT_RimeFlower.description>TODO</BMT_RimeFlower.description>
+
+
+
+<!-- EN: royal rhino beetle egg (fert.) -->
+<BMT_EggRoyalRhinoFertilized.label>TODO</BMT_EggRoyalRhinoFertilized.label>
+<!-- EN: A royal rhino beetle egg. If all goes well, it should hatch into a royal rhino grub. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggRoyalRhinoFertilized.description>TODO</BMT_EggRoyalRhinoFertilized.description>
+
+<!-- EN: royal rhino beetle -->
+<BMT_RoyalRhino.label>TODO</BMT_RoyalRhino.label>
+<!-- EN: A gigantic type of rare beetle that is revered by certain underground cultures for its rarity and power. While its royal purple chitin is beautiful, it is also extremely durable. The extremely sharp horn gracing their head fetches a high price. While normally gentle by nature, it is extremely dangerous when enraged. -->
+<BMT_RoyalRhino.description>TODO</BMT_RoyalRhino.description>
+<!-- EN: mandibles -->
+<BMT_RoyalRhino.tools.mandibles.label>TODO</BMT_RoyalRhino.tools.mandibles.label>
+<!-- EN: horn -->
+<BMT_RoyalRhino.tools.horn.label>TODO</BMT_RoyalRhino.tools.horn.label>
+<!-- EN: head -->
+<BMT_RoyalRhino.tools.head.label>TODO</BMT_RoyalRhino.tools.head.label>
+
+<!-- EN: royal rhino grub -->
+<BMT_RoyalRhinoLarvae.label>TODO</BMT_RoyalRhinoLarvae.label>
+<!-- EN: A gigantic larva of the royal rhino beetle. It is much weaker than its adult form, often remaining reclusive until fully grown. -->
+<BMT_RoyalRhinoLarvae.description>TODO</BMT_RoyalRhinoLarvae.description>
+<!-- EN: mandibles -->
+<BMT_RoyalRhinoLarvae.tools.mandibles.label>TODO</BMT_RoyalRhinoLarvae.tools.mandibles.label>
+<!-- EN: horn -->
+<BMT_RoyalRhinoLarvae.tools.horn.label>TODO</BMT_RoyalRhinoLarvae.tools.horn.label>
+
+<!-- EN: royal rhino pupa -->
+<BMT_RoyalRhinoPupa.label>TODO</BMT_RoyalRhinoPupa.label>
+<!-- EN: A vary large and highly durable pupa. While immobile, its shell protects it from most harm. -->
+<BMT_RoyalRhinoPupa.description>TODO</BMT_RoyalRhinoPupa.description>
+<!-- EN: Twitching -->
+<BMT_RoyalRhinoPupa.tools.Twitching.label>TODO</BMT_RoyalRhinoPupa.tools.Twitching.label>
+
+
+
+<!-- EN: royal rhino beetle horn -->
+<BMT_RoyalRhinoHorn.label>TODO</BMT_RoyalRhinoHorn.label>
+<!-- EN: A royal rhino beetle's horn. It's priceless in most markets. This is a true trophy and needed for special items. -->
+<BMT_RoyalRhinoHorn.description>TODO</BMT_RoyalRhinoHorn.description>
+<!-- EN: point -->
+<BMT_RoyalRhinoHorn.tools.point.label>TODO</BMT_RoyalRhinoHorn.tools.point.label>
+<!-- EN: base -->
+<BMT_RoyalRhinoHorn.tools.base.label>TODO</BMT_RoyalRhinoHorn.tools.base.label>
+
+
+
+<!-- EN: rustpuff -->
+<BMT_RustPuff.label>TODO</BMT_RustPuff.label>
+<!-- EN: A large puffball mushroom with flaky, rust-colored spores. -->
+<BMT_RustPuff.description>TODO</BMT_RustPuff.description>
+
+
+
+<!-- EN: sagecrust -->
+<BMT_Sagecrust.label>TODO</BMT_Sagecrust.label>
+<!-- EN: A tough, leafy lichen that can survive with minimal light. -->
+<BMT_Sagecrust.description>TODO</BMT_Sagecrust.description>
+
+
+
+<!-- EN: sand leaper -->
+<BMT_SandLeaper.label>TODO</BMT_SandLeaper.label>
+<!-- EN: A desert rodent related to the common surface rat. While its main defense is mostly being small and quick, it has some natural chitinous armor as well. -->
+<BMT_SandLeaper.description>TODO</BMT_SandLeaper.description>
+<!-- EN: head -->
+<BMT_SandLeaper.tools.head.label>TODO</BMT_SandLeaper.tools.head.label>
+
+
+
+<!-- EN: sandpillar egg (fert.) -->
+<BMT_EggSandpillarFertilized.label>TODO</BMT_EggSandpillarFertilized.label>
+<!-- EN: A sandpillar egg. If all goes well, it should hatch into a baby sandpillar. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggSandpillarFertilized.description>TODO</BMT_EggSandpillarFertilized.description>
+
+<!-- EN: sandpillar -->
+<BMT_SandPillar.label>TODO</BMT_SandPillar.label>
+<!-- EN: Similarly to some species of salamander, this colossal caterpillar stays in its juvenile state for life but remains able to reproduce despite this. -->
+<BMT_SandPillar.description>TODO</BMT_SandPillar.description>
+<!-- EN: mandibles -->
+<BMT_SandPillar.tools.mandibles.label>TODO</BMT_SandPillar.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_SandPillar.tools.head.label>TODO</BMT_SandPillar.tools.head.label>
+
+
+
+<!-- EN: soft sand wall -->
+<BMT_LightSandWall.label>TODO</BMT_LightSandWall.label>
+<!-- EN: An artificial wall created using soft sand. -->
+<BMT_LightSandWall.description>TODO</BMT_LightSandWall.description>
+
+<!-- EN: sand -->
+<BMT_Sand.label>TODO</BMT_Sand.label>
+<!-- EN: A pile of fine-grained sand. It's coarse, rough, and irritating, and it gets everywhere. -->
+<BMT_Sand.description>TODO</BMT_Sand.description>
+
+<!-- EN: condensed sand -->
+<BMT_SandWall.label>TODO</BMT_SandWall.label>
+<!-- EN: A wall of condensed sand. -->
+<BMT_SandWall.description>TODO</BMT_SandWall.description>
+
+
+
+<!-- EN: sandy toad egg (fert.) -->
+<BMT_EggSandyToadFertilized.label>TODO</BMT_EggSandyToadFertilized.label>
+<!-- EN: A fertilized sandy toad egg. If all goes well, it should hatch into a sandy toad. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggSandyToadFertilized.description>TODO</BMT_EggSandyToadFertilized.description>
+
+<!-- EN: sandy toad -->
+<BMT_SandyToad.label>TODO</BMT_SandyToad.label>
+<!-- EN: The sandy toad is native to the cave systems below deserts on the Rim. It tends to be preyed upon quite easily but many cave dwellers have taken a shine to it as a pet. -->
+<BMT_SandyToad.description>TODO</BMT_SandyToad.description>
+<!-- EN: left claw -->
+<BMT_SandyToad.tools.left_claw.label>TODO</BMT_SandyToad.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_SandyToad.tools.right_claw.label>TODO</BMT_SandyToad.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_SandyToad.tools.head.label>TODO</BMT_SandyToad.tools.head.label>
+
+
+
+<!-- EN: dewshrooms -->
+<BMT_Dewshrooms.label>TODO</BMT_Dewshrooms.label>
+<!-- EN: Dewshrooms light up to attract small prey, which becomes trapped in it's sticky gills. -->
+<BMT_Dewshrooms.description>TODO</BMT_Dewshrooms.description>
+
+
+
+<!-- EN: shatterjaw beetle egg (fert.) -->
+<BMT_EggShatterjawFertilized.label>TODO</BMT_EggShatterjawFertilized.label>
+<!-- EN: A shatterjaw beetle egg. If all goes well, it should hatch into a shatter grub. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggShatterjawFertilized.description>TODO</BMT_EggShatterjawFertilized.description>
+
+<!-- EN: shatterjaw beetle -->
+<BMT_ShatterjawBeetle.label>TODO</BMT_ShatterjawBeetle.label>
+<!-- EN: One of the most dangerous inhabitants of the crystal caves, the shatterjaw hunt with their large mandibles, crushing and cutting prey to pieces before feeding. -->
+<BMT_ShatterjawBeetle.description>TODO</BMT_ShatterjawBeetle.description>
+<!-- EN: mandibles -->
+<BMT_ShatterjawBeetle.tools.mandibles.label>TODO</BMT_ShatterjawBeetle.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_ShatterjawBeetle.tools.head.label>TODO</BMT_ShatterjawBeetle.tools.head.label>
+
+<!-- EN: shatterjaw grub -->
+<BMT_ShatterjawBeetleLarvae.label>TODO</BMT_ShatterjawBeetleLarvae.label>
+<!-- EN: While its adult form can bite a man in half, this weak, squishy grub is incapable of such a task. -->
+<BMT_ShatterjawBeetleLarvae.description>TODO</BMT_ShatterjawBeetleLarvae.description>
+<!-- EN: mandibles -->
+<BMT_ShatterjawBeetleLarvae.tools.mandibles.label>TODO</BMT_ShatterjawBeetleLarvae.tools.mandibles.label>
+<!-- EN: head -->
+<BMT_ShatterjawBeetleLarvae.tools.head.label>TODO</BMT_ShatterjawBeetleLarvae.tools.head.label>
+
+<!-- EN: shatterjaw pupa -->
+<BMT_ShatterjawBeetlePupa.label>TODO</BMT_ShatterjawBeetlePupa.label>
+<!-- EN: The pupal form of the shatterjaw beetle. Its body has largely liquified as it metamorphoses within. It has perhaps the most durable exterior out of all known pupae. -->
+<BMT_ShatterjawBeetlePupa.description>TODO</BMT_ShatterjawBeetlePupa.description>
+<!-- EN: Twitching -->
+<BMT_ShatterjawBeetlePupa.tools.Twitching.label>TODO</BMT_ShatterjawBeetlePupa.tools.Twitching.label>
+
+
+
+<!-- EN: shimbershroom -->
+<BMT_Shimbershroom.label>TODO</BMT_Shimbershroom.label>
+<!-- EN: A lanky mushroom tree that produces bioluminescence from its cap. -->
+<BMT_Shimbershroom.description>TODO</BMT_Shimbershroom.description>
+
+
+
+<!-- EN: glimmerslime -->
+<BMT_Glimmerslime.label>TODO</BMT_Glimmerslime.label>
+<!-- EN: Glimmerslime is one of the slime molds, which are not real mushrooms at all. they live in symbiosis with the shinecaps. -->
+<BMT_Glimmerslime.description>TODO</BMT_Glimmerslime.description>
+
+<!-- EN: shine cap -->
+<BMT_Shinecap.label>TODO</BMT_Shinecap.label>
+<!-- EN: This large mushroom lives in symbiosis with a surprisingly tasty slime mold called Glimmerslime. -->
+<BMT_Shinecap.description>TODO</BMT_Shinecap.description>
+
+
+
+<!-- EN: silver sheep -->
+<BMT_SilverSheep.label>TODO</BMT_SilverSheep.label>
+<!-- EN: Sheep husbandry is practised throughout the majority of the inhabited worlds, however only recently it has been introduced to the rimworlds. Domestic sheep are relatively small herbivores, usually with yellowish wool and medium sized horns. -->
+<BMT_SilverSheep.description>TODO</BMT_SilverSheep.description>
+<!-- EN: head -->
+<BMT_SilverSheep.tools.head.label>TODO</BMT_SilverSheep.tools.head.label>
+<!-- EN: left hoof -->
+<BMT_SilverSheep.tools.left_hoof.label>TODO</BMT_SilverSheep.tools.left_hoof.label>
+<!-- EN: right hoof -->
+<BMT_SilverSheep.tools.right_hoof.label>TODO</BMT_SilverSheep.tools.right_hoof.label>
+
+
+
+<!-- EN: skulltop -->
+<BMT_Skulltop.label>TODO</BMT_Skulltop.label>
+<!-- EN: An extremely deadly mushroom that steadily releases polluting toxic spores into the air. These spores rapidly produce toxic buildup in creatures not immune to poisons. -->
+<BMT_Skulltop.description>TODO</BMT_Skulltop.description>
+
+<!-- EN: Mote -->
+<Mote_SkulltopSpores.label>TODO</Mote_SkulltopSpores.label>
+
+
+
+<!-- EN: snowstalker -->
+<BMT_Snowstalker.label>TODO</BMT_Snowstalker.label>
+<!-- EN: One of the most dangerous big cats, snowstalker are solitary hunters with long, sharp teeth and claws. They stalk prey from hidden positions before pouncing.\n\nWhile humans are not their normal diet, they won't turn down a meal of vulnerable human meat. -->
+<BMT_Snowstalker.description>TODO</BMT_Snowstalker.description>
+<!-- EN: left claw -->
+<BMT_Snowstalker.tools.left_claw.label>TODO</BMT_Snowstalker.tools.left_claw.label>
+<!-- EN: claw -->
+<BMT_Snowstalker.tools.left_claw.labelNoLocation>TODO</BMT_Snowstalker.tools.left_claw.labelNoLocation>
+<!-- EN: right claw -->
+<BMT_Snowstalker.tools.right_claw.label>TODO</BMT_Snowstalker.tools.right_claw.label>
+<!-- EN: claw -->
+<BMT_Snowstalker.tools.right_claw.labelNoLocation>TODO</BMT_Snowstalker.tools.right_claw.labelNoLocation>
+<!-- EN: head -->
+<BMT_Snowstalker.tools.head.label>TODO</BMT_Snowstalker.tools.head.label>
+
+
+
+<!-- EN: sonar rabbit -->
+<BMT_SonarRabbit.label>TODO</BMT_SonarRabbit.label>
+<!-- EN: The echolocation ability of this rabbit has enabled it to survive even in pitch-black environments. It tends to feed on and make its home within the smaller fungi of the underground. -->
+<BMT_SonarRabbit.description>TODO</BMT_SonarRabbit.description>
+<!-- EN: head -->
+<BMT_SonarRabbit.tools.head.label>TODO</BMT_SonarRabbit.tools.head.label>
+
+
+
+<!-- EN: stalagmite -->
+<BMT_NaturalBuildings_Stalagmites_Large.label>TODO</BMT_NaturalBuildings_Stalagmites_Large.label>
+<!-- EN: A stalagmite is a type of rock formation that rises from the floor of a cave due to the accumulation of material deposited on the floor from ceiling. -->
+<BMT_NaturalBuildings_Stalagmites_Large.description>TODO</BMT_NaturalBuildings_Stalagmites_Large.description>
+
+<!-- EN: stalagmite -->
+<BMT_NaturalBuildings_Stalagmites_Medium.label>TODO</BMT_NaturalBuildings_Stalagmites_Medium.label>
+<!-- EN: A stalagmite is a type of rock formation that rises from the floor of a cave due to the accumulation of material deposited on the floor from ceiling. -->
+<BMT_NaturalBuildings_Stalagmites_Medium.description>TODO</BMT_NaturalBuildings_Stalagmites_Medium.description>
+
+<!-- EN: stalagmite -->
+<BMT_NaturalBuildings_Stalagmites_Small.label>TODO</BMT_NaturalBuildings_Stalagmites_Small.label>
+<!-- EN: A stalagmite is a type of rock formation that rises from the floor of a cave due to the accumulation of material deposited on the floor from ceiling. -->
+<BMT_NaturalBuildings_Stalagmites_Small.description>TODO</BMT_NaturalBuildings_Stalagmites_Small.description>
+
+
+
+<!-- EN: starchstalk -->
+<BMT_Starchstalk.label>TODO</BMT_Starchstalk.label>
+<!-- EN: Essentially a potato-like root that has grown upwards. -->
+<BMT_Starchstalk.description>TODO</BMT_Starchstalk.description>
+
+<!-- EN: starchstalk -->
+<BMT_StarchstalkPlant.label>TODO</BMT_StarchstalkPlant.label>
+<!-- EN: Essentially a potato-like root that has grown upwards, it is farmed by cave-dwelling tribes due to the ease in which it grows even on the worst soil. -->
+<BMT_StarchstalkPlant.description>TODO</BMT_StarchstalkPlant.description>
+
+
+
+<!-- EN: stimquill -->
+<BMT_Stimquill.label>TODO</BMT_Stimquill.label>
+<!-- EN: Known for its stimulant properties, this plant is found wild deep underground. It does not grow well in captivity but flourishes in the wild. -->
+<BMT_Stimquill.description>TODO</BMT_Stimquill.description>
+
+<!-- EN: stimquill -->
+<BMT_StimquillDrug.label>TODO</BMT_StimquillDrug.label>
+<!-- EN: A drug that is both stimulating and calming. -->
+<BMT_StimquillDrug.description>TODO</BMT_StimquillDrug.description>
+
+
+
+<!-- EN: stink lattice -->
+<BMT_StinkLattice.label>TODO</BMT_StinkLattice.label>
+<!-- EN: The gasses from this latice-like fungus smell like a rotting corpse. -->
+<BMT_StinkLattice.description>TODO</BMT_StinkLattice.description>
+
+
+
+<!-- EN: stoneback egg (fert.) -->
+<BMT_EggStonebackFertilized.label>TODO</BMT_EggStonebackFertilized.label>
+<!-- EN: A fertilized stoneback egg. If all goes well, it should hatch into a baby stoneback. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggStonebackFertilized.description>TODO</BMT_EggStonebackFertilized.description>
+
+<!-- EN: stoneback -->
+<BMT_Stoneback.label>TODO</BMT_Stoneback.label>
+<!-- EN: These large reptile-like animals normally feed on the likes of cacti. If angered, however, their durable hide makes them quite difficult to kill.\n\nTheir longer back legs and strange appearance lends credence to the belief that they were engineered to live in arid environments. Why they live underground, however, is uncertain. -->
+<BMT_Stoneback.description>TODO</BMT_Stoneback.description>
+<!-- EN: left claw -->
+<BMT_Stoneback.tools.left_claw.label>TODO</BMT_Stoneback.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_Stoneback.tools.right_claw.label>TODO</BMT_Stoneback.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_Stoneback.tools.head.label>TODO</BMT_Stoneback.tools.head.label>
+
+
+
+<!-- EN: thrumbungus -->
+<BMT_Thrumbungus.label>TODO</BMT_Thrumbungus.label>
+<!-- EN: A gigantic, fungal amalgam creature. Rumor in the UnderRim says it was created from a mix of a failed genetics experiment and the fungi that feasted on its corpse.\n\nWhile gentle by nature, it is dangerous when enraged. The strange hide that covers much of it is extremely beautiful and incredibly resistant to damage. -->
+<BMT_Thrumbungus.description>TODO</BMT_Thrumbungus.description>
+<!-- EN: mushrooms -->
+<BMT_Thrumbungus.tools.mushrooms.label>TODO</BMT_Thrumbungus.tools.mushrooms.label>
+<!-- EN: left paw -->
+<BMT_Thrumbungus.tools.left_paw.label>TODO</BMT_Thrumbungus.tools.left_paw.label>
+<!-- EN: right foot -->
+<BMT_Thrumbungus.tools.right_foot.label>TODO</BMT_Thrumbungus.tools.right_foot.label>
+<!-- EN: head -->
+<BMT_Thrumbungus.tools.head.label>TODO</BMT_Thrumbungus.tools.head.label>
+
+
+
+<!-- EN: Thrumbungus mushroom -->
+<BMT_ThrumbungusShroom.label>TODO</BMT_ThrumbungusShroom.label>
+<!-- EN: The spore filled mushroom of a thrumbungus. Pieces of it can be lobbed as weapons, spreading toxic spores. -->
+<BMT_ThrumbungusShroom.description>TODO</BMT_ThrumbungusShroom.description>
+<!-- EN: throw shroom -->
+<BMT_ThrumbungusShroom.verbs.throw_shroom.label>TODO</BMT_ThrumbungusShroom.verbs.throw_shroom.label>
+
+<!-- EN: thrumbungus mushroom -->
+<Proj_BMT_ThrumbungusShroom.label>TODO</Proj_BMT_ThrumbungusShroom.label>
+
+
+
+<!-- EN: crystal lamp -->
+<BMT_CrystalLamp.label>TODO</BMT_CrystalLamp.label>
+<!-- EN: A specially-treated lamp that produces a light over a large area. -->
+<BMT_CrystalLamp.description>TODO</BMT_CrystalLamp.description>
+
+<!-- EN: crystal torch -->
+<BMT_CrystalTorch.label>TODO</BMT_CrystalTorch.label>
+<!-- EN: A specially-treated torch that produces a light over a large area. -->
+<BMT_CrystalTorch.description>TODO</BMT_CrystalTorch.description>
+
+<!-- EN: fungal crystal torch -->
+<BMT_FungalCrystalTorch.label>TODO</BMT_FungalCrystalTorch.label>
+<!-- EN: A specially-treated torch that produces a light over a large area. -->
+<BMT_FungalCrystalTorch.description>TODO</BMT_FungalCrystalTorch.description>
+
+<!-- EN: fungal glow goo torch -->
+<BMT_FungalGlowGooTorch.label>TODO</BMT_FungalGlowGooTorch.label>
+<!-- EN: A specially-treated torch that produces a light over a large area. -->
+<BMT_FungalGlowGooTorch.description>TODO</BMT_FungalGlowGooTorch.description>
+
+<!-- EN: glow goo torch -->
+<BMT_GlowGooTorch.label>TODO</BMT_GlowGooTorch.label>
+<!-- EN: A specially-treated torch that produces a light over a large area. -->
+<BMT_GlowGooTorch.description>TODO</BMT_GlowGooTorch.description>
+
+
+
+<!-- EN: truffle mole -->
+<BMT_TruffleMole.label>TODO</BMT_TruffleMole.label>
+<!-- EN: Thought to be related in some strange way to the truffle pigs of Earth, this mole has a specialized sense of smell, enabling it to find rare fungi. -->
+<BMT_TruffleMole.description>TODO</BMT_TruffleMole.description>
+<!-- EN: left claw -->
+<BMT_TruffleMole.tools.left_claw.label>TODO</BMT_TruffleMole.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_TruffleMole.tools.right_claw.label>TODO</BMT_TruffleMole.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_TruffleMole.tools.head.label>TODO</BMT_TruffleMole.tools.head.label>
+
+
+
+<!-- EN: violet wimple -->
+<BMT_VioletWimple.label>TODO</BMT_VioletWimple.label>
+<!-- EN: A big violet capped mushroom. While not very productive, it does produce edible fungus. -->
+<BMT_VioletWimple.description>TODO</BMT_VioletWimple.description>
+
+
+
+<!-- EN: viritoll -->
+<BMT_Viritoll.label>TODO</BMT_Viritoll.label>
+<!-- EN: A strong green mushroom tree. Fast-growing, but doesn't yield much usable material. -->
+<BMT_Viritoll.description>TODO</BMT_Viritoll.description>
+
+
+
+<!-- EN: watorbs -->
+<BMT_WatOrbs.label>TODO</BMT_WatOrbs.label>
+<!-- EN: A small succulent known for its soft round orbs. Its orbs hold a bounty of water within them. -->
+<BMT_WatOrbs.description>TODO</BMT_WatOrbs.description>
+
+
+
+<!-- EN: wheelshroom -->
+<BMT_Wheelshroom.label>TODO</BMT_Wheelshroom.label>
+<!-- EN: A medium sized fungus that manages to grow in the semi-arid environment of the desert shallows. -->
+<BMT_Wheelshroom.description>TODO</BMT_Wheelshroom.description>
+
+
+
+<!-- EN: woolly spider egg (fert.) -->
+<BMT_EggWoollySpiderFertilized.label>TODO</BMT_EggWoollySpiderFertilized.label>
+<!-- EN: A woolly spider egg. If all goes well, it should hatch into a fuzzy baby spider. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggWoollySpiderFertilized.description>TODO</BMT_EggWoollySpiderFertilized.description>
+
+<!-- EN: woolly spider -->
+<BMT_WoollySpider.label>TODO</BMT_WoollySpider.label>
+<!-- EN: Engineered for the freezing cold tunnels and caverns found in areas that never see a summer, the fuzz that grows on these beastly spiders can be sheared off periodically. It is near identical to muffalo wool. While generally peaceful, these spiders are antisocial and are known to attack when enraged. -->
+<BMT_WoollySpider.description>TODO</BMT_WoollySpider.description>
+<!-- EN: venom-fangs -->
+<BMT_WoollySpider.tools.venomfangs.label>TODO</BMT_WoollySpider.tools.venomfangs.label>
+<!-- EN: head -->
+<BMT_WoollySpider.tools.head.label>TODO</BMT_WoollySpider.tools.head.label>
+<!-- EN: legs -->
+<BMT_WoollySpider.tools.legs-0.label>TODO</BMT_WoollySpider.tools.legs-0.label>
+<!-- EN: legs -->
+<BMT_WoollySpider.tools.legs-1.label>TODO</BMT_WoollySpider.tools.legs-1.label>
+
+
+
+<!-- EN: bat wool -->
+<BMT_BatWool.label>TODO</BMT_BatWool.label>
+<!-- EN: A delightfully soft type of wool from a species of subterranean bat. -->
+<BMT_BatWool.description>TODO</BMT_BatWool.description>
+
+<!-- EN: woolly bat -->
+<BMT_Woolybat.label>TODO</BMT_Woolybat.label>
+<!-- EN: These large bats have been farmed for their wool-like fur for generations. They were selectively bred to be flightless to make wool gathering easier. Their livable temperature range is shockingly wide. -->
+<BMT_Woolybat.description>TODO</BMT_Woolybat.description>
+<!-- EN: wing -->
+<BMT_Woolybat.tools.wing-0.label>TODO</BMT_Woolybat.tools.wing-0.label>
+<!-- EN: wing -->
+<BMT_Woolybat.tools.wing-1.label>TODO</BMT_Woolybat.tools.wing-1.label>
+<!-- EN: head -->
+<BMT_Woolybat.tools.head.label>TODO</BMT_Woolybat.tools.head.label>
+
+
+
+<!-- EN: wrinklecap -->
+<BMT_Wrinklecap.label>TODO</BMT_Wrinklecap.label>
+<!-- EN: A subterranean fungus that grows in damp environments. It is often eaten by fungivores. -->
+<BMT_Wrinklecap.description>TODO</BMT_Wrinklecap.description>
+
+
+
+<!-- EN: xyrion egg (fert.) -->
+<BMT_EggXyrionFertilized.label>TODO</BMT_EggXyrionFertilized.label>
+<!-- EN: A fertilized xyrion egg. If all goes well, it should hatch into a xyrion. It can be eaten raw, but it's much better cooked. -->
+<BMT_EggXyrionFertilized.description>TODO</BMT_EggXyrionFertilized.description>
+
+<!-- EN: xyrion -->
+<BMT_Xyrion.label>TODO</BMT_Xyrion.label>
+<!-- EN: This large reptile was first brought to Rimworlds as a strange pet due to its ability to lose its tail without harm, much like some geckos. Years after some were released or escaped into underground caverns, their preferred habitat, it was discovered that they can be raised and farmed for their surprisingly nutritious tails. Their tails begin to grow back immedately after removal but take days to regrow completely. -->
+<BMT_Xyrion.description>TODO</BMT_Xyrion.description>
+<!-- EN: left claw -->
+<BMT_Xyrion.tools.left_claw.label>TODO</BMT_Xyrion.tools.left_claw.label>
+<!-- EN: right claw -->
+<BMT_Xyrion.tools.right_claw.label>TODO</BMT_Xyrion.tools.right_claw.label>
+<!-- EN: head -->
+<BMT_Xyrion.tools.head.label>TODO</BMT_Xyrion.tools.head.label>
+
+<!-- EN: xyrion tail -->
+<BMT_XyrionTail.label>TODO</BMT_XyrionTail.label>
+<!-- EN: A xyrions tail. It is still twitching a bit. -->
+<BMT_XyrionTail.description>TODO</BMT_XyrionTail.description>
+
+
+
+<!-- EN: yooka -->
+<BMT_Yooka.label>TODO</BMT_Yooka.label>
+<!-- EN: A towering hunchbacked mammal closely related to camels and llamas. With little to no natural predators, it grazes among the taller fungi with an unconcerned grace. -->
+<BMT_Yooka.description>TODO</BMT_Yooka.description>
+<!-- EN: left hoof -->
+<BMT_Yooka.tools.left_hoof.label>TODO</BMT_Yooka.tools.left_hoof.label>
+<!-- EN: right hoof -->
+<BMT_Yooka.tools.right_hoof.label>TODO</BMT_Yooka.tools.right_hoof.label>
+<!-- EN: head -->
+<BMT_Yooka.tools.head.label>TODO</BMT_Yooka.tools.head.label>
+
+
+
+<!-- EN: yum bulbs -->
+<BMT_YumBulbs.label>TODO</BMT_YumBulbs.label>
+<!-- EN: With brightly glowing tips, this fungus attracts animals to eat it and unwittingly spread its durable spores after they pass through the digestive tract. -->
+<BMT_YumBulbs.description>TODO</BMT_YumBulbs.description>
+
+
+
+<!-- EN: fungiponics basin -->
+<BMT_FungiponicsBasin.label>TODO</BMT_FungiponicsBasin.label>
+<!-- EN: Not a basin at all, but a series of rotting logs fixed in place with holes for mycelium starters. Growing mushrooms doesn't require light or power hungry watering systems. Some fungi can only grow in these. -->
+<BMT_FungiponicsBasin.description>TODO</BMT_FungiponicsBasin.description>
+
+<!-- EN: mushroom fermenting barrel -->
+<BMT_MushroomFermentingBarrel.label>TODO</BMT_MushroomFermentingBarrel.label>
+<!-- EN: A barrel for fermenting mushroom must into mushroom wine. -->
+<BMT_MushroomFermentingBarrel.description>TODO</BMT_MushroomFermentingBarrel.description>
+
+
+
+<!-- EN: gleamcapsules -->
+<BMT_Gleamcapsules.label>TODO</BMT_Gleamcapsules.label>
+<!-- EN: Potent pain relief with none of the side effects of the raw spores. -->
+<BMT_Gleamcapsules.description>TODO</BMT_Gleamcapsules.description>
+<!-- EN: Take {0} -->
+<BMT_Gleamcapsules.ingestible.ingestCommandString>TODO</BMT_Gleamcapsules.ingestible.ingestCommandString>
+<!-- EN: Taking {0}. -->
+<BMT_Gleamcapsules.ingestible.ingestReportString>TODO</BMT_Gleamcapsules.ingestible.ingestReportString>
+
+
+
+<!-- EN: gleamcap salve -->
+<BMT_GleamcapSalve.label>TODO</BMT_GleamcapSalve.label>
+<!-- EN: A massive gleamcap, dripping with salve. Known for its natural healing properties by caveworld tenders, it can be used to treat injuries and ease the pain. -->
+<BMT_GleamcapSalve.description>TODO</BMT_GleamcapSalve.description>
+
+<!-- EN: mycelial blocks -->
+<BMT_MycelialBlocks.label>TODO</BMT_MycelialBlocks.label>
+<!-- EN: Blocks of compacted mycelium, the fibrous root-like part of fungi. Decent animal feed that won't decay, but inedible for humans. -->
+<BMT_MycelialBlocks.description>TODO</BMT_MycelialBlocks.description>
+
+<!-- EN: raw glowbulb -->
+<BMT_RawGlowbulb.label>TODO</BMT_RawGlowbulb.label>
+<!-- EN: Raw glowbulb. While its tough rubbery flesh makes it heavy and unappealing to eat raw, it also makes it slow to rot. -->
+<BMT_RawGlowbulb.description>TODO</BMT_RawGlowbulb.description>
+
+<!-- EN: raw greyfields -->
+<BMT_RawGreyfields.label>TODO</BMT_RawGreyfields.label>
+<!-- EN: Raw greyfield mushrooms, ready to be cooked into food or processed into mushroom wine. -->
+<BMT_RawGreyfields.description>TODO</BMT_RawGreyfields.description>
+
+<!-- EN: fresh shimmershroom -->
+<BMT_RawShimmershroom.label>TODO</BMT_RawShimmershroom.label>
+<!-- EN: Raw shimmershroom. Its delicate taste and nutritional qualities are much appreciated by caveworld inhabitants. -->
+<BMT_RawShimmershroom.description>TODO</BMT_RawShimmershroom.description>
+
+
+
+<!-- EN: Mote -->
+<Mote_GleamcapSmoke.label>TODO</Mote_GleamcapSmoke.label>
+
+
+
+<!-- EN: brightbells -->
+<BMT_Brightbells.label>TODO</BMT_Brightbells.label>
+<!-- EN: A very elegant fungus, appreciated by miners for the light emitted by the little bulbs ending its fragile branches. It is often used by caveworld people as a natural lightning; its fibrous texture renders it inedible though. -->
+<BMT_Brightbells.description>TODO</BMT_Brightbells.description>
+
+<!-- EN: gleamcap -->
+<BMT_Gleamcap.label>TODO</BMT_Gleamcap.label>
+<!-- EN: A massive caveworld mushroom, known for its natural healing properties by caveworld tenders. Gleamcap spores are psycoactive and are released whenever the mushroom is disturbed. -->
+<BMT_Gleamcap.description>TODO</BMT_Gleamcap.description>
+
+<!-- EN: glowbulb -->
+<BMT_Glowbulb.label>TODO</BMT_Glowbulb.label>
+<!-- EN: A small glowing bulb, found growing in nearly every corner of dark caves. While technically edible, its very rough taste make it better used as a cooked ingredient. -->
+<BMT_Glowbulb.description>TODO</BMT_Glowbulb.description>
+
+<!-- EN: greyfields -->
+<BMT_Greyfields.label>TODO</BMT_Greyfields.label>
+<!-- EN: A fairly unremarkable mushroom in appearance, taste, and texture; what is notable about them is that it is possible to brew them into mushroom wine. -->
+<BMT_Greyfields.description>TODO</BMT_Greyfields.description>
+
+<!-- EN: royal bracket -->
+<BMT_RoyalBracket.label>TODO</BMT_RoyalBracket.label>
+<!-- EN: A braket fungus related to the oyster mushroom of old Terra that glows with a luxurious golden glow. -->
+<BMT_RoyalBracket.description>TODO</BMT_RoyalBracket.description>
+
+<!-- EN: shimmershroom -->
+<BMT_Shimmershroom.label>TODO</BMT_Shimmershroom.label>
+<!-- EN: Some soft and delicate caveworld shimmershrooms. Much appreciated for their subtle taste they are considered a delicacy by caveworlds inhabitants. -->
+<BMT_Shimmershroom.description>TODO</BMT_Shimmershroom.description>
+
+
+
+<!-- EN: brightbells -->
+<BMT_BrightbellsPlanted.label>TODO</BMT_BrightbellsPlanted.label>
+<!-- EN: A very elegant fungus, appreciated by miners for the light emitted by the little bulbs ending its fragile branches. It is often used by caveworld people as a natural lightning; its fibrous texture renders it inedible though. It can only be grown in fungiponics. -->
+<BMT_BrightbellsPlanted.description>TODO</BMT_BrightbellsPlanted.description>
+
+<!-- EN: gleamcap -->
+<BMT_GleamcapPlanted.label>TODO</BMT_GleamcapPlanted.label>
+<!-- EN: A massive caveworld mushroom, known for its natural healing properties by caveworld tenders. Gleamcap spores are psycoactive and are released whenever the mushroom is disturbed. It can only be grown in fungiponics. -->
+<BMT_GleamcapPlanted.description>TODO</BMT_GleamcapPlanted.description>
+
+<!-- EN: glowbulb -->
+<BMT_GlowbulbPlanted.label>TODO</BMT_GlowbulbPlanted.label>
+<!-- EN: A small glowing bulb, found growing in nearly every corner of dark caves. While technically edible, its very rough taste make it better used as a cooked ingredient. It can only be grown in fungiponics. -->
+<BMT_GlowbulbPlanted.description>TODO</BMT_GlowbulbPlanted.description>
+
+<!-- EN: greyfields -->
+<BMT_GreyfieldsPlanted.label>TODO</BMT_GreyfieldsPlanted.label>
+<!-- EN: A fairly unremarkable mushroom in appearance, taste, and texture; what is notable about them is that it is possible to brew them into mushroom wine. It can only be grown in fungiponics. -->
+<BMT_GreyfieldsPlanted.description>TODO</BMT_GreyfieldsPlanted.description>
+
+<!-- EN: royal bracket -->
+<BMT_RoyalBracketPlanted.label>TODO</BMT_RoyalBracketPlanted.label>
+<!-- EN: A braket fungus related to the oyster mushroom of old Terra that glows with a luxurious golden glow. It can only be grown in fungiponics. -->
+<BMT_RoyalBracketPlanted.description>TODO</BMT_RoyalBracketPlanted.description>
+
+<!-- EN: shimmershroom -->
+<BMT_ShimmershroomPlanted.label>TODO</BMT_ShimmershroomPlanted.label>
+<!-- EN: Some soft and delicate caveworld shimmershrooms. Much appreciated for their subtle taste they are considered a delicacy by caveworlds inhabitants. It can only be grown in fungiponics. -->
+<BMT_ShimmershroomPlanted.description>TODO</BMT_ShimmershroomPlanted.description>
+
+
+
+<!-- EN: mycelium -->
+<BMT_Mycelium.label>TODO</BMT_Mycelium.label>
+<!-- EN: An extensive mesh of fungal hyphae. Unlike roots which are only one part of a plant, the mycelium is the main body of the fungus, the mushrooms people are familiar with are just the reproductive structures. This network is usually hidden underground but in caves with little soil it has adapted to creep over the surface of the rock. -->
+<BMT_Mycelium.description>TODO</BMT_Mycelium.description>
+
+
+</LanguageData>

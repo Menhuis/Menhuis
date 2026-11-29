@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: wood hampers -->
+<LWM_NeoFabricHamper.label>paniers en bois</LWM_NeoFabricHamper.label>
+<!-- EN: This is a set of hampers made out of wood and fabric. The various pockets allow storing large amounts of diverse small items with ease.\n\nIf you really want to store fabric in bags, see the mod settings! -->
+<LWM_NeoFabricHamper.description>Il s'agit d'un ensemble de paniers en bois et en tissu. Les différentes poches permettent de ranger facilement de grandes quantités de petits objets divers.\n\nSi vous voulez vraiment ranger du tissu dans des sacs, allez dans les paramètres du mod !</LWM_NeoFabricHamper.description>
+
+<!-- EN: stone pot -->
+<VBY_Clay_Pot.label>pot en pierre</VBY_Clay_Pot.label>
+<!-- EN: A stone pot for storage. -->
+<VBY_Clay_Pot.description>Un pot en pierre pour le stockage.</VBY_Clay_Pot.description>
+
+<!-- EN: stone pot -->
+<VBY_Clay_Pot_Two.label>pot en pierre</VBY_Clay_Pot_Two.label>
+<!-- EN: A stone pot for storage. -->
+<VBY_Clay_Pot_Two.description>Un pot en pierre pour le stockage.</VBY_Clay_Pot_Two.description>
+
+<!-- EN: granary -->
+<VBY_Granary.label>grenier</VBY_Granary.label>
+<!-- EN: A granary for keeping food dry. -->
+<VBY_Granary.description>Un grenier pour conserver les aliments au sec.</VBY_Granary.description>
+
+<!-- EN: weapon rack -->
+<VBY_NeoWeaponRack.label>support d'armes</VBY_NeoWeaponRack.label>
+<!-- EN: Sturdy pieces of wood lashed together with leather or fabric for organized weapon storage. -->
+<VBY_NeoWeaponRack.description>Des pièces de bois robustes reliées entre elles par du cuir ou du tissu pour un rangement organisé des armes.</VBY_NeoWeaponRack.description>
+
+<!-- EN: meat rack -->
+<VBY_PrimitiveMeatRack.label>support à viande</VBY_PrimitiveMeatRack.label>
+<!-- EN: Sturdy pieces of wood lashed together with leather or fabric for storing meat off the ground. -->
+<VBY_PrimitiveMeatRack.description>Des pièces de bois robustes reliées entre elles par du cuir ou du tissu pour conserver la viande hors du sol.</VBY_PrimitiveMeatRack.description>
+
+<!-- EN: storage tent -->
+<VBY_StorageTent.label>tente de stockage</VBY_StorageTent.label>
+<!-- EN: A storage tent for....storing things. -->
+<VBY_StorageTent.description>Une tente de stockage pour.... ranger des objets.</VBY_StorageTent.description>
+
+<!-- EN: wood pile -->
+<VBY_WoodPile.label>stère de bois</VBY_WoodPile.label>
+<!-- EN: A wood pile for stacking wood. Costs 75 wood logs(1 stack) to build. Deconstructing returns 100% of wood logs used to build. -->
+<VBY_WoodPile.description>Une pile de bois pour empiler du bois. La construction coûte 75 de bois (1 pile). La déconstruction permet de récupérer 100% de bois utilisées pour la construction.</VBY_WoodPile.description>
+
+<!-- EN: woven basket -->
+<VBY_Woven_Basket.label>panier tressé</VBY_Woven_Basket.label>
+<!-- EN: A woven basket for storage. -->
+<VBY_Woven_Basket.description>Un panier tressé pour le stockage.</VBY_Woven_Basket.description>
+
+<!-- EN: woven basket double stack -->
+<VBY_WovenBasket_Double.label>panier tressé (2)</VBY_WovenBasket_Double.label>
+<!-- EN: A stack of two woven baskets for storage. -->
+<VBY_WovenBasket_Double.description>Une pile de deux paniers tressés pour le stockage.</VBY_WovenBasket_Double.description>
+
+<!-- EN: woven basket triple stack -->
+<VBY_WovenBasket_Triple.label>panier tressé (3)</VBY_WovenBasket_Triple.label>
+<!-- EN: A stack of three woven baskets for storage. -->
+<VBY_WovenBasket_Triple.description>Une pile de trois paniers tressés pour le stockage.</VBY_WovenBasket_Triple.description>
+
+<!-- EN: woven basket -->
+<VBY_WovenBasket_Two.label>panier tressé</VBY_WovenBasket_Two.label>
+<!-- EN: A woven basket for storage. -->
+<VBY_WovenBasket_Two.description>Un panier tressé pour le stockage.</VBY_WovenBasket_Two.description>
+
+
+<!-- EN: dirt storage pit -->
+<VBY_StoragePit.label>fosse de stockage en terre</VBY_StoragePit.label>
+<!-- EN: This storage pit is a hole dug in the ground with a make-shift ladder to get in and out. Keeps things sligthly cooler underground. -->
+<VBY_StoragePit.description>Cette fosse de stockage est un trou creusé dans le sol avec une échelle de fortune pour y entrer et en sortir. Les choses restent un peu plus fraîches sous terre.</VBY_StoragePit.description>
+
+<!-- EN: stone storage pit -->
+<VBY_StoragePitStone.label>fosse de stockage en pierre</VBY_StoragePitStone.label>
+<!-- EN: This storage pit is much larger than the basic hole and uses masonry to support it. Keeps things sligthly cooler underground. -->
+<VBY_StoragePitStone.description>Cette fosse de stockage est beaucoup plus grande que le trou de base et est soutenue par de la maçonnerie. Elle permet de garder les choses un peu plus fraîches sous terre.</VBY_StoragePitStone.description>
+
+<!-- EN: wood storage pit -->
+<VBY_StoragePitWood.label>fosse de stockage en bois</VBY_StoragePitWood.label>
+<!-- EN: This storage pit is larger than the basic hole and uses a wood frame to keep it from collapsing in. Keeps things sligthly cooler underground. -->
+<VBY_StoragePitWood.description>Cette fosse de stockage est plus grande que le trou de base et utilise un cadre en bois pour éviter qu'elle ne s'effondre. Il garde les choses un peu plus fraîches sous terre.</VBY_StoragePitWood.description>
+
+
+<!-- EN: unfinished basket -->
+<VBY_UnfinishedBaskets.label>panier inachevé</VBY_UnfinishedBaskets.label>
+<!-- EN: An unfinished basket. -->
+<VBY_UnfinishedBaskets.description>Un panier inachevé.</VBY_UnfinishedBaskets.description>
+
+
+</LanguageData>

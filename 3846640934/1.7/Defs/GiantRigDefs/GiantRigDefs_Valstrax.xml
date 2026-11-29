@@ -1,0 +1,1976 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <GiantCreatureFramework.GiantRigDef>
+    <defName>GCF_Rig_Valstrax</defName>
+    <label>Valstrax 46-bone comet elder dragon rig</label>
+    <turnSpeedDegPerTick>2.45</turnSpeedDegPerTick>
+    <hitCoverageThreshold>0.08</hitCoverageThreshold>
+    <collisionCoverageThreshold>0.52</collisionCoverageThreshold>
+    <coreClearanceRadius>1</coreClearanceRadius>
+    <meleeTouchRadius>2.0</meleeTouchRadius>
+    <walkCycleDistance>3.1</walkCycleDistance>
+    <runCycleDistance>4.5</runCycleDistance>
+    <portraitScaleFactor>0.36</portraitScaleFactor>
+    <useCoupledSagittalKinematics>true</useCoupledSagittalKinematics>
+    <partAnimBodyCoupling>0.50</partAnimBodyCoupling>
+    <maxDynamicMeleeContactLungeCells>1.15</maxDynamicMeleeContactLungeCells>
+    <rushWhenEnemyFar>true</rushWhenEnemyFar>
+    <rushStartDistance>11.0</rushStartDistance>
+    <rushStopDistance>6.2</rushStopDistance>
+    <rushMoveSpeedMultiplier>1.65</rushMoveSpeedMultiplier>
+    <crushBuildingsAndTerrain>true</crushBuildingsAndTerrain>
+    <canCrushNaturalRock>false</canCrushNaturalRock>
+    <canCrushConstructedBuildings>true</canCrushConstructedBuildings>
+    <crushDamagePerStep>420</crushDamagePerStep>
+    <painImmune>false</painImmune>
+    <painScaleFactor>0.36</painScaleFactor>
+    <painShockThresholdOverride>0.96</painShockThresholdOverride>
+    <minSeveredBonesForPainShock>3</minSeveredBonesForPainShock>
+    <unseveredPainShockMaxHealthPct>0.12</unseveredPainShockMaxHealthPct>
+    <idleAnim>GCF_Anim_Valstrax_Idle</idleAnim>
+    <walkAnim>GCF_Anim_Valstrax_Walk</walkAnim>
+    <runAnim>GCF_Anim_Valstrax_Run</runAnim>
+    <turnLeftAnim>GCF_Anim_Valstrax_TurnLeft</turnLeftAnim>
+    <turnRightAnim>GCF_Anim_Valstrax_TurnRight</turnRightAnim>
+    <turnCycleAngleDeg>54</turnCycleAngleDeg>
+    <meleeAttackAnims>
+      <li>GCF_Anim_Valstrax_FierceBite</li>
+      <li>GCF_Anim_Valstrax_ClawSlashLeft</li>
+      <li>GCF_Anim_Valstrax_ClawSlashRight</li>
+      <li>GCF_Anim_Valstrax_WingClawSlashLeft</li>
+      <li>GCF_Anim_Valstrax_WingClawSlashRight</li>
+      <li>GCF_Anim_Valstrax_TailSpearSweep</li>
+    </meleeAttackAnims>
+    <abilityAnims>
+      <li>GCF_Anim_Valstrax_DragonIntake</li>
+      <li>GCF_Anim_Valstrax_JetSpinSlash</li>
+      <li>GCF_Anim_Valstrax_DragonCannon</li>
+      <li>GCF_Anim_Valstrax_JetWingThrust</li>
+      <li>GCF_Anim_Valstrax_SkyDiveSlam</li>
+      <li>GCF_Anim_Valstrax_CometAmbush</li>
+      <li>GCF_Anim_Valstrax_Takeoff</li>
+      <li>GCF_Anim_Valstrax_Land</li>
+    </abilityAnims>
+    <downedAnim>GCF_Anim_Valstrax_Downed</downedAnim>
+    <deathAnim>GCF_Anim_Valstrax_Death</deathAnim>
+    <healthBarDef>GCF_HealthBar_Valstrax</healthBarDef>
+    <steering>
+      <enabled>true</enabled>
+      <intensityScale>1.0</intensityScale>
+      <enableNeckIdleAndGaitArticulation>true</enableNeckIdleAndGaitArticulation>
+      <bodyTurnAccelDegPerTick2>0.78</bodyTurnAccelDegPerTick2>
+      <headLeadGateAngleDeg>32</headLeadGateAngleDeg>
+      <minBodyTurnScaleWhileHeadLeads>0.56</minBodyTurnScaleWhileHeadLeads>
+      <lookChains>
+        <li>
+          <chainId>valstrax_neck_gaze</chainId>
+          <boneIds>
+            <li>neck_base</li>
+            <li>neck_mid</li>
+            <li>neck_upper</li>
+            <li>skull</li>
+          </boneIds>
+          <weights>
+            <li>0.18</li>
+            <li>0.24</li>
+            <li>0.28</li>
+            <li>0.30</li>
+          </weights>
+          <maxChainAngleDeg>64</maxChainAngleDeg>
+          <maxBoneAngleDeg>22</maxBoneAngleDeg>
+          <turnSpeedDegPerTick>9.5</turnSpeedDegPerTick>
+          <responsiveness>0.34</responsiveness>
+          <parentSwayCompensation>0.92</parentSwayCompensation>
+          <proximalSpeedScale>0.74</proximalSpeedScale>
+          <distalSpeedScale>2.20</distalSpeedScale>
+          <proximalResponsivenessScale>0.76</proximalResponsivenessScale>
+          <distalResponsivenessScale>2.28</distalResponsivenessScale>
+          <distalErrorCompensation>0.72</distalErrorCompensation>
+          <turnSagittalDipDeg>5.5</turnSagittalDipDeg>
+          <rushSagittalExtendDeg>8.0</rushSagittalExtendDeg>
+          <idlePoiScanMaxAngleDeg>22</idlePoiScanMaxAngleDeg>
+          <idlePoiHoldMinTicks>150</idlePoiHoldMinTicks>
+          <idlePoiHoldMaxTicks>260</idlePoiHoldMaxTicks>
+          <idlePoiGlanceMinTicks>45</idlePoiGlanceMinTicks>
+          <idlePoiGlanceMaxTicks>80</idlePoiGlanceMaxTicks>
+          <idleScanAmplitudeDeg>0</idleScanAmplitudeDeg>
+          <idleScanPeriodTicks>160</idleScanPeriodTicks>
+          <locoWaveAmplitudeDeg>0</locoWaveAmplitudeDeg>
+          <locoWavePeriodTicks>48</locoWavePeriodTicks>
+        </li>
+      </lookChains>
+      <lagBones>
+        <li>
+          <boneId>thorax_rear</boneId>
+          <followSpeedDegPerTick>3.4</followSpeedDegPerTick>
+          <followResponsiveness>0.24</followResponsiveness>
+          <maxBendAngleDeg>14</maxBendAngleDeg>
+        </li>
+        <li>
+          <boneId>lumbar</boneId>
+          <followSpeedDegPerTick>3.0</followSpeedDegPerTick>
+          <followResponsiveness>0.21</followResponsiveness>
+          <maxBendAngleDeg>16</maxBendAngleDeg>
+        </li>
+        <li>
+          <boneId>pelvis</boneId>
+          <followSpeedDegPerTick>2.7</followSpeedDegPerTick>
+          <followResponsiveness>0.19</followResponsiveness>
+          <maxBendAngleDeg>16</maxBendAngleDeg>
+        </li>
+        <li>
+          <boneId>sacrum</boneId>
+          <followSpeedDegPerTick>2.4</followSpeedDegPerTick>
+          <followResponsiveness>0.18</followResponsiveness>
+          <maxBendAngleDeg>18</maxBendAngleDeg>
+        </li>
+        <li>
+          <boneId>tail_seg1</boneId>
+          <followSpeedDegPerTick>2.2</followSpeedDegPerTick>
+          <followResponsiveness>0.16</followResponsiveness>
+          <maxBendAngleDeg>20</maxBendAngleDeg>
+        </li>
+        <li>
+          <boneId>tail_seg2</boneId>
+          <followSpeedDegPerTick>1.9</followSpeedDegPerTick>
+          <followResponsiveness>0.14</followResponsiveness>
+          <maxBendAngleDeg>20</maxBendAngleDeg>
+        </li>
+      </lagBones>
+      <yawBankBones>
+        <li>
+          <boneId>wing_shoulder_left</boneId>
+          <yawRateGain>-0.9</yawRateGain>
+          <maxAngleDeg>3.0</maxAngleDeg>
+          <smoothing>0.26</smoothing>
+        </li>
+        <li>
+          <boneId>wing_forearm_left</boneId>
+          <yawRateGain>-1.8</yawRateGain>
+          <maxAngleDeg>8.5</maxAngleDeg>
+          <smoothing>0.16</smoothing>
+        </li>
+        <li>
+          <boneId>wing_shoulder_right</boneId>
+          <yawRateGain>-0.9</yawRateGain>
+          <maxAngleDeg>3.0</maxAngleDeg>
+          <smoothing>0.26</smoothing>
+        </li>
+        <li>
+          <boneId>wing_forearm_right</boneId>
+          <yawRateGain>-1.8</yawRateGain>
+          <maxAngleDeg>8.5</maxAngleDeg>
+          <smoothing>0.16</smoothing>
+        </li>
+      </yawBankBones>
+    </steering>
+    <flightLocomotion>
+      <flightMode>TakeoffAndLanding</flightMode>
+      <altitudeTier>HighAirborne</altitudeTier>
+      <flightSpeedMultiplier>3.40</flightSpeedMultiplier>
+      <worldFlightSpeedMultiplier>4.2533</worldFlightSpeedMultiplier>
+      <takeoffDurationTicks>22</takeoffDurationTicks>
+      <landingDurationTicks>22</landingDurationTicks>
+      <autoTakeoffInCombat>true</autoTakeoffInCombat>
+      <autoTakeoffMinDistanceCells>17.5</autoTakeoffMinDistanceCells>
+      <autoTakeoffWhenPathBlocked>true</autoTakeoffWhenPathBlocked>
+      <autoLandInCombat>true</autoLandInCombat>
+      <autoLandMaxDistanceCells>6.5</autoLandMaxDistanceCells>
+      <minAirborneTicksBeforeAutoLand>16</minAirborneTicksBeforeAutoLand>
+      <maxCombatAirborneTicks>420</maxCombatAirborneTicks>
+      <postLandTakeoffCooldownTicks>120</postLandTakeoffCooldownTicks>
+      <minLiftEfficiencyToFly>0.40</minLiftEfficiencyToFly>
+      <crashOnZeroLift>true</crashOnZeroLift>
+      <damagedLiftMinSpeedFactor>0.48</damagedLiftMinSpeedFactor>
+      <forcedLandingStunTicks>180</forcedLandingStunTicks>
+      <takeoffWindblastRadius>5.0</takeoffWindblastRadius>
+      <takeoffWindblastDamage>22</takeoffWindblastDamage>
+      <takeoffWindblastStunTicks>66</takeoffWindblastStunTicks>
+      <landingImpactRadius>5.4</landingImpactRadius>
+      <landingImpactDamage>38</landingImpactDamage>
+      <landingImpactStunTicks>90</landingImpactStunTicks>
+      <canFlyOverWalls>true</canFlyOverWalls>
+      <canFlyOverWaterAndLava>true</canFlyOverWaterAndLava>
+      <blockedByThickRoof>true</blockedByThickRoof>
+      <canHoverOverImpassable>true</canHoverOverImpassable>
+      <immuneToGroundMelee>true</immuneToGroundMelee>
+      <allowAirToAirMelee>true</allowAirToAirMelee>
+      <altitudeVisualOffsetZ>2.55</altitudeVisualOffsetZ>
+      <renderLayerAltitudeBoost>3.8</renderLayerAltitudeBoost>
+      <dropShadowScale>0.88</dropShadowScale>
+      <dropShadowAlpha>0.46</dropShadowAlpha>
+      <dropShadowOffsetXZ>(0.95, -1.75)</dropShadowOffsetXZ>
+      <hoverBobAmplitude>0.02</hoverBobAmplitude>
+      <hoverBobPeriodTicks>96</hoverBobPeriodTicks>
+      <bankingRollMaxAngleDeg>8.5</bankingRollMaxAngleDeg>
+      <flightLocomotionAnim>GCF_Anim_Valstrax_FlyMove</flightLocomotionAnim>
+      <takeoffAnim>GCF_Anim_Valstrax_Takeoff</takeoffAnim>
+      <landingAnim>GCF_Anim_Valstrax_Land</landingAnim>
+    </flightLocomotion>
+    <skinnedMeshes>
+      <li>
+        <meshId>Foreleg_Left</meshId>
+        <texPath>Things/Pawn/Giant/Valstrax/Skinned/Foreleg_Left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/Skinned/Foreleg_Left_Sil</silhouetteTexPath>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <anchorBoneId>thorax_core</anchorBoneId>
+        <worldMinXZ>(-2.64375, -0.24375)</worldMinXZ>
+        <worldMaxXZ>(-0.82500, 2.36250)</worldMaxXZ>
+        <layerOffset>0.50</layerOffset>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <alphaThreshold>12</alphaThreshold>
+        <subdivisionsX>14</subdivisionsX>
+        <subdivisionsY>16</subdivisionsY>
+        <maxInfluences>4</maxInfluences>
+        <cullSeveredBoneTriangles>true</cullSeveredBoneTriangles>
+        <suppressMemberBoneSprites>true</suppressMemberBoneSprites>
+        <memberBoneIds>
+          <li>fore_leg_upper_left</li>
+          <li>fore_leg_lower_left</li>
+          <li>fore_paw_left</li>
+        </memberBoneIds>
+        <capsules>
+          <li>
+            <boneId>thorax_core</boneId>
+            <groupId>_fore_anchor_left</groupId>
+            <startXZ>(-0.5500, 0.4500)</startXZ>
+            <endXZ>(-1.1500, -0.2000)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.20</weightMultiplier>
+          </li>
+          <li>
+            <boneId>fore_leg_upper_left</boneId>
+            <startXZ>(-1.2352, 0.3984)</startXZ>
+            <endXZ>(-1.5938, 0.9563)</endXZ>
+            <radius>0.360</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>fore_leg_lower_left</boneId>
+            <startXZ>(-1.5938, 0.9563)</startXZ>
+            <endXZ>(-1.7930, 1.3148)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>fore_paw_left</boneId>
+            <startXZ>(-1.7930, 1.3148)</startXZ>
+            <endXZ>(-1.8727, 2.1516)</endXZ>
+            <radius>0.360</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+        </capsules>
+      </li>
+      <li>
+        <meshId>Foreleg_Right</meshId>
+        <texPath>Things/Pawn/Giant/Valstrax/Skinned/Foreleg_Right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/Skinned/Foreleg_Right_Sil</silhouetteTexPath>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <anchorBoneId>thorax_core</anchorBoneId>
+        <worldMinXZ>(0.82500, -0.24375)</worldMinXZ>
+        <worldMaxXZ>(2.64375, 2.36250)</worldMaxXZ>
+        <layerOffset>0.50</layerOffset>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <alphaThreshold>12</alphaThreshold>
+        <subdivisionsX>14</subdivisionsX>
+        <subdivisionsY>16</subdivisionsY>
+        <maxInfluences>4</maxInfluences>
+        <cullSeveredBoneTriangles>true</cullSeveredBoneTriangles>
+        <suppressMemberBoneSprites>true</suppressMemberBoneSprites>
+        <memberBoneIds>
+          <li>fore_leg_upper_right</li>
+          <li>fore_leg_lower_right</li>
+          <li>fore_paw_right</li>
+        </memberBoneIds>
+        <capsules>
+          <li>
+            <boneId>thorax_core</boneId>
+            <groupId>_fore_anchor_right</groupId>
+            <startXZ>(0.5500, 0.4500)</startXZ>
+            <endXZ>(1.1500, -0.2000)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.20</weightMultiplier>
+          </li>
+          <li>
+            <boneId>fore_leg_upper_right</boneId>
+            <startXZ>(1.2352, 0.3984)</startXZ>
+            <endXZ>(1.5938, 0.9563)</endXZ>
+            <radius>0.360</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>fore_leg_lower_right</boneId>
+            <startXZ>(1.5938, 0.9563)</startXZ>
+            <endXZ>(1.7930, 1.3148)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>fore_paw_right</boneId>
+            <startXZ>(1.7930, 1.3148)</startXZ>
+            <endXZ>(1.8727, 2.1516)</endXZ>
+            <radius>0.360</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+        </capsules>
+      </li>
+      <li>
+        <meshId>Hindleg_Left</meshId>
+        <texPath>Things/Pawn/Giant/Valstrax/Skinned/Hindleg_Left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/Skinned/Hindleg_Left_Sil</silhouetteTexPath>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <anchorBoneId>pelvis</anchorBoneId>
+        <worldMinXZ>(-1.91250, -5.90625)</worldMinXZ>
+        <worldMaxXZ>(-0.39375, -2.30625)</worldMaxXZ>
+        <layerOffset>0.60</layerOffset>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <alphaThreshold>12</alphaThreshold>
+        <subdivisionsX>14</subdivisionsX>
+        <subdivisionsY>16</subdivisionsY>
+        <maxInfluences>4</maxInfluences>
+        <cullSeveredBoneTriangles>true</cullSeveredBoneTriangles>
+        <suppressMemberBoneSprites>true</suppressMemberBoneSprites>
+        <memberBoneIds>
+          <li>thigh_left</li>
+          <li>shin_left</li>
+          <li>ankle_left</li>
+          <li>hind_paw_left</li>
+        </memberBoneIds>
+        <capsules>
+          <li>
+            <boneId>pelvis</boneId>
+            <groupId>_hip_anchor_left</groupId>
+            <startXZ>(-0.3200, -3.0266)</startXZ>
+            <endXZ>(-0.8500, -3.6766)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.18</weightMultiplier>
+          </li>
+          <li>
+            <boneId>thigh_left</boneId>
+            <startXZ>(-0.8766, -2.7066)</startXZ>
+            <endXZ>(-0.9961, -3.9445)</endXZ>
+            <radius>0.400</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>shin_left</boneId>
+            <startXZ>(-0.9961, -3.9445)</startXZ>
+            <endXZ>(-1.1156, -4.6219)</endXZ>
+            <radius>0.360</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>ankle_left</boneId>
+            <startXZ>(-1.1156, -4.6219)</startXZ>
+            <endXZ>(-1.3148, -5.1398)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>hind_paw_left</boneId>
+            <startXZ>(-1.3148, -5.1398)</startXZ>
+            <endXZ>(-1.3148, -5.5781)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+        </capsules>
+      </li>
+      <li>
+        <meshId>Hindleg_Right</meshId>
+        <texPath>Things/Pawn/Giant/Valstrax/Skinned/Hindleg_Right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/Skinned/Hindleg_Right_Sil</silhouetteTexPath>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <anchorBoneId>pelvis</anchorBoneId>
+        <worldMinXZ>(0.39375, -5.90625)</worldMinXZ>
+        <worldMaxXZ>(1.91250, -2.30625)</worldMaxXZ>
+        <layerOffset>0.60</layerOffset>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <alphaThreshold>12</alphaThreshold>
+        <subdivisionsX>14</subdivisionsX>
+        <subdivisionsY>16</subdivisionsY>
+        <maxInfluences>4</maxInfluences>
+        <cullSeveredBoneTriangles>true</cullSeveredBoneTriangles>
+        <suppressMemberBoneSprites>true</suppressMemberBoneSprites>
+        <memberBoneIds>
+          <li>thigh_right</li>
+          <li>shin_right</li>
+          <li>ankle_right</li>
+          <li>hind_paw_right</li>
+        </memberBoneIds>
+        <capsules>
+          <li>
+            <boneId>pelvis</boneId>
+            <groupId>_hip_anchor_right</groupId>
+            <startXZ>(0.3200, -3.0266)</startXZ>
+            <endXZ>(0.8500, -3.6766)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.18</weightMultiplier>
+          </li>
+          <li>
+            <boneId>thigh_right</boneId>
+            <startXZ>(0.8766, -2.7066)</startXZ>
+            <endXZ>(0.9961, -3.9445)</endXZ>
+            <radius>0.400</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>shin_right</boneId>
+            <startXZ>(0.9961, -3.9445)</startXZ>
+            <endXZ>(1.1156, -4.6219)</endXZ>
+            <radius>0.360</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>ankle_right</boneId>
+            <startXZ>(1.1156, -4.6219)</startXZ>
+            <endXZ>(1.3148, -5.1398)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>hind_paw_right</boneId>
+            <startXZ>(1.3148, -5.1398)</startXZ>
+            <endXZ>(1.3148, -5.5781)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+        </capsules>
+      </li>
+      <li>
+        <meshId>Dorsal_Body</meshId>
+        <texPath>Things/Pawn/Giant/Valstrax/Skinned/Dorsal_Body</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/Skinned/Dorsal_Body_Sil</silhouetteTexPath>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <anchorBoneId>thorax_core</anchorBoneId>
+        <worldMinXZ>(-2.23125, -13.70625)</worldMinXZ>
+        <worldMaxXZ>(2.23125, 5.47500)</worldMaxXZ>
+        <layerOffset>2.80</layerOffset>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <alphaThreshold>12</alphaThreshold>
+        <subdivisionsX>17</subdivisionsX>
+        <subdivisionsY>79</subdivisionsY>
+        <maxInfluences>4</maxInfluences>
+        <cullSeveredBoneTriangles>true</cullSeveredBoneTriangles>
+        <suppressMemberBoneSprites>true</suppressMemberBoneSprites>
+        <memberBoneIds>
+          <li>thorax_core</li>
+          <li>neck_base</li>
+          <li>neck_mid</li>
+          <li>neck_upper</li>
+          <li>skull</li>
+          <li>crest_left</li>
+          <li>crest_right</li>
+          <li>thorax_rear</li>
+          <li>lumbar</li>
+          <li>pelvis</li>
+          <li>sacrum</li>
+          <li>tail_seg1</li>
+          <li>tail_seg2</li>
+          <li>tail_seg3</li>
+          <li>tail_seg4</li>
+          <li>tail_seg5</li>
+          <li>tail_spear_base</li>
+          <li>tail_spear_head</li>
+        </memberBoneIds>
+        <capsules>
+          <li>
+            <boneId>thorax_core</boneId>
+            <startXZ>(0.0000, 1.1000)</startXZ>
+            <endXZ>(0.0000, -0.9500)</endXZ>
+            <radius>0.520</radius>
+            <weightMultiplier>1.05</weightMultiplier>
+          </li>
+          <li>
+            <boneId>neck_base</boneId>
+            <startXZ>(0.0000, 1.2750)</startXZ>
+            <endXZ>(0.0000, 1.9922)</endXZ>
+            <radius>0.360</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>neck_mid</boneId>
+            <startXZ>(0.0000, 1.9922)</startXZ>
+            <endXZ>(0.0000, 2.5898)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>neck_upper</boneId>
+            <startXZ>(0.0000, 2.5898)</startXZ>
+            <endXZ>(0.0000, 3.1875)</endXZ>
+            <radius>0.320</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>skull</boneId>
+            <startXZ>(0.0000, 3.1875)</startXZ>
+            <endXZ>(0.0000, 5.1398)</endXZ>
+            <radius>0.360</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>crest_left</boneId>
+            <startXZ>(-0.5578, 3.5063)</startXZ>
+            <endXZ>(-0.9562, 2.5898)</endXZ>
+            <radius>0.240</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>crest_right</boneId>
+            <startXZ>(0.5578, 3.5063)</startXZ>
+            <endXZ>(0.9562, 2.5898)</endXZ>
+            <radius>0.240</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>thorax_rear</boneId>
+            <startXZ>(0.0000, -1.2352)</startXZ>
+            <endXZ>(0.0000, -2.2313)</endXZ>
+            <radius>0.420</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>lumbar</boneId>
+            <startXZ>(0.0000, -2.2313)</startXZ>
+            <endXZ>(0.0000, -3.2273)</endXZ>
+            <radius>0.420</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>pelvis</boneId>
+            <startXZ>(0.0000, -3.2273)</startXZ>
+            <endXZ>(0.0000, -4.5820)</endXZ>
+            <radius>0.460</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>sacrum</boneId>
+            <startXZ>(0.0000, -4.5820)</startXZ>
+            <endXZ>(0.0000, -6.1359)</endXZ>
+            <radius>0.440</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>tail_seg1</boneId>
+            <startXZ>(0.0000, -6.1359)</startXZ>
+            <endXZ>(0.0000, -7.1719)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>tail_seg2</boneId>
+            <startXZ>(0.0000, -7.1719)</startXZ>
+            <endXZ>(0.0000, -8.1281)</endXZ>
+            <radius>0.300</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>tail_seg3</boneId>
+            <startXZ>(0.0000, -8.1281)</startXZ>
+            <endXZ>(0.0000, -9.0844)</endXZ>
+            <radius>0.280</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>tail_seg4</boneId>
+            <startXZ>(0.0000, -9.0844)</startXZ>
+            <endXZ>(0.0000, -9.9609)</endXZ>
+            <radius>0.280</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>tail_seg5</boneId>
+            <startXZ>(0.0000, -9.9609)</startXZ>
+            <endXZ>(0.0000, -10.6781)</endXZ>
+            <radius>0.280</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>tail_spear_base</boneId>
+            <startXZ>(0.0000, -10.6781)</startXZ>
+            <endXZ>(0.0000, -11.5547)</endXZ>
+            <radius>0.340</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+          <li>
+            <boneId>tail_spear_head</boneId>
+            <startXZ>(0.0000, -11.5547)</startXZ>
+            <endXZ>(0.0000, -13.3875)</endXZ>
+            <radius>0.440</radius>
+            <weightMultiplier>1.00</weightMultiplier>
+          </li>
+        </capsules>
+      </li>
+      <li>
+        <meshId>Wing_Lances_Left</meshId>
+        <texPath>Things/Pawn/Giant/Valstrax/Skinned/Wing_Lances_Left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/Skinned/Wing_Lances_Left_Sil</silhouetteTexPath>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <anchorBoneId>wing_forearm_left</anchorBoneId>
+        <worldMinXZ>(-9.73125, -7.50000)</worldMinXZ>
+        <worldMaxXZ>(-1.96875, 2.25000)</worldMaxXZ>
+        <layerOffset>4.60</layerOffset>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <alphaThreshold>12</alphaThreshold>
+        <subdivisionsX>30</subdivisionsX>
+        <subdivisionsY>40</subdivisionsY>
+        <maxInfluences>4</maxInfluences>
+        <cullSeveredBoneTriangles>true</cullSeveredBoneTriangles>
+        <suppressMemberBoneSprites>true</suppressMemberBoneSprites>
+        <memberBoneIds>
+          <li>wing_lance_outer_left</li>
+          <li>wing_lance_mid_left</li>
+          <li>wing_lance_inner_left</li>
+        </memberBoneIds>
+        <capsules>
+          <li>
+            <boneId>wing_forearm_left</boneId>
+            <groupId>_wrist_bridge_left</groupId>
+            <startXZ>(-2.9484, -1.0758)</startXZ>
+            <endXZ>(-3.7453, 1.7930)</endXZ>
+            <radius>0.420</radius>
+            <weightMultiplier>1.15</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_lance_outer_left</boneId>
+            <startXZ>(-4.3031, 1.5938)</startXZ>
+            <endXZ>(-9.3832, -6.8133)</endXZ>
+            <radius>0.460</radius>
+            <weightMultiplier>1.05</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_lance_mid_left</boneId>
+            <startXZ>(-3.9445, 1.2750)</startXZ>
+            <endXZ>(-5.6180, -6.4547)</endXZ>
+            <radius>0.460</radius>
+            <weightMultiplier>1.05</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_lance_inner_left</boneId>
+            <startXZ>(-3.2672, -1.0359)</startXZ>
+            <endXZ>(-3.0281, -4.3828)</endXZ>
+            <radius>0.440</radius>
+            <weightMultiplier>1.05</weightMultiplier>
+          </li>
+        </capsules>
+      </li>
+      <li>
+        <meshId>Wing_Lances_Right</meshId>
+        <texPath>Things/Pawn/Giant/Valstrax/Skinned/Wing_Lances_Right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/Skinned/Wing_Lances_Right_Sil</silhouetteTexPath>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <anchorBoneId>wing_forearm_right</anchorBoneId>
+        <worldMinXZ>(1.96875, -7.50000)</worldMinXZ>
+        <worldMaxXZ>(9.73125, 2.25000)</worldMaxXZ>
+        <layerOffset>4.60</layerOffset>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <alphaThreshold>12</alphaThreshold>
+        <subdivisionsX>30</subdivisionsX>
+        <subdivisionsY>40</subdivisionsY>
+        <maxInfluences>4</maxInfluences>
+        <cullSeveredBoneTriangles>true</cullSeveredBoneTriangles>
+        <suppressMemberBoneSprites>true</suppressMemberBoneSprites>
+        <memberBoneIds>
+          <li>wing_lance_outer_right</li>
+          <li>wing_lance_mid_right</li>
+          <li>wing_lance_inner_right</li>
+        </memberBoneIds>
+        <capsules>
+          <li>
+            <boneId>wing_forearm_right</boneId>
+            <groupId>_wrist_bridge_right</groupId>
+            <startXZ>(2.9484, -1.0758)</startXZ>
+            <endXZ>(3.7453, 1.7930)</endXZ>
+            <radius>0.420</radius>
+            <weightMultiplier>1.15</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_lance_outer_right</boneId>
+            <startXZ>(4.3031, 1.5938)</startXZ>
+            <endXZ>(9.3832, -6.8133)</endXZ>
+            <radius>0.460</radius>
+            <weightMultiplier>1.05</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_lance_mid_right</boneId>
+            <startXZ>(3.9445, 1.2750)</startXZ>
+            <endXZ>(5.6180, -6.4547)</endXZ>
+            <radius>0.460</radius>
+            <weightMultiplier>1.05</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_lance_inner_right</boneId>
+            <startXZ>(3.2672, -1.0359)</startXZ>
+            <endXZ>(3.0281, -4.3828)</endXZ>
+            <radius>0.440</radius>
+            <weightMultiplier>1.05</weightMultiplier>
+          </li>
+        </capsules>
+      </li>
+      <li>
+        <meshId>Wing_Arm_Left</meshId>
+        <texPath>Things/Pawn/Giant/Valstrax/Skinned/Wing_Arm_Left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/Skinned/Wing_Arm_Left_Sil</silhouetteTexPath>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <anchorBoneId>wing_forearm_left</anchorBoneId>
+        <worldMinXZ>(-4.87500, -1.81875)</worldMinXZ>
+        <worldMaxXZ>(-0.39375, 4.06875)</worldMaxXZ>
+        <layerOffset>5.80</layerOffset>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <alphaThreshold>12</alphaThreshold>
+        <subdivisionsX>17</subdivisionsX>
+        <subdivisionsY>24</subdivisionsY>
+        <maxInfluences>4</maxInfluences>
+        <cullSeveredBoneTriangles>true</cullSeveredBoneTriangles>
+        <suppressMemberBoneSprites>true</suppressMemberBoneSprites>
+        <memberBoneIds>
+          <li>wing_shoulder_left</li>
+          <li>wing_humerus_left</li>
+          <li>wing_forearm_left</li>
+          <li>wing_prow_left</li>
+        </memberBoneIds>
+        <capsules>
+          <li>
+            <boneId>thorax_core</boneId>
+            <groupId>_thorax_wing_anchor_left</groupId>
+            <startXZ>(-0.7200, 0.7500)</startXZ>
+            <endXZ>(-0.8500, -0.5500)</endXZ>
+            <radius>0.460</radius>
+            <weightMultiplier>2.50</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_shoulder_left</boneId>
+            <startXZ>(-1.1953, 0.1992)</startXZ>
+            <endXZ>(-2.1117, -0.6375)</endXZ>
+            <radius>0.440</radius>
+            <weightMultiplier>1.08</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_humerus_left</boneId>
+            <startXZ>(-2.1117, -0.6375)</startXZ>
+            <endXZ>(-2.9484, -1.0758)</endXZ>
+            <radius>0.460</radius>
+            <weightMultiplier>1.10</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_forearm_left</boneId>
+            <startXZ>(-2.9484, -1.0758)</startXZ>
+            <endXZ>(-3.7453, 1.7930)</endXZ>
+            <radius>0.460</radius>
+            <weightMultiplier>1.12</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_prow_left</boneId>
+            <startXZ>(-3.7453, 1.7930)</startXZ>
+            <endXZ>(-1.9523, 3.7852)</endXZ>
+            <radius>0.440</radius>
+            <weightMultiplier>1.15</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_prow_left</boneId>
+            <startXZ>(-3.7453, 1.7930)</startXZ>
+            <endXZ>(-4.4625, 1.4344)</endXZ>
+            <radius>0.420</radius>
+            <weightMultiplier>1.10</weightMultiplier>
+          </li>
+        </capsules>
+      </li>
+      <li>
+        <meshId>Wing_Arm_Right</meshId>
+        <texPath>Things/Pawn/Giant/Valstrax/Skinned/Wing_Arm_Right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/Skinned/Wing_Arm_Right_Sil</silhouetteTexPath>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <anchorBoneId>wing_forearm_right</anchorBoneId>
+        <worldMinXZ>(0.39375, -1.81875)</worldMinXZ>
+        <worldMaxXZ>(4.87500, 4.06875)</worldMaxXZ>
+        <layerOffset>5.80</layerOffset>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <alphaThreshold>12</alphaThreshold>
+        <subdivisionsX>17</subdivisionsX>
+        <subdivisionsY>24</subdivisionsY>
+        <maxInfluences>4</maxInfluences>
+        <cullSeveredBoneTriangles>true</cullSeveredBoneTriangles>
+        <suppressMemberBoneSprites>true</suppressMemberBoneSprites>
+        <memberBoneIds>
+          <li>wing_shoulder_right</li>
+          <li>wing_humerus_right</li>
+          <li>wing_forearm_right</li>
+          <li>wing_prow_right</li>
+        </memberBoneIds>
+        <capsules>
+          <li>
+            <boneId>thorax_core</boneId>
+            <groupId>_thorax_wing_anchor_right</groupId>
+            <startXZ>(0.7200, 0.7500)</startXZ>
+            <endXZ>(0.8500, -0.5500)</endXZ>
+            <radius>0.460</radius>
+            <weightMultiplier>2.50</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_shoulder_right</boneId>
+            <startXZ>(1.1953, 0.1992)</startXZ>
+            <endXZ>(2.1117, -0.6375)</endXZ>
+            <radius>0.440</radius>
+            <weightMultiplier>1.08</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_humerus_right</boneId>
+            <startXZ>(2.1117, -0.6375)</startXZ>
+            <endXZ>(2.9484, -1.0758)</endXZ>
+            <radius>0.460</radius>
+            <weightMultiplier>1.10</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_forearm_right</boneId>
+            <startXZ>(2.9484, -1.0758)</startXZ>
+            <endXZ>(3.7453, 1.7930)</endXZ>
+            <radius>0.460</radius>
+            <weightMultiplier>1.12</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_prow_right</boneId>
+            <startXZ>(3.7453, 1.7930)</startXZ>
+            <endXZ>(1.9523, 3.7852)</endXZ>
+            <radius>0.440</radius>
+            <weightMultiplier>1.15</weightMultiplier>
+          </li>
+          <li>
+            <boneId>wing_prow_right</boneId>
+            <startXZ>(3.7453, 1.7930)</startXZ>
+            <endXZ>(4.4625, 1.4344)</endXZ>
+            <radius>0.420</radius>
+            <weightMultiplier>1.10</weightMultiplier>
+          </li>
+        </capsules>
+      </li>
+    </skinnedMeshes>
+    <nodes>
+      <li>
+        <nodeId>thorax_core</nodeId>
+        <isCoronalFlapHinge>true</isCoronalFlapHinge>
+        <sagittalDropCells>0.35</sagittalDropCells>
+        <label>thorax core</label>
+        <texPath>Things/Pawn/Giant/Valstrax/thorax_core</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/thorax_core_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 257.00)</pivotPixel>
+        <layerOffset>4.00</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>thorax core</linkedBodyPartCustomLabel>
+        <hideWhenMissing>false</hideWhenMissing>
+        <damageMultiplier>0.70</damageMultiplier>
+        <armorMultiplier>1.38</armorMultiplier>
+        <crewSeats>
+          <li>
+            <seatId>SaddleLead</seatId>
+            <localOffset>(0, 0.26)</localOffset>
+            <layerOffset>8.2</layerOffset>
+            <drawScale>1.0</drawScale>
+            <renderOccupant>true</renderOccupant>
+            <renderAboveAllParts>true</renderAboveAllParts>
+          </li>
+        </crewSeats>
+      </li>
+      <li>
+        <nodeId>neck_base</nodeId>
+        <label>neck base</label>
+        <parentId>thorax_core</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/neck_base</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/neck_base_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 275.00)</pivotPixel>
+        <parentSocketPixel>(256.00, 189.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.30</sagittalDropCells>
+        <layerOffset>3.20</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>neck base</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <damageMultiplier>0.85</damageMultiplier>
+        <armorMultiplier>1.18</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>neck_mid</nodeId>
+        <label>mid neck</label>
+        <parentId>neck_base</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/neck_mid</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/neck_mid_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 271.75)</pivotPixel>
+        <parentSocketPixel>(256.00, 236.75)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.28</sagittalDropCells>
+        <layerOffset>4.00</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>mid neck</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.85</damageMultiplier>
+        <armorMultiplier>1.16</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>neck_upper</nodeId>
+        <label>upper neck</label>
+        <parentId>neck_mid</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/neck_upper</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/neck_upper_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 271.88)</pivotPixel>
+        <parentSocketPixel>(256.00, 239.88)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.26</sagittalDropCells>
+        <layerOffset>4.80</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>upper neck</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.88</damageMultiplier>
+        <armorMultiplier>1.12</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>skull</nodeId>
+        <label>falcon skull</label>
+        <parentId>neck_upper</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/skull</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/skull_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 301.00)</pivotPixel>
+        <parentSocketPixel>(256.00, 240.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.16</sagittalDropCells>
+        <layerOffset>5.60</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Skull</linkedBodyPart>
+        <linkedBodyPartCustomLabel>falcon skull</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.94</damageMultiplier>
+        <armorMultiplier>1.32</armorMultiplier>
+        <partAttacks>
+          <li>
+            <attackId>valstrax_fierce_bite</attackId>
+            <label>bite</label>
+            <kind>Melee</kind>
+            <damageDef>Bite</damageDef>
+            <power>35</power>
+            <armorPenetration>0.50</armorPenetration>
+            <warmupTime>0.34</warmupTime>
+            <cooldownTime>1.60</cooldownTime>
+            <rangeOriginBoneId>neck_base</rangeOriginBoneId>
+            <range>5.5</range>
+            <sectorCenterDeg>0</sectorCenterDeg>
+            <sectorHalfAngleDeg>62</sectorHalfAngleDeg>
+            <strikePixel>(256, 172)</strikePixel>
+            <cleaveRadius>2.1</cleaveRadius>
+            <cleaveDamageFactor>0.60</cleaveDamageFactor>
+            <knockbackDistance>1.2</knockbackDistance>
+            <stunTicks>20</stunTicks>
+            <selectionWeight>1.85</selectionWeight>
+            <attackAnim>GCF_Anim_Valstrax_FierceBite</attackAnim>
+            <soundHitPawn>GCF_Sound_Valstrax_WingSlashHit</soundHitPawn>
+          </li>
+        </partAttacks>
+      </li>
+      <li>
+        <nodeId>crest_left</nodeId>
+        <label>left cranial crest</label>
+        <parentId>skull</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/crest_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/crest_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(257.25, 236.00)</pivotPixel>
+        <parentSocketPixel>(226.25, 284.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>4.80</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Crest</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left cranial crest</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>1.28</damageMultiplier>
+        <armorMultiplier>0.88</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>crest_right</nodeId>
+        <label>right cranial crest</label>
+        <parentId>skull</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/crest_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/crest_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(254.75, 236.00)</pivotPixel>
+        <parentSocketPixel>(285.75, 284.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>4.80</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Crest</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right cranial crest</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>1.28</damageMultiplier>
+        <armorMultiplier>0.88</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>thorax_rear</nodeId>
+        <label>rear thorax</label>
+        <parentId>thorax_core</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/thorax_rear</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/thorax_rear_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 228.88)</pivotPixel>
+        <parentSocketPixel>(256.00, 322.88)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>3.20</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>rear thorax</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <damageMultiplier>0.80</damageMultiplier>
+        <armorMultiplier>1.28</armorMultiplier>
+        <crewSeats>
+          <li>
+            <seatId>SaddleMid</seatId>
+            <localOffset>(0, -0.10)</localOffset>
+            <layerOffset>8.2</layerOffset>
+            <drawScale>1.0</drawScale>
+            <renderOccupant>true</renderOccupant>
+            <renderAboveAllParts>true</renderAboveAllParts>
+          </li>
+          <li>
+            <seatId>SaddleAft</seatId>
+            <localOffset>(0, -1.05)</localOffset>
+            <layerOffset>8.2</layerOffset>
+            <drawScale>1.0</drawScale>
+            <renderOccupant>true</renderOccupant>
+            <renderAboveAllParts>true</renderAboveAllParts>
+          </li>
+        </crewSeats>
+      </li>
+      <li>
+        <nodeId>lumbar</nodeId>
+        <label>lumbar spine</label>
+        <parentId>thorax_rear</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/lumbar</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/lumbar_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 230.00)</pivotPixel>
+        <parentSocketPixel>(256.00, 282.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>2.40</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>lumbar spine</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <damageMultiplier>0.84</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>pelvis</nodeId>
+        <label>pelvic girdle</label>
+        <parentId>lumbar</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/pelvis</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/pelvis_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 220.12)</pivotPixel>
+        <parentSocketPixel>(256.00, 283.12)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>1.60</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>pelvic girdle</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <damageMultiplier>0.85</damageMultiplier>
+        <armorMultiplier>1.20</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>sacrum</nodeId>
+        <label>sacral plate</label>
+        <parentId>pelvis</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/sacrum</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/sacrum_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 201.38)</pivotPixel>
+        <parentSocketPixel>(256.00, 292.38)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>0.80</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>sacral plate</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.88</damageMultiplier>
+        <armorMultiplier>1.16</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>tail_seg1</nodeId>
+        <label>tail segment 1</label>
+        <parentId>sacrum</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/tail_seg1</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/tail_seg1_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 228.25)</pivotPixel>
+        <parentSocketPixel>(256.00, 284.25)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>0.20</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>tail segment 1</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.94</damageMultiplier>
+        <armorMultiplier>1.08</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>tail_seg2</nodeId>
+        <label>tail segment 2</label>
+        <parentId>tail_seg1</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/tail_seg2</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/tail_seg2_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 230.50)</pivotPixel>
+        <parentSocketPixel>(256.00, 283.50)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>-0.40</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>tail segment 2</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.95</damageMultiplier>
+        <armorMultiplier>1.06</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>tail_seg3</nodeId>
+        <label>tail segment 3</label>
+        <parentId>tail_seg2</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/tail_seg3</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/tail_seg3_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 230.50)</pivotPixel>
+        <parentSocketPixel>(256.00, 281.50)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>-1.00</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>tail segment 3</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>1.00</damageMultiplier>
+        <armorMultiplier>1.00</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>tail_seg4</nodeId>
+        <label>tail segment 4</label>
+        <parentId>tail_seg3</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/tail_seg4</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/tail_seg4_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 232.50)</pivotPixel>
+        <parentSocketPixel>(256.00, 281.50)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>-1.60</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>tail segment 4</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>1.00</damageMultiplier>
+        <armorMultiplier>1.00</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>tail_seg5</nodeId>
+        <label>tail segment 5</label>
+        <parentId>tail_seg4</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/tail_seg5</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/tail_seg5_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 237.25)</pivotPixel>
+        <parentSocketPixel>(256.00, 279.25)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>-2.20</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+        <linkedBodyPartCustomLabel>tail segment 5</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>1.04</damageMultiplier>
+        <armorMultiplier>0.96</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>tail_spear_base</nodeId>
+        <label>tail spear base</label>
+        <parentId>tail_seg5</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/tail_spear_base</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/tail_spear_base_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 232.50)</pivotPixel>
+        <parentSocketPixel>(256.00, 275.50)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>-1.40</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_TailSpear</linkedBodyPart>
+        <linkedBodyPartCustomLabel>tail spear base</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>1.25</damageMultiplier>
+        <armorMultiplier>0.90</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>tail_spear_head</nodeId>
+        <label>trident tail spear</label>
+        <parentId>tail_spear_base</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/tail_spear_head</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/tail_spear_head_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.00, 215.25)</pivotPixel>
+        <parentSocketPixel>(256.00, 279.25)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>-0.60</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_TailSpear</linkedBodyPart>
+        <linkedBodyPartCustomLabel>trident tail spear</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>1.28</damageMultiplier>
+        <armorMultiplier>0.88</armorMultiplier>
+        <partAttacks>
+          <li>
+            <attackId>valstrax_tail_spear_sweep</attackId>
+            <label>tail sweep</label>
+            <kind>Melee</kind>
+            <independentOverlay>true</independentOverlay>
+            <damageDef>Cut</damageDef>
+            <power>24</power>
+            <armorPenetration>0.48</armorPenetration>
+            <warmupTime>0.44</warmupTime>
+            <cooldownTime>2.50</cooldownTime>
+            <rangeOriginBoneId>sacrum</rangeOriginBoneId>
+            <range>8.8</range>
+            <sectorCenterDeg>180</sectorCenterDeg>
+            <sectorHalfAngleDeg>115</sectorHalfAngleDeg>
+            <strikePixel>(256, 312)</strikePixel>
+            <cleaveRadius>3.1</cleaveRadius>
+            <cleaveDamageFactor>0.68</cleaveDamageFactor>
+            <knockbackDistance>1.8</knockbackDistance>
+            <burstShotCount>2</burstShotCount>
+            <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+            <stunTicks>24</stunTicks>
+            <canStrikeGroundWhileFlying>true</canStrikeGroundWhileFlying>
+            <selectionWeight>1.05</selectionWeight>
+            <attackAnim>GCF_Anim_Valstrax_TailSpearSweep</attackAnim>
+            <soundHitPawn>GCF_Sound_Valstrax_WingSlashHit</soundHitPawn>
+          </li>
+        </partAttacks>
+      </li>
+      <li>
+        <nodeId>fore_leg_upper_left</nodeId>
+        <label>left upper foreleg</label>
+        <parentId>thorax_core</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/fore_leg_upper_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/fore_leg_upper_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(270.12, 269.75)</pivotPixel>
+        <parentSocketPixel>(190.12, 235.75)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.62</sagittalDropCells>
+        <layerOffset>1.60</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Foreleg</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left upper foreleg</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.72</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>fore_leg_lower_left</nodeId>
+        <label>left forearm</label>
+        <parentId>fore_leg_upper_left</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/fore_leg_lower_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/fore_leg_lower_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(265.00, 266.00)</pivotPixel>
+        <parentSocketPixel>(251.00, 240.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.50</sagittalDropCells>
+        <layerOffset>0.80</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Foreleg</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left forearm</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.72</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>fore_paw_left</nodeId>
+        <label>left forepaw</label>
+        <parentId>fore_leg_lower_left</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/fore_paw_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/fore_paw_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(256.38, 267.88)</pivotPixel>
+        <parentSocketPixel>(254.38, 246.88)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.34</sagittalDropCells>
+        <layerOffset>0.00</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_ForeTalon</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left forepaw</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>1.18</damageMultiplier>
+        <armorMultiplier>0.94</armorMultiplier>
+        <partAttacks>
+          <li>
+            <attackId>valstrax_claw_slash_left</attackId>
+            <label>left foreleg claw</label>
+            <kind>Melee</kind>
+            <damageDef>Cut</damageDef>
+            <power>28</power>
+            <armorPenetration>0.46</armorPenetration>
+            <warmupTime>0.36</warmupTime>
+            <cooldownTime>1.70</cooldownTime>
+            <rangeOriginBoneId>thorax_rear</rangeOriginBoneId>
+            <range>6.0</range>
+            <sectorCenterDeg>-26</sectorCenterDeg>
+            <sectorHalfAngleDeg>70</sectorHalfAngleDeg>
+            <strikePixel>(248, 184)</strikePixel>
+            <cleaveRadius>2.5</cleaveRadius>
+            <cleaveDamageFactor>0.65</cleaveDamageFactor>
+            <knockbackDistance>1.3</knockbackDistance>
+            <stunTicks>18</stunTicks>
+            <selectionWeight>1.35</selectionWeight>
+            <attackAnim>GCF_Anim_Valstrax_ClawSlashLeft</attackAnim>
+            <soundHitPawn>GCF_Sound_Valstrax_WingSlashHit</soundHitPawn>
+          </li>
+        </partAttacks>
+      </li>
+      <li>
+        <nodeId>fore_leg_upper_right</nodeId>
+        <label>right upper foreleg</label>
+        <parentId>thorax_core</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/fore_leg_upper_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/fore_leg_upper_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(241.88, 269.75)</pivotPixel>
+        <parentSocketPixel>(321.88, 235.75)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.62</sagittalDropCells>
+        <layerOffset>1.60</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Foreleg</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right upper foreleg</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.72</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>fore_leg_lower_right</nodeId>
+        <label>right forearm</label>
+        <parentId>fore_leg_upper_right</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/fore_leg_lower_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/fore_leg_lower_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(247.00, 266.00)</pivotPixel>
+        <parentSocketPixel>(261.00, 240.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.50</sagittalDropCells>
+        <layerOffset>0.80</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Foreleg</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right forearm</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.72</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>fore_paw_right</nodeId>
+        <label>right forepaw</label>
+        <parentId>fore_leg_lower_right</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/fore_paw_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/fore_paw_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(255.62, 267.88)</pivotPixel>
+        <parentSocketPixel>(257.62, 246.88)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.34</sagittalDropCells>
+        <layerOffset>0.00</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_ForeTalon</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right forepaw</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>1.18</damageMultiplier>
+        <armorMultiplier>0.94</armorMultiplier>
+        <partAttacks>
+          <li>
+            <attackId>valstrax_claw_slash_right</attackId>
+            <label>right foreleg claw</label>
+            <kind>Melee</kind>
+            <damageDef>Cut</damageDef>
+            <power>28</power>
+            <armorPenetration>0.46</armorPenetration>
+            <warmupTime>0.36</warmupTime>
+            <cooldownTime>1.70</cooldownTime>
+            <rangeOriginBoneId>thorax_rear</rangeOriginBoneId>
+            <range>6.0</range>
+            <sectorCenterDeg>26</sectorCenterDeg>
+            <sectorHalfAngleDeg>70</sectorHalfAngleDeg>
+            <strikePixel>(264, 184)</strikePixel>
+            <cleaveRadius>2.5</cleaveRadius>
+            <cleaveDamageFactor>0.65</cleaveDamageFactor>
+            <knockbackDistance>1.3</knockbackDistance>
+            <stunTicks>18</stunTicks>
+            <selectionWeight>1.35</selectionWeight>
+            <attackAnim>GCF_Anim_Valstrax_ClawSlashRight</attackAnim>
+            <soundHitPawn>GCF_Sound_Valstrax_WingSlashHit</soundHitPawn>
+          </li>
+        </partAttacks>
+      </li>
+      <li>
+        <nodeId>thigh_left</nodeId>
+        <label>left thigh</label>
+        <parentId>pelvis</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/thigh_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/thigh_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(263.25, 255.75)</pivotPixel>
+        <parentSocketPixel>(209.25, 230.75)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.46</sagittalDropCells>
+        <layerOffset>0.80</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Hindleg</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left thigh</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.72</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>shin_left</nodeId>
+        <label>left shin</label>
+        <parentId>thigh_left</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/shin_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/shin_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(260.88, 237.38)</pivotPixel>
+        <parentSocketPixel>(256.88, 283.38)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.36</sagittalDropCells>
+        <layerOffset>0.00</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Hindleg</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left shin</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.72</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>ankle_left</nodeId>
+        <label>left ankle</label>
+        <parentId>shin_left</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/ankle_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/ankle_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(261.50, 241.50)</pivotPixel>
+        <parentSocketPixel>(254.50, 273.50)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.14</sagittalDropCells>
+        <layerOffset>-0.80</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Hindleg</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left ankle</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.72</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>hind_paw_left</nodeId>
+        <label>left hind paw</label>
+        <parentId>ankle_left</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/hind_paw_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/hind_paw_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(251.88, 252.12)</pivotPixel>
+        <parentSocketPixel>(250.88, 269.12)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.22</sagittalDropCells>
+        <layerOffset>-1.60</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_HindTalon</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left hind paw</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.72</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>thigh_right</nodeId>
+        <label>right thigh</label>
+        <parentId>pelvis</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/thigh_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/thigh_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(248.75, 255.75)</pivotPixel>
+        <parentSocketPixel>(302.75, 230.75)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.46</sagittalDropCells>
+        <layerOffset>0.80</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Hindleg</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right thigh</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.72</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>shin_right</nodeId>
+        <label>right shin</label>
+        <parentId>thigh_right</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/shin_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/shin_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(251.12, 237.38)</pivotPixel>
+        <parentSocketPixel>(255.12, 283.38)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.36</sagittalDropCells>
+        <layerOffset>0.00</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Hindleg</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right shin</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.72</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>ankle_right</nodeId>
+        <label>right ankle</label>
+        <parentId>shin_right</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/ankle_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/ankle_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(250.50, 241.50)</pivotPixel>
+        <parentSocketPixel>(257.50, 273.50)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.14</sagittalDropCells>
+        <layerOffset>-0.80</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_Hindleg</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right ankle</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.72</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>hind_paw_right</nodeId>
+        <label>right hind paw</label>
+        <parentId>ankle_right</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/hind_paw_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/hind_paw_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(260.12, 252.12)</pivotPixel>
+        <parentSocketPixel>(261.12, 269.12)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.22</sagittalDropCells>
+        <layerOffset>-1.60</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_HindTalon</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right hind paw</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.72</damageMultiplier>
+        <armorMultiplier>1.22</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>wing_shoulder_left</nodeId>
+        <label>left wing shoulder</label>
+        <parentId>thorax_core</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_shoulder_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_shoulder_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(276.25, 250.38)</pivotPixel>
+        <parentSocketPixel>(192.25, 246.38)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.56</sagittalDropCells>
+        <isCoronalFlapHinge>true</isCoronalFlapHinge>
+        <baseCoronalFlap>44.0</baseCoronalFlap>
+        <layerOffset>4.80</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_WingArm</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left wing shoulder</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.84</damageMultiplier>
+        <armorMultiplier>1.24</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>wing_humerus_left</nodeId>
+        <label>left wing humerus</label>
+        <parentId>wing_shoulder_left</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_humerus_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_humerus_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(275.38, 259.00)</pivotPixel>
+        <parentSocketPixel>(227.38, 295.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.46</sagittalDropCells>
+        <layerOffset>5.60</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_WingArm</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left wing humerus</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <isFlightLiftPart>true</isFlightLiftPart>
+        <damageMultiplier>0.88</damageMultiplier>
+        <armorMultiplier>1.20</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>wing_forearm_left</nodeId>
+        <label>left wing forearm</label>
+        <parentId>wing_humerus_left</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_forearm_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_forearm_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(290.75, 329.38)</pivotPixel>
+        <parentSocketPixel>(230.75, 282.38)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>6.40</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_WingArm</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left wing forearm</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <isFlightLiftPart>true</isFlightLiftPart>
+        <damageMultiplier>0.90</damageMultiplier>
+        <armorMultiplier>1.18</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>wing_prow_left</nodeId>
+        <label>left spearhead wrist cowl</label>
+        <parentId>wing_forearm_left</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_prow_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_prow_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(226.25, 291.38)</pivotPixel>
+        <parentSocketPixel>(248.25, 176.38)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>7.20</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_WingProw</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left spearhead wrist cowl</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>1.16</damageMultiplier>
+        <armorMultiplier>0.94</armorMultiplier>
+        <partAttacks>
+          <li>
+            <attackId>valstrax_wing_claw_slash_left</attackId>
+            <label>left lancewing sweep</label>
+            <kind>Melee</kind>
+            <damageDef>Cut</damageDef>
+            <power>30</power>
+            <armorPenetration>0.48</armorPenetration>
+            <warmupTime>0.38</warmupTime>
+            <cooldownTime>1.65</cooldownTime>
+            <rangeOriginBoneId>thorax_rear</rangeOriginBoneId>
+            <range>6.8</range>
+            <sectorCenterDeg>-28</sectorCenterDeg>
+            <sectorHalfAngleDeg>72</sectorHalfAngleDeg>
+            <strikePixel>(322, 185)</strikePixel>
+            <cleaveRadius>2.7</cleaveRadius>
+            <cleaveDamageFactor>0.65</cleaveDamageFactor>
+            <knockbackDistance>1.5</knockbackDistance>
+            <stunTicks>20</stunTicks>
+            <selectionWeight>1.65</selectionWeight>
+            <attackAnim>GCF_Anim_Valstrax_WingClawSlashLeft</attackAnim>
+            <soundHitPawn>GCF_Sound_Valstrax_WingSlashHit</soundHitPawn>
+          </li>
+        </partAttacks>
+      </li>
+      <li>
+        <nodeId>wing_lance_outer_left</nodeId>
+        <label>left outer jet lance</label>
+        <parentId>wing_forearm_left</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_lance_outer_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_lance_outer_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(384.50, 32.00)</pivotPixel>
+        <parentSocketPixel>(218.50, 187.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>5.60</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_JetLance</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left outer jet lance</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <isFlightLiftPart>true</isFlightLiftPart>
+        <damageMultiplier>1.26</damageMultiplier>
+        <armorMultiplier>0.88</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>wing_lance_mid_left</nodeId>
+        <label>left middle jet lance</label>
+        <parentId>wing_forearm_left</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_lance_mid_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_lance_mid_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(301.62, 49.00)</pivotPixel>
+        <parentSocketPixel>(237.62, 204.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>5.00</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_JetLance</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left middle jet lance</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <isFlightLiftPart>true</isFlightLiftPart>
+        <damageMultiplier>1.26</damageMultiplier>
+        <armorMultiplier>0.88</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>wing_lance_inner_left</nodeId>
+        <label>left inner jet lance</label>
+        <parentId>wing_forearm_left</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_lance_inner_left</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_lance_inner_left_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(253.75, 173.25)</pivotPixel>
+        <parentSocketPixel>(273.75, 327.25)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>4.40</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_JetLance</linkedBodyPart>
+        <linkedBodyPartCustomLabel>left inner jet lance</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <isFlightLiftPart>true</isFlightLiftPart>
+        <damageMultiplier>1.26</damageMultiplier>
+        <armorMultiplier>0.88</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>wing_shoulder_right</nodeId>
+        <label>right wing shoulder</label>
+        <parentId>thorax_core</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_shoulder_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_shoulder_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(235.75, 250.38)</pivotPixel>
+        <parentSocketPixel>(319.75, 246.38)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.56</sagittalDropCells>
+        <isCoronalFlapHinge>true</isCoronalFlapHinge>
+        <baseCoronalFlap>44.0</baseCoronalFlap>
+        <layerOffset>4.80</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_WingArm</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right wing shoulder</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>0.84</damageMultiplier>
+        <armorMultiplier>1.24</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>wing_humerus_right</nodeId>
+        <label>right wing humerus</label>
+        <parentId>wing_shoulder_right</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_humerus_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_humerus_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(236.62, 259.00)</pivotPixel>
+        <parentSocketPixel>(284.62, 295.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.46</sagittalDropCells>
+        <layerOffset>5.60</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_WingArm</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right wing humerus</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <isFlightLiftPart>true</isFlightLiftPart>
+        <damageMultiplier>0.88</damageMultiplier>
+        <armorMultiplier>1.20</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>wing_forearm_right</nodeId>
+        <label>right wing forearm</label>
+        <parentId>wing_humerus_right</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_forearm_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_forearm_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(221.25, 329.38)</pivotPixel>
+        <parentSocketPixel>(281.25, 282.38)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>6.40</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_WingArm</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right wing forearm</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <isFlightLiftPart>true</isFlightLiftPart>
+        <damageMultiplier>0.90</damageMultiplier>
+        <armorMultiplier>1.18</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>wing_prow_right</nodeId>
+        <label>right spearhead wrist cowl</label>
+        <parentId>wing_forearm_right</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_prow_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_prow_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(285.75, 291.38)</pivotPixel>
+        <parentSocketPixel>(263.75, 176.38)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>7.20</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_WingProw</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right spearhead wrist cowl</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <damageMultiplier>1.16</damageMultiplier>
+        <armorMultiplier>0.94</armorMultiplier>
+        <partAttacks>
+          <li>
+            <attackId>valstrax_wing_claw_slash_right</attackId>
+            <label>right lancewing sweep</label>
+            <kind>Melee</kind>
+            <damageDef>Cut</damageDef>
+            <power>30</power>
+            <armorPenetration>0.48</armorPenetration>
+            <warmupTime>0.38</warmupTime>
+            <cooldownTime>1.65</cooldownTime>
+            <rangeOriginBoneId>thorax_rear</rangeOriginBoneId>
+            <range>6.8</range>
+            <sectorCenterDeg>28</sectorCenterDeg>
+            <sectorHalfAngleDeg>72</sectorHalfAngleDeg>
+            <strikePixel>(190, 185)</strikePixel>
+            <cleaveRadius>2.7</cleaveRadius>
+            <cleaveDamageFactor>0.65</cleaveDamageFactor>
+            <knockbackDistance>1.5</knockbackDistance>
+            <stunTicks>20</stunTicks>
+            <selectionWeight>1.65</selectionWeight>
+            <attackAnim>GCF_Anim_Valstrax_WingClawSlashRight</attackAnim>
+            <soundHitPawn>GCF_Sound_Valstrax_WingSlashHit</soundHitPawn>
+          </li>
+        </partAttacks>
+      </li>
+      <li>
+        <nodeId>wing_lance_outer_right</nodeId>
+        <label>right outer jet lance</label>
+        <parentId>wing_forearm_right</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_lance_outer_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_lance_outer_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(127.50, 32.00)</pivotPixel>
+        <parentSocketPixel>(293.50, 187.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>5.60</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_JetLance</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right outer jet lance</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <isFlightLiftPart>true</isFlightLiftPart>
+        <damageMultiplier>1.26</damageMultiplier>
+        <armorMultiplier>0.88</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>wing_lance_mid_right</nodeId>
+        <label>right middle jet lance</label>
+        <parentId>wing_forearm_right</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_lance_mid_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_lance_mid_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(210.38, 49.00)</pivotPixel>
+        <parentSocketPixel>(274.38, 204.00)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>5.00</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_JetLance</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right middle jet lance</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <isFlightLiftPart>true</isFlightLiftPart>
+        <damageMultiplier>1.26</damageMultiplier>
+        <armorMultiplier>0.88</armorMultiplier>
+      </li>
+      <li>
+        <nodeId>wing_lance_inner_right</nodeId>
+        <label>right inner jet lance</label>
+        <parentId>wing_forearm_right</parentId>
+        <texPath>Things/Pawn/Giant/Valstrax/wing_lance_inner_right</texPath>
+        <silhouetteTexPath>Things/Pawn/Giant/Valstrax/wing_lance_inner_right_Sil</silhouetteTexPath>
+        <silhouetteLayerOffset>-9.2</silhouetteLayerOffset>
+        <shaderTypeDef>GCF_ValstraxDragonEnergy</shaderTypeDef>
+        <drawSize>(9.60, 9.60)</drawSize>
+        <pivotPixel>(258.25, 173.25)</pivotPixel>
+        <parentSocketPixel>(238.25, 327.25)</parentSocketPixel>
+        <baseAngle>0</baseAngle>
+        <layerOffset>4.40</layerOffset>
+        <linkedBodyPart>GCF_Part_Valstrax_JetLance</linkedBodyPart>
+        <linkedBodyPartCustomLabel>right inner jet lance</linkedBodyPartCustomLabel>
+        <hideWhenMissing>true</hideWhenMissing>
+        <contributesToCollision>false</contributesToCollision>
+        <isFlightLiftPart>true</isFlightLiftPart>
+        <damageMultiplier>1.26</damageMultiplier>
+        <armorMultiplier>0.88</armorMultiplier>
+      </li>
+    </nodes>
+  </GiantCreatureFramework.GiantRigDef>
+</Defs>

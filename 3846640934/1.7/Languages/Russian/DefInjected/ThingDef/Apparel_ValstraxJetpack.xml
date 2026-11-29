@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_UnfinishedValstraxJetpack.label>незавершённый реактивный ранец драконьей энергии</GCF_UnfinishedValstraxJetpack.label>
+  <GCF_UnfinishedValstraxJetpack.description>Незавершённый реактивный ранец, кующийся из материалов Валстракса.</GCF_UnfinishedValstraxJetpack.description>
+
+  <GCF_ValstraxJetpack.label>реактивный ранец драконьей энергии</GCF_ValstraxJetpack.label>
+  <GCF_ValstraxJetpack.description>Поясная реактивная установка, выкованная по образу крыльев Серебряной кометы. Пробуждённая в алом ядре энергия дракона вырывается из парных сопел, унося владельца в небо подобно падающей звезде.</GCF_ValstraxJetpack.description>
+  <GCF_ValstraxJetpack.comps.CompApparelReloadable.chargeNoun>химтопливо</GCF_ValstraxJetpack.comps.CompApparelReloadable.chargeNoun>
+  <GCF_ValstraxJetpack.comps.CompApparelReloadable.cooldownGerund>перезаряжается</GCF_ValstraxJetpack.comps.CompApparelReloadable.cooldownGerund>
+  <GCF_ValstraxJetpack.verbs.Verb_ValstraxWorldFlight.label>перелёт по миру</GCF_ValstraxJetpack.verbs.Verb_ValstraxWorldFlight.label>
+  <GCF_ValstraxJetpack.verbs.Verb_ValstraxTacticalJump.label>реактивный прыжок</GCF_ValstraxJetpack.verbs.Verb_ValstraxTacticalJump.label>
+
+  <GCF_Skyfaller_ValstraxJetpackLeaving.label>реактивный ранец драконьей энергии (взлёт)</GCF_Skyfaller_ValstraxJetpackLeaving.label>
+  <GCF_Skyfaller_ValstraxJetpackIncoming.label>реактивный ранец драконьей энергии (посадка)</GCF_Skyfaller_ValstraxJetpackIncoming.label>
+  <GCF_PawnFlyer_ValstraxJetJump.label>прыжок драконьей струи</GCF_PawnFlyer_ValstraxJetJump.label>
+</LanguageData>

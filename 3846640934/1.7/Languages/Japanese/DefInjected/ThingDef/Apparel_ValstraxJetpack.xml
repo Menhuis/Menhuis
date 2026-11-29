@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_UnfinishedValstraxJetpack.label>未完成の龍気噴射パック</GCF_UnfinishedValstraxJetpack.label>
+  <GCF_UnfinishedValstraxJetpack.description>天彗龍の素材を用いて鍛造中の龍気推進装具。</GCF_UnfinishedValstraxJetpack.description>
+
+  <GCF_ValstraxJetpack.label>龍気噴射パック</GCF_ValstraxJetpack.label>
+  <GCF_ValstraxJetpack.description>銀翼の凶星たる双翼を模して造られた龍気推進装具。中枢に宿る赫き龍気が両翼の噴射口から噴き出し、装着者を天駆ける彗星の如く翔けさせる。</GCF_ValstraxJetpack.description>
+  <GCF_ValstraxJetpack.comps.CompApparelReloadable.chargeNoun>化合燃料</GCF_ValstraxJetpack.comps.CompApparelReloadable.chargeNoun>
+  <GCF_ValstraxJetpack.comps.CompApparelReloadable.cooldownGerund>クールダウン中</GCF_ValstraxJetpack.comps.CompApparelReloadable.cooldownGerund>
+  <GCF_ValstraxJetpack.verbs.Verb_ValstraxWorldFlight.label>龍気長距離飛行</GCF_ValstraxJetpack.verbs.Verb_ValstraxWorldFlight.label>
+  <GCF_ValstraxJetpack.verbs.Verb_ValstraxTacticalJump.label>龍気ジェット跳躍</GCF_ValstraxJetpack.verbs.Verb_ValstraxTacticalJump.label>
+
+  <GCF_Skyfaller_ValstraxJetpackLeaving.label>龍気噴射パック（離陸）</GCF_Skyfaller_ValstraxJetpackLeaving.label>
+  <GCF_Skyfaller_ValstraxJetpackIncoming.label>龍気噴射パック（着陸）</GCF_Skyfaller_ValstraxJetpackIncoming.label>
+  <GCF_PawnFlyer_ValstraxJetJump.label>龍気ジェット跳躍</GCF_PawnFlyer_ValstraxJetJump.label>
+</LanguageData>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+  <Operation Class="VEF.PatchOperationToggableSequence" MayRequire="AsGAlligator.MHRW">
+    <enabled>False</enabled>
+    <label>Legacy Giaprey/Genprey leather</label>
+    
+      <operations>
+	  
+	  <li Class="PatchOperationAdd">
+	  <xpath>Defs</xpath>
+	  <value>
+          <ThingDef ParentName="MonsterPartsBase">
+    <defName>Leather_Genprey</defName>
+    <label>Genprey leather</label>
+    <description>An assortment of leather, scales etc. carved from a Genprey.</description>
+    <graphicData>
+	  <texPath>Things/Item/Resource/MonsterParts/MonsterParts_gendrome</texPath>
+    </graphicData>
+    <statBases>
+      <MarketValue>5.4</MarketValue>
+      <StuffPower_Armor_Sharp>0.8</StuffPower_Armor_Sharp>
+	  <StuffPower_Armor_Blunt>0.4</StuffPower_Armor_Blunt>
+      <StuffPower_Insulation_Cold>5</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>10</StuffPower_Insulation_Heat>
+    </statBases>
+    <stuffProps>
+      <color>(143, 173, 106)</color>
+      <commonality>0.03</commonality>
+    </stuffProps>
+  </ThingDef>
+  </value>
+        </li>
+
+	  <li Class="PatchOperationAdd">
+	  <xpath>Defs</xpath>
+	  <value>
+           <ThingDef ParentName="MonsterPartsBase">
+    <defName>Leather_Giaprey</defName>
+    <label>Giaprey leather</label>
+    <description>An assortment of leather, scales etc. carved from a Giaprey.</description>
+    <graphicData>
+	  <texPath>Things/Item/Resource/MonsterParts/MonsterParts_giadrome</texPath>
+    </graphicData>
+    <statBases>
+      <MarketValue>5.4</MarketValue>
+      <StuffPower_Armor_Sharp>0.8</StuffPower_Armor_Sharp>
+	  <StuffPower_Armor_Blunt>0.4</StuffPower_Armor_Blunt>
+      <StuffPower_Insulation_Cold>10</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>5</StuffPower_Insulation_Heat>
+    </statBases>
+    <stuffProps>
+      <color>(186, 221, 232)</color>
+      <commonality>0.03</commonality>
+    </stuffProps>
+  </ThingDef>
+  </value>
+        </li>
+	  
+	  <li Class="PatchOperationAdd" MayRequire="DankPyon.Medieval.Overhaul">
+          <xpath>Defs</xpath>
+          <value>
+            <ThingDef ParentName="DankPyon_HideBaseLarge">
+              <defName>DankPyon_Hide_Giaprey</defName>
+              <label>large giaprey hide</label>
+              <graphicData>
+                <texPath>Resources/ScaleMedium</texPath>
+                <graphicClass>Graphic_StackCount</graphicClass>
+                <color>(186, 221, 232)</color>
+              </graphicData>
+              <statBases>
+                <MarketValue>500</MarketValue>
+              </statBases>
+              <butcherProducts Inherit="False">
+                <Leather_Giaprey>70</Leather_Giaprey>
+              </butcherProducts>
+              <stuffProps>
+                <color>(186, 221, 232)</color>
+              </stuffProps>
+            </ThingDef>
+          </value>
+        </li>
+
+<li Class="PatchOperationAdd" MayRequire="DankPyon.Medieval.Overhaul">
+          <xpath>Defs</xpath>
+          <value>
+            <ThingDef ParentName="DankPyon_HideBaseLarge">
+              <defName>DankPyon_Hide_Genprey</defName>
+              <label>large genprey hide</label>
+              <graphicData>
+                <texPath>Resources/ScaleMedium</texPath>
+                <graphicClass>Graphic_StackCount</graphicClass>
+                <color>(143, 173, 106)</color>
+              </graphicData>
+              <statBases>
+                <MarketValue>500</MarketValue>
+              </statBases>
+              <butcherProducts Inherit="False">
+                <Leather_Genprey>70</Leather_Genprey>
+              </butcherProducts>
+              <stuffProps>
+                <color>(143, 173, 106)</color>
+              </stuffProps>
+            </ThingDef>
+          </value>
+        </li>
+
+		
+      </operations>
+	</Operation>	
+	 
+</Patch>

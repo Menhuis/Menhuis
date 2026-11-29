@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<HugsLib.UpdateFeatureDef Abstract="true" Name="UpdateFeatureBase">
+		<modNameReadable>Primitive Workbenches</modNameReadable>
+		<modIdentifier>PrimitiveProduction.velcroboy333</modIdentifier>
+		<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2327252470</linkUrl>
+	</HugsLib.UpdateFeatureDef>
+	
+	<HugsLib.UpdateFeatureDef ParentName="UpdateFeatureBase">
+		<defName>VBY_PrimitiveWorkbenchErrorAlert</defName>
+		<assemblyVersion>1.0.3.8</assemblyVersion>
+		<targetAudience>AllPlayers</targetAudience>
+		<content>| The recent update has made some important changes to the patches in this mod. It is likely tjhis will cause errors on starup for many of you depending on the mod combinations you use. This is somewhat intentional as it will tell me which patches have been failing this whole time. ||It is important to report these errors to me on the mod page so I can fix them ASAP and ensure this mod is working to its full potential. | Thanks.</content>
+	</HugsLib.UpdateFeatureDef>
+
+</Defs>

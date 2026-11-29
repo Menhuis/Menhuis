@@ -1,0 +1,1254 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<TileMutatorDef>
+		<defName>VEE_MeteorCrater</defName>
+		<label>meteor crater</label>
+		<description>A vast impact site with jagged rocky edges and a debris-littered basin.</description>
+		<categories>
+			<li>Mountain</li>
+		</categories>
+		<priority>5</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_Crater</workerClass>
+		<genOrder>-200</genOrder>
+		<!-- Must be before any mutators that generate caves -->
+		<maxHilliness>Flat</maxHilliness>
+		<coastSidesRange>0~0</coastSidesRange>
+		<biomeBlacklist>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+		</biomeBlacklist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_ResurgentCaldera</defName>
+		<label>resurgent caldera</label>
+		<description>Ancient volcanic collapse zone with steep crater walls, a central rocky dome, and echoes of past eruptions.</description>
+		<categories>
+			<li>Mountain</li>
+		</categories>
+		<priority>5</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_ResurgentCaldera</workerClass>
+		<genOrder>-200</genOrder>
+		<!-- Must be before any mutators that generate caves -->
+		<maxHilliness>Flat</maxHilliness>
+		<coastSidesRange>0~0</coastSidesRange>
+		<biomeBlacklist>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+		</biomeBlacklist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_CraterLake</defName>
+		<label>crater lake</label>
+		<description>A vast ring of rocky walls encircles a serene, deep-blue lake.</description>
+		<categories>
+			<li>Mountain</li>
+		</categories>
+		<priority>5</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_CraterLake</workerClass>
+		<genOrder>-200</genOrder>
+		<!-- Must be before any mutators that generate caves -->
+		<maxHilliness>Flat</maxHilliness>
+		<biomeBlacklist>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+		</biomeBlacklist>
+		<coastSidesRange>0~0</coastSidesRange>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_ToxicCrater</defName>
+		<label>toxic crater</label>
+		<description>A blasted ring of stone surrounds a stagnant, foul-smelling pool. The water glows faintly...</description>
+		<categories>
+			<li>Mountain</li>
+		</categories>
+		<priority>5</priority>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_ToxicCrater</workerClass>
+		<genOrder>-200</genOrder>
+		<!-- Must be before any mutators that generate caves -->
+		<maxHilliness>Flat</maxHilliness>
+		<biomeBlacklist>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+		</biomeBlacklist>
+		<canSpawnOnRiver>false</canSpawnOnRiver>
+		<coastSidesRange>0~0</coastSidesRange>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_Volcano</defName>
+		<label>volcano</label>
+		<description>Charred stone ridges form the rim of an ancient caldera, its heart glowing with molten fury.</description>
+		<categories>
+			<li>Mountain</li>
+		</categories>
+		<priority>5</priority>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_Volcano</workerClass>
+		<genOrder>-200</genOrder>
+		<!-- Must be before any mutators that generate caves -->
+		<maxHilliness>Flat</maxHilliness>
+		<canSpawnOnRiver>false</canSpawnOnRiver>
+		<coastSidesRange>0~0</coastSidesRange>
+		<biomeBlacklist>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+			<li>LavaField</li>
+		</biomeBlacklist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_CalmBasin</defName>
+		<label>calm basin</label>
+		<description>A wide, shallow crater filled with fine, undisturbed sand. Shielded from the wind by its sloped rim, the basin remains eerily still.</description>
+		<categories>
+			<li>Mountain</li>
+		</categories>
+		<priority>5</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_CalmBasin</workerClass>
+		<genOrder>-200</genOrder>
+		<!-- Must be before any mutators that generate caves -->
+		<maxHilliness>Flat</maxHilliness>
+		<coastSidesRange>0~0</coastSidesRange>
+		<biomeBlacklist>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+		</biomeBlacklist>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="BaseCoastMut">
+		<defName>VEE_LoneIsland</defName>
+		<label>detached coastal island</label>
+		<description>A large island separated from the shore.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_LoneIsland</workerClass>
+		<coastSidesRange>3~5</coastSidesRange>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<canSpawnOnRoad>false</canSpawnOnRoad>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="BaseCoastMut">
+		<defName>VEE_DetachedIceberg</defName>
+		<label>detached iceberg</label>
+		<description>A floating mass of ice, detached from the larger ice sheet and quite distant from the shore.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_DetachedIceberg</workerClass>
+		<biomeWhitelist Inherit="False">
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+			<li>Tundra</li>
+			<li>ColdBog</li>
+			<li>BorealForest</li>
+		</biomeWhitelist>
+		<averageTemperatureRange>-100~0</averageTemperatureRange>
+		<geyserCountFactor>0</geyserCountFactor>
+		<junkDensityFactor>0</junkDensityFactor>
+		<coastSidesRange>3~5</coastSidesRange>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<canSpawnOnRoad>false</canSpawnOnRoad>
+		<canSpawnOnRiver>false</canSpawnOnRiver>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="BaseCoastMut">
+		<defName>VEE_IceAndFire</defName>
+		<label>ice and fire</label>
+		<description>A floating mass of ice, with an active lava lake inside. It doesn't get more metal than this.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_IceAndFire</workerClass>
+		<biomeWhitelist Inherit="False">
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+			<li>Tundra</li>
+			<li>ColdBog</li>
+			<li>BorealForest</li>
+		</biomeWhitelist>
+		<averageTemperatureRange>-100~0</averageTemperatureRange>
+		<geyserCountFactor>0</geyserCountFactor>
+		<junkDensityFactor>0</junkDensityFactor>
+		<coastSidesRange>3~5</coastSidesRange>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<canSpawnOnRoad>false</canSpawnOnRoad>
+		<canSpawnOnRiver>false</canSpawnOnRiver>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="BaseCoastMut">
+		<defName>VEE_LoneIslandWithLake</defName>
+		<label>central lake island</label>
+		<description>A large island separated from the shore with a freshwater lake inside it.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_LoneIslandWithLake</workerClass>
+		<coastSidesRange>3~5</coastSidesRange>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<canSpawnOnRoad>false</canSpawnOnRoad>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="BaseCoastMut">
+		<defName>VEE_LoneIslandWithMountain</defName>
+		<label>resurgent island</label>
+		<description>A large island separated from the shore with a tall peak in its center.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_LoneIslandWithMountain</workerClass>
+		<coastSidesRange>3~5</coastSidesRange>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<canSpawnOnRoad>false</canSpawnOnRoad>
+		<maxHilliness>Flat</maxHilliness>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="BaseCoastMut">
+		<defName>VEE_CoralReef</defName>
+		<label>coral reef</label>
+		<description>A large atoll separated from the shore with a ring of corals growing around it.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_CoralReef</workerClass>
+		<coastSidesRange>3~5</coastSidesRange>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<canSpawnOnRoad>false</canSpawnOnRoad>
+		<maxHilliness>Flat</maxHilliness>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_SaltPlains</defName>
+		<label>salt plains</label>
+		<description>The dried surface of an inland ocean. Sterile and hard to traverse.</description>
+		<categories>
+			<li>Lake</li>
+		</categories>
+		<priority>2</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_SaltPlains</workerClass>
+		<biomeWhitelist>
+			<li>Desert</li>
+			<li>ExtremeDesert</li>
+			<li>Tundra</li>
+			<li>AridShrubland</li>
+			<li>Grasslands</li>
+		</biomeWhitelist>
+		<coastSidesRange>0~0</coastSidesRange>
+		<canSpawnOnRiver>false</canSpawnOnRiver>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_RockRidge</defName>
+		<label>rock ridge</label>
+		<description>A rock ridge separating this region in two.</description>
+		<categories>
+			<li>Mountain</li>
+		</categories>
+		<priority>5</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_Ridge</workerClass>
+		<genOrder>-200</genOrder>
+		<!-- Must be before any mutators that generate caves -->
+		<maxHilliness>Flat</maxHilliness>
+		<coastSidesRange>0~0</coastSidesRange>
+		<biomeBlacklist>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+			<li>LavaField</li>
+		</biomeBlacklist>
+		<overrideCategories>
+			<li>BaseCaves</li>
+		</overrideCategories>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_JaggedRocks</defName>
+		<label>jagged rocks</label>
+		<description>Thin rock ridges criss cross this region.</description>
+		<categories>
+			<li>Mountain</li>
+		</categories>
+		<priority>5</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_JaggedRocks</workerClass>
+		<genOrder>-200</genOrder>
+		<!-- Must be before any mutators that generate caves -->
+		<maxHilliness>Flat</maxHilliness>
+		<coastSidesRange>0~0</coastSidesRange>
+		<biomeBlacklist>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+			<li>LavaField</li>
+		</biomeBlacklist>
+		<overrideCategories>
+			<li>BaseCaves</li>
+		</overrideCategories>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_DryRiver</defName>
+		<label>dry river</label>
+		<description>A section of this river that has dried up, presumably due to absence of precipitation up-river.</description>
+		<categories>
+			<li>River</li>
+		</categories>
+		<priority>2</priority>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_DryRiver</workerClass>
+		<biomeWhitelist>
+			<li>Desert</li>
+			<li>ExtremeDesert</li>
+			<li>Tundra</li>
+			<li>AridShrubland</li>
+			<li>Grasslands</li>
+			<li>TemperateForest</li>
+			<li>BorealForest</li>
+		</biomeWhitelist>
+		<coastSidesRange>0~0</coastSidesRange>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_MangroveTerrain</defName>
+		<label>coastal wetland</label>
+		<description>Large interconnected backish water pools dominate the area.</description>
+		<workerClass>TileMutatorWorker_Wetland</workerClass>
+		<biomeWhitelist>
+			<li>BorealForest</li>
+			<li>ColdBog</li>
+			<li>Glowforest</li>
+			<li>TemperateForest</li>
+			<li>TemperateSwamp</li>
+			<li>TropicalRainforest</li>
+			<li>TropicalSwamp</li>
+			<li>Tundra</li>
+		</biomeWhitelist>
+		<maxHilliness>Flat</maxHilliness>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<overrideLakeBeachTerrain>Mud</overrideLakeBeachTerrain>
+		<overrideRiverbankTerrain>Mud</overrideRiverbankTerrain>
+		<coastSidesRange>1~6</coastSidesRange>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_SerpentineCanyons</defName>
+		<label>serpentine canyons</label>
+		<description>Geological movement has caused several deep fissures in this mountain.</description>
+		<categories>
+			<li>Mountain</li>
+		</categories>
+		<priority>5</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_SerpentineCanyons</workerClass>
+		<genOrder>-200</genOrder>
+		<!-- Must be before any mutators that generate caves -->
+		<minHilliness>Mountainous</minHilliness>
+		<preventNaturalElevation>true</preventNaturalElevation>
+		<overrideCategories>
+			<li>BaseCaves</li>
+		</overrideCategories>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_DustBowl</defName>
+		<label>dust bowl</label>
+		<description>A sun-scorched wasteland choked with dust and dry winds. Vegetation is nearly gone, and relentless sandstorms make survival harsh and unforgiving.</description>
+		<categories>
+			<li>Lake</li>
+		</categories>
+		<priority>2</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_DustBowl</workerClass>
+		<coastSidesRange>0~0</coastSidesRange>
+		<canSpawnOnRiver>false</canSpawnOnRiver>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_SulfuricLake</defName>
+		<label>sulfuric lake</label>
+		<description>A stagnant volcanic lake with a strong, foul sulfuric odor. While the water is very mildly toxic, the surrounding soil is rich in nutrients, supporting hardy, sulfur-tolerant plant life.</description>
+		<categories>
+			<li>Lake</li>
+		</categories>
+		<priority>2</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_SulfuricLake</workerClass>
+		<canSpawnOnRiver>false</canSpawnOnRiver>
+		<extraGenSteps>
+			<li>VEE_SulfurVents</li>
+		</extraGenSteps>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_SulfuricRiver</defName>
+		<label>sulfuric river</label>
+		<description>A foul-smelling river carrying acidic, sulfur-laden waters, its banks scorched and inhospitable to most forms of life.</description>
+		<categories>
+			<li>River</li>
+		</categories>
+		<priority>2</priority>
+		<overrideRiverbankTerrain>VEE_SaltySand</overrideRiverbankTerrain>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_SulfuricRiver</workerClass>
+		<maxHilliness>Flat</maxHilliness>
+		<extraGenSteps>
+			<li>VEE_SulfurVents</li>
+		</extraGenSteps>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_BurnedForest</defName>
+		<label>burned forest</label>
+		<description>A forested area that has been recently affected by a severe wildfire.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_BurnedForest</workerClass>
+		<biomeWhitelist>
+			<li>BorealForest</li>
+			<li>TemperateForest</li>
+			<li>TropicalRainforest</li>
+		</biomeWhitelist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_FloodPlains</defName>
+		<label>flood plains</label>
+		<description>A low-lying stretch of land shaped by seasonal flooding, where nutrient-rich waters periodically spill over the banks and retreat, leaving fertile soil in their wake.</description>
+		<categories>
+			<li>River</li>
+		</categories>
+		<priority>2</priority>
+		<overrideRiverbankTerrain>VEE_FertileRiverbank</overrideRiverbankTerrain>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_LargeRiverBanks</workerClass>
+		<maxHilliness>Flat</maxHilliness>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<riverbankSizeMultiplier>4</riverbankSizeMultiplier>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_ContaminatedReservoir</defName>
+		<label>contaminated reservoir</label>
+		<description>A stagnant body of water saturated with lingering radiation, its depths unsafe for drinking or fishing and its shores hostile to life.</description>
+		<categories>
+			<li>Lake</li>
+		</categories>
+		<priority>2</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_ContaminatedReservoir</workerClass>
+		<canSpawnOnRiver>false</canSpawnOnRiver>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<thingToSpawn>VEE_RadioactiveBarrel</thingToSpawn>
+				<thingToSpawnAmount>100~200</thingToSpawnAmount>
+				<terrainValidation>
+					<li>VEE_IrradiatedSoil</li>
+				</terrainValidation>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_ContaminatedRiver</defName>
+		<label>contaminated river</label>
+		<description>A flowing waterway tainted by lingering radiation, spreading contamination downstream and rendering its waters unsafe for use.</description>
+		<categories>
+			<li>River</li>
+		</categories>
+		<priority>2</priority>
+		<overrideRiverbankTerrain>VEE_IrradiatedSoil</overrideRiverbankTerrain>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_ContaminatedRiver</workerClass>
+		<maxHilliness>Flat</maxHilliness>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<thingToSpawn>VEE_RadioactiveBarrel</thingToSpawn>
+				<thingToSpawnAmount>100~200</thingToSpawnAmount>
+				<terrainValidation>
+					<li>VEE_IrradiatedSoil</li>
+				</terrainValidation>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_ContaminatedCoast</defName>
+		<label>contaminated coast</label>
+		<description>A stretch of shoreline where irradiated waters lap against the land, poisoning the shallows and disrupting all nearby life.</description>
+		<maxHilliness>Flat</maxHilliness>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<coastSidesRange>1~6</coastSidesRange>
+		<priority>2</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_ContaminatedCoast</workerClass>
+		<canSpawnOnRiver>false</canSpawnOnRiver>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<thingToSpawn>VEE_RadioactiveBarrel</thingToSpawn>
+				<thingToSpawnAmount>100~200</thingToSpawnAmount>
+				<terrainValidation>
+					<li>VEE_IrradiatedSoil</li>
+				</terrainValidation>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_QuicksandPits</defName>
+		<label>quicksand pits</label>
+		<description>This region contains pools of shallow quicksand that impede movement.</description>
+		<categories>
+			<li>Lake</li>
+		</categories>
+		<chanceOnNonLandmarkTile>0.01</chanceOnNonLandmarkTile>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_QuicksandPits</workerClass>
+		<biomeWhitelist>
+			<li>Desert</li>
+			<li>AridShrubland</li>
+			<li>ExtremeDesert</li>
+		</biomeWhitelist>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<canSpawnOnRiver>false</canSpawnOnRiver>
+		<coastSidesRange>0~0</coastSidesRange>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="BaseCoastMut">
+		<defName>VEE_DriftwoodShore</defName>
+		<label>driftwood</label>
+		<description>A stretch of coastline littered with bleached logs and broken timber, deposited by tides and storms from distant shores.</description>
+		<extraGenSteps>
+			<li>VEE_DriftwoodShore</li>
+		</extraGenSteps>
+		<coastSidesRange>1~6</coastSidesRange>
+		<chunkDensityFactor>0.25</chunkDensityFactor>
+		<canSpawnOnRoad>false</canSpawnOnRoad>
+		<canSpawnOnRiver>false</canSpawnOnRiver>
+		<biomeBlacklist>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+		</biomeBlacklist>
+		<workerClass>TileMutatorWorker_Coast</workerClass>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_AlluvialFan</defName>
+		<label>aluvial fan</label>
+		<description>A broad, fan-shaped spread of rich sediment deposited where flowing water from a river slows and disperses across the land.</description>
+		<categories>
+			<li>River</li>
+		</categories>
+		<priority>2</priority>
+		<coastSidesRange>1~6</coastSidesRange>
+		<overrideRiverbankTerrain>VEE_FertileRiverbank</overrideRiverbankTerrain>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_AlluvialFan</workerClass>
+		<maxHilliness>Flat</maxHilliness>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<riverbankSizeMultiplier>4</riverbankSizeMultiplier>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_RelictDelta</defName>
+		<label>relict delta</label>
+		<description>A fan of dried channels and silt deposits, shaped by a river that once split and flowed here long ago.</description>
+		<categories>
+			<li>River</li>
+		</categories>
+		<priority>2</priority>
+		<coastSidesRange>1~6</coastSidesRange>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_RelictDelta</workerClass>
+		<maxHilliness>Flat</maxHilliness>
+		<biomeWhitelist>
+			<li>Desert</li>
+			<li>ExtremeDesert</li>
+			<li>AridShrubland</li>
+			<li>Grasslands</li>
+			<li>TemperateForest</li>
+		</biomeWhitelist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_StagnantRivulet</defName>
+		<label>stagnant rivulet</label>
+		<description>A slow-moving river where water barely flows, its course clogged with silt and shallow pools.</description>
+		<categories>
+			<li>River</li>
+		</categories>
+		<priority>2</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_StagnantRivulet</workerClass>
+		<maxHilliness>Flat</maxHilliness>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_AnimaSoils</defName>
+		<label>anima soils</label>
+		<description>This area contains soil infused with latent anima energy, subtly influencing plants, animals, and minds.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_AnimaSoils</workerClass>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+		</biomeWhitelist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_AnimaSoils_Coast</defName>
+		<label>anima soils</label>
+		<description>This area contains soil infused with latent anima energy, subtly influencing plants, animals, and minds.</description>
+		<coastSidesRange>1~6</coastSidesRange>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_AnimaSoils</workerClass>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+		</biomeWhitelist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_JadeChunks</defName>
+		<label>jadeite chunks</label>
+		<description>This area contains small deposits of jadeite.</description>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+		</biomeWhitelist>
+		<extraGenSteps>
+			<li>VEE_JadeChunks</li>
+		</extraGenSteps>
+		<chunkDensityFactor>0.25</chunkDensityFactor>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_AnimaFlora</defName>
+		<label>anima flora</label>
+		<description>This region contains a dense forest with anima trees and lesser anima growths, quietly resonating with psychic energy. The air feels attentive, as if the land itself is listening.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_RemoveSpecificFlora</workerClass>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+		</biomeWhitelist>
+		<plantKinds>
+			<li>VEE_Plant_AnimaBush</li>
+			<li>VEE_Plant_YoungAnimaTree</li>
+			<li>VEE_Plant_FakeAnimaTree</li>
+			<li>VEE_Plant_GrandAnimaTree</li>
+			<li>Plant_Grass</li>
+			<li>Plant_TallGrass</li>
+			<li MayRequire="Ludeon.RimWorld.Royalty">Plant_GrassAnima</li>
+			<li>VEE_Plant_AnimaRoot</li>
+			<li>VEE_Plant_AnimaBrambles</li>
+			<li>VEE_Plant_AnimaBell</li>
+			<li>VEE_Plant_MysticCap</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">VEE_Plant_AnimaHusk</li>
+			<li>VEE_Plant_AnimaHeartBlossom</li>
+		</plantKinds>
+		<extraGenSteps>
+			<li MayRequire="Ludeon.RimWorld.Royalty">VEE_AncientAnimaTree</li>
+		</extraGenSteps>
+		<preventGenSteps>
+			<li MayRequire="Ludeon.RimWorld.Royalty">AnimaTrees</li>
+		</preventGenSteps>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_AnimaBush</plantDef>
+						<commonality>0.6</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_Plant_YoungAnimaTree</plantDef>
+						<commonality>0.75</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_Plant_FakeAnimaTree</plantDef>
+						<commonality>1</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_Plant_GrandAnimaTree</plantDef>
+						<commonality>0.5</commonality>
+					</li>
+					<li MayRequire="Ludeon.RimWorld.Royalty">
+						<plantDef>Plant_GrassAnima</plantDef>
+						<commonality>4</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_Plant_AnimaRoot</plantDef>
+						<commonality>1</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_Plant_AnimaBrambles</plantDef>
+						<commonality>3</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_Plant_AnimaBell</plantDef>
+						<commonality>1</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_Plant_MysticCap</plantDef>
+						<commonality>0.75</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_Plant_AnimaHeartBlossom</plantDef>
+						<commonality>0.25</commonality>
+					</li>
+					<li MayRequire="Ludeon.RimWorld.Biotech">
+						<plantDef>VEE_Plant_AnimaHusk</plantDef>
+						<commonality>1</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_AnimaFauna</defName>
+		<label>anima fauna</label>
+		<description>The placid environment of the anima forest attracts some anima-touched animals.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_ExtraAnimal</workerClass>
+		<biomeWhitelist>
+			<li>TemperateForest</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<forcedPawnKindDefs>
+					
+					<li MayRequire="sarg.alphaanimals">
+						<forcedPawnKindDef>AA_AnimaColossus</forcedPawnKindDef>
+						<forcedPawnKindDefChance>0.1</forcedPawnKindDefChance>
+					</li>
+					<li MayRequire="sarg.alphaanimals">
+						<forcedPawnKindDef>AA_Animalisk</forcedPawnKindDef>
+						<forcedPawnKindDefChance>0.1</forcedPawnKindDefChance>
+					</li>
+				</forcedPawnKindDefs>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_JadeiteMountains</defName>
+		<label>jadeite mountains</label>
+		<description>The stone found in this region is a jade rich mineral.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_JadeiteMountains</workerClass>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_StoneForest</defName>
+		<label>stone forest</label>
+		<description>A strange expanse of towering stone spires and jagged rock formations, rising like gigantic, petrified trees from the ground.</description>
+		<categories>
+			<li>Mountain</li>
+		</categories>
+		<priority>5</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_StoneForest</workerClass>
+		<genOrder>-200</genOrder>
+		<!-- Must be before any mutators that generate caves -->
+		<maxHilliness>Flat</maxHilliness>
+		<coastSidesRange>0~0</coastSidesRange>
+		<biomeBlacklist>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+		</biomeBlacklist>
+		<overrideCategories>
+			<li>BaseCaves</li>
+		</overrideCategories>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_GravelBeach</defName>
+		<label>gravel beach</label>
+		<description>A harsh shoreline of loose gravel and rounded stones, where waves grind rock against rock.</description>
+		<coastSidesRange>1~6</coastSidesRange>
+		<overrideCoastalBeachTerrain>VEE_GravelBeach</overrideCoastalBeachTerrain>
+		<categories>
+			<li>Coast</li>
+		</categories>
+		<priority>5</priority>
+		<overrideCategories>
+			<li>Mountain</li>
+		</overrideCategories>
+		<genOrder>100</genOrder>
+		<workerClass>TileMutatorWorker_Coast</workerClass>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_Cenotes</defName>
+		<label>cenotes</label>
+		<description>A scattered network of deep, water-filled sinkholes formed by collapsed stone.</description>
+		<extraGenSteps>
+			<li>VEE_Cenotes_Large</li>
+			<li>VEE_Cenotes_Small</li>
+		</extraGenSteps>
+		<biomeBlacklist>
+			<li>Desert</li>
+			<li>ExtremeDesert</li>
+			<li>AridShrubland</li>
+			<li>Grasslands</li>
+			<li>LavaField</li>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+			<li>GlacialPlain</li>
+		</biomeBlacklist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_BasaltCape</defName>
+		<label>basalt cape</label>
+		<description>A jutting headland of dark basalt, fractured into sharp columns by ancient lava flows. Rich in volcanic rocks.</description>
+		<overrideCoastalBeachTerrain>VEE_Basalt</overrideCoastalBeachTerrain>
+		<categories>
+			<li>Coast</li>
+		</categories>
+		<coastSidesRange>3~5</coastSidesRange>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<canSpawnOnRoad>false</canSpawnOnRoad>
+		<priority>5</priority>
+		<overrideCategories>
+			<li>Mountain</li>
+		</overrideCategories>
+		<genOrder>100</genOrder>
+		<workerClass>TileMutatorWorker_Peninsula</workerClass>
+		<biomeBlacklist>
+			<li>LavaField</li>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+		</biomeBlacklist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_ObsidianChunks</defName>
+		<label>obsidian chunks</label>
+		<description>This area contains small chunks of obsidian.</description>
+		<extraGenSteps>
+			<li>VEE_ObsidianChunks</li>
+		</extraGenSteps>
+		<chunkDensityFactor>0.25</chunkDensityFactor>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_RedDesert</defName>
+		<label>red desert</label>
+		<description>A vast desert of iron-rich sand, stained red by the slow grinding of ancient stone.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_RedDesert</workerClass>
+		<biomeWhitelist>
+			<li>Desert</li>
+			<li>ExtremeDesert</li>
+		</biomeWhitelist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_RedDesertPlants</defName>
+		<label>red desert cacti</label>
+		<description>This region contains some cacti adapted to the red sands.</description>
+		<workerClass>VEF.Maps.TileMutatorWorker_PlantsWithCommonality</workerClass>
+		<biomeWhitelist>
+			<li>Desert</li>
+			<li>ExtremeDesert</li>
+		</biomeWhitelist>
+		<plantKinds>
+			<li>VEE_Plant_ChollaCactus</li>
+			<li>VEE_Plant_HoodiaCactus</li>
+		</plantKinds>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_ChollaCactus</plantDef>
+						<commonality>1</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_Plant_HoodiaCactus</plantDef>
+						<commonality>1</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_VolcanicSandDesert</defName>
+		<label>volcanic sand desert</label>
+		<description>A barren desert of black volcanic sand, born from long-dead eruptions.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_VolcanicSandDesert</workerClass>
+		<biomeWhitelist>
+			<li>Desert</li>
+			<li>ExtremeDesert</li>
+		</biomeWhitelist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_VolcanicSandDesertFlora</defName>
+		<label>volcanic sand flora</label>
+		<description>This region contains some cacti adapted to the volcanic sands, and an absence of grass.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_RemoveSpecificFlora</workerClass>
+		<biomeWhitelist>
+			<li>Desert</li>
+			<li>ExtremeDesert</li>
+		</biomeWhitelist>
+		<plantKinds>
+			<li>VEE_Plant_HoodiaCactus</li>
+			<li>Plant_PincushionCactus</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">Plant_PebbleCactus</li>
+			<li MayRequire="Ludeon.RimWorld.Odyssey">Plant_Reeds</li>
+			<li>Plant_SaguaroCactus</li>
+			<li>Plant_Dandelion</li>
+			<li>Plant_TreeDrago</li>
+			<li>Plant_Agave</li>
+			<li>Plant_Bush</li>
+		</plantKinds>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_HoodiaCactus</plantDef>
+						<commonality>1</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_PermafrostBasin</defName>
+		<label>permafrost basin</label>
+		<description>A shallow basin where the ground remains permanently frozen beneath a thin surface thaw.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_PermafrostBasin</workerClass>
+		<biomeWhitelist>
+			<li>Tundra</li>
+		</biomeWhitelist>
+		<averageTemperatureRange>-100~5</averageTemperatureRange>
+		<maxHilliness>Flat</maxHilliness>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_QuicksandDunes</defName>
+		<label>quicksand dunes</label>
+		<description>A barren expanse of sand and shallow quicksand that impedes movement. This area is extremely inhospitable.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_QuicksandDunes</workerClass>
+		<preventsLandmarks>true</preventsLandmarks>
+		<biomeWhitelist>
+			<li>ExtremeDesert</li>
+		</biomeWhitelist>
+		<maxHilliness>Flat</maxHilliness>
+		<preventNaturalElevation>true</preventNaturalElevation>
+		<preventPatches>true</preventPatches>
+		<junkDensityFactor>0</junkDensityFactor>
+		<geyserCountFactor>0</geyserCountFactor>
+		<plantDensityFactor>0</plantDensityFactor>
+		<chunkDensityFactor>0.15</chunkDensityFactor>
+		<overrideRiverbankTerrain>Sand</overrideRiverbankTerrain>
+		<preventGenSteps>
+			<li>ScatterRuinsSimple</li>
+			<li>ScatterShrines</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">AncientUtilityBuilding</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">AncientLandingPad</li>
+		</preventGenSteps>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_PebbleDunes</defName>
+		<label>pebble dunes</label>
+		<description>Low dunes of rounded pebbles shaped by constant wind and shifting ground.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_PebbleDunes</workerClass>
+		<biomeWhitelist>
+			<li>ExtremeDesert</li>
+			<li>Desert</li>
+			<li>AridShrubland</li>
+			<li>Grasslands</li>
+		</biomeWhitelist>
+		<maxHilliness>Flat</maxHilliness>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_LittoralDunes</defName>
+		<label>littoral dunes</label>
+		<description>A band of fertile, wind-shaped dunes running along the shoreline, built from sand pulled inland from the sea.</description>
+		<categories>
+			<li>Coast</li>
+		</categories>
+		<coastSidesRange>1~5</coastSidesRange>
+		<priority>5</priority>
+		<overrideCategories>
+			<li>Mountain</li>
+		</overrideCategories>
+		<genOrder>100</genOrder>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_LittoralDunes</workerClass>
+		<biomeWhitelist>
+			<li>ExtremeDesert</li>
+			<li>Desert</li>
+		</biomeWhitelist>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_RisingWaters</defName>
+		<label>rising waters</label>
+		<description>An extremely flat coastal plain where the tides push far inland. Large stretches of land are regularly submerged.</description>
+		<categories>
+			<li>Coast</li>
+		</categories>
+		<coastSidesRange>1~5</coastSidesRange>
+		<maxHilliness>Flat</maxHilliness>
+		<priority>5</priority>
+		<overrideCategories>
+			<li>Mountain</li>
+		</overrideCategories>
+		<genOrder>100</genOrder>
+		<workerClass>TileMutatorWorker_Coast</workerClass>
+		<additionalGameConditions>
+			<li>VEE_TidalFlooding</li>
+		</additionalGameConditions>
+	</TileMutatorDef>
+	<TileMutatorDef MayRequire="Ludeon.RimWorld.Anomaly">
+		<defName>VEE_FleshPits</defName>
+		<label>flesh pits</label>
+		<description>A scattered network of anomalous cave entrances, leading to a subterranean realm of pulsating flesh and grotesque abominations.</description>
+		<extraGenSteps>
+			<li>VEE_FleshPits_Large</li>
+			<li>VEE_FleshPits_Small</li>
+		</extraGenSteps>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_Fleshpits</workerClass>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_IceSpires</defName>
+		<label>ice spires</label>
+		<description>Tall, narrow columns of ice rise from the frozen ground, shaped by wind and extreme cold.</description>
+		<categories>
+			<li>Mountain</li>
+		</categories>
+		<priority>5</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_IceSpires</workerClass>
+		<genOrder>-200</genOrder>
+		<!-- Must be before any mutators that generate caves -->
+		<maxHilliness>Flat</maxHilliness>
+		<coastSidesRange>0~0</coastSidesRange>
+		<biomeWhitelist>
+			<li>SeaIce</li>
+			<li>IceSheet</li>
+		</biomeWhitelist>
+		<overrideCategories>
+			<li>BaseCaves</li>
+		</overrideCategories>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_GlacialMoraine</defName>
+		<label>glacial moraine</label>
+		<description>Long ridges of rock and sediment left behind by retreating ice. The ground is uneven and unstable, full of ponds of melted glacial water.</description>
+		<categories>
+			<li>Mountain</li>
+		</categories>
+		<priority>5</priority>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_GlacialMoraine</workerClass>
+		<genOrder>-200</genOrder>
+		<!-- Must be before any mutators that generate caves -->
+		<maxHilliness>Flat</maxHilliness>
+		<coastSidesRange>0~0</coastSidesRange>
+		<biomeWhitelist>
+			<li>IceSheet</li>
+			<li>GlacialPlain</li>
+		</biomeWhitelist>
+		<overrideCategories>
+			<li>BaseCaves</li>
+		</overrideCategories>
+		<terrainPatchMakers>
+			<li>
+				<perlinFrequency>0.035</perlinFrequency>
+				<thresholds>
+					<li>
+						<terrain>VEE_PebbleDunes</terrain>
+						<min>0.3</min>
+						<max>999</max>
+					</li>
+				</thresholds>
+			</li>
+		</terrainPatchMakers>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_TropicalBeach</defName>
+		<label>tropical beach</label>
+		<description>A warm coastal region shaped by steady tides and seasonal storms. Sandy beaches and shallow waters support dense vegetation along the shoreline.</description>
+		<overrideCoastalBeachTerrain>VEE_TropicalBeachSand</overrideCoastalBeachTerrain>
+		<categories>
+			<li>Coast</li>
+		</categories>
+		<coastSidesRange>1~5</coastSidesRange>
+		<preventsPondGeneration>true</preventsPondGeneration>
+		<canSpawnOnRoad>false</canSpawnOnRoad>
+		<priority>5</priority>
+		<overrideCategories>
+			<li>Mountain</li>
+		</overrideCategories>
+		<genOrder>100</genOrder>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_TropicalBeach</workerClass>
+		<biomeWhitelist>
+			<li>TropicalRainforest</li>
+		</biomeWhitelist>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<thingToSpawn>VEE_Filth_Seashells</thingToSpawn>
+				<thingToSpawnAmount>500~1000</thingToSpawnAmount>
+				<terrainValidation>
+					<li>VEE_TropicalBeachSand</li>
+				</terrainValidation>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_TropicalBeachFlora</defName>
+		<label>tropical beach flora</label>
+		<description>This region is rich in palm trees, including cocoa trees, screw pines and date palms.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_RemoveSpecificFlora</workerClass>
+		<biomeWhitelist>
+			<li>TropicalRainforest</li>
+		</biomeWhitelist>
+		<plantKinds>
+			<li>Plant_TreeCocoa</li>
+			<li>Plant_Grass</li>
+			<li>Plant_TallGrass</li>
+			<li>Plant_TreePalm</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">Plant_GrayGrass</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">Plant_RatPalm</li>
+			<li MayRequire="Ludeon.RimWorld.Odyssey">Plant_Reeds</li>
+			<li>VEE_Plant_ScrewPine</li>
+			<li>VEE_Plant_DatePalm</li>
+		</plantKinds>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_ScrewPine</plantDef>
+						<commonality>1</commonality>
+					</li>
+					<li>
+						<plantDef>Plant_TreeCocoa</plantDef>
+						<commonality>0.05</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_Plant_DatePalm</plantDef>
+						<commonality>1</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="BasePatch">
+		<defName>VEE_Mossy</defName>
+		<label>mossy</label>
+		<description>This area contains large patches of mossy soil.</description>
+		<pollutionRange>0~0.25</pollutionRange>
+		<biomeWhitelist>
+			<li>TropicalRainforest</li>
+		</biomeWhitelist>
+		<terrainPatchMakers>
+			<li>
+				<perlinFrequency>0.035</perlinFrequency>
+				<thresholds>
+					<li>
+						<terrain>VEE_MossySoil</terrain>
+						<min>0.35</min>
+						<max>999</max>
+					</li>
+				</thresholds>
+			</li>
+		</terrainPatchMakers>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_LaurelForest</defName>
+		<label>laurel forest</label>
+		<description>A dense evergreen forest thriving in mild temperatures and constant humidity. Broad-leaved trees trap moisture from passing clouds, keeping the ground shaded and damp year-round.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_RemoveSpecificFlora</workerClass>
+		<biomeWhitelist>
+			<li>TropicalRainforest</li>
+		</biomeWhitelist>
+		<plantKinds>
+		
+			<li>Plant_Grass</li>
+			<li>Plant_TallGrass</li>
+			
+			<li MayRequire="Ludeon.RimWorld.Biotech">Plant_GrayGrass</li>
+			
+			<li MayRequire="Ludeon.RimWorld.Odyssey">Plant_Reeds</li>
+			<li>VEE_Plant_Laurel</li>
+			<li>VEE_Plant_Fern</li>
+		</plantKinds>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_Laurel</plantDef>
+						<commonality>1</commonality>
+					</li>
+					
+					<li>
+						<plantDef>VEE_Plant_Fern</plantDef>
+						<commonality>2</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="BasePatch">
+		<defName>VEE_Moor</defName>
+		<label>moor</label>
+		<description>An open, windswept landscape of low shrubs and grasses growing over waterlogged soil. The ground is peaty and uneven, shaped by constant exposure and poor drainage.</description>
+		
+		<biomeWhitelist>
+			<li>ColdBog</li>
+		</biomeWhitelist>
+		<terrainPatchMakers>
+			 <li>
+        <perlinFrequency>0.035</perlinFrequency>
+        <isPond>true</isPond>
+        <thresholds>
+          
+          <li>
+            <terrain>Mud</terrain>
+            <min>0.22</min>
+            <max>0.6</max>
+          </li>
+          <li>
+            <terrain>WaterShallow</terrain>
+            <min>0.6</min>
+            <max>999</max>
+          </li>
+        </thresholds>
+      </li>
+		</terrainPatchMakers>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_MoorFlora</defName>
+		<label>moor plants</label>
+		<description>This region is rich in low, hardy shrubs and grasses mingled with twisted, gnarled pines, all adapted to acidic, waterlogged soil and constant wind.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_RemoveSpecificFlora</workerClass>
+		<biomeWhitelist>
+			<li>ColdBog</li>
+		</biomeWhitelist>
+		<plantKinds>
+
+			<li>Plant_Chokevine</li>
+			<li>Plant_TallGrass</li>
+			<li>Plant_Moss</li>
+			<li>Plant_HealrootWild</li>	
+			<li MayRequire="Ludeon.RimWorld.Odyssey">Plant_Bulrush</li>			
+			<li MayRequire="Ludeon.RimWorld.Odyssey">Plant_Reeds</li>
+			<li>VEE_Plant_GnarledPine</li>
+			<li>VEE_Plant_JuniperBush</li>
+			<li>VEE_Heather</li>
+			<li>VEE_Gorse</li>
+		</plantKinds>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_GnarledPine</plantDef>
+						<commonality>0.2</commonality>
+					</li>
+					
+					<li>
+						<plantDef>VEE_Plant_JuniperBush</plantDef>
+						<commonality>0.5</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_Heather</plantDef>
+						<commonality>1</commonality>
+					</li>
+					<li>
+						<plantDef>VEE_Gorse</plantDef>
+						<commonality>1</commonality>
+					</li>
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	<TileMutatorDef ParentName="BasePatch">
+		<defName>VEE_LushLavaFields</defName>
+		<label>lush lava fields</label>
+		<description>Ancient lava flows broken by cracks and cooled rock now support dense vegetation. Heat lingers beneath the surface, creating a strange landscape where living growth spreads across black stone.</description>
+		
+		<biomeWhitelist>
+			<li>LavaField</li>
+		</biomeWhitelist>
+		<terrainPatchMakers>
+			 <li>
+        <perlinFrequency>0.035</perlinFrequency>
+        <isPond>true</isPond>
+        <thresholds>
+          
+          <li>
+            <terrain>VEE_VolcanicSoilRich</terrain>
+            <min>0.12</min>
+            <max>0.3</max>
+          </li>
+		  <li>
+            <terrain>VolcanicRock</terrain>
+            <min>0.3</min>
+            <max>0.6</max>
+          </li>
+          <li>
+            <terrain>LavaDeep</terrain>
+            <min>0.6</min>
+            <max>999</max>
+          </li>
+        </thresholds>
+      </li>
+		</terrainPatchMakers>
+	</TileMutatorDef>
+	<TileMutatorDef>
+		<defName>VEE_FirewoodTrees</defName>
+		<label>firewood trees</label>
+		<description>This region is rich in firewood trees, adapted to fertile volcanic terrain.</description>
+		<workerClass>VanillaExplorationExpanded.TileMutatorWorker_RemoveSpecificFlora</workerClass>
+		<biomeWhitelist>
+			<li>LavaField</li>
+		</biomeWhitelist>
+		<plantKinds>
+ 
+			<li>Plant_Grass</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">Plant_GrayGrass</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">Plant_PebbleCactus</li>		
+			<li>Plant_PincushionCactus</li>
+			<li>Plant_MagmaCactus</li>		
+			<li MayRequire="Ludeon.RimWorld.Odyssey">Plant_Reeds</li>
+			<li>Plant_Agave</li>
+			<li>Plant_Bush</li>
+			<li>Plant_Berry</li>
+			<li>VEE_Plant_Firewood</li>
+			<li>BurnedTree</li>
+		</plantKinds>
+		<modExtensions>
+			<li Class="VEF.Maps.TileMutatorExtension">
+				<plantDefsWithCommonality>
+					<li>
+						<plantDef>VEE_Plant_Firewood</plantDef>
+						<commonality>0.5</commonality>
+					</li>
+					
+					
+				</plantDefsWithCommonality>
+			</li>
+		</modExtensions>
+	</TileMutatorDef>
+	
+</Defs>
+

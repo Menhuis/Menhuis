@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: User -->
+<RimHUD.Layout.UserPreset>[Profil utilisateur]</RimHUD.Layout.UserPreset>
+<!-- EN: Integrated -->
+<RimHUD.Layout.IntegratedPreset>Intégré</RimHUD.Layout.IntegratedPreset>
+
+<!-- EN: Root -->
+<RimHUD.Layout.Root>Racine</RimHUD.Layout.Root>
+<!-- EN: Vertical stack -->
+<RimHUD.Layout.VStack>Stack verticale</RimHUD.Layout.VStack>
+<!-- EN: Vertical stack (filled) -->
+<RimHUD.Layout.VStackFilled>Stack vertical (rempli)</RimHUD.Layout.VStackFilled>
+<!-- EN: Horizontal stack -->
+<RimHUD.Layout.HStack>Stack Horizontal</RimHUD.Layout.HStack>
+<!-- EN: Horizontal stack (filled) -->
+<RimHUD.Layout.HStackFilled>Stack Horizontal (rempli)</RimHUD.Layout.HStackFilled>
+<!-- EN: Panel -->
+<RimHUD.Layout.Panel>Panneau</RimHUD.Layout.Panel>
+<!-- EN: Panel (filled) -->
+<RimHUD.Layout.PanelFilled>Panneau (rempli)</RimHUD.Layout.PanelFilled>
+<!-- EN: Row -->
+<RimHUD.Layout.Row>Ligne</RimHUD.Layout.Row>
+<!-- EN: Filled -->
+<RimHUD.Layout.ContainerFilled>Rempli</RimHUD.Layout.ContainerFilled>
+
+<!-- EN: Blank -->
+<RimHUD.Layout.Blank>Vide</RimHUD.Layout.Blank>
+<!-- EN: Line separator -->
+<RimHUD.Layout.Separator>Ligne de séparation</RimHUD.Layout.Separator>
+<!-- EN: Name as header -->
+<RimHUD.Layout.NameHeader>Nom dans l'en-tête</RimHUD.Layout.NameHeader>
+<!-- EN: Food selector -->
+<RimHUD.Layout.Food>Sélecteur de repas</RimHUD.Layout.Food>
+<!-- EN: Outfit selector -->
+<RimHUD.Layout.Outfit>Sélecteur de tenue</RimHUD.Layout.Outfit>
+<!-- EN: Rules selector -->
+<RimHUD.Layout.Rules>Sélecteur de règles</RimHUD.Layout.Rules>
+<!-- EN: Area selector -->
+<RimHUD.Layout.Area>Sélecteur de zone</RimHUD.Layout.Area>
+<!-- EN: Timetable selector -->
+<RimHUD.Layout.Timetable>Sélecteur du planning</RimHUD.Layout.Timetable>
+<!-- EN: Relation, kind and faction -->
+<RimHUD.Layout.RelationKindAndFaction>Relation, type et faction</RimHUD.Layout.RelationKindAndFaction>
+<!-- EN: Gender, race and age -->
+<RimHUD.Layout.GenderRaceAndAge>Sexe, race et âge</RimHUD.Layout.GenderRaceAndAge>
+<!-- EN: Health bar -->
+<RimHUD.Layout.Health>Barre de santé</RimHUD.Layout.Health>
+<!-- EN: Health condition -->
+<RimHUD.Layout.HealthCondition>État de santé</RimHUD.Layout.HealthCondition>
+<!-- EN: Mental condition -->
+<RimHUD.Layout.MentalCondition>État mental</RimHUD.Layout.MentalCondition>
+
+<!-- EN: {0} bar -->
+<RimHUD.Layout.Need>Barre de {0}</RimHUD.Layout.Need>
+<!-- EN: Mood bar -->
+<RimHUD.Layout.NeedMood>Barre d'Humeur</RimHUD.Layout.NeedMood>
+<!-- EN: Food bar -->
+<RimHUD.Layout.NeedFood>Barre de Nourriture</RimHUD.Layout.NeedFood>
+<!-- EN: Sleep bar -->
+<RimHUD.Layout.NeedSleep>Barre du Sommeil</RimHUD.Layout.NeedSleep>
+<!-- EN: Energy bar [Biotech DLC] -->
+<RimHUD.Layout.NeedEnergy>Barre d'Énergie [DLC Biotech]</RimHUD.Layout.NeedEnergy>
+<!-- EN: Recreation bar -->
+<RimHUD.Layout.NeedRecreation>Barre de Plaisir</RimHUD.Layout.NeedRecreation>
+<!-- EN: Suppression bar [Ideology DLC] -->
+<RimHUD.Layout.NeedSuppression>Barre de Répression [DLC Ideology]</RimHUD.Layout.NeedSuppression>
+
+<!-- EN: {0} skill -->
+<RimHUD.Layout.Skill>Compétence {0}</RimHUD.Layout.Skill>
+<!-- EN: Shooting skill -->
+<RimHUD.Layout.SkillShooting>Compétence Tir</RimHUD.Layout.SkillShooting>
+<!-- EN: Melee skill -->
+<RimHUD.Layout.SkillMelee>Compétence Mêlée</RimHUD.Layout.SkillMelee>
+<!-- EN: Construction skill -->
+<RimHUD.Layout.SkillConstruction>Compétence Construction</RimHUD.Layout.SkillConstruction>
+<!-- EN: Mining skill -->
+<RimHUD.Layout.SkillMining>Compétence Minage</RimHUD.Layout.SkillMining>
+<!-- EN: Cooking skill -->
+<RimHUD.Layout.SkillCooking>Compétence Cuisine</RimHUD.Layout.SkillCooking>
+<!-- EN: Plants skill -->
+<RimHUD.Layout.SkillPlants>Compétence Agriculture</RimHUD.Layout.SkillPlants>
+<!-- EN: Animals skill -->
+<RimHUD.Layout.SkillAnimals>Compétence Animaux</RimHUD.Layout.SkillAnimals>
+<!-- EN: Crafting skill -->
+<RimHUD.Layout.SkillCrafting>Compétence Artisanat</RimHUD.Layout.SkillCrafting>
+<!-- EN: Artistic skill -->
+<RimHUD.Layout.SkillArtistic>Compétence Artiste</RimHUD.Layout.SkillArtistic>
+<!-- EN: Medicine skill -->
+<RimHUD.Layout.SkillMedicine>Compétence Médecine</RimHUD.Layout.SkillMedicine>
+<!-- EN: Social skill -->
+<RimHUD.Layout.SkillSocial>Compétence Sociabilité</RimHUD.Layout.SkillSocial>
+<!-- EN: Intellectual skill -->
+<RimHUD.Layout.SkillIntellectual>Compétence Intellectuel</RimHUD.Layout.SkillIntellectual>
+
+<!-- EN: {0} training -->
+<RimHUD.Layout.Training>Entraîner {0}</RimHUD.Layout.Training>
+<!-- EN: Tameness training -->
+<RimHUD.Layout.TrainingTameness>Domestication</RimHUD.Layout.TrainingTameness>
+<!-- EN: Obedience training -->
+<RimHUD.Layout.TrainingObedience>Dressage</RimHUD.Layout.TrainingObedience>
+<!-- EN: Release training -->
+<RimHUD.Layout.TrainingRelease>Attaque</RimHUD.Layout.TrainingRelease>
+<!-- EN: Rescue training -->
+<RimHUD.Layout.TrainingRescue>Sauvetage</RimHUD.Layout.TrainingRescue>
+<!-- EN: Haul training -->
+<RimHUD.Layout.TrainingHaul>Transport</RimHUD.Layout.TrainingHaul>
+<!-- EN: Attack Target training [Odyssey DLC] -->
+<RimHUD.Layout.TrainingAttackTarget>Attaquer une cible [DLC Odyssey]</RimHUD.Layout.TrainingAttackTarget>
+<!-- EN: Comfort training [Odyssey DLC] -->
+<RimHUD.Layout.TrainingComfort>Réconforter [DLC Odyssey]</RimHUD.Layout.TrainingComfort>
+<!-- EN: Dig training [Odyssey DLC] -->
+<RimHUD.Layout.TrainingDig>Creuser [DLC Odyssey]</RimHUD.Layout.TrainingDig>
+<!-- EN: Egg Spew training [Odyssey DLC] -->
+<RimHUD.Layout.TrainingEggSpew>Projection d'œuf [DLC Odyssey]</RimHUD.Layout.TrainingEggSpew>
+<!-- EN: Forage training [Odyssey DLC] -->
+<RimHUD.Layout.TrainingForage>Fouiller [DLC Odyssey]</RimHUD.Layout.TrainingForage>
+<!-- EN: Sludge Spew training [Odyssey DLC] -->
+<RimHUD.Layout.TrainingSludgeSpew>Projection de boue [DLC Odyssey]</RimHUD.Layout.TrainingSludgeSpew>
+<!-- EN: Terror Roar training [Odyssey DLC] -->
+<RimHUD.Layout.TrainingTerrorRoar>Rugissement terrifiant [DLC Odyssey]</RimHUD.Layout.TrainingTerrorRoar>
+<!-- EN: Thrumbo Roar training [Odyssey DLC] -->
+<RimHUD.Layout.TrainingThrumboRoar>Rugissement du thrumbo [DLC Odyssey]</RimHUD.Layout.TrainingThrumboRoar>
+<!-- EN: War Trumpet training [Odyssey DLC] -->
+<RimHUD.Layout.TrainingWarTrumpet>Trompette de guerre [DLC Odyssey]</RimHUD.Layout.TrainingWarTrumpet>
+
+<!-- EN: {0} stat -->
+<RimHUD.Layout.Stat>{0}</RimHUD.Layout.Stat>
+<!-- EN: {0} record -->
+<RimHUD.Layout.Record>{0}</RimHUD.Layout.Record>
+
+<!-- EN: Master -->
+<RimHUD.Layout.Master>Maître</RimHUD.Layout.Master>
+<!-- EN: Activity -->
+<RimHUD.Layout.Activity>Activité</RimHUD.Layout.Activity>
+<!-- EN: Queued -->
+<RimHUD.Layout.Queued>Attente</RimHUD.Layout.Queued>
+<!-- EN: Equipped -->
+<RimHUD.Layout.Equipped>Équipé</RimHUD.Layout.Equipped>
+<!-- EN: Carrying -->
+<RimHUD.Layout.Carrying>Transport</RimHUD.Layout.Carrying>
+<!-- EN: Traits -->
+<RimHUD.Layout.Traits>Éléments marquants</RimHUD.Layout.Traits>
+<!-- EN: Component information -->
+<RimHUD.Layout.CompInfo>Info. supplémentaire</RimHUD.Layout.CompInfo>
+<!-- EN: Prisoner information -->
+<RimHUD.Layout.PrisonerInfo>Info. prisonnier</RimHUD.Layout.PrisonerInfo>
+
+<!-- EN: Player Humanlike -->
+<RimHUD.Layout.Target.PlayerHumanlike>Humain du joueur</RimHUD.Layout.Target.PlayerHumanlike>
+<!-- EN: Other Humanlike -->
+<RimHUD.Layout.Target.OtherHumanlike>Autre humain</RimHUD.Layout.Target.OtherHumanlike>
+<!-- EN: Player Creature -->
+<RimHUD.Layout.Target.PlayerCreature>Créature du joueur</RimHUD.Layout.Target.PlayerCreature>
+<!-- EN: Other Creature -->
+<RimHUD.Layout.Target.OtherCreature>Autre créature</RimHUD.Layout.Target.OtherCreature>
+
+<!-- EN: Low to Main color (Default) -->
+<RimHUD.Layout.BarColorStyle.LowToMain>Couleur faible à principale (Par défaut)</RimHUD.Layout.BarColorStyle.LowToMain>
+<!-- EN: Low color only -->
+<RimHUD.Layout.BarColorStyle.LowOnly>Couleur faible uniquement</RimHUD.Layout.BarColorStyle.LowOnly>
+<!-- EN: Main to Low color -->
+<RimHUD.Layout.BarColorStyle.MainToLow>Couleur principale à faible</RimHUD.Layout.BarColorStyle.MainToLow>
+<!-- EN: Main color only -->
+<RimHUD.Layout.BarColorStyle.MainOnly>Couleur principale uniquement</RimHUD.Layout.BarColorStyle.MainOnly>
+
+
+</LanguageData>

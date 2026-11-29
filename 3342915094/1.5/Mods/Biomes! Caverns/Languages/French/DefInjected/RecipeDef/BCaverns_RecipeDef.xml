@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: make mushroom must -->
+<BMT_MakeMushroomMust.label>TODO</BMT_MakeMushroomMust.label>
+<!-- EN: Make must from mushrooms. -->
+<BMT_MakeMushroomMust.description>TODO</BMT_MakeMushroomMust.description>
+<!-- EN: Making mushroom must. -->
+<BMT_MakeMushroomMust.jobString>TODO</BMT_MakeMushroomMust.jobString>
+
+
+<!-- EN: make chemfuel from boom spore sac -->
+<BMT_Make_ChemfuelFromBoomSpore.label>TODO</BMT_Make_ChemfuelFromBoomSpore.label>
+<!-- EN: Extracting a batch of chemfuel from boom spore sacs. -->
+<BMT_Make_ChemfuelFromBoomSpore.description>TODO</BMT_Make_ChemfuelFromBoomSpore.description>
+<!-- EN: Refining chemfuel from boom spore sacs. -->
+<BMT_Make_ChemfuelFromBoomSpore.jobString>TODO</BMT_Make_ChemfuelFromBoomSpore.jobString>
+
+
+<!-- EN: make go-juice from glitter -->
+<BMT_Caverns_MakeGoJuiceFromGlitter1c.label>TODO</BMT_Caverns_MakeGoJuiceFromGlitter1c.label>
+<!-- EN: Make a go-juice from glitter. -->
+<BMT_Caverns_MakeGoJuiceFromGlitter1c.description>TODO</BMT_Caverns_MakeGoJuiceFromGlitter1c.description>
+<!-- EN: Making go-juice from glitter. -->
+<BMT_Caverns_MakeGoJuiceFromGlitter1c.jobString>TODO</BMT_Caverns_MakeGoJuiceFromGlitter1c.jobString>
+
+<!-- EN: make go-juice from glitter x5 -->
+<BMT_Caverns_MakeGoJuiceFromGlitter5c.label>TODO</BMT_Caverns_MakeGoJuiceFromGlitter5c.label>
+<!-- EN: Make a go-juice from glitter. -->
+<BMT_Caverns_MakeGoJuiceFromGlitter5c.description>TODO</BMT_Caverns_MakeGoJuiceFromGlitter5c.description>
+<!-- EN: Making go-juice from glitter. -->
+<BMT_Caverns_MakeGoJuiceFromGlitter5c.jobString>TODO</BMT_Caverns_MakeGoJuiceFromGlitter5c.jobString>
+
+
+<!-- EN: make ice block -->
+<BMT_Make_IceBlock.label>TODO</BMT_Make_IceBlock.label>
+<!-- EN: Cuts ice chunks into usable blocks. -->
+<BMT_Make_IceBlock.description>TODO</BMT_Make_IceBlock.description>
+<!-- EN: Cutting stone blocks from chunk. -->
+<BMT_Make_IceBlock.jobString>TODO</BMT_Make_IceBlock.jobString>
+
+<!-- EN: make sand -->
+<BMT_Make_Sand.label>TODO</BMT_Make_Sand.label>
+<!-- EN: Break sand chunks into sand. -->
+<BMT_Make_Sand.description>TODO</BMT_Make_Sand.description>
+<!-- EN: Cutting stone blocks from chunk. -->
+<BMT_Make_Sand.jobString>TODO</BMT_Make_Sand.jobString>
+
+
+<!-- EN: make chemfuel from glow goo -->
+<BMT_MakeChemfuelFromGlowGoo.label>TODO</BMT_MakeChemfuelFromGlowGoo.label>
+<!-- EN: Make a batch of chemfuel by extracting biofuel from glow goo. -->
+<BMT_MakeChemfuelFromGlowGoo.description>TODO</BMT_MakeChemfuelFromGlowGoo.description>
+<!-- EN: Refining chemfuel from glow goo. -->
+<BMT_MakeChemfuelFromGlowGoo.jobString>TODO</BMT_MakeChemfuelFromGlowGoo.jobString>
+
+
+<!-- EN: make medicine from fungal medicine -->
+<BMT_IndustrialMedicineFromFungal.label>TODO</BMT_IndustrialMedicineFromFungal.label>
+<!-- EN: Make medicine. -->
+<BMT_IndustrialMedicineFromFungal.description>TODO</BMT_IndustrialMedicineFromFungal.description>
+<!-- EN: Making medicine. -->
+<BMT_IndustrialMedicineFromFungal.jobString>TODO</BMT_IndustrialMedicineFromFungal.jobString>
+
+<!-- EN: make medicine from fungal medicine x4 -->
+<BMT_IndustrialMedicineFromFungal4c.label>TODO</BMT_IndustrialMedicineFromFungal4c.label>
+<!-- EN: Make medicine. -->
+<BMT_IndustrialMedicineFromFungal4c.description>TODO</BMT_IndustrialMedicineFromFungal4c.description>
+<!-- EN: Making medicine. -->
+<BMT_IndustrialMedicineFromFungal4c.jobString>TODO</BMT_IndustrialMedicineFromFungal4c.jobString>
+
+
+<!-- EN: make mushroom leather -->
+<BMT_Make_Mushroomleather.label>TODO</BMT_Make_Mushroomleather.label>
+<!-- EN: Skin mushroom logs to create weak mushroom leather. -->
+<BMT_Make_Mushroomleather.description>TODO</BMT_Make_Mushroomleather.description>
+<!-- EN: Making mushroom leather. -->
+<BMT_Make_Mushroomleather.jobString>TODO</BMT_Make_Mushroomleather.jobString>
+
+
+<!-- EN: make medicine from gleamcap salve -->
+<BMT_RefineGleamcapSalve.label>TODO</BMT_RefineGleamcapSalve.label>
+<!-- EN: Use advanced biochemical extraction to separate out the useful chemicals in gleamcap salve and package them in a form more useful as medicine. -->
+<BMT_RefineGleamcapSalve.description>TODO</BMT_RefineGleamcapSalve.description>
+<!-- EN: Refining gleamcap salve into industrial medicine. -->
+<BMT_RefineGleamcapSalve.jobString>TODO</BMT_RefineGleamcapSalve.jobString>
+
+
+</LanguageData>

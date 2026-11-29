@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>RimHUD [Fr]</name>
+	<author>Joedox</author>
+	<supportedVersions>		
+		<li>1.3</li>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>Jaxe.RimHUD</packageId>
+			<displayName>RimHUD</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/1508850027</steamWorkshopUrl>
+		</li>
+	</modDependencies>	
+	<packageId>Joedox.Jaxe.RimHUD.Fr</packageId>
+	<description>
+&lt;size=18&gt;Traduction &lt;color=#3691FF&gt;fra&lt;/color&gt;&lt;color=#FFFFFF&gt;nça&lt;/color&gt;&lt;color=#E00000&gt;ise&lt;/color&gt; du mod :&lt;b&gt; RimHUD &lt;/b&gt; &lt;/size&gt;
+
+
+Version du mod : 1.16.1
+
+RimHUD est un mod d'interface utilisateur qui affiche des informations détaillées sur un personnage ou une créature sélectionnée. L'affichage du HUD est intégré au volet d'inspection qui peut être redimensionné pour s'adapter aux informations supplémentaires. Alternativement, l'HUD peut afficher une fenêtre flottante séparée et peut être ancré à n'importe quelle position sur l'écran.
+
+Des avertissements visuels apparaîtront si un colon est en danger de mort, si il a des blessures à soigner ou si il est proche de la dépression.
+	</description>
+	<loadAfter>			
+		<li>Jaxe.RimHUD</li>
+	</loadAfter>
+</ModMetaData>

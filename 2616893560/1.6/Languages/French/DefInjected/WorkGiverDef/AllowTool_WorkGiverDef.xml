@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: finish off creature -->
+<FinishOff.label>achever une créature</FinishOff.label>
+<!-- EN: finishing off -->
+<FinishOff.gerund>achèvement</FinishOff.gerund>
+<!-- EN: finish off -->
+<FinishOff.verb>achever</FinishOff.verb>
+
+<!-- EN: haul things urgently -->
+<HaulUrgently.label>transporter des choses en urgence</HaulUrgently.label>
+<!-- EN: hauling urgently -->
+<HaulUrgently.gerund>transport urgent</HaulUrgently.gerund>
+<!-- EN: haul urgently -->
+<HaulUrgently.verb>transporter en urgence</HaulUrgently.verb>
+
+
+</LanguageData>

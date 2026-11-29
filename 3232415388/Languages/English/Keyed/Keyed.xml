@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <SimpleCameraSetting>
+    <Label>Simple Camera Setting</Label>
+  </SimpleCameraSetting>
+  <ZoomRange>Zoom Range</ZoomRange>
+  <ZoomSpeed>Zoom Speed</ZoomSpeed>
+  <SilhouetteDistance>Silhouette Distance</SilhouetteDistance>
+  <HidePawnName>Hide Pawn Name</HidePawnName>
+  <HidePawnNameTooltip>Hide Pawn's name when displaying its silhouette.</HidePawnNameTooltip>
+  <DisplayDistance>Display Distance</DisplayDistance>
+  <SmoothZoom>Smooth Zoom</SmoothZoom>
+  <HideBracket>Hide Pawn Border</HideBracket>
+
+  <ZoomDebugMessage>Zoom Debug Message</ZoomDebugMessage>
+  <ZoomDebugMessageTooltip>Displays the current zoom as a message.</ZoomDebugMessageTooltip>
+
+  <DefaultValue>Default Value</DefaultValue>
+
+
+  <followCameraKey>Follow Camera Key</followCameraKey>
+  <AutoOffFollow>Auto Off Following</AutoOffFollow>
+  <AutoOffFollowTooltip>If you are not selecting your pawn, turns off Following automatically.</AutoOffFollowTooltip>
+  <FollowMessage>Following Message</FollowMessage>
+  <FollowMessageTooltip>Show a message when camera following is turned on or off.</FollowMessageTooltip>
+  <FollowSmoothTime>Smooth Following</FollowSmoothTime>
+  <FollowSmoothTimeTooltip>Controls how smoothly the camera follows the selected pawn. At 0 the pawn stays locked to the center of the screen; higher values follow more smoothly but let the pawn lag slightly behind. At 0, slight screen jitter may occur.</FollowSmoothTimeTooltip>
+
+  <CameraSpeedSettingsTitle>Camera Speed Settings</CameraSpeedSettingsTitle>
+  <CameraSpeedSettingsTooltip>Adjust the camera movement speed for each zoom level.
+This controls camera movement speed, not zoom speed.
+You can check the current zoom level via the "Zoom Debug Message" option.
+  </CameraSpeedSettingsTooltip>
+
+  <CameraSpeed1>Camera Speed (Zoom &lt; 1)</CameraSpeed1>
+  <CameraSpeed3>Camera Speed (Zoom &lt; 3)</CameraSpeed3>
+  <CameraSpeed5>Camera Speed (Zoom &lt; 5)</CameraSpeed5>
+  <CameraSpeed10>Camera Speed (Zoom &lt; 10)</CameraSpeed10>
+  <CameraSpeed20>Camera Speed (Zoom &lt; 20)</CameraSpeed20>
+  <CameraSpeed40>Camera Speed (Zoom &lt; 40)</CameraSpeed40>
+  <CameraSpeed60>Camera Speed (Zoom &lt; 60)</CameraSpeed60>
+  <CameraSpeed100>Camera Speed (Zoom &lt; 100)</CameraSpeed100>
+  <CameraSpeed200>Camera Speed (Zoom &lt; 200)</CameraSpeed200>
+
+  <ZoomSpeed1>Zoom Speed (Zoom &lt; 1)</ZoomSpeed1>
+  <ZoomSpeed3>Zoom Speed (Zoom &lt; 3)</ZoomSpeed3>
+  <ZoomSpeed5>Zoom Speed (Zoom &lt; 5)</ZoomSpeed5>
+  <ZoomSpeed10>Zoom Speed (Zoom &lt; 10)</ZoomSpeed10>
+  <ZoomSpeed20>Zoom Speed (Zoom &lt; 20)</ZoomSpeed20>
+  <ZoomSpeed40>Zoom Speed (Zoom &lt; 40)</ZoomSpeed40>
+  <ZoomSpeed60>Zoom Speed (Zoom &lt; 60)</ZoomSpeed60>
+  <ZoomSpeed100>Zoom Speed (Zoom &lt; 100)</ZoomSpeed100>
+  <ZoomSpeed200>Zoom Speed (Zoom &lt; 200)</ZoomSpeed200>
+
+  <SCS_BracketHideMode_Title>Selection Bracket</SCS_BracketHideMode_Title>
+  <SCS_BracketHideMode_Tooltip>Choose when to hide the selection brackets.</SCS_BracketHideMode_Tooltip>
+
+  <SCS_BracketHideMode_Never>Always show</SCS_BracketHideMode_Never>
+  <SCS_BracketHideMode_Always>Always hide</SCS_BracketHideMode_Always>
+  <SCS_BracketHideMode_WhenFollowing>Hide when following</SCS_BracketHideMode_WhenFollowing>
+
+  <SilhouetteDistanceTooltip>Set to 100 to disable</SilhouetteDistanceTooltip>
+  <DisplayDistanceTooltip>Display distance for item quantities and progress bars</DisplayDistanceTooltip>
+</LanguageData>

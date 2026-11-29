@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<KC_GizmoKeepConvertingLabel>Weiter bekehren</KC_GizmoKeepConvertingLabel>
+	<KC_GizmoKeepConvertingDesc>Wähle ein Ziel, das automatisch erneut mit „Bekehren“ bearbeitet wird, bis es deine Ideologie übernimmt.</KC_GizmoKeepConvertingDesc>
+	<KC_GizmoKeepConvertingCancelLabel>Weiter bekehren: {0}</KC_GizmoKeepConvertingCancelLabel>
+	<KC_GizmoKeepConvertingCancelDesc>Klicke, um das aktuelle Ziel für „Weiter bekehren“ abzubrechen.</KC_GizmoKeepConvertingCancelDesc>
+	<KC_RemoveTargetNoHumanlike>Automatische Bekehrung abgebrochen: Ziel ist nicht menschlich.</KC_RemoveTargetNoHumanlike>
+	<KC_RemoveTargetSelf>Automatische Bekehrung abgebrochen: Kann nicht auf sich selbst angewendet werden.</KC_RemoveTargetSelf>
+	<KC_RemoveTargetDeadTarget>Automatische Bekehrung abgebrochen: Ziel ist tot.</KC_RemoveTargetDeadTarget>
+	<KC_RemoveTargetCryptosleepTarget>Automatische Bekehrung abgebrochen: Ziel ist im Cryptoschlaf.</KC_RemoveTargetCryptosleepTarget>
+	<KC_RemoveTargetHostileTarget>Automatische Bekehrung abgebrochen: Ziel darf nicht feindlich sein.</KC_RemoveTargetHostileTarget>
+	<KC_RemoveTargetTargetHasSameIdeology>Automatische Bekehrung abgebrochen: Ziel hat jetzt die selbe Ideologie.</KC_RemoveTargetTargetHasSameIdeology>
+	<KC_SettingsTitle>Weiter bekehren</KC_SettingsTitle>
+	<KC_SettingsTicksBetweenChecksLabel>Ticks zwischen Überprüfungen: {0}</KC_SettingsTicksBetweenChecksLabel>
+	<KC_SettingsTicksBetweenChecksDesc>(2500 = 1 Ingame-Stunde, 60000 = 1 Ingame-Tag)</KC_SettingsTicksBetweenChecksDesc>
+	<KC_SettingsEnableMaxDistanceLabel>Entfernung zum Ziel begrenzen</KC_SettingsEnableMaxDistanceLabel>
+	<KC_SettingsEnableMaxDistanceDesc>Wenn der Moralische Anführer weiter als die angegebene Entfernung vom Ziel entfernt ist, wird die Bekehrung in diesem Durchlauf ignoriert. Dies verhindert, dass der Anführer quer über die Karte läuft.</KC_SettingsEnableMaxDistanceDesc>
+	<KC_SettingsMaxDistanceLabel>Maximale Entfernung zum Ziel für automatische Bekehrung (in Feldern): {0}</KC_SettingsMaxDistanceLabel>
+	<KC_SettingsAllowWakeupLabel>Schlafende Ziele wecken</KC_SettingsAllowWakeupLabel>
+	<KC_SettingsAllowWakeupDesc>Wenn deaktiviert, wird der Moralische Anführer schlafende Ziele nicht bekehren.</KC_SettingsAllowWakeupDesc>#
+	<KC_SettingsSkipWhenConversionRitualOffPenaltyLabel>Bekehren überspringen, wenn Bekehrungsritual bereit ist</KC_SettingsSkipWhenConversionRitualOffPenaltyLabel>
+	<KC_SettingsSkipWhenConversionRitualOffPenaltyDesc>Das Bekehrungsritual hat eine 20-tägige Abklingzeit nach seiner Durchführung. Wenn diese Option aktiviert ist, wird das automatische Konvertieren deaktiviert, solange das Ritual einsatzbereit ist. Bitte beachte, dass Bekehrungsrituale nicht automatisiert werden.</KC_SettingsSkipWhenConversionRitualOffPenaltyDesc>
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Ability_Valstrax_JetSpinSlash.label>Spinning Wing Sweep</GCF_Ability_Valstrax_JetSpinSlash.label>
+  <GCF_Ability_Valstrax_JetSpinSlash.description>Ignite the wing nozzles to whip the body through a blistering full-circle spin, sweeping aside everything within reach of the extended lancewing.</GCF_Ability_Valstrax_JetSpinSlash.description>
+  <GCF_Ability_Valstrax_JetSpinSlash.verbProperties.label>Spinning Wing Sweep</GCF_Ability_Valstrax_JetSpinSlash.verbProperties.label>
+  <GCF_Ability_Valstrax_DragonCannon.label>Dragon Energy Cannon</GCF_Ability_Valstrax_DragonCannon.label>
+  <GCF_Ability_Valstrax_DragonCannon.description>Invert both wings forward and open every lancewing vent toward the quarry, unleashing a searing barrage of condensed crimson dragon energy.</GCF_Ability_Valstrax_DragonCannon.description>
+  <GCF_Ability_Valstrax_DragonCannon.verbProperties.label>Dragon Energy Cannon</GCF_Ability_Valstrax_DragonCannon.verbProperties.label>
+  <GCF_Ability_Valstrax_JetWingThrust.label>Jet Rush</GCF_Ability_Valstrax_JetWingThrust.label>
+  <GCF_Ability_Valstrax_JetWingThrust.description>Fold both lancewings aft into a razor-sleek cone and ignite all six vents, rocketing straight ahead at supersonic speed like a crimson streak.</GCF_Ability_Valstrax_JetWingThrust.description>
+  <GCF_Ability_Valstrax_JetWingThrust.verbProperties.label>Jet Rush</GCF_Ability_Valstrax_JetWingThrust.verbProperties.label>
+  <GCF_Ability_Valstrax_CometAmbush.label>Comet</GCF_Ability_Valstrax_CometAmbush.label>
+  <GCF_Ability_Valstrax_CometAmbush.description>Soar into the upper atmosphere on twin blazing trails, circle high above like an omen of calamity, and plummet straight down as a streaking crimson comet.</GCF_Ability_Valstrax_CometAmbush.description>
+  <GCF_Ability_Valstrax_CometAmbush.verbProperties.label>Comet</GCF_Ability_Valstrax_CometAmbush.verbProperties.label>
+  <GCF_Ability_Valstrax_SkyDiveSlam.label>Sky-Render Dive Slam</GCF_Ability_Valstrax_SkyDiveSlam.label>
+  <GCF_Ability_Valstrax_SkyDiveSlam.description>While airborne, angle both blazing lancewings into a supersonic delta wedge and rocket diagonally onto ground prey, cleaving the earth with a twin wing-lance shockwave on touchdown.</GCF_Ability_Valstrax_SkyDiveSlam.description>
+  <GCF_Ability_Valstrax_SkyDiveSlam.verbProperties.label>Sky-Render Dive Slam</GCF_Ability_Valstrax_SkyDiveSlam.verbProperties.label>
+</LanguageData>

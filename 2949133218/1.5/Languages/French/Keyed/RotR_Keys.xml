@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Romance on the Rim -->
+<RomanceOnTheRim>Romance on the Rim </RomanceOnTheRim>
+<!-- EN: StartMarriage -->
+<TryStartMarriageButtonLabel>Commencer le mariage</TryStartMarriageButtonLabel>
+<!-- EN: Select fiances and start their marriage immediately. -->
+<TryStartMarriageButtonDesc>Sélectionner des fiancés et commencer leur mariage immédiatement.</TryStartMarriageButtonDesc>
+<!-- EN: Assigned: -->
+<AssignedFiances>Assignés :</AssignedFiances>
+<!-- EN: Unassign -->
+<CeremonyFiancesUnassign>Annuler</CeremonyFiancesUnassign>
+<!-- EN: Candidates: -->
+<FiancesCandidates>Candidats :</FiancesCandidates>
+<!-- EN: Reassign -->
+<CeremonyFiancesReassign>Réassigner</CeremonyFiancesReassign>
+<!-- EN: Assign -->
+<CeremonyFiancesAssign>Assigner</CeremonyFiancesAssign>
+<!-- EN: Cancel -->
+<CancelButton>Annuler</CancelButton>
+<!-- EN: Confirm -->
+<ConfirmButton>Confirmer</ConfirmButton>
+<!-- EN: Disable romance need on this pawn. !!IRREVERSIBLE, USE WITH CAUTION!! -->
+<NeedTab_DisableRomanceNeedTip>Désactive le besoin de romance sur ce colon. /!\ IRRÉVERSIBLE, À UTILISER AVEC PRÉCAUTION /!\</NeedTab_DisableRomanceNeedTip>
+<!-- EN: Anniversary today -->
+<RotR_AnniversaryToday>Joyeux anniversaire</RotR_AnniversaryToday>
+
+<!-- settings -->
+<!-- tabs -->
+<!-- EN: General -->
+<RotR_Settings_GeneralTab>Général</RotR_Settings_GeneralTab>
+<!-- EN: Interaction -->
+<RotR_Settings_InteractionTab>Interaction</RotR_Settings_InteractionTab>
+<!-- EN: Precept -->
+<RotR_Settings_PreceptTab>Précepte</RotR_Settings_PreceptTab>
+<!-- EN: Quest -->
+<RotR_Settings_QuestTab>Quête</RotR_Settings_QuestTab>
+<!-- EN: Wedding Ceremony -->
+<RotR_Settings_WeddingTab>Cérémonie de mariage</RotR_Settings_WeddingTab>
+<!-- EN: Comms Console -->
+<RotR_Settings_ConsoleTab>Console de communication</RotR_Settings_ConsoleTab>
+
+<!-- EN: Reset to default -->
+<RotR_Setting_ResetToDefault>Réinitialiser par défaut</RotR_Setting_ResetToDefault>
+
+<!-- general -->
+<!-- EN: Enable romance need and interactions -->
+<RotR_Setting_EnableNeedAndInteraction>Activer le besoin de romance et les interactions</RotR_Setting_EnableNeedAndInteraction>
+<!-- EN: If toggle off, all pawns will have no romance need and no interactions will be triggered. You can delete romance need for specific pawn in Needs Tab under Dev mode. -->
+<RotR_Setting_EnableNeedAndInteraction_Tooltip>Si désactivé, tous les colons n'auront pas besoin de romance et aucune interaction ne sera déclenchée. Vous pouvez supprimer le besoin de romance d'un colon spécifique dans l'onglet Besoins en mode Dev.</RotR_Setting_EnableNeedAndInteraction_Tooltip>
+<!-- EN: Enable arguments and quarrels -->
+<RotR_Setting_EnableQuarrels>Activer les disputes et les querelles</RotR_Setting_EnableQuarrels>
+<!-- EN: Lovers might have arguments or quarrels randomly based on compatibility and mood. If toggle off, lovers will never argue or quarrel. -->
+<RotR_Setting_EnableQuarrels_Tooltip>Les amoureux peuvent se disputer ou se quereller de façon aléatoire en fonction de leur compatibilité et de leur humeur. Si désactivé, les amoureux ne se disputeront jamais.</RotR_Setting_EnableQuarrels_Tooltip>
+<!-- EN: Enable thoughts -->
+<RotR_Setting_EnableThoughts>Activer les pensées</RotR_Setting_EnableThoughts>
+<!-- EN: Toggle for Longing, Estranged, Reunion, and Worry thoughts added by this mod. -->
+<RotR_Setting_EnableThoughts_Tooltip>Si activé, les pensées de nostalgie, de séparation, de retrouvailles et d'inquiétude ajoutées par ce mod seront présentes.</RotR_Setting_EnableThoughts_Tooltip>
+<!-- EN: Enable same daily routine for lovers -->
+<RotR_Setting_EnableSameDayRoutine>Activer la même routine quotidienne pour les amoureux</RotR_Setting_EnableSameDayRoutine>
+<!-- EN: When toggle on, lovers will try to have the same daily routine (go to bed as his/her lover does). Default On. -->
+<RotR_Setting_EnableSameDayRoutine_Tooltip>Si activé, les amoureux essaieront d'avoir la même routine quotidienne (se coucher en même temps que leur moitié). Activé par défaut.</RotR_Setting_EnableSameDayRoutine_Tooltip>
+
+<!-- interaction -->
+<!-- EN: Romance need fall rate per day (default: 25%): {0}%  -->
+<RotR_Setting_NeedFallPerDay>Taux de chute en romance par jour (défaut 25%) : {0}%</RotR_Setting_NeedFallPerDay>
+<!-- EN: Max distance to trigger romantic interactions (default 65): {0} -->
+<RotR_Setting_MaxDistanceForInteractions>Distance max des interactions romantiques (défaut 65) : {0}</RotR_Setting_MaxDistanceForInteractions>
+<!-- EN: Tweak interactions weights (Randomly pick one of them): -->
+<RotR_Setting_InteractionSelectionWeight>Modifier les poids des interactions (affecte les chances de réussite) :</RotR_Setting_InteractionSelectionWeight>
+<!-- EN: Default is 100%, set it to 0 to disable that kind of interaction, or raise it to increase its chance over others. -->
+<RotR_Setting_InteractionSelectionWeightToolTip>La valeur par défaut est 1. Mettez-la à 0 pour désactiver ce type d'interaction ou augmentez-la pour accroître les chances d'interaction.</RotR_Setting_InteractionSelectionWeightToolTip>
+<!-- EN: Kiss: {0}% -->
+<RotR_Setting_KissSelectionWeight>Embrasser : {0}%</RotR_Setting_KissSelectionWeight>
+<!-- EN: Get joy together: {0}% -->
+<RotR_Setting_GetJoyTogetherSelectionWeight>La joie de vivre ensemble : {0}%</RotR_Setting_GetJoyTogetherSelectionWeight>
+<!-- EN: Pillow talk: {0}% -->
+<RotR_Setting_PillowTalkSelectionWeight>Conversation sur l'oreiller : {0}%</RotR_Setting_PillowTalkSelectionWeight>
+<!-- EN: Muscial performance: {0}% -->
+<RotR_Setting_MusicalPerformanceSelectionWeight>Spectacle musical : {0}%</RotR_Setting_MusicalPerformanceSelectionWeight>
+<!-- EN: Skygaze together: {0}% -->
+<RotR_Setting_SkygazeTogetherSelectionWeight>Admirer les étoiles ensemble : {0}%</RotR_Setting_SkygazeTogetherSelectionWeight>
+<!-- EN: Shared reading: {0}% -->
+<RotR_Setting_SharedReadingSelectionWeight>Lecture partagée : {0}%</RotR_Setting_SharedReadingSelectionWeight>
+<!-- EN: Read together: {0}% -->
+<RotR_Setting_ReadTogetherSelectionWeight>Lire ensemble : {0}%</RotR_Setting_ReadTogetherSelectionWeight>
+<!-- EN: Snowball fight: {0}% -->
+<RotR_Setting_SnowballFightSelectionWeight>Bataille de boules de neige : {0}%</RotR_Setting_SnowballFightSelectionWeight>
+<!-- EN: Stroll together: {0}% -->
+<RotR_Setting_StrollTogetherSelectionWeight>Se promener ensemble : {0}%</RotR_Setting_StrollTogetherSelectionWeight>
+
+<!-- precept -->
+<!-- EN: (Backward compat) Right click control for those who owns Ideology but not Biotech. Use Social Tab if you have Biotech. You should see nothing below. -->
+<RotR_Setting_PreceptTabTip>(Compatibilité ascendante) Contrôle du clic droit pour ceux qui possèdent Ideology mais pas Biotech. Utilisez l'onglet social si vous avez Biotech. Vous ne devriez rien voir en dessous.</RotR_Setting_PreceptTabTip>
+
+<!-- quest -->
+<!-- EN: Enable quests -->
+<RotR_Setting_EnableQuest>Activer les quêtes</RotR_Setting_EnableQuest>
+<!-- EN: Toggle off if you don't like the "events" added by this mod. They won't be triggered in the game. -->
+<RotR_Setting_EnableQuestTooltip>Désactivez cette option si vous n'aimez pas les "événements" ajoutés par ce mod. Ils ne seront pas déclenchés dans le jeu.</RotR_Setting_EnableQuestTooltip>
+<!-- EN: Adoption is designed to be triggered at kids' birthday with a chance.  -->
+<RotR_Setting_Quest_Adoption_Desc>L'adoption se déclenche à l'occasion de l'anniversaire de enfant.</RotR_Setting_Quest_Adoption_Desc>
+<!-- EN: Adopt whenever possible -->
+<RotR_Setting_AlwaysAdopt>Adopter dès que possible</RotR_Setting_AlwaysAdopt>
+<!-- EN: Adoption will trigger for all eligible children. -->
+<RotR_Setting_AlwaysAdopts_Tooltip>L'adoption sera déclenchée pour tous les enfants éligibles.</RotR_Setting_AlwaysAdopts_Tooltip>
+<!-- EN: Base chance for adoption (default 20%): {0}% -->
+<RotR_Setting_AdoptionBaseChance>Chance de base pour l'adoption (défaut 20%) : {0}%</RotR_Setting_AdoptionBaseChance>
+<!-- EN: Max age for adoption (default 13):  -->
+<RotR_Setting_MaxAgeForAdoption>Âge maximum pour l'adoption (défaut 13) : </RotR_Setting_MaxAgeForAdoption>
+<!-- EN: Min age for adoption (defulat 8):  -->
+<RotR_Setting_MinAgeForAdoption>Âge minimum pour l'adoption (défaut 8) : </RotR_Setting_MinAgeForAdoption>
+<!-- EN: Min years in the colony (default 4):  -->
+<RotR_Setting_AdoptionMinYearsInColony>Nombre min. d'années dans la colonie (défaut 4) : </RotR_Setting_AdoptionMinYearsInColony>
+
+<!-- EN: Other quests will be triggered by vanilla quest system with chance. Tweak base chances here (game reload needed): -->
+<RotR_Setting_Quest_Other_Desc>Les autres quêtes seront déclenchées par le système de quêtes du jeu. Modifiez les chances de base ici (rechargement du jeu nécessaire)</RotR_Setting_Quest_Other_Desc>
+<!-- EN: A Heart's Return (default 15%): {0}% -->
+<RotR_Setting_AHeartsReturnBaseChance>Le retour d'un grand amour (défaut 15%) : {0}%</RotR_Setting_AHeartsReturnBaseChance>
+<!-- EN: Bond Of Freedom (default 50%): {0}% -->
+<RotR_Setting_BondOfFreedomBaseChance>Lien de liberté (défaut 50%) : {0}%</RotR_Setting_BondOfFreedomBaseChance>
+<!-- EN: Crush (default 50%): {0}% -->
+<RotR_Setting_CrushBaseChance>Chance de base pour le béguin (défaut 50%) : {0}%</RotR_Setting_CrushBaseChance>
+<!-- EN: Diplomatic Marriage (default 50%): {0}% -->
+<RotR_Setting_DiplomaticMarriageBaseChance>Mariage diplomatique (défaut 50%) : {0}%</RotR_Setting_DiplomaticMarriageBaseChance>
+<!-- EN: Diplomatic Marriage Away (default 50%): {0}% -->
+<RotR_Setting_DiplomaticMarriageAwayBaseChance>Mariage diplomatique à l'extérieur (défaut 50%) : {0}%</RotR_Setting_DiplomaticMarriageAwayBaseChance>
+<!-- EN: Kidney Trade (default 10%): {0}% -->
+<RotR_Setting_KidneyTradeBaseChance>Marchand de reins (défaut 10%) : {0}%</RotR_Setting_KidneyTradeBaseChance>
+<!-- EN: Orphan Lover (default 15%): {0}% -->
+<RotR_Setting_OrphanLoverBaseChance>Orphelin amoureux (défaut 15%) : {0}%</RotR_Setting_OrphanLoverBaseChance>
+
+<!-- wedding -->
+<!-- EN: Bridesmaid and groomsman must be friend of the fiances -->
+<RotR_Setting_GroomsmanAndBridesmaidMustBeFriend>Les demoiselles d'honneur et les garçons d'honneur doivent être des amis des fiancés.</RotR_Setting_GroomsmanAndBridesmaidMustBeFriend>
+<!-- EN: By default, we only allow their friends to be bridesmaid and groomsman. You can turn it off to allow anyone. -->
+<RotR_Setting_GroomsmanAndBridesmaidMustBeFriend_Tooltip>Par défaut, nous n'autorisons que leurs amis à être demoiselle d'honneur et garçon d'honneur. Vous pouvez désactiver cette option pour autoriser n'importe qui.</RotR_Setting_GroomsmanAndBridesmaidMustBeFriend_Tooltip>
+<!-- EN: For friends, their relationship should be at least (default 30): {0} -->
+<RotR_Setting_FriendRelationThreshold>Pour les amis, leur relation doit être d'au moins (défaut 30) : {0}</RotR_Setting_FriendRelationThreshold>
+<!-- EN: Show debug cells for marriage cell finder -->
+<RotR_Setting_EnableDebugLogForMarriageCellFinder>Afficher les cases de mariage debug</RotR_Setting_EnableDebugLogForMarriageCellFinder>
+<!-- EN: Show debug information for marriage cell finder. -->
+<RotR_Setting_EnableDebugLogForMarriageCellFinder_Tooltip>Afficher les informations de debug pour la recherche de case de mariage.</RotR_Setting_EnableDebugLogForMarriageCellFinder_Tooltip>
+
+<!-- comms console -->
+<!-- EN: Request a diplomatic marriage (cost: {0} goodwill) -->
+<RotR_Comms_RequestDiplomaticMarriage>Demander un mariage diplomatique (coût : {0} de relation)</RotR_Comms_RequestDiplomaticMarriage>
+<!-- EN: not available -->
+<RotR_Comms_RequestNotAvailable>non disponible</RotR_Comms_RequestNotAvailable>
+<!-- EN: You negotiated with {0} for the diplomatic marriage. -->
+<RotR_Comms_RequestDone>Vous avez négocié avec {0} pour un mariage diplomatique.</RotR_Comms_RequestDone>
+<!-- EN: Offer a diplomatic marriage -->
+<RotR_Comms_OfferDiplomaticMarriage>Proposer un mariage diplomatique</RotR_Comms_OfferDiplomaticMarriage>
+<!-- EN: must not be hostile -->
+<RotR_Comms_MustNotBeHostile>ne doit pas être hostile</RotR_Comms_MustNotBeHostile>
+<!-- EN: no nearby settlement available within {0} tiles -->
+<RotR_Comms_OfferNotAvailable>aucune colonie proche n'est disponible dans un rayon de {0} tuiles</RotR_Comms_OfferNotAvailable>
+<!-- EN: You negotiated with {0} for the diplomatic marriage. -->
+<RotR_Comms_OfferDone>Vous avez négocié avec {0} pour un mariage diplomatique.</RotR_Comms_OfferDone>
+
+<!-- EN: Diplomatic Marriage request goodwill cost (default 15): {0} -->
+<RotR_Setting_DMRequestGoodwillCost>Coût en relation du mariage diplomatique (défaut 15) : {0}</RotR_Setting_DMRequestGoodwillCost>
+<!-- EN: Offering diplomatic marriage and send them to a nearby settlement of that faction. The quest will be disabled if no such settlement. -->
+<RotR_Setting_Quest_DiplomaticMarriageAway_Desc>Offrez-leur un mariage diplomatique et envoyez-les dans une colonie voisine de cette faction. La quête sera désactivée s'il n'y a pas de colonie de ce type.</RotR_Setting_Quest_DiplomaticMarriageAway_Desc>
+<!-- EN: Max distance for "nearby" settlement (default 32 tiles): {0} -->
+<RotR_Setting_DiplomaticMarriageAwayMaxDistance>Distance max pour une colonie "proche" (défaut 32 tuiles) : {0}</RotR_Setting_DiplomaticMarriageAwayMaxDistance>
+
+
+</LanguageData>

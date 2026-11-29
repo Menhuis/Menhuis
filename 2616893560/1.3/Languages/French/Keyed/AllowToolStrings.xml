@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<Allow_area_success>{0} objets autorisés.</Allow_area_success>
+<Allow_area_failure>Aucun objet interdit trouvé.</Allow_area_failure>
+
+<Forbid_area_success>{0} objets interdits.</Forbid_area_success>
+<Forbid_area_failure>Aucun objet interdit trouvé.</Forbid_area_failure>
+
+<Allow_all_success>{0} choses autorisées sur la carte.</Allow_all_success>
+<Allow_all_failure>Aucun objet interdit trouvé.</Allow_all_failure>
+
+<Mass_Select_success>Sélectionner {0} {1} à travers la carte.</Mass_Select_success>
+
+<setting_showTool_label>Afficher l'outil: {0}</setting_showTool_label>
+<setting_showTool_desc>Lorsqu'il est activé, cet outil de selection apparaîtra dans le menu Architecte.</setting_showTool_desc>
+<setting_globalHotkeys_label>Utiliser des raccourcis clavier</setting_globalHotkeys_label>
+<setting_globalHotkeys_desc>Lorsqu'ils sont activés, les outils peuvent être sélectionnés de n'importe où en appuyant sur la touche attribuée.\nVoir Options &gt; de configuration du clavier pour personnaliser les touches.</setting_globalHotkeys_desc> 
+<setting_selectionLimit_label>Limite de sélection</setting_selectionLimit_label>
+<setting_selectionLimit_desc>Limite le nombre d'objet pouvant être sélectionnés simultanément par l'outil "Sélection similaire". Un réglage trop élevé peut faire ramer le jeu lors de la sélection des objets.</setting_selectionLimit_desc>
+<setting_contextWatermark_label>Filigrane du menu contextuel</setting_contextWatermark_label>
+<setting_contextWatermark_desc>Affiche un filigrane Allow Tool dans les menus contextuels de l'outil lorsqu'il est activé.</setting_contextWatermark_desc>
+<setting_contextOverlay_label>Clic droit sur l’icône outils</setting_contextOverlay_label>
+<setting_contextOverlay_desc>Lorsqu'il est activé, affiche une petite icône sur les outils de selection qui ont un menu contextuel.</setting_contextOverlay_desc>
+<setting_extendedContextHotkey_label>Raccourci clavier "Action contextuelle" étendu</setting_extendedContextHotkey_label>
+<setting_extendedContextHotkey_desc>Lorsqu'aucun outil n'est sélectionné, le raccourci "Action contextuelle" active l'action contextuelle sur le premier outil visible lorsque les objets sont sélectionnés.</setting_extendedContextHotkey_desc>
+<setting_reverseDesignatorPick_label>Outil de sélection parmi les objets sélectionnés</setting_reverseDesignatorPick_label>
+<setting_reverseDesignatorPick_desc>Maintenir la touche Maj enfoncée et cliquer sur un outil tout en ayant des objets sélectionnés ramènera cet outil au lieu de l'activer sur les objets.</setting_reverseDesignatorPick_desc>
+<setting_finishOffUnforbids_label>Achever et transporter</setting_finishOffUnforbids_label>
+<setting_finishOffUnforbids_desc>Lorsqu'ils sont activés, les corps et objets déposés lors de l'achèvement des créatures seront automatiquement autorisés à être transportés.</setting_finishOffUnforbids_desc>
+<setting_providerPrefix>Activer: {0}</setting_providerPrefix>
+<setting_provider_desc>Lorsqu'il est activé, ajoute un menu contextuel à l'outil qui lui permet d'affecter la carte entière.</setting_provider_desc>
+<setting_showToggles_btn>▼ Afficher les paramètres ▼</setting_showToggles_btn>
+<setting_showToolToggles_label>Activer ou désactiver les outils</setting_showToolToggles_label>
+<setting_showProviderToggles_label>Activer ou désactiver les menus contextuels</setting_showProviderToggles_label>
+<setting_showReverseToggles_label>Outils sur les choses sélectionnées</setting_showReverseToggles_label>
+<setting_reverseDesignator_desc>Lorsqu'il est activé, affiche cet outil lorsque les objets pris en charge sont sélectionnés. Redémarrez le jeu pour que ce paramètre prenne effet.</setting_reverseDesignator_desc>
+<setting_haulUrgentlyWorktype_label>Afficher le type de travail "Transporter en urgence"</setting_haulUrgentlyWorktype_label>
+<setting_haulUrgentlyWorktype_desc>Lorsqu'il est activé, affiche le type de travail pour l'outil "Transporter en urgence" dans l'onglet Travail. \nLe jeu doit être redémarré pour que ce paramètre prenne effet.</setting_haulUrgentlyWorktype_desc>
+<setting_finishOffWorktype_label>Afficher le type de travail "Achever"</setting_finishOffWorktype_label>
+<setting_finishOffWorktype_desc>Lorsqu'il est activé, affiche le type de travail pour l'outil "Achever" dans l'onglet Travail. \nLe jeu doit être redémarré pour que ce paramètre prenne effet.</setting_finishOffWorktype_desc>
+<setting_finishOffSkill_label>Compétence requise "Achever"</setting_finishOffSkill_label>
+<setting_finishOffSkill_desc>L'outil "Achever" nécessite un colon avec une compétence de mêlée suffisamment élevée pour être utilisé.</setting_finishOffSkill_desc>
+<setting_replaceIcons_label>Remplacer les icônes Autoriser/Interdire</setting_replaceIcons_label>
+<setting_replaceIcons_desc>Remplacer les icônes des outils Autoriser et Interdire par des icônes plus claires. \nLe jeu doit être redémarré pour que ce paramètre prenne effet.</setting_replaceIcons_desc>
+
+<setting_partyHunt_label>Outil Partie de chasse</setting_partyHunt_label>
+<setting_partyHunt_desc>Lorsqu'il est activé, affiche le bouton "Partie de chasse" pour les colons mobilisés.</setting_partyHunt_desc>
+<setting_partyHuntFinish_label>Achever les animaux</setting_partyHuntFinish_label>
+<setting_partyHuntDesignated_label>Animaux désignés pour la chasse uniquement</setting_partyHuntDesignated_label>
+<setting_partyHuntUnforbid_label>Proie non autorisée</setting_partyHuntUnforbid_label>
+
+<setting_storageSpaceAlert_label>Alerte d'espace de stockage</setting_storageSpaceAlert_label>
+<setting_storageSpaceAlert_desc>Vous serez averti par un message d'alerte lorsqu'il y a des choses marquées pour être transportées en urgence, mais aucun endroit pour les stocker.</setting_storageSpaceAlert_desc>
+
+<SelectSimilar_cursor_needConstraint>Cliquer pour choisir quelque chose</SelectSimilar_cursor_needConstraint>
+<SelectSimilar_cursor_nowSelecting>Faites glisser pour une sélection unique: {0}</SelectSimilar_cursor_nowSelecting>
+<SelectSimilar_cursor_limit>Limite de sélection atteinte</SelectSimilar_cursor_limit>
+<SelectSimilar_numMoreTypes>({0} plus)</SelectSimilar_numMoreTypes>
+
+<Haul_urgently_success>{0} objets seront transportés en urgence.</Haul_urgently_success>
+<Haul_urgently_failure>Aucun objet à transporter n'a été trouvé.</Haul_urgently_failure>
+
+<Harvest_fully_grown_success>{0} plantes adultes mûrs pour la récolte.</Harvest_fully_grown_success>
+<Harvest_fully_grown_failure>Aucune nouvelle plante ou arbre adulte n'a été trouvé.</Harvest_fully_grown_failure>
+
+<StripMine_win_horizontalSpacing>Espacement horizontal</StripMine_win_horizontalSpacing>
+<StripMine_win_verticalSpacing>Espacement vertical</StripMine_win_verticalSpacing>
+<StripMine_win_showWindow>Afficher cette fenêtre</StripMine_win_showWindow>
+<StripMine_win_showWindow_tip>Désactiver pour utiliser automatiquement ces paramètres la prochaine fois. \nMaintenir la touche Maj enfoncée pour afficher à nouveau cette fenêtre.</StripMine_win_showWindow_tip>
+<StripMine_win_variableOffset>Décalage de grille variable</StripMine_win_variableOffset>
+<StripMine_win_variableOffset_tip>Lorsqu'elle est activée, la grille s'étendra à partir du point de départ de la sélection. Sinon, les lignes de la grille passeront toujours par les mêmes cellules, quel que soit l'endroit où la sélection a commencé.</StripMine_win_variableOffset_tip>
+<StripMine_cursor_autoApply>Appliquer immédiatement</StripMine_cursor_autoApply>
+
+<Alert_noStorage_label>Aucun espace de stockage</Alert_noStorage_label>
+<Alert_noStorage_desc>Les objets marqués pour un transport urgent n'ont aucun endroit où être stockés: \n{0}\n\nAnnulez la selection ou libérez de l'espace de stockage. \nPeut être désactivé dans les options &gt; Paramètres.</Alert_noStorage_desc>
+
+<Finish_off_skillRequired>Requiert un colon avec une compétence en mêlée de {0} ou plus pour l'utiliser.</Finish_off_skillRequired>
+<Finish_off_pawnSkillRequired>compétence de mêlée {0} requise</Finish_off_pawnSkillRequired>
+<Finish_off_success>{0} cibles ont été marquées.</Finish_off_success>
+<Finish_off_failure>Aucune créature abattue valide n'a été trouvée.</Finish_off_failure>
+<Finish_off_floatMenu>Achever {0}</Finish_off_floatMenu>
+<Finish_off_floatMenu_reason_friendly>amical, maintenir Maj</Finish_off_floatMenu_reason_friendly>
+
+<Designator_context_similar>Sélectionner tous sur la carte.</Designator_context_similar>
+<Designator_context_similar_succ>{0} objets similaires sélectionnés sur la carte.</Designator_context_similar_succ>
+<Designator_context_similar_part>{0} objets similaires les plus proches sur {1} sélectionnés sur la carte.</Designator_context_similar_part>
+<Designator_context_similar_fail>Un élément doit être sélectionner pour une sélection similaire.</Designator_context_similar_fail>
+<Designator_context_similar_visible>Sélectionner tous à l’écran.</Designator_context_similar_visible>
+<Designator_context_similar_visible_succ>{0} objets similaires sélectionnés à l'écran.</Designator_context_similar_visible_succ>
+<Designator_context_similar_visible_part>{0} objets similaires les plus proches sur {1} sélectionnés à l'écran.</Designator_context_similar_visible_part> 
+<Designator_context_urgent>Transporter en urgence tous les objets</Designator_context_urgent>
+<Designator_context_urgent_visible>Transporter en urgence les objets à l’écran</Designator_context_urgent_visible>
+<Designator_context_urgent_all>Transporter en urgence tous les objets de la carte</Designator_context_urgent_all>
+<Designator_context_urgent_succ>{0} objets désignés pour un transport urgent.</Designator_context_urgent_succ>
+<Designator_context_urgent_visible_succ>{0} objets à l’écran désignés pour un transport urgent.</Designator_context_urgent_visible_succ>
+<Designator_context_urgent_fail>Aucun nouvel objet à transporter en urgence.</Designator_context_urgent_fail>
+<Designator_context_strip>Déshabiller tous les ennemis</Designator_context_strip>
+<Designator_context_strip_succ>{0} corps désignés pour le déshabillement.</Designator_context_strip_succ>
+<Designator_context_strip_fail>Aucun corps à déshabiller.</Designator_context_strip_fail>
+<Designator_context_harvest>Récolter toutes les plantes</Designator_context_harvest>
+<Designator_context_harvest_home>Récolter dans la zone de Base</Designator_context_harvest_home>
+<Designator_context_harvest_succ>{0} plantes désignées pour la récolte.</Designator_context_harvest_succ>
+<Designator_context_harvest_fail>Aucune nouvelle plante trouvée à récolter.</Designator_context_harvest_fail>
+<Designator_context_haul>Transporter tout</Designator_context_haul>
+<Designator_context_haul_succ>{0} objets désignés à transporter.</Designator_context_haul_succ>
+<Designator_context_haul_fail>Aucun nouvel article trouvé à transporter.</Designator_context_haul_fail>
+<Designator_context_chop>Couper tous les arbres</Designator_context_chop>
+<Designator_context_chop_home>Couper dans la zone de Base</Designator_context_chop_home>
+<Designator_context_chop_succ>{0} arbres désignés à couper.</Designator_context_chop_succ>
+<Designator_context_chop_fail>Aucun nouvel arbre trouvé dans la zone de Base.</Designator_context_chop_fail>
+<Designator_context_hunt>Chasser tous les animaux</Designator_context_hunt>
+<Designator_context_hunt_succ>{0} animaux désignés à chasser.</Designator_context_hunt_succ>
+<Designator_context_hunt_fail>Aucun nouvel animal ne se trouve actuellement dans la zone de Base.</Designator_context_hunt_fail>
+<Designator_context_mine>Miner toute la veine</Designator_context_mine>
+<Designator_context_mine_succ>{0} tuiles de minerai désignées à extraire.</Designator_context_mine_succ>
+<Designator_context_mine_fail>Désigner une ou plusieurs tuiles de minerai à extraire pour utiliser cette commande.</Designator_context_mine_fail>
+<Designator_context_mine_selectStripMine>Utiliser "Grille de minage"</Designator_context_mine_selectStripMine>
+<Designator_context_cancel_build>Annuler tous les plans de construction</Designator_context_cancel_build>
+<Designator_context_cancel_build_succ>{0} plans de construction ont été supprimés.</Designator_context_cancel_build_succ>
+<Designator_context_cancel_build_fail>Aucun plan à supprimer n'a été trouvé.</Designator_context_cancel_build_fail>
+<Designator_context_cancel_desig>Annuler tous les ordres de la carte</Designator_context_cancel_desig>
+<Designator_context_cancel_desig_msg>{0} ordres annulés et {1} de terrain supprimé.</Designator_context_cancel_desig_msg>
+<Designator_context_cancel_selected>Annuler tout ce type</Designator_context_cancel_selected>
+<Designator_context_cancel_selected_succ>{0} commandes annulées pour {1} objets.</Designator_context_cancel_selected_succ>
+<Designator_context_cancel_selected_fail>Sélectionner quelque chose avec une commande pour annuler toutes les commandes de ce type.</Designator_context_cancel_selected_fail>
+<Designator_context_finish>Achever toutes les créatures</Designator_context_finish>
+<Designator_context_finish_succ>{0} créatures seront achevées.</Designator_context_finish_succ>
+<Designator_context_finish_allies>{0} créatures seront achevées, y compris les amicaux.</Designator_context_finish_allies>
+<Designator_context_finish_fail>Aucune cible valide à achever n'a été trouvée.</Designator_context_finish_fail>
+<Designator_context_cut>Couper toutes les plantes contaminées</Designator_context_cut>
+<Designator_context_cut_succ>{0} plantes contaminées désignées à couper.</Designator_context_cut_succ>
+<Designator_context_cut_fail>Aucune plante contaminée à couper n’a été trouvée.</Designator_context_cut_fail>
+<Designator_context_harvest_fullgrown>Récolter les végétaux mûrs sur la carte</Designator_context_harvest_fullgrown>
+<Designator_context_harvest_home_fullgrown>Récolter dans la zone de Base</Designator_context_harvest_home_fullgrown>
+<Designator_context_harvest_fullgrown_succ>{0} végétaux mûrs désignés à récolter.</Designator_context_harvest_fullgrown_succ>
+<Designator_context_harvest_fullgrown_fail>Aucun végétal mûr à récolter n’a été trouvé.</Designator_context_harvest_fullgrown_fail>
+<Designator_context_similar_home>Sélectionner tous dans la zone de Base</Designator_context_similar_home>
+<Designator_context_similar_home_succ>{0} objets similaires sélectionnés dans la zone de Base.</Designator_context_similar_home_succ>
+<Designator_context_similar_home_part>Sélection de {0} objets similaires les plus proches sur {1} dans la zone de Base.</Designator_context_similar_home_part>
+<Designator_context_allow_visible>Autoriser toutes les objets visibles</Designator_context_allow_visible>
+<Designator_context_allow_visible_succ>{0} objets visibles autorisés.</Designator_context_allow_visible_succ>
+<Designator_context_allow_visible_fail>Aucun objet interdit visible à autoriser.</Designator_context_allow_visible_fail>
+<Designator_context_forbid_visible>Interdire tous les objets visibles</Designator_context_forbid_visible>
+<Designator_context_forbid_visible_succ>{0} objets visibles ont été interdits.</Designator_context_forbid_visible_succ>
+<Designator_context_forbid_visible_fail>Aucun objet visible autorisé à interdire.</Designator_context_forbid_visible_fail>
+
+<PartyHuntToggle_label>Partie de chasse</PartyHuntToggle_label>
+<PartyHuntToggle_desc>Lorsqu'elle est activée, les colons mobilisés tireront automatiquement sur les animaux sauvages passifs. Cliquez avec le bouton droit pour modifier les paramètres. \nAjouté par le mod Allow Tool.</PartyHuntToggle_desc>
+
+
+</LanguageData>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    The Adventurers' Guild — a unique, neutral faction added by the
+    Guild Faction Addon.
+
+    Inherits from OutlanderFactionBase so it automatically gets:
+      - raidLootValueFromPointsCurve
+      - maxPawnCostPerTotalPointsCurve
+      - trader kinds (caravan / visitor / base)
+      - xenotype set, backstory filters, allowed cultures
+    We then override: defName, label/desc, color, unique constraint,
+    leader title, and the pawnGroupMakers (using our ranked kinds).
+  -->
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>GuildFaction_AdventurersGuild</defName>
+    <label>adventurer's guild</label>
+    <fixedName>Adventurer's Guild</fixedName>
+    <description>The Adventurer's Guild — a storied international brotherhood of hunters, mages, and champions. They take contracts on beasts and world-bending threats, and rank their members from the lowly F to the mythical SSS. Rumor says their current hero is a man named Arthur Excalibur.</description>
+    <pawnSingular>adventurer</pawnSingular>
+    <pawnsPlural>adventurers</pawnsPlural>
+    <listOrderPriority>90</listOrderPriority>
+
+    <!-- Neutral, unique, never hostile by default -->
+    <permanentEnemy>false</permanentEnemy>
+    <naturalEnemy>false</naturalEnemy>
+    <hidden>false</hidden>
+    <humanlikeFaction>true</humanlikeFaction>
+    <mustStartOneEnemy>false</mustStartOneEnemy>
+    <canSiege>false</canSiege>
+    <canStageAttacks>true</canStageAttacks>
+    <canMakeRandomly>false</canMakeRandomly>
+    <autoFlee>false</autoFlee>
+
+    <!-- Exactly one in the world -->
+    <maxCountAtGameStart>1</maxCountAtGameStart>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+
+    <!-- Cosmetics -->
+    <factionIconPath>GuildFactionIcon</factionIconPath>
+    <colorSpectrum>
+      <li>(0.85, 0.70, 0.20)</li>
+      <li>(1.00, 0.85, 0.30)</li>
+      <li>(0.95, 0.78, 0.18)</li>
+    </colorSpectrum>
+    <classicIdeo>true</classicIdeo>
+
+    <leaderTitle>guild master</leaderTitle>
+    <fixedLeaderKinds>
+      <li>GuildFaction_Adventurer_SS</li>
+    </fixedLeaderKinds>
+
+    <techLevel>Industrial</techLevel>
+
+    <!--
+      Override inherited pawnGroupMakers with rank-based adventurer kinds.
+      Lower ranks dominate; S is rare. SSS (Leo) is deliberately excluded
+      from random groups so he only appears via explicit encounter.
+    -->
+    <pawnGroupMakers Inherit="False">
+
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>100</commonality>
+        <options>
+          <GuildFaction_Adventurer_F>20</GuildFaction_Adventurer_F>
+          <GuildFaction_Adventurer_E>25</GuildFaction_Adventurer_E>
+          <GuildFaction_Adventurer_D>25</GuildFaction_Adventurer_D>
+          <GuildFaction_Adventurer_C>15</GuildFaction_Adventurer_C>
+          <GuildFaction_Adventurer_B>8</GuildFaction_Adventurer_B>
+          <GuildFaction_Adventurer_A>5</GuildFaction_Adventurer_A>
+          <GuildFaction_Adventurer_S>2</GuildFaction_Adventurer_S>
+        </options>
+      </li>
+
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <commonality>80</commonality>
+        <options>
+          <GuildFaction_Adventurer_F>25</GuildFaction_Adventurer_F>
+          <GuildFaction_Adventurer_E>30</GuildFaction_Adventurer_E>
+          <GuildFaction_Adventurer_D>25</GuildFaction_Adventurer_D>
+          <GuildFaction_Adventurer_C>15</GuildFaction_Adventurer_C>
+          <GuildFaction_Adventurer_B>5</GuildFaction_Adventurer_B>
+        </options>
+      </li>
+
+      <li>
+        <kindDef>Trader</kindDef>
+        <commonality>30</commonality>
+        <traders>
+          <GuildFaction_Adventurer_Trader>1</GuildFaction_Adventurer_Trader>
+        </traders>
+        <carriers>
+          <Muffalo>15</Muffalo>
+          <Dromedary>10</Dromedary>
+          <Alpaca>8</Alpaca>
+        </carriers>
+        <guards>
+          <GuildFaction_Adventurer_D>10</GuildFaction_Adventurer_D>
+          <GuildFaction_Adventurer_C>8</GuildFaction_Adventurer_C>
+          <GuildFaction_Adventurer_B>4</GuildFaction_Adventurer_B>
+        </guards>
+      </li>
+
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <GuildFaction_Adventurer_F>10</GuildFaction_Adventurer_F>
+          <GuildFaction_Adventurer_E>12</GuildFaction_Adventurer_E>
+          <GuildFaction_Adventurer_D>12</GuildFaction_Adventurer_D>
+          <GuildFaction_Adventurer_C>10</GuildFaction_Adventurer_C>
+          <GuildFaction_Adventurer_B>6</GuildFaction_Adventurer_B>
+          <GuildFaction_Adventurer_A>3</GuildFaction_Adventurer_A>
+        </options>
+      </li>
+
+    </pawnGroupMakers>
+  </FactionDef>
+
+</Defs>

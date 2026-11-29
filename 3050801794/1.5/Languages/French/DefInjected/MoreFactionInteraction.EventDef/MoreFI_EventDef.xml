@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<MFI_GameOfUrComp.label>compétition du jeu royal d'Ur</MFI_GameOfUrComp.label>
+<MFI_GameOfUrComp.outcomeFirstLoser>Lors de la dernière manche, [PAWN_nameDef] a affronté le champion en titre depuis cinq années consécutives et [PAWN_nameDef] s'est incliné.\n\nVotre récompense pour votre participation est la suivante :\n\n{0}</MFI_GameOfUrComp.outcomeFirstLoser>
+<MFI_GameOfUrComp.outComeFirstOther>Au cours de la deuxième manche du cinquième tour, [PAWN_nameDef] a joué un coup qui a déconcerté son adversaire et étonné les arbitres. Comme on pouvait s'y attendre, une énorme bagarre s'ensuivit.\n\nVotre récompense pour votre participation est la suivante :\n\n{0}</MFI_GameOfUrComp.outComeFirstOther>
+<MFI_GameOfUrComp.outComeFirstPlace>Grâce à ses compétences, ses nerfs d'acier et une bonne dose de chance, [PAWN_nameDef] a remporté le tournoi !\n\nVotre récompense pour votre participation est la suivante :\n\n{0}</MFI_GameOfUrComp.outComeFirstPlace>
+<MFI_GameOfUrComp.theme>le jeu royal d'Ur</MFI_GameOfUrComp.theme>
+<MFI_GameOfUrComp.themeDesc>Envoyer votre meilleur joueur.</MFI_GameOfUrComp.themeDesc>
+
+<MFI_ShootingComp.label>compétition de tir</MFI_ShootingComp.label>
+<MFI_ShootingComp.outcomeFirstLoser>Les candidats étaient nombreux cette année, avec beaucoup de représentants de factions qui vivaient de la chasse ou qui étaient tout simplement équipés de bioniques archotech. [PAWN_nameDef] s'est fait disqualifier pendant les quarts de finale.\n\nVotre récompense pour votre participation est la suivante :\n\n{0}</MFI_ShootingComp.outcomeFirstLoser>
+<MFI_ShootingComp.outComeFirstOther>[PAWN_nameDef] n'a même pas passé le premier tour, qui consistait à "toucher la largeur d'une grange". Cette épreuve a été ajoutée en guise de gag il y a plusieurs années. [PAWN_nameDef] est le premier, depuis l'introduction de cette épreuve, à ne pas passer au deuxième tour.\n\nVotre récompense pour votre participation est la suivante :\n\n{0}\n\nLa récompense semble représenter la compétence en tir de [PAWN_nameDef].</MFI_ShootingComp.outComeFirstOther>
+<MFI_ShootingComp.outComeFirstPlace>Avec une précision quasi robotique, [PAWN_nameDef] a visé et atteint toutes les cibles avec une grande précision.\n\nLes juges ont été extrêmement impressionnés et vous ont récompensé avec :\n\n{0}</MFI_ShootingComp.outComeFirstPlace>
+<MFI_ShootingComp.theme>une compétition de tir</MFI_ShootingComp.theme>
+<MFI_ShootingComp.themeDesc>Envoyer votre meilleure tireur.</MFI_ShootingComp.themeDesc>
+
+<MFI_CulturalSwap.label>échange culturel</MFI_CulturalSwap.label>
+<MFI_CulturalSwap.outcomeFirstLoser>N'étant pas mieux préparée ou n'ayant rien apporté, votre caravane s'est lancée dans un numéro de chant et de danse avec [PAWN_nameDef] au centre de la scène. Ce n'était pas très bien préparé, ce qui s'est reflété dans la performance. Toutes les factions participantes n'ont pas apprécié ce spectacle improvisé, mais l'effort était tout de même admirable.\n\nVotre récompense pour votre participation est la suivante :\n\n{0}</MFI_CulturalSwap.outcomeFirstLoser>
+<MFI_CulturalSwap.outComeFirstOther>La faction hôte a ému le public aux larmes avec son spectacle éblouissant, une reconstitution dramatique de la découverte de la chaîne de montagnes du Lapin Blanc par leurs ancêtres. C'était une pièce de théâtre émouvante qui a transcendé les barrières linguistiques et touché le cœur des jeunes et des moins jeunes.\n\nEt puis... il y a eu votre troupe.\n\nVotre récompense pour votre participation est la suivante :\n\n{0}</MFI_CulturalSwap.outComeFirstOther>
+<MFI_CulturalSwap.outComeFirstPlace>Alors que la dernière lueur du jour disparaissait lentement, [PAWN_nameDef] s'est simplement assis sur un tabouret en granite et a raconté son éducation en tant que [PAWN_title]. Cette histoire simple et surtout l'atmosphère qu'[PAWN_pronoun] a créées ont été saluées par les juges pour son intimité, son originalité et son courage.\n\nVotre récompense pour votre participation est la suivante :\n\n{0}</MFI_CulturalSwap.outComeFirstPlace>
+<MFI_CulturalSwap.theme>la culture et art</MFI_CulturalSwap.theme>
+<MFI_CulturalSwap.themeDesc>Possibilité d'échanges commerciaux.</MFI_CulturalSwap.themeDesc>
+
+<MFI_ScienceFaire.label>salon scientifique</MFI_ScienceFaire.label>
+<MFI_ScienceFaire.outcomeFirstLoser>Votre caravane est nichée entre les membres d'un groupe appelé "appréciateurs de la science". Ils vous font cadeau de leur savoir :\n\n{0}</MFI_ScienceFaire.outcomeFirstLoser>
+<MFI_ScienceFaire.outComeFirstOther>Fatigués par le long voyage, les membres de votre caravane ont du mal à rester éveillés pendant la longue et laborieuse conférence d'un célèbre professeur. En guise de cadeau de départ, vous recevez :\n\n{0}</MFI_ScienceFaire.outComeFirstOther>
+<MFI_ScienceFaire.outComeFirstPlace>S'installant facilement, un brillant orateur et un grand érudit ne vous expliquent rien sur les complexités de l'univers. Ils vous révèlent au contraire sa simplicité :\n\n{0}</MFI_ScienceFaire.outComeFirstPlace>
+<MFI_ScienceFaire.theme>l'échange de découvertes scientifiques</MFI_ScienceFaire.theme>
+<MFI_ScienceFaire.themeDesc>Passionnant !</MFI_ScienceFaire.themeDesc>
+
+<MFI_AcousticShow.label>spectacle acoustique</MFI_AcousticShow.label>
+<MFI_AcousticShow.outcomeFirstLoser>L'exposition s'est avérée être une rencontre très chaleureuse, où l'on s'est amusé à jouer de la guitare. Quelqu'un a joué Wonderwall, mais à part ça, c'était une soirée plutôt calme qui a mis tout le monde de bonne humeur.\n\nVotre récompense pour être venu est :\n\n{0}</MFI_AcousticShow.outcomeFirstLoser>
+<MFI_AcousticShow.outComeFirstOther>L'un des membres de votre caravane a emprunté un instrument mais n'aurait pas dû, n'étant pas doué pour la musique, il a cassé une corde en jouant une note. Des excuses ont été présentées, mais cela n'a pas suffi : le colon maladroit de votre caravane a dû travailler comme machiniste le soir de la représentation. Comme tout le monde s'est bien amusé, on lui a donné les restes de la soirée :\n\n{0}</MFI_AcousticShow.outComeFirstOther>
+<MFI_AcousticShow.outComeFirstPlace>Votre caravane a passé la journée à parcourir les étals et à admirer le large éventail d'instruments de musique non électriques et éclectiques provenant de tous les coins du monde et d'ailleurs. À la tombée de la nuit, les gens ont rassemblé leurs instruments et un concert intime a eu lieu sur la scène principale. Il a remonté le moral des membres de votre caravane.\n\nVotre récompense pour votre venue est la suivante :\n\n{0}</MFI_AcousticShow.outComeFirstPlace>
+<MFI_AcousticShow.theme>un spectacle acoustique</MFI_AcousticShow.theme>
+<MFI_AcousticShow.themeDesc>Vous vous demandez s'il faut apporter des bouchons d'oreille.</MFI_AcousticShow.themeDesc>
+
+
+</LanguageData>

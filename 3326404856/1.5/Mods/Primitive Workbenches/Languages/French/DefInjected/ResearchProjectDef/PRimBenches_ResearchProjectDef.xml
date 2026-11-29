@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: advanced primitive intelligence -->
+<VBY_PrimitiveProductionAdvanced.label>intelligence primitive avancée</VBY_PrimitiveProductionAdvanced.label>
+<!-- EN: Take the next steps towards understanding medieval technology. -->
+<VBY_PrimitiveProductionAdvanced.description>Faites un pas de plus vers la compréhension de la technologie médiévale.</VBY_PrimitiveProductionAdvanced.description>
+
+<!-- EN: primitive metallurgy -->
+<VBY_PrimitiveSmithing.label>métallurgie primitive</VBY_PrimitiveSmithing.label>
+<!-- EN: Learn basic techniques for manipulating metals with heat and blunt force. -->
+<VBY_PrimitiveSmithing.description>Vous apprend les techniques de base pour manipuler les métaux à l'aide de la chaleur et de la force contondante.</VBY_PrimitiveSmithing.description>
+
+<!-- EN: primitive stonecutting -->
+<VBY_PrimitiveStonecutting.label>taille de pierre primitive</VBY_PrimitiveStonecutting.label>
+<!-- EN: Learn basic techniques for carving and shaping stone into blocks. -->
+<VBY_PrimitiveStonecutting.description>Vous apprend les techniques de base pour sculpter et façonner la pierre en blocs.</VBY_PrimitiveStonecutting.description>
+
+
+</LanguageData>

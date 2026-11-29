@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+
+	<VanillaPlantsExpanded.TillableTerrainDef>
+		<defName>VCE_AcceptedTillableTerrains</defName>
+		<terrains>
+			
+			<li>Soil</li>
+			<li>GlowforestSoil</li>
+			<li>GrasslandSoil</li>
+						
+		</terrains>							
+	</VanillaPlantsExpanded.TillableTerrainDef>
+	
+	
+
+	
+	
+</Defs>

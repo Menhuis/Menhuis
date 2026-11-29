@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Factions Expanded - Vikings</li>
+		</mods>
+<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName = "MHPotion"]/costList</xpath>
+				<value>
+      <costList>
+      <MedicineHerbal>40</MedicineHerbal>
+      <BlueMushroom>15</BlueMushroom>
+	  <VFEV_Honey>15</VFEV_Honey>
+    </costList>
+				</value>
+			</match>
+	</Operation>	
+
+	
+</Patch>

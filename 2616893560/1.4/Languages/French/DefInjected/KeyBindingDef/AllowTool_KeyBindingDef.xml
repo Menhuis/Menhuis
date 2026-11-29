@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<DesignatorAllow.label>Icône: Autoriser</DesignatorAllow.label>
+<DesignatorForbid.label>Icône: Interdire</DesignatorForbid.label>
+<DesignatorAllowAll.label>Icône: Autoriser tout</DesignatorAllowAll.label>
+<!--DesignatorMassSelect.label>Icône: Selection multiple</DesignatorMassSelect.label-->
+<!--
+<DesignatorAllow.label>Désignation: Autoriser</DesignatorAllow.label>
+<DesignatorForbid.label>Désignation: Interdire</DesignatorForbid.label>
+<DesignatorAllowAll.label>Désignation: Autoriser tout</DesignatorAllowAll.label>
+-->
+<DesignatorSelectSimilar.label>Désignation: Sélection similaire</DesignatorSelectSimilar.label>
+<DesignatorHaulUrgently.label>Désignation: Transporter en urgence</DesignatorHaulUrgently.label>
+<DesignatorFinishOff.label>Désignation: Achever</DesignatorFinishOff.label>
+<DesignatorHarvestFullyGrown.label>Désignation: Récolte à maturité</DesignatorHarvestFullyGrown.label>
+<DesignatorStripMine.label>Désignation: Mine à ciel ouvert</DesignatorStripMine.label>
+
+<ToolContextMenuAction.label>Outil actuel: Action du menu contextuel</ToolContextMenuAction.label>
+
+
+</LanguageData>

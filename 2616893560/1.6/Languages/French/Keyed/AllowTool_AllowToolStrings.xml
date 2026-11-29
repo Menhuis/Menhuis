@@ -1,0 +1,284 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Allowed {0} items. -->
+<Allow_area_success>Objet autorisé : {0}</Allow_area_success>
+<!-- EN: No forbidden items found. -->
+<Allow_area_failure>Aucun objet interdit trouvé.</Allow_area_failure>
+
+<!-- EN: Forbidden {0} items. -->
+<Forbid_area_success>Objet interdit : {0}</Forbid_area_success>
+<!-- EN: No forbiddable items found. -->
+<Forbid_area_failure>Aucun objet interdit trouvé.</Forbid_area_failure>
+
+<!-- EN: Allowed {0} things across the map. -->
+<Allow_all_success>Objet autorisé sur la carte : {0}</Allow_all_success>
+<!-- EN: No forbidden things found. -->
+<Allow_all_failure>Aucun objet interdit trouvé.</Allow_all_failure>
+
+<!-- EN: Selected {0} {1} across the map. -->
+<Mass_Select_success>Sélectionner {0} {1} à travers la carte.</Mass_Select_success>
+
+<!-- EN: Show tool: {0} -->
+<setting_showTool_label>Afficher l'outil: {0}</setting_showTool_label>
+<!-- EN: When enabled, this designator tool will appear in the Architect menu. -->
+<setting_showTool_desc>Lorsqu'il est activé, cet outil de selection apparaîtra dans le menu Architecte.</setting_showTool_desc>
+<!-- EN: Use global hotkeys -->
+<setting_globalHotkeys_label>Utiliser des raccourcis clavier</setting_globalHotkeys_label>
+<!-- EN: When enabled, tools can be selected from anywhere by pressing the assigned key.\nSee Options > Keyboard Configuration to customize the keys. -->
+<setting_globalHotkeys_desc>Lorsqu'ils sont activés, les outils peuvent être sélectionnés de n'importe où en appuyant sur la touche attribuée.\nVoir Options > de configuration du clavier pour personnaliser les touches.</setting_globalHotkeys_desc>
+<!-- EN: Thing selection limit -->
+<setting_selectionLimit_label>Limite de sélection</setting_selectionLimit_label>
+<!-- EN: Limits the number of things that can be selected simultaneously by the "Select similar" tool. Setting this too high may lag out the game while selecting things. -->
+<setting_selectionLimit_desc>Limite le nombre d'objet pouvant être sélectionnés simultanément par l'outil "Sélection similaire". Un réglage trop élevé peut faire ramer le jeu lors de la sélection des objets.</setting_selectionLimit_desc>
+<!-- EN: Context menu watermark -->
+<setting_contextWatermark_label>Filigrane du menu contextuel</setting_contextWatermark_label>
+<!-- EN: Displays an Allow Tool watermark in tool context menus when enabled. -->
+<setting_contextWatermark_desc>Affiche un filigrane Allow Tool dans les menus contextuels de l'outil lorsqu'il est activé.</setting_contextWatermark_desc>
+<!-- EN: Right click icon on tools -->
+<setting_contextOverlay_label>Clic droit sur l’icône outils</setting_contextOverlay_label>
+<!-- EN: When enabled, displays a small icon on designator tools that have a context menu. -->
+<setting_contextOverlay_desc>Lorsqu'il est activé, affiche une petite icône sur les outils de selection qui ont un menu contextuel.</setting_contextOverlay_desc>
+<!-- EN: Extended "Context action" hotkey -->
+<setting_extendedContextHotkey_label>Raccourci clavier "Action contextuelle" étendu</setting_extendedContextHotkey_label>
+<!-- EN: When no tool is selected, the "Context action" hotkey will activate the context action on the first visible tool when items are selected. -->
+<setting_extendedContextHotkey_desc>Lorsqu'aucun outil n'est sélectionné, le raccourci "Action contextuelle" active l'action contextuelle sur le premier outil visible lorsque les objets sont sélectionnés.</setting_extendedContextHotkey_desc>
+<!-- EN: Pick tool from selected items -->
+<setting_reverseDesignatorPick_label>Outil de sélection parmi les objets sélectionnés</setting_reverseDesignatorPick_label>
+<!-- EN: Holding the Shift key and clicking on a tool while having items selected will pick that tool up instead of activating it on the items. -->
+<setting_reverseDesignatorPick_desc>Maintenir la touche Maj enfoncée et cliquer sur un outil tout en ayant des objets sélectionnés ramènera cet outil au lieu de l'activer sur les objets.</setting_reverseDesignatorPick_desc>
+<!-- EN: "Finish off" unforbids drops -->
+<setting_finishOffUnforbids_label>Achever et transporter</setting_finishOffUnforbids_label>
+<!-- EN: When enabled, bodies and items dropped when finishing off creatures will be automatically allowed for hauling. -->
+<setting_finishOffUnforbids_desc>Lorsqu'ils sont activés, les corps et objets déposés lors de l'achèvement des créatures seront automatiquement autorisés à être transportés.</setting_finishOffUnforbids_desc>
+<!-- EN: Enable: {0} -->
+<setting_providerPrefix>Activer: {0}</setting_providerPrefix>
+<!-- EN: When enabled, adds a right-click menu to the tool that allows it to affect the entire map. -->
+<setting_provider_desc>Lorsqu'il est activé, ajoute un menu contextuel à l'outil qui lui permet d'affecter la carte entière.</setting_provider_desc>
+<!-- EN: ▼ Show settings ▼ -->
+<setting_showToggles_btn>▼ Afficher les paramètres ▼</setting_showToggles_btn>
+<!-- EN: Enable or disable tools -->
+<setting_showToolToggles_label>Activer ou désactiver les outils</setting_showToolToggles_label>
+<!-- EN: Enable or disable context menus -->
+<setting_showProviderToggles_label>Activer ou désactiver les menus contextuels</setting_showProviderToggles_label>
+<!-- EN: Tools on selected things -->
+<setting_showReverseToggles_label>Outils sur les choses sélectionnées</setting_showReverseToggles_label>
+<!-- EN: When enabled, shows this tool when supported things are selected. -->
+<setting_reverseDesignator_desc>Lorsqu'il est activé, affiche cet outil lorsque les objets pris en charge sont sélectionnés. Redémarrez le jeu pour que ce paramètre prenne effet.</setting_reverseDesignator_desc>
+<!-- EN: Show "Haul+" work type -->
+<setting_haulUrgentlyWorktype_label>Afficher le type de travail "Transporter en urgence"</setting_haulUrgentlyWorktype_label>
+<!-- EN: When enabled, shows the work type for the "Haul urgently" tool in the Work tab.\nThe game must be restarted for this setting to take effect. -->
+<setting_haulUrgentlyWorktype_desc>Lorsqu'il est activé, affiche le type de travail pour l'outil "Transporter en urgence" dans l'onglet Travail. \nLe jeu doit être redémarré pour que ce paramètre prenne effet.</setting_haulUrgentlyWorktype_desc>
+<!-- EN: Show "Finish off" work type -->
+<setting_finishOffWorktype_label>Afficher le type de travail "Achever"</setting_finishOffWorktype_label>
+<!-- EN: When enabled, shows the work type for the "Finish off" tool in the Work tab.\nThe game must be restarted for this setting to take effect. -->
+<setting_finishOffWorktype_desc>Lorsqu'il est activé, affiche le type de travail pour l'outil "Achever" dans l'onglet Travail. \nLe jeu doit être redémarré pour que ce paramètre prenne effet.</setting_finishOffWorktype_desc>
+<!-- EN: "Finish off" skill requirement -->
+<setting_finishOffSkill_label>Compétence requise "Achever"</setting_finishOffSkill_label>
+<!-- EN: The "Finish off" tool will require a pawn with a sufficiently high melee skill to use. -->
+<setting_finishOffSkill_desc>L'outil "Achever" nécessite un colon avec une compétence de mêlée suffisamment élevée pour être utilisé.</setting_finishOffSkill_desc>
+<!-- EN: Replace Forbid/Allow icons -->
+<setting_replaceIcons_label>Remplacer les icônes Autoriser/Interdire</setting_replaceIcons_label>
+<!-- EN: Replace the icons for the Forbid and Allow tools with clearer ones. -->
+<setting_replaceIcons_desc>Remplacer les icônes des outils Autoriser et Interdire par des icônes plus claires. \nLe jeu doit être redémarré pour que ce paramètre prenne effet.</setting_replaceIcons_desc>
+
+<!-- EN: Drafted hunting tool -->
+<setting_partyHunt_label>Outil Partie de chasse</setting_partyHunt_label>
+<!-- EN: When enabled, shows the "Drafted hunt" button for drafted colonists. -->
+<setting_partyHunt_desc>Lorsqu'il est activé, affiche le bouton "Partie de chasse" pour les colons mobilisés.</setting_partyHunt_desc>
+<!-- EN: Finish off downed animals -->
+<setting_partyHuntFinish_label>Achever les animaux</setting_partyHuntFinish_label>
+<!-- EN: Hunt-designated animals only -->
+<setting_partyHuntDesignated_label>Animaux désignés pour la chasse uniquement</setting_partyHuntDesignated_label>
+<!-- EN: Unforbid prey -->
+<setting_partyHuntUnforbid_label>Proie non autorisée</setting_partyHuntUnforbid_label>
+
+<!-- EN: Storage space alert -->
+<setting_storageSpaceAlert_label>Alerte d'espace de stockage</setting_storageSpaceAlert_label>
+<!-- EN: You will be notified with an alert message when there are things marked to be hauled urgently, but no place to store them. -->
+<setting_storageSpaceAlert_desc>Vous serez averti par un message d'alerte lorsqu'il y a des choses marquées pour être transportées en urgence, mais aucun endroit pour les stocker.</setting_storageSpaceAlert_desc>
+
+<!-- EN: Click to pick something -->
+<SelectSimilar_cursor_needConstraint>Cliquer pour choisir quelque chose</SelectSimilar_cursor_needConstraint>
+<!-- EN: Drag to select only: {0} -->
+<SelectSimilar_cursor_nowSelecting>Faites glisser pour une sélection unique: {0}</SelectSimilar_cursor_nowSelecting>
+<!-- EN: Selection limit reached -->
+<SelectSimilar_cursor_limit>Limite de sélection atteinte</SelectSimilar_cursor_limit>
+<!-- EN: ({0} more) -->
+<SelectSimilar_numMoreTypes>({0} plus)</SelectSimilar_numMoreTypes>
+
+<!-- EN: {0} items will be hauled urgently. -->
+<Haul_urgently_success>Objet transporté en urgence : {0}</Haul_urgently_success>
+<!-- EN: Found no items that require hauling. -->
+<Haul_urgently_failure>Aucun objet à transporter n'a été trouvé.</Haul_urgently_failure>
+
+<!-- EN: {0} fully grown plants marked for harvesting. -->
+<Harvest_fully_grown_success>Récolte de plante adulte mûr : {0}</Harvest_fully_grown_success>
+<!-- EN: No new fully grown plants or trees found. -->
+<Harvest_fully_grown_failure>Aucune nouvelle plante ou arbre adulte n'a été trouvé.</Harvest_fully_grown_failure>
+
+<!-- EN: Horizontal spacing -->
+<StripMine_win_horizontalSpacing>Espacement horizontal</StripMine_win_horizontalSpacing>
+<!-- EN: Vertical spacing -->
+<StripMine_win_verticalSpacing>Espacement vertical</StripMine_win_verticalSpacing>
+<!-- EN: Show this window -->
+<StripMine_win_showWindow>Afficher cette fenêtre</StripMine_win_showWindow>
+<!-- EN: Disable to automatically use these settings next time.\nHold Shift to show this window again. -->
+<StripMine_win_showWindow_tip>Désactiver pour utiliser automatiquement ces paramètres la prochaine fois. \nMaintenir la touche Maj enfoncée pour afficher à nouveau cette fenêtre.</StripMine_win_showWindow_tip>
+<!-- EN: Variable grid offset -->
+<StripMine_win_variableOffset>Décalage de grille variable</StripMine_win_variableOffset>
+<!-- EN: When enabled, the grid will extend from the starting point of the selection. Otherwise, grid lines will always pass through the same cells, regardless of where the selection started. -->
+<StripMine_win_variableOffset_tip>Lorsqu'elle est activée, la grille s'étendra à partir du point de départ de la sélection. Sinon, les lignes de la grille passeront toujours par les mêmes cellules, quel que soit l'endroit où la sélection a commencé.</StripMine_win_variableOffset_tip>
+<!-- EN: Apply immediately -->
+<StripMine_cursor_autoApply>Appliquer immédiatement</StripMine_cursor_autoApply>
+
+<!-- EN: No storage space -->
+<Alert_noStorage_label>Aucun espace de stockage</Alert_noStorage_label>
+<!-- EN: Things marked for urgent hauling have no place to be stored:\n{0}\n\nCancel the designation or free some storage space.\nCan be disabled in Options > Mod Settings. -->
+<Alert_noStorage_desc>Les objets marqués pour un transport urgent n'ont aucun endroit où être stockés: \n{0}\n\nAnnulez la selection ou libérez de l'espace de stockage. \nPeut être désactivé dans les options > Paramètres.</Alert_noStorage_desc>
+
+<!-- EN: Requires a colonist with a melee skill of {0} or higher to use. -->
+<Finish_off_skillRequired>Requiert un colon avec une compétence en mêlée de {0} ou plus pour l'utiliser.</Finish_off_skillRequired>
+<!-- EN: melee skill {0} required -->
+<Finish_off_pawnSkillRequired>compétence de mêlée {0} requise</Finish_off_pawnSkillRequired>
+<!-- EN: {0} targets have been marked. -->
+<Finish_off_success>Cible marquée : {0}</Finish_off_success>
+<!-- EN: No valid downed creatures found. -->
+<Finish_off_failure>Aucune créature abattue valide n'a été trouvée.</Finish_off_failure>
+<!-- EN: Finish off {0} -->
+<Finish_off_floatMenu>Achever {0}</Finish_off_floatMenu>
+<!-- EN: friendly, hold Shift -->
+<Finish_off_floatMenu_reason_friendly>amical, maintenir Maj</Finish_off_floatMenu_reason_friendly>
+
+<!-- EN: Select similar things on map -->
+<Designator_context_similar>Sélectionner tous sur la carte.</Designator_context_similar>
+<!-- EN: Selected {0} similar things on the map. -->
+<Designator_context_similar_succ>{0} objet{0_multiple ? s : } similaire{0_multiple ? s : } sélectionné{0_multiple ? s : } sur la carte.</Designator_context_similar_succ>
+<!-- EN: Selected {0} closest similar things out of {1} on the map. -->
+<Designator_context_similar_part>{0} objet{0_multiple ? s : } similaire{0_multiple ? s : } le{0_multiple ? s : } plus proche{0_multiple ? s : } sur {1} sélectionné{1_multiple ? s : } sur la carte.</Designator_context_similar_part>
+<!-- EN: Something must be selected to select similar things. -->
+<Designator_context_similar_fail>Un élément doit être sélectionner pour une sélection similaire.</Designator_context_similar_fail>
+<!-- EN: Select similar things in visible area -->
+<Designator_context_similar_visible>Sélectionner tous à l’écran.</Designator_context_similar_visible>
+<!-- EN: Selected {0} visible similar things. -->
+<Designator_context_similar_visible_succ>{0} objet{0_multiple ? s : } similaire{0_multiple ? s : } sélectionné{0_multiple ? s : } à l'écran.</Designator_context_similar_visible_succ>
+<!-- EN: Selected {0} closest visible similar things out of {1}. -->
+<Designator_context_similar_visible_part>{0} objet{0_multiple ? s : } similaire{0_multiple ? s : } le{0_multiple ? s : } plus proche{0_multiple ? s : } sur {1} sélectionné{1_multiple ? s : } à l'écran.</Designator_context_similar_visible_part>
+<!-- EN: Select similar things in home area -->
+<Designator_context_similar_home>Sélectionner tous dans la zone de Base</Designator_context_similar_home>
+<!-- EN: Selected {0} similar things in home area. -->
+<Designator_context_similar_home_succ>{0} objet{0_multiple ? s : } similaire{0_multiple ? s : } sélectionné{0_multiple ? s : } dans la zone de Base.</Designator_context_similar_home_succ>
+<!-- EN: Selected {0} closest similar things out of {1} in home area. -->
+<Designator_context_similar_home_part>Sélection de {0} objet{0_multiple ? s : } similaire{0_multiple ? s : } le{0_multiple ? s : } plus proche{0_multiple ? s : } sur {1} dans la zone de Base.</Designator_context_similar_home_part>
+<!-- EN: Haul all items urgently -->
+<Designator_context_urgent>Transporter en urgence tous les objets</Designator_context_urgent>
+<!-- EN: Haul visible items urgently -->
+<Designator_context_urgent_visible>Transporter en urgence les objets à l’écran</Designator_context_urgent_visible>
+<!-- EN: Haul all map items urgently -->
+<Designator_context_urgent_all>Transporter en urgence tous les objets de la carte</Designator_context_urgent_all>
+<!-- EN: {0} items marked for urgent hauling. -->
+<Designator_context_urgent_succ>{0} objet{0_multiple ? s : } désigné{0_multiple ? s : } pour un transport urgent.</Designator_context_urgent_succ>
+<!-- EN: {0} visible items marked for urgent hauling. -->
+<Designator_context_urgent_visible_succ>{0} objet{0_multiple ? s : } à l’écran désigné{0_multiple ? s : } pour un transport urgent.</Designator_context_urgent_visible_succ>
+<!-- EN: Found no new items to haul. -->
+<Designator_context_urgent_fail>Aucun nouvel objet à transporter en urgence.</Designator_context_urgent_fail>
+<!-- EN: Strip all enemies -->
+<Designator_context_strip>Déshabiller tous les ennemis</Designator_context_strip>
+<!-- EN: {0} bodies designated for stripping. -->
+<Designator_context_strip_succ>{0} corps désigné{0_multiple ? s : } pour le déshabillement.</Designator_context_strip_succ>
+<!-- EN: Found no bodies to strip. -->
+<Designator_context_strip_fail>Aucun corps à déshabiller.</Designator_context_strip_fail>
+<!-- EN: Harvest all plants -->
+<Designator_context_harvest>Récolter toutes les plantes</Designator_context_harvest>
+<!-- EN: Harvest plants in home area -->
+<Designator_context_harvest_home>Récolter dans la zone de Base</Designator_context_harvest_home>
+<!-- EN: {0} plants designated for harvesting. -->
+<Designator_context_harvest_succ>{0} plante{0_multiple ? s : } désignée{0_multiple ? s : } pour la récolte.</Designator_context_harvest_succ>
+<!-- EN: Found no new plants to harvest. -->
+<Designator_context_harvest_fail>Aucune nouvelle plante trouvée à récolter.</Designator_context_harvest_fail>
+<!-- EN: Haul everything -->
+<Designator_context_haul>Transporter tout</Designator_context_haul>
+<!-- EN: Designated {0} new things to haul. -->
+<Designator_context_haul_succ>{0} objet{0_multiple ? s : } désigné{0_multiple ? s : } à transporter.</Designator_context_haul_succ>
+<!-- EN: Found no new things to haul. -->
+<Designator_context_haul_fail>Aucun nouvel article trouvé à transporter.</Designator_context_haul_fail>
+<!-- EN: Chop all wood -->
+<Designator_context_chop>Couper tous les arbres</Designator_context_chop>
+<!-- EN: Chop all wood in home area -->
+<Designator_context_chop_home>Couper dans la zone de Base</Designator_context_chop_home>
+<!-- EN: Designated {0} new trees to chop. -->
+<Designator_context_chop_succ>{0} arbre{0_multiple ? s : } désigné{0_multiple ? s : } à couper.</Designator_context_chop_succ>
+<!-- EN: No new harvestable trees found in the area. -->
+<Designator_context_chop_fail>Aucun nouvel arbre trouvé dans la zone de Base.</Designator_context_chop_fail>
+<!-- EN: Hunt all animals -->
+<Designator_context_hunt>Chasser tous les animaux</Designator_context_hunt>
+<!-- EN: Designated {0} new animals to hunt. -->
+<Designator_context_hunt_succ>{0} anima{0_multiple ? ux : l } désigné{0_multiple ? s : } à chasser.</Designator_context_hunt_succ>
+<!-- EN: No new huntable animals are in the area right now. -->
+<Designator_context_hunt_fail>Aucun nouvel animal ne se trouve actuellement dans la zone de Base.</Designator_context_hunt_fail>
+<!-- EN: Mine connected ores -->
+<Designator_context_mine>Miner toute la veine</Designator_context_mine>
+<!-- EN: Designated {0} additional ore tiles to mine. -->
+<Designator_context_mine_succ>{0} tuile{0_multiple ? s : } de minerai désignée{0_multiple ? s : } à extraire.</Designator_context_mine_succ>
+<!-- EN: Designate one or more ore tiles for mining to use this command. -->
+<Designator_context_mine_fail>Désigner une ou plusieurs tuiles de minerai à extraire pour utiliser cette commande.</Designator_context_mine_fail>
+<!-- EN: Select "Strip mine" tool -->
+<Designator_context_mine_selectStripMine>Utiliser "Grille de minage"</Designator_context_mine_selectStripMine>
+<!-- EN: Cancel all building blueprints -->
+<Designator_context_cancel_build>Annuler tous les plans de construction</Designator_context_cancel_build>
+<!-- EN: {0} building blueprints were removed. -->
+<Designator_context_cancel_build_succ>{0} plan{0_multiple ? s : } de construction {0_multiple ? ont : a } été supprimé{0_multiple ? s : }.</Designator_context_cancel_build_succ>
+<!-- EN: Found no blueprints to remove. -->
+<Designator_context_cancel_build_fail>Aucun plan à supprimer n'a été trouvé.</Designator_context_cancel_build_fail>
+<!-- EN: Cancel all orders on map -->
+<Designator_context_cancel_desig>Annuler tous les ordres de la carte</Designator_context_cancel_desig>
+<!-- EN: Cleared {0} orders from things and {1} from terrain. -->
+<Designator_context_cancel_desig_msg>{0} ordre{0_multiple ? s : } annulé{0_multiple ? s : } et {1} de terrain supprimé.</Designator_context_cancel_desig_msg>
+<!-- EN: Cancel all of this type -->
+<Designator_context_cancel_selected>Annuler tout ce type</Designator_context_cancel_selected>
+<!-- EN: Canceled {0} orders on {1} items. -->
+<Designator_context_cancel_selected_succ>{0} commande{0_multiple ? s : } annulée{0_multiple ? s : } pour {1} objet{1_multiple ? s : }.</Designator_context_cancel_selected_succ>
+<!-- EN: Select something with an order to cancel all orders of that type. -->
+<Designator_context_cancel_selected_fail>Sélectionner quelque chose avec une commande pour annuler toutes les commandes de ce type.</Designator_context_cancel_selected_fail>
+<!-- EN: Finish off all downed creatures -->
+<Designator_context_finish>Achever toutes les créatures</Designator_context_finish>
+<!-- EN: {0} creatures will be finished off. -->
+<Designator_context_finish_succ>{0} créature{0_multiple ? s : } ser{0_multiple ? ont : a } achevée{0_multiple ? s : }.</Designator_context_finish_succ>
+<!-- EN: {0} creatures will be finished off, including friendlies. -->
+<Designator_context_finish_allies>{0} créature{0_multiple ? s : } ser{0_multiple ? ont : a } achevée{0_multiple ? s : }, y compris les amicaux.</Designator_context_finish_allies>
+<!-- EN: No valid downed targets have been found. -->
+<Designator_context_finish_fail>Aucune cible valide à achever n'a été trouvée.</Designator_context_finish_fail>
+<!-- EN: Cut all blighted plants -->
+<Designator_context_cut>Couper toutes les plantes contaminées</Designator_context_cut>
+<!-- EN: Designated {0} blighted plants to cut. -->
+<Designator_context_cut_succ>{0} plante{0_multiple ? s : } contaminée{0_multiple ? s : } désignée{0_multiple ? s : } à couper.</Designator_context_cut_succ>
+<!-- EN: Found no new blighted plants to cut. -->
+<Designator_context_cut_fail>Aucune plante contaminée à couper n’a été trouvée.</Designator_context_cut_fail>
+<!-- EN: Harvest fully grown plants on map -->
+<Designator_context_harvest_fullgrown>Récolter les végétaux mûrs sur la carte</Designator_context_harvest_fullgrown>
+<!-- EN: Harvest fully grown plants in home area  -->
+<Designator_context_harvest_home_fullgrown>Récolter dans la zone de Base</Designator_context_harvest_home_fullgrown>
+<!-- EN: {0} fully grown plants designated for harvesting. -->
+<Designator_context_harvest_fullgrown_succ>{0} végéta{0_multiple ? ux : l } mûr{0_multiple ? s : } désigné{0_multiple ? s : } à récolter.</Designator_context_harvest_fullgrown_succ>
+<!-- EN: Found no new fully grown plants to harvest. -->
+<Designator_context_harvest_fullgrown_fail>Aucun végétal mûr à récolter n’a été trouvé.</Designator_context_harvest_fullgrown_fail>
+<!-- EN: Allow all visible things -->
+<Designator_context_allow_visible>Autoriser toutes les objets visibles</Designator_context_allow_visible>
+<!-- EN: Allowed {0} visible things. -->
+<Designator_context_allow_visible_succ>{0} objet{0_multiple ? s : } visible{0_multiple ? s : } autorisé{0_multiple ? s : }.</Designator_context_allow_visible_succ>
+<!-- EN: Found no visible forbidden things to allow. -->
+<Designator_context_allow_visible_fail>Aucun objet interdit visible à autoriser.</Designator_context_allow_visible_fail>
+<!-- EN: Forbid all visible things -->
+<Designator_context_forbid_visible>Interdire tous les objets visibles</Designator_context_forbid_visible>
+<!-- EN: {0} visible things have been forbidden. -->
+<Designator_context_forbid_visible_succ>{0} objet{0_multiple ? s : } visible{0_multiple ? s : } {0_multiple ? ont : a } été interdit{0_multiple ? s : }.</Designator_context_forbid_visible_succ>
+<!-- EN: Found no visible allowed things to forbid. -->
+<Designator_context_forbid_visible_fail>Aucun objet visible autorisé à interdire.</Designator_context_forbid_visible_fail>
+
+<!-- EN: Drafted hunt -->
+<PartyHuntToggle_label>Partie de chasse</PartyHuntToggle_label>
+<!-- EN: When enabled, drafted colonists will automatically fire on passive wild animals. Right-click to change settings.\nAdded by the Allow Tool mod. -->
+<PartyHuntToggle_desc>Lorsqu'elle est activée, les colons mobilisés tireront automatiquement sur les animaux sauvages passifs. Cliquez avec le bouton droit pour modifier les paramètres. \nAjouté par le mod Allow Tool.</PartyHuntToggle_desc>
+
+
+</LanguageData>

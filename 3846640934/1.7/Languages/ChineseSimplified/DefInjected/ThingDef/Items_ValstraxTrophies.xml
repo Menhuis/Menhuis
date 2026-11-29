@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxSpineShell.label>天彗龙的背尖甲</GCF_ValstraxSpineShell.label>
+  <GCF_ValstraxSpineShell.description>保护天彗龙背部的甲壳。锋利尖锐，散发着淡淡光芒，使人联想到久经磨砺的刀刃。</GCF_ValstraxSpineShell.description>
+  <GCF_ValstraxLancewing.label>天彗龙的枪翼</GCF_ValstraxLancewing.label>
+  <GCF_ValstraxLancewing.description>天彗龙之翼。千变万化的双翼拥有极高的可动性，加工时需要特殊的锻造技艺。</GCF_ValstraxLancewing.description>
+  <GCF_ValstraxCrimsonOrb.label>招来赫星的龙气玉</GCF_ValstraxCrimsonOrb.label>
+  <GCF_ValstraxCrimsonOrb.description>翱翔天际的凶兆根源。相传得到它的人能像拖着深红彗尾的彗星一般疾驰，斩断天空。</GCF_ValstraxCrimsonOrb.description>
+  <GCF_ValstraxIntel.label>天彗龙的情报</GCF_ValstraxIntel.label>
+  <GCF_ValstraxIntel.description>依据天彗龙留下的焦痕与赤红轨迹汇编而成的古龙观测记录，指向隐匿于云海之上的遗群岭。</GCF_ValstraxIntel.description>
+  <GCF_ValstraxIntel.comps.CompUsable.useLabel>阅读{0_label}</GCF_ValstraxIntel.comps.CompUsable.useLabel>
+</LanguageData>

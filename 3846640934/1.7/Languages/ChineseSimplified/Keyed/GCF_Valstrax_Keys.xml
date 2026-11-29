@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxState_Calm>龙气器官：通常</GCF_ValstraxState_Calm>
+  <GCF_ValstraxState_Charging>龙气器官：蓄积中（{0}/{1}）</GCF_ValstraxState_Charging>
+  <GCF_ValstraxState_Intaking>龙气器官：龙气吸引中</GCF_ValstraxState_Intaking>
+  <GCF_ValstraxState_Active>龙气器官：龙气活性</GCF_ValstraxState_Active>
+  <GCF_ValstraxState_Comet>龙气器官：彗星超音速巡航</GCF_ValstraxState_Comet>
+  <GCF_CometAmbushFail_ThickRoof>目标上方存在厚岩顶遮蔽，无法发动彗星</GCF_CometAmbushFail_ThickRoof>
+  <GCF_CrewRole_ElderDragonLeadRider>前鞍主骑手</GCF_CrewRole_ElderDragonLeadRider>
+  <GCF_CrewRole_ElderDragonMidRider>中鞍射手</GCF_CrewRole_ElderDragonMidRider>
+  <GCF_CrewRole_ElderDragonAftRider>后鞍随乘员</GCF_CrewRole_ElderDragonAftRider>
+  <GCF_CrewPart_ValstraxThoraxCore>前胸银甲鞍位</GCF_CrewPart_ValstraxThoraxCore>
+  <GCF_CrewPart_ValstraxThoraxRearFore>后胸前段鞍位</GCF_CrewPart_ValstraxThoraxRearFore>
+  <GCF_CrewPart_ValstraxThoraxRearAft>后胸末段鞍位</GCF_CrewPart_ValstraxThoraxRearAft>
+  <GCF_JetSpinSlashFail_MustBeGrounded>飞行中无法发动</GCF_JetSpinSlashFail_MustBeGrounded>
+  <GCF_JetWingThrustFail_MustBeGrounded>飞行中无法发动</GCF_JetWingThrustFail_MustBeGrounded>
+  <GCF_Msg_ValstraxTailSevered>部位破坏！斩断天彗龙尾巴，战场上掉落了 1 枚天彗龙的背尖甲！</GCF_Msg_ValstraxTailSevered>
+  <GCF_Msg_ValstraxWingOrbBroken>稀世掉落！自破碎的天彗龙冠角龙气孔析出了 1 枚招来赫星的龙气玉！</GCF_Msg_ValstraxWingOrbBroken>
+  <GCF_Msg_ValstraxWingBroken>部位破坏！击破天彗龙枪翼，战场上掉落了 1 枚天彗龙的枪翼！</GCF_Msg_ValstraxWingBroken>
+  <GCF_Msg_ValstraxHeadBroken>部位破坏！击碎天彗龙头冠棘角，战场上掉落了 1 枚天彗龙的背尖甲！</GCF_Msg_ValstraxHeadBroken>
+  <GCF_Msg_ValstraxClawBroken>部位破坏！击裂天彗龙前爪，战场上掉落了 1 枚天彗龙的背尖甲！</GCF_Msg_ValstraxClawBroken>
+  <GCF_Msg_ValstraxKillOrbDropped>讨伐天彗龙！掉落了稀世素材「招来赫星的龙气玉」！</GCF_Msg_ValstraxKillOrbDropped>
+  <GCF_Letter_ValstraxRaid_Label>贯穿天际的凶星：天彗龙袭击</GCF_Letter_ValstraxRaid_Label>
+  <GCF_Letter_ValstraxRaid_Text>一道赤红轨迹骤然撕裂长空——银翼的凶星「天彗龙」已自云端俯冲而下，直扑殖民地。</GCF_Letter_ValstraxRaid_Text>
+  <GCF_Letter_RuinedPinnacleDiscovered_Label>发现兴趣点：遗群岭</GCF_Letter_RuinedPinnacleDiscovered_Label>
+  <GCF_Letter_RuinedPinnacleDiscovered_Text>{READER} 查阅了「天彗龙的情报」，在世界地图上探明了云海之上的「遗群岭」。</GCF_Letter_RuinedPinnacleDiscovered_Text>
+  <GCF_Site_RuinedPinnacle_Label>遗群岭</GCF_Site_RuinedPinnacle_Label>
+  <GCF_ValstraxIntelFail_NoTile>附近没有可用的世界地图格</GCF_ValstraxIntelFail_NoTile>
+  <GCF_Letter_ValstraxHuntReward_Label>贯穿天际的凶星：讨伐达成</GCF_Letter_ValstraxHuntReward_Label>
+  <GCF_Letter_ValstraxHuntReward_Text>边境猎人公会已确认你成功完成了对天彗龙的高危委托！</GCF_Letter_ValstraxHuntReward_Text>
+  <GCF_Site_ValstraxLair_Label>天彗龙高崖栖域</GCF_Site_ValstraxLair_Label>
+  <GCF_ValstraxState_ActiveTimed>龙气器官：龙气活性（{0} 秒）</GCF_ValstraxState_ActiveTimed>
+  <GCF_ValstraxIntakeFail_AlreadyActive>龙气活性持续中（剩余 {0} 秒）</GCF_ValstraxIntakeFail_AlreadyActive>
+  <GCF_ValstraxIntakeFail_AlreadyIntaking>正在扩张胸部器官进行龙气吸引</GCF_ValstraxIntakeFail_AlreadyIntaking>
+  <GCF_ValstraxAbilityFail_RequiresDragonActive>未处于龙气活性状态</GCF_ValstraxAbilityFail_RequiresDragonActive>
+  <GCF_ValstraxTooltip_ActiveDuration>龙气活性持续时间：{0} 秒</GCF_ValstraxTooltip_ActiveDuration>
+  <GCF_ValstraxTooltip_ActiveRemaining>当前龙气活性剩余时间：{0} 秒</GCF_ValstraxTooltip_ActiveRemaining>
+  <GCF_Valstrax_BossSubtitle>« 银翼的凶星 »</GCF_Valstrax_BossSubtitle>
+  <GCF_Valstrax_HudIntakePrompt>▲ 龙气吸引 {0}% · 急袭前胸可诱发炸膛</GCF_Valstrax_HudIntakePrompt>
+  <GCF_Valstrax_HudIntakeBackfire>▲ 龙气吸引 {0}% · 炸膛临界 {1}/{2}</GCF_Valstrax_HudIntakeBackfire>
+  <GCF_Valstrax_Badge_Crest>头冠</GCF_Valstrax_Badge_Crest>
+  <GCF_Valstrax_Badge_WingL>左枪翼</GCF_Valstrax_Badge_WingL>
+  <GCF_Valstrax_Badge_WingR>右枪翼</GCF_Valstrax_Badge_WingR>
+  <GCF_Valstrax_Badge_Tail>尾枪</GCF_Valstrax_Badge_Tail>
+  <GCF_SkyDiveSlamFail_Intaking>龙气吸引中无法发动俯冲</GCF_SkyDiveSlamFail_Intaking>
+  <GCF_SkyDiveSlamFail_MustBeAirborne>需要天彗龙处于滞空状态</GCF_SkyDiveSlamFail_MustBeAirborne>
+  <GCF_OrganLabel_Valstrax_ThoracicIntake>胸部龙气吸气器官</GCF_OrganLabel_Valstrax_ThoracicIntake>
+  <GCF_OrganLabel_Valstrax_RightJetWing>右侧喷气枪翼结构</GCF_OrganLabel_Valstrax_RightJetWing>
+  <GCF_OrganLabel_Valstrax_WingLanceNozzles>枪翼喷射口</GCF_OrganLabel_Valstrax_WingLanceNozzles>
+  <GCF_OrganLabel_Valstrax_BilateralJetWings>双侧完整喷气翼</GCF_OrganLabel_Valstrax_BilateralJetWings>
+  <GCF_OrganLabel_Valstrax_BilateralJetLanceWings>双侧完整喷气枪翼</GCF_OrganLabel_Valstrax_BilateralJetLanceWings>
+  <GCF_Valstrax_SettingsCategory>贯穿天际的凶星：天彗龙</GCF_Valstrax_SettingsCategory>
+  <GCF_Valstrax_Setting_DisableMusic>关闭天彗龙专属音乐</GCF_Valstrax_Setting_DisableMusic>
+  <GCF_Valstrax_Setting_DisableMusic_Desc>关闭天彗龙讨伐与交战期间的专属战斗背景音乐。</GCF_Valstrax_Setting_DisableMusic_Desc>
+</LanguageData>

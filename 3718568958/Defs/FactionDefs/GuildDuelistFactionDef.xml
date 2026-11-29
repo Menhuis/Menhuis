@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Hidden, single-purpose faction used ONLY during a Guild Recruitment Duel.
+    Permanent enemy of the player so the spawned duelist behaves hostile,
+    while the real Adventurer's Guild faction's goodwill remains untouched.
+    Never generates a settlement, never appears in random groups, never trades.
+  -->
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>GuildFaction_DuelistTemp</defName>
+    <label>guild duelist</label>
+    <description>A lone adventurer challenging the colony to prove their worth. Used internally for Guild recruitment duels.</description>
+    <pawnSingular>duelist</pawnSingular>
+    <pawnsPlural>duelists</pawnsPlural>
+
+    <!-- Identity / hidden -->
+    <hidden>true</hidden>
+    <humanlikeFaction>true</humanlikeFaction>
+    <permanentEnemy>true</permanentEnemy>
+    <naturalEnemy>true</naturalEnemy>
+    <mustStartOneEnemy>false</mustStartOneEnemy>
+    <canMakeRandomly>false</canMakeRandomly>
+    <canSiege>false</canSiege>
+    <canStageAttacks>false</canStageAttacks>
+    <autoFlee>false</autoFlee>
+
+    <maxCountAtGameStart>1</maxCountAtGameStart>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+
+    <techLevel>Industrial</techLevel>
+    <listOrderPriority>-1</listOrderPriority>
+    <factionIconPath>GuildFactionIcon</factionIconPath>
+    <colorSpectrum>
+      <li>(0.85, 0.70, 0.20)</li>
+    </colorSpectrum>
+    <classicIdeo>true</classicIdeo>
+
+    <!-- No pawn group makers — we never call PawnGroupKindWorkers on this faction. -->
+  </FactionDef>
+
+</Defs>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="AnimalThingBase">
+    <defName>GCF_Valstrax</defName>
+    <label>Valstrax</label>
+    <description>An elder dragon that soars at very high altitudes far from human habitation. Its flaming red wings are often the only visible sign of it, giving rise to its nickname, the Argent Comet. Those wings aren't just for flying, though, and are easily used to stab, rend and blow away its enemies. Occasionally, one can find the scorched shells it has left behind.</description>
+    <uiIconPath>Things/Pawn/Giant/Valstrax/Valstrax_Icon</uiIconPath>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MoveSpeed>5.6</MoveSpeed>
+      <MarketValue>6200</MarketValue>
+      <MeleeHitChance>0.94</MeleeHitChance>
+      <MeleeDodgeChance>0.18</MeleeDodgeChance>
+      <ArmorRating_Blunt>0.68</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.90</ArmorRating_Sharp>
+      <ArmorRating_Heat>1.35</ArmorRating_Heat>
+      <ToxicResistance>0.85</ToxicResistance>
+      <PainShockThreshold>0.96</PainShockThreshold>
+      <ComfyTemperatureMin>-65</ComfyTemperatureMin>
+      <ComfyTemperatureMax>110</ComfyTemperatureMax>
+      <FilthRate>1</FilthRate>
+      <CaravanRidingSpeedFactor>6.0</CaravanRidingSpeedFactor>
+      <Flammability>0</Flammability>
+      <Wildness>0.95</Wildness>
+    </statBases>
+    <tools Inherit="False" />
+    <comps>
+      <li Class="GiantCreatureFramework.CompProperties_GiantRig">
+        <rigDef>GCF_Rig_Valstrax</rigDef>
+      </li>
+      <li Class="GiantCreatureFramework.CompProperties_GiantCrew">
+        <treatHostAsVehicle>false</treatHostAsVehicle>
+        <renderCrewOnRig>true</renderCrewOnRig>
+        <autonomousWhenEmpty>true</autonomousWhenEmpty>
+        <allowHostileAutonomousFallback>true</allowHostileAutonomousFallback>
+        <allowPlayerControlWithoutOverseer>true</allowPlayerControlWithoutOverseer>
+        <requireDedicatedGunner>false</requireDedicatedGunner>
+        <requireDedicatedCommanderForAbilities>false</requireDedicatedCommanderForAbilities>
+        <autonomousMoveSpeedFactor>1.00</autonomousMoveSpeedFactor>
+        <autonomousAccuracyFactor>1.00</autonomousAccuracyFactor>
+        <autonomousReloadFactor>1.00</autonomousReloadFactor>
+        <pilotedMinMoveSpeedFactor>1.00</pilotedMinMoveSpeedFactor>
+        <pilotedMaxMoveSpeedFactor>1.24</pilotedMaxMoveSpeedFactor>
+        <pilotedMinAccuracyFactor>1.00</pilotedMinAccuracyFactor>
+        <pilotedMaxAccuracyFactor>1.28</pilotedMaxAccuracyFactor>
+        <pilotedMinReloadFactor>1.00</pilotedMinReloadFactor>
+        <pilotedMaxReloadFactor>1.24</pilotedMaxReloadFactor>
+        <enterTicks>45</enterTicks>
+        <seats>
+          <li>
+            <seatId>SaddleLead</seatId>
+            <role>PrimaryPilot</role>
+            <labelKey>GCF_CrewRole_ElderDragonLeadRider</labelKey>
+            <partLabelKey>GCF_CrewPart_ValstraxThoraxCore</partLabelKey>
+            <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+            <linkedBodyPartCustomLabel>thorax core</linkedBodyPartCustomLabel>
+            <bleedthroughFactor>0.10</bleedthroughFactor>
+            <violentEjectStunTicks>180</violentEjectStunTicks>
+            <violentEjectBluntDamage>8</violentEjectBluntDamage>
+            <comfortLevel>0.70</comfortLevel>
+            <renderOccupant>true</renderOccupant>
+          </li>
+          <li>
+            <seatId>SaddleMid</seatId>
+            <role>Gunner</role>
+            <labelKey>GCF_CrewRole_ElderDragonMidRider</labelKey>
+            <partLabelKey>GCF_CrewPart_ValstraxThoraxRearFore</partLabelKey>
+            <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+            <linkedBodyPartCustomLabel>rear thorax</linkedBodyPartCustomLabel>
+            <bleedthroughFactor>0.10</bleedthroughFactor>
+            <violentEjectStunTicks>180</violentEjectStunTicks>
+            <violentEjectBluntDamage>8</violentEjectBluntDamage>
+            <comfortLevel>0.68</comfortLevel>
+            <renderOccupant>true</renderOccupant>
+          </li>
+          <li>
+            <seatId>SaddleAft</seatId>
+            <role>Passenger</role>
+            <labelKey>GCF_CrewRole_ElderDragonAftRider</labelKey>
+            <partLabelKey>GCF_CrewPart_ValstraxThoraxRearAft</partLabelKey>
+            <linkedBodyPart>GCF_Part_Valstrax_Carapace</linkedBodyPart>
+            <linkedBodyPartCustomLabel>rear thorax</linkedBodyPartCustomLabel>
+            <bleedthroughFactor>0.10</bleedthroughFactor>
+            <violentEjectStunTicks>180</violentEjectStunTicks>
+            <violentEjectBluntDamage>8</violentEjectBluntDamage>
+            <comfortLevel>0.66</comfortLevel>
+            <renderOccupant>true</renderOccupant>
+          </li>
+        </seats>
+      </li>
+      <li Class="GiantCreatureFramework.CompProperties_ValstraxDragonEnergy">
+        <activeDragonGlowColor>(0.98, 0.02, 0.02, 1.0)</activeDragonGlowColor>
+        <maxDragonEnergy>100</maxDragonEnergy>
+        <injuredEnergyPerSecond>5</injuredEnergyPerSecond>
+        <damageEnergyPerHit>5</damageEnergyPerHit>
+        <intakeWindupTicks>36</intakeWindupTicks>
+        <dragonActiveDurationTicks>1800</dragonActiveDurationTicks>
+        <chestBurstDamageThreshold>85</chestBurstDamageThreshold>
+        <chestBurstInternalDamage>55</chestBurstInternalDamage>
+        <chestBurstStunTicks>150</chestBurstStunTicks>
+        <intakeShockRadius>6.4</intakeShockRadius>
+        <intakeShockDamage>36</intakeShockDamage>
+        <intakeShockStunTicks>78</intakeShockStunTicks>
+        <dragonHediffDefName>GCF_Hediff_ValstraxDragonEnergy</dragonHediffDefName>
+      </li>
+      <li Class="GiantCreatureFramework.CompProperties_ValstraxHuntTarget" />
+    </comps>
+    <race>
+      <thinkTreeMain>GCF_ThinkTree_Valstrax</thinkTreeMain>
+      <thinkTreeConstant>GCF_ThinkTree_ValstraxConstant</thinkTreeConstant>
+      <body>GCF_Body_Valstrax</body>
+      <renderTree>GCF_GiantSkeletalRenderTree</renderTree>
+      <predator>true</predator>
+      <maxPreyBodySize>4.5</maxPreyBodySize>
+      <baseBodySize>7.2</baseBodySize>
+      <baseHealthScale>17.5</baseHealthScale>
+      <baseHungerRate>1.30</baseHungerRate>
+      <foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
+      <useMeatFrom>Thrumbo</useMeatFrom>
+      <leatherDef>Leather_Heavy</leatherDef>
+      <trainability>Advanced</trainability>
+      <manhunterOnTameFailChance>0.40</manhunterOnTameFailChance>
+      <manhunterOnDamageChance>1.0</manhunterOnDamageChance>
+      <lifeExpectancy>240</lifeExpectancy>
+      <lifeStageAges>
+        <li>
+          <def>AnimalAdult</def>
+          <minAge>0</minAge>
+          <soundWounded>GCF_Sound_Valstrax_Pain</soundWounded>
+          <soundDeath>GCF_Sound_Valstrax_Death</soundDeath>
+          <soundCall>GCF_Sound_Valstrax_Call</soundCall>
+          <soundAngry>GCF_Sound_Valstrax_Roar</soundAngry>
+        </li>
+      </lifeStageAges>
+      <soundMeleeHitPawn>GCF_Sound_Valstrax_WingSlashHit</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+    </race>
+    <butcherProducts>
+      <GCF_ValstraxSpineShell>3</GCF_ValstraxSpineShell>
+      <GCF_ValstraxLancewing>2</GCF_ValstraxLancewing>
+      <GCF_ValstraxCrimsonOrb>1</GCF_ValstraxCrimsonOrb>
+    </butcherProducts>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>GCF_Valstrax</defName>
+    <label>Valstrax</label>
+    <race>GCF_Valstrax</race>
+    <combatPower>1350</combatPower>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <canArriveManhunter>false</canArriveManhunter>
+    <canMeleeAttack>false</canMeleeAttack>
+    <abilities>
+      <li>GCF_Ability_Valstrax_JetSpinSlash</li>
+      <li>GCF_Ability_Valstrax_DragonCannon</li>
+      <li>GCF_Ability_Valstrax_JetWingThrust</li>
+      <li>GCF_Ability_Valstrax_SkyDiveSlam</li>
+      <li>GCF_Ability_Valstrax_CometAmbush</li>
+    </abilities>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Giant/Valstrax/Valstrax_Icon</texPath>
+          <drawSize>9.6</drawSize>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+</Defs>

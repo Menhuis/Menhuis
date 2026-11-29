@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: In-game options have been added for hiding unused tools (see Options > Mod Settings).|The <b>Mass Select</b> tool has become a lot more useful. When holding the Control key (Option on Mac), it will select only things of the same type as are already selected. This is great for selecting power conduits under walls, walls made only out of a certain material, all animals of a certain species, and many other things. -->
+<AllowTool_2_3_0.content>In-game options have been added for hiding unused tools (see Options > Mod Settings).|The &lt;b>Mass Select&lt;/b> tool has become a lot more useful. When holding the Control key (Option on Mac), it will select only things of the same type as are already selected. This is great for selecting power conduits under walls, walls made only out of a certain material, all animals of a certain species, and many other things.</AllowTool_2_3_0.content>
+<!-- EN: Allow Tool -->
+<AllowTool_2_3_0.modNameReadable>Allow Tool</AllowTool_2_3_0.modNameReadable>
+
+<!-- EN: The Mass Select tool is now able to select all items or pawns of the same type across the whole map (Hold Alt and click). -->
+<AllowTool_2_4_0.content>The Mass Select tool is now able to select all items or pawns of the same type across the whole map (Hold Alt and click).</AllowTool_2_4_0.content>
+<!-- EN: Allow Tool -->
+<AllowTool_2_4_0.modNameReadable>Allow Tool</AllowTool_2_4_0.modNameReadable>
+
+<!-- EN: <b>Massive update!</b>|<b>New tools:</b>|img:images/selectSimilar|caption:"Select similar" (formerly Mass select) allows to easily find and select only things similar to those already selected. Great for deconstruction and finding things around the map.|img:images/haulUrgently|caption:"Haul urgently" allows to have the marked items hauled before any other work is done. Holding Shift will have colonists interrupt current work and begin hauling immediately.|<b>Tool right-click menus:</b>|img:images/contextMenuExample|caption:Tools with the small mouse icon now have a context menu that allows them to affect the whole map. To activate the context menu action for the tool you are holding, you can also press the "Context action" key ("Equals" by default). -->
+<AllowTool_3_0_0.content>&lt;b>Massive update!&lt;/b>|&lt;b>New tools:&lt;/b>|img:images/selectSimilar|caption:"Select similar" (formerly Mass select) allows to easily find and select only things similar to those already selected. Great for deconstruction and finding things around the map.|img:images/haulUrgently|caption:"Haul urgently" allows to have the marked items hauled before any other work is done. Holding Shift will have colonists interrupt current work and begin hauling immediately.|&lt;b>Tool right-click menus:&lt;/b>|img:images/contextMenuExample|caption:Tools with the small mouse icon now have a context menu that allows them to affect the whole map. To activate the context menu action for the tool you are holding, you can also press the "Context action" key ("Equals" by default).</AllowTool_3_0_0.content>
+<!-- EN: Allow Tool -->
+<AllowTool_3_0_0.modNameReadable>Allow Tool</AllowTool_3_0_0.modNameReadable>
+
+<!-- EN: \n		<b>Improved "Allow" toggle:</b> When something is selected, you can now Shift-click the Allow button to pick up the tool, and right-click it for map actions.|\n		<b>New tool actions:</b> "Allow/Forbid visible things" and "Select similar in home area" have been added to the right-click menus of their tools.|\n		<b>Anima tree chopping:</b> By popular demand, the "Cut", "Chop" and "Harvest fully grown" tools now ignore the Anima tree, unless ordered specifically.|\n		<b>Performance improvements:</b> Internals of the mod have been reworked to make it consume significantly fewer resources. Late-game colonies should see a noticeable improvement in frame rate.\n		 -->
+<AllowTool_3_10_0.content>\n		&lt;b>Improved "Allow" toggle:&lt;/b> When something is selected, you can now Shift-click the Allow button to pick up the tool, and right-click it for map actions.|\n		&lt;b>New tool actions:&lt;/b> "Allow/Forbid visible things" and "Select similar in home area" have been added to the right-click menus of their tools.|\n		&lt;b>Anima tree chopping:&lt;/b> By popular demand, the "Cut", "Chop" and "Harvest fully grown" tools now ignore the Anima tree, unless ordered specifically.|\n		&lt;b>Performance improvements:&lt;/b> Internals of the mod have been reworked to make it consume significantly fewer resources. Late-game colonies should see a noticeable improvement in frame rate.\n		</AllowTool_3_10_0.content>
+<!-- EN: Allow Tool -->
+<AllowTool_3_10_0.modNameReadable>Allow Tool</AllowTool_3_10_0.modNameReadable>
+
+<!-- EN: <b>New tool:</b>|img:images/finishOff|caption:"Finish off" allows to quickly and humanely clean up downed animals and raid survivors. Requires a colonist skilled in melee combat to carry out the order. -->
+<AllowTool_3_2_0.content>&lt;b>New tool:&lt;/b>|img:images/finishOff|caption:"Finish off" allows to quickly and humanely clean up downed animals and raid survivors. Requires a colonist skilled in melee combat to carry out the order.</AllowTool_3_2_0.content>
+<!-- EN: Allow Tool -->
+<AllowTool_3_2_0.modNameReadable>Allow Tool</AllowTool_3_2_0.modNameReadable>
+
+<!-- EN: <b>Cut blighted plants:</b> marks all blighted plants on the map to be cut. Right-click the "Cut plants" tool to use.|<b>Cancel all of this type:</b> cancels all designations found on the selected item across the whole map. Useful to undo accidentally issued commands that affect the whole map. -->
+<AllowTool_3_4_0.content>&lt;b>Cut blighted plants:&lt;/b> marks all blighted plants on the map to be cut. Right-click the "Cut plants" tool to use.|&lt;b>Cancel all of this type:&lt;/b> cancels all designations found on the selected item across the whole map. Useful to undo accidentally issued commands that affect the whole map.</AllowTool_3_4_0.content>
+<!-- EN: Allow Tool -->
+<AllowTool_3_4_0.modNameReadable>Allow Tool</AllowTool_3_4_0.modNameReadable>
+
+<!-- EN: <b>New tools:</b>|img:images/draftedHunt|caption:<b>Drafted hunt</b> is a tool for manual hunting. When enabled, allows colonists to automatically target and finish off wild animals. Draft a colonist to use, right-click to change settings.|<b>Harvest/Chop fully grown</b>: tools to mark only fully grown plants for harvesting and chopping, which improves resource yield. Right click the "Harvest" or "Chop" tools to use. -->
+<AllowTool_3_5_0.content>&lt;b>New tools:&lt;/b>|img:images/draftedHunt|caption:&lt;b>Drafted hunt&lt;/b> is a tool for manual hunting. When enabled, allows colonists to automatically target and finish off wild animals. Draft a colonist to use, right-click to change settings.|&lt;b>Harvest/Chop fully grown&lt;/b>: tools to mark only fully grown plants for harvesting and chopping, which improves resource yield. Right click the "Harvest" or "Chop" tools to use.</AllowTool_3_5_0.content>
+<!-- EN: Allow Tool -->
+<AllowTool_3_5_0.modNameReadable>Allow Tool</AllowTool_3_5_0.modNameReadable>
+
+<!-- EN: <b>Chop tool actions:</b> added "Chop all wood" and "Chop all wood in home area" to the Chop tool's right-click menu.|<b>Pick Up And Haul compatibility:</b> Haul Urgently will now use the custom (and more effective) hauling logic if the Pick Up And Haul mod is installed. -->
+<AllowTool_3_6_0.content>&lt;b>Chop tool actions:&lt;/b> added "Chop all wood" and "Chop all wood in home area" to the Chop tool's right-click menu.|&lt;b>Pick Up And Haul compatibility:&lt;/b> Haul Urgently will now use the custom (and more effective) hauling logic if the Pick Up And Haul mod is installed.</AllowTool_3_6_0.content>
+<!-- EN: Allow Tool -->
+<AllowTool_3_6_0.modNameReadable>Allow Tool</AllowTool_3_6_0.modNameReadable>
+
+<!-- EN: <b>New tools:</b>|img:images/harvestGrown|caption:<b>Harvest fully grown:</b> Harvesting fully grown things has been promoted to a separate tool, which can now be used in combination with "Select similar". Can selectively mark crops or trees only by holding Shift or Ctrl.|img:images/stripMine|caption:<b>Strip mine:</b> all new tool to easily lay out mining orders in a grid to maximize the chance of finding ores.|<b>Other additions:</b>|<b>Select similar in visible area:</b> added to "Select similar" tool right-click menu.|<b>Customizable tool placement:</b> other mods can now affect where in the menu the tools appear (most notably RIMMSqol). -->
+<AllowTool_3_7_0.content>&lt;b>New tools:&lt;/b>|img:images/harvestGrown|caption:&lt;b>Harvest fully grown:&lt;/b> Harvesting fully grown things has been promoted to a separate tool, which can now be used in combination with "Select similar". Can selectively mark crops or trees only by holding Shift or Ctrl.|img:images/stripMine|caption:&lt;b>Strip mine:&lt;/b> all new tool to easily lay out mining orders in a grid to maximize the chance of finding ores.|&lt;b>Other additions:&lt;/b>|&lt;b>Select similar in visible area:&lt;/b> added to "Select similar" tool right-click menu.|&lt;b>Customizable tool placement:&lt;/b> other mods can now affect where in the menu the tools appear (most notably RIMMSqol).</AllowTool_3_7_0.content>
+<!-- EN: Allow Tool -->
+<AllowTool_3_7_0.modNameReadable>Allow Tool</AllowTool_3_7_0.modNameReadable>
+
+
+</LanguageData>

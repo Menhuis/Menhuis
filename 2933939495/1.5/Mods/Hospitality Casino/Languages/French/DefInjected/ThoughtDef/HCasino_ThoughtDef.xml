@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<HC_WonSlotMachineGame.stages.won_a_game_of_slots.label>a gagné à la machine à sous</HC_WonSlotMachineGame.stages.won_a_game_of_slots.label>
+<HC_WonSlotMachineGame.stages.won_a_game_of_slots.description>J'ai eu de la chance à la machine à sous !</HC_WonSlotMachineGame.stages.won_a_game_of_slots.description>
+
+<RiggedSlotmachine.stages.rigged_slotmachine.label>machine à sous truquée</RiggedSlotmachine.stages.rigged_slotmachine.label>
+<RiggedSlotmachine.stages.rigged_slotmachine.description>Je pense que la machine à sous est truquée.</RiggedSlotmachine.stages.rigged_slotmachine.description>
+
+<GenerousSlotmachine.stages.generous_slotmachine.label>machine à sous généreuse</GenerousSlotmachine.stages.generous_slotmachine.label>
+<GenerousSlotmachine.stages.generous_slotmachine.description>J'ai l'impression que la machine à sous est très généreuse aujourd'hui.</GenerousSlotmachine.stages.generous_slotmachine.description>
+
+
+</LanguageData>

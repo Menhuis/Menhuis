@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Mote -->
+<RotR_MoteLover.label>Mote</RotR_MoteLover.label>
+
+
+<!-- EN: Mote -->
+<RotR_Mote_Petal.label>Mote</RotR_Mote_Petal.label>
+
+
+<!-- EN: longing ring -->
+<RotR_LongingRing.label>anneau de désir</RotR_LongingRing.label>
+<!-- EN: A pair of unadorned rings. Tales claim they were enchanted by a wanderer who lost his beloved to a cruel twist of fate. Each ring bears the echo of his yearning, and when companioned, some say they can hear a faint, melancholic melody. \n\n<i>"When fortune severed pledged embrace,\na grieving smith bent space to grace;\nnow quiet rings breathe sorrow thin—\nand miles collapse where lovers spin."</i> -->
+<RotR_LongingRing.description>Une paire d'anneaux sans ornements. Les légendes racontent qu'ils ont été enchantés par un vagabond qui a perdu sa bien-aimée à cause d'un cruel coup du sort. Chaque anneau porte l'écho de son désir, et lorsqu'ils sont réunis, certains disent pouvoir entendre une mélodie faible et mélancolique.\n\n&lt;i>"Quand le destin brisa l'étreinte promise,\nUn forgeron ploya l’espace en douce emprise ;\nDes anneaux muets pleurent une peine diffuse,\nEt l’amour abolit la distance obtuse."&lt;/i></RotR_LongingRing.description>
+<!-- EN: Wear and link {0_label} with lover -->
+<RotR_LongingRing.comps.CompWearAndLinkApparel.useLabel>Porter et lier l'{0_label} avec son amoureux</RotR_LongingRing.comps.CompWearAndLinkApparel.useLabel>
+
+
+<!-- EN: rose of rebirth -->
+<RotR_RoseOfRebirth.label>rose de renaissance</RotR_RoseOfRebirth.label>
+<!-- EN: Believed to have come from the otherworld, legend speak of its power to defy death itself, allowing one to resurrect a departed lover once mature. Be careful that its death would disturb the peaceful rest of corpses and make them into shamblers.\n\n<i>"Oh rose of rebirth with your tender glow\nUnveil the love that we used to know\nIn dreams where we both can reunite\nYour petals guide us through the night."</i> -->
+<RotR_RoseOfRebirth.description>On pense qu'elle vient de l'autre monde, et la légende raconte qu'elle a le pouvoir de défier la mort elle-même, permettant à celui qui la cultive de ressusciter un être cher disparu une fois qu'elle a atteint sa maturité. Attention, sa mort perturberait le repos paisible des cadavres et les transformerait en zombies.\n\n&lt;i>"Ô rose du retour, au doux éclat si tendre,\nRavive l’amour que l’on croyait attendre.\nDans les rêves où nos âmes s’unissent sans bruit,\nTes pétales nous guident jusqu’au cœur de la nuit."&lt;/i></RotR_RoseOfRebirth.description>
+
+<!-- EN: rose of rebirth seed -->
+<RotR_RoseOfRebirthSeed.label>graine de rose de renaissance</RotR_RoseOfRebirthSeed.label>
+<!-- EN: A rare, enchanted seed said to bloom into the fabled Rose of Rebirth.\n\nCan be planted in a pot or on the ground near a departed lover's grave, but it will only grow in complete darkness, never under the touch of light. -->
+<RotR_RoseOfRebirthSeed.description>Une graine rare et enchantée qui, selon la légende, donnerait naissance à la rose de renaissance.\n\nElle peut être plantée dans un pot ou dans le sol près de la tombe d'un être cher disparu.</RotR_RoseOfRebirthSeed.description>
+<!-- EN: Plant {0_label} -->
+<RotR_RoseOfRebirthSeed.comps.CompPlantableByWidowed.useLabel>Planter une {0_label}</RotR_RoseOfRebirthSeed.comps.CompPlantableByWidowed.useLabel>
+
+
+<!-- EN: stardust bracelet -->
+<RotR_StardustBracelet.label>bracelet poussière d'étoiles</RotR_StardustBracelet.label>
+<!-- EN: A delicate bracelet woven with shimmering strands, embedded with tiny motes of stardust, casting a soft, celestial glow. Its ethereal radiance grants a sense of serenity, said to protect lovers during emergencies.\n\n<i>"When danger draws its silent mark,\nstardust veils one lover dark;\nunseen, they stride through peril’s gloom\nto lift their love from death’s cold loom."</i> -->
+<RotR_StardustBracelet.description>Un bracelet délicat tissé de fils scintillants, incrusté de minuscules particules de poussière d'étoiles, qui diffusent une douce lueur céleste. Son éclat éthéré procure un sentiment de sérénité et protégerait les amoureux en cas d'urgence.\n\n&lt;i>Quand le danger laisse sa marque muette,\nUn voile d’étoiles cache l’âme inquiète ;\nDans l’ombre, il marche sans être aperçu,\nPour raviver l’amour aux portes de l’absolu.&lt;/i></RotR_StardustBracelet.description>
+<!-- EN: Wear and link {0_label} with lover -->
+<RotR_StardustBracelet.comps.CompWearAndLinkApparel.useLabel>Porter et lier le {0_label} avec mon amoureux</RotR_StardustBracelet.comps.CompWearAndLinkApparel.useLabel>
+
+
+</LanguageData>

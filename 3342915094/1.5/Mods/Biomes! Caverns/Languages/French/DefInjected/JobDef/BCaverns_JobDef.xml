@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: filling TargetA. -->
+  <BMT_FillMushroomFermentingBarrelJob.reportString>TODO</BMT_FillMushroomFermentingBarrelJob.reportString>
+  
+  <!-- EN: taking mushroom wine out of TargetA. -->
+  <BMT_TakeMushroomWineOutOfFermentingBarrelJob.reportString>TODO</BMT_TakeMushroomWineOutOfFermentingBarrelJob.reportString>
+  
+</LanguageData>

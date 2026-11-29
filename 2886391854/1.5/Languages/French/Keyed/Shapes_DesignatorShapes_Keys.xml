@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+<Merthsoft_DesignatorShapes>Designator Shapes </Merthsoft_DesignatorShapes>
+<Merthsoft_DesignatorShapes_Settings_ShowShapeDictionary>Dictionnaire de formes</Merthsoft_DesignatorShapes_Settings_ShowShapeDictionary>
+<Merthsoft_DesignatorShapes_Settings_AnnounceToolSelection>Annoncer la sélection de l'outil.</Merthsoft_DesignatorShapes_Settings_AnnounceToolSelection>
+<Merthsoft_DesignatorShapes_Settings_MaxCells>Nombre max. de cases à sélectionner en mode remplissage.</Merthsoft_DesignatorShapes_Settings_MaxCells>
+<Merthsoft_DesignatorShapes_Settings_AutoSelectShapes>Sélection auto. des formes lors de l’ouverture des panneaux de désignation.</Merthsoft_DesignatorShapes_Settings_AutoSelectShapes>
+<Merthsoft_DesignatorShapes_Settings_ResetShapeOnResume>Réinitialiser la forme lorsque vous reprenez le jeu.</Merthsoft_DesignatorShapes_Settings_ResetShapeOnResume>
+<Merthsoft_DesignatorShapes_Settings_PauseOnFloodFill>Mettre en pause quand remplissage est sélectionné.</Merthsoft_DesignatorShapes_Settings_PauseOnFloodFill>
+<Merthsoft_DesignatorShapes_Settings_AllowCollapsing>Autoriser la réduction de l'interface.</Merthsoft_DesignatorShapes_Settings_AllowCollapsing>
+<Merthsoft_DesignatorShapes_Settings_HideWhenArchitectMenuIsHidden>Masquer lorsque le menu architecte n’est pas ouvert.</Merthsoft_DesignatorShapes_Settings_HideWhenArchitectMenuIsHidden>
+<Merthsoft_DesignatorShapes_Settings_DrawBackground>Dessiner l'arrière-plan</Merthsoft_DesignatorShapes_Settings_DrawBackground>
+<Merthsoft_DesignatorShapes_Settings_IconSize>Taille de l'icône : {0}</Merthsoft_DesignatorShapes_Settings_IconSize>
+<Merthsoft_DesignatorShapes_Settings_WindowPosition>Position de la fenêtre, définie sur [-1, -1] pour utiliser l'emplacement par défaut.</Merthsoft_DesignatorShapes_Settings_WindowPosition>
+<Merthsoft_DesignatorShapes_Settings_WindowX>Fenêtre X : </Merthsoft_DesignatorShapes_Settings_WindowX>
+<Merthsoft_DesignatorShapes_Settings_WindowY>Fenêtre Y : </Merthsoft_DesignatorShapes_Settings_WindowY>
+<Merthsoft_DesignatorShapes_Settings_LockWindow>Verrouiller la fenêtre en place pour éviter les erreurs de glissement.</Merthsoft_DesignatorShapes_Settings_LockWindow>
+
+<Merthsoft_DesignatorShapes_Settings_EnableKeyboardInput>Activer les saisies au clavier.</Merthsoft_DesignatorShapes_Settings_EnableKeyboardInput>
+<Merthsoft_DesignatorShapes_Settings_AltToggle>Autoriser le basculement de l'interface avec la touche "Alt".</Merthsoft_DesignatorShapes_Settings_AltToggle>
+<Merthsoft_DesignatorShapes_Settings_DisableRotation>Désactiver les touches de rotation.</Merthsoft_DesignatorShapes_Settings_DisableRotation>
+<Merthsoft_DesignatorShapes_Settings_KeyBindings>Raccourcis clavier (annuler ou rétablir nécessitent toujours d'appuyer sur "Ctrl") :</Merthsoft_DesignatorShapes_Settings_KeyBindings>
+
+<Merthsoft_DesignatorShapes_KeyLabel_RotateLeft>Pivoter vers la gauche</Merthsoft_DesignatorShapes_KeyLabel_RotateLeft>
+<Merthsoft_DesignatorShapes_KeyLabel_RotateRight>Pivoter vers la droite</Merthsoft_DesignatorShapes_KeyLabel_RotateRight>
+<Merthsoft_DesignatorShapes_KeyLabel_FillCorners>Remplir les angles</Merthsoft_DesignatorShapes_KeyLabel_FillCorners>
+<Merthsoft_DesignatorShapes_KeyLabel_IncreaseThickness>Augmenter l'épaisseur</Merthsoft_DesignatorShapes_KeyLabel_IncreaseThickness>
+<Merthsoft_DesignatorShapes_KeyLabel_DecreaseThickness>Diminuer l'épaisseur</Merthsoft_DesignatorShapes_KeyLabel_DecreaseThickness>
+<Merthsoft_DesignatorShapes_KeyLabel_Undo>Annuler</Merthsoft_DesignatorShapes_KeyLabel_Undo>
+<Merthsoft_DesignatorShapes_KeyLabel_Redo>Rétablir</Merthsoft_DesignatorShapes_KeyLabel_Redo>
+
+<Merthsoft_DesignatorShapes_ToolSelected>{0} sélectionné.</Merthsoft_DesignatorShapes_ToolSelected>
+
+<Merthsoft_DesignatorShapes_Shapes>Formes</Merthsoft_DesignatorShapes_Shapes>
+
+<Merthsoft_DesignatorShapes_SizeInputWidthLabel> L</Merthsoft_DesignatorShapes_SizeInputWidthLabel>
+<Merthsoft_DesignatorShapes_SizeInputHeightLabel> H</Merthsoft_DesignatorShapes_SizeInputHeightLabel>
+
+
+</LanguageData>

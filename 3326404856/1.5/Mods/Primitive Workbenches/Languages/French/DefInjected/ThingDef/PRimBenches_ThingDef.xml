@@ -1,0 +1,304 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: primitive styling station -->
+<VBY_PrimitiveStylingStation.label>coiffeuse primitive</VBY_PrimitiveStylingStation.label>
+<!-- EN: A table with a mirror made from polished stone and basic flint styling tools. People can use this to change their look. -->
+<VBY_PrimitiveStylingStation.description>Une table avec un miroir en pierre polie et des outils de coiffure en silex. Les gens peuvent l'utiliser pour changer de look.</VBY_PrimitiveStylingStation.description>
+
+
+<!-- EN: carnivore teeth -->
+<VBY_CarnivoreTeeth.label>dents de carnivore</VBY_CarnivoreTeeth.label>
+<!-- EN: Extracted fromt the skulls of meat-eating creatures, these teeth are big and sharp. -->
+<VBY_CarnivoreTeeth.description>Extraites du crâne de créatures carnivores, ces dents sont grandes et pointues.</VBY_CarnivoreTeeth.description>
+
+
+<!-- EN: haycloth -->
+<VBY_Haycloth.label>tissefoin</VBY_Haycloth.label>
+<!-- EN: Cloth woven from organic fibers. -->
+<VBY_Haycloth.description>Tissu tissé à partir de fibres organiques.</VBY_Haycloth.description>
+
+
+<!-- EN: hay wall -->
+<VBY_Hay_Wall.label>mur de foin</VBY_Hay_Wall.label>
+<!-- EN: A basic wodden frame covered in thatched hay. -->
+<VBY_Hay_Wall.description>Un simple cadre en bois recouvert de chaume.</VBY_Hay_Wall.description>
+
+<!-- EN: hay door -->
+<VBY_HayDoor.label>porte de foin</VBY_HayDoor.label>
+<!-- EN: A simple wodden frame covered with thatched hay. -->
+<VBY_HayDoor.description>Un simple cadre en bois recouvert de chaume.</VBY_HayDoor.description>
+
+
+<!-- EN: fang club -->
+<VBY_FangClub.label>massue à crocs</VBY_FangClub.label>
+<!-- EN: Carnivore teeth attached to a wooden handle. Bash with one side, stab with the other. -->
+<VBY_FangClub.description>Dents de carnivore attachées à un manche en bois. Frapper d'un côté, couper de l'autre.</VBY_FangClub.description>
+<!-- EN: handle -->
+<VBY_FangClub.tools.handle.label>manche</VBY_FangClub.tools.handle.label>
+<!-- EN: back side -->
+<VBY_FangClub.tools.back_side.label>côté arrière</VBY_FangClub.tools.back_side.label>
+<!-- EN: teeth side -->
+<VBY_FangClub.tools.teeth_side.label>côté dents</VBY_FangClub.tools.teeth_side.label>
+
+<!-- EN: flint knife -->
+<VBY_FlintKnife.label>couteau en silex</VBY_FlintKnife.label>
+<!-- EN: A long shank of chipped flint attached to a sturdy piece of wood. It's sharp and effective. -->
+<VBY_FlintKnife.description>Une longue tige de silex ébréché fixée à un solide morceau de bois. Elle est tranchante et efficace.</VBY_FlintKnife.description>
+<!-- EN: handle -->
+<VBY_FlintKnife.tools.handle.label>poignée</VBY_FlintKnife.tools.handle.label>
+<!-- EN: blade -->
+<VBY_FlintKnife.tools.blade.label>lame</VBY_FlintKnife.tools.blade.label>
+<!-- EN: point -->
+<VBY_FlintKnife.tools.point.label>pointe</VBY_FlintKnife.tools.point.label>
+
+<!-- EN: flint spear -->
+<VBY_FlintSpear.label>lance en silex</VBY_FlintSpear.label>
+<!-- EN: A solid piece of wood with a fragment of flint attached at the end. Perfect for hunting game or defending the colony. -->
+<VBY_FlintSpear.description>Une pièce de bois solide avec un fragment de silex attaché à l'extrémité. Parfait pour chasser le gibier ou défendre la colonie.</VBY_FlintSpear.description>
+<!-- EN: shaft -->
+<VBY_FlintSpear.tools.shaft.label>manche</VBY_FlintSpear.tools.shaft.label>
+<!-- EN: point -->
+<VBY_FlintSpear.tools.point.label>pointe</VBY_FlintSpear.tools.point.label>
+
+<!-- EN: sharpened stick -->
+<VBY_SharpStick.label>bâton taillé</VBY_SharpStick.label>
+<!-- EN: A solid piece of wood that has been sharpened at one end to make a crude weapon. -->
+<VBY_SharpStick.description>Un morceau de bois solide dont l'une des extrémités a été taillée pour en faire une arme rudimentaire.</VBY_SharpStick.description>
+<!-- EN: shaft -->
+<VBY_SharpStick.tools.shaft.label>manche</VBY_SharpStick.tools.shaft.label>
+<!-- EN: point -->
+<VBY_SharpStick.tools.point.label>pointe</VBY_SharpStick.tools.point.label>
+
+<!-- EN: sugliin -->
+<VBY_Sugliin.label>sugliin</VBY_Sugliin.label>
+<!-- EN: The infamous sugliin was created by primitive tribes more to strike terror into the hearts of their enemies rather than to be an effective weapon. This massive polearm consists of several sets of sharpened antlers affixed to a long wooden shaft. You attack with the sugliin as if it were a massive axe or scythe, slashing and chopping at the targets with great arcs. This weapon is slow unwieldy and heavy. -->
+<VBY_Sugliin.description>L'infâme sugliin a été créé par les tribus primitives davantage pour semer la terreur dans le cœur de leurs ennemis que pour être une arme efficace. Cette arme massive est composée de plusieurs jeux de ramures taillées et fixées à un long manche en bois. L'attaque avec le sugliin se fait comme s'il s'agissait d'une hache ou d'une faux massive, tailladant et tranchant les cibles avec de grands arcs de cercle. Cette arme est lente, peu maniable et lourde.</VBY_Sugliin.description>
+<!-- EN: edge -->
+<VBY_Sugliin.tools.edge.label>tranchant</VBY_Sugliin.tools.edge.label>
+
+<!-- EN: thrumbo chopper -->
+<VBY_ThrumboChopper.label>hallebarde de thrumbo</VBY_ThrumboChopper.label>
+<!-- EN: The large horn from a thrumbo firmly attached to a long piece of solid wood to create a two-handed long axe. -->
+<VBY_ThrumboChopper.description>La grande corne d'un thrumbo est solidement attachée à un long morceau de bois massif pour créer une longue hache à deux mains.</VBY_ThrumboChopper.description>
+<!-- EN: handle -->
+<VBY_ThrumboChopper.tools.handle.label>manche</VBY_ThrumboChopper.tools.handle.label>
+<!-- EN: head -->
+<VBY_ThrumboChopper.tools.head.label>tête</VBY_ThrumboChopper.tools.head.label>
+
+<!-- EN: tooth axe -->
+<VBY_ToothAxe.label>hache à dents</VBY_ToothAxe.label>
+<!-- EN: Carnivore teeth attached to a wooden handle in a serrated pattern. Good for cutting wood amd splitting skulls. -->
+<VBY_ToothAxe.description>Dents de carnivore attachées à un manche en bois en forme de dents de scie. Bon pour couper le bois et fendre les crânes.</VBY_ToothAxe.description>
+<!-- EN: handle -->
+<VBY_ToothAxe.tools.handle.label>manche</VBY_ToothAxe.tools.handle.label>
+<!-- EN: serrated edge -->
+<VBY_ToothAxe.tools.serrated_edge.label>tranchant dentelé</VBY_ToothAxe.tools.serrated_edge.label>
+
+<!-- EN: tooth club -->
+<VBY_ToothClub.label>massue à dents</VBY_ToothClub.label>
+<!-- EN: Carnivore teeth attached to the larger, weighted end of a tapered piece of wood. The tapered shape allows the weapon to produce a blunt force in addition to the sharp penetrating damage from the teeth. -->
+<VBY_ToothClub.description>Dents de carnivore attachées à l'extrémité la plus large et la plus lourde d'un morceau de bois conique. La forme conique permet à l'arme de produire une force émoussée en plus des dommages tranchants et pénétrants causés par les dents.</VBY_ToothClub.description>
+<!-- EN: handle -->
+<VBY_ToothClub.tools.handle.label>manche</VBY_ToothClub.tools.handle.label>
+<!-- EN: head -->
+<VBY_ToothClub.tools.head.label>tête</VBY_ToothClub.tools.head.label>
+
+
+<!-- EN: adobe blocks -->
+<VBY_BlocksAdobe.label>bloc d'adobe</VBY_BlocksAdobe.label>
+<!-- EN: Blocks of fired adobe. Adobe is soft but effective for quick, dry shelter. -->
+<VBY_BlocksAdobe.description>Blocs d'adobe cuit. L'adobe est un matériau mou mais utile pour la construction d'abris secs et rapides.</VBY_BlocksAdobe.description>
+
+
+<!-- EN: medium ceramic vase -->
+<VBY_PotteryMed.label>vase en céramique</VBY_PotteryMed.label>
+<!-- EN: A kiln-fired vase. -->
+<VBY_PotteryMed.description>Un vase en terre cuite.</VBY_PotteryMed.description>
+
+<!-- EN: small ceramic vase -->
+<VBY_PotterySmall.label>petit vase en céramique</VBY_PotterySmall.label>
+<!-- EN: A kiln-fired vase. -->
+<VBY_PotterySmall.description>Un vase en terre cuite.</VBY_PotterySmall.description>
+
+
+<!-- EN: double hay bed -->
+<VBY_DoubleHaybed.label>lit de foin double</VBY_DoubleHaybed.label>
+<!-- EN: Bedding made from hay. It's soft...ish and kinda pokey. Big enough for two. -->
+<VBY_DoubleHaybed.description>La literie est faite de foin. Elle est douce... et un peu piquante. Assez grand pour deux.</VBY_DoubleHaybed.description>
+
+<!-- EN: double leather bed -->
+<VBY_DoubleLeatherbed.label>lit double</VBY_DoubleLeatherbed.label>
+<!-- EN: A bed made from stretched leather over a wooden frame. It beats sleeping on the ground. Big enough for two. -->
+<VBY_DoubleLeatherbed.description>Un lit fait de cuir tendu sur un cadre en bois. C'est mieux que de dormir à même le sol. Assez grand pour deux personnes.</VBY_DoubleLeatherbed.description>
+
+<!-- EN: hay bed -->
+<VBY_Haybed.label>lit de foin</VBY_Haybed.label>
+<!-- EN: Bedding made from hay. It's soft...ish and kinda pokey. -->
+<VBY_Haybed.description>La literie est faite de foin. Elle est douce... et un peu piquante.</VBY_Haybed.description>
+
+<!-- EN: primitive hay crib -->
+<VBY_HayCrib.label>berceau de foin</VBY_HayCrib.label>
+<!-- EN: A crib made from hay. It's soft...ish and kinda pokey. The perfect size for a wee pawn. -->
+<VBY_HayCrib.description>Un berceau en foin. Il est doux... et un peu piquant. La taille parfaite pour un petit colon.</VBY_HayCrib.description>
+
+<!-- EN: leather bed -->
+<VBY_Leatherbed.label>lit</VBY_Leatherbed.label>
+<!-- EN: A bed made from stretched leather over a wooden frame. It beats sleeping on the ground. -->
+<VBY_Leatherbed.description>Un lit fait de cuir tendu sur un cadre en bois. C'est mieux que de dormir à même le sol.</VBY_Leatherbed.description>
+
+
+<!-- EN: herbalist and spirit making table -->
+<VBY_PrimitiveBrewery_HerbalistBench.label>table d'herboristerie et de spiritueux</VBY_PrimitiveBrewery_HerbalistBench.label>
+<!-- EN: A table for concocting spirits and medicines. -->
+<VBY_PrimitiveBrewery_HerbalistBench.description>Une table pour concocter des alcools et des médicaments.</VBY_PrimitiveBrewery_HerbalistBench.description>
+
+<!-- EN: stone butcher table -->
+<VBY_PrimitiveButcherTable.label>table de boucher</VBY_PrimitiveButcherTable.label>
+<!-- EN: A slab of stone for butchering animals. Along with a few simple tools, this bench is more efficient than a spot of flat ground. -->
+<VBY_PrimitiveButcherTable.description>Une dalle de pierre pour dépecer les animaux. Avec quelques outils simples, ce banc est plus efficace qu'un terrain plat.</VBY_PrimitiveButcherTable.description>
+
+<!-- EN: primitive crafting table -->
+<VBY_PrimitiveCraftingTable.label>table d'artisanat primitif</VBY_PrimitiveCraftingTable.label>
+<!-- EN: A stone bench for crafting simple items like knives or bows. Along with a few simple tools, this bench is more efficient than a spot of flat ground. -->
+<VBY_PrimitiveCraftingTable.description>Un banc de pierre pour fabriquer des objets simples comme des couteaux ou des arcs. Avec quelques outils simples, ce banc est plus efficace qu'un terrain plat.</VBY_PrimitiveCraftingTable.description>
+
+<!-- EN: stone kiln(H) -->
+<VBY_PrimitiveKiln.label>four en pierre</VBY_PrimitiveKiln.label>
+<!-- EN: A stone Kiln for producing pottery, ceramics, and adobe. -->
+<VBY_PrimitiveKiln.description>Un four en pierre pour la production de poterie, de céramique et d'adobe.</VBY_PrimitiveKiln.description>
+
+<!-- EN: primitive loom -->
+<VBY_PrimitiveLoom.label>métier à tisser primitif</VBY_PrimitiveLoom.label>
+<!-- EN: A wooden structure used to produce woven fabric. -->
+<VBY_PrimitiveLoom.description>Structure en bois utilisée pour produire du tissu.</VBY_PrimitiveLoom.description>
+
+<!-- EN: melee weapon bench -->
+<VBY_PrimitiveMeleeWeaponTable.label>établi d'armes de mêlée</VBY_PrimitiveMeleeWeaponTable.label>
+<!-- EN: A table for forging basic weapons and tools. -->
+<VBY_PrimitiveMeleeWeaponTable.description>Une table pour forger des armes et des outils de base.</VBY_PrimitiveMeleeWeaponTable.description>
+
+<!-- EN: ranged weapon bench -->
+<VBY_PrimitiveRangedWeaponTable.label>établi d'armes à distance</VBY_PrimitiveRangedWeaponTable.label>
+<!-- EN: A table for making ranged weapons. -->
+<VBY_PrimitiveRangedWeaponTable.description>Une table pour la fabrication d'armes à distance.</VBY_PrimitiveRangedWeaponTable.description>
+
+<!-- EN: primitive research spot -->
+<VBY_PrimitiveResearchSpot.label>lieu de recherche primitive</VBY_PrimitiveResearchSpot.label>
+<!-- EN: A place to ponder the blueprints of the world. -->
+<VBY_PrimitiveResearchSpot.description>Un endroit pour réfléchir sur les plans du monde.</VBY_PrimitiveResearchSpot.description>
+
+<!-- EN: primitive research table -->
+<VBY_PrimitiveResearchTable.label>table de recherche primitive</VBY_PrimitiveResearchTable.label>
+<!-- EN: A slab of rock and a collection of interesting things to study and observe. -->
+<VBY_PrimitiveResearchTable.description>Une dalle de roche et une collection d'objets intéressants à étudier et à observer.</VBY_PrimitiveResearchTable.description>
+
+<!-- EN: metallurgy table -->
+<VBY_PrimitiveSmithingTable.label>table de métallurgie</VBY_PrimitiveSmithingTable.label>
+<!-- EN: A stone bench and firepit for heating metal beyond it's melting point to be hammered, formed, and molded into tools and weapons. -->
+<VBY_PrimitiveSmithingTable.description>Un banc de pierre et un foyer pour chauffer le métal au-delà de son point de fusion afin de le marteler, de le former et de le mouler pour en faire des outils et des armes.</VBY_PrimitiveSmithingTable.description>
+
+<!-- EN: masonry table -->
+<VBY_PrimitiveStoneCuttingTable.label>table de maçonnerie</VBY_PrimitiveStoneCuttingTable.label>
+<!-- EN: A table with primitive tools for breaking rocks into blocks. -->
+<VBY_PrimitiveStoneCuttingTable.description>Une table avec des outils primitifs pour casser des pierres en blocs.</VBY_PrimitiveStoneCuttingTable.description>
+
+<!-- EN: primitive tablet table -->
+<VBY_PrimitiveTabletTable.label>tablette primitive</VBY_PrimitiveTabletTable.label>
+<!-- EN: Increases research speed when placed near a primitive research spot or table. Each research bench or spot can only use one tablet table. -->
+<VBY_PrimitiveTabletTable.description>Augmente la vitesse de recherche lorsqu'elle est placée près d'une table ou d'un lieu de recherche primitif. Chaque lieu ou table de recherche ne peut utiliser qu'une seule tablette.</VBY_PrimitiveTabletTable.description>
+
+<!-- EN: primitive tailoring table -->
+<VBY_PrimitiveTailoringTable.label>table de tissage primitif</VBY_PrimitiveTailoringTable.label>
+<!-- EN: A stone slab with primitive tools for weaving primtive clothing. -->
+<VBY_PrimitiveTailoringTable.description>Une dalle de pierre avec des outils primitifs pour tisser des vêtements primitifs.</VBY_PrimitiveTailoringTable.description>
+
+<!-- EN: primitive tool table -->
+<VBY_PrimitiveToolBench.label>table d'outils primitifs</VBY_PrimitiveToolBench.label>
+<!-- EN: Increases work speed when placed near a workbench. One workbench may use to up to two tool tables. -->
+<VBY_PrimitiveToolBench.description>Augmente la vitesse de travail lorsqu'elle est placée à proximité d'un établi. Un établi peut utiliser jusqu'à deux tables à outils.</VBY_PrimitiveToolBench.description>
+
+
+<!-- EN: atlatl -->
+<VBY_Atlatl.label>atlatl</VBY_Atlatl.label>
+<!-- EN: A piece of wood carved to hold with a nothced arrow. The arrow is then thrown with extra force and leverage. -->
+<VBY_Atlatl.description>Un morceau de bois sculpté pour accueillir une flèche non encochée. La flèche est ensuite lancée avec une force et un effet de levier supplémentaires.</VBY_Atlatl.description>
+<!-- EN: handle -->
+<VBY_Atlatl.tools.handle.label>manche</VBY_Atlatl.tools.handle.label>
+<!-- EN: throw arrow -->
+<VBY_Atlatl.verbs.throw_arrow.label>atlatl</VBY_Atlatl.verbs.throw_arrow.label>
+
+<!-- EN: arrow -->
+<VBY_AtlatlArrowProjectile.label>flèche</VBY_AtlatlArrowProjectile.label>
+
+<!-- EN: boomerang -->
+<VBY_Boomerang.label>boomerang</VBY_Boomerang.label>
+<!-- EN: A piece of wood shaped to fly throught the air as straight as possible when thrown. It is designed to be thrown with great force with the intent of bludgening animals or enemies from a distance. -->
+<VBY_Boomerang.description>Un morceau de bois façonné pour voler dans l'air aussi droit que possible lorsqu'il est lancé. Il est conçu pour être lancé avec une grande force dans le but d'assommer des animaux ou des ennemis à distance.</VBY_Boomerang.description>
+<!-- EN: boomerang -->
+<VBY_Boomerang.tools.boomerang.label>boomerang</VBY_Boomerang.tools.boomerang.label>
+<!-- EN: throw boomerang -->
+<VBY_Boomerang.verbs.throw_boomerang.label>boomerang</VBY_Boomerang.verbs.throw_boomerang.label>
+
+<!-- EN: boomerang -->
+<VBY_BoomerangProjectile.label>boomerang</VBY_BoomerangProjectile.label>
+
+<!-- EN: rabbit stick -->
+<VBY_RabbitStick.label>bâton de lapin</VBY_RabbitStick.label>
+<!-- EN: Another variation of the throwing stick, the rabbit stick is designed to be thrown through the air with a straight, forceful tratectory with the intent of bludgening animals or enemies from a distance. -->
+<VBY_RabbitStick.description>Autre variante du bâton de jet, le bâton de lapin est conçu pour être lancé dans les airs avec une trajectoire droite et énergique dans le but d'assommer des animaux ou des ennemis à distance.</VBY_RabbitStick.description>
+<!-- EN: boomerang -->
+<VBY_RabbitStick.tools.boomerang.label>bâton de lapin</VBY_RabbitStick.tools.boomerang.label>
+<!-- EN: throw boomerang -->
+<VBY_RabbitStick.verbs.throw_boomerang.label>bâton de lapin</VBY_RabbitStick.verbs.throw_boomerang.label>
+
+<!-- EN: rabbitstick -->
+<VBY_RabbitStick_Projectile.label>bâton de lapin</VBY_RabbitStick_Projectile.label>
+
+<!-- EN: throwing rocks -->
+<VBY_ThrowingRocks.label>pierre de lancer</VBY_ThrowingRocks.label>
+<!-- EN: A collection of rocks that are a nice weight and size for throwing. -->
+<VBY_ThrowingRocks.description>Une collection de pierres d'un poids et d'une taille agréables pour le lancer.</VBY_ThrowingRocks.description>
+<!-- EN: rock -->
+<VBY_ThrowingRocks.tools.rock.label>pierre</VBY_ThrowingRocks.tools.rock.label>
+<!-- EN: throw rock -->
+<VBY_ThrowingRocks.verbs.throw_rock.label>pierre de lancer</VBY_ThrowingRocks.verbs.throw_rock.label>
+
+<!-- EN: rock -->
+<VBY_ThrownRockProjectile.label>pierre</VBY_ThrownRockProjectile.label>
+
+
+<!-- EN: stone waste bin -->
+<VBY_Clay_Pot_TwoWaste.label>poubelle en pierre</VBY_Clay_Pot_TwoWaste.label>
+<!-- EN: A stone pot for waste disposal. They take less work to make than a storage pot and do not have an art component. -->
+<VBY_Clay_Pot_TwoWaste.description>Un pot en pierre pour l'élimination des déchets. Leur fabrication demande moins de travail que celle d'un pot de stockage et n'a pas de composante artistique.</VBY_Clay_Pot_TwoWaste.description>
+
+<!-- EN: woven waste bin -->
+<VBY_Woven_BasketWaste.label>poubelle tressée</VBY_Woven_BasketWaste.label>
+<!-- EN: A woven basket for waste disposal. They take less work to make than a storage basket and do not have an art component. -->
+<VBY_Woven_BasketWaste.description>Une corbeille tressée pour l'élimination des déchets. Leur fabrication demande moins de travail que celle d'une corbeille de rangement et n'a pas de composante artistique.</VBY_Woven_BasketWaste.description>
+
+
+<!-- EN: animal wisdom totem -->
+<VBY_AnimalRimTotem.label>totem de sagesse animale</VBY_AnimalRimTotem.label>
+<!-- EN: A tall artistic carving depicting some of the most revered and respected animals on The Rim. -->
+<VBY_AnimalRimTotem.description>Une grande sculpture artistique représentant certains des animaux les plus vénérés et les plus respectés de la Bordure.</VBY_AnimalRimTotem.description>
+
+<!-- EN: animal totem -->
+<VBY_AnimalTotem.label>totem d'animaux</VBY_AnimalTotem.label>
+<!-- EN: A tall artistic carving depicting the spiritual connection between primitve humans and their free-range desires and animal nature. -->
+<VBY_AnimalTotem.description>Une grande sculpture artistique représentant le lien spirituel entre les hommes primitifs et leurs désirs de liberté et la nature animale.</VBY_AnimalTotem.description>
+
+<!-- EN: insect totem -->
+<VBY_InsectTotem.label>totem d'insectes</VBY_InsectTotem.label>
+<!-- EN: A tall artistic carving depicting the spiritual connection between primitve humans and their hive-mind desire to achieve collective progress and survival. -->
+<VBY_InsectTotem.description>Une grande sculpture artistique représentant le lien spirituel entre les hommes primitifs et leur esprit de ruche désireux de réaliser un progrès collectif et de survie.</VBY_InsectTotem.description>
+
+
+<!-- EN: wet clay clumps -->
+<VBY_ClayPaste.label>argile humide</VBY_ClayPaste.label>
+<!-- EN: A mixture of mud or clay, haygrass, and water. Can be fired in a kiln to produce ceramic bricks. -->
+<VBY_ClayPaste.description>Mélange de boue ou d'argile, de foin et d'eau. Peut être cuit dans un four pour produire des blocs d'adobe.</VBY_ClayPaste.description>
+
+
+</LanguageData>

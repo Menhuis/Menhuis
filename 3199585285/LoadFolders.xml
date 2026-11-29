@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<loadFolders>
+  <v1.4>
+    <li>1.4</li>
+    <li>Compatibility/1.4/VanillaPsycastsExpanded</li>
+    <li IfModActive="dgrb.solarpinholeadditions">Compatibility/1.4/SolarPinholeSunlamp</li>
+    <li IfModActive="VanillaExpanded.VPE.Puppeteer">Compatibility/1.4/Puppeteer</li>
+  </v1.4>
+  <v1.5>
+    <li>1.5</li>
+    <li>Compatibility/1.5/VanillaPsycastsExpanded</li>
+    <li IfModActive="Chairheir.VPERunesmith">Compatibility/1.5/Runesmith</li>
+    <li IfModActive="dgrb.solarpinholeadditions">Compatibility/1.5/SolarPinholeSunlamp</li>
+    <li IfModActive="VanillaExpanded.VPE.Puppeteer">Compatibility/1.5/Puppeteer</li>
+  </v1.5>
+  <v1.6>
+    <li>1.6</li>
+    <li>Compatibility/1.6/VanillaPsycastsExpanded</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey" IfModNotActive="Chairheir.VPERunesmith">Compatibility/1.6/Odyssey</li>
+    <li IfModActive="Chairheir.VPERunesmith">Compatibility/1.6/Runesmith</li>
+    <li IfModActive="dgrb.solarpinholeadditions">Compatibility/1.6/SolarPinholeSunlamp</li>
+    <li IfModActive="VanillaExpanded.VPE.Puppeteer">Compatibility/1.6/Puppeteer</li>
+  </v1.6>
+  <v1.7>
+    <li>1.7</li>
+    <li>Compatibility/1.7/VanillaPsycastsExpanded</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey" IfModNotActive="Chairheir.VPERunesmith">Compatibility/1.7/Odyssey</li>
+    <li IfModActive="Chairheir.VPERunesmith">Compatibility/1.7/Runesmith</li>
+    <li IfModActive="dgrb.solarpinholeadditions">Compatibility/1.7/SolarPinholeSunlamp</li>
+    <li IfModActive="VanillaExpanded.VPE.Puppeteer">Compatibility/1.7/Puppeteer</li>
+  </v1.7>
+</loadFolders>

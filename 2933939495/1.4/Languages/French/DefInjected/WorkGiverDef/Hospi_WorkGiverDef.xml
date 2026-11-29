@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<Recruiter.label>recruter des visiteurs et des prisonniers</Recruiter.label>
+<Recruiter.gerund>recrutement</Recruiter.gerund>
+<Recruiter.verb>recruter</Recruiter.verb>
+
+<Diplomat.label>divertir les invités</Diplomat.label>
+<Diplomat.gerund>divertissement</Diplomat.gerund>
+<Diplomat.verb>divertir</Diplomat.verb>
+
+<Hospitality_WithdrawVendingMachineEarnings.label>collecter les fonds du distributeur automatique</Hospitality_WithdrawVendingMachineEarnings.label>
+<Hospitality_WithdrawVendingMachineEarnings.gerund>collecte des fonds</Hospitality_WithdrawVendingMachineEarnings.gerund>
+<Hospitality_WithdrawVendingMachineEarnings.verb>collecter les fonds</Hospitality_WithdrawVendingMachineEarnings.verb>
+
+
+</LanguageData>

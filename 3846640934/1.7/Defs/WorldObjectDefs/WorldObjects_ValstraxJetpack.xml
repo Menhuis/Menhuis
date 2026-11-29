@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldObjectDef>
+    <defName>GCF_WorldObject_ValstraxJetpackTravelling</defName>
+    <label>crimson comet flyer</label>
+    <description>A traveller rocketing across the sky on twin dragon-energy exhaust plumes.</description>
+    <worldObjectClass>GiantCreatureFramework.TravellingTransporters_ValstraxJetpack</worldObjectClass>
+    <texture>World/WorldObjects/TravelingTransportPods</texture>
+    <useDynamicDrawer>true</useDynamicDrawer>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>UI/Icons/Gizmos/GCF_ValstraxJetpackLaunch</expandingIconTexture>
+    <expandingIconPriority>65</expandingIconPriority>
+  </WorldObjectDef>
+
+  <WorldObjectDef>
+    <defName>GCF_WorldObject_ValstraxJetpackWaiting</defName>
+    <label>dragonheart flyer (awaiting touchdown)</label>
+    <description>A dragonheart jetpack flyer hovering above the destination tile.</description>
+    <worldObjectClass>GiantCreatureFramework.WorldObject_ValstraxJetpackWaiting</worldObjectClass>
+    <texture>World/WorldObjects/Expanding/Caravan</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>UI/Icons/Gizmos/GCF_ValstraxJetpackLaunch</expandingIconTexture>
+    <expandingIconPriority>65</expandingIconPriority>
+  </WorldObjectDef>
+</Defs>

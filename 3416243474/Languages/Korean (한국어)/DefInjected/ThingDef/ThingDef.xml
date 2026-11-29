@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<sbz_CorpseSpot.label>시체 보관 장소</sbz_CorpseSpot.label>
+	<sbz_CorpseSpot.description>시체를 최대 12구까지 쌓아둘 수 있는 장소입니다.</sbz_CorpseSpot.description>
+
+	<sbz_OpenShelf.label>2단 선반</sbz_OpenShelf.label>
+	<sbz_OpenShelf.description>다양한 종류의 물건을 최대 12묶음까지 보관할 수 있는 2단 선반입니다.</sbz_OpenShelf.description>
+
+	<sbz_TwoTierDisplayShelf.label>2단 진열대</sbz_TwoTierDisplayShelf.label>
+	<sbz_TwoTierDisplayShelf.description>다양한 종류의 물건을 최대 12묶음까지 보관할 수 있는 2단 진열대입니다.</sbz_TwoTierDisplayShelf.description>
+	<sbz_DisplayShelf.label>진열대</sbz_DisplayShelf.label>
+	<sbz_DisplayShelf.description>다양한 종류의 물건을 최대 6묶음까지 보관할 수 있는 진열대입니다.</sbz_DisplayShelf.description>
+	<sbz_SmallDisplayShelf.label>소형 진열대</sbz_SmallDisplayShelf.label>
+	<sbz_SmallDisplayShelf.description>다양한 종류의 물건을 최대 3묶음까지 보관할 수 있는 소형 진열대입니다.</sbz_SmallDisplayShelf.description>
+
+	<sbz_TallDisplayShelf.label>높은 진열대</sbz_TallDisplayShelf.label>
+	<sbz_TallDisplayShelf.description>다양한 종류의 물건을 최대 12묶음까지 쌓아둘 수 있는 높은 진열대입니다.</sbz_TallDisplayShelf.description>
+	<sbz_NarrowTallDisplayShelf.label>좁고 높은 진열대</sbz_NarrowTallDisplayShelf.label>
+	<sbz_NarrowTallDisplayShelf.description>다양한 종류의 물건을 최대 6묶음까지 쌓아둘 수 있는 좁고 높은 진열대입니다.</sbz_NarrowTallDisplayShelf.description>
+
+	<sbz_WideHangerShelf.label>옷걸이장</sbz_WideHangerShelf.label>
+	<sbz_WideHangerShelf.description>의상을 최대 8벌까지 걸어둘 수 있는 옷걸이장입니다.</sbz_WideHangerShelf.description>
+	<sbz_HangerShelf.label>좁은 옷걸이장</sbz_HangerShelf.label>
+	<sbz_HangerShelf.description>의상을 최대 4벌까지 걸어둘 수 있는 좁은 옷걸이장입니다.</sbz_HangerShelf.description>
+
+	<sbz_DisplayCabinet.label>진열장</sbz_DisplayCabinet.label>
+	<sbz_DisplayCabinet.description>다양한 종류의 물건을 최대 8묶음까지 넣어둘 수 있는 진열장입니다.</sbz_DisplayCabinet.description>
+	<sbz_NarrowDisplayCabinet.label>좁은 진열장</sbz_NarrowDisplayCabinet.label>
+	<sbz_NarrowDisplayCabinet.description>다양한 종류의 물건을 최대 4묶음까지 넣어둘 수 있는 좁은 진열장입니다.</sbz_NarrowDisplayCabinet.description>
+
+	<sbz_TallCrate.label>높은 상자</sbz_TallCrate.label>
+	<sbz_TallCrate.description>다양한 종류의 물건을 최대 24묶음까지 담아둘 수 있는 높은 상자입니다.</sbz_TallCrate.description>
+	<sbz_Crate.label>큰 상자</sbz_Crate.label>
+	<sbz_Crate.description>다양한 종류의 물건을 최대 24묶음까지 담아둘 수 있는 커다란 상자입니다.</sbz_Crate.description>
+	<sbz_MidCrate.label>상자</sbz_MidCrate.label>
+	<sbz_MidCrate.description>다양한 종류의 물건을 최대 12묶음까지 담아둘 수 있는 상자입니다.</sbz_MidCrate.description>
+	<sbz_SmallCrate.label>작은 상자</sbz_SmallCrate.label>
+	<sbz_SmallCrate.description>다양한 종류의 물건을 최대 6묶음까지 담아둘 수 있는 작은 상자입니다.</sbz_SmallCrate.description>
+
+	<sbz_Pallet.label>파렛트</sbz_Pallet.label>
+	<sbz_Pallet.description>다양한 종류의 물건을 최대 24묶음까지 쌓아둘 수 있는 파렛트입니다.</sbz_Pallet.description>
+	<sbz_HalfPallet.label>절반 파렛트</sbz_HalfPallet.label>
+	<sbz_HalfPallet.description>다양한 종류의 물건을 최대 12묶음까지 쌓아둘 수 있는 절반 크기의 파렛트입니다.</sbz_HalfPallet.description>
+	<sbz_MiniPallet.label>작은 파렛트</sbz_MiniPallet.label>
+	<sbz_MiniPallet.description>다양한 종류의 물건을 최대 6묶음까지 쌓아둘 수 있는 작은 파렛트입니다.</sbz_MiniPallet.description>
+
+	<sbz_WeaponRack.label>무기 거치대</sbz_WeaponRack.label>
+	<sbz_WeaponRack.description>다양한 종류의 무기를 최대 6개까지 걸어둘 수 있는 무기 거치대입니다.</sbz_WeaponRack.description>
+	<sbz_HorizontalWeaponRack.label>가로형 무기 거치대</sbz_HorizontalWeaponRack.label>
+	<sbz_HorizontalWeaponRack.description>다양한 종류의 무기를 최대 12개까지 걸어둘 수 있는 무기 거치대입니다.</sbz_HorizontalWeaponRack.description>
+	<sbz_VerticalWeaponRack.label>세로형 무기 거치대</sbz_VerticalWeaponRack.label>
+	<sbz_VerticalWeaponRack.description>다양한 종류의 무기를 최대 12개까지 걸어둘 수 있는 무기 거치대입니다.</sbz_VerticalWeaponRack.description>
+
+	<sbz_DisplayTable.label>전시함</sbz_DisplayTable.label>
+	<sbz_DisplayTable.description>물건 하나를 넣어둘 수 있는 전시함입니다. 예술품처럼 감상할 수 있습니다.</sbz_DisplayTable.description>
+	<sbz_RoundPedestal.label>원형 전시대</sbz_RoundPedestal.label>
+	<sbz_RoundPedestal.description>물건 하나를 올려둘 수 있는 둥근 전시대입니다. 예술품처럼 감상할 수 있습니다.</sbz_RoundPedestal.description>
+
+	<sbz_TextileRack.label>옷감걸이</sbz_TextileRack.label>
+	<sbz_TextileRack.description>다양한 종류의 옷감을 최대 6묶음까지 걸어둘 수 있는 옷감걸이입니다.</sbz_TextileRack.description>
+	<sbz_MeatHook.label>고기걸이</sbz_MeatHook.label>
+	<sbz_MeatHook.description>고깃덩이나 시체를 최대 12묶음까지 걸어둘 수 있는 고기걸이입니다.</sbz_MeatHook.description>
+	<sbz_Safe.label>금고</sbz_Safe.label>
+	<sbz_Safe.description>다양한 종류의 물건을 최대 6묶음까지 보관할 수 있는 금고입니다.</sbz_Safe.description>
+	<sbz_Drum.label>드럼통</sbz_Drum.label>
+	<sbz_Drum.description>다양한 종류의 물건을 최대 6묶음까지 담아둘 수 있는 드럼통입니다.</sbz_Drum.description>
+</LanguageData>

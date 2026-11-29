@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: mushroom bridge -->
+<BMT_BridgeMushroom.label>TODO</BMT_BridgeMushroom.label>
+<!-- EN: A flat mushroom surface on supportive beams which can be built over water. You can build light structures on bridges, but be careful - bridges are fragile. If a bridge falls, buildings on top of it fall as well. -->
+<BMT_BridgeMushroom.description>TODO</BMT_BridgeMushroom.description>
+
+<!-- EN: crystal -->
+<BMT_Crystal.label>TODO</BMT_Crystal.label>
+
+<!-- EN: crystal floor -->
+<BMT_CrystalManMade.label>TODO</BMT_CrystalManMade.label>
+<!-- EN: Flooring made out of blue crystals from deep within the earth. It takes a while to build but is considered quite beautiful. -->
+<BMT_CrystalManMade.description>TODO</BMT_CrystalManMade.description>
+
+<!-- EN: glacial ice -->
+<BMT_GlacialIce.label>TODO</BMT_GlacialIce.label>
+
+<!-- EN: heavy mushroom bridge -->
+<BMT_HeavyBridgeMushroom.label>TODO</BMT_HeavyBridgeMushroom.label>
+<!-- EN: A flat mushroom surface on extra-strong supportive beams which can be built over water. You can build heavy structures on this bridge, but be careful - bridges are fragile. If a bridge falls, buildings on top of it fall as well. -->
+<BMT_HeavyBridgeMushroom.description>TODO</BMT_HeavyBridgeMushroom.description>
+
+<!-- EN: hot ash -->
+<BMT_MagmaAsh.label>TODO</BMT_MagmaAsh.label>
+<!-- EN: ash -->
+<BMT_MagmaAsh.tools.ash.label>TODO</BMT_MagmaAsh.tools.ash.label>
+
+<!-- EN: moonless stripes carpet -->
+<BMT_MoonlessCarpet.label>TODO</BMT_MoonlessCarpet.label>
+<!-- EN: Carpeting made from the fungal fibers of moonless stripes. It's reasonably pretty. -->
+<BMT_MoonlessCarpet.description>TODO</BMT_MoonlessCarpet.description>
+
+<!-- EN: mycelial soil -->
+<BMT_MycelialSoil.label>TODO</BMT_MycelialSoil.label>
+<!-- EN: Soil with mycelium spread throughout. It's kind of ugly and takes a lot of work to build, but it's perfect for growing darkness-loving crops. -->
+<BMT_MycelialSoil.description>TODO</BMT_MycelialSoil.description>
+<!-- EN: dirt -->
+<BMT_MycelialSoil.tools.dirt.label>TODO</BMT_MycelialSoil.tools.dirt.label>
+
+<!-- EN: ash -->
+<BMT_VolcanicAsh.label>TODO</BMT_VolcanicAsh.label>
+<!-- EN: ash -->
+<BMT_VolcanicAsh.tools.ash.label>TODO</BMT_VolcanicAsh.tools.ash.label>
+
+<!-- EN: mushroom floor -->
+<BMT_WoodPlankFloorMushroom.label>TODO</BMT_WoodPlankFloorMushroom.label>
+<!-- EN: Mushroom plank flooring for that warm, homey feeling. It is quick to lay and not flammable. -->
+<BMT_WoodPlankFloorMushroom.description>TODO</BMT_WoodPlankFloorMushroom.description>
+
+
+<!-- EN: totemic mushroom boards -->
+<BMT_MushroomBoards_Totemic.label>TODO</BMT_MushroomBoards_Totemic.label>
+<!-- EN: Fine mushroom boards decorated in a totemic style. -->
+<BMT_MushroomBoards_Totemic.description>TODO</BMT_MushroomBoards_Totemic.description>
+
+
+<!-- EN: fungal garden gravel -->
+<BMT_FungalGardenGravel.label>TODO</BMT_FungalGardenGravel.label>
+<!-- EN: A visually attractive substrate for growing fungal crops underground. The live mycelium feeds on detritus and readily absorbs animal filth. -->
+<BMT_FungalGardenGravel.description>TODO</BMT_FungalGardenGravel.description>
+
+
+</LanguageData>

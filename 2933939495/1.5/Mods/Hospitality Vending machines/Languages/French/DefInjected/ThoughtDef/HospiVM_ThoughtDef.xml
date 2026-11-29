@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<GuestExpensiveVendingmachine.stages.expensive_vendingmachine.label>distributeur onéreux</GuestExpensiveVendingmachine.stages.expensive_vendingmachine.label>
+<GuestExpensiveVendingmachine.stages.expensive_vendingmachine.description>J'ai dû payer cher au distributeur automatique.</GuestExpensiveVendingmachine.stages.expensive_vendingmachine.description>
+
+<GuestCheapVendingmachine.stages.cheap_vendingmachine.label>distributeur abordable</GuestCheapVendingmachine.stages.cheap_vendingmachine.label>
+<GuestCheapVendingmachine.stages.cheap_vendingmachine.description>C'était un distributeur automatique bon marché.</GuestCheapVendingmachine.stages.cheap_vendingmachine.description>
+
+<GuestFreeVendingmachine.stages.free_vendingmachine.label>distributeur gratuit</GuestFreeVendingmachine.stages.free_vendingmachine.label>
+<GuestFreeVendingmachine.stages.free_vendingmachine.description>Je n'ai rien eu à payer au distributeur automatique.</GuestFreeVendingmachine.stages.free_vendingmachine.description>
+
+
+</LanguageData>

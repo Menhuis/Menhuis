@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Quest_ValstraxHunt.questNameRules.rulesStrings>
+    <li>questName-&gt;贯穿天际的凶星</li>
+  </GCF_Quest_ValstraxHunt.questNameRules.rulesStrings>
+  <GCF_Quest_ValstraxHunt.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;酒馆老板娘：\n接到了个相当棘手的委托呢。据说要讨伐在天空高速疾驰的古龙种——天彗龙。它飞过后会留下赤红的轨迹，目击者们留下了吉凶各异的诸多传说……可千万别掉以轻心啊。</li>
+  </GCF_Quest_ValstraxHunt.questDescriptionRules.rulesStrings>
+
+  <GCF_Quest_RuinedPinnacle.questNameRules.rulesStrings>
+    <li>questName-&gt;遗群岭</li>
+  </GCF_Quest_RuinedPinnacle.questNameRules.rulesStrings>
+  <GCF_Quest_RuinedPinnacle.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;直插云海之上的险峻山巅，遍布风化的古老砖石遗迹：[site_label]。远离尘世的绝巅之上，银翼的凶星正静静停驻。</li>
+  </GCF_Quest_RuinedPinnacle.questDescriptionRules.rulesStrings>
+</LanguageData>

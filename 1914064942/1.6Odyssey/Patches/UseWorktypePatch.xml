@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="VCE_Fishing.PatchOperationModOption">
+		<match Class="PatchOperationSequence">
+			<operations>
+				
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/WorkTypeDef[defName="Fishing"]/naturalPriority</xpath>
+					<value>
+						<naturalPriority>90</naturalPriority>
+					</value>
+				</li>
+				
+			</operations>
+		</match>
+	</Operation>
+</Patch>

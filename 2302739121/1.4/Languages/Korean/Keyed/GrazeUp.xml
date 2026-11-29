@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GU_Title>Graze Up</GU_Title>
+  <GU_ResetToDefault>기본값</GU_ResetToDefault>
+
+  <GU_GrazeInSnowName>눈이 내릴 때 풀 뜯어먹기</GU_GrazeInSnowName>
+  <GU_GrazeInSnowDesc>눈 아래 묻힌 풀도 가축이 먹을 수 있습니까? 바닐라 = 아니오</GU_GrazeInSnowDesc>
+  <GU_LifespanName>식물 수명 배수</GU_LifespanName>
+  <GU_LifespanDesc>식물이 살 수 있는 기간입니다. 바닐라 = 100%</GU_LifespanDesc>
+  <GU_LifespanFloorName>식물 수명 조절</GU_LifespanFloorName>
+  <GU_LifespanFloorDesc>만일 식물의 배수 조절된 수명이 이 값보다 낮다면, 이 값과의 평균값으로 증가합니다. 바닐라 = 0일</GU_LifespanFloorDesc>
+  <GU_NutritionName>방목 영양</GU_NutritionName>
+  <GU_NutritionDesc>식물이 제공하는 영양입니다. 바닐라 = 100%</GU_NutritionDesc>
+  <GU_NutritionRegrowName>방목 영양(다시 자라는 식물)</GU_NutritionRegrowName>
+  <GU_NutritionRegrowDesc>다시 자라는 식물이 제공하는 영양입니다. 바닐라 = 350%</GU_NutritionRegrowDesc>
+  <GU_NutritionDestroyName>파괴적 방목 보너스</GU_NutritionDestroyName>
+  <GU_NutritionDestroyDesc>식물을 먹어서 없앨 때 얻는 영양입니다. 바닐라 = 0%</GU_NutritionDestroyDesc>
+  <GU_DestructiveGrazersName>파괴적 방목 동물</GU_DestructiveGrazersName>
+  <GU_DestructiveGrazersDesc>풀을 뜯어먹을 때 식물을 파괴하는 동물들입니다. 바닐라 = 모두</GU_DestructiveGrazersDesc>
+</LanguageData>

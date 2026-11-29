@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>VEE_AnimaPearls</defName>
+		<label>anima pearl</label>
+		<description>A smooth, lustrous pearl formed within anima blossoms, faintly humming with psychic resonance. Anima pearls can be consumed to increase psychic sensitivity for some time.</description>
+		<graphicData>
+			<texPath>Things/Item/AnimaPearls</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<tradeability>None</tradeability>
+		<resourceReadoutPriority>Middle</resourceReadoutPriority>
+		<stackLimit>75</stackLimit>
+		<useHitPoints>true</useHitPoints>
+		<soundInteract>Standard_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<socialPropernessMatters>true</socialPropernessMatters>
+		<statBases>
+			<MarketValue>4</MarketValue>
+			<MaxHitPoints>100</MaxHitPoints>
+			<Mass>1</Mass>
+			<Nutrition>0.1</Nutrition>
+		</statBases>
+		<thingCategories>
+			<li>ResourcesRaw</li>
+		</thingCategories>
+		<ingestible>
+			<preferability>MealFine</preferability>
+			<foodType>Processed</foodType>
+		
+			<maxNumToIngestAtOnce>1</maxNumToIngestAtOnce>
+			
+			<ingestSound>Meal_Eat</ingestSound>
+			<outcomeDoers>
+				<li Class="VanillaExplorationExpanded.IngestionOutcomeDoer_AnimaPearls">
+        
+        </li>
+			</outcomeDoers>
+		</ingestible>
+	</ThingDef>
+	
+</Defs>

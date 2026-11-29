@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: weave at loom -->
+<DoBillsPrimitiveLoom.label>travailler au métier à tisser</DoBillsPrimitiveLoom.label>
+<!-- EN: making cloth -->
+<DoBillsPrimitiveLoom.gerund>travail au</DoBillsPrimitiveLoom.gerund>
+<!-- EN: make cloth -->
+<DoBillsPrimitiveLoom.verb>travailler</DoBillsPrimitiveLoom.verb>
+
+<!-- EN: brew tea at herbalist table -->
+<VBY_DoBillsBrewTea.label>travailler à la table d'herboristerie</VBY_DoBillsBrewTea.label>
+<!-- EN: brewing at -->
+<VBY_DoBillsBrewTea.gerund>travail à la</VBY_DoBillsBrewTea.gerund>
+<!-- EN: brew -->
+<VBY_DoBillsBrewTea.verb>travailler</VBY_DoBillsBrewTea.verb>
+
+<!-- EN: make melee weapons -->
+<VBY_DoBillsMakeMeleeWeapons.label>fabriquer des armes de mêlée</VBY_DoBillsMakeMeleeWeapons.label>
+<!-- EN: assembling at -->
+<VBY_DoBillsMakeMeleeWeapons.gerund>fabrication</VBY_DoBillsMakeMeleeWeapons.gerund>
+<!-- EN: assemble -->
+<VBY_DoBillsMakeMeleeWeapons.verb>fabriquer</VBY_DoBillsMakeMeleeWeapons.verb>
+
+<!-- EN: make ranged weapons -->
+<VBY_DoBillsMakeRangedWeapons.label>fabriquer des armes à distance</VBY_DoBillsMakeRangedWeapons.label>
+<!-- EN: assembling at -->
+<VBY_DoBillsMakeRangedWeapons.gerund>fabrication</VBY_DoBillsMakeRangedWeapons.gerund>
+<!-- EN: assemble -->
+<VBY_DoBillsMakeRangedWeapons.verb>fabriquer</VBY_DoBillsMakeRangedWeapons.verb>
+
+<!-- EN: make pottery at kiln -->
+<VBY_DoBillsPottery.label>fabriquer des poteries au four</VBY_DoBillsPottery.label>
+<!-- EN: making pottery at -->
+<VBY_DoBillsPottery.gerund>fabrication au</VBY_DoBillsPottery.gerund>
+<!-- EN: make pottery -->
+<VBY_DoBillsPottery.verb>fabriquer</VBY_DoBillsPottery.verb>
+
+<!-- EN: make things at crafting table -->
+<VBY_DoBillsUseCraftingTable.label>fabriquer à la table d'artisanat</VBY_DoBillsUseCraftingTable.label>
+<!-- EN: crafting at -->
+<VBY_DoBillsUseCraftingTable.gerund>fabrication à la</VBY_DoBillsUseCraftingTable.gerund>
+<!-- EN: craft -->
+<VBY_DoBillsUseCraftingTable.verb>fabriquer</VBY_DoBillsUseCraftingTable.verb>
+
+
+</LanguageData>

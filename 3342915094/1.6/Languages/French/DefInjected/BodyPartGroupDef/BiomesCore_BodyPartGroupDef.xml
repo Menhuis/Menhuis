@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: blade feather -->
+<BMT_BladeFeatherAttackTool.label>lameplume</BMT_BladeFeatherAttackTool.label>
+
+<!-- EN: beak -->
+<BMT_DinoBeakAttackTool.label>bec</BMT_DinoBeakAttackTool.label>
+
+<!-- EN: front left claws -->
+<BMT_FrontLeftClaws.label>griffes avant gauche</BMT_FrontLeftClaws.label>
+<!-- EN: claw -->
+<BMT_FrontLeftClaws.labelShort>griffe</BMT_FrontLeftClaws.labelShort>
+
+<!-- EN: front left thumb spike -->
+<BMT_FrontLeftThumbSpike.label>pouce pointu avant gauche</BMT_FrontLeftThumbSpike.label>
+<!-- EN: thumb spike -->
+<BMT_FrontLeftThumbSpike.labelShort>pouce pointu</BMT_FrontLeftThumbSpike.labelShort>
+
+<!-- EN: front right claws -->
+<BMT_FrontRightClaws.label>griffes avant droite</BMT_FrontRightClaws.label>
+<!-- EN: claw -->
+<BMT_FrontRightClaws.labelShort>griffe</BMT_FrontRightClaws.labelShort>
+
+<!-- EN: front right thumb spike -->
+<BMT_FrontRightThumbSpike.label>pouce pointu avant droit</BMT_FrontRightThumbSpike.label>
+<!-- EN: thumb spike -->
+<BMT_FrontRightThumbSpike.labelShort>pouce pointu</BMT_FrontRightThumbSpike.labelShort>
+
+<!-- EN: left shoulder spike -->
+<BMT_LeftShoulderSpike.label>pointe d'épaule gauche</BMT_LeftShoulderSpike.label>
+<!-- EN: shoulder spike -->
+<BMT_LeftShoulderSpike.labelShort>pointe d'épaule</BMT_LeftShoulderSpike.labelShort>
+
+<!-- EN: neck -->
+<BMT_NeckAttackTool.label>cou</BMT_NeckAttackTool.label>
+
+<!-- EN: rear left claw -->
+<BMT_RearLeftClaw.label>griffe arrière gauche</BMT_RearLeftClaw.label>
+<!-- EN: claw -->
+<BMT_RearLeftClaw.labelShort>griffe</BMT_RearLeftClaw.labelShort>
+
+<!-- EN: rear left sickle claw -->
+<BMT_RearLeftSickleClaw.label>griffe faucille arrière gauche</BMT_RearLeftSickleClaw.label>
+<!-- EN: sickle claw -->
+<BMT_RearLeftSickleClaw.labelShort>griffe faucille</BMT_RearLeftSickleClaw.labelShort>
+
+<!-- EN: rear right claw -->
+<BMT_RearRightClaw.label>griffe arrière droite</BMT_RearRightClaw.label>
+<!-- EN: claw -->
+<BMT_RearRightClaw.labelShort>griffe</BMT_RearRightClaw.labelShort>
+
+<!-- EN: rear right sickle claw -->
+<BMT_RearRightSickleClaw.label>griffe faucille arrière droite</BMT_RearRightSickleClaw.label>
+<!-- EN: sickle claw -->
+<BMT_RearRightSickleClaw.labelShort>griffe faucille</BMT_RearRightSickleClaw.labelShort>
+
+<!-- EN: right shoulder spike -->
+<BMT_RightShoulderSpike.label>pointe d'épaule droite</BMT_RightShoulderSpike.label>
+<!-- EN: shoulder spike -->
+<BMT_RightShoulderSpike.labelShort>pointe d'épaule</BMT_RightShoulderSpike.labelShort>
+
+<!-- EN: shoulder spikes -->
+<BMT_ShoulderSpikes.label>pointes d'épaule</BMT_ShoulderSpikes.label>
+
+<!-- EN: sickle claws -->
+<BMT_SickleClaws.label>griffes faucilles</BMT_SickleClaws.label>
+
+<!-- EN: tail -->
+<BMT_TailGroup.label>queue</BMT_TailGroup.label>
+
+
+<!-- EN: front left scythe -->
+<BMT_FrontLeftScythe.label>faux avant gauche</BMT_FrontLeftScythe.label>
+<!-- EN: scythe -->
+<BMT_FrontLeftScythe.labelShort>faux</BMT_FrontLeftScythe.labelShort>
+
+<!-- EN: front right scythe -->
+<BMT_FrontRightScythe.label>faux avant droite</BMT_FrontRightScythe.label>
+<!-- EN: scythe -->
+<BMT_FrontRightScythe.labelShort>faux</BMT_FrontRightScythe.labelShort>
+
+
+<!-- EN: stinger -->
+<BMT_StingerGroup.label>dard</BMT_StingerGroup.label>
+
+
+</LanguageData>

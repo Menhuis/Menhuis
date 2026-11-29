@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<VendingMachines_VendingMachine>Distributeur automatique</VendingMachines_VendingMachine>
+<VendingMachines_VendingMachineContains>Contient : </VendingMachines_VendingMachineContains>
+<VendingMachines_VendingMachineTotal>Total des gains : </VendingMachines_VendingMachineTotal>
+<VendingMachines_VendingMachineToggleDesc>Permettre aux invités d'utiliser ce distributeur.</VendingMachines_VendingMachineToggleDesc>
+<!-- pricing -->
+<VendingMachines_SetPricing>Fixer le prix</VendingMachines_SetPricing>
+<VendingMachines_Free>Gratuit</VendingMachines_Free>
+<VendingMachines_Low>-25% du prix</VendingMachines_Low>
+<VendingMachines_Medium>Par défaut</VendingMachines_Medium>
+<VendingMachines_High>+25% du prix</VendingMachines_High>
+<EmptyAfterHours>Encaisser tous les distributeurs automatiques après X heures</EmptyAfterHours>
+<EmptyAfterHoursTooltip>Si un distributeur automatique n'a pas été vidé après ce nombre d'heures, quelqu'un devra venir le vider.</EmptyAfterHoursTooltip>
+
+
+</LanguageData>

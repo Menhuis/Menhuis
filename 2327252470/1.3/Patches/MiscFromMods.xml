@@ -1,0 +1,727 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>	
+	
+	
+	<!--  ====================  Med Times  ============================  -->
+	
+	<!--
+	<Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Medieval Times Unofficial Update</li>
+    </mods>
+	
+	<match Class="PatchOperationSequence">
+	  <operations>
+		<li Class="PatchOperationTest">
+			<xpath>Defs/ThingDef/recipeMaker/recipeUsers[li="MedTimes_TailoringStation"]</xpath>
+		</li>
+		<li Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef/recipeMaker/recipeUsers[li="MedTimes_TailoringStation"]</xpath>
+			<value>
+				<li>VBY_PrimitiveTailoringTable</li>				
+			</value>
+		</li>		
+	  </operations>
+	</match>  
+	</Operation>
+	
+	<Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Medieval Times Unofficial Update</li>
+    </mods>
+	
+	<match Class="PatchOperationSequence">
+	  <operations>
+		<li Class="PatchOperationTest">
+			<xpath>Defs/RecipeDef/recipeUsers[li="MedTimes_TailoringStation"]</xpath>
+		</li>
+		<li Class="PatchOperationAdd">
+			<xpath>Defs/RecipeDef/recipeUsers[li="MedTimes_TailoringStation"]</xpath>
+			<value>
+				<li>VBY_PrimitiveTailoringTable</li>				
+			</value>
+		</li>		
+	  </operations>
+	</match>  
+	</Operation>	
+	-->
+	
+	<Operation Class="PatchOperationFindMod">        
+        <mods>
+          <li>ZARS Tribalism</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationReplace">					
+		          <xpath>Defs/ThingDef[defName="TailoringSpot"]/statBases/WorkTableWorkSpeedFactor</xpath>
+		            <value>
+						<WorkTableWorkSpeedFactor>0.3</WorkTableWorkSpeedFactor>
+		            </value>
+				</li>
+				<li Class="PatchOperationAdd">					
+		          <xpath>Defs/ThingDef[defName="Smokepit"]/costList</xpath>
+		            <value>
+						<VBY_PrimitiveFlint>2</VBY_PrimitiveFlint>
+		            </value>
+				</li>
+				<li Class="PatchOperationAdd">					
+		          <xpath>Defs/ThingDef[defName="StoneOven"]</xpath>
+		            <value>
+					  <costList>
+						<VBY_PrimitiveFlint>2</VBY_PrimitiveFlint>
+					  </costList>	
+		            </value>
+				</li>
+				<li Class="PatchOperationAdd">					
+		          <xpath>Defs/ThingDef[defName="TribalLoreFire"]/costList</xpath>
+		            <value>
+						<VBY_PrimitiveFlint>2</VBY_PrimitiveFlint>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+	
+	<Operation Class="PatchOperationFindMod">        
+        <mods>
+          <li>Taki's Random Stuff</li>
+          <li>Taki's Random Stuff (Continued)</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationReplace">					
+		          <xpath>Defs/ThingDef[defName="CraftingSpot"]/statBases/WorkTableWorkSpeedFactor</xpath>
+		            <value>
+						<WorkTableWorkSpeedFactor>0.25</WorkTableWorkSpeedFactor>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+	
+	
+	<Operation Class="PatchOperationFindMod">        
+        <mods>
+          <li>Vanilla Furniture Expanded</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationAdd">					
+		          <xpath>Defs/ThingDef[defName="Stone_Campfire"]/costList</xpath>
+		            <value>
+						<VBY_PrimitiveFlint>2</VBY_PrimitiveFlint>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+	
+	<Operation Class="PatchOperationFindMod">        
+        <mods>
+          <li>Tribal Signal Fire (Continued)</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationAdd">					
+		          <xpath>Defs/ThingDef[defName="SignalFire"]/costList</xpath>
+		            <value>
+						<VBY_PrimitiveFlint>2</VBY_PrimitiveFlint>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+	
+	<Operation Class="PatchOperationFindMod">        
+        <mods>
+          <li>Ancient_Structures(continued)</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationAdd">					
+		          <xpath>Defs/ThingDef[defName="AS_Firepit"]/costList</xpath>
+		            <value>
+						<VBY_PrimitiveFlint>2</VBY_PrimitiveFlint>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Medieval Overhaul  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Medieval Overhaul</li>
+    </mods>
+    <match Class="PatchOperationSequence">	
+		<operations>
+			<li Class="PatchOperationRemove">					
+		      <xpath>Defs/ThingDef[defName="DankPyon_StonecuttingSpot" or defName="DankPyon_ResearchingSpot"]</xpath>
+			</li>
+			<li Class="PatchOperationRemove">					
+		      <xpath>Defs/WorkGiverDef[defName="DankPyon_DoBillsStonecut"]</xpath>
+			</li>
+			<li Class="PatchOperationReplace">					
+		      <xpath>Defs/ThingDef[defName="VBY_PrimitiveStoneCuttingSpot"]/graphicData</xpath>
+		            <value>
+						<graphicData>
+						  <texPath>Production/StonecuttingSpot</texPath>
+						  <graphicClass>Graphic_Multi</graphicClass>
+						  <drawSize>(1.33,1.33)</drawSize>
+						  <shadowData>
+							<volume>(2.9, 0.3, 0.5)</volume>
+							<offset>(0, 0, 0)</offset>
+						  </shadowData>
+						  <damageData>
+							<cornerTL>Damage/Corner</cornerTL>
+							<cornerTR>Damage/Corner</cornerTR>
+							<cornerBL>Damage/Corner</cornerBL>
+							<cornerBR>Damage/Corner</cornerBR>
+						  </damageData>
+						</graphicData>
+		            </value>
+			</li>	
+		</operations>	   
+    </match>
+  </Operation>
+
+	<!-- ============================  Rock People (Continued)  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Rock People (Continued)</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations> <!-- this needs to be tested yet  
+			<li Class="PatchOperationAdd">					
+		      <xpath>Defs/PawnKindDef[defName="R_LimestoneMelee"]</xpath>
+					<value>	
+						<lifeStages>
+						  <li>
+							<butcherBodyPart>
+							  <bodyPartGroup>Teeth</bodyPartGroup>
+							  <thing>VBY_PrimitiveFlint</thing>
+							</butcherBodyPart>
+						  </li>
+						  <li>
+							<butcherBodyPart>
+							  <bodyPartGroup>Teeth</bodyPartGroup>
+							  <thing>VBY_PrimitiveFlint</thing>
+							</butcherBodyPart>
+						  </li>
+						  <li>
+							<butcherBodyPart>
+							  <bodyPartGroup>Teeth</bodyPartGroup>
+							  <thing>VBY_PrimitiveFlint</thing>
+							</butcherBodyPart>
+						  </li>
+						</lifeStages>
+		            </value>
+			</li>-->
+			<li Class="PatchOperationAdd">					
+		      <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Rock_Limestone"]/butcherProducts</xpath>
+		            <value>
+						<VBY_PrimitiveFlint>5</VBY_PrimitiveFlint>
+		            </value>
+			</li>	
+		</operations>	   
+    </match>
+  </Operation>
+
+
+	<!-- ============================  Colony Manager  ====================  
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Colony Manager</li>
+    </mods>
+	
+    <nomatch Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationRemove">					
+		      <xpath>Defs/ThingDef[defName="VBY_NeolithicManagerSpot" or defName="VBY_StoneManagerBench"]</xpath>
+			</li>		
+		</operations>   
+    </nomatch>
+  </Operation>
+	-->
+	<!-- ============================  Stony campfire  ==================== -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+          <li>Stony campfire</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationAdd">					
+		          <xpath>Defs/ThingDef[defName="StoneCampfire"]</xpath>
+		            <value>
+					  <costList>
+					    <VBY_PrimitiveFlint>2</VBY_PrimitiveFlint>
+				   	  </costList>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+	<!-- ============================  Insulation (Continued)  ==================== -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+          <li>Insulation (Continued)</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li MayRequire="dismarzero.VGP.VGPVegetableGarden" Class="PatchOperationAdd">					
+		          <xpath>Defs/RecipeDef[defName="Make_INSSlab_Biomass" or defName="MakeBulk_INSSlab_Biomass"]/ingredients/li/filter/thingDefs</xpath>
+		            <value>
+					  <li>VBY_BambooFiber</li>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Megafauna  ==================== -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+          <li>Megafauna</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationReplace">					
+		          <xpath>Defs/ThingDef[defName="VBY_FangClub"]/costList/VBY_CarnivoreTeeth</xpath>
+		            <value>
+						<SmilodonFangs>2</SmilodonFangs>
+		            </value>
+				</li>
+                <li Class="PatchOperationReplace">					
+		          <xpath>Defs/ThingDef[defName="VBY_FangClub"]/description</xpath>
+		            <value>
+						<description>Smilodon fangs attached to a wooden handle. Bash with one side, stab with the other.</description>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Sugliin  ==================== -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+          <li>Deer Extension</li>
+        </mods>
+		<match Class="PatchOperationFindMod">
+			<mods>
+			  <li>Vanilla Factions Expanded - Vikings</li>
+			</mods>
+			  <match Class="PatchOperationSequence">			
+				<operations>
+					<li Class="PatchOperationAdd">					
+					  <xpath>Defs</xpath>
+						<value> 
+						  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+							<defName>VBY_Sugliin</defName>
+							<label>sugliin</label>
+							<description>The infamous sugliin was created by primitive tribes more to strike terror into the hearts of their enemies rather than to be an effective weapon. This massive polearm consists of several sets of sharpened Lothurr antlers affixed to a long wooden shaft. You attack with the sugliin as if it were a massive axe or scythe, slashing and chopping at the targets with great arcs. This weapon is slow unwieldy and heavy.</description>
+							<graphicData>
+							  <texPath>Things/Item/Equipment/WeaponMelee/HDM_Sugliin</texPath>
+							  <graphicClass>Graphic_Single</graphicClass>
+							  <drawSize>(1.85, 1.85)</drawSize>
+							  <drawOffset>(-0.25, 0, 0.65)</drawOffset>
+							  <drawOffsetEast>(0.25, 0, 0.65)</drawOffsetEast>
+							</graphicData>
+							<techLevel>Neolithic</techLevel>
+							<weaponTags>
+							  <li>NeolithicMeleeAdvanced</li>
+							</weaponTags>
+							<weaponClasses>
+							  <li>Neolithic</li>
+							</weaponClasses>
+							<costList>
+								<WoodLog>50</WoodLog>
+								<VFEV_LothurrAntler>4</VFEV_LothurrAntler>
+							 </costList>
+							<statBases>
+							  <WorkToMake>4200</WorkToMake>
+							  <Mass>48</Mass>
+							</statBases>
+							<equippedAngleOffset>-90</equippedAngleOffset>
+							<equippedStatOffsets>
+							  <SocialImpact>0.15</SocialImpact>
+							  <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.10</SlaveSuppressionOffset>
+							</equippedStatOffsets>
+							<relicChance>3</relicChance>
+							<tools>
+							  <li>
+								<label>edge</label>
+								<capacities>
+								  <li>Stab</li>
+								  <li>Cut</li>
+								  <li>Blunt</li>
+								  <li>Scratch</li>
+								  <li>Poke</li>
+								</capacities>
+								<power>39</power>
+								<cooldownTime>7.8</cooldownTime>
+							  </li>
+							</tools>
+							<recipeMaker>
+							  <skillRequirements>
+								<Crafting>12</Crafting>
+							  </skillRequirements>
+							  <researchPrerequisite>VBY_PrimitiveTools</researchPrerequisite>
+							</recipeMaker>
+						  </ThingDef>
+						</value>
+					</li>
+				</operations>
+			  </match>
+			  <nomatch Class="PatchOperationSequence">			
+				<operations>
+					<li Class="PatchOperationAdd">					
+					  <xpath>Defs</xpath>
+						<value> 
+						  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+							<defName>VBY_Sugliin</defName>
+							<label>sugliin</label>
+							<description>The infamous sugliin was created by primitive tribes more to strike terror into the hearts of their enemies rather than to be an effective weapon. This massive polearm consists of several sets of sharpened antlers affixed to a long wooden shaft. You attack with the sugliin as if it were a massive axe or scythe, slashing and chopping at the targets with great arcs. This weapon is slow unwieldy and heavy.</description>
+							<graphicData>
+							  <texPath>Things/Item/Equipment/WeaponMelee/HDM_Sugliin</texPath>
+							  <graphicClass>Graphic_Single</graphicClass>
+							  <drawSize>(1.85, 1.85)</drawSize>
+							  <drawOffset>(-0.25, 0, 0.65)</drawOffset>
+							  <drawOffsetEast>(0.25, 0, 0.65)</drawOffsetEast>
+							</graphicData>
+							<techLevel>Neolithic</techLevel>
+							<weaponTags>
+							  <li>NeolithicMeleeAdvanced</li>
+							</weaponTags>
+							<weaponClasses>
+							  <li>Neolithic</li>
+							</weaponClasses>
+							<costList>
+								<WoodLog>50</WoodLog>
+								<CaribouHorn>4</CaribouHorn>
+							 </costList>
+							<statBases>
+							  <WorkToMake>4200</WorkToMake>
+							  <Mass>48</Mass>
+							</statBases>
+							<equippedAngleOffset>-90</equippedAngleOffset>
+							<equippedStatOffsets>
+							  <SocialImpact>0.15</SocialImpact>
+							  <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.10</SlaveSuppressionOffset>
+							</equippedStatOffsets>
+							<relicChance>3</relicChance>
+							<tools>
+							  <li>
+								<label>edge</label>
+								<capacities>
+								  <li>Stab</li>
+								  <li>Cut</li>
+								  <li>Blunt</li>
+								  <li>Scratch</li>
+								  <li>Poke</li>
+								</capacities>
+								<power>39</power>
+								<cooldownTime>7.8</cooldownTime>
+							  </li>
+							</tools>
+							<recipeMaker>
+							  <skillRequirements>
+								<Crafting>12</Crafting>
+							  </skillRequirements>
+							  <researchPrerequisite>VBY_PrimitiveTools</researchPrerequisite>
+							</recipeMaker>
+						  </ThingDef>
+						</value>
+					</li>
+				</operations>
+			  </nomatch>
+        </match>
+		<nomatch Class="PatchOperationFindMod">
+		<mods>
+		  <li>Vanilla Factions Expanded - Vikings</li>
+		</mods>
+		  <match Class="PatchOperationSequence">			
+			<operations>
+				<li Class="PatchOperationAdd">					
+				  <xpath>Defs</xpath>
+					<value> 
+					  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+						<defName>VBY_Sugliin</defName>
+						<label>sugliin</label>
+						<description>The infamous sugliin was created by primitive tribes more to strike terror into the hearts of their enemies rather than to be an effective weapon. This massive polearm consists of several sets of sharpened Lothurr antlers affixed to a long wooden shaft. You attack with the sugliin as if it were a massive axe or scythe, slashing and chopping at the targets with great arcs. This weapon is slow unwieldy and heavy.</description>
+						<graphicData>
+						  <texPath>Things/Item/Equipment/WeaponMelee/HDM_Sugliin</texPath>
+						  <graphicClass>Graphic_Single</graphicClass>
+							  <drawSize>(1.85, 1.85)</drawSize>
+							  <drawOffset>(-0.25, 0, 0.65)</drawOffset>
+							  <drawOffsetEast>(0.25, 0, 0.65)</drawOffsetEast>
+						</graphicData>
+						<techLevel>Neolithic</techLevel>
+						<weaponTags>
+						  <li>NeolithicMeleeAdvanced</li>
+						</weaponTags>
+						<weaponClasses>
+						  <li>Neolithic</li>
+						</weaponClasses>
+						<costList>
+							<WoodLog>50</WoodLog>
+							<VFEV_LothurrAntler>4</VFEV_LothurrAntler>
+						 </costList>
+						<statBases>
+						  <WorkToMake>4200</WorkToMake>
+						  <Mass>48</Mass>
+						</statBases>
+						<equippedAngleOffset>-90</equippedAngleOffset>
+						<equippedStatOffsets>
+						  <SocialImpact>0.15</SocialImpact>
+						  <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.10</SlaveSuppressionOffset>
+						</equippedStatOffsets>
+						<relicChance>3</relicChance>
+						<tools>
+						  <li>
+							<label>edge</label>
+							<capacities>
+							  <li>Stab</li>
+							  <li>Cut</li>
+							  <li>Blunt</li>
+							  <li>Scratch</li>
+							  <li>Poke</li>
+							</capacities>
+							<power>39</power>
+							<cooldownTime>7.8</cooldownTime>
+						  </li>
+						</tools>
+						<recipeMaker>
+						  <skillRequirements>
+							<Crafting>12</Crafting>
+						  </skillRequirements>
+						  <researchPrerequisite>VBY_PrimitiveTools</researchPrerequisite>
+						</recipeMaker>
+					  </ThingDef>
+					</value>
+				</li>
+			</operations>
+		  </match>
+		 </nomatch>
+	</Operation>
+
+	<!-- ============================  VGP Bamboo (Standalone)  ==================== -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+          <li>VGP Bamboo (Standalone)</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationAdd">					
+		          <xpath>Defs</xpath>
+		            <value>
+					 <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+						<defName>VBY_BambooFlintSpear</defName>
+						<label>bamboo flint spear</label>
+						<description>A solid piece of bamboo with a fragment of flint attached at the end. Perfect for hunting game or defending the colony.</description>
+						<graphicData>
+						  <texPath>Things/Item/Equipment/WeaponMelee/HDM_BambooFlintSpear</texPath>
+						  <graphicClass>Graphic_Single</graphicClass>
+						</graphicData>		
+						<smeltable>false</smeltable>
+						<techLevel>Neolithic</techLevel>
+						<weaponTags>
+						  <li>NeolithicMeleeDecent</li>
+						</weaponTags>
+						<weaponClasses>
+						  <li>Neolithic</li>
+						</weaponClasses>
+						<thingSetMakerTags>
+						  <li>RewardStandardQualitySuper</li>
+						</thingSetMakerTags>
+						<costList>
+							<VBY_PrimitiveFlint>15</VBY_PrimitiveFlint>
+							<Bamboo>50</Bamboo>
+						 </costList>
+						<statBases>
+						  <WorkToMake>10200</WorkToMake>
+						  <Mass>2</Mass>
+						</statBases>
+						<equippedAngleOffset>-25</equippedAngleOffset>
+						<tools>
+						  <li>
+							<label>shaft</label>
+							<capacities>
+							  <li>Blunt</li>
+							  <li>Poke</li>
+							</capacities>
+							<power>11</power>
+							<cooldownTime>2.5</cooldownTime>
+						  </li>
+						  <li>
+							<label>point</label>
+							<capacities>
+							  <li>Stab</li>
+							</capacities>
+							<power>21</power>
+							<armorPenetration>0.35</armorPenetration>
+							<cooldownTime>2.7</cooldownTime>
+						  </li>
+						</tools>
+						<recipeMaker>
+						  <recipeUsers Inherit="False">
+							<li>CraftingSpot</li>		
+							<li>VBY_PrimitiveCraftingTable</li>
+							<li>VBY_PrimitiveMeleeWeaponTable</li>
+						  </recipeUsers>
+						  <skillRequirements>
+							<Crafting>4</Crafting>
+						  </skillRequirements>
+						  <researchPrerequisite>VBY_PrimitiveTools</researchPrerequisite>
+						</recipeMaker>
+					  </ThingDef>
+		            </value>
+				</li>
+				<li Class="PatchOperationFindMod">
+					<mods>
+					  <li>Rim of Madness - Bones</li>
+					</mods>
+					<match Class="PatchOperationAdd">					
+					  <xpath>Defs</xpath>			
+						<value> 
+						 <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+							<defName>VBY_BambooBoneSpear</defName>
+							<label>bamboo bone spear</label>
+							<description>A solid piece of bamboo with a fragment of bone attached at the end. Perfect for hunting game or defending the colony.</description>
+							<graphicData>
+							  <texPath>Things/Item/Equipment/WeaponMelee/HDM_BambooBoneSpear</texPath>
+							  <graphicClass>Graphic_Single</graphicClass>
+							</graphicData>		
+							<smeltable>false</smeltable>
+							<techLevel>Neolithic</techLevel>
+							<weaponTags>
+							  <li>NeolithicMeleeDecent</li>
+							</weaponTags>
+							<weaponClasses>
+							  <li>Neolithic</li>
+							</weaponClasses>
+							<thingSetMakerTags>
+							  <li>RewardStandardQualitySuper</li>
+							</thingSetMakerTags>
+							<costList>
+								<Bamboo>50</Bamboo>
+							 </costList>
+							<statBases>
+							  <WorkToMake>10200</WorkToMake>
+							  <Mass>2</Mass>
+							</statBases>
+							<equippedAngleOffset>-25</equippedAngleOffset>
+							<tools>
+							  <li>
+								<label>shaft</label>
+								<capacities>
+								  <li>Blunt</li>
+								  <li>Poke</li>
+								</capacities>
+								<power>11</power>
+								<cooldownTime>2.5</cooldownTime>
+							  </li>
+							  <li>
+								<label>point</label>
+								<capacities>
+								  <li>Stab</li>
+								</capacities>
+								<power>21</power>
+								<armorPenetration>0.35</armorPenetration>
+								<cooldownTime>2.7</cooldownTime>
+							  </li>
+							</tools>
+							<recipeMaker>
+							  <recipeUsers Inherit="False">
+								<li>CraftingSpot</li>		
+								<li>VBY_PrimitiveCraftingTable</li>
+								<li>VBY_PrimitiveMeleeWeaponTable</li>
+							  </recipeUsers>
+							  <skillRequirements>
+								<Crafting>4</Crafting>
+							  </skillRequirements>
+							  <researchPrerequisite>VBY_PrimitiveTools</researchPrerequisite>
+							</recipeMaker>
+						  </ThingDef>
+						</value>
+					</match>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Vanilla Factions Expanded - Classical  ==================== -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+          <li>Vanilla Factions Expanded - Classical</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationReplace">					
+		          <xpath>Defs/PawnKindDef[defName="VFEC_RepublicArcher"]/weaponMoney</xpath>
+		            <value>
+						<weaponMoney>96~96</weaponMoney>
+		            </value>
+				</li>
+				<li Class="PatchOperationReplace">				
+					<xpath>Defs/ResearchProjectDef[defName="Smithing" or defName="Stonecutting"]/techLevel</xpath>
+					<value>
+						<techLevel>Medieval</techLevel>
+					</value>					
+				</li>
+			</operations>
+        </match>
+	</Operation>
+	
+	<!--  =========================  Rice Cultivating Civilization  ======================================= -->
+	
+	<Operation Class="PatchOperationFindMod">        
+        <mods>
+          <li>【ZP】Rice cultivating civilization【1.1】</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationAdd">					
+		          <xpath>Defs/RecipeDef[defName="VBY_HayclothRecipe"]/ingredients/li/filter/thingDefs</xpath>
+		            <value>
+						<li>Straw</li>
+		            </value>
+				</li>
+				<li Class="PatchOperationAdd">					
+		          <xpath>Defs/RecipeDef[defName="VBY_HayclothRecipe"]/fixedIngredientFilter/thingDefs</xpath>
+		            <value>
+						<li>Straw</li>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  [O21] Outland - Core  ==================== -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+          <li>Outland - Core</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationAdd">					
+		          <xpath>Defs/ItemProcessor.ItemAcceptedDef[defName="Outland_KilnInput"]/items</xpath>
+		            <value>			
+					  <li>VBY_ClayPaste</li>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+
+</Patch>	

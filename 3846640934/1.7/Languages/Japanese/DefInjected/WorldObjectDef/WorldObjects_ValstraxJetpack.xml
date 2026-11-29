@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_WorldObject_ValstraxJetpackTravelling.label>赫星の飛行者</GCF_WorldObject_ValstraxJetpackTravelling.label>
+  <GCF_WorldObject_ValstraxJetpackTravelling.description>双翼の深紅龍気ジェットを噴射しながら大空を疾駆する飛行者。</GCF_WorldObject_ValstraxJetpackTravelling.description>
+
+  <GCF_WorldObject_ValstraxJetpackWaiting.label>龍気飛行者（着陸待機）</GCF_WorldObject_ValstraxJetpackWaiting.label>
+  <GCF_WorldObject_ValstraxJetpackWaiting.description>目標地点の上空で待機している龍気噴射パックの装着者。</GCF_WorldObject_ValstraxJetpackWaiting.description>
+</LanguageData>

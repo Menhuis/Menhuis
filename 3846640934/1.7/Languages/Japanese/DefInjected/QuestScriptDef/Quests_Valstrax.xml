@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Quest_ValstraxHunt.questNameRules.rulesStrings>
+    <li>questName-&gt;天を貫く凶星</li>
+  </GCF_Quest_ValstraxHunt.questNameRules.rulesStrings>
+  <GCF_Quest_ValstraxHunt.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;酒場のマスター：\nずいぶん厄介な仕事が届いたわ。天空を高速で駆ける古龍種、バルファルクの討伐…ですって。過ぎ去った跡は赤い軌跡となり、これを見た人々は、吉凶様々な伝承を残す…と言われているわ。くれぐれも油断しないことね。</li>
+  </GCF_Quest_ValstraxHunt.questDescriptionRules.rulesStrings>
+
+  <GCF_Quest_RuinedPinnacle.questNameRules.rulesStrings>
+    <li>questName-&gt;遺群嶺</li>
+  </GCF_Quest_RuinedPinnacle.questNameRules.rulesStrings>
+  <GCF_Quest_RuinedPinnacle.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;雲海を突き抜けてそびえ立つ険しい山嶺、風化した古の遺跡が連なる地――[site_label]。人里離れた遥かな頂きに、銀翼の凶星が静かに翼を休めている。</li>
+  </GCF_Quest_RuinedPinnacle.questDescriptionRules.rulesStrings>
+</LanguageData>

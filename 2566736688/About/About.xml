@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>DDI - Deep Drill Indicator</name>
+  <author>Georodin</author>
+  <url>https://github.com/Georodin/DDI-DeepDrill-Indicator</url>
+<supportedVersions>
+  <li>1.3</li>
+  <li>1.4</li>
+  <li>1.5</li>
+  <li>1.6</li>
+  <li>1.7</li>
+</supportedVersions>
+<packageId>georodin.deepdrillindicator</packageId>
+<description>
+See your discovered underground resources at a glance, without hovering over every deposit.
+
+Select a ground-penetrating scanner or deep drill, or place a deep drill blueprint, to show the overlay. A powered ground-penetrating scanner is required on the map.
+
+Zoom out for deposit icons, resource names, total amounts and tile counts. Zoom in for resource icons and amounts on individual cells. Adjust the view distance and overview icon size in Mod Settings, or hide steel from the overview.
+
+Updated for RimWorld 1.7 (unstable beta), with performance improvements, fixes for exhausted deposits mined by Tunnelers and other modded drills, and safe settings from the main menu. These fixes are also included for 1.4, 1.5 and 1.6. The historical 1.3 version is retained.
+
+Requires Harmony, loaded before DDI. RimWorld 1.7 support targets the unstable beta and has not yet been tested in-game.
+
+Report bugs or suggestions on Steam or GitHub:
+https://steamcommunity.com/sharedfiles/filedetails/?id=2566736688
+https://github.com/Georodin/DDI-DeepDrill-Indicator/issues
+
+Thanks to the RimWorld Discord #mod-development community and Falconne's LabelsOnFloor for the original label rendering work.
+</description>
+<modDependencies>
+<li>
+	<packageId>brrainz.harmony</packageId>
+	<displayName>Harmony</displayName>
+	<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+	<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+</li>
+</modDependencies>
+<loadAfter>
+  <li>brrainz.harmony</li>
+</loadAfter>
+</ModMetaData>

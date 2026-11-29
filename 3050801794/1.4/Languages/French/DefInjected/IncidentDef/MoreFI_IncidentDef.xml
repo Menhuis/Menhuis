@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<MFI_HerdMigration_Ambush.label>migration des troupeaux</MFI_HerdMigration_Ambush.label>
+<MFI_HerdMigration_Ambush.letterLabel>Migration des {0}</MFI_HerdMigration_Ambush.letterLabel>
+<MFI_HerdMigration_Ambush.letterText>Un groupe de {0} traverse la région.\n\nC'est l'heure de la chasse.</MFI_HerdMigration_Ambush.letterText>
+
+<MFI_ReverseTradeRequest.label>demande commerciale</MFI_ReverseTradeRequest.label>
+<MFI_ReverseTradeRequest.letterLabel>Demande commerciale</MFI_ReverseTradeRequest.letterLabel>
+
+<MFI_PirateExtortion.label>extorsion</MFI_PirateExtortion.label>
+<MFI_PirateExtortion.letterLabel>Extorsion pirates</MFI_PirateExtortion.letterLabel>
+
+<MFI_WoundedCombatants.label>combattants blessés</MFI_WoundedCombatants.label>
+
+<MFI_RoadWorks.label>travaux routiers</MFI_RoadWorks.label>
+
+<MFI_DiplomaticMarriage.label>mariage diplomatique</MFI_DiplomaticMarriage.label>
+<MFI_DiplomaticMarriage.letterLabel>Mariage diplomatique</MFI_DiplomaticMarriage.letterLabel>
+
+<MFI_MysticalShaman.label>chaman mystique</MFI_MysticalShaman.label>
+<MFI_MysticalShaman.letterLabel>Chaman mystique</MFI_MysticalShaman.letterLabel>
+
+<MFI_SettlementBaseAttack.label>base de faction attaquée</MFI_SettlementBaseAttack.label>
+
+<MFI_BumperCropRequest.label>demande de récolte</MFI_BumperCropRequest.label>
+
+<MFI_Quest_PeaceTalks.label>une guerre se prépare ?</MFI_Quest_PeaceTalks.label>
+<MFI_Quest_PeaceTalks.letterLabel>Troubles entre factions</MFI_Quest_PeaceTalks.letterLabel>
+<MFI_Quest_PeaceTalks.letterText>Vous avez reçu un message de [PAWN_nameDef], {0} de {1}. Leur faction a récemment eu des problèmes diplomatiques avec une autre faction et vous demande de négocier entre eux et {2}. Ils ont choisi un endroit neutre à proximité et vous invitent à venir négocier.\n\nC'est une excellente occasion d'améliorer les relations avec leur faction, mais attention : un mauvais négociateur peut leur causer plus de tort que de bien et même les mettre en colère.\n\nL'offre expirera dans {3} jours, après quoi [PAWN_nameDef] craint le pire.</MFI_Quest_PeaceTalks.letterText>
+
+<MFI_AnnualExpo.label>l'exposition annuelle</MFI_AnnualExpo.label>
+<MFI_AnnualExpo.letterLabel>Exposition annuelle</MFI_AnnualExpo.letterLabel>
+
+<MFI_QuestSpreadingPirateCamp.label>camp de bandits en expansion</MFI_QuestSpreadingPirateCamp.label>
+<MFI_QuestSpreadingPirateCamp.letterLabel>Expansion des bandits</MFI_QuestSpreadingPirateCamp.letterLabel>
+<MFI_QuestSpreadingPirateCamp.letterText>{0}, {1} de {2}, a ressenti le besoin de nous envoyer un message de raillerie.\n\nLe message indique qu'ils ont installé un nouvel avant-poste.</MFI_QuestSpreadingPirateCamp.letterText>
+
+<MFI_HuntersLodge.label>pavillon des chasseurs</MFI_HuntersLodge.label>
+<MFI_HuntersLodge.letterLabel>Pavillon des chasseurs</MFI_HuntersLodge.letterLabel>
+<MFI_HuntersLodge.letterText>Vous êtes invités à la retraite estivale de {0}. {2}. Il y a un avant-poste sur le site avec toutes les installations nécessaires pour préparer les repas, et ils vous offrent leur hospitalité. Cette offre expire dans {3} jours.</MFI_HuntersLodge.letterText>
+
+
+</LanguageData>

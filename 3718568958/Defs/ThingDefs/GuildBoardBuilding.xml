@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Guild Board — buildable wooden notice board that opens the Guild quest
+    board dialog on the spot, without traveling to the Guild Hall settlement.
+    Unlocked by vanilla Complex Furniture research.
+
+    Art: Textures/Things/Building/GuildBoard/ (unified 512px canvases for all
+    four rotations; SVG sources under SourceArt/GuildBoard/). drawSize (2,2)
+    on a 2x1 footprint; south/north get a +0.35 z offset so the feet sit
+    inside the footprint while the board overhangs upward like tall vanilla
+    furniture.
+  -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>GuildFaction_GuildBoard</defName>
+    <label>guild board</label>
+    <description>A wooden notice board sanctioned by the Adventurers' Guild. Colonists can browse and accept the Guild's daily contracts here without traveling to the Guild Hall. Listings refresh once per day.</description>
+    <thingClass>GuildFactionAddon.Building_GuildBoard</thingClass>
+    <graphicData>
+      <texPath>Things/Building/GuildBoard/GuildBoard</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <drawOffsetSouth>(0,0,0.35)</drawOffsetSouth>
+      <drawOffsetNorth>(0,0,0.35)</drawOffsetNorth>
+    </graphicData>
+    <size>(2,1)</size>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <altitudeLayer>Building</altitudeLayer>
+    <!--
+      Matches vanilla CommsConsole (PassThroughOnly / 0.5 / pathCost 50): an
+      interactive device pawns walk up to and use. Impassable is reserved for
+      full-fill obstacles like Wall — pairing it with a partial fillPercent
+      trips the "impassable building that can be shot/seen over" config error,
+      because the tile would block movement while letting shots and sight pass.
+    -->
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Mass>18</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>4</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>80</WoodLog>
+    </costList>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <designationCategory>Furniture</designationCategory>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+  </ThingDef>
+
+</Defs>

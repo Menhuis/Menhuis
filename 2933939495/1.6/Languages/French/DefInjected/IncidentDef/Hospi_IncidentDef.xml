@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: happy guest joins -->
+<HappyGuestJoins.label>un invité heureux se joint à nous</HappyGuestJoins.label>
+
+<!-- EN: visitor group -->
+<VisitorGroup.label>groupe de visiteurs</VisitorGroup.label>
+
+<!-- EN: visitor group max -->
+<VisitorGroupMax.label>groupe de visiteurs max.</VisitorGroupMax.label>
+
+<!-- EN: visitor group (select faction) -->
+<VisitorGroupSelectFaction.label>groupe de visiteurs (choisir la faction)</VisitorGroupSelectFaction.label>
+
+<!-- EN: visitor group spacer cruise -->
+<VisitorGroupSpacerCruise.label>groupe de visiteurs croisière spatiale</VisitorGroupSpacerCruise.label>
+
+<!-- EN: visitor group spacer luxury -->
+<VisitorGroupSpacerLuxury.label>groupe de visiteurs de luxe spatial</VisitorGroupSpacerLuxury.label>
+
+
+</LanguageData>

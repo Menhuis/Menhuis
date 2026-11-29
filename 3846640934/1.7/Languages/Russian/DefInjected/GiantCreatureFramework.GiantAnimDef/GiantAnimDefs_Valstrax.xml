@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Anim_Valstrax_Idle.label>Валстракс: покой</GCF_Anim_Valstrax_Idle.label>
+  <GCF_Anim_Valstrax_Walk.label>Валстракс: шаг</GCF_Anim_Valstrax_Walk.label>
+  <GCF_Anim_Valstrax_Run.label>Валстракс: бег</GCF_Anim_Valstrax_Run.label>
+  <GCF_Anim_Valstrax_TurnLeft.label>Валстракс: поворот налево</GCF_Anim_Valstrax_TurnLeft.label>
+  <GCF_Anim_Valstrax_TurnRight.label>Валстракс: поворот направо</GCF_Anim_Valstrax_TurnRight.label>
+  <GCF_Anim_Valstrax_FlyMove.label>Валстракс: сверхзвуковой полёт</GCF_Anim_Valstrax_FlyMove.label>
+  <GCF_Anim_Valstrax_Takeoff.label>Валстракс: реактивный взлёт</GCF_Anim_Valstrax_Takeoff.label>
+  <GCF_Anim_Valstrax_Land.label>Валстракс: посадка</GCF_Anim_Valstrax_Land.label>
+  <GCF_Anim_Valstrax_DragonIntake.label>Валстракс: вдох драконьей энергии</GCF_Anim_Valstrax_DragonIntake.label>
+  <GCF_Anim_Valstrax_JetSpinSlash.label>Валстракс: круговой взмах крылом</GCF_Anim_Valstrax_JetSpinSlash.label>
+  <GCF_Anim_Valstrax_DragonCannon.label>Валстракс: орудие драконьей энергии</GCF_Anim_Valstrax_DragonCannon.label>
+  <GCF_Anim_Valstrax_JetWingThrust.label>Валстракс: реактивный прорыв</GCF_Anim_Valstrax_JetWingThrust.label>
+  <GCF_Anim_Valstrax_CometAmbush.label>Валстракс: комета</GCF_Anim_Valstrax_CometAmbush.label>
+  <GCF_Anim_Valstrax_SkyDiveSlam.label>Валстракс: пикирующий удар крыльями</GCF_Anim_Valstrax_SkyDiveSlam.label>
+  <GCF_Anim_Valstrax_FierceBite.label>Валстракс: укус</GCF_Anim_Valstrax_FierceBite.label>
+  <GCF_Anim_Valstrax_ClawSlashLeft.label>Валстракс: удар левой передней лапой</GCF_Anim_Valstrax_ClawSlashLeft.label>
+  <GCF_Anim_Valstrax_ClawSlashRight.label>Валстракс: удар правой передней лапой</GCF_Anim_Valstrax_ClawSlashRight.label>
+  <GCF_Anim_Valstrax_WingClawSlashLeft.label>Валстракс: взмах левым крылом-копьём</GCF_Anim_Valstrax_WingClawSlashLeft.label>
+  <GCF_Anim_Valstrax_WingClawSlashRight.label>Валстракс: взмах правым крылом-копьём</GCF_Anim_Valstrax_WingClawSlashRight.label>
+  <GCF_Anim_Valstrax_TailSpearSweep.label>Валстракс: взмах хвостом</GCF_Anim_Valstrax_TailSpearSweep.label>
+  <GCF_Anim_Valstrax_Downed.label>Валстракс: повержен</GCF_Anim_Valstrax_Downed.label>
+  <GCF_Anim_Valstrax_Death.label>Валстракс: гибель</GCF_Anim_Valstrax_Death.label>
+</LanguageData>

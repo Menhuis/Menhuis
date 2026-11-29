@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+<Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Primitive Storage</li>
+    </mods>
+    
+    <match Class="PatchOperationSequence">
+
+    <operations>    
+
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_StoragePit"
+            or defName="VBY_StoragePitWood"
+            or defName="VBY_StoragePitStone"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(1.4,1.4)</drawSize>
+            </value>
+        </li>
+        
+        <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="VBY_StoragePit"
+            or defName="VBY_NeoWeaponRack"
+            or defName="VBY_StoragePitStone"]/graphicData</xpath>
+            <value>
+                <shaderType>CutoutComplex</shaderType>
+            </value>
+        </li>
+        
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_StorageTent"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(4,4)</drawSize>
+            </value>
+        </li>
+        
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="VBY_PrimitiveMeatRack"
+            or defName="VBY_WovenBasket_Two"
+            or defName="VBY_Woven_Basket"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(1.5,1.5)</drawSize>
+            </value>
+        </li>
+        
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="VBY_WovenBasket_Triple"
+            or defName="VBY_WovenBasket_Double"
+            or defName="VBY_Granary"]/graphicData/drawOffset</xpath>
+            <value>
+                <drawOffset>(0,0,0)</drawOffset>
+            </value>
+        </li>
+        
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="VBY_NeoWeaponRack"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(2.5,1.5)</drawSize>
+            </value>
+        </li>
+                
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="VBY_WovenBasket_Triple"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(1.5,2.5)</drawSize>
+
+            </value>
+        </li>
+        
+        <li Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="VBY_WovenBasket_Double"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(1.5,2)</drawSize>
+            </value>
+        </li>
+                
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_StorageTent"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(4,4)</drawSize>
+            </value>
+        </li> 
+                        
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_StorageTent"]/graphicData/graphicClass</xpath>
+            <value>
+                <graphicClass>Graphic_Multi</graphicClass>
+            </value>
+        </li> 
+        
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_WoodPile"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(4,2)</drawSize>
+            </value>
+        </li>
+                
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_Granary"]/graphicData/drawSize</xpath>
+            <value>
+                <drawSize>(3.5)</drawSize>
+            </value>
+        </li>
+                        
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_Granary"]/comps/li[@Class="LWM.DeepStorage.Properties"]/maxNumberStacks/text()</xpath>
+            <value>15</value>
+        </li>
+        
+        <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VBY_Granary"]/size</xpath>
+            <value>
+                <size>(2,2)</size>
+            </value>
+        </li>
+        
+    </operations>
+    </match>
+</Operation>
+    
+
+    
+</Patch>

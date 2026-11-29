@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Beautiful Bodies</name>
+	<author>ireth92</author>
+	<url>https://rimworldbase.com/beautiful-bodies-mod</url>
+  <supportedVersions>
+	<li>1.0</li>	
+	<li>1.1</li>
+	<li>1.2</li>
+	<li>1.3</li>
+	<li>1.4</li>
+	<li>1.5</li>
+	<li>1.6</li>
+	<li>1.7</li>
+  </supportedVersions>
+	<packageId>mireia.bodies</packageId>
+	<description>Replaces the vanilla body textures with highly detailed body shapes. They are 100% compatible with vanilla clothes as they have been designed over the original vanilla "blob" shapes.</description>
+</ModMetaData>

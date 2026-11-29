@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: forced recruit relationship damage -->
+<ForcedRecruitRelationshipDamage.label>dégâts infligés aux relations de recrutement forcé</ForcedRecruitRelationshipDamage.label>
+<!-- EN: The damage done to the relationship with the faction of this person when forcefully recruiting. -->
+<ForcedRecruitRelationshipDamage.description>Les dégâts causés à la relation avec la faction de cette personne lors d'un recrutement forcé.</ForcedRecruitRelationshipDamage.description>
+
+<!-- EN: recruit effectiveness factor -->
+<RecruitEffectivity.label>facteur d'efficacité du recrutement</RecruitEffectivity.label>
+<!-- EN: The effectiveness when trying to charm visitors to join your faction. -->
+<RecruitEffectivity.description>L'efficacité lorsque vous essayez de charmer les visiteurs pour qu'ils rejoignent votre faction.</RecruitEffectivity.description>
+
+<!-- EN: recruit relationship damage -->
+<RecruitRelationshipDamage.label>dégâts infligés aux relations de recrutement</RecruitRelationshipDamage.label>
+<!-- EN: The damage done to the relationship with the faction of this person when successfully recruiting. -->
+<RecruitRelationshipDamage.description>Les dégâts causés à la relation avec la faction de cette personne lors d'un recrutement réussi.</RecruitRelationshipDamage.description>
+
+
+</LanguageData>

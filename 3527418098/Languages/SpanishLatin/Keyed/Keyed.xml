@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+<Fluffy.Pharmacist>Pharmacist</Fluffy.Pharmacist>
+<Fluffy.Pharmacist.Tip>No todas las heridas son iguales; establece directrices sobre qué medicina usar en cada caso.</Fluffy.Pharmacist.Tip>
+<Fluffy.Pharmacist.Settings.Title>Configuración de Pharmacist</Fluffy.Pharmacist.Settings.Title>
+<Fluffy.Pharmacist.Settings.Tip/>
+<Fluffy.Pharmacist.Population.Colonist>Colonos</Fluffy.Pharmacist.Population.Colonist>
+<Fluffy.Pharmacist.Population.Colonist.Desc>Miembros libres de tu colonia.</Fluffy.Pharmacist.Population.Colonist.Desc>
+<Fluffy.Pharmacist.Population.Prisoner>Prisioneros</Fluffy.Pharmacist.Population.Prisoner>
+<Fluffy.Pharmacist.Population.Prisoner.Desc>Prisioneros en tu colonia, independientemente de la facción.</Fluffy.Pharmacist.Population.Prisoner.Desc>
+<Fluffy.Pharmacist.Population.Slave>Esclavos</Fluffy.Pharmacist.Population.Slave>
+<Fluffy.Pharmacist.Population.Slave.Desc>Miembros de tu colonia que han sido esclavizados.</Fluffy.Pharmacist.Population.Slave.Desc>
+<Fluffy.Pharmacist.Population.Animal>Animales domesticados</Fluffy.Pharmacist.Population.Animal>
+<Fluffy.Pharmacist.Population.Animal.Desc>Animales que han sido domesticados por tu colonia.</Fluffy.Pharmacist.Population.Animal.Desc>
+<Fluffy.Pharmacist.Population.Entity>Entidades</Fluffy.Pharmacist.Population.Entity>
+<Fluffy.Pharmacist.Population.Entity.Desc>Entidades anómalas y sus variaciones.</Fluffy.Pharmacist.Population.Entity.Desc>
+<Fluffy.Pharmacist.Population.Guest>Otros</Fluffy.Pharmacist.Population.Guest>
+<Fluffy.Pharmacist.Population.Guest.Desc>Cualquier cosa que no encaje en otra categoría, como huéspedes o fauna salvaje, utilizará estas reglas.</Fluffy.Pharmacist.Population.Guest.Desc>
+<Fluffy.Pharmacist.Severity.Minor>Heridas leves</Fluffy.Pharmacist.Severity.Minor>
+<Fluffy.Pharmacist.Severity.Major>Heridas graves</Fluffy.Pharmacist.Severity.Major>
+<Fluffy.Pharmacist.Severity.LifeThreathening>Heridas mortales</Fluffy.Pharmacist.Severity.LifeThreathening>
+<Fluffy.Pharmacist.Severity.Operation>Operaciones</Fluffy.Pharmacist.Severity.Operation>
+<Fluffy.Pharmacist.Severity.LongTerm>Enfermedades crónicas</Fluffy.Pharmacist.Severity.LongTerm>
+<Fluffy.Pharmacist.Severity.Minor.Tip>Contusiones, sangrados leves y otras heridas superficiales.</Fluffy.Pharmacist.Severity.Minor.Tip>
+<Fluffy.Pharmacist.Severity.Major.Tip>Sangrados abundantes o enfermedades peligrosas.</Fluffy.Pharmacist.Severity.Major.Tip>
+<Fluffy.Pharmacist.Severity.LifeThreathening.Tip>Heridas mortales, ataques al corazón y enfermedades casi letales.</Fluffy.Pharmacist.Severity.LifeThreathening.Tip>
+<Fluffy.Pharmacist.Severity.Operation.Tip>Cualquier tipo de operación quirúrgica, sea cual sea su tipo.</Fluffy.Pharmacist.Severity.Operation.Tip>
+<Fluffy.Pharmacist.Severity.LongTerm.Tip>Enfermedades no urgentes que requieren cuidados regulares, como putrefacción sanguínea o lombrices intestinales. También incluye enfermedades crónicas como el asma.</Fluffy.Pharmacist.Severity.LongTerm.Tip>
+<Fluffy.Pharmacist.DiseaseMargin>Margen de inmunidad frente a enfermedades: {0}</Fluffy.Pharmacist.DiseaseMargin>
+<Fluffy.Pharmacist.DiseaseMargin.Tip>Margen de seguridad utilizado al tratar enfermedades.\n\nSi la inmunidad es menor que el progreso de la enfermedad más este margen (y la gravedad es mayor que el umbral mínimo), la enfermedad se trata como una lesión mortal.\n\nPor ejemplo, si una enfermedad ha progresado un 75%, la inmunidad está al 80% y el margen es del 10%, la enfermedad se clasificará como mortal. Si el umbral fuera del 5%, se clasificaría como una herida grave en su lugar.</Fluffy.Pharmacist.DiseaseMargin.Tip>
+<Fluffy.Pharmacist.DiseaseThreshold>Umbral mínimo de gravedad de enfermedad: {0}</Fluffy.Pharmacist.DiseaseThreshold>
+<Fluffy.Pharmacist.DiseaseThreshold.Tip>Gravedad mínima antes de que una enfermedad pueda considerarse potencialmente letal.\n\nSi la gravedad es superior a este umbral (y la inmunidad es menor que la gravedad más el margen de seguridad), la enfermedad se trata como una lesión mortal.</Fluffy.Pharmacist.DiseaseThreshold.Tip>
+<Fluffy.Pharmacist.MinorWoundsThreshold>Umbral de heridas infectables: {0}</Fluffy.Pharmacist.MinorWoundsThreshold>
+<Fluffy.Pharmacist.MinorWoundsThreshold.Tip>Si el número de heridas que pueden causar infección supera este umbral, se tratan como una herida grave, independientemente de otros factores.\n\nÚtil para evitar la 'muerte por mil cortes', donde muchas heridas pequeñas pueden causar múltiples infecciones y, en última instancia, la muerte.</Fluffy.Pharmacist.MinorWoundsThreshold.Tip>
+<Fluffy.Pharmacist.SearchRadius>Radio de búsqueda: {0}</Fluffy.Pharmacist.SearchRadius>
+<Fluffy.Pharmacist.SearchRadius.Tip>Los médicos solo buscarán medicinas dentro de este radio. Si no se encuentra ninguna, usarán únicamente lo que tengan en su inventario.</Fluffy.Pharmacist.SearchRadius.Tip>
+<Fluffy.Pharmacist.SearchRadius.Unlimited>Ilimitado</Fluffy.Pharmacist.SearchRadius.Unlimited>
+</LanguageData>

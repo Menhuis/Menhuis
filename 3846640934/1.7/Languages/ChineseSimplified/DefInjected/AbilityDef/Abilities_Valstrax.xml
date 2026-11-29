@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Ability_Valstrax_JetSpinSlash.label>回旋翼横扫</GCF_Ability_Valstrax_JetSpinSlash.label>
+  <GCF_Ability_Valstrax_JetSpinSlash.description>借翼端喷薄的赤红龙气驱动身躯高速回旋，挥舞伸展的枪翼横扫周遭一切。</GCF_Ability_Valstrax_JetSpinSlash.description>
+  <GCF_Ability_Valstrax_JetSpinSlash.verbProperties.label>回旋翼横扫</GCF_Ability_Valstrax_JetSpinSlash.verbProperties.label>
+  <GCF_Ability_Valstrax_DragonCannon.label>龙气炮</GCF_Ability_Valstrax_DragonCannon.label>
+  <GCF_Ability_Valstrax_DragonCannon.description>将双翼翻转向前并张开全部枪翼喷口，凝聚高热赤黑龙气倾泻出狂暴的远距离炮击。</GCF_Ability_Valstrax_DragonCannon.description>
+  <GCF_Ability_Valstrax_DragonCannon.verbProperties.label>龙气炮</GCF_Ability_Valstrax_DragonCannon.verbProperties.label>
+  <GCF_Ability_Valstrax_JetWingThrust.label>喷气突进</GCF_Ability_Valstrax_JetWingThrust.label>
+  <GCF_Ability_Valstrax_JetWingThrust.description>将双翼向后并拢化作流线锥形，六道喷口全开爆燃赤红龙气，化作一道猩红流光以超音速直贯前方。</GCF_Ability_Valstrax_JetWingThrust.description>
+  <GCF_Ability_Valstrax_JetWingThrust.verbProperties.label>喷气突进</GCF_Ability_Valstrax_JetWingThrust.verbProperties.label>
+  <GCF_Ability_Valstrax_CometAmbush.label>彗星</GCF_Ability_Valstrax_CometAmbush.label>
+  <GCF_Ability_Valstrax_CometAmbush.description>双翼爆燃直冲云霄，化作拖曳猩红长尾的凶星盘旋高空，继而以超音速垂直俯冲坠击大地。</GCF_Ability_Valstrax_CometAmbush.description>
+  <GCF_Ability_Valstrax_CometAmbush.verbProperties.label>彗星</GCF_Ability_Valstrax_CometAmbush.verbProperties.label>
+  <GCF_Ability_Valstrax_SkyDiveSlam.label>滑空俯冲·翼枪强袭</GCF_Ability_Valstrax_SkyDiveSlam.label>
+  <GCF_Ability_Valstrax_SkyDiveSlam.description>于空中将双侧燃烧枪翼向后收束为超音速三角楔，斜向极速俯冲贯入地面敌阵，在触地瞬间挥出双翼交叉裂地强袭。</GCF_Ability_Valstrax_SkyDiveSlam.description>
+  <GCF_Ability_Valstrax_SkyDiveSlam.verbProperties.label>滑空俯冲·翼枪强袭</GCF_Ability_Valstrax_SkyDiveSlam.verbProperties.label>
+</LanguageData>

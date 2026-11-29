@@ -1,0 +1,41 @@
+<LanguageData>
+	<DynamicTableControlSearchPlaceholder>Search...</DynamicTableControlSearchPlaceholder>
+	<DynamicTradeWindowUnwilling>Unwilling</DynamicTradeWindowUnwilling>
+	<DynamicTradeWindowLocked>Window is locked in place.</DynamicTradeWindowLocked>
+	<DynamicTradeWindowUnlocked>Window can be dragged.</DynamicTradeWindowUnlocked>
+	<DynamicTradeWindowGiftLess>Gift {0} less.</DynamicTradeWindowGiftLess>
+	<DynamicTradeWindowGiftNone>Gift none.</DynamicTradeWindowGiftNone>
+	<DynamicTradeWindowGiftMore>Gift {0} more.</DynamicTradeWindowGiftMore>
+	<DynamicTradeWindowGiftAll>Gift all.</DynamicTradeWindowGiftAll>
+	<DynamicTradeWindowSaveAsPreset>Save filter as preset.</DynamicTradeWindowSaveAsPreset>
+	<DynamicTradeWindowNotificationBell>Found matches, click to show.</DynamicTradeWindowNotificationBell>
+	<DynamicTradeWindowBuyMore>Buy {0} more.</DynamicTradeWindowBuyMore>
+	<DynamicTradeWindowBuyAll>Buy all.</DynamicTradeWindowBuyAll>
+	<DynamicTradeWindowBuyAffordable>Buy affordable.</DynamicTradeWindowBuyAffordable>
+	<DynamicTradeWindowSellMore>Sell {0} more.</DynamicTradeWindowSellMore>
+	<DynamicTradeWindowSellAll>Sell all.</DynamicTradeWindowSellAll>
+	<DynamicTradeWindowSellAffordable>Sell affordable.</DynamicTradeWindowSellAffordable>
+	<DynamicTradeWindowUnaffordable>Unaffordable.</DynamicTradeWindowUnaffordable>
+	<DynamicTradeWindowGenepackMissing>Genepack not owned.</DynamicTradeWindowGenepackMissing>
+	<DynamicTradeWindowGenepackIsolated>Genepack owned in isolated pack.</DynamicTradeWindowGenepackIsolated>
+	<DynamicTradeWindowGenepackMixed>Genepack owned in mixed pack.</DynamicTradeWindowGenepackMixed>
+	<DynamicTradeWindowExtraIconsColumnTrained>Trained</DynamicTradeWindowExtraIconsColumnTrained>
+	<DynamicTradeWindowSummaryShow>Show summary</DynamicTradeWindowSummaryShow>
+	<DynamicTradeWindowSummaryHide>Hide summary</DynamicTradeWindowSummaryHide>
+	<DynamicTradeWindowSummaryGifting>Gifting</DynamicTradeWindowSummaryGifting>
+	<DynamicTradeWindowSummaryBuying>Buying ({0} {1})</DynamicTradeWindowSummaryBuying>
+	<DynamicTradeWindowSummarySelling>Selling ({0} {1})</DynamicTradeWindowSummarySelling>
+	<DynamicTradeWindowNotificationsTooltip>Filter presets</DynamicTradeWindowNotificationsTooltip>
+	<DynamicTradeWindowNotificationsTitle>Filter presets</DynamicTradeWindowNotificationsTitle>
+	<DynamicTradeWindowNotificationsScopeFilter>Click to apply filter.</DynamicTradeWindowNotificationsScopeFilter>
+	<DynamicTradeWindowNotificationsEnable>Enable notifications.</DynamicTradeWindowNotificationsEnable>
+	<DynamicTradeWindowNotificationsAdd>Add new preset.</DynamicTradeWindowNotificationsAdd>
+	<DynamicTradeWindowNotificationsDelete>Delete preset.</DynamicTradeWindowNotificationsDelete>
+	<DynamicTradeWindowNotificationsTabsCurrent>Current game</DynamicTradeWindowNotificationsTabsCurrent>
+	<DynamicTradeWindowNotificationsTabsShared>Global</DynamicTradeWindowNotificationsTabsShared>
+	<DynamicTradeWindowColumnContextSortByAscending>Sort by Ascending</DynamicTradeWindowColumnContextSortByAscending>
+	<DynamicTradeWindowColumnContextSortByDescending>Sort by Descending</DynamicTradeWindowColumnContextSortByDescending>
+	<DynamicTradeWindowColumnContextClearSorting>Clear sorting</DynamicTradeWindowColumnContextClearSorting>
+	<DynamicTradeWindowColumnContextHideColumn>Hide column</DynamicTradeWindowColumnContextHideColumn>
+	<DynamicTradeWindowColumnContextShowHiddenColumns>Show hidden columns:</DynamicTradeWindowColumnContextShowHiddenColumns>
+</LanguageData>

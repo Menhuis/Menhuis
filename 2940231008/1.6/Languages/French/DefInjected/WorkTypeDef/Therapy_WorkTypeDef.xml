@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Help colonists get over their traumas and addictions. -->
+<Therapist.description>Aider les colons à surmonter leurs traumatismes et leurs dépendances.</Therapist.description>
+<!-- EN: Counseling -->
+<Therapist.gerundLabel>Conseiller</Therapist.gerundLabel>
+<!-- EN: Therapist -->
+<Therapist.labelShort>Thérapeute</Therapist.labelShort>
+<!-- EN: Therapist -->
+<Therapist.pawnLabel>Thérapeute</Therapist.pawnLabel>
+<!-- EN: Counsel -->
+<Therapist.verb>Conseiller</Therapist.verb>
+
+
+</LanguageData>

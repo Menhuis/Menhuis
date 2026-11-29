@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: adult -->
+<BMT_AnhangueraAdult.label>adulte</BMT_AnhangueraAdult.label>
+
+<!-- EN: baby -->
+<BMT_AnhangueraBabyTiny.label>bébé</BMT_AnhangueraBabyTiny.label>
+
+<!-- EN: juvenile -->
+<BMT_AnhangueraJuvenile.label>juvénile</BMT_AnhangueraJuvenile.label>
+
+
+<!-- EN: adult -->
+<BMT_CryodrakonAdult.label>adulte</BMT_CryodrakonAdult.label>
+
+<!-- EN: baby -->
+<BMT_CryodrakonBabyTiny.label>bébé</BMT_CryodrakonBabyTiny.label>
+
+<!-- EN: juvenile -->
+<BMT_CryodrakonJuvenile.label>juvénile</BMT_CryodrakonJuvenile.label>
+
+
+<!-- EN: adult -->
+<BMT_DimorphodonAdult.label>adulte</BMT_DimorphodonAdult.label>
+
+<!-- EN: baby -->
+<BMT_DimorphodonBabyTiny.label>bébé</BMT_DimorphodonBabyTiny.label>
+
+<!-- EN: juvenile -->
+<BMT_DimorphodonJuvenile.label>juvénile</BMT_DimorphodonJuvenile.label>
+
+
+<!-- EN: adult -->
+<BMT_DiplocaulusAdult.label>adulte</BMT_DiplocaulusAdult.label>
+
+<!-- EN: baby -->
+<BMT_DiplocaulusBabyTiny.label>bébé</BMT_DiplocaulusBabyTiny.label>
+
+<!-- EN: juvenile -->
+<BMT_DiplocaulusJuvenile.label>juvénile</BMT_DiplocaulusJuvenile.label>
+
+
+<!-- EN: adult -->
+<BMT_OnchiodonAdult.label>adulte</BMT_OnchiodonAdult.label>
+
+<!-- EN: baby -->
+<BMT_OnchiodonBabyTiny.label>bébé</BMT_OnchiodonBabyTiny.label>
+
+<!-- EN: juvenile -->
+<BMT_OnchiodonJuvenile.label>juvénile</BMT_OnchiodonJuvenile.label>
+
+
+<!-- EN: adult -->
+<BMT_PteranodonAdult.label>adulte</BMT_PteranodonAdult.label>
+
+<!-- EN: baby -->
+<BMT_PteranodonBabyTiny.label>bébé</BMT_PteranodonBabyTiny.label>
+
+<!-- EN: juvenile -->
+<BMT_PteranodonJuvenile.label>juvénile</BMT_PteranodonJuvenile.label>
+
+
+<!-- EN: adult -->
+<BMT_QuetzalAdult.label>adulte</BMT_QuetzalAdult.label>
+
+<!-- EN: baby -->
+<BMT_QuetzalBabyTiny.label>bébé</BMT_QuetzalBabyTiny.label>
+
+<!-- EN: juvenile -->
+<BMT_QuetzalJuvenile.label>juvénile</BMT_QuetzalJuvenile.label>
+
+
+<!-- EN: adult -->
+<BMT_TapejaraAdult.label>adulte</BMT_TapejaraAdult.label>
+
+<!-- EN: baby -->
+<BMT_TapejaraBabyTiny.label>bébé</BMT_TapejaraBabyTiny.label>
+
+<!-- EN: juvenile -->
+<BMT_TapejaraJuvenile.label>juvénile</BMT_TapejaraJuvenile.label>
+
+
+<!-- EN: adult -->
+<BMT_ThalassodromeusAdult.label>adulte</BMT_ThalassodromeusAdult.label>
+
+<!-- EN: baby -->
+<BMT_ThalassodromeusBabyTiny.label>bébé</BMT_ThalassodromeusBabyTiny.label>
+
+<!-- EN: juvenile -->
+<BMT_ThalassodromeusJuvenile.label>juvénile</BMT_ThalassodromeusJuvenile.label>
+
+
+</LanguageData>

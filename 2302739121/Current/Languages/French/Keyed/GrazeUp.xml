@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<GU_Title>Graze Up</GU_Title>
+	<GU_ResetToDefault>Défaut</GU_ResetToDefault>
+
+	<GU_GrazeInSnowName>Brouter sous la neige</GU_GrazeInSnowName>
+	<GU_GrazeInSnowDesc>Les plantes peuvent-elles être broutées lorsqu'elles sont couvertes de neige? Vanilla = OFF</GU_GrazeInSnowDesc>
+	<GU_GrazeMinimumName>Maturation minimale</GU_GrazeMinimumName>
+	<GU_GrazeMinimumDesc>La maturation minimale pour brouter. Vanilla = 40%</GU_GrazeMinimumDesc>
+	<GU_GrazeRemainderName>Maturation reste</GU_GrazeRemainderName>
+	<GU_GrazeRemainderDesc>La maturation après le broutage. Vanilla = 8%</GU_GrazeRemainderDesc>
+	<GU_LifespanName>Durée de vie des plantes</GU_LifespanName>
+	<GU_LifespanDesc>La durée de vie des plantes. Vanilla = 100%</GU_LifespanDesc>
+	<GU_LifespanFloorName>Durée plancher de la durée de vie des plantes</GU_LifespanFloorName>
+	<GU_LifespanFloorDesc>Si la durée de vie d'une plante est inférieure à cette valeur après que la durée de vie soit mise à l'échelle, elle est poussée à mi-chemin vers cette valeur. Vanilla = 0 jour</GU_LifespanFloorDesc>
+	<GU_NutritionName>Nutrition</GU_NutritionName>
+	<GU_NutritionDesc>La quantité de nutriments que les plantes donnent. Vanilla = 100%</GU_NutritionDesc>
+	<GU_NutritionRegrowName>Nutrition, repousse des plantes</GU_NutritionRegrowName>
+	<GU_NutritionRegrowDesc>La quantité de nutriments apportée par les plantes en croissance. Vanilla = 350%</GU_NutritionRegrowDesc>
+	<GU_NutritionDestroyName>Bonus de broutage destructeur</GU_NutritionDestroyName>
+	<GU_NutritionDestroyDesc>La quantité de nutrition que la destruction d'une plante donne. Vanilla = 0%</GU_NutritionDestroyDesc>
+	<GU_DestructiveGrazersName>Brouteurs destructeurs</GU_DestructiveGrazersName>
+	<GU_DestructiveGrazersDesc>Les créatures qui peuvent détruire les plantes lorsqu'elles broutent. Vanilla = Toutes</GU_DestructiveGrazersDesc>
+</LanguageData>

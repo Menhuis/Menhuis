@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!--settings -->
+<!-- EN: Installed mod-version: {0} -->
+<MFI_CurrentModVersion>Version installée du mod : {0}</MFI_CurrentModVersion>
+<!-- EN: Enable annual expo -->
+<MFI_enableannualexpo>Activer l'exposition annuelle</MFI_enableannualexpo>
+<!-- EN: Since this event seem to be causing issues for some users, it can be disabled here -->
+<MFI_enableannualexpotooltip>Comme cet événement semble poser des problèmes à certains utilisateurs, il peut être désactivé.</MFI_enableannualexpotooltip>
+<!-- EN: How much time it takes for pirates to upgrade their outposts to bases -->
+<MFI_ticksToUpgrade>Temps nécessaire aux pirates pour améliorer leurs avant-postes en bases</MFI_ticksToUpgrade>
+<!-- EN: Larger values means that pirates take longer to change outposts into bases. -->
+<MFI_ticksToUpgradeDesc>Des valeurs élevées signifient que les pirates mettent plus de temps à améliorer leurs avant-postes en bases.</MFI_ticksToUpgradeDesc>
+<!-- EN: Pirate outpost spawn rate -->
+<MFI_pirateBaseUpgraderModifier>Taux d'apparition des avant-postes pirates</MFI_pirateBaseUpgraderModifier>
+<!-- EN: Higher values means an increased chance of pirates spreading. Low values = lazy pirates. -->
+<MFI_pirateBaseUpgraderModifierDesc>Des valeurs élevées signifient que les pirates ont plus de chances de s'étendre. Valeurs faibles = pirates paresseux.</MFI_pirateBaseUpgraderModifierDesc>
+<!-- EN: Time modifier between faction interaction -->
+<MFI_timeModifierBetweenFactionInteraction>Modificateur de temps des interactions entre les factions</MFI_timeModifierBetweenFactionInteraction>
+<!-- EN: Higher values means more time between friendly faction interactions. Scales positively with Goodwill (more goodwil = more visits) and negatively with amount of friendly factions (lots of friends = fewer visits per friend, total roughly the same. For those that have dozens of faction mods installed). -->
+<MFI_timeModifierBetweenFactionInteractionDesc>Des valeurs élevées signifient qu'il y a plus de temps entre les interactions avec les factions alliées. L'échelle est positive avec des bonnes relations (relation élevée = plus de visites) et négative avec le nombre de factions alliées (beaucoup alliés = moins de visites par allié, mais le total est à peu près le même. Pour ceux qui ont des dizaines de mods de factions installés).</MFI_timeModifierBetweenFactionInteractionDesc>
+<!-- EN: Do not affect traders -->
+<MFI_doNotAffectTraders>N'affecte pas les marchands</MFI_doNotAffectTraders>
+<!-- EN: The modified faction interactions will not affect trade-caravans. -->
+<MFI_doNotAffectTradersDesc>Les interactions modifiées entre factions n'auront aucune incidence sur les caravanes marchandes.</MFI_doNotAffectTradersDesc>
+<!-- EN: Modifier to silver brought by traders (scales with interaction frequency) -->
+<MFI_traderWealthOffsetFromTimesTraded>Modificateur de l'argent apporté par les marchands (en fonction de la fréquence d'interaction)</MFI_traderWealthOffsetFromTimesTraded>
+<!-- EN: Bandit outpost upgraded -->
+<MFI_LetterLabelBanditOutpostUpgraded>Avant-poste de bandits amélioré</MFI_LetterLabelBanditOutpostUpgraded>
+<!-- EN: Pirates from {0} have upgraded a nearby outpost to a base!\n\nThey'll send out occasional raiding parties to test your defences, and to settle new outposts that may become bases. -->
+<MFI_LetterBanditOutpostUpgraded>Les pirates de &lt;color=#FF3333FF&gt;{0}&lt;/color&gt; ont amélioré un avant-poste avoisinant en une base !\n\nIls enverront de temps en temps des raids pour tester vos défenses et pour installer de nouveaux avant-postes susceptibles de devenir des bases.</MFI_LetterBanditOutpostUpgraded>
+<!-- EN: Desperate trader -->
+<MFI_DesperateTrader>Marchand désespéré</MFI_DesperateTrader>
+<!-- EN: {0} thanks you. Their trade caravan will arrive in about {1}. -->
+<MFI_TraderSent>&lt;color=#D09B61FF&gt;{0}&lt;/color&gt; vous remercie. Leur caravane marchande arrivera dans environ {1}.</MFI_TraderSent>
+<!-- EN: trader -->
+<MFI_Trader>marchand</MFI_Trader>
+<!-- EN: Caravan can't move during harvesting work. -->
+<MFI_CaravanWorking>Caravane immobilisée le temps de la récolte.</MFI_CaravanWorking>
+<!-- EN: The two opposing faction leaders {0} and {1} each made quarters in opposite corners of the make-shift camp. Tensions are high as your negotiator {2} walks in. The past few days have been taxing on all parties involved, and your negotiator knows that what they'll say can have far reaching consequences.\n\n{2} has the following options: -->
+<MFI_FactionWarPeaceTalksIntroduction>Les deux chefs de faction opposés &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt; et &lt;color=#00BFFFFF&gt;{1}&lt;/color&gt; ont chacun pris leurs quartiers dans des coins opposés du camp de fortune. La tension est à son comble lorsque votre négociateur &lt;color=#D09B61FF&gt;{2}&lt;/color&gt; entre dans le camp. Les derniers jours ont été éprouvants pour toutes les parties impliquées, et votre négociateur sait que ce qu'il dira peut avoir de lourdes conséquences.\n\n&lt;color=#D09B61FF&gt;{2}&lt;/color&gt; a les options suivantes :</MFI_FactionWarPeaceTalksIntroduction>
+<!-- EN: Curry favour with {0} -->
+<MFI_FactionWarPeaceTalksCurryFavour>Gagner les faveurs de {0}</MFI_FactionWarPeaceTalksCurryFavour>
+<!-- EN: Sabotage the peace talks to better the colony -->
+<MFI_FactionWarPeaceTalksSabotage>Saboter les pourparlers de paix pour améliorer la situation de votre colonie</MFI_FactionWarPeaceTalksSabotage>
+<!-- EN: Broker peace between the two factions -->
+<MFI_FactionWarPeaceTalksBrokerPeace>Servir d'intermédiaire pour la paix entre les deux factions</MFI_FactionWarPeaceTalksBrokerPeace>
+<!-- Faction war, favour one faction over the other -->
+<!-- EN: The talks were a disaster. Neither faction appreciated your negotiator's attempt to butter up {0}. Efforts to seek out a victor in the strife were considered an act of aggression and the peace talks broke down as a result.\n\nRelations with {0} have deteriorated somewhat.\n\nRelations with {1} have deteriorated massively. -->
+<MFI_FactionWarFavourFactionDisaster>Les négociations ont été un désastre. Aucune des deux factions n'a apprécié la tentative de votre négociateur de ménager &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt;. Les efforts pour trouver une entente au conflit ont été considérés comme un acte d'agression et les pourparlers de paix ont donc été interrompus.\n\nLes relations avec &lt;color=#FF3333FF&gt;{0}&lt;/color&gt; se sont quelque peu détériorées.\n\nLes relations avec &lt;color=#FF3333FF&gt;{1}&lt;/color&gt; se sont considérablement détériorées.</MFI_FactionWarFavourFactionDisaster>
+<!-- EN: The talks have backfired. While faction delegates discussed key differences, dissuasions your negotiator made were seen as unconstructive towards the goals and the talks soon broke down.\n\nRelations with {0} deteriorated.\n\nRelations with {1} have deteriorated massively. -->
+<MFI_FactionWarFavourFactionBackFire>Les négociations ont échoué. Alors que les délégués des factions discutaient des principales divergences, les dissuasions formulées par votre négociateur ont été perçues comme non constructives pour les objectifs et les pourparlers ont rapidement été rompus.\n\nLes relations avec &lt;color=#FF3333FF&gt;{0}&lt;/color&gt; se sont détériorées.\n\nLes relations avec &lt;color=#FF3333FF&gt;{1}&lt;/color&gt; se sont considérablement détériorées.</MFI_FactionWarFavourFactionBackFire>
+<!-- EN: The talks floundered. Faction delegates expressed their key issues clearly, but your negotiator was not able to make any meaningful contributions to the peace talks.\n\nRelations with {0} have increased somewhat.\n\nRelations with {1} deteriorated considerably. -->
+<MFI_FactionWarFavourFactionFlounder>Les pourparlers ont échoué. Les délégués des factions ont exprimé clairement leurs principales préoccupations, mais votre négociateur n'a pas été en mesure d'apporter une contribution significative aux pourparlers de paix.\n\nLes relations avec &lt;color=#00FF00FF&gt;{0}&lt;/color&gt; se sont quelque peu améliorées.\n\nLes relations avec &lt;color=#FF3333FF&gt;{1}&lt;/color&gt; se sont considérablement détériorées.</MFI_FactionWarFavourFactionFlounder>
+<!-- EN: The talks were a success. Your negotiator managed to convince {1} to make amends with {0}, and their delegates hammered out a basic treaty.\n\nRelations with {0} increased considerably.\n\nRelations with {1} deteriorated somewhat. -->
+<MFI_FactionWarFavourFactionSuccess>Les négociations ont été couronnées de succès. Votre négociateur a réussi à convaincre &lt;color=#00BFFFFF&gt;{1}&lt;/color&gt; de négocier avec &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt;, et leurs délégués ont élaboré un traité de base.\n\nLes relations avec &lt;color=#00FF00FF&gt;{0}&lt;/color&gt; se sont considérablement améliorées.\n\nLes relations avec &lt;color=#FF3333FF&gt;{1}&lt;/color&gt; se sont quelque peu détériorées.</MFI_FactionWarFavourFactionSuccess>
+<!-- EN: The talks were a great triumph! Your negotiator played a large role in convincing {1} to pay reparations for past aggressions, much to the delight of {0}.\n\nRelations with {0} increased massively.\n\nRelations with {1} deteriorated. -->
+<MFI_FactionWarFavourFactionTriumph>Les négociations ont été un véritable triomphe ! Votre négociateur a largement contribué à convaincre &lt;color=#00BFFFFF&gt;{1}&lt;/color&gt; de payer réparation pour ses agressions passées, à la grande satisfaction de &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt;.\n\nLes relations avec &lt;color=#00FF00FF&gt;{0}&lt;/color&gt; se sont considérablement améliorées.\n\nLes relations avec &lt;color=#FF3333FF&gt;{1}&lt;/color&gt; se sont détériorées.</MFI_FactionWarFavourFactionTriumph>
+<!-- Faction war, sabotage to benefit colony -->
+<!-- EN: The sabotage was a massive failure. The delegates quickly uncovered your negotiator's intent and both factions turned against you! Your caravan made a hurried departure, but warriors from both factions caught up with it and attacked!\n\nRelations with {0} have broken down. They are now hostile towards you.\n\nRelations with {1} have broken down. They are now hostile towards you. -->
+<MFI_FactionWarSabotageDisaster>Le sabotage a été un échec cuisant. Les délégués ont rapidement découvert l'intention de votre négociateur et les deux factions se sont retournées contre vous ! Votre caravane est partie précipitamment, mais les guerriers des deux factions l'ont rattrapée et l'ont attaquée !\n\nLes relations avec &lt;color=#FF3333FF&gt;{0}&lt;/color&gt; sont rompues. Ils sont désormais hostiles envers vous.\n\nLes relations avec &lt;color=#FF3333FF&gt;{1}&lt;/color&gt; sont rompues. Ils sont désormais hostiles envers vous.</MFI_FactionWarSabotageDisaster>
+<!-- EN: The sabotage has backfired. Not long after delegates exchanged pleasantries, they caught on to the unconstructive nature of your negotiator and excluded them from the talks.\n\nRelations with {0} deteriorated massively.\n\nRelations with {1} deteriorated massively. -->
+<MFI_FactionWarSabotageBackFire>Le sabotage s'est retourné contre vous. Peu de temps après avoir échangé des amabilités, les délégués se sont rendu compte de la nature peu constructive de votre négociateur et l'ont exclu des pourparlers.\n\nLes relations avec &lt;color=#FF3333FF&gt;{0}&lt;/color&gt; se sont considérablement détériorées.\n\nLes relations avec &lt;color=#FF3333FF&gt;{1}&lt;/color&gt; se sont considérablement détériorées.</MFI_FactionWarSabotageBackFire>
+<!-- EN: The sabotage floundered. Your negotiator proved unable to get a word in or provide meaningful contributions to the peace talks one way or the other.\n\nRelations with {0} and {1} remain unchanged. -->
+<MFI_FactionWarSabotageFlounder>Le sabotage a échoué. Votre négociateur s'est avéré incapable de placer un mot ou d'apporter une contribution significative aux pourparlers de paix, dans un sens ou dans l'autre.\n\nLes relations avec &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt; et &lt;color=#00BFFFFF&gt;{1}&lt;/color&gt; restent inchangées.</MFI_FactionWarSabotageFlounder>
+<!-- EN: The sabotage was a dubious success. While delegates bickered over important issues, your negotiator navigated the political minefield and left an amicable impression on both factions while ensuring no actual progress was made.\n\nRelations with {0} increased considerably.\n\nRelations with {1} increased considerably. -->
+<MFI_FactionWarSabotageSuccess>Le sabotage a été un succès douteux. Pendant que les délégués se chamaillaient sur des questions importantes, votre négociateur s'est frayé un chemin dans le champ de mines politique et a laissé une impression amicale sur les deux factions, tout en veillant à ce qu'aucun progrès réel ne soit réalisé.\n\nLes relations avec &lt;color=#00FF00FF&gt;{0}&lt;/color&gt; se sont considérablement améliorées.\n\nLes relations avec &lt;color=#00FF00FF&gt;{1}&lt;/color&gt; se sont considérablement améliorées.</MFI_FactionWarSabotageSuccess>
+<!-- EN: The sabotage was a great triumph of sorts! Delegates were expertly played out against one another, and not long after the initial greetings, the discussion broke down into insults and recriminations while both aggressors were left with a very favourable impression of your faction.\n\nRelations with {0} have increased immensely.\n\nRelations with {1} have increased immensely. -->
+<MFI_FactionWarSabotageTriumph>Le sabotage a été une sorte de grand triomphe ! Les délégués ont été habilement montés les uns contre les autres et, peu après les premières salutations, la discussion s'est transformée en insultes et en récriminations, tandis que les deux agresseurs ont gardé une impression très favorable de votre faction.\n\nLes relations avec &lt;color=#00FF00FF&gt;{0}&lt;/color&gt; se sont considérablement améliorées.\n\nLes relations avec &lt;color=#00FF00FF&gt;{1}&lt;/color&gt; se sont considérablement améliorées.</MFI_FactionWarSabotageTriumph>
+<!-- Faction war, broker peace -->
+<!-- EN: The talks were a disaster. The delegates barely got past their initial greetings before the discussion broke down into insults and recriminations. Nothing your negotiator said was met with any approval, and relations with both opposing factions are worse than before.\n\nRelations with {0} deteriorated.\n\nRelations with {1} deteriorated. -->
+<MFI_FactionWarBrokerPeaceDisaster>Les discussions ont été un désastre. Les délégués ont à peine dépassé le stade des salutations initiales que la discussion a dégénéré en insultes et en récriminations. Rien de ce qu'a dit votre négociateur n'a été approuvé, et les relations avec les deux factions opposées sont pires qu'avant.\n\nLes relations avec &lt;color=#FF3333FF&gt;{0}&lt;/color&gt; se sont détériorées.\n\nLes relations avec &lt;color=#FF3333FF&gt;{1}&lt;/color&gt; se sont détériorées.</MFI_FactionWarBrokerPeaceDisaster>
+<!-- EN: The talks have backfired. Despite exchanging some pleasantries, the delegates made no progress on substantive issues, and multiple statements were interpreted as insults. They've decided to resume and reschedule the peace talks for a later date.\n\nRelations with {0} remain unchanged.\n\nRelations with {1} remain unchanged. -->
+<MFI_FactionWarBrokerPeaceBackFire>Les pourparlers se sont soldés par un échec. Bien qu'ils aient échangé quelques amabilités, les délégués n'ont pas progressé sur les questions de fond et de nombreuses déclarations ont été interprétées comme des insultes. Ils ont décidé de reprendre les pourparlers de paix et de les reporter à une date ultérieure.\n\nLes relations avec &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt; restent inchangées.\n\nLes relations avec &lt;color=#00BFFFFF&gt;{1}&lt;/color&gt; restent inchangées.</MFI_FactionWarBrokerPeaceBackFire>
+<!-- EN: The talks floundered. Delegates managed to communicate clearly and with basic respect, but were not able to make progress on any genuine issues until your negotiator arrived. They played a large part in assuaging fears and smoothing over ruffled feathers.\n\nRelations with {0} have increased somewhat.\n\nRelations with {1} have increased somewhat. -->
+<MFI_FactionWarBrokerPeaceFlounder>Les négociations ont échoué. Les délégués ont réussi à communiquer clairement et avec un respect élémentaire, mais ils n'ont pas pu progresser sur les véritables questions jusqu'à l'arrivée de votre négociateur. Il a largement contribué à apaiser les craintes et à calmer les esprits chagrins.\n\nLes relations avec &lt;color=#00FF00FF&gt;{0}&lt;/color&gt; se sont quelque peu améliorées.\n\nLes relations avec &lt;color=#00FF00FF&gt;{1}&lt;/color&gt; se sont quelque peu améliorées.</MFI_FactionWarBrokerPeaceFlounder>
+<!-- EN: The talks were a success. Thanks in no small part to your negotiator, delegates reached new mutual understanding on several substantial issues.\n\nRelations with {0} have increased considerably.\n\nRelations with {1} have increased considerably. -->
+<MFI_FactionWarBrokerPeaceSuccess>Les négociations ont été un succès. Grâce en grande partie à votre négociateur, les délégués sont parvenus à une nouvelle compréhension mutuelle sur plusieurs questions importantes.\n\nLes relations avec &lt;color=#00FF00FF&gt;{0}&lt;/color&gt; se sont considérablement améliorées.\n\nLes relations avec &lt;color=#00FF00FF&gt;{1}&lt;/color&gt; se sont considérablement améliorées.</MFI_FactionWarBrokerPeaceSuccess>
+<!-- EN: The talks were a great triumph! Your negotiator quickly connected the delegates and paved the way to truly see each others' perspective on the most difficult issues of the day.\n\nRelations with {0} have increased immensely.\n\nRelations with {1} have increased immensely. -->
+<MFI_FactionWarBrokerPeaceTriumph>Les discussions ont été un grand triomphe ! Votre négociateur a rapidement établi des liens entre les délégués et a ouvert la voie à une véritable prise de conscience du point de vue de chacun sur les questions les plus difficiles de la journée.\n\nLes relations avec &lt;color=#00FF00FF&gt;{0}&lt;/color&gt; se sont considérablement améliorées.\n\nLes relations avec &lt;color=#00FF00FF&gt;{1}&lt;/color&gt; se sont considérablement améliorées.</MFI_FactionWarBrokerPeaceTriumph>
+<!-- EN: Faction war progress -->
+<MFI_FactionWarProgress>Progression de la guerre des factions</MFI_FactionWarProgress>
+<!-- EN: Faction unrest is brewing -->
+<MFI_UnrestIsBrewing>Des troubles entre les factions se préparent</MFI_UnrestIsBrewing>
+<!-- EN: Faction base attacked -->
+<MFI_FactionWarBaseBattleTookPlaceLabel>Base de faction attaquée</MFI_FactionWarBaseBattleTookPlaceLabel>
+<!-- EN: A base belonging to {0} was attacked by {1}! -->
+<MFI_FactionWarBaseAttacked>Une base appartenant à &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt; a été attaquée par &lt;color=#00BFFFFF&gt;{1}&lt;/color&gt; !</MFI_FactionWarBaseAttacked>
+<!-- EN: They were unable to defend themselves against the onslaught and have taken a heavy hit. -->
+<MFI_FactionWarBaseDefeated>Ils n'ont pas été en mesure de se défendre contre l'assaillant et ont été durement touchés.</MFI_FactionWarBaseDefeated>
+<!-- EN: After driving out {0}, the faction of {1} has now taken over the base and claimed ownership of the surrounding area. -->
+<MFI_FactionWarBaseTakenOver>Après avoir chassé &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt;, la faction &lt;color=#00BFFFFF&gt;{1}&lt;/color&gt; s'est emparée de la base et a revendiqué la propriété de la zone environnante.</MFI_FactionWarBaseTakenOver>
+<!-- EN: Attackers from {1} pillaged the base and then burned it down. This is a heavy blow for {0}. -->
+<MFI_FactionWarBaseDestroyed>Les assaillants de &lt;color=#00BFFFFF&gt;{1}&lt;/color&gt; ont pillé la base et l'ont incendiée. C'est un coup dur pour &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt;.</MFI_FactionWarBaseDestroyed>
+<!-- EN: Defenders successfully held off against the attack and quickly repelled them. {0} considers this a win in the great faction war. -->
+<MFI_FactionWarBaseSuccessfullyDefended>Les défenseurs ont réussi à résister à l'attaque et à la repousser rapidement. &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt; considère qu'il s'agit d'une victoire dans la grande guerre des factions.</MFI_FactionWarBaseSuccessfullyDefended>
+<!-- EN: Faction war started -->
+<MFI_FactionWarStarted>Début de la guerre des factions</MFI_FactionWarStarted>
+<!-- EN: A war between {0} and {1} has broken out. They will occasionally launch attacks on each others bases. If you favoured one faction over the other, they may call upon you for help.\n\nYou can keep track of the faction war in the Factions tab. -->
+<MFI_FactionWarExplanation>Une guerre entre &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt; et &lt;color=#00BFFFFF&gt;{1}&lt;/color&gt; a éclaté. Elles lanceront occasionnellement des attaques sur leurs bases respectives. Si vous avez favorisé une faction par rapport à l'autre, il se peut qu'elle vous demande de l'aide.\n\nVous pouvez suivre l'évolution de la guerre des factions dans l'onglet Factions.</MFI_FactionWarExplanation>
+<!-- EN: Faction war resolved -->
+<MFI_FactionWarOverLabel>Guerre des factions terminée</MFI_FactionWarOverLabel>
+<!-- EN: After many battles and great losses, the war between {0} and {1} is over. -->
+<MFI_FactionWarOver>Après de nombreuses batailles et de grandes pertes, la guerre entre &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt; et &lt;color=#00BFFFFF&gt;{1}&lt;/color&gt; est terminée.</MFI_FactionWarOver>
+<!-- EN: Peace talks outcome -->
+<MFI_FactionWarLeaderDecidedLabel>Conclusions des pourparlers de paix</MFI_FactionWarLeaderDecidedLabel>
+<!-- EN: The peace talks have ended in failure, and a war between {0} and {1} has broken out. They will occasionally launch attacks on each others bases. If you favoured one faction over the other, they may call upon you for help.\n\nYou can keep track of the faction war in the Factions tab. -->
+<MFI_FactionWarLeaderDecidedOnWar>Les pourparlers de paix ont échoué et une guerre entre &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt; et &lt;color=#00BFFFFF&gt;{1}&lt;/color&gt; a éclaté. Elles lanceront occasionnellement des attaques sur la base ennemie respective. Si vous avez favorisé une faction par rapport à l'autre, il se peut qu'elle vous demande de l'aide.\n\nVous pouvez suivre l'évolution de la guerre des factions dans l'onglet Factions.</MFI_FactionWarLeaderDecidedOnWar>
+<!-- EN: The peace talks have ended. Tensions have been alleviated and the factions of {0} and {1} have reached an initial agreement. -->
+<MFI_FactionWarLeaderDecidedAgainstWar>Les pourparlers de paix sont terminés. Les tensions ont été apaisées et les factions de &lt;color=#00BFFFFF&gt;{0}&lt;/color&gt; et &lt;color=#00BFFFFF&gt;{1}&lt;/color&gt; sont parvenues à un premier accord.</MFI_FactionWarLeaderDecidedAgainstWar>
+<!-- equivalent to NeedSilverLaunchable, just with steel. (currently unused) -->
+<!-- EN: need {0} steel near trade beacons -->
+<MFI_SellingWarBondsNeedSteelLaunchable>besoin de {0} acier près d'une balise orbitale</MFI_SellingWarBondsNeedSteelLaunchable>
+<!-- Annual Expo start -->
+<!-- EN: {0} annual expo -->
+<MFI_AnnualExpoLetterLabel>exposition annuelle {0}</MFI_AnnualExpoLetterLabel>
+<!-- it is time for the {ORDINALNUMBER} annual {WORLDNAME}. This year's host is {FACTIONLABEL} and the theme is {MFI_gameOfUrComp / MFI_shootingComp / MFI_culturalSwap / etc} {MFI_gameOfUrCompExpl / MFI_shootingCompExpl / etc} -->
+<!-- EN: It is time for the {0} annual {1} exposition, and your faction has been invited. This year's host is {2} and the theme is {3}. {4}\n\nThe annual exposition is a highly respected peaceful gathering. It has historically been used by almost all factions as an opportunity to exchange culture, experiences, and to show off. -->
+<MFI_AnnualExpoLetterText>C'est l'heure de la {0} exposition annuelle sur votre planète {1} et votre faction a été invitée. L'hôte de cette année est &lt;color=#00BFFFFF&gt;{2}&lt;/color&gt; et le thème est sur &lt;b>{3}&lt;/b>. {4}\n\nL'exposition annuelle est un rassemblement pacifique très respecté. Historiquement, presque toutes les factions en profitent pour échanger leurs cultures et leurs expériences, et pour se montrer.</MFI_AnnualExpoLetterText>
+<!-- EN: Your caravan has arrived at the annual exposition. As this year's theme is {0}, there are many experts on that topic here. Most of them are preparing, while others have already started showing off their skills.\n\nThe expo is a hodge-podge of stalls, some modest and made of locally sourced materials while others are high-tech pre-fabs from Urb worlds. They form a circle around the main stage, where {1}.\n\nSurely it'll be used for something more useful later. -->
+<MFI_AnnualExpoDialogueIntroduction>Votre caravane est arrivée à l'exposition annuelle. Le thème de cette année étant {0}, de nombreux experts en la matière sont présents. La plupart d'entre eux se préparent, tandis que d'autres ont déjà commencé à montrer leurs compétences.\n\nL'exposition est un mélange de stands, certains modestes et faits de matériaux locaux tandis que d'autres sont des préfabriqués high-tech provenant de monde urbain. Ils forment un cercle autour de la scène principale, où se trouve {1}.\n\nCela servira sûrement à quelque chose de plus utile plus tard.</MFI_AnnualExpoDialogueIntroduction>
+<!-- EN: Let's get started! -->
+<MFI_AnnualExpoFirstOption>Commençons !</MFI_AnnualExpoFirstOption>
+<!-- EN: A new way of preserving Pemmican so it no longer rots. -->
+<MFI_buffPemmican>Une nouvelle façon de conserver le pemmican pour qu'il ne pourrisse plus.</MFI_buffPemmican>
+<!-- It's gotta *sound* fancy, it doesn't necessarily has to make sense. {0} is the label for the Psychic Emitter; replaced automagically. -->
+<!-- EN: You learn about overclocking; getting more performance by tweaking the millivoltage coursing through the half-moon coil windings on the reed switches. The {0} now has an increased range and effect, at the cost of an increased power consumption and longevity. -->
+<MFI_buffEmanator>Vous apprenez ce qu'est l'overclocking, à savoir obtenir plus de performances en modifiant le voltage qui traverse les bobines en demi-lune des interrupteurs à lames. L'{0} a désormais une portée et un effet accrus, au prix d'une consommation d'énergie et d'une durabilité accrues.</MFI_buffEmanator>
+<!-- like the emanator above, only for the infinite chemfuel reactor generator doodad thing. -->
+<!-- EN: Through removal of Panel A labelled 'Service Latch' and activation of now-exposed Rockerswitch type 2-A labelled 'GO FASTER' the {0} now produces {1} more often. -->
+<MFI_buffChemfuel>En retirant le panneau A, étiqueté "Loquet de Service", et en activant l'interrupteur à bascule de type 2-A désormais accessible, étiqueté "ACCÉLÉRER", le {0} produit désormais du {1} plus fréquemment.</MFI_buffChemfuel>
+<!-- EN: By steeping it longer, {0} is now more potent. Truly a marvel of modern engineering. -->
+<MFI_buffPsychite>En l'infusant plus longtemps, le {0} est maintenant plus puissant. Une véritable merveille de l'ingénierie moderne.</MFI_buffPsychite>
+<!-- EN: Since you didn't have it yet, they gave you {0}! -->
+<MFI_SinceYouSuckAndDidntHaveIt>Comme vous n'en possédez pas, ils vous offrent {0} !</MFI_SinceYouSuckAndDidntHaveIt>
+<!-- EN: The artwork your caravan brought along to the expo took second place at the judging competition, but it was a favourite with the audience. One pundit approached your caravan after the show and offered to buy {0} for {1}, which the judges estimated the market value to be at {2}. -->
+<MFI_culturalSwapOutcomeWhoaYouActuallyBroughtArt>L'œuvre d'art que votre caravane a apportée à l'exposition a obtenu la deuxième place lors du concours, mais elle a été très appréciée par le public.\n\nUn expert approche votre caravane après l'exposition et vous propose d'acheter {0} pour {1} d'argent, alors que les juges l'ont estimée à une valeur de {2} d'argent.</MFI_culturalSwapOutcomeWhoaYouActuallyBroughtArt>
+<!-- {Pawn.LabelShort} has gained {amount} {SkillDef.label} experience. -->
+<!-- EN: {0} has gained {1} {2} experience. -->
+<MFI_AnnualExpoXPGain>&lt;color=#D09B61FF&gt;{0}&lt;/color&gt; a gagné {1} d'expérience dans la compétence {2}.</MFI_AnnualExpoXPGain>
+<!-- EN: A few bruises, a minor concussion, and a couple of dented egos. -->
+<MFI_AnnualExpoMedicalEmergency>Quelques hématomes, une légère commotion cérébrale et quelques égos froissés.</MFI_AnnualExpoMedicalEmergency>
+<!-- EN: A sprained ankle, sore muscles, and an embarrassing wardrobe malfunction. -->
+<MFI_AnnualExpoMedicalEmergencySerious>Une cheville foulée, des muscles endoloris et un embarrassant problème de vêtements.</MFI_AnnualExpoMedicalEmergencySerious>
+<!-- EN: No conscious, capable representative. -->
+<MFI_AnnualExpoMessageNoRepresentative>Pas de représentant conscient ou compétent.</MFI_AnnualExpoMessageNoRepresentative>
+<!-- Annual Expo end -->
+<!-- EN: Squatters -->
+<MFI_LetterLabelSquatters>Squatteurs</MFI_LetterLabelSquatters>
+<!-- EN: A group of squatters from {0} made camp in a nearby empty settlement and decided to take up permanent residence in the ruins there. They've called their new home {1}. -->
+<MFI_LetterSquatters>Un groupe de squatteurs de {0} a établi un campement dans une colonie abandonnée voisine et a décidé de s'installer définitivement dans les ruines qui s'y trouvaient. Ils ont baptisé leur nouvelle maison {1}.</MFI_LetterSquatters>
+<!-- EN: Estimated time of completion -->
+<MFI_EstTimeOfCompletion>Estimation du délai d'achèvement</MFI_EstTimeOfCompletion>
+<!-- EN: Road works -->
+<MFI_RoadWorks>Travaux routiers</MFI_RoadWorks>
+<!-- EN: A new section of road has been completed. -->
+<MFI_RoadSectionCompleted>Un nouveau tronçon de route a été achevé.</MFI_RoadSectionCompleted>
+<!-- EN: {0} proposes an idea that they believe will increase trade and economic prosperity in the region. They want to build a road of {1} tiles long, starting at their settlement. To offset the cost of materials and labour they ask all settlements in their general vicinity for a single contribution of {2} silver.\n\nIf you do not give them the requested amount, they will invest their efforts elsewhere. -->
+<MFI_RoadWorksDialogue>&lt;color=#D09B61FF&gt;{0}&lt;/color&gt; propose une idée qui, selon lui, augmentera le commerce et la prospérité économique de la région. Il souhaite construire une route de {1} tuiles de long, à partir de sa colonie. Pour compenser le coût des matériaux et de la main-d'œuvre, il demande à toutes les colonies situées à proximité de lui verser une contribution unique de {2} d'argent.\n\nSi vous ne lui versez pas la somme demandée, &lt;color=#D09B61FF&gt;{0}&lt;/color&gt; investira ses efforts ailleurs.</MFI_RoadWorksDialogue>
+
+
+</LanguageData>

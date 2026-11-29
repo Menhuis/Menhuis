@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<GuestDiplomacy.label>améliorer les relations</GuestDiplomacy.label>
+<GuestDiplomacy.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] a fait une conversation diplomatique avec [RECIPIENT_nameDef] sur [TalkTopicLight].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a discuté de la pertinence politique de [subject] avec [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [complimented] [PersonalCharacteristicsAny_def] de [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [complimented] la faction de [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [complimented] la relation avec [RECIPIENT_factionName].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a salué le [PersonFamily] de [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a salué la [PersonFamily_Feminine] de [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a essayé de créer des liens avec [RECIPIENT_nameDef] à propos de leur [opinion].</li>
+
+    <li>opinion->soutien commun à de [ConceptPositive]</li>
+    <li>opinion->soutien commun à de [ConceptPositive_Feminine]</li>
+    <li>opinion->dégoût commun pour le [ConceptAngsty]</li>
+    <li>opinion->dégoût commun pour la [ConceptAngsty_Feminine]</li>
+    <li>opinion->peur commune du [ConceptAngsty]</li>
+    <li>opinion->peur commune du [ConceptAngsty_Feminine]</li>
+    <li>opinion->opinion commune de [ConceptAny]</li>
+    <li>opinion->désir commun de [ConceptPositive]</li>
+    <li>opinion->désir commun de [ConceptPositive_Feminine]</li>
+    <li>complimented->a fait l'éloge de</li>
+    <li>complimented->a félicité</li>
+    <li>complimented->a loué</li>
+    <li>complimented->a salué</li>
+    <li>complimented->a célébré</li>
+</GuestDiplomacy.logRulesInitiator.rulesStrings>
+
+<CharmGuestAttempt.label>tentative de séduction</CharmGuestAttempt.label>
+<CharmGuestAttempt.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [saidwords] [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a parlé à [RECIPIENT_nameDef] de [ConceptPositive] de [INITIATOR_factionName].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a parlé à [RECIPIENT_nameDef] de [ConceptPositive_Feminine] de [INITIATOR_factionName].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] des choses [adjwords] sur les autres colons.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a présenté [RECIPIENT_nameDef] à un autre colon.</li>
+    <li>saidwords->a dit des mots [adjwords] à</li>
+    <li>saidwords->a exprimé de [ConceptPositive] envers</li>
+    <li>saidwords->a exprimé de [ConceptPositive_Feminine] envers</li>
+    <li>saidwords->a fait des gestes [adjwords] vers</li>
+    <li>adjwords->intrigants</li>
+    <li>adjwords->gentilles</li>
+    <li>adjwords->agréables</li>
+    <li>adjwords->amicales</li>
+    <li>adjwords->charmantes</li>
+</CharmGuestAttempt.logRulesInitiator.rulesStrings>
+
+<ScroungeFoodAttempt.label>demander de la nourriture</ScroungeFoodAttempt.label>
+<ScroungeFoodAttempt.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] a supplié [RECIPIENT_nameDef] de lui donner de la nourriture.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a demandé à [RECIPIENT_nameDef] quelque chose à manger.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a fixé la nourriture de [RECIPIENT_nameDef] avec envie.</li>
+</ScroungeFoodAttempt.logRulesInitiator.rulesStrings>
+
+
+</LanguageData>

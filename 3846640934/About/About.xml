@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Sky Render-Valstrax</name>
+  <author>Sanguo</author>
+  <packageId>sanguo.giantcreatureframework.valstrax</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>sanguo.giantcreatureframework</packageId>
+      <displayName>Giant Creature Framework</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3845638184</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>sanguo.giantcreatureframework</li>
+  </loadAfter>
+  <forceLoadAfter>
+    <li>sanguo.giantcreatureframework</li>
+  </forceLoadAfter>
+  <description>翱翔于远离人烟的遥远高空之上的古龙。人们往往只能目击其燃烧赤红光芒的双翼划破天际，因而被称为“银翼的凶星”。那对双翼不仅用于飞行，更能轻易将敌人贯穿、撕裂并轰飞，偶尔还能在地面发现其留下的焦黑外壳。
+
+An elder dragon that soars at very high altitudes far from human habitation. Its flaming red wings are often the only visible sign of it, giving rise to its nickname, the Argent Comet. Those wings aren't just for flying, though, and are easily used to stab, rend and blow away its enemies. Occasionally, one can find the scorched shells it has left behind.</description>
+</ModMetaData>

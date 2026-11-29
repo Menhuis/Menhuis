@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<VendingMachine.label>distributeur automatique</VendingMachine.label>
+<VendingMachine.description>Un distributeur automatique standard pour les invités.</VendingMachine.description>
+
+<MedievalVendingMachine.label>étalage médiéval</MedievalVendingMachine.label>
+<MedievalVendingMachine.description>Un distributeur automatique médiéval pour les invités et qui ne nécessite pas d'alimentation électrique.</MedievalVendingMachine.description>
+
+
+</LanguageData>

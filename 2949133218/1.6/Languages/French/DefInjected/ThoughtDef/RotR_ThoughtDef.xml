@@ -1,0 +1,395 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: beautiful wedding -->
+<BeautifulWedding.stages.beautiful_wedding.label>mariage magnifique</BeautifulWedding.stages.beautiful_wedding.label>
+<!-- EN: The wedding ceremony was beautiful. A perfect blend of elegance and charm, it captivated everyone with its heartfelt moments and stunning decor. -->
+<BeautifulWedding.stages.beautiful_wedding.description>La cérémonie de mariage était magnifique. Mélange parfait d'élégance et de charme, elle a captivé tout le monde avec ses moments sincères et ses décors époustouflants.</BeautifulWedding.stages.beautiful_wedding.description>
+
+<!-- EN: terrible wedding -->
+<TerribleWedding.stages.terrible_wedding.label>mariage terrible</TerribleWedding.stages.terrible_wedding.label>
+<!-- EN: The wedding ceremony was a disaster! The coordination was off, leading to a series of mishaps and an overall disjointed atmosphere. -->
+<TerribleWedding.stages.terrible_wedding.description>La cérémonie de mariage était un désastre ! La coordination n'était pas au rendez-vous, ce qui a entraîné une série de contretemps et une atmosphère générale désorganisée.</TerribleWedding.stages.terrible_wedding.description>
+
+<!-- EN: unforgettable wedding -->
+<UnforgettableWedding.stages.unforgettable_wedding.label>mariage inoubliable</UnforgettableWedding.stages.unforgettable_wedding.label>
+<!-- EN: The wedding ceremony was unforgettable! Every moment was a harmonious blend of beauty and joy, leaving everyone mesmerized by the enchanting and perfectly orchestrated event. -->
+<UnforgettableWedding.stages.unforgettable_wedding.description>La cérémonie de mariage était inoubliable ! Chaque moment était un mélange harmonieux de beauté et de joie, laissant tout le monde hypnotisé par cet événement enchanteur et parfaitement orchestré.</UnforgettableWedding.stages.unforgettable_wedding.description>
+
+<!-- EN: underwhelming wedding -->
+<UnimpressiveWedding.stages.underwhelming_wedding.label>mariage décevant</UnimpressiveWedding.stages.underwhelming_wedding.label>
+<!-- EN: The wedding ceremony felt somewhat underwhelming and lacked any memorable or special moments. The decorations were sparse, lacking in both vibrancy and elegance.  -->
+<UnimpressiveWedding.stages.underwhelming_wedding.description>La cérémonie de mariage a été quelque peu décevante et n'était pas marquée par des moments mémorables ou spéciaux. Les décorations étaient clairsemées, manquant à la fois d'éclat et d'élégance.</UnimpressiveWedding.stages.underwhelming_wedding.description>
+
+
+<!-- EN: finding home -->
+<RotR_ACAcceptedMood_Child.stages.finding_home.label>a trouvé un foyer</RotR_ACAcceptedMood_Child.stages.finding_home.label>
+<!-- EN: I've found my forever family. I feel loved and secure. -->
+<RotR_ACAcceptedMood_Child.stages.finding_home.description>J'ai trouvé ma famille pour toujours. Je me sens aimé et en sécurité.</RotR_ACAcceptedMood_Child.stages.finding_home.description>
+
+<!-- EN: our family grows -->
+<RotR_ACAcceptedMood_Parent.stages.our_family_grows.label>notre famille s'agrandit</RotR_ACAcceptedMood_Parent.stages.our_family_grows.label>
+<!-- EN: Proud to be the parent of such a brave and loving child. -->
+<RotR_ACAcceptedMood_Parent.stages.our_family_grows.description>Je suis fière d'être {PAWN_gender ? le père : la mère } d'un enfant aussi courageux et aimant.</RotR_ACAcceptedMood_Parent.stages.our_family_grows.description>
+
+<!-- EN: heartache -->
+<RotR_ACRejectedMood_Child.stages.heartache.label>chagrin</RotR_ACRejectedMood_Child.stages.heartache.label>
+<!-- EN: I thought I found my place, but I'm just floating again. Am I too greedy? -->
+<RotR_ACRejectedMood_Child.stages.heartache.description>Je pensais avoir trouvé ma place, mais je ne fais que dériver. Suis-je trop gourmand{PAWN_gender ? : e } ?</RotR_ACRejectedMood_Child.stages.heartache.description>
+
+<!-- EN: difficult decision -->
+<RotR_ACRejectedMood_Parent.stages.difficult_decision.label>décision difficile</RotR_ACRejectedMood_Parent.stages.difficult_decision.label>
+<!-- EN: I hope this decision is for the best, but doubt clouds my thoughts. -->
+<RotR_ACRejectedMood_Parent.stages.difficult_decision.description>J'espère que cette décision est la meilleure, mais le doute obscurcit mes pensées.</RotR_ACRejectedMood_Parent.stages.difficult_decision.description>
+
+
+<!-- EN: accepted -->
+<RotR_AHRAcceptedMood_Partner.stages.accepted.label>accepté</RotR_AHRAcceptedMood_Partner.stages.accepted.label>
+<!-- EN: Finally here after such a long trek. I hope there is a chance for us after all. -->
+<RotR_AHRAcceptedMood_Partner.stages.accepted.description>Enfin arrivé après un si long voyage. J'espère qu'il y a une chance pour nous après tout.</RotR_AHRAcceptedMood_Partner.stages.accepted.description>
+
+<!-- EN: together again -->
+<RotR_AHRJoinedMood_Colonist.stages.together_again.label>à nouveau ensemble</RotR_AHRJoinedMood_Colonist.stages.together_again.label>
+<!-- EN: My lover is staying for good! Feels like a dream come true. Excited to start this new chapter together. -->
+<RotR_AHRJoinedMood_Colonist.stages.together_again.description>Mon amoureu{PAWN_gender ? x : se} reste pour de bon ! C'est comme si un rêve devenait réalité. J'ai hâte de commencer ce nouveau chapitre ensemble.</RotR_AHRJoinedMood_Colonist.stages.together_again.description>
+
+<!-- EN: new chapter -->
+<RotR_AHRJoinedMood_Partner.stages.new_chapter.label>nouveau chapitre</RotR_AHRJoinedMood_Partner.stages.new_chapter.label>
+<!-- EN: I’ve decided to stay. This is my new home now, and I'm ready to build a life here with a fresh start. -->
+<RotR_AHRJoinedMood_Partner.stages.new_chapter.description>J'ai décidé de rester. C'est ma nouvelle maison et je suis prêt{PAWN_gender ? : e} à y construire ma vie en prenant un nouveau départ.</RotR_AHRJoinedMood_Partner.stages.new_chapter.description>
+
+<!-- EN: sad farewell -->
+<RotR_AHRLeavedMood_Colonist.stages.sad_farewell.label>triste adieu</RotR_AHRLeavedMood_Colonist.stages.sad_farewell.label>
+<!-- EN: My lover chose to leave after the stay. I wish things were different. -->
+<RotR_AHRLeavedMood_Colonist.stages.sad_farewell.description>Mon amoureu{PAWN_gender ? x : se} a choisi de partir après le séjour. J'aurais aimé que les choses soient différentes.</RotR_AHRLeavedMood_Colonist.stages.sad_farewell.description>
+
+<!-- EN: bittersweet departure -->
+<RotR_AHRLeavedMood_Partner.stages.bittersweet_departure.label>départ doux-amer</RotR_AHRLeavedMood_Partner.stages.bittersweet_departure.label>
+<!-- EN: I’m leaving. This place has changed, or maybe I have. It’s sad to go, but it feels right to move on. -->
+<RotR_AHRLeavedMood_Partner.stages.bittersweet_departure.description>Je m'en vais. Cet endroit a changé, ou peut-être que c'est moi qui ai changé. C'est triste de partir, mais il est bon de passer à autre chose.</RotR_AHRLeavedMood_Partner.stages.bittersweet_departure.description>
+
+<!-- EN: my lover turned away -->
+<RotR_AHRRejectedMood_Colonist.stages.my_lover_turned_away-0.label>mon amoureu{PAWN_gender ? x : se} s'est détourné{PAWN_gender ? : e}</RotR_AHRRejectedMood_Colonist.stages.my_lover_turned_away-0.label>
+<!-- EN: Just wasn't the right time or place for a reunion. -->
+<RotR_AHRRejectedMood_Colonist.stages.my_lover_turned_away-0.description>Ce n'était ni le bon moment ni le bon endroit pour des retrouvailles.</RotR_AHRRejectedMood_Colonist.stages.my_lover_turned_away-0.description>
+<!-- EN: my lover turned away -->
+<RotR_AHRRejectedMood_Colonist.stages.my_lover_turned_away-1.label>mon amoureu{PAWN_gender ? x : se} s'est détourné{PAWN_gender ? : e}</RotR_AHRRejectedMood_Colonist.stages.my_lover_turned_away-1.label>
+<!-- EN: It stings to see my lover forced to leave. -->
+<RotR_AHRRejectedMood_Colonist.stages.my_lover_turned_away-1.description>Cela fait mal de voir mon amoureu{PAWN_gender ? x : se} contraint de partir.</RotR_AHRRejectedMood_Colonist.stages.my_lover_turned_away-1.description>
+
+<!-- EN: turned away -->
+<RotR_AHRRejectedMood_Partner.stages.turned_away.label>détourné</RotR_AHRRejectedMood_Partner.stages.turned_away.label>
+<!-- EN: This is life. Your commitment won't always pay off. -->
+<RotR_AHRRejectedMood_Partner.stages.turned_away.description>C'est la vie. Votre engagement ne sera pas toujours payant.</RotR_AHRRejectedMood_Partner.stages.turned_away.description>
+
+
+<!-- EN: challenging acceptance -->
+<RotR_BoFLoverMood.stages.challenging_acceptance.label>défi de l'acceptation</RotR_BoFLoverMood.stages.challenging_acceptance.label>
+<!-- EN: I knew it wouldn't be easy for my lover to be accepted by everyone. Their wary glances cut deeper than I expected. -->
+<RotR_BoFLoverMood.stages.challenging_acceptance.description>Je savais qu'il ne serait pas facile pour mon amoureux d'être accepté par tout le monde. Leurs regards méfiants sont plus profonds que je ne le pensais.</RotR_BoFLoverMood.stages.challenging_acceptance.description>
+<!-- EN: unwavering love -->
+<RotR_BoFLoverMood.stages.unwavering_love.label>amour inébranlable</RotR_BoFLoverMood.stages.unwavering_love.label>
+<!-- EN: I knew it wouldn't be easy for my lover to be accepted by everyone. Their wary glances cut deeper than I expected. But our love will stand strong, even if it means facing the world alone together. -->
+<RotR_BoFLoverMood.stages.unwavering_love.description>Je savais qu'il ne serait pas facile pour mon amoureux d'être accepté par tout le monde. Leurs regards méfiants sont plus profonds que je ne le pensais. Mais notre amour restera fort, même si nous devons affronter le monde ensemble mais seuls.</RotR_BoFLoverMood.stages.unwavering_love.description>
+<!-- EN: love triumphs -->
+<RotR_BoFLoverMood.stages.love_triumphs.label>l'amour triomphe</RotR_BoFLoverMood.stages.love_triumphs.label>
+<!-- EN: It's a gamble. But our love proves that even in the harshest corners of the galaxy, compassion can flourish. -->
+<RotR_BoFLoverMood.stages.love_triumphs.description>C'est un pari. Mais notre amour prouve que même dans les coins les plus hostiles de la galaxie, la compassion peut s'épanouir.</RotR_BoFLoverMood.stages.love_triumphs.description>
+<!-- EN: heartbreak's weight -->
+<RotR_BoFLoverMood.stages.heartbreaks_weight.label>poids du chagrin d'amour</RotR_BoFLoverMood.stages.heartbreaks_weight.label>
+<!-- EN: The rejection stings more than I thought possible. I hoped for a shared future, a dream of unity and love, but now I'm left grappling with the pieces of a hope that feels shattered. -->
+<RotR_BoFLoverMood.stages.heartbreaks_weight.description>Le rejet me blesse plus que je ne l'aurais cru possible. J'espérais un avenir commun, un rêve d'unité et d'amour, mais je me retrouve maintenant aux prises avec les morceaux d'un espoir qui semble brisé.</RotR_BoFLoverMood.stages.heartbreaks_weight.description>
+<!-- EN: reluctant farewell -->
+<RotR_BoFLoverMood.stages.reluctant_farewell.label>un adieu à contrecœur</RotR_BoFLoverMood.stages.reluctant_farewell.label>
+<!-- EN: After much soul-searching, I've realized that our paths must part. It's a decision that burdens my heart with sorrow, like abandoning a part of myself. -->
+<RotR_BoFLoverMood.stages.reluctant_farewell.description>Après mûre réflexion, j'ai compris que nos chemins devaient se séparer. C'est une décision qui pèse sur mon cœur, comme si j'abandonnais une partie de moi-même.</RotR_BoFLoverMood.stages.reluctant_farewell.description>
+<!-- EN: hopeful release -->
+<RotR_BoFLoverMood.stages.hopeful_release.label>libération de l'espoir</RotR_BoFLoverMood.stages.hopeful_release.label>
+<!-- EN: Though parting ways was painful, it's given us both the chance to find our own paths. It's the time for new beginnings. -->
+<RotR_BoFLoverMood.stages.hopeful_release.description>Bien que la séparation ait été douloureuse, elle nous a permis à tous les deux de trouver notre propre voie. C'est le temps d'un nouveau départ.</RotR_BoFLoverMood.stages.hopeful_release.description>
+
+<!-- EN: reject my lover's joining -->
+<RotR_BoFLoverOpinion.stages.reject_my_lovers_joining.label>refuser de rejoindre mon amoureux</RotR_BoFLoverOpinion.stages.reject_my_lovers_joining.label>
+<!-- EN: accept my lover's joining -->
+<RotR_BoFLoverOpinion.stages.accept_my_lovers_joining.label>accepter de rejoindre mon amoureux</RotR_BoFLoverOpinion.stages.accept_my_lovers_joining.label>
+
+<!-- EN: shadows of doubt -->
+<RotR_BoFSlaveMood.stages.shadows_of_doubt.label>ombres du doute</RotR_BoFSlaveMood.stages.shadows_of_doubt.label>
+<!-- EN: Even here, amidst my newfound freedom, I sense some eyes hold reservations, whispers of my past following me. -->
+<RotR_BoFSlaveMood.stages.shadows_of_doubt.description>Même ici, au milieu de ma liberté retrouvée, je sens que certains regards sont méfiants, et que le murmure de mon passé me poursuit.</RotR_BoFSlaveMood.stages.shadows_of_doubt.description>
+<!-- EN: unwavering love -->
+<RotR_BoFSlaveMood.stages.unwavering_love.label>amour inébranlable</RotR_BoFSlaveMood.stages.unwavering_love.label>
+<!-- EN: Even here, amidst my newfound freedom, I sense some eyes hold reservations, whispers of my past following me. But our love will stand strong, even if it means facing the world alone together. -->
+<RotR_BoFSlaveMood.stages.unwavering_love.description>Même ici, au milieu de ma liberté retrouvée, je sens que certains regards sont méfiants, et que le murmure de mon passé me poursuit. Mais notre amour restera fort, même si cela signifie que nous devons affronter le monde ensemble mais seuls.</RotR_BoFSlaveMood.stages.unwavering_love.description>
+<!-- EN: embraced by love -->
+<RotR_BoFSlaveMood.stages.embraced_by_love.label>embrassé par l'amour</RotR_BoFSlaveMood.stages.embraced_by_love.label>
+<!-- EN: To be accepted and loved in this new home, despite where I come from, fills me with hope. -->
+<RotR_BoFSlaveMood.stages.embraced_by_love.description>Le fait d'être acceptée et aimée dans ce nouveau foyer, malgré mes origines, me remplit d'espoir.</RotR_BoFSlaveMood.stages.embraced_by_love.description>
+<!-- EN: burden of refusal -->
+<RotR_BoFSlaveMood.stages.burden_of_refusal.label>fardeau d'un refus</RotR_BoFSlaveMood.stages.burden_of_refusal.label>
+<!-- EN: The weight of what could have been—a life of love and acceptance—now haunts me, leaving a void filled with regret and what-ifs. -->
+<RotR_BoFSlaveMood.stages.burden_of_refusal.description>Le poids de ce qui aurait pu être - une vie d'amour et d'acceptation - me hante maintenant, laissant un vide rempli de regrets et de remords.</RotR_BoFSlaveMood.stages.burden_of_refusal.description>
+
+<!-- EN: reject my joining -->
+<RotR_BoFSlaveOpinion.stages.reject_my_joining.label>refuser de me rejoindre</RotR_BoFSlaveOpinion.stages.reject_my_joining.label>
+<!-- EN: accept my joining -->
+<RotR_BoFSlaveOpinion.stages.accept_my_joining.label>accepter de me rejoindre</RotR_BoFSlaveOpinion.stages.accept_my_joining.label>
+
+<!-- EN: tensions over newcomer -->
+<RotR_BoFSpecMood.stages.tensions_over_newcomer.label>tensions sur le nouvel arrivant</RotR_BoFSpecMood.stages.tensions_over_newcomer.label>
+<!-- EN: I just hope that former slave won't disrupt the harmony of our colony. -->
+<RotR_BoFSpecMood.stages.tensions_over_newcomer.description>J'espère seulement que cet ancien esclave ne perturbera pas l'harmonie de notre colonie.</RotR_BoFSpecMood.stages.tensions_over_newcomer.description>
+<!-- EN: new bonds of unity -->
+<RotR_BoFSpecMood.stages.new_bonds_of_unity.label>nouveaux liens d'union</RotR_BoFSpecMood.stages.new_bonds_of_unity.label>
+<!-- EN: Seeing newcomer find freedom and love among us really warms my heart. -->
+<RotR_BoFSpecMood.stages.new_bonds_of_unity.description>Voir un nouvel arrivant trouver la liberté et l'amour parmi nous me fait chaud au cœur.</RotR_BoFSpecMood.stages.new_bonds_of_unity.description>
+<!-- EN: vindicated skepticism -->
+<RotR_BoFSpecMood.stages.vindicated_skepticism.label>scepticisme justifié</RotR_BoFSpecMood.stages.vindicated_skepticism.label>
+<!-- EN: It might be harsh, but our colony's stability and security come first. Their situation, while unfortunate, is a necessary stance to maintain order and prioritize our collective well-being. -->
+<RotR_BoFSpecMood.stages.vindicated_skepticism.description>C'est peut-être dur, mais la stabilité et la sécurité de notre colonie passent avant tout. Leur situation, bien que malheureuse, est nécessaire pour maintenir l'ordre et donner la priorité à notre bien-être collectif.</RotR_BoFSpecMood.stages.vindicated_skepticism.description>
+<!-- EN: compassionate regret -->
+<RotR_BoFSpecMood.stages.compassionate_regret.label>regret compatissant</RotR_BoFSpecMood.stages.compassionate_regret.label>
+<!-- EN: It's a real shame they couldn't officially join together here. Their love deserved a chance, and it's a pity we couldn't give it to them. -->
+<RotR_BoFSpecMood.stages.compassionate_regret.description>Il est vraiment dommage qu'ils n'aient pas pu s'unir officiellement ici. Leur amour méritait une chance, et il est dommage que nous ne puissions pas la leur donner.</RotR_BoFSpecMood.stages.compassionate_regret.description>
+
+<!-- EN: ask slave lover to join -->
+<RotR_BoFSpecOpinion.stages.ask_slave_lover_to_join-0.label>demander à l'amoureux de l'esclave de nous rejoindre</RotR_BoFSpecOpinion.stages.ask_slave_lover_to_join-0.label>
+<!-- EN: ask slave lover to join -->
+<RotR_BoFSpecOpinion.stages.ask_slave_lover_to_join-1.label>demander à l'amoureux de l'esclave de nous rejoindre</RotR_BoFSpecOpinion.stages.ask_slave_lover_to_join-1.label>
+
+
+<!-- EN: what if -->
+<RotR_CrushIgnoredMood.stages.what_if.label>et si</RotR_CrushIgnoredMood.stages.what_if.label>
+<!-- EN: what if.... -->
+<RotR_CrushIgnoredMood.stages.what_if.description>Et si....</RotR_CrushIgnoredMood.stages.what_if.description>
+
+
+<!-- EN: hopeful marriage -->
+<RotR_DMBetrothedMood.stages.hopeful_marriage.label>mariage plein d'espoir</RotR_DMBetrothedMood.stages.hopeful_marriage.label>
+<!-- EN: This could be the beginning of a beautiful partnership, both personally and for our communities. -->
+<RotR_DMBetrothedMood.stages.hopeful_marriage.description>Ce pourrait être le début d'un beau partenariat, tant sur le plan personnel que pour nos communautés.</RotR_DMBetrothedMood.stages.hopeful_marriage.description>
+<!-- EN: diplomatic marriage -->
+<RotR_DMBetrothedMood.stages.diplomatic_marriage.label>mariage diplomatique</RotR_DMBetrothedMood.stages.diplomatic_marriage.label>
+<!-- EN: I know this marriage is more about diplomacy than love. It's a responsibility I'm ready to take on. -->
+<RotR_DMBetrothedMood.stages.diplomatic_marriage.description>Je sais que ce mariage est plus une affaire de diplomatie que d'amour. C'est une responsabilité que je suis prêt à assumer.</RotR_DMBetrothedMood.stages.diplomatic_marriage.description>
+<!-- EN: bittersweet marriage -->
+<RotR_DMBetrothedMood.stages.bittersweet_marriage.label>mariage doux-amer</RotR_DMBetrothedMood.stages.bittersweet_marriage.label>
+<!-- EN: It's strange to think that my marriage could mean so much more than just my personal happiness. -->
+<RotR_DMBetrothedMood.stages.bittersweet_marriage.description>Il est étrange de penser que mon mariage pourrait signifier bien plus que mon bonheur personnel.</RotR_DMBetrothedMood.stages.bittersweet_marriage.description>
+<!-- EN: overwhelming marriage -->
+<RotR_DMBetrothedMood.stages.overwhelming_marriage.label>mariage écrasant</RotR_DMBetrothedMood.stages.overwhelming_marriage.label>
+<!-- EN: This marriage feels like a sacrifice of my personal happiness for the colony's gain. The weight of the colony's expectations on my shoulders is overwhelming.  -->
+<RotR_DMBetrothedMood.stages.overwhelming_marriage.description>Ce mariage ressemble à un sacrifice de mon bonheur personnel au profit de la colonie. Le poids des attentes de ma colonie sur mes épaules est écrasant.</RotR_DMBetrothedMood.stages.overwhelming_marriage.description>
+<!-- EN: terrifying marriage -->
+<RotR_DMBetrothedMood.stages.terrifying_marriage.label>mariage terrifiant</RotR_DMBetrothedMood.stages.terrifying_marriage.label>
+<!-- EN: What if we're completely incompatible? The thought of spending my life with someone I might not even like, let alone love, is terrifying. -->
+<RotR_DMBetrothedMood.stages.terrifying_marriage.description>Et si nous étions complètement incompatibles ? L'idée de passer ma vie avec quelqu'un que je n'apprécie peut-être même pas, et encore moins que j'aime, est terrifiante.</RotR_DMBetrothedMood.stages.terrifying_marriage.description>
+
+<!-- EN: hopeful marriage -->
+<RotR_DMSuitorMood.stages.hopeful_marriage.label>mariage plein d'espoir</RotR_DMSuitorMood.stages.hopeful_marriage.label>
+<!-- EN: I hope my presence here will be a bridge between our peoples. -->
+<RotR_DMSuitorMood.stages.hopeful_marriage.description>J'espère que ma présence ici sera un pont entre nos peuples.</RotR_DMSuitorMood.stages.hopeful_marriage.description>
+<!-- EN: diplomatic marriage -->
+<RotR_DMSuitorMood.stages.diplomatic_marriage.label>mariage diplomatique</RotR_DMSuitorMood.stages.diplomatic_marriage.label>
+<!-- EN: I've left everything I know behind, but I'm determined to make this work. This marriage isn't just about me; it's about our future together. -->
+<RotR_DMSuitorMood.stages.diplomatic_marriage.description>J'ai laissé derrière moi tout ce que je connaissais, mais je suis déterminée à faire en sorte que ça marche. Ce mariage ne concerne pas que moi ; il s'agit de notre avenir à tous les deux.</RotR_DMSuitorMood.stages.diplomatic_marriage.description>
+<!-- EN: weight of expectation -->
+<RotR_DMSuitorMood.stages.weight_of_expectation.label>poids des attentes</RotR_DMSuitorMood.stages.weight_of_expectation.label>
+<!-- EN: I can feel the eyes of my new community on me, weighing me with their expectations. It's a lot to bear, but I'm committed to proving myself worthy of their trust. -->
+<RotR_DMSuitorMood.stages.weight_of_expectation.description>Je sens les yeux de ma nouvelle communauté posés sur moi, pesant leurs attentes. C'est lourd à porter, mais je m'engage à me montrer digne de leur confiance.</RotR_DMSuitorMood.stages.weight_of_expectation.description>
+<!-- EN: isolating marriage -->
+<RotR_DMSuitorMood.stages.isolating_marriage.label>mariage isolant</RotR_DMSuitorMood.stages.isolating_marriage.label>
+<!-- EN: Stepping into this colony, knowing no one but bound to someone by marriage, is isolating. I fear I'll always be seen as an outsider, never truly belonging. -->
+<RotR_DMSuitorMood.stages.isolating_marriage.description>Entrer dans cette colonie, ne connaître personne mais être liée à quelqu'un par le mariage, c'est s'isoler. Je crains d'être toujours perçue comme un étranger, de ne jamais vraiment appartenir à leur communauté.</RotR_DMSuitorMood.stages.isolating_marriage.description>
+<!-- EN: terrifying marriage -->
+<RotR_DMSuitorMood.stages.terrifying_marriage.label>mariage terrifiant</RotR_DMSuitorMood.stages.terrifying_marriage.label>
+<!-- EN: I sometimes catch myself wondering if this was all a mistake. This marriage unroot my life. -->
+<RotR_DMSuitorMood.stages.terrifying_marriage.description>Je me demande parfois si tout cela n'était pas une erreur. Ce mariage a déraciné ma vie.</RotR_DMSuitorMood.stages.terrifying_marriage.description>
+
+
+<!-- EN: prideful marriage -->
+<RotR_DMABetrothedMood.stages.prideful_marriage.label>mariage fier</RotR_DMABetrothedMood.stages.prideful_marriage.label>
+<!-- EN: Leaving my colony for this marriage is a significant sacrifice, but I'm proud to be chosen for this role, knowing I'm contributing to a greater good. -->
+<RotR_DMABetrothedMood.stages.prideful_marriage.description>Quitter ma colonie pour ce mariage est un sacrifice important, mais je suis fière d'avoir été choisie pour ce rôle, sachant que je contribue à un bien plus grand.</RotR_DMABetrothedMood.stages.prideful_marriage.description>
+<!-- EN: exciting marriage -->
+<RotR_DMABetrothedMood.stages.exciting_marriage.label>mariage excitant</RotR_DMABetrothedMood.stages.exciting_marriage.label>
+<!-- EN: This marriage is a step into the unknown, but I'm filled with excitement at the prospect of starting anew. -->
+<RotR_DMABetrothedMood.stages.exciting_marriage.description>Ce mariage est un pas vers l'inconnu, mais la perspective d'un nouveau départ me remplit d'excitation.</RotR_DMABetrothedMood.stages.exciting_marriage.description>
+<!-- EN: marriage apprehension -->
+<RotR_DMABetrothedMood.stages.marriage_apprehension.label>appréhension du mariage</RotR_DMABetrothedMood.stages.marriage_apprehension.label>
+<!-- EN: What awaits me beyond our borders? Can I find my place in a new community, bound by marriage to someone I've never met? -->
+<RotR_DMABetrothedMood.stages.marriage_apprehension.description>Qu'est-ce qui m'attend au-delà de nos frontières ? Puis-je trouver ma place dans une nouvelle communauté, liée par le mariage à quelqu'un que je n'ai jamais rencontré ?</RotR_DMABetrothedMood.stages.marriage_apprehension.description>
+<!-- EN: marriage duty -->
+<RotR_DMABetrothedMood.stages.marriage_duty.label>mariage obligatoire</RotR_DMABetrothedMood.stages.marriage_duty.label>
+<!-- EN: I know this marriage is for the greater good of our colony, but it's hard not to feel like I'm being sacrificed. I'm proud to serve our people, yet I can't shake off the feeling of loss. -->
+<RotR_DMABetrothedMood.stages.marriage_duty.description>Je sais que ce mariage est pour le plus grand bien de notre colonie, mais il est difficile de ne pas avoir l'impression d'être sacrifiée. Je suis fière de servir notre peuple, mais je n'arrive pas à me débarrasser de ce sentiment de perte.</RotR_DMABetrothedMood.stages.marriage_duty.description>
+<!-- EN: hurtful marriage -->
+<RotR_DMABetrothedMood.stages.hurtful_marriage.label>mariage douloureux</RotR_DMABetrothedMood.stages.hurtful_marriage.label>
+<!-- EN: Leaving my friends and family behind is tearing me apart. How can I say goodbye to those I love for a marriage that feels more like a political strategy than a personal choice? -->
+<RotR_DMABetrothedMood.stages.hurtful_marriage.description>Laisser mes amis et ma famille derrière moi me déchire. Comment puis-je dire adieu à ceux que j'aime pour un mariage qui ressemble plus à une stratégie politique qu'à un choix personnel ?</RotR_DMABetrothedMood.stages.hurtful_marriage.description>
+
+
+<!-- EN: remarried to {0} -->
+<RotR_ReMarried.stages.remarried_to.label>remarié{PAWN_gender ? : e} avec {0}</RotR_ReMarried.stages.remarried_to.label>
+<!-- EN: All the past pain seems small compared to what we've overcome together. -->
+<RotR_ReMarried.stages.remarried_to.description>Toutes les souffrances du passé semblent minimes par rapport à ce que nous avons surmonté ensemble.</RotR_ReMarried.stages.remarried_to.description>
+
+<!-- EN: remarriage -->
+<RotR_ReMarryWith.stages.remarriage.label>remariage</RotR_ReMarryWith.stages.remarriage.label>
+<!-- EN: I respect and love {0} more than ever. -->
+<RotR_ReMarryWith.stages.remarriage.description>Je respecte et j'aime {0} plus que jamais.</RotR_ReMarryWith.stages.remarriage.description>
+
+
+<!-- EN: trade refused -->
+<RotR_KTRefusedMood.stages.trade_refused.label>transaction refusée</RotR_KTRefusedMood.stages.trade_refused.label>
+<!-- EN: What to do now... -->
+<RotR_KTRefusedMood.stages.trade_refused.description>Que faire maintenant...</RotR_KTRefusedMood.stages.trade_refused.description>
+
+<!-- EN: trade resolved -->
+<RotR_KTTradedMood.stages.trade_resolved.label>transaction conclue</RotR_KTTradedMood.stages.trade_resolved.label>
+<!-- EN: Hope is ours at last, though at a steep price. -->
+<RotR_KTTradedMood.stages.trade_resolved.description>L'espoir est enfin permis, mais le prix à payer est élevé.</RotR_KTTradedMood.stages.trade_resolved.description>
+
+
+<!-- EN: a fleeting haven -->
+<RotR_OLHostedMood.stages.a_fleeting_haven.label>un havre éphémère</RotR_OLHostedMood.stages.a_fleeting_haven.label>
+<!-- EN: This temporary refuge offers us a rare moment of peace and safety. It's a bittersweet feeling, knowing we must leave soon. -->
+<RotR_OLHostedMood.stages.a_fleeting_haven.description>Ce refuge temporaire nous offre un rare moment de paix et de sécurité. C'est un sentiment doux-amer de savoir que nous devrons bientôt partir.</RotR_OLHostedMood.stages.a_fleeting_haven.description>
+
+<!-- EN: open arms -->
+<RotR_OLRecruitedMood.stages.open_arms.label>bras ouverts</RotR_OLRecruitedMood.stages.open_arms.label>
+<!-- EN: This colony, this sanctuary, is where our past sorrows can finally rest. -->
+<RotR_OLRecruitedMood.stages.open_arms.description>Cette colonie, ce sanctuaire, est l'endroit où nos peines passées peuvent enfin reposer.</RotR_OLRecruitedMood.stages.open_arms.description>
+
+<!-- EN: turned away -->
+<RotR_OLRejectedMood.stages.turned_away.label>refusé</RotR_OLRejectedMood.stages.turned_away.label>
+<!-- EN: Standing at the closed gates, the rejection stings sharply, a familiar echo of our journey's solitude. -->
+<RotR_OLRejectedMood.stages.turned_away.description>Devant les grilles fermées, le rejet nous pique au vif, écho familier de la solitude de notre voyage.</RotR_OLRejectedMood.stages.turned_away.description>
+
+
+<!-- EN: reunion with {LOVER_nameDef} -->
+<RomanceOnTheRim_ReunionMood.stages.reunion_with.label>retrouvailles</RomanceOnTheRim_ReunionMood.stages.reunion_with.label>
+<!-- EN: It's been a while but I reunited with {LOVER_objective}. How wonderful! -->
+<RomanceOnTheRim_ReunionMood.stages.reunion_with.description>Cela fait un moment mais je retrouve enfin mon amoureu{PAWN_gender ? x : se }. Merci mon Dieu.</RomanceOnTheRim_ReunionMood.stages.reunion_with.description>
+<!-- EN: awkward reunion with {LOVER_nameDef} -->
+<RomanceOnTheRim_ReunionMood.stages.awkward_reunion_with.label>retrouvailles gênantes</RomanceOnTheRim_ReunionMood.stages.awkward_reunion_with.label>
+<!-- EN: I hate seeing this guy, again. -->
+<RomanceOnTheRim_ReunionMood.stages.awkward_reunion_with.description>Je déteste voir ce type.</RomanceOnTheRim_ReunionMood.stages.awkward_reunion_with.description>
+
+<!-- EN: {LOVER_nameDef} recovered -->
+<RotR_LoverRecovered.stages.recovered-0.label>{LOVER_nameDef} s'est rétabli{LOVER_gender ? : e }</RotR_LoverRecovered.stages.recovered-0.label>
+<!-- EN: Thank goodness {LOVER_pronoun} is feeling better. -->
+<RotR_LoverRecovered.stages.recovered-0.description>Dieu merci, {LOVER_pronoun} va mieux.</RotR_LoverRecovered.stages.recovered-0.description>
+<!-- EN: {LOVER_nameDef} recovered -->
+<RotR_LoverRecovered.stages.recovered-1.label>{LOVER_nameDef} s'est rétabli{LOVER_gender ? : e }</RotR_LoverRecovered.stages.recovered-1.label>
+<!-- EN: I was so scared of losing {LOVER_objective}, but now everything feels right. -->
+<RotR_LoverRecovered.stages.recovered-1.description>J'avais tellement peur de {LOVER_gender ? le : la } perdre, mais maintenant tout va bien.</RotR_LoverRecovered.stages.recovered-1.description>
+
+<!-- EN: {LOVER_nameDef} back home -->
+<RotR_LoverResurrected.stages.back_home.label>{LOVER_nameDef} de retour à la maison</RotR_LoverResurrected.stages.back_home.label>
+<!-- EN: I thought I'd lost {LOVER_objective} forever. -->
+<RotR_LoverResurrected.stages.back_home.description>Je pensais l'avoir perdu{LOVER_gender ? : e } pour toujours.</RotR_LoverResurrected.stages.back_home.description>
+
+<!-- EN: argued with {LOVER_nameDef} -->
+<RotR_Mood_Argument.stages.argued_with.label>dispute avec mon amoureu{PAWN_gender ? x : se}</RotR_Mood_Argument.stages.argued_with.label>
+<!-- EN: We just can't seem to see eye to eye. It feels like we're stuck in a loop of frustration. -->
+<RotR_Mood_Argument.stages.argued_with.description>Nous n'arrivons pas à nous entendre. Nous avons l'impression d'être bloqués dans une boucle de frustration.</RotR_Mood_Argument.stages.argued_with.description>
+
+<!-- EN: quarreled with {LOVER_nameDef} -->
+<RotR_Mood_Quarrel.stages.quarreled_with.label>querelle avec mon amoureu{PAWN_gender ? x : se}</RotR_Mood_Quarrel.stages.quarreled_with.label>
+<!-- EN: After that emotional rollercoaster, I'm just exhausted. Is this what our future looks like? -->
+<RotR_Mood_Quarrel.stages.quarreled_with.description>Après ces montagnes russes émotionnelles, je suis tout simplement épuisée. C'est à cela que ressemble notre avenir ?</RotR_Mood_Quarrel.stages.quarreled_with.description>
+
+<!-- EN: back from death -->
+<RotR_Resurrected.stages.back_from_death.label>revenu de la mort</RotR_Resurrected.stages.back_from_death.label>
+<!-- EN: Good to see you again. -->
+<RotR_Resurrected.stages.back_from_death.description>Je suis heureux de te revoir.</RotR_Resurrected.stages.back_from_death.description>
+
+
+<!-- EN: kiss -->
+<RomanceOnTheRim_CommonKiss.stages.kiss.label>embrasser</RomanceOnTheRim_CommonKiss.stages.kiss.label>
+
+<!-- EN: Kiss -->
+<RomanceOnTheRim_CommonKissMood.stages.Kiss.label>embrassé</RomanceOnTheRim_CommonKissMood.stages.Kiss.label>
+<!-- EN: A sweet kiss, I love it. -->
+<RomanceOnTheRim_CommonKissMood.stages.Kiss.description>Un doux baiser, j'adore.</RomanceOnTheRim_CommonKissMood.stages.Kiss.description>
+
+<!-- EN: get joy together -->
+<RomanceOnTheRim_GetJoyTogether.stages.get_joy_together.label>se faire plaisir ensemble</RomanceOnTheRim_GetJoyTogether.stages.get_joy_together.label>
+
+<!-- EN: enjoy musical performance -->
+<RomanceOnTheRim_MusicalPerformance.stages.enjoy_musical_performance.label>profiter d'un spectacle musical</RomanceOnTheRim_MusicalPerformance.stages.enjoy_musical_performance.label>
+
+<!-- EN: pillow talk -->
+<RomanceOnTheRim_PillowTalk.stages.pillow_talk.label>conversation sur l'oreiller</RomanceOnTheRim_PillowTalk.stages.pillow_talk.label>
+
+<!-- EN: romantic kiss -->
+<RomanceOnTheRim_RomanticKiss.stages.romantic_kiss.label>baiser romantique</RomanceOnTheRim_RomanticKiss.stages.romantic_kiss.label>
+
+<!-- EN: Romantic kiss -->
+<RomanceOnTheRim_RomanticKissMood.stages.Romantic_kiss.label>baiser romantique</RomanceOnTheRim_RomanticKissMood.stages.Romantic_kiss.label>
+<!-- EN: Warm, fuzzy and dazed, who could ask for anything more? -->
+<RomanceOnTheRim_RomanticKissMood.stages.Romantic_kiss.description>Chaleureux, doux et sensuel, que demander de plus ?</RomanceOnTheRim_RomanticKissMood.stages.Romantic_kiss.description>
+
+<!-- EN: skygaze together -->
+<RomanceOnTheRim_SkygazeTogether.stages.skygaze_together.label>admirer le ciel ensemble</RomanceOnTheRim_SkygazeTogether.stages.skygaze_together.label>
+
+<!-- EN: arguement -->
+<RotR_Memory_Argument.stages.arguement.label>dispute</RotR_Memory_Argument.stages.arguement.label>
+
+<!-- EN: quarrel -->
+<RotR_Memory_Quarrel.stages.quarrel.label>querelle</RotR_Memory_Quarrel.stages.quarrel.label>
+
+<!-- EN: read together -->
+<RotR_Memory_ReadTogether.stages.read_together.label>lire ensemble</RotR_Memory_ReadTogether.stages.read_together.label>
+
+<!-- EN: share reading -->
+<RotR_Memory_SharedReading.stages.share_reading.label>partage sa lecture</RotR_Memory_SharedReading.stages.share_reading.label>
+
+<!-- EN: snowball fight -->
+<RotR_Memory_SnowballFight.stages.snowball_fight.label>bataille de boules de neige</RotR_Memory_SnowballFight.stages.snowball_fight.label>
+
+<!-- EN: stroll together -->
+<RotR_Memory_StrollTogether.stages.stroll_together.label>se promener ensemble</RotR_Memory_StrollTogether.stages.stroll_together.label>
+
+<!-- EN: swim together -->
+<RotR_Memory_SwimTogether.stages.swim_together.label>nager ensemble</RotR_Memory_SwimTogether.stages.swim_together.label>
+
+
+<!-- EN: nostalgia for {LOVER_nameDef} -->
+<RomanceOnTheRim_MissingLover.stages.nostalgia_for.label>nostalgie</RomanceOnTheRim_MissingLover.stages.nostalgia_for.label>
+<!-- EN: It's been a while since I last saw {LOVER_objective}. -->
+<RomanceOnTheRim_MissingLover.stages.nostalgia_for.description>Cela fait longtemps que je ne n'ai pas vu mon amoureu{0_gender ? x : se }.</RomanceOnTheRim_MissingLover.stages.nostalgia_for.description>
+<!-- EN: longing for {LOVER_nameDef} -->
+<RomanceOnTheRim_MissingLover.stages.longing_for.label>désir</RomanceOnTheRim_MissingLover.stages.longing_for.label>
+<!-- EN: I miss {LOVER_objective} so badly. -->
+<RomanceOnTheRim_MissingLover.stages.longing_for.description>Mon amoureu{0_gender ? x : se } me manque tellement.</RomanceOnTheRim_MissingLover.stages.longing_for.description>
+<!-- EN: yearning for {LOVER_nameDef} -->
+<RomanceOnTheRim_MissingLover.stages.yearning_for.label>attente</RomanceOnTheRim_MissingLover.stages.yearning_for.label>
+<!-- EN: I will wait for {LOVER_objective} to come home. -->
+<RomanceOnTheRim_MissingLover.stages.yearning_for.description>J'attendrai que mon amoureu{0_gender ? x : se } rentre à la maison.</RomanceOnTheRim_MissingLover.stages.yearning_for.description>
+
+<!-- EN: romance need dissatisfied -->
+<RomanceOnTheRim_Thought_RomanceNeedLevel.stages.romance_need_dissatisfied.label>romance insatisfaite</RomanceOnTheRim_Thought_RomanceNeedLevel.stages.romance_need_dissatisfied.label>
+<!-- EN: I'm yearning for some interactions with my lover. -->
+<RomanceOnTheRim_Thought_RomanceNeedLevel.stages.romance_need_dissatisfied.description>J'aspire à des interactions avec mon amoureu{0_gender ? se : x }.</RomanceOnTheRim_Thought_RomanceNeedLevel.stages.romance_need_dissatisfied.description>
+<!-- EN: romance need satisfied -->
+<RomanceOnTheRim_Thought_RomanceNeedLevel.stages.romance_need_satisfied.label>romance satisfaite</RomanceOnTheRim_Thought_RomanceNeedLevel.stages.romance_need_satisfied.label>
+<!-- EN: Love is my fortune. -->
+<RomanceOnTheRim_Thought_RomanceNeedLevel.stages.romance_need_satisfied.description>L'amour est ma richesse.</RomanceOnTheRim_Thought_RomanceNeedLevel.stages.romance_need_satisfied.description>
+
+<!-- EN: minor concern about {LOVER_nameDef} -->
+<RomanceOnTheRim_WorryAboutLoversHealth.stages.minor_concern_about.label>préoccupé pour ma moitié</RomanceOnTheRim_WorryAboutLoversHealth.stages.minor_concern_about.label>
+<!-- EN: {LOVER_nameDef} is sick. I hope {LOVER_pronoun} can recover soon. -->
+<RomanceOnTheRim_WorryAboutLoversHealth.stages.minor_concern_about.description>Mon amoureu{PAWN_gender ? x : se } est malade.</RomanceOnTheRim_WorryAboutLoversHealth.stages.minor_concern_about.description>
+<!-- EN: serious concern about {LOVER_nameDef} -->
+<RomanceOnTheRim_WorryAboutLoversHealth.stages.serious_concern_about.label>inquiet pour ma moitié</RomanceOnTheRim_WorryAboutLoversHealth.stages.serious_concern_about.label>
+<!-- EN: {LOVER_nameDef} is sick. {LOVER_pronoun} will be fine, right? -->
+<RomanceOnTheRim_WorryAboutLoversHealth.stages.serious_concern_about.description>Mon amoureu{PAWN_gender ? x : se } est malade. J'espère qu'{PAWN_gender ? il : elle } pourra se rétablir rapidement.</RomanceOnTheRim_WorryAboutLoversHealth.stages.serious_concern_about.description>
+
+
+<!-- EN: estranged -->
+<RomanceOnTheRim_Estrange.stages.estranged.label>éloigné</RomanceOnTheRim_Estrange.stages.estranged.label>
+
+
+</LanguageData>

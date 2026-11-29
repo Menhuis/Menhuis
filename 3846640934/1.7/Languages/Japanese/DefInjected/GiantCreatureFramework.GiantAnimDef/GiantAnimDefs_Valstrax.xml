@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Anim_Valstrax_Idle.label>バルファルク待機</GCF_Anim_Valstrax_Idle.label>
+  <GCF_Anim_Valstrax_Walk.label>バルファルク歩行</GCF_Anim_Valstrax_Walk.label>
+  <GCF_Anim_Valstrax_Run.label>バルファルク疾走</GCF_Anim_Valstrax_Run.label>
+  <GCF_Anim_Valstrax_TurnLeft.label>バルファルク左旋回</GCF_Anim_Valstrax_TurnLeft.label>
+  <GCF_Anim_Valstrax_TurnRight.label>バルファルク右旋回</GCF_Anim_Valstrax_TurnRight.label>
+  <GCF_Anim_Valstrax_FlyMove.label>バルファルク超音速飛行</GCF_Anim_Valstrax_FlyMove.label>
+  <GCF_Anim_Valstrax_Takeoff.label>バルファルク噴気離陸</GCF_Anim_Valstrax_Takeoff.label>
+  <GCF_Anim_Valstrax_Land.label>バルファルク着陸</GCF_Anim_Valstrax_Land.label>
+  <GCF_Anim_Valstrax_DragonIntake.label>バルファルク龍気吸引</GCF_Anim_Valstrax_DragonIntake.label>
+  <GCF_Anim_Valstrax_JetSpinSlash.label>バルファルク回転翼薙ぎ払い</GCF_Anim_Valstrax_JetSpinSlash.label>
+  <GCF_Anim_Valstrax_DragonCannon.label>バルファルク龍気砲</GCF_Anim_Valstrax_DragonCannon.label>
+  <GCF_Anim_Valstrax_JetWingThrust.label>バルファルクジェット突進</GCF_Anim_Valstrax_JetWingThrust.label>
+  <GCF_Anim_Valstrax_CometAmbush.label>バルファルク彗星</GCF_Anim_Valstrax_CometAmbush.label>
+  <GCF_Anim_Valstrax_SkyDiveSlam.label>バルファルク滑空急降下・翼槍強襲</GCF_Anim_Valstrax_SkyDiveSlam.label>
+  <GCF_Anim_Valstrax_FierceBite.label>バルファルク噛みつき</GCF_Anim_Valstrax_FierceBite.label>
+  <GCF_Anim_Valstrax_ClawSlashLeft.label>バルファルク左前脚ひっかき</GCF_Anim_Valstrax_ClawSlashLeft.label>
+  <GCF_Anim_Valstrax_ClawSlashRight.label>バルファルク右前脚ひっかき</GCF_Anim_Valstrax_ClawSlashRight.label>
+  <GCF_Anim_Valstrax_WingClawSlashLeft.label>バルファルク左槍翼なぎ払い</GCF_Anim_Valstrax_WingClawSlashLeft.label>
+  <GCF_Anim_Valstrax_WingClawSlashRight.label>バルファルク右槍翼なぎ払い</GCF_Anim_Valstrax_WingClawSlashRight.label>
+  <GCF_Anim_Valstrax_TailSpearSweep.label>バルファルク尻尾なぎ払い</GCF_Anim_Valstrax_TailSpearSweep.label>
+  <GCF_Anim_Valstrax_Downed.label>バルファルク転倒ダウン</GCF_Anim_Valstrax_Downed.label>
+  <GCF_Anim_Valstrax_Death.label>バルファルク討伐崩落</GCF_Anim_Valstrax_Death.label>
+</LanguageData>

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<HC_WonSlotMachineGame.stages.won_a_game_of_slots.label>a gagné à la machine à sous</HC_WonSlotMachineGame.stages.won_a_game_of_slots.label>
+<HC_WonSlotMachineGame.stages.won_a_game_of_slots.description>J'ai eu de la chance à la machine à sous !</HC_WonSlotMachineGame.stages.won_a_game_of_slots.description>
+
+<HC_WonSlotMachineGameBig.stages.won_a_big_jackpot.label>a gagné un gros jackpot</HC_WonSlotMachineGameBig.stages.won_a_big_jackpot.label>
+<HC_WonSlotMachineGameBig.stages.won_a_big_jackpot.description>J'ai eu une chance à la machine à sous !</HC_WonSlotMachineGameBig.stages.won_a_big_jackpot.description>
+
+
+</LanguageData>

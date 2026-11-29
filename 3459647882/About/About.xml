@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Auto-Cast Specialist Commands</name>
+	<author>Linnun</author>
+	<supportedVersions>
+		<li>1.5</li>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<packageId>Linnun.AutoCastSpecialistCommands</packageId>
+	<description>Do you always forget to use the Command abilities on your Specialists to boost the productivity of certain tasks? Then this mod got you covered!
+
+Auto-Casting for each Command ability can be toggled by right clicking the ability gizmo, or in the mod settings.
+    </description>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2009463077</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>Ludeon.RimWorld.Ideology</packageId>
+			<displayName>Ideology</displayName>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Royalty</li>
+		<li>Ludeon.RimWorld.Ideology</li>
+		<li>Ludeon.RimWorld.Biotech</li>
+		<li>Ludeon.RimWorld.Anomaly</li>
+		<li>Ludeon.RimWorld.Odyssey</li>
+		<li>brrainz.harmony</li>
+		<li>PeteTimesSix.ResearchReinvented</li>
+		<li>SierraOnline.AdvCannibal</li>
+		<li>SierraOnline.VoidSpecialist</li>
+		<li>VanillaExpanded.VMemesE</li>
+	</loadAfter>
+</ModMetaData>

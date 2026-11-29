@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Vending machine -->
+<HospitalitySpa_VendingMachine>Distributeur automatique</HospitalitySpa_VendingMachine>
+<!-- EN: Contains: -->
+<HospitalitySpa_VendingMachineContains>Contient : </HospitalitySpa_VendingMachineContains>
+<!-- EN: Lifetime earnings: -->
+<HospitalitySpa_VendingMachineTotal>Total des gains : </HospitalitySpa_VendingMachineTotal>
+<!-- EN: Allow guests to use this facility. -->
+<HospitalitySpa_VendingMachineToggleDesc>Permettre aux invités d'utiliser cette machine.</HospitalitySpa_VendingMachineToggleDesc>
+<!-- pricing -->
+<!-- EN: Set entry fee -->
+<HospitalitySpa_SetPricing>Prix d'entrée</HospitalitySpa_SetPricing>
+<!-- EN: Free entry -->
+<HospitalitySpa_Free>Gratuite</HospitalitySpa_Free>
+<!-- EN: Low entry fee -->
+<HospitalitySpa_Low>Faible</HospitalitySpa_Low>
+<!-- EN: Default entry fee -->
+<HospitalitySpa_Medium>Par défaut</HospitalitySpa_Medium>
+<!-- EN: High entry fee -->
+<HospitalitySpa_High>Élevée</HospitalitySpa_High>
+<!-- EN: Collect money at the facilities after X hours -->
+<HospitalitySpa_EmptyAfterHours>Encaisser l'argent des machines après X heures</HospitalitySpa_EmptyAfterHours>
+<!-- EN: If money at the facilities has not been collected after this number of hours, somebody will need to come and do it. -->
+<HospitalitySpa_EmptyAfterHoursTooltip>Si l'argent n'a pas été vidé après ce nombre d'heures, quelqu'un devra venir le faire.</HospitalitySpa_EmptyAfterHoursTooltip>
+
+
+</LanguageData>

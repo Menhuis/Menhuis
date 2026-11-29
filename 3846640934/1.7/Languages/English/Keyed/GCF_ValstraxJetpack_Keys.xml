@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxJetpack_FailEmpty>Insufficient chemfuel in dragonheart jetpack (requires at least {0} chemfuel to launch).</GCF_ValstraxJetpack_FailEmpty>
+  <GCF_ValstraxJetpack_FailJumpFuel>Insufficient chemfuel: dragon jet jump requires {0} chemfuel ({1} remaining).</GCF_ValstraxJetpack_FailJumpFuel>
+  <GCF_ValstraxJetpack_FailThickRoof>Blocked by overhead mountain rock.</GCF_ValstraxJetpack_FailThickRoof>
+  <GCF_ValstraxJetpack_FailSameTile>Cannot launch world flight to the current tile.</GCF_ValstraxJetpack_FailSameTile>
+  <GCF_ValstraxJetpack_BeyondRange>Beyond current chemfuel range (max {0} tiles)</GCF_ValstraxJetpack_BeyondRange>
+  <GCF_ValstraxJetpack_TargetReadout>{0} tiles ({1} / {2} chemfuel)</GCF_ValstraxJetpack_TargetReadout>
+  <GCF_ValstraxJetpack_FailInvalidDest>Invalid destination tile.</GCF_ValstraxJetpack_FailInvalidDest>
+  <GCF_ValstraxJetpack_FailImpassable>Destination tile is impassable and has no accessible site.</GCF_ValstraxJetpack_FailImpassable>
+  <GCF_ValstraxJetpack_FailNoFuel>Insufficient chemfuel: flight requires {0} chemfuel, only {1} remaining.</GCF_ValstraxJetpack_FailNoFuel>
+  <GCF_ValstraxJetpack_Launched>{0} ignited the dragonheart jetpack and blasted skyward like a crimson comet! ({1} chemfuel used)</GCF_ValstraxJetpack_Launched>
+  <GCF_ValstraxJetpack_Landed>Dragonheart jetpack flyer has touched down.</GCF_ValstraxJetpack_Landed>
+  <GCF_ValstraxJetpack_ArrivedWaiting>Arrived above the destination.</GCF_ValstraxJetpack_ArrivedWaiting>
+  <GCF_ValstraxJetpack_ArrivedCaravan>Dragonheart jetpack flyer has landed and formed a caravan.</GCF_ValstraxJetpack_ArrivedCaravan>
+  <GCF_ValstraxJetpack_EnterMap>Enter map and land</GCF_ValstraxJetpack_EnterMap>
+  <GCF_ValstraxJetpack_EnterMapDesc>Descend onto the local map at this tile.</GCF_ValstraxJetpack_EnterMapDesc>
+  <GCF_ValstraxJetpack_FormCaravan>Form caravan</GCF_ValstraxJetpack_FormCaravan>
+  <GCF_ValstraxJetpack_FormCaravanDesc>Form a caravan at this tile.</GCF_ValstraxJetpack_FormCaravanDesc>
+  <GCF_ValstraxJetpack_LandingSpotBlocked>Landing spot is blocked or beneath overhead mountain rock.</GCF_ValstraxJetpack_LandingSpotBlocked>
+</LanguageData>

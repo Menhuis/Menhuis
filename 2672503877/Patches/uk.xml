@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>British English Translation</li>
+		</mods>
+<match Class="PatchOperationSequence">
+<operations>
+<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName = "MHArmorskin"]/label</xpath>
+				<value>
+				<label>armourskin</label>
+				</value>
+				</li>
+<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName = "MHMegaArmorskin"]/label</xpath>
+				<value>
+				<label>mega armourskin</label>
+				</value>
+				</li>
+				
+				</operations>
+			
+			</match>
+	</Operation>	
+
+	
+</Patch>

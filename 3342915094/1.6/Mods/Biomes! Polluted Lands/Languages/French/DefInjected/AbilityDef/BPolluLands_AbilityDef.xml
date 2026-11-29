@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: carrion -->
+<BMT_CarrionMetabolism.label>TODO</BMT_CarrionMetabolism.label>
+<!-- EN: Can eat rotting corpses to satisfy hunger. -->
+<BMT_CarrionMetabolism.description>TODO</BMT_CarrionMetabolism.description>
+
+
+<!-- EN: psychic shield -->
+<BMT_PsychicCortex.label>TODO</BMT_PsychicCortex.label>
+<!-- EN: Creates a skipshield that lasts for about a day and then disappears. The shield cannot be moved. -->
+<BMT_PsychicCortex.description>TODO</BMT_PsychicCortex.description>
+
+
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ======================= Threats which go wrong =======================-->
+  
+  <IncidentDef>
+    <defName>RaidEnemyGoesWrong</defName>
+    <label>enemy raid</label>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>SometimesRaidsGoWrong.MarvsRandom_RaidEnemy</workerClass>
+    <baseChance>7.4</baseChance>
+    <category>ThreatBig</category>
+    <pointsScaleable>true</pointsScaleable>
+    <tale>Raid</tale>
+  </IncidentDef>
+
+</Defs>

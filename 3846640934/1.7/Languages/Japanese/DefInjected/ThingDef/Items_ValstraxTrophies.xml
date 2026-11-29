@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxSpineShell.label>天彗龍の背尖甲</GCF_ValstraxSpineShell.label>
+  <GCF_ValstraxSpineShell.description>天彗龍の背を守る甲殻。鋭く尖り、鈍く輝くさまは、研ぎ澄まされた刃を思わせる。</GCF_ValstraxSpineShell.description>
+  <GCF_ValstraxLancewing.label>天彗龍の槍翼</GCF_ValstraxLancewing.label>
+  <GCF_ValstraxLancewing.description>天彗龍の翼。千変万化の翼は多くの可動域を持っており、特別な加工技術が要される。</GCF_ValstraxLancewing.description>
+  <GCF_ValstraxCrimsonOrb.label>赫星招く龍氣玉</GCF_ValstraxCrimsonOrb.label>
+  <GCF_ValstraxCrimsonOrb.description>天駆ける凶兆の根源。手にした者は深紅の尾を引く彗星の如く疾駆し、空を断つといわれる。</GCF_ValstraxCrimsonOrb.description>
+  <GCF_ValstraxIntel.label>天彗龍の情報</GCF_ValstraxIntel.label>
+  <GCF_ValstraxIntel.description>天彗龍の焼け焦げた痕跡と赤い軌跡からまとめられた古龍観測記録。雲海の上にそびえる遺群嶺の在処を示している。</GCF_ValstraxIntel.description>
+  <GCF_ValstraxIntel.comps.CompUsable.useLabel>{0_label}を読む</GCF_ValstraxIntel.comps.CompUsable.useLabel>
+</LanguageData>

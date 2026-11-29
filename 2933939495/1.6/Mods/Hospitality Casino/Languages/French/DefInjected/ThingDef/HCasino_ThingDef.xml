@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Rim of Fortune -->
+<HC_SlotMachineBlue.label>Rim of Fortune</HC_SlotMachineBlue.label>
+<!-- EN: High stake slots, default stake is 6$. -->
+<HC_SlotMachineBlue.description>Une machine à sous classique, avec un jackpot progressif infini.</HC_SlotMachineBlue.description>
+
+<!-- EN: Rima Moolah -->
+<HC_SlotMachineGreen.label>Rima Moolah</HC_SlotMachineGreen.label>
+<!-- EN: Medium priced slots, default stake is 4$. -->
+<HC_SlotMachineGreen.description>Une machine à sous classique, avec un jackpot plafonné à 100x la mise.</HC_SlotMachineGreen.description>
+
+<!-- EN: Rim n Reels -->
+<HC_SlotMachineRed.label>Rim n Reels</HC_SlotMachineRed.label>
+<!-- EN: Classic slots, default stake is only 2$, perfect for beginners. -->
+<HC_SlotMachineRed.description>Une machine à sous classique, avec un jackpot plafonné à 10x la mise.</HC_SlotMachineRed.description>
+
+
+<!-- EN: Mote -->
+<Mote_ReelBlurA.label>Mote</Mote_ReelBlurA.label>
+
+<!-- EN: Mote -->
+<Mote_ReelBlurB.label>Mote</Mote_ReelBlurB.label>
+
+<!-- EN: Mote -->
+<Mote_ReelBlurC.label>Mote</Mote_ReelBlurC.label>
+
+<!-- EN: Mote -->
+<Mote_ReelOutcomeBar.label>Mote</Mote_ReelOutcomeBar.label>
+
+<!-- EN: Mote -->
+<Mote_ReelOutcomeFruit.label>Mote</Mote_ReelOutcomeFruit.label>
+
+<!-- EN: Mote -->
+<Mote_ReelOutcomeSeven.label>Mote</Mote_ReelOutcomeSeven.label>
+
+
+</LanguageData>

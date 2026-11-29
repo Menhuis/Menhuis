@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<Therapy.label>conseillent les colons</Therapy.label>
+<Therapy.gerund>thérapie</Therapy.gerund>
+<Therapy.verb>conseiller</Therapy.verb>
+
+<ReceiveTherapy.label>attendre un thérapeute</ReceiveTherapy.label>
+<ReceiveTherapy.gerund>attente du thérapeute</ReceiveTherapy.gerund>
+<ReceiveTherapy.verb>attendre le thérapeute</ReceiveTherapy.verb>
+
+
+</LanguageData>

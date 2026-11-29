@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <QuestScriptDef>
+    <defName>GCF_Quest_ValstraxHunt</defName>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <isRootSpecial>true</isRootSpecial>
+    <autoAccept>false</autoAccept>
+    <expireDaysRange>10</expireDaysRange>
+    <defaultChallengeRating>3</defaultChallengeRating>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName-&gt;Sky Render</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription-&gt;Pub Manager:\nWell, darling, this one will be hairy with a capital H. Your target? It tears through the sky, leaving red trails, and all who see it relay tales of woe and misfortune. In short, it's a Valstrax. Don't let your guard down for a second.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="GiantCreatureFramework.QuestNode_Root_ValstraxHunt" />
+  </QuestScriptDef>
+
+  <QuestScriptDef>
+    <defName>GCF_Quest_RuinedPinnacle</defName>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <isRootSpecial>true</isRootSpecial>
+    <autoAccept>true</autoAccept>
+    <sendAvailableLetter>true</sendAvailableLetter>
+    <defaultChallengeRating>3</defaultChallengeRating>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName-&gt;Ruined Pinnacle</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription-&gt;Piercing high above the sea of clouds stand weathered stone ruins atop windswept crags: [site_label]. Far from the world below, the Argent Comet rests upon its lofty summit.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="GiantCreatureFramework.QuestNode_Root_RuinedPinnacle" />
+  </QuestScriptDef>
+</Defs>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Valstrax flagship battle theme: Silver-Winged Scarlet Star / Valstrax (銀翼の凶星 ～ バルファルク) -->
+  <SongDef>
+    <defName>GCF_Song_ValstraxSilverStar</defName>
+    <label>Silver-Winged Scarlet Star / Valstrax</label>
+    <clipPath>Songs/GCF_ValstraxSilverStar</clipPath>
+    <volume>1.00</volume>
+    <playOnMap>false</playOnMap>
+    <commonality>0</commonality>
+    <tense>true</tense>
+  </SongDef>
+
+  <MusicSequenceDef>
+    <defName>GCF_Sequence_ValstraxHunt</defName>
+    <song>GCF_Song_ValstraxSilverStar</song>
+    <loop>true</loop>
+    <canBeInterrupted>false</canBeInterrupted>
+    <useTransitionForLifetime>true</useTransitionForLifetime>
+    <fadeoutLastSongDuration>0</fadeoutLastSongDuration>
+    <overrideFadeout>3</overrideFadeout>
+  </MusicSequenceDef>
+
+  <MusicTransitionDef>
+    <defName>GCF_Transition_ValstraxHunt</defName>
+    <workerType>GiantCreatureFramework.MusicTransition_ValstraxHunt</workerType>
+    <sequence>GCF_Sequence_ValstraxHunt</sequence>
+    <overridesInterruptions>true</overridesInterruptions>
+    <priority>860</priority>
+  </MusicTransitionDef>
+
+</Defs>

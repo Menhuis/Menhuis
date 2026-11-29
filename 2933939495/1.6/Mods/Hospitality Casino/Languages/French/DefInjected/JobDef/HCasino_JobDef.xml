@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Emptying slot machine. -->
+<HospitalityCasino_EmptyVendingMachine.reportString>vide l'argent du TargetA.</HospitalityCasino_EmptyVendingMachine.reportString>
+
+<!-- EN: Playing the slot machine. -->
+<Play_SlotMachine.reportString>joue au TargetA.</Play_SlotMachine.reportString>
+
+
+</LanguageData>

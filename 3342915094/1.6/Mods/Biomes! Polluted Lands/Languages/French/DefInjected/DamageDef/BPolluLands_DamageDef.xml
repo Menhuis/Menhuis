@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: neurotoxin -->
+<BMT_Neurotoxin.label>TODO</BMT_Neurotoxin.label>
+<!-- EN: {0} has been torn to death. -->
+<BMT_Neurotoxin.deathMessage>TODO</BMT_Neurotoxin.deathMessage>
+
+<!-- EN: megaphorid sting -->
+<BMT_PhoridSting.label>TODO</BMT_PhoridSting.label>
+<!-- EN: {0} has been torn to death. -->
+<BMT_PhoridSting.deathMessage>TODO</BMT_PhoridSting.deathMessage>
+
+<!-- EN: cementing slime -->
+<BMT_SlimedUp.label>TODO</BMT_SlimedUp.label>
+<!-- EN: {0} has been torn to death. -->
+<BMT_SlimedUp.deathMessage>TODO</BMT_SlimedUp.deathMessage>
+
+<!-- EN: toxic bite -->
+<BMT_ToxicBite.label>TODO</BMT_ToxicBite.label>
+<!-- EN: {0} has been bitten to death. -->
+<BMT_ToxicBite.deathMessage>TODO</BMT_ToxicBite.deathMessage>
+
+<!-- EN: toxic fang -->
+<BMT_ToxicFang.label>TODO</BMT_ToxicFang.label>
+<!-- EN: {0} has been bitten to death. -->
+<BMT_ToxicFang.deathMessage>TODO</BMT_ToxicFang.deathMessage>
+
+<!-- EN: toxic skin -->
+<BMT_ToxicHeadbutt.label>TODO</BMT_ToxicHeadbutt.label>
+<!-- EN: {0} has been beaten to death. -->
+<BMT_ToxicHeadbutt.deathMessage>TODO</BMT_ToxicHeadbutt.deathMessage>
+
+<!-- EN: toxic claws -->
+<BMT_ToxicScratch.label>TODO</BMT_ToxicScratch.label>
+<!-- EN: {0} has been bitten to death. -->
+<BMT_ToxicScratch.deathMessage>TODO</BMT_ToxicScratch.deathMessage>
+
+
+</LanguageData>

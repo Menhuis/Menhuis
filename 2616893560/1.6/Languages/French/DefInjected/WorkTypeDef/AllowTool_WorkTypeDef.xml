@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<FinishingOff.label>Achever</FinishingOff.label>
+<!-- EN: Quickly and painlessly kill downed creatures.\nAdded by the Allow Tool mod. Can be disabled in Options > Mod Settings. -->
+<FinishingOff.description>Tuez rapidement et sans douleur les créatures abattues.\nAjouté par le mod Allow Tool. Peut être désactivé dans Options –> Options de mod –> Allow Tool.</FinishingOff.description>
+<!-- EN: Finishing off -->
+<FinishingOff.gerundLabel>Achever</FinishingOff.gerundLabel>
+<!-- EN: Finish -->
+<FinishingOff.labelShort>Achever</FinishingOff.labelShort>
+<!-- EN: Executor -->
+<FinishingOff.pawnLabel>Exécuteur</FinishingOff.pawnLabel>
+<!-- EN: Finish off -->
+<FinishingOff.verb>Achever</FinishingOff.verb>
+
+<HaulingUrgent.label>Transport+</HaulingUrgent.label>
+<!-- EN: High-priority hauling. Works like the regular kind, but only for things that are manually designated. Use <b>Architect > Orders > Haul Urgently</b> to designate things to haul.\nAdded by the Allow Tool mod. Can be disabled in Options > Mod Settings. -->
+<HaulingUrgent.description>Transporter en haute priorité. Fonctionne comme le type ordinaire, mais uniquement pour les éléments désignés manuellement. Utilisation &lt;b>Architecte > Ordres > Transporter en urgence&lt;/b> pour désigner des choses à transporter.\nAjouté par le mod Allow Tool. Peut être désactivé dans Options –> Options de mod –> Allow Tool.</HaulingUrgent.description>
+<!-- EN: Hauling urgently -->
+<HaulingUrgent.gerundLabel>Transport urgent</HaulingUrgent.gerundLabel>
+<!-- EN: Haul+ -->
+<HaulingUrgent.labelShort>Transport+</HaulingUrgent.labelShort>
+<!-- EN: Urgent hauler -->
+<HaulingUrgent.pawnLabel>Transporteur urgent</HaulingUrgent.pawnLabel>
+<!-- EN: Haul urgently -->
+<HaulingUrgent.verb>Transporter en urgence</HaulingUrgent.verb>
+
+
+</LanguageData>

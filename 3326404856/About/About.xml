@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Primitive Core [Fr]</name>
+	<author>Joedox</author>
+	<supportedVersions>		
+		<li>1.5</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>primitivecore.velcroboy333</packageId>
+			<displayName>Primitive Core</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/zzzNMODzzz</steamWorkshopUrl>
+		</li>
+	</modDependencies>	
+	<packageId>Joedox.primitivecore.velcroboy333.Fr</packageId>
+	<description>
+&lt;size=18&gt;Traduction &lt;color=#3691FF&gt;fra&lt;/color&gt;&lt;color=#FFFFFF&gt;nça&lt;/color&gt;&lt;color=#E00000&gt;ise&lt;/color&gt; du mod :&lt;b&gt; Primitive Core &lt;/b&gt; &lt;/size&gt;
+
+
+————————————————————————
+
+Primitive Core
+Ajoute le silex à la base de la série des mods Primitive.
+
+————————————————————————
+
+Primitive Storage
+Un ajout à LWM's Deep Storage. Primitive Storage ajoute plusieurs nouvelles structures pour conserver vos marchandises.
+
+————————————————————————
+
+Primitive Tools
+Ajoute des outils de l'ère néolithique.
+
+————————————————————————
+
+Primitive Workbenches
+Ajoute des bancs de production et des ressources de l'époque néolithique.
+
+————————————————————————
+
+Tree Chopping Speed Stat
+Sépare l'abattage des arbres des autres travaux végétaux et donne un statut de vitesse aux colons.
+
+————————————————————————
+	</description>
+
+	<loadBefore>
+		<li></li>
+	</loadBefore>
+
+	<loadAfter>			
+		<li>primitivecore.velcroboy333</li>
+		<li>primitiveproduction.velcroboy333</li>
+		<li>treechoppingspeed.velcroboy333</li>
+		<li>primitivetools.velcroboy333</li>
+		<li>primitiveproduction.velcroboy333</li>
+		<li>primitivestorage.velcroboy333</li>
+	</loadAfter>
+
+	<incompatibleWith>
+		<li></li>
+	</incompatibleWith>
+
+</ModMetaData>

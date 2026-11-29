@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Biomes! Core [Fr]</name>
+	<author>Joedox</author>
+	<supportedVersions>		
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>biomesteam.biomescore</packageId>
+			<displayName>Biomes! Core</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/zzzNMODzzz</steamWorkshopUrl>
+		</li>
+	</modDependencies>	
+	<packageId>Joedox.biomesteam.biomescore.Fr</packageId>
+	<description>
+&lt;size=18&gt;Traduction &lt;color=#3691FF&gt;fra&lt;/color&gt;&lt;color=#FFFFFF&gt;nça&lt;/color&gt;&lt;color=#E00000&gt;ise&lt;/color&gt; du mod :&lt;b&gt; Biomes! Core &lt;/b&gt; &lt;/size&gt;
+
+
+Le module de base des mods Biomes ! Nécessaire pour tous les mods Biomes !
+
+
+Traduit également les mods :
+- Biomes! Fossils
+- Biomes! Prehistoric
+	</description>
+
+    <descriptionsByVersion>
+        <v1.5>
+&lt;size=18&gt;Traduction &lt;color=#3691FF&gt;fra&lt;/color&gt;&lt;color=#FFFFFF&gt;nça&lt;/color&gt;&lt;color=#E00000&gt;ise&lt;/color&gt; du mod :&lt;b&gt; Biomes! Core &lt;/b&gt; &lt;/size&gt;
+
+
+Le module de base des mods Biomes ! Nécessaire pour tous les mods Biomes !
+
+
+Traduit également les mods :
+- Biomes! Caverns
+- Biomes! Fossils
+- Biomes! Oasis
+- Biomes! Prehistoric
+
+		</v1.5>
+	</descriptionsByVersion>
+	<loadBefore>
+		<li></li>
+	</loadBefore>
+
+	<loadAfter>			
+		<li>biomesteam.biomescore</li>
+		<li>biomesteam.biomesfossils</li>
+		<li>biomesteam.oasis</li>
+		<li>biomesteam.biomesprehistoric</li>
+		<li>biomesteam.biomespollutedlands</li>
+	</loadAfter>
+
+	<incompatibleWith>
+		<li></li>
+	</incompatibleWith>
+
+</ModMetaData>

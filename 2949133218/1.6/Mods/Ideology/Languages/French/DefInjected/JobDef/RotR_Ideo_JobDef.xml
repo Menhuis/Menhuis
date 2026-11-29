@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: breaking up with TargetA. -->
+<RomanceOnTheRim_Breakup.reportString>rompt avec TargetA.</RomanceOnTheRim_Breakup.reportString>
+
+<!-- EN: proposing marriage to TargetA. -->
+<RomanceOnTheRim_MarriageProposal.reportString>demande TargetA en mariage.</RomanceOnTheRim_MarriageProposal.reportString>
+
+<!-- EN: courting TargetA. -->
+<RomanceOnTheRim_RomanceAttempt.reportString>courtise TargetA.</RomanceOnTheRim_RomanceAttempt.reportString>
+
+
+</LanguageData>

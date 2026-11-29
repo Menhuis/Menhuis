@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Clean Textures</name>
+	<packageId>IH.Clean.Textures</packageId>
+	<author>Ren7z</author>
+	<url>https://boosty.to/cleantextures</url>
+	<supportedVersions>
+		<li>1.3</li>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<description>
+Мод Clean Textures заменяет стандартные текстуры поверхностей, а также текстуры из некоторых других модов. 220+ обновлённых проработанных текстур сделают ландшафты вашей колонии чище, ярче и визуально приятнее, сохраняя при этом атмосферу оригинальной игры.
+Не влияет на производительность игры. Не конфликтует с другими модами. Просто убедитесь, что он загружен ближе к концу в вашем списке модификаций.
+
+Steam Workshop:
+https://steamcommunity.com/sharedfiles/filedetails/?id=2865361569
+
+Поддержать проект на Boosty https://boosty.to/cleantextures
+
+Там же можно:
+• Увидеть посты о текущем прогрессе обновления
+• Проголосовать за будущие изменения
+• Задать вопросы и получить ответы от автора
+• Оставить отзыв и предложить идеи 
+• Скачать мод 
+• Скачать свежую тестовую версию до выхода в Steam
+• Скачать 4K обои с муффало
+
+Спасибо за вашу поддержку, именно благодаря вам я продолжаю улучшать этот мод.
+..................................................................................
+
+The Clean Textures mod replaces default surface textures, as well as textures from certain other mods. Over 220 updated, meticulously crafted textures enhance the landscapes of your colony, making the cleaner, brighter, and more visually appealing while preserving the atmosphere of the original game.
+Will work with existing saves. You can enable or disable it at any time without any problems. Does not affect the performance of the game. Does not conflict with other mods. Just make sure it's loaded towards the end in your modification list.
+
+Steam Workshop:
+https://steamcommunity.com/sharedfiles/filedetails/?id=2865361569
+
+Support the project on Boosty https://boosty.to/cleantextures
+
+You can also:
+• View posts about the current progress of updates
+• Vote on future changes
+• Ask questions and receive answers from the author
+• Leave feedback and suggest ideas
+• Download the mod
+• Download the latest test version before its Steam release
+• Download 4K muffalo wallpapers
+
+Thank you for your support, it is because of you that I continue to improve this mod. 
+
+	</description>
+		<loadAfter>
+<li>brrainz.harmony</li>
+<li>Ludeon.RimWorld</li>
+<li>Ludeon.RimWorld.Royalty</li>
+<li>Ludeon.RimWorld.Ideology</li>
+<li>Ludeon.RimWorld.Biotech</li>
+<li>ReGrowth.BOTR.Core</li>
+<li>sarg.alphabiomes</li>
+<li>sarg.alphaanimals</li>
+<li>UdderlyEvelyn.WaterFreezes</li>
+<li>Djeeshka.CMT.Retexture</li>
+<li>Mlie.NaturesPrettySweet</li>
+<li>VanillaExpanded.VPlantsE</li>
+<li>VanillaExpanded.VTEXE</li>
+<li>jamaicancastle.RF.fertilefields</li>
+<li>Neronix17.Outland.Terrain</li>
+<li>DankPyon.Medieval.Overhaul</li>
+
+
+		</loadAfter>
+</ModMetaData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="RawBerries"]/thingCategories</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="RawBerries"]/thingCategories</xpath>
+			<value>
+				<li>VCE_Fruit</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="RawBerries"]</xpath>
+			<value>
+				<thingCategories>
+					<li>VCE_Fruit</li>
+				</thingCategories>
+			</value>
+		</nomatch>
+	</Operation>
+</Patch>
+

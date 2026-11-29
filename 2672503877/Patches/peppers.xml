@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Plants Expanded</li>
+		</mods>
+<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName = "MHHotDrink"]/costList</xpath>
+				<value>
+				<costList>
+      <VCE_RawPepper>5</VCE_RawPepper>
+    </costList>
+				</value>
+			</match>
+	</Operation>	
+
+	
+</Patch>

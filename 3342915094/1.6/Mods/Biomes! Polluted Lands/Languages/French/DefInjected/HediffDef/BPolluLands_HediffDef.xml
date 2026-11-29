@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: curled up -->
+<BMT_PangolinDefense.label>TODO</BMT_PangolinDefense.label>
+<!-- EN: Curled up for defense. -->
+<BMT_PangolinDefense.description>TODO</BMT_PangolinDefense.description>
+
+
+<!-- EN: enraged bilious varog -->
+<BMT_BiliousVarogEnraged.label>TODO</BMT_BiliousVarogEnraged.label>
+<!-- EN: This bilious varog is hungry enough to attack anyone it can reach. -->
+<BMT_BiliousVarogEnraged.description>TODO</BMT_BiliousVarogEnraged.description>
+
+
+<!-- EN: bile high -->
+<BMT_BileHigh.label>TODO</BMT_BileHigh.label>
+<!-- EN: Recently ingested bufo bile. It's highly toxic but that high might be worth it. -->
+<BMT_BileHigh.description>TODO</BMT_BileHigh.description>
+<!-- EN: a bile high -->
+<BMT_BileHigh.labelNoun>TODO</BMT_BileHigh.labelNoun>
+
+
+<!-- EN: acidic glands -->
+<BMT_AcidicGlands.label>TODO</BMT_AcidicGlands.label>
+<!-- EN: Should be invisible. -->
+<BMT_AcidicGlands.description>TODO</BMT_AcidicGlands.description>
+
+<!-- EN: chronic pains -->
+<BMT_ChronicPains.label>TODO</BMT_ChronicPains.label>
+<!-- EN: Genetically caused chronic pain. -->
+<BMT_ChronicPains.description>TODO</BMT_ChronicPains.description>
+<!-- EN: minor -->
+<BMT_ChronicPains.stages.minor.label>TODO</BMT_ChronicPains.stages.minor.label>
+<!-- EN: moderate -->
+<BMT_ChronicPains.stages.moderate.label>TODO</BMT_ChronicPains.stages.moderate.label>
+<!-- EN: severe -->
+<BMT_ChronicPains.stages.severe.label>TODO</BMT_ChronicPains.stages.severe.label>
+<!-- EN: major -->
+<BMT_ChronicPains.stages.major.label>TODO</BMT_ChronicPains.stages.major.label>
+<!-- EN: intense -->
+<BMT_ChronicPains.stages.intense.label>TODO</BMT_ChronicPains.stages.intense.label>
+
+<!-- EN: impaling claws -->
+<BMT_ImpalingClaws.label>TODO</BMT_ImpalingClaws.label>
+<!-- EN: A creepy and sharp claws growing from the back. -->
+<BMT_ImpalingClaws.description>TODO</BMT_ImpalingClaws.description>
+<!-- EN: claw -->
+<BMT_ImpalingClaws.comps.HediffComp_VerbGiver.tools.claw.label>TODO</BMT_ImpalingClaws.comps.HediffComp_VerbGiver.tools.claw.label>
+
+<!-- EN: absorb HP -->
+<BMT_OverdevelopedOrgan.label>TODO</BMT_OverdevelopedOrgan.label>
+<!-- EN: An additional layer of fat near the organ, which can absorb some of the incoming damage. -->
+<BMT_OverdevelopedOrgan.description>TODO</BMT_OverdevelopedOrgan.description>
+
+
+<!-- EN: mutapox -->
+<BMT_Mutapox.label>TODO</BMT_Mutapox.label>
+<!-- EN: A novel virus found only in polluted areas. It can cause genetic mutations in those afflicted if they survive its negative effects. -->
+<BMT_Mutapox.description>TODO</BMT_Mutapox.description>
+<!-- EN: minor -->
+<BMT_Mutapox.stages.minor.label>TODO</BMT_Mutapox.stages.minor.label>
+<!-- EN: major -->
+<BMT_Mutapox.stages.major.label>TODO</BMT_Mutapox.stages.major.label>
+<!-- EN: extreme -->
+<BMT_Mutapox.stages.extreme.label>TODO</BMT_Mutapox.stages.extreme.label>
+
+
+<!-- EN: megaphorid infestation -->
+<BMT_MegaphoridParasiticLarvae.label>TODO</BMT_MegaphoridParasiticLarvae.label>
+<!-- EN: An infection of parasitic larvae from the megaphorid. Without treatment, the larvae will grow over time, slowly devouring the infected, causing worsening symptoms and eventually killing the patient.\n\nA skilled doctor can excise the larvae. An unskilled doctor may be able to simply amputate the body part which contains the growing larvae. Unless it's the head or torso, in which case, good luck.\n\nOn exceptionally rare occasion, the body's immune system will manage to fight off the larvae by itself. -->
+<BMT_MegaphoridParasiticLarvae.description>TODO</BMT_MegaphoridParasiticLarvae.description>
+<!-- EN: an infestation of megaphorid larvae -->
+<BMT_MegaphoridParasiticLarvae.labelNoun>TODO</BMT_MegaphoridParasiticLarvae.labelNoun>
+<!-- EN: minor -->
+<BMT_MegaphoridParasiticLarvae.stages.minor-0.label>TODO</BMT_MegaphoridParasiticLarvae.stages.minor-0.label>
+<!-- EN: minor -->
+<BMT_MegaphoridParasiticLarvae.stages.minor-1.label>TODO</BMT_MegaphoridParasiticLarvae.stages.minor-1.label>
+<!-- EN: major -->
+<BMT_MegaphoridParasiticLarvae.stages.major-0.label>TODO</BMT_MegaphoridParasiticLarvae.stages.major-0.label>
+<!-- EN: major -->
+<BMT_MegaphoridParasiticLarvae.stages.major-1.label>TODO</BMT_MegaphoridParasiticLarvae.stages.major-1.label>
+<!-- EN: extreme -->
+<BMT_MegaphoridParasiticLarvae.stages.extreme-0.label>TODO</BMT_MegaphoridParasiticLarvae.stages.extreme-0.label>
+<!-- EN: extreme -->
+<BMT_MegaphoridParasiticLarvae.stages.extreme-1.label>TODO</BMT_MegaphoridParasiticLarvae.stages.extreme-1.label>
+
+
+<!-- EN: cementing slime -->
+<BMT_Slimed.label>TODO</BMT_Slimed.label>
+<!-- EN: Slime from a mutant snail. It is extremely viscuous and hardens into something akin to organic cement. -->
+<BMT_Slimed.description>TODO</BMT_Slimed.description>
+<!-- EN: initial -->
+<BMT_Slimed.stages.initial-0.label>TODO</BMT_Slimed.stages.initial-0.label>
+<!-- EN: initial -->
+<BMT_Slimed.stages.initial-1.label>TODO</BMT_Slimed.stages.initial-1.label>
+<!-- EN: minor -->
+<BMT_Slimed.stages.minor.label>TODO</BMT_Slimed.stages.minor.label>
+<!-- EN: moderate -->
+<BMT_Slimed.stages.moderate.label>TODO</BMT_Slimed.stages.moderate.label>
+<!-- EN: serious -->
+<BMT_Slimed.stages.serious.label>TODO</BMT_Slimed.stages.serious.label>
+<!-- EN: extreme -->
+<BMT_Slimed.stages.extreme.label>TODO</BMT_Slimed.stages.extreme.label>
+
+
+<!-- EN: retracted into shell -->
+<BMT_GiantSnailDefense.label>TODO</BMT_GiantSnailDefense.label>
+<!-- EN: Retracted into shell for defense. -->
+<BMT_GiantSnailDefense.description>TODO</BMT_GiantSnailDefense.description>
+
+
+<!-- EN: tox cleanse -->
+<BMT_ToxClearHigh.label>TODO</BMT_ToxClearHigh.label>
+<!-- EN: Vomiting and sickness induced by tox-clear, violently expelling toxins from the body. -->
+<BMT_ToxClearHigh.description>TODO</BMT_ToxClearHigh.description>
+
+
+<!-- EN: pollution speed -->
+<BMT_WasteHound_ToxTileReaction.label>TODO</BMT_WasteHound_ToxTileReaction.label>
+<!-- EN: This creature is saturated with pollution. -->
+<BMT_WasteHound_ToxTileReaction.description>TODO</BMT_WasteHound_ToxTileReaction.description>
+<!-- EN: unpolluted -->
+<BMT_WasteHound_ToxTileReaction.stages.unpolluted.label>TODO</BMT_WasteHound_ToxTileReaction.stages.unpolluted.label>
+<!-- EN: polluted -->
+<BMT_WasteHound_ToxTileReaction.stages.polluted-0.label>TODO</BMT_WasteHound_ToxTileReaction.stages.polluted-0.label>
+<!-- EN: polluted -->
+<BMT_WasteHound_ToxTileReaction.stages.polluted-1.label>TODO</BMT_WasteHound_ToxTileReaction.stages.polluted-1.label>
+<!-- EN: polluted -->
+<BMT_WasteHound_ToxTileReaction.stages.polluted-2.label>TODO</BMT_WasteHound_ToxTileReaction.stages.polluted-2.label>
+
+
+<!-- EN: toxin dependence -->
+<ToxinDependence.label>TODO</ToxinDependence.label>
+<!-- EN: TBD -->
+<ToxinDependence.description>TODO</ToxinDependence.description>
+<!-- EN: unmet -->
+<ToxinDependence.stages.unmet.label>TODO</ToxinDependence.stages.unmet.label>
+
+
+</LanguageData>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+<Operation Class="VFECore.PatchOperationToggableSequence">
+    <enabled>True</enabled>
+	<label>Elder dragon old age disease immunity</label>
+  <operations>
+ 		
+			
+<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "KushalaDaora"]/comps</xpath>
+				<value>
+	<li Class="AnimalBehaviours.CompProperties_DiseaseImmunity">
+		<hediffsToRemove>
+			<li>Dementia</li>
+			<li>Alzheimers</li>
+			<li>Asthma</li>
+			<li>BadBack</li>
+			<li>Frail</li>
+			<li>Carcinoma</li>
+			<li>HeartAttack</li>
+			<li MayRequire="silencer59.timekills">TK_OldAge</li>
+			<li MayRequire="silencer59.timekills">TK_Degradation</li>
+		</hediffsToRemove>
+		<tickInterval>2000</tickInterval>
+	</li>
+				</value>
+			</li>
+			
+<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Tesuka"]/comps</xpath>
+				<value>
+	<li Class="AnimalBehaviours.CompProperties_DiseaseImmunity">
+		<hediffsToRemove>
+			<li>Dementia</li>
+			<li>Alzheimers</li>
+			<li>Asthma</li>
+			<li>BadBack</li>
+			<li>Frail</li>
+			<li>Carcinoma</li>
+			<li>HeartAttack</li>
+			<li MayRequire="silencer59.timekills">TK_OldAge</li>
+			<li MayRequire="silencer59.timekills">TK_Degradation</li>
+		</hediffsToRemove>
+		<tickInterval>2000</tickInterval>
+	</li>
+				</value>
+			</li>		
+			
+<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Nergigante"]/comps</xpath>
+				<value>
+	<li Class="AnimalBehaviours.CompProperties_DiseaseImmunity">
+		<hediffsToRemove>
+			<li>Dementia</li>
+			<li>Alzheimers</li>
+			<li>Asthma</li>
+			<li>BadBack</li>
+			<li>Frail</li>
+			<li>Carcinoma</li>
+			<li>HeartAttack</li>
+			<li MayRequire="silencer59.timekills">TK_OldAge</li>
+			<li MayRequire="silencer59.timekills">TK_Degradation</li>
+		</hediffsToRemove>
+		<tickInterval>2000</tickInterval>
+	</li>
+				</value>
+			</li>				
+  
+<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Kirin"]/comps</xpath>
+				<value>
+	<li Class="AnimalBehaviours.CompProperties_DiseaseImmunity">
+		<hediffsToRemove>
+			<li>Dementia</li>
+			<li>Alzheimers</li>
+			<li>Asthma</li>
+			<li>BadBack</li>
+			<li>Frail</li>
+			<li>Carcinoma</li>
+			<li>HeartAttack</li>
+			<li MayRequire="silencer59.timekills">TK_OldAge</li>
+			<li MayRequire="silencer59.timekills">TK_Degradation</li>
+		</hediffsToRemove>
+		<tickInterval>2000</tickInterval>
+	</li>
+				</value>
+			</li>		
+  
+<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "KulveTaroth"]/comps</xpath>
+				<value>
+	<li Class="AnimalBehaviours.CompProperties_DiseaseImmunity">
+		<hediffsToRemove>
+			<li>Dementia</li>
+			<li>Alzheimers</li>
+			<li>Asthma</li>
+			<li>BadBack</li>
+			<li>Frail</li>
+			<li>Carcinoma</li>
+			<li>HeartAttack</li>
+			<li MayRequire="silencer59.timekills">TK_OldAge</li>
+			<li MayRequire="silencer59.timekills">TK_Degradation</li>
+		</hediffsToRemove>
+		<tickInterval>2000</tickInterval>
+	</li>
+				</value>
+			</li>		
+ 
+<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Velkhana"]/comps</xpath>
+				<value>
+	<li Class="AnimalBehaviours.CompProperties_DiseaseImmunity">
+		<hediffsToRemove>
+			<li>Dementia</li>
+			<li>Alzheimers</li>
+			<li>Asthma</li>
+			<li>BadBack</li>
+			<li>Frail</li>
+			<li>Carcinoma</li>
+			<li>HeartAttack</li>
+			<li MayRequire="silencer59.timekills">TK_OldAge</li>
+			<li MayRequire="silencer59.timekills">TK_Degradation</li>
+		</hediffsToRemove>
+		<tickInterval>2000</tickInterval>
+	</li>
+				</value>
+			</li>		
+ 
+ <li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VaalHazak"]/comps</xpath>
+				<value>
+	<li Class="AnimalBehaviours.CompProperties_DiseaseImmunity">
+		<hediffsToRemove>
+			<li>Dementia</li>
+			<li>Alzheimers</li>
+			<li>Asthma</li>
+			<li>BadBack</li>
+			<li>Frail</li>
+			<li>Carcinoma</li>
+			<li>HeartAttack</li>
+			<li MayRequire="silencer59.timekills">TK_OldAge</li>
+			<li MayRequire="silencer59.timekills">TK_Degradation</li>
+		</hediffsToRemove>
+		<tickInterval>2000</tickInterval>
+	</li>
+				</value>
+			</li>		
+ 
+  </operations>
+</Operation>		
+	
+</Patch>

@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: generous slotmachine -->
+<GenerousSlotmachine.stages.generous_slotmachine.label>machine à sous généreuse</GenerousSlotmachine.stages.generous_slotmachine.label>
+<!-- EN: Feels like the slot machine is very generous today. -->
+<GenerousSlotmachine.stages.generous_slotmachine.description>J'ai l'impression que la machine à sous est très généreuse aujourd'hui.</GenerousSlotmachine.stages.generous_slotmachine.description>
+
+<!-- EN: won a game of slots -->
+<HC_WonSlotMachineGame.stages.won_a_game_of_slots.label>a gagné à la machine à sous</HC_WonSlotMachineGame.stages.won_a_game_of_slots.label>
+<!-- EN: I had some luck on the pokies! -->
+<HC_WonSlotMachineGame.stages.won_a_game_of_slots.description>J'ai eu de la chance à la machine à sous !</HC_WonSlotMachineGame.stages.won_a_game_of_slots.description>
+
+<!-- EN: rigged slotmachine -->
+<RiggedSlotmachine.stages.rigged_slotmachine.label>machine à sous truquée</RiggedSlotmachine.stages.rigged_slotmachine.label>
+<!-- EN: I think the slot machine is rigged. -->
+<RiggedSlotmachine.stages.rigged_slotmachine.description>Je pense que la machine à sous est truquée.</RiggedSlotmachine.stages.rigged_slotmachine.description>
+
+
+</LanguageData>

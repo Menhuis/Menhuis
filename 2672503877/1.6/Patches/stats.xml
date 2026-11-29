@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+<Operation Class="PatchOperationSequence">
+	
+  <operations>
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "PukeiPukei"]/statBases</xpath>
+				<value>
+			<ToxicResistance>0.9</ToxicResistance>
+			<ToxicEnvironmentResistance MayRequire="Ludeon.RimWorld.Biotech">0.5</ToxicEnvironmentResistance>
+
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Rath"]/statBases</xpath>
+				<value>
+			<ToxicResistance>0.9</ToxicResistance>
+			<ToxicEnvironmentResistance MayRequire="Ludeon.RimWorld.Biotech">0.5</ToxicEnvironmentResistance>
+			<ArmorRating_Heat>10.8</ArmorRating_Heat>
+			<Flammability>0</Flammability>
+				</value>
+			</li>
+			
+						<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "GreatGirros"]/statBases</xpath>
+				<value>
+			<ToxicEnvironmentResistance MayRequire="Ludeon.RimWorld.Biotech">1</ToxicEnvironmentResistance>
+				</value>
+			</li>
+			
+									<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Girros"]/statBases</xpath>
+				<value>
+			<ToxicEnvironmentResistance MayRequire="Ludeon.RimWorld.Biotech">1</ToxicEnvironmentResistance>
+				</value>
+			</li>
+			
+			
+					<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VaalHazak"]/statBases</xpath>
+				<value>
+			<ToxicEnvironmentResistance MayRequire="Ludeon.RimWorld.Biotech">1</ToxicEnvironmentResistance>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Anjanath"]/statBases</xpath>
+				<value>
+			<ArmorRating_Heat>10.8</ArmorRating_Heat>
+			<Flammability>0</Flammability>
+				</value>
+			</li>
+
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Diablos"]/statBases</xpath>
+				<value>
+			<ArmorRating_Heat>10.8</ArmorRating_Heat>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Glavenus"]/statBases</xpath>
+				<value>
+			<ArmorRating_Heat>10.8</ArmorRating_Heat>
+			<Flammability>0</Flammability>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Bazelgeuse"]/statBases</xpath>
+				<value>
+			<ArmorRating_Heat>10.8</ArmorRating_Heat>
+			<Flammability>0</Flammability>
+				</value>
+			</li>
+ 
+  </operations>
+</Operation>		
+	
+</Patch>

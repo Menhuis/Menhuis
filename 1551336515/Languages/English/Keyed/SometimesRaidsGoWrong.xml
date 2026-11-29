@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<SRGW_ModName>Sometimes Raids Go Wrong</SRGW_ModName>
+	<SRGW_Low>Minimum number on dice</SRGW_Low> // Deprecated in 1.4
+	<SRGW_High>Maximum number on dice</SRGW_High> // Deprecated in 1.4
+	<SRGW_Debug>Toggle debug mode</SRGW_Debug>
+	<SRGW_Time>Unused toggle</SRGW_Time>
+	<SRGW_OfficialSites>To stay up to date with the latest version of this mod, visit Ryder's Mods or add it on Steam Workshop.</SRGW_OfficialSites>
+	<SRGW_OverallWeightLabel>Overall weight</SRGW_OverallWeightLabel>
+	<SRGW_EventListingTitle>Enabled Events</SRGW_EventListingTitle>
+	<SRGW_Event_1>1: Raiders are afflicted by mechanites. May appear to age rapidly.</SRGW_Event_1> //Deprecated in 1.4
+	<SRGW_Event_2>2: Raiders are attacked by manhunters</SRGW_Event_2> // Deprecated in 1.4
+	<SRGW_Event_2_Alt>or raider drop pods malfunction and crash instead of landing.</SRGW_Event_2_Alt> // Deprecated in 1.4
+	<SRGW_Event_3>3: Meteorites fall from the sky near the raiders</SRGW_Event_3> // Deprecated in 1.4
+	<SRGW_Event_3_Alt>or raiders are intoxicated to varying degrees when they drop.</SRGW_Event_3_Alt> // Deprecated in 1.4
+	<SRGW_Event_4>4: Raiders are pursued by mechanoids, some of them on fire</SRGW_Event_4> // Deprecated in 1.4
+	<SRGW_Event_4_Alt>or some of the raiders decide to run wild.</SRGW_Event_4_Alt> // Deprecated in 1.4
+	<SRGW_Event_RapidAgeing>Raiders are afflicted by mechanites. May appear to age rapidly.</SRGW_Event_RapidAgeing> // NEW. Added in 1.4
+	<SRGW_Event_Manhunters>Raiders are attacked by manhunters</SRGW_Event_Manhunters>  // NEW. Added in 1.4
+	<SRGW_Event_PodMalfunction>Raider drop pods malfunction and crash instead of landing.</SRGW_Event_PodMalfunction> // NEW. Added in 1.4
+	<SRGW_Event_Meteorites>Meteorites fall from the sky near the raiders</SRGW_Event_Meteorites> // NEW. Added in 1.4
+	<SRGW_Event_DrunkDrop>Raiders are intoxicated to varying degrees when they drop.</SRGW_Event_DrunkDrop>
+	<SRGW_Event_BurningMen>Raiders are pursued by mechanoids, some of them on fire</SRGW_Event_BurningMen> // NEW. Added in 1.4
+	<SRGW_Event_RunWild>Some of the raiders decide to run wild.</SRGW_Event_RunWild> // NEW. Added in 1.4
+	<SRGW_Debug_Can_Choose>Choose things to go wrong</SRGW_Debug_Can_Choose> // NEW. Added in 1.4
+	<SRGW_Debug_Choice>Chosen event</SRGW_Debug_Choice> // Deprecated
+	<SRGW_Show_Weights>Change weights of events</SRGW_Show_Weights> // NEW. Added in 1.4
+	<SRGW_Weight_This>Weight for</SRGW_Weight_This> //NEW. Added in 1.4
+	<SRGW_Weight_Test>Test Weights</SRGW_Weight_Test> //NEW. Added in 1.4
+	<SRGW_WeightGoWrong>Overall weight for raids going wrong</SRGW_WeightGoWrong> //NEW. Added in 1.4
+	<SRGW_Toggle>Toggle</SRGW_Toggle> //NEW. Added in 1.4
+	<SRGW_ShortName_RapidAgeing>Rapid Ageing</SRGW_ShortName_RapidAgeing> //NEW. Added in 1.5
+	<SRGW_ShortName_Manhunters>Manhunters</SRGW_ShortName_Manhunters> //NEW. Added in 1.5
+	<SRGW_ShortName_PodMalfunction>Pod Malfunction</SRGW_ShortName_PodMalfunction> //NEW. Added in 1.5
+	<SRGW_ShortName_Meteorites>Meteorites</SRGW_ShortName_Meteorites> //NEW. Added in 1.5
+	<SRGW_ShortName_DrunkDrop>Drunk Drop</SRGW_ShortName_DrunkDrop> //NEW. Added in 1.5
+	<SRGW_ShortName_BurningMen>Burning Men</SRGW_ShortName_BurningMen> //NEW. Added in 1.5
+	<SRGW_ShortName_RunWild>Run Wild</SRGW_ShortName_RunWild> //NEW. Added in 1.5
+	<SRGW_VEEIsActive>Vanilla Events Expanded is active, built in weight slider is disabled. Please adjust in VEE Settings.</SRGW_VEEIsActive> //NEW. Added in 1.5
+	<SRGW_Reset>Reset Settings</SRGW_Reset> //NEW. Added in 1.5
+</LanguageData>

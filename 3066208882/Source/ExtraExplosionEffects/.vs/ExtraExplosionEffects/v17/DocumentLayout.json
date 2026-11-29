@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\ExtraExplosionEffects\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18104CE5-597A-4585-8308-794EDED7D302}|ExtraExplosionEffects.csproj|C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\ExtraExplosionEffects\\harmonypatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18104CE5-597A-4585-8308-794EDED7D302}|ExtraExplosionEffects.csproj|solutionrelative:harmonypatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1B09128-6A68-4880-9841-6F03C20FEA22}|..\\Vanilla\\VanillaExtraExplosionEffects\\VanillaExtraExplosionEffects.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\extraexplosioneffects\\source\\vanilla\\vanillaextraexplosioneffects\\vanillaexplosioneffects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1B09128-6A68-4880-9841-6F03C20FEA22}|..\\Vanilla\\VanillaExtraExplosionEffects\\VanillaExtraExplosionEffects.csproj|C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\vanilla\\vanillaextraexplosioneffects\\vanillaharmonypatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|VanillaExtraExplosionEffects||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|ExtraExplosionEffects||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18104CE5-597A-4585-8308-794EDED7D302}|ExtraExplosionEffects.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\extraexplosioneffects\\source\\extraexplosioneffects\\explosioneffects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18104CE5-597A-4585-8308-794EDED7D302}|ExtraExplosionEffects.csproj|solutionrelative:explosioneffects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18104CE5-597A-4585-8308-794EDED7D302}|ExtraExplosionEffects.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\extraexplosioneffects\\source\\extraexplosioneffects\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|a54ad834-9219-4aa6-b589-607af21c3e26"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1B09128-6A68-4880-9841-6F03C20FEA22}|..\\Vanilla\\VanillaExtraExplosionEffects\\VanillaExtraExplosionEffects.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\extraexplosioneffects\\source\\vanilla\\vanillaextraexplosioneffects\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|a54ad834-9219-4aa6-b589-607af21c3e26"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VanillaHarmonyPatch.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\Vanilla\\VanillaExtraExplosionEffects\\VanillaHarmonyPatch.cs",
+              "RelativeDocumentMoniker": "..\\Vanilla\\VanillaExtraExplosionEffects\\VanillaHarmonyPatch.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\Vanilla\\VanillaExtraExplosionEffects\\VanillaHarmonyPatch.cs",
+              "RelativeToolTip": "..\\Vanilla\\VanillaExtraExplosionEffects\\VanillaHarmonyPatch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:31:47.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VanillaExplosionEffects.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\Vanilla\\VanillaExtraExplosionEffects\\VanillaExplosionEffects.cs",
+              "RelativeDocumentMoniker": "..\\Vanilla\\VanillaExtraExplosionEffects\\VanillaExplosionEffects.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\Vanilla\\VanillaExtraExplosionEffects\\VanillaExplosionEffects.cs",
+              "RelativeToolTip": "..\\Vanilla\\VanillaExtraExplosionEffects\\VanillaExplosionEffects.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:31:48.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VanillaExtraExplosionEffects",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\Vanilla\\VanillaExtraExplosionEffects\\VanillaExtraExplosionEffects.csproj",
+              "RelativeDocumentMoniker": "..\\Vanilla\\VanillaExtraExplosionEffects\\VanillaExtraExplosionEffects.csproj",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\Vanilla\\VanillaExtraExplosionEffects\\VanillaExtraExplosionEffects.csproj",
+              "RelativeToolTip": "..\\Vanilla\\VanillaExtraExplosionEffects\\VanillaExtraExplosionEffects.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2023-10-30T09:27:09.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExtraExplosionEffects",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\ExtraExplosionEffects\\ExtraExplosionEffects.csproj",
+              "RelativeDocumentMoniker": "ExtraExplosionEffects.csproj",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\ExtraExplosionEffects\\ExtraExplosionEffects.csproj",
+              "RelativeToolTip": "ExtraExplosionEffects.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2023-10-10T14:03:48.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HarmonyPatch.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\ExtraExplosionEffects\\HarmonyPatch.cs",
+              "RelativeDocumentMoniker": "HarmonyPatch.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\ExtraExplosionEffects\\HarmonyPatch.cs",
+              "RelativeToolTip": "HarmonyPatch.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAB0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:31:48.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExplosionEffects.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\ExtraExplosionEffects\\ExplosionEffects.cs",
+              "RelativeDocumentMoniker": "ExplosionEffects.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ExtraExplosionEffects\\Source\\ExtraExplosionEffects\\ExplosionEffects.cs",
+              "RelativeToolTip": "ExplosionEffects.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:31:48.158Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

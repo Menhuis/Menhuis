@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<Outcome>Résultat</Outcome>
+<RotR_Quest_TalkWith>Parler avec {0}</RotR_Quest_TalkWith>
+<RotR_Quest_BoFAcceptButtonLabel>Embrasser</RotR_Quest_BoFAcceptButtonLabel>
+<RotR_Quest_BoFDismissButtonLabel>Rejeter</RotR_Quest_BoFDismissButtonLabel>
+<RotR_Quest_BoFAcceptedOutcome>{slave_nameDef} a rejoint votre colonie.</RotR_Quest_BoFAcceptedOutcome>
+<RotR_Quest_BoFRejectedOutcome>La proposition de rejoindre la colonie est rejetée.</RotR_Quest_BoFRejectedOutcome>
+<RotR_Quest_NoLongerLovers>{lover_nameDef} et {slave_nameDef} ne sont plus ensemble.</RotR_Quest_NoLongerLovers>
+<RotR_Quest_Pleased>Les colons suivants sont satisfaits</RotR_Quest_Pleased>
+<RotR_Quest_Disappointed>Les colons suivants sont déçus</RotR_Quest_Disappointed>
+
+<RotR_Quest_OLWelcomeButtonLabel>Bienvenue</RotR_Quest_OLWelcomeButtonLabel>
+<RotR_Quest_OLHostButtonLabel>Accueillir temporairement</RotR_Quest_OLHostButtonLabel>
+<RotR_Quest_OLRefuseButtonLabel>Refuser l'entrée</RotR_Quest_OLRefuseButtonLabel>
+<RotR_Quest_OLAcceptedOutcome>Vous avez accueilli {boy_nameDef} et {girl_nameDef} dans votre colonie.\n\nLes orphelins sont remplis de joie et de gratitude. Ils considèrent que c'est un nouveau départ et commencent à apporter leur contribution à la communauté.</RotR_Quest_OLAcceptedOutcome>
+<RotR_Quest_OLHostedOutcome>Vous décidez de fournir un abri temporaire à {boy_nameDef} et {girl_nameDef}.\n\nIls resteront dans votre colonie pendant un certain temps.</RotR_Quest_OLHostedOutcome>
+<RotR_Quest_OLHostedLeavingOutcome>Vous avez offert à {boy_nameDef} et {girl_nameDef} une halte indispensable dans leur voyage. Ils expriment leur profonde gratitude pour ce bref séjour.\n\nIls sont maintenant prêts à partir et à trouver un endroit qu'ils pourront enfin appeler leur maison.</RotR_Quest_OLHostedLeavingOutcome>
+<RotR_Quest_OLRejectedOutcome>Après avoir été refusés, {boy_nameDef} et {girl_nameDef} acceptent respectueusement votre décision, exprimant leur compréhension pour les priorités de la colonie alors qu'ils poursuivent leur recherche d'un sanctuaire ailleurs.</RotR_Quest_OLRejectedOutcome>
+
+<RotR_Quest_CrushTryRomanceButtonLabel>Être courageux</RotR_Quest_CrushTryRomanceButtonLabel>
+<RotR_Quest_CrushIgnoreButtonLabel>Juste une illusion</RotR_Quest_CrushIgnoreButtonLabel>
+<RotR_Quest_CrushInitiatedOutcome>Encouragé à poursuivre ses sentiments, le colon épris, {initiator_nameDef}, fait une tentative sincère de romance envers {other_nameDef}.</RotR_Quest_CrushInitiatedOutcome>
+<RotR_Quest_SAInitiatedOutcome>Poussé par la curiosité et l'attrait d'un lien caché, {initiator_nameDef} prend les devants pour découvrir les sentiments de son admirat{initiator_gender ? rice : eur } secr{initiator_gender ? et : ète }.</RotR_Quest_SAInitiatedOutcome>
+<RotR_Quest_CrushIgnoredOutcome>Pour maintenir leur relation actuelle sans la compliquer avec des sous-entendus romantiques, {initiator_nameDef} prend du recul.\n\n{initiator_pronoun} a besoin de plus de temps pour déterminer s'il s'agit d'une illusion forgée par la survie et les expériences partagées.</RotR_Quest_CrushIgnoredOutcome>
+<RotR_Quest_SAIgnoredOutcome>Préserver le statu quo, en maintenant ses interactions avec {other_nameDef} dans les limites confortables de la familiarité.\n\n{initiator_nameDef} a choisi de ne pas agir en fonction de ses soupçons.</RotR_Quest_SAIgnoredOutcome>
+
+<RotR_Quest_KidneyTrade_Title>Marchand de reins</RotR_Quest_KidneyTrade_Title>
+<RotR_Quest_KTIntro>(Un marchand fatigué mais déterminé. Ses yeux, obscurcis par un front usé par le temps, scintillent d'un mélange d'espoir et de désespoir.)\n\nS'il vous plaît, j'ai besoin de votre aide. Je suis venu vous offrir quelque chose de précieux en échange de votre aide.\n\nMa famille et notre colonie sont en grande difficulté et nous avons désespérément besoin de fonds.\n\nQue diriez-vous d'acheter un rein en parfait état à moindre coût ? Seulement un peu usagé, je vous l'assure.\n\n({trader_pronoun} le présente d'un air nonchalant.)</RotR_Quest_KTIntro>
+<RotR_Quest_KTIntro_Trade>Nous pourrions utiliser l'organe supplémentaire. Faisons un marché.</RotR_Quest_KTIntro_Trade>
+<RotR_Quest_KTIntro_Question>Comment se fait-il que vous ayez... un rein supplémentaire ?</RotR_Quest_KTIntro_Question>
+<RotR_Quest_KTIntro_Refuse>Nous ne sommes pas à la recherche d'organe pour l'instant, mais merci pour l'offre.</RotR_Quest_KTIntro_Refuse>
+<RotR_Quest_KTExplain>Ne vous inquiétez pas, le rein que je vends n'est pas le mien. C'est celui d'un... ami. Oui, un ami très généreux.</RotR_Quest_KTExplain>
+<RotR_Quest_KTExplain_Trade>Un rein est un rein, je suppose. Faisons l'échange.</RotR_Quest_KTExplain_Trade>
+<RotR_Quest_KTExplain_QuestionSituation>Parlez-moi de votre situation. Pourquoi avez-vous besoin de ces fonds ?</RotR_Quest_KTExplain_QuestionSituation>
+<RotR_Quest_KTExplain_Refuse>Cela semble... très contraire à l'éthique. Je pense que nous allons passer notre tour.</RotR_Quest_KTExplain_Refuse>
+<RotR_Quest_KTExplainSituation>Ce sont les pillards. Ils ont été implacables, et nous avons épuisé toutes nos ressources en essayant de les tenir à distance.\n\nNous devons acheter des protections, réparer nos défenses... tout ce qu'il faut pour garder ma famille en sécurité. Je n'ai plus d'options.</RotR_Quest_KTExplainSituation>
+<RotR_Quest_KTExplainSituation_Trade>D'accord, nous allons le faire. Mais seulement parce qu'il semble que vous n'ayez plus d'options.</RotR_Quest_KTExplainSituation_Trade>
+<RotR_Quest_KTExplainSituation_Refuse>Il vaut mieux que vous gardiez votre rein. S'appuyer sur des mesures aussi extrêmes\nne résoudra pas vos problèmes sur le long terme.</RotR_Quest_KTExplainSituation_Refuse>
+<RotR_Quest_KTRefused_LastTry>Je comprends vos réticences, mais il ne s'agit pas seulement d'un échange pour moi—c'est une question de survie.\n\nMa colonie... nous sommes au bord du gouffre. Sans cet échange, je ne sais pas si nous y arriverons.</RotR_Quest_KTRefused_LastTry>
+<RotR_Quest_KTRefused_LastTry_Trade>Votre situation nous a touchés et nous avons reconsidéré notre position. Nous acceptons l'échange.</RotR_Quest_KTRefused_LastTry_Trade>
+<RotR_Quest_KTRefused_LastTry_Refuse>Je suis désolé, mais notre décision est définitive.</RotR_Quest_KTRefused_LastTry_Refuse>
+<RotR_Quest_KTTradeOutcome>La tension du marchand s'est relâchée lorsque vous avez finalisé l'échange, ses épaules s'affaissant dans un soupir de soulagement. {trader_nameDef} adresse un bref sourire reconnaissant à vos colons avant de partir, le pas plus léger qu'à son arrivée.</RotR_Quest_KTTradeOutcome>
+<RotR_Quest_KTRefuseOutcome>Un éclair de déception traverse le visage de {trader_nameDef}, rapidement masqué par un hochement de tête en reconnaissance de votre décision.\n\nSans un regard en arrière, {trader_pronoun} rassemble ses affaires et s'éloigne, ses mouvements étant lents et délibérés.</RotR_Quest_KTRefuseOutcome>
+
+<RotR_Quest_ACAcceptButtonLabel>Bienvenue dans ta nouvelle famille</RotR_Quest_ACAcceptButtonLabel>
+<RotR_Quest_ACRejectButtonLabel>Mauvaise idée</RotR_Quest_ACRejectButtonLabel>
+<RotR_Quest_ACAcceptOutcome>{father_nameDef} et {mother_nameDef} deviennent les parents officiels de {child_nameDef}.</RotR_Quest_ACAcceptOutcome>
+<RotR_Quest_ACRejectOutcome>{father_nameDef} et {mother_nameDef} refusent d'être les parents officiels de {child_nameDef}.</RotR_Quest_ACRejectOutcome>
+
+<RotR_DiplomaticMarriage_AcceptButton>Accepter</RotR_DiplomaticMarriage_AcceptButton>
+<RotR_DiplomaticMarriage_RejectButton>Refuser</RotR_DiplomaticMarriage_RejectButton>
+<RotR_DiplomaticMarriageHoveringToolTips>Clic gauche pour sélectionner, clic droit pour inspecter.</RotR_DiplomaticMarriageHoveringToolTips>
+<RotR_DiplomaticMarriage_IntroInfo>Un message de la faction voisine, les {0}, est arrivé. Ils proposent un mariage diplomatique, offrant d'envoyer l'un des leurs, {1}, rejoindre notre colonie en signe de bonne volonté et pour renforcer nos liens.</RotR_DiplomaticMarriage_IntroInfo>
+<RotR_DiplomaticMarriageAway_IntroInfo>Un message de la faction voisine, les {0}, est arrivé. Ils vous proposent un mariage diplomatique et vous demandent si vous souhaitez envoyer un colon dans leur colonie en signe de bonne volonté et pour renforcer les liens.\n\nSi vous acceptez, le colon choisi quittera votre faction.</RotR_DiplomaticMarriageAway_IntroInfo>
+
+<RotR_Quest_DiplomaticMarriageAway_QuestInfo>Vous avez accepté d'envoyer {0} à {1}. La durée du voyage est estimée à {2} jour{2_multiple ? s : }.</RotR_Quest_DiplomaticMarriageAway_QuestInfo>
+<RotR_DiplomaticMarriageCaravan_ActionLabel>Mariage diplomatique</RotR_DiplomaticMarriageCaravan_ActionLabel>
+<RotR_DiplomaticMarriageCaravan_ActionDesc>Envoyer la personne promise au mariage diplomatique.</RotR_DiplomaticMarriageCaravan_ActionDesc>
+<RotR_DiplomaticMarriageCaravan_Confirm>Envoyer {betrothed_nameDef} pour un mariage diplomatique ? {betrothed_pronoun} rejoindra une autre faction.</RotR_DiplomaticMarriageCaravan_Confirm>
+<RotR_DiplomaticMarriageCaravan_NoBetrothedInCaravan>{betrothed_nameDef} n'est pas dans la caravane.</RotR_DiplomaticMarriageCaravan_NoBetrothedInCaravan>
+<RotR_DiplomaticMarriageCaravan_Join>{betrothed_nameDef} a rejoint {0}.</RotR_DiplomaticMarriageCaravan_Join>
+
+
+</LanguageData>

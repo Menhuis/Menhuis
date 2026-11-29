@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+  <name>Primitive Storage Retexture</name>
+  <author>Phaneron</author>
+  <supportedVersions>
+    <li>1.4</li>
+    <li>1.5</li>
+  </supportedVersions>
+  <packageId>Phaneron.PrimitiveStorageRetexture</packageId>
+  <description>A retexture of Primitive Storage</description>
+  <loadAfter>			
+        <li>primitivestorage.velcroboy333</li>
+    </loadAfter>
+</ModMetaData>

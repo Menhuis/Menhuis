@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<CannotAttemptRomanceManually>Impossible de faire la cour à {0}</CannotAttemptRomanceManually>
+<TryAttemptRomanceManually>Faire la cour à {0}</TryAttemptRomanceManually>
+<Setting_EnableSuccessChanceTips>Les interactions par clic droit (tentative de romance et proposition) devraient-elles indiquer les chances de succès ?\n(Cela pourrait rendre le menu contextuel moins performant)</Setting_EnableSuccessChanceTips>
+<Setting_EnableManualInteractionWithPawnsFromOtherFaction>Le joueur peut-il interagir avec les colons des autres factions par clic droit lorsqu'il dispose de préceptes conformes ?</Setting_EnableManualInteractionWithPawnsFromOtherFaction>
+<TryBreakupButtonLabel>Rupture</TryBreakupButtonLabel>
+	<TryBreakupNoOptsMessage>Nobody for {0_labelShort} to breakup.</TryBreakupNoOptsMessage>
+<TryProposalButtonLabel>Proposer</TryProposalButtonLabel>
+	<TryProposalNoOptsMessage>Nobody for {0_labelShort} to propose.</TryProposalNoOptsMessage>
+	<RitualCalledOffAfterRoleLeave>Ritual was called off after {0} leaves.</RitualCalledOffAfterRoleLeave>
+<MessageRitualRoleMustHaveFiance>La mariée doit avoir un fiancé.</MessageRitualRoleMustHaveFiance>
+<MessageRitualRoleMustBeFianceOfGroom>La mariée doit être la fiancée du marié.</MessageRitualRoleMustBeFianceOfGroom>
+<MessageRitualRoleMustBeFriendOfBride>La demoiselle d'honneur doit être une amie de la mariée (opinion&gt;30).</MessageRitualRoleMustBeFriendOfBride>
+<MessageRitualRoleMustAssignGroomAndBrideFirst>Les mariés doivent être désignés en premier.</MessageRitualRoleMustAssignGroomAndBrideFirst>
+<MessageRitualRoleMustBeChild>Seuls les enfants (4-13 ans) sont autorisés.</MessageRitualRoleMustBeChild>
+<MessageRitualRoleMustBeGirl>Seule une fille est autorisée.</MessageRitualRoleMustBeGirl>
+<MessageRitualRoleMustBeBoy>Seul un garçon est autorisé.</MessageRitualRoleMustBeBoy>
+<MessageRitualRoleMustAdult>Seul un adulte est autorisé.</MessageRitualRoleMustAdult>
+<MessageRitualRoleMustBeFianceOfBride>Le marié doit être le fiancé de la mariée.</MessageRitualRoleMustBeFianceOfBride>
+<MessageRitualRoleMustBeFriendOfGroom>Le garçon d'honneur doit être un ami du marié (opinion&gt;30).</MessageRitualRoleMustBeFriendOfGroom>
+<MessageRitualRoleMustBeLeaderOrMoralGuide>Seul un chef, un guide moral ou un membre de la famille royale est autorisé.</MessageRitualRoleMustBeLeaderOrMoralGuide>
+<MessageRitualRoleMustBeParentOfBride>Doit être un parent de la mariée.</MessageRitualRoleMustBeParentOfBride>
+<MessageRitualRoleMustBeParentOfGroom>Doit être un parent du marié.</MessageRitualRoleMustBeParentOfGroom>
+<RotR_CantStartRitualPatherError>Erreur dans le positionnement de la recherche au début de la cérémonie de mariage.</RotR_CantStartRitualPatherError>
+<RotR_MarryNotification>Les époux {0} et {1} se sont mariés.</RotR_MarryNotification>
+	<MessageWeddingRoomTooSmall>Wedding room of size {0} can't accomodate {1} people.</MessageWeddingRoomTooSmall>
+	<MessagePawnLeaveWeddingCeremonyCantReach>{0} have left from wedding ceremony. (No available space)</MessagePawnLeaveWeddingCeremonyCantReach>
+	<MessageCantFindPreparingSpotForBride>Wedding ceremony called off. Can't find preparing spot for bride {0}.</MessageCantFindPreparingSpotForBride>
+
+<!-- Supprimé
+<CannotBreakupManually>Impossible de rompre avec {0}</CannotBreakupManually>
+<TryBreakupManually>Rompre avec {0}</TryBreakupManually>
+<CannotProposeManually>Impossible de demander en mariage {0}</CannotProposeManually>
+<TryProposeManually>Demander en mariage {0}</TryProposeManually>
+-->
+
+</LanguageData>

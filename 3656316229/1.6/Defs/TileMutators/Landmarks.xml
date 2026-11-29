@@ -1,0 +1,1548 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<LandmarkDef>
+		<defName>VEE_MeteorCrater</defName>
+		<label>meteor crater</label>
+		<iconTexturePath>World/Landmarks/VEE_MeteorCrater</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_ImpactCrater</nameMaker>
+		<category>mountain</category>
+		<mutatorChances>
+			<VEE_MeteorCrater Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<FoggyMutator>0.05</FoggyMutator>
+			<MineralRich>0.5</MineralRich>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<InsectMegahive>0.02</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<SteamGeysers_Increased>0.03</SteamGeysers_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_ResurgentCaldera</defName>
+		<label>resurgent caldera</label>
+		<iconTexturePath>World/Landmarks/VEE_ResurgentCaldera</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_ResurgentCaldera</nameMaker>
+		<category>mountain</category>
+		<mutatorChances>
+			<VEE_ResurgentCaldera Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<FoggyMutator>0.05</FoggyMutator>
+			<MineralRich>0.5</MineralRich>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<InsectMegahive>0.02</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<SteamGeysers_Increased>0.03</SteamGeysers_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_CraterLake</defName>
+		<label>crater lake</label>
+		<iconTexturePath>World/Landmarks/VEE_CraterLake</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_CraterLake</nameMaker>
+		<category>mountain</category>
+		<mutatorChances>
+			<VEE_CraterLake Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<FoggyMutator>0.05</FoggyMutator>
+			<MineralRich>0.5</MineralRich>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<InsectMegahive>0.02</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<SteamGeysers_Increased>0.03</SteamGeysers_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_ToxicCrater</defName>
+		<label>toxic crater lake</label>
+		<iconTexturePath>World/Landmarks/VEE_ToxicCrater</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_ToxicCraterLake</nameMaker>
+		<category>mountain</category>
+		<mutatorChances>
+			<VEE_ToxicCrater Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<FoggyMutator>0.05</FoggyMutator>
+			<MineralRich>0.5</MineralRich>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<InsectMegahive>0.02</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<SteamGeysers_Increased>0.03</SteamGeysers_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_Volcano</defName>
+		<label>volcano</label>
+		<iconTexturePath>World/Landmarks/VEE_Volcano</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_Volcano</nameMaker>
+		<category>mountain</category>
+		<mutatorChances>
+			<VEE_Volcano Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<FoggyMutator>0.05</FoggyMutator>
+			<MineralRich>0.5</MineralRich>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<InsectMegahive>0.02</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<SteamGeysers_Increased>0.03</SteamGeysers_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_CalmBasin</defName>
+		<label>calm basin</label>
+		<iconTexturePath>World/Landmarks/VEE_MeteorCrater</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_CalmBasin</nameMaker>
+		<category>mountain</category>
+		<mutatorChances>
+			<VEE_CalmBasin Required="True"/>
+			<VEE_NoWind Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<FoggyMutator>0.05</FoggyMutator>
+			<MineralRich>0.5</MineralRich>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+			<Marshy>0.05</Marshy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<InsectMegahive>0.02</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<SteamGeysers_Increased>0.03</SteamGeysers_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_LoneIsland</defName>
+		<label>lone island</label>
+		<iconTexturePath>World/Landmarks/CoastalIsland</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<drawType>TerrainMask</drawType>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_LoneIsland</nameMaker>
+		<category>coastal</category>
+		<mutatorChances>
+			<VEE_LoneIsland Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.15</WetClimate>
+			<WindyMutator>0.15</WindyMutator>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<PlantGrove>0.05</PlantGrove>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_DetachedIceberg</defName>
+		<label>detached iceberg</label>
+		<iconTexturePath>World/Landmarks/Iceberg</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<drawType>TerrainMask</drawType>
+		<commonality>0.15</commonality>
+		<nameMaker>VEE_NamerLandmark_DetachedIceberg</nameMaker>
+		<category>coastal</category>
+		<terrainParameters>
+			<_Blend>0</_Blend>
+		</terrainParameters>
+		<mutatorChances>
+			<VEE_DetachedIceberg Required="True"/>
+			<SunnyMutator>0.15</SunnyMutator>
+			<WetClimate>0.15</WetClimate>
+			<WindyMutator>0.15</WindyMutator>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_IceAndFire</defName>
+		<label>ice and fire</label>
+		<iconTexturePath>World/Landmarks/VEE_IceAndFire</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<drawType>TerrainMask</drawType>
+		<commonality>0.15</commonality>
+		<nameMaker>VEE_NamerLandmark_IceAndFireIsland</nameMaker>
+		<category>coastal</category>
+		<terrainParameters>
+			<_Blend>0</_Blend>
+		</terrainParameters>
+		<mutatorChances>
+			<VEE_IceAndFire Required="True"/>
+			<SunnyMutator>0.15</SunnyMutator>
+			<WetClimate>0.15</WetClimate>
+			<WindyMutator>0.15</WindyMutator>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_LoneIslandWithLake</defName>
+		<label>central lake island</label>
+		<iconTexturePath>World/Landmarks/VEE_LoneIslandWithLake</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<drawType>TerrainMask</drawType>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_CentralLakeIsland</nameMaker>
+		<category>coastal</category>
+		<mutatorChances>
+			<VEE_LoneIslandWithLake Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.15</WetClimate>
+			<WindyMutator>0.15</WindyMutator>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<PlantGrove>0.05</PlantGrove>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_LoneIslandWithMountain</defName>
+		<label>resurgent island</label>
+		<iconTexturePath>World/Landmarks/CoastalIsland</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<drawType>TerrainMask</drawType>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_ResurgentIsland</nameMaker>
+		<category>coastal</category>
+		<mutatorChances>
+			<VEE_LoneIslandWithMountain Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.15</WetClimate>
+			<WindyMutator>0.15</WindyMutator>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<PlantGrove>0.05</PlantGrove>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_CoralReef</defName>
+		<label>coral reef</label>
+		<iconTexturePath>World/Landmarks/VEE_CoralReef</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<drawType>TerrainMask</drawType>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_CoralReef</nameMaker>
+		<category>coastal</category>
+		<mutatorChances>
+			<VEE_CoralReef Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.15</WetClimate>
+			<WindyMutator>0.15</WindyMutator>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<PlantGrove>0.05</PlantGrove>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_SaltPlains</defName>
+		<label>salt plains</label>
+		<drawScale>0.7</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_SaltPlains</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.2</commonality>
+		<nameMaker>VEE_NamerLandmark_SaltPlains</nameMaker>
+		<mutatorChances>
+			<VEE_SaltPlains Required="True"/>
+			<PlantLife_Decreased>0.5</PlantLife_Decreased>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+			<SunnyMutator>0.25</SunnyMutator>
+			<WindyMutator>0.25</WindyMutator>
+			<Fish_Decreased>0.5</Fish_Decreased>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<Junkyard MayRequire="Ludeon.RimWorld.Ideology">0.25</Junkyard>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_RockRidge</defName>
+		<label>rock ridge</label>
+		<iconTexturePath>World/Landmarks/VEE_Ridge</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_Ridges</nameMaker>
+		<category>mountain</category>
+		<mutatorChances>
+			<VEE_RockRidge Required="True"/>
+			<CaveLakes>0.15</CaveLakes>
+			<LavaCaves>0.15</LavaCaves>
+			<Stockpile>0.05</Stockpile>
+			<PlantLife_Increased>0.1</PlantLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<PlantGrove>0.1</PlantGrove>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.05</WetClimate>
+			<MineralRich>0.03</MineralRich>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<InsectMegahive>0.02</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_JaggedRocks</defName>
+		<label>jagged rocks</label>
+		<iconTexturePath>World/Landmarks/VEE_JaggedRocks</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_JaggedRocks</nameMaker>
+		<category>mountain</category>
+		<mutatorChances>
+			<VEE_JaggedRocks Required="True"/>
+			<CaveLakes>0.15</CaveLakes>
+			<LavaCaves>0.15</LavaCaves>
+			<Stockpile>0.05</Stockpile>
+			<PlantLife_Increased>0.1</PlantLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<PlantGrove>0.1</PlantGrove>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.05</WetClimate>
+			<MineralRich>0.03</MineralRich>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<InsectMegahive>0.02</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_SerpentineCanyons</defName>
+		<label>serpentine canyons</label>
+		<iconTexturePath>World/Landmarks/VEE_JaggedRocks</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.25</commonality>
+		<nameMaker>VEE_NamerLandmark_Canyons</nameMaker>
+		<category>mountain</category>
+		<mutatorChances>
+			<VEE_SerpentineCanyons Required="True"/>
+			<CaveLakes>0.15</CaveLakes>
+			<Stockpile>0.05</Stockpile>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<MineralRich>0.03</MineralRich>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+			<FoggyMutator>0.05</FoggyMutator>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<InsectMegahive>0.02</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<SteamGeysers_Increased>0.03</SteamGeysers_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_DryRiver</defName>
+		<label>dry river</label>
+		<drawScale>0.7</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_DryRiver</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.2</commonality>
+		<nameMaker>VEE_NamerLandmark_DryRiver</nameMaker>
+		<mutatorChances>
+			<VEE_DryRiver Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+			<SunnyMutator>0.25</SunnyMutator>
+			<WetClimate>0</WetClimate>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<Junkyard MayRequire="Ludeon.RimWorld.Ideology">0.25</Junkyard>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_Mangrove</defName>
+		<label>mangrove</label>
+		<iconTexturePath>World/Landmarks/Wetland</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.5</commonality>
+		<nameMaker>VEE_NamerLandmark_Mangrove</nameMaker>
+		<mutatorChances>
+			<VEE_MangroveTerrain Required="True"/>
+			<VEE_MangroveTrees Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<FoggyMutator>0.3</FoggyMutator>
+			<WetClimate>0.2</WetClimate>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<PlantGrove>0.05</PlantGrove>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_DustBowl</defName>
+		<label>dust bowl</label>
+		<drawScale>0.7</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_DustBowl</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.2</commonality>
+		<nameMaker>VEE_NamerLandmark_DustBowl</nameMaker>
+		<mutatorChances>
+			<VEE_DustBowl Required="True"/>
+			<VEE_PlantLife_Decimated Required="True"/>
+			<VEE_Fertility_Reduced Required="True"/>
+			<VEE_DustStorms Required="True"/>
+			<Stockpile>0.01</Stockpile>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<Junkyard MayRequire="Ludeon.RimWorld.Ideology">0.25</Junkyard>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_SulfuricLake</defName>
+		<label>sulfuric lake</label>
+		<drawScale>0.7</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_SulfuricLake</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.15</commonality>
+		<nameMaker>VEE_NamerLandmark_SulfuricLake</nameMaker>
+		<mutatorChances>
+			<VEE_SulfuricLake Required="True"/>
+			<PlantLife_Increased Required="True"/>
+			<VEE_RottenStench Required="True"/>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.25</Pollution_Increased>
+			<Junkyard MayRequire="Ludeon.RimWorld.Ideology">0.15</Junkyard>
+			<Stockpile>0.05</Stockpile>
+			<AnimalLife_Decreased>0.05</AnimalLife_Decreased>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Muddy>0.05</Muddy>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.05</WetClimate>
+			<WindyMutator>0.05</WindyMutator>
+			<InsectMegahive>0.01</InsectMegahive>
+			<AncientUplink>0.02</AncientUplink>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_SulfuricRiver</defName>
+		<label>sulfuric river</label>
+		<drawScale>0.7</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_SulfuricLake</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.15</commonality>
+		<nameMaker>VEE_NamerLandmark_SulfuricRiver</nameMaker>
+		<mutatorChances>
+			<VEE_SulfuricRiver Required="True"/>
+			<PlantLife_Increased Required="True"/>
+			<VEE_RottenStench Required="True"/>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.25</Pollution_Increased>
+			<Junkyard MayRequire="Ludeon.RimWorld.Ideology">0.15</Junkyard>
+			<Stockpile>0.05</Stockpile>
+			<AnimalLife_Decreased>0.5</AnimalLife_Decreased>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Muddy>0.05</Muddy>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.05</WetClimate>
+			<WindyMutator>0.05</WindyMutator>
+			<InsectMegahive>0.01</InsectMegahive>
+			<AncientUplink>0.02</AncientUplink>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_BurnedForest</defName>
+		<label>burned forest</label>
+		<iconTexturePath>World/Landmarks/VEE_BurnedForest</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.5</commonality>
+		<nameMaker>VEE_NamerLandmark_BurnedForest</nameMaker>
+		<mutatorChances>
+			<VEE_BurnedForest Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<FoggyMutator>0.3</FoggyMutator>
+			<WetClimate>0.2</WetClimate>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<PlantGrove>0.05</PlantGrove>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_BloomingFields</defName>
+		<label>blooming fields</label>
+		<iconTexturePath>World/Landmarks/VEE_BloomingFields</iconTexturePath>
+		<atlasSize>(1, 1)</atlasSize>
+		<commonality>0.5</commonality>
+		<nameMaker>VEE_NamerLandmark_BloomingFields</nameMaker>
+		<mutatorChances>
+			<VEE_Blooming_Buttercup Required="True"/>
+			<VEE_Blooming_ForgetMeNot Required="True"/>
+			<VEE_Blooming_Knapweed Required="True"/>
+			<VEE_Blooming_Loosestrife Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<WetClimate>0.2</WetClimate>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<Fertile>0.05</Fertile>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<PlantGrove>0.05</PlantGrove>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_CactusFields</defName>
+		<label>cactus fields</label>
+		<iconTexturePath>World/Landmarks/VEE_CactusFields</iconTexturePath>
+		<atlasSize>(1, 1)</atlasSize>
+		<commonality>0.5</commonality>
+		<nameMaker>VEE_NamerLandmark_CactusFields</nameMaker>
+		<mutatorChances>
+			<VEE_Cactus_Barrel Required="True"/>
+			<VEE_Cactus_Beavertail Required="True"/>
+			<VEE_Cactus_Hedgehog Required="True"/>
+			<VEE_Cactus_OrganPipe Required="True"/>
+			<VEE_PlantLife_Overgrown Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<AnimalLife_Increased>0.75</AnimalLife_Increased>
+			<AnimalHabitat>0.25</AnimalHabitat>
+			<SunnyMutator>0.05</SunnyMutator>
+			<AncientUplink>0.02</AncientUplink>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_FloodPlains</defName>
+		<label>flood plains</label>
+		<drawScale>1</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_FloodPlains</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.6</commonality>
+		<nameMaker>VEE_NamerLandmark_FloodPlains</nameMaker>
+		<mutatorChances>
+			<VEE_FloodPlains Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<AnimalLife_Increased>0.15</AnimalLife_Increased>
+			<VEE_PlantLife_Overgrown>0.2</VEE_PlantLife_Overgrown>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.1</WetClimate>
+			<WindyMutator>0.05</WindyMutator>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<PlantGrove>0.05</PlantGrove>
+			<Marshy>0.05</Marshy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<MixedBiome>0.5</MixedBiome>
+			<WildPlants>0.05</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.01</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_ContaminatedReservoir</defName>
+		<label>contaminated reservoir</label>
+		<drawScale>1</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_ContaminatedReservoir</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.3</commonality>
+		<nameMaker>VEE_NamerLandmark_ContaminatedReservoir</nameMaker>
+		<mutatorChances>
+			<VEE_ContaminatedReservoir Required="True"/>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">1</Pollution_Increased>
+			<Junkyard MayRequire="Ludeon.RimWorld.Ideology">0.25</Junkyard>
+			<Stockpile>0.05</Stockpile>
+			<AnimalLife_Decreased/>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Muddy>0.05</Muddy>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.05</WetClimate>
+			<WindyMutator>0.05</WindyMutator>
+			<InsectMegahive>0.01</InsectMegahive>
+			<AncientUplink>0.02</AncientUplink>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_ContaminatedRiver</defName>
+		<label>contaminated river</label>
+		<drawScale>0.7</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_ContaminatedReservoir</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.3</commonality>
+		<nameMaker>VEE_NamerLandmark_ContaminatedRiver</nameMaker>
+		<mutatorChances>
+			<VEE_ContaminatedRiver Required="True"/>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">1</Pollution_Increased>
+			<Junkyard MayRequire="Ludeon.RimWorld.Ideology">0.25</Junkyard>
+			<Stockpile>0.05</Stockpile>
+			<AnimalLife_Decreased/>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Muddy>0.05</Muddy>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.05</WetClimate>
+			<WindyMutator>0.05</WindyMutator>
+			<InsectMegahive>0.01</InsectMegahive>
+			<AncientUplink>0.02</AncientUplink>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_ContaminatedCoast</defName>
+		<label>contaminated coast</label>
+		<drawScale>0.7</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_ContaminatedReservoir</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.3</commonality>
+		<nameMaker>VEE_NamerLandmark_ContaminatedCoast</nameMaker>
+		<mutatorChances>
+			<VEE_ContaminatedCoast Required="True"/>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">1</Pollution_Increased>
+			<Junkyard MayRequire="Ludeon.RimWorld.Ideology">0.25</Junkyard>
+			<Stockpile>0.05</Stockpile>
+			<AnimalLife_Decreased/>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Muddy>0.05</Muddy>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.05</WetClimate>
+			<WindyMutator>0.05</WindyMutator>
+			<InsectMegahive>0.01</InsectMegahive>
+			<AncientUplink>0.02</AncientUplink>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_QuicksandPits</defName>
+		<label>quicksand pits</label>
+		<drawScale>0.8</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_QuicksandPits</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.25</commonality>
+		<nameMaker>VEE_NamerLandmark_QuicksandPits</nameMaker>
+		<mutatorChances>
+			<VEE_QuicksandPits Required="True"/>
+			<VEE_Sandstorms Required="True"/>
+			<SteamGeysers_Increased>0.25</SteamGeysers_Increased>
+			<Stockpile>0.05</Stockpile>
+			<MineralRich>0.03</MineralRich>
+			<Muddy>0.05</Muddy>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.75</SunnyMutator>
+			<WindyMutator>0.05</WindyMutator>
+			<InsectMegahive>0.01</InsectMegahive>
+			<MixedBiome>0.1</MixedBiome>
+			<AncientUplink>0.02</AncientUplink>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<ArcheanTrees>0.01</ArcheanTrees>
+		</mutatorChances>
+		<comboLandmarkMutators>
+			<Valley>0.1</Valley>
+			<Cavern>0.1</Cavern>
+			<Chasm>0.1</Chasm>
+			<TerraformingScar>0.1</TerraformingScar>
+		</comboLandmarkMutators>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_AbandonedFarmland</defName>
+		<label>abandoned farmlands</label>
+		<drawScale>1</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_AbandonedFarmland</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.25</commonality>
+		<nameMaker>VEE_NamerLandmark_AbandonedFarmlands</nameMaker>
+		<mutatorChances>
+			<VEE_AbandonedFarmland Required="True"/>
+			<SteamGeysers_Increased>0.25</SteamGeysers_Increased>
+			<Stockpile>0.05</Stockpile>
+			<MineralRich>0.03</MineralRich>
+			<Muddy>0.05</Muddy>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.75</SunnyMutator>
+			<WindyMutator>0.05</WindyMutator>
+			<InsectMegahive>0.01</InsectMegahive>
+			<MixedBiome>0.1</MixedBiome>
+			<AncientUplink>0.02</AncientUplink>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<ArcheanTrees>0.01</ArcheanTrees>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_DriftwoodShore</defName>
+		<label>driftwood shore</label>
+		<iconTexturePath>World/Landmarks/VEE_DriftwoodShore</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.75</commonality>
+		<nameMaker>VEE_NamerLandmark_DriftwoodShore</nameMaker>
+		<category>coastal</category>
+		<mutatorChances>
+			<VEE_DriftwoodShore Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.15</WetClimate>
+			<WindyMutator>0.15</WindyMutator>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<PlantGrove>0.05</PlantGrove>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_AlluvialFan</defName>
+		<label>alluvial fan</label>
+		<drawScale>1</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_FloodPlains</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.6</commonality>
+		<nameMaker>VEE_NamerLandmark_AlluvialFan</nameMaker>
+		<category>coastal</category>
+		<mutatorChances>
+			<VEE_AlluvialFan Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<AnimalLife_Increased>0.15</AnimalLife_Increased>
+			<VEE_PlantLife_Overgrown>0.2</VEE_PlantLife_Overgrown>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.1</WetClimate>
+			<WindyMutator>0.05</WindyMutator>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<Marshy>0.05</Marshy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<MixedBiome>0.5</MixedBiome>
+			<WildPlants>0.05</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<Fish_Increased>0.05</Fish_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_RelictDelta</defName>
+		<label>relict delta</label>
+		<drawScale>1</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_RelictDelta</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.6</commonality>
+		<nameMaker>VEE_NamerLandmark_RelictDelta</nameMaker>
+		<mutatorChances>
+			<VEE_RelictDelta Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+			<SunnyMutator>0.25</SunnyMutator>
+			<WetClimate>0</WetClimate>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<Junkyard MayRequire="Ludeon.RimWorld.Ideology">0.1</Junkyard>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_StagnantRivulet</defName>
+		<label>stagnant rivulet</label>
+		<drawScale>1</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_StagnantRivulet</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.3</commonality>
+		<nameMaker>VEE_NamerLandmark_StagnantRivulet</nameMaker>
+		<mutatorChances>
+			<VEE_StagnantRivulet Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<FoggyMutator>0.3</FoggyMutator>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<PlantGrove>0.05</PlantGrove>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef MayRequire="Ludeon.RimWorld.Royalty">
+		<defName>VEE_AnimaForest</defName>
+		<label>anima forest</label>
+		<iconTexturePath>World/Landmarks/VEE_AnimaForest</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.15</commonality>
+		<nameMaker>VEE_NamerLandmark_AnimaForest</nameMaker>
+		<mutatorChances>
+			<VEE_AnimaSoils Required="True"/>
+			<VEE_AnimaFlora Required="True"/>
+			<VEE_AnimaFauna MayRequire="sarg.alphaanimals" Required="True"/>
+			<VEE_JadeChunks Required="True"/>
+			<VEE_JadeiteMountains Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<FoggyMutator>0.3</FoggyMutator>
+			<WetClimate>0.2</WetClimate>
+			<AnimalLife_Increased>0.25</AnimalLife_Increased>
+			<AnimalHabitat>0.25</AnimalHabitat>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.5</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<PlantGrove>0.05</PlantGrove>
+			<Fish_Increased>0.05</Fish_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef MayRequire="Ludeon.RimWorld.Royalty">
+		<defName>VEE_AnimaCoast</defName>
+		<label>anima coast</label>
+		<iconTexturePath>World/Landmarks/VEE_AnimaForest</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.15</commonality>
+		<nameMaker>VEE_NamerLandmark_AnimaCoast</nameMaker>
+		<mutatorChances>
+			<VEE_AnimaSoils_Coast Required="True"/>
+			<VEE_AnimaFlora Required="True"/>
+			<VEE_AnimaFauna MayRequire="sarg.alphaanimals" Required="True"/>
+			<VEE_JadeChunks Required="True"/>
+			<VEE_JadeiteMountains Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.15</WetClimate>
+			<WindyMutator>0.15</WindyMutator>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<PlantGrove>0.05</PlantGrove>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<Fish_Increased>0.05</Fish_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_CradleOfLife</defName>
+		<label>cradle of life</label>
+		<iconTexturePath>World/Landmarks/VEE_CradleOfLife</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.5</commonality>
+		<nameMaker>VEE_NamerLandmark_CradleOfLife</nameMaker>
+		<mutatorChances>
+			<VEE_PlantLife_Overgrown Required="True"/>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<AnimalLife_Increased>1</AnimalLife_Increased>
+			<PlantGrove>0.5</PlantGrove>
+			<Fertile>1</Fertile>
+			<VEE_FertileRains>0.25</VEE_FertileRains>
+			<WildPlants>0.3</WildPlants>
+			<WildTropicalPlants>0.3</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<Fish_Increased>0.25</Fish_Increased>
+			<VEE_WildFruitTrees MayRequire="VanillaExpanded.VPlantsE">1</VEE_WildFruitTrees>
+			<VEE_AbundantPrey>1</VEE_AbundantPrey>
+			<VEE_ColossalFauna>0.5</VEE_ColossalFauna>
+			<VEE_FeralKinship>0.25</VEE_FeralKinship>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_WindBlownPlateau</defName>
+		<label>wind-blown plateau</label>
+		<iconTexturePath>World/Landmarks/Plateau</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.4</commonality>
+		<nameMaker>VEE_NamerLandmark_WindBlownPlateau</nameMaker>
+		<category>mountain</category>
+		<mutatorChances>
+			<Plateau Required="True"/>
+			<VEE_NaturalAerie>1</VEE_NaturalAerie>
+			<VEE_TornadoAlley>1</VEE_TornadoAlley>
+			<Stockpile>0.05</Stockpile>
+			<VEE_HardToTraverse>0.5</VEE_HardToTraverse>
+			<VEE_RagingWind Required="True"/>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<PlantGrove>0.1</PlantGrove>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<VEE_Fertility_Reduced>0.85</VEE_Fertility_Reduced>
+			<Muddy>0.05</Muddy>
+			<InsectMegahive>0.02</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<MineralRich>0.03</MineralRich>
+			<DryGround>0.15</DryGround>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_StoneForest</defName>
+		<label>stone forest</label>
+		<iconTexturePath>World/Landmarks/VEE_StoneForest</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>1</commonality>
+		<nameMaker>VEE_NamerLandmark_StoneForest</nameMaker>
+		<category>mountain</category>
+		<mutatorChances>
+			<VEE_StoneForest Required="True"/>
+			<CaveLakes>0.15</CaveLakes>
+			<LavaCaves>0.15</LavaCaves>
+			<Stockpile>0.05</Stockpile>
+			<PlantLife_Increased>0.1</PlantLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<PlantGrove>0.1</PlantGrove>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.05</WetClimate>
+			<MineralRich>0.03</MineralRich>
+			<Marshy>0.05</Marshy>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<InsectMegahive>0.02</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_GravelBeach</defName>
+		<label>gravel beach</label>
+		<drawScale>0.7</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_GravelBeach</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.2</commonality>
+		<category>coastal</category>
+		<nameMaker>VEE_NamerLandmark_GravelBeach</nameMaker>
+		<mutatorChances>
+			<VEE_GravelBeach Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+			<PlantLife_Decreased>0.1</PlantLife_Decreased>
+			<SunnyMutator>0.25</SunnyMutator>
+			<WetClimate>0</WetClimate>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<AncientUplink>0.02</AncientUplink>
+			<Junkyard MayRequire="Ludeon.RimWorld.Ideology">0.1</Junkyard>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_AuburnForest</defName>
+		<label>auburn forest</label>
+		<drawScale>0.8</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_AuburnForest</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.25</commonality>
+		<nameMaker>VEE_NamerLandmark_AuburnForest</nameMaker>
+		<mutatorChances>
+			<VEE_AuburnTree_Oaks Required="True"/>
+			<VEE_AuburnTree_Poplars Required="True"/>
+			<VEE_AuburnTree_Maples Required="True"/>
+			<VEE_AuburnTree_Birches Required="True"/>
+			<SteamGeysers_Increased>0.25</SteamGeysers_Increased>
+			<Stockpile>0.05</Stockpile>
+			<MineralRich>0.03</MineralRich>
+			<Sandy>0.05</Sandy>
+			<Muddy>0.05</Muddy>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.05</WetClimate>
+			<WindyMutator>0.05</WindyMutator>
+			<InsectMegahive>0.01</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<AncientUplink>0.02</AncientUplink>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<PlantGrove>0.05</PlantGrove>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<PlantLife_Increased>0.03</PlantLife_Increased>
+			<Fertile>0.05</Fertile>
+			<WildPlants>0.05</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<PlantGrove>0.05</PlantGrove>
+		</mutatorChances>
+		<comboLandmarkMutators>
+			<Valley>0.1</Valley>
+			<Cavern>0.1</Cavern>
+			<Chasm>0.1</Chasm>
+			<TerraformingScar>0.1</TerraformingScar>
+			<Wetland>0.02</Wetland>
+		</comboLandmarkMutators>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_Cenotes</defName>
+		<label>cenotes</label>
+		<drawScale>0.8</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_Cenotes</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.25</commonality>
+		<nameMaker>VEE_NamerLandmark_Cenotes</nameMaker>
+		<mutatorChances>
+			<VEE_Cenotes Required="True"/>
+			<VEE_PlantLife_Overgrown>0.25</VEE_PlantLife_Overgrown>
+			<Stockpile>0.05</Stockpile>
+			<MineralRich>0.03</MineralRich>
+			<Sandy>0.05</Sandy>
+			<Muddy>0.05</Muddy>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.05</WetClimate>
+			<WindyMutator>0.05</WindyMutator>
+			<InsectMegahive>0.05</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<AncientUplink>0.02</AncientUplink>
+			<AnimalLife_Increased>0.25</AnimalLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<PlantGrove>0.25</PlantGrove>
+			<ArcheanTrees>0.05</ArcheanTrees>
+			<Fertile>0.25</Fertile>
+			<WildPlants>0.25</WildPlants>
+			<WildTropicalPlants>0.5</WildTropicalPlants>
+			<PlantGrove>0.05</PlantGrove>
+		</mutatorChances>
+		<comboLandmarkMutators>
+			<Valley>0.1</Valley>
+			<Cavern>0.1</Cavern>
+			<Chasm>0.1</Chasm>
+			<TerraformingScar>0.1</TerraformingScar>
+			<Wetland>0.02</Wetland>
+		</comboLandmarkMutators>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_BasaltCape</defName>
+		<label>basalt cape</label>
+		<iconTexturePath>World/Landmarks/VEE_BasaltCape</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<coastRotateMode>ToCoast</coastRotateMode>
+		<drawType>TerrainMask</drawType>
+		<commonality>0.75</commonality>
+		<nameMaker>VEE_NamerLandmark_BasaltCape</nameMaker>
+		<category>coastal</category>
+		<mutatorChances>
+			<VEE_BasaltCape Required="True"/>
+			<VEE_ObsidianChunks Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.25</WetClimate>
+			<WindyMutator>0.25</WindyMutator>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<PlantGrove>0.15</PlantGrove>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_RedDesert</defName>
+		<label>red sand desert</label>
+		<iconTexturePath>World/Landmarks/VEE_RedDesert</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.2</commonality>
+		<nameMaker>VEE_NamerLandmark_RedSandDesert</nameMaker>
+		<mutatorChances>
+			<VEE_RedDesert Required="True"/>
+			<VEE_RedDesertPlants Required="True"/>
+			<VEE_Sandstorms Required="True"/>
+			<VEE_Cactus_Barrel Required="True"/>
+			<VEE_Cactus_Hedgehog Required="True"/>
+			<Stockpile>0.15</Stockpile>
+			<AncientUplink>0.15</AncientUplink>
+			<SunnyMutator>0.05</SunnyMutator>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<WindyMutator>0.05</WindyMutator>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_VolcanicSandDesert</defName>
+		<label>volcanic sand desert</label>
+		<iconTexturePath>World/Landmarks/VEE_VolcanicDesert</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.2</commonality>
+		<nameMaker>VEE_NamerLandmark_VolcanicSandDesert</nameMaker>
+		<mutatorChances>
+			<VEE_VolcanicSandDesert Required="True"/>
+			<VEE_VolcanicSandDesertFlora Required="True"/>
+			<Stockpile>0.15</Stockpile>
+			<AncientUplink>0.15</AncientUplink>
+			<SunnyMutator>0.05</SunnyMutator>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<WindyMutator>0.05</WindyMutator>
+			<SteamGeysers_Increased> 0.25</SteamGeysers_Increased>
+			<VEE_ObsidianChunks>0.25</VEE_ObsidianChunks>
+			<MineralRich>0.05</MineralRich>
+			<ObsidianDeposits>0.25</ObsidianDeposits>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_PermafrostBasin</defName>
+		<label>permafrost basin</label>
+		<iconTexturePath>World/Landmarks/VEE_PermafrostBasin</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.15</commonality>
+		<nameMaker>VEE_NamerLandmark_PermafrostBasin</nameMaker>
+		<mutatorChances>
+			<VEE_PermafrostBasin Required="True"/>
+			<VEE_DeepSnow Required="True"/>
+			<AnimalLife_Decreased>0.25</AnimalLife_Decreased>
+			<WetClimate>0.25</WetClimate>
+			<WindyMutator>0.15</WindyMutator>
+			<VEE_Fertility_Reduced>0.25</VEE_Fertility_Reduced>
+			<VEE_HardToTraverse>0.5</VEE_HardToTraverse>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_QuicksandDunes</defName>
+		<label>quicksand dunes</label>
+		<iconTexturePath>World/Landmarks/VEE_QuicksandDunes</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.2</commonality>
+		<nameMaker>VEE_NamerLandmark_QuicksandDunes</nameMaker>
+		<mutatorChances>
+			<VEE_QuicksandDunes Required="True"/>
+			<Stockpile>0.15</Stockpile>
+			<AncientUplink>0.15</AncientUplink>
+			<SunnyMutator>0.05</SunnyMutator>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<WindyMutator>0.05</WindyMutator>
+			<VEE_HardToTraverse>1</VEE_HardToTraverse>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_PebbleDunes</defName>
+		<label>pebble dunes</label>
+		<iconTexturePath>World/Landmarks/VEE_PebbleDunes</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.2</commonality>
+		<nameMaker>VEE_NamerLandmark_PebbleDunes</nameMaker>
+		<mutatorChances>
+			<VEE_PebbleDunes Required="True"/>
+			<Stockpile>0.15</Stockpile>
+			<AncientUplink>0.15</AncientUplink>
+			<SunnyMutator>0.05</SunnyMutator>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<WindyMutator>0.05</WindyMutator>
+			<VEE_HardToTraverse>1</VEE_HardToTraverse>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_LittoralDunes</defName>
+		<label>littoral dunes</label>
+		<iconTexturePath>World/Landmarks/VEE_LittoralDunes</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.75</commonality>
+		<nameMaker>VEE_NamerLandmark_LittoralDunes</nameMaker>
+		<category>coastal</category>
+		<mutatorChances>
+			<VEE_LittoralDunes Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.25</WetClimate>
+			<WindyMutator>0.25</WindyMutator>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<PlantGrove>0.15</PlantGrove>
+			<PlantLife_Increased>1</PlantLife_Increased>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_RisingWaters</defName>
+		<label>rising waters</label>
+		<iconTexturePath>World/Landmarks/VEE_RisingWaters</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.5</commonality>
+		<nameMaker>VEE_NamerLandmark_RisingWaters</nameMaker>
+		<category>coastal</category>
+		<mutatorChances>
+			<VEE_RisingWaters Required="True"/>
+			<VEE_StrongerTides MayRequire="VanillaExpanded.VFEPower">1</VEE_StrongerTides>
+			<Stockpile>0.05</Stockpile>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.25</WetClimate>
+			<WindyMutator>0.25</WindyMutator>
+			<AnimalHabitat>0.05</AnimalHabitat>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<PlantGrove>0.15</PlantGrove>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.05</Muddy>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<Fish_Increased>0.5</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef MayRequire="Ludeon.RimWorld.Anomaly">
+		<defName>VEE_FleshPits</defName>
+		<label>flesh pits</label>
+		<iconTexturePath>World/Landmarks/VEE_FleshPits</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.5</commonality>
+		<nameMaker>VEE_NamerLandmark_FleshPits</nameMaker>
+		<mutatorChances>
+			<VEE_FleshPits MayRequire="Ludeon.RimWorld.Anomaly" Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<WetClimate>0.2</WetClimate>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<Fertile>0.05</Fertile>
+			<WildPlants>0.1</WildPlants>
+			<WildTropicalPlants>0.03</WildTropicalPlants>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<PlantGrove>0.05</PlantGrove>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_TemperateGrasslands</defName>
+		<label>temperate grasslands</label>
+		<drawScale>1</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_TemperateGrasslands</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.25</commonality>
+		<nameMaker>VEE_NamerLandmark_TemperateGrasslands</nameMaker>
+		<mutatorChances>
+			<VEE_PlantLife_Overgrown Required="True"/>
+			<VEE_NoTrees Required="True"/>
+			<VEE_PlentifulGrass Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<MineralRich>0.03</MineralRich>
+			<Sandy>0.05</Sandy>
+			<Muddy>0.05</Muddy>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.05</SunnyMutator>
+			<WetClimate>0.05</WetClimate>
+			<WindyMutator>0.05</WindyMutator>
+			<InsectMegahive>0.05</InsectMegahive>
+			<MixedBiome>0.5</MixedBiome>
+			<AncientUplink>0.02</AncientUplink>
+			<AnimalLife_Increased>0.25</AnimalLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<PlantGrove>0.25</PlantGrove>
+			<ArcheanTrees>0.05</ArcheanTrees>
+			<Fertile>0.25</Fertile>
+			<WildPlants>0.25</WildPlants>
+			<WildTropicalPlants>0.15</WildTropicalPlants>
+			<PlantGrove>0.05</PlantGrove>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_IceSpires</defName>
+		<label>ice spires</label>
+		<iconTexturePath>World/Landmarks/VEE_IceSpires</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.2</commonality>
+		<nameMaker>VEE_NamerLandmark_IceSpires</nameMaker>
+		<mutatorChances>
+			<VEE_IceSpires Required="True"/>
+			<SunnyMutator>0.15</SunnyMutator>
+			<Stockpile>0.15</Stockpile>
+			<AncientUplink>0.15</AncientUplink>
+			<WindyMutator>0.05</WindyMutator>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_GlacialMoraine</defName>
+		<label>glacial moraine</label>
+		<iconTexturePath>World/Landmarks/Wetland</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.5</commonality>
+		<nameMaker>VEE_NamerLandmark_GlacialMoraine</nameMaker>
+		<mutatorChances>
+			<VEE_GlacialMoraine Required="True"/>
+			<SunnyMutator>0.15</SunnyMutator>
+			<Stockpile>0.15</Stockpile>
+			<AncientUplink>0.15</AncientUplink>
+			<WindyMutator>0.05</WindyMutator>
+			<AnimalLife_Decreased>0.15</AnimalLife_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_Sinkholes</defName>
+		<label>sinkholes</label>
+		<iconTexturePath>World/Landmarks/VEE_StoneForest</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.2</commonality>
+		<nameMaker>VEE_NamerLandmark_Sinkholes</nameMaker>
+		<mutatorChances>
+			<VEE_Sinkholes Required="True"/>
+			<Stockpile>0.15</Stockpile>
+			<AncientUplink>0.15</AncientUplink>
+			<SunnyMutator>0.05</SunnyMutator>
+			<Pollution_Increased MayRequire="Ludeon.RimWorld.Biotech">0.02</Pollution_Increased>
+			<WindyMutator>0.05</WindyMutator>
+			<SteamGeysers_Increased> 0.15</SteamGeysers_Increased>
+			<MineralRich>0.05</MineralRich>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_TropicalBeach</defName>
+		<label>tropical beach</label>
+		<drawScale>1</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_TemperateGrasslands</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.25</commonality>
+		<nameMaker>VEE_NamerLandmark_TropicalBeach</nameMaker>
+		<mutatorChances>
+			<VEE_TropicalBeach Required="True"/>
+			<VEE_TropicalBeachFlora Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<MineralRich>0.03</MineralRich>
+			<Sandy>0.05</Sandy>
+			<Muddy>0.05</Muddy>
+			<FoggyMutator>0.05</FoggyMutator>
+			<SunnyMutator>0.5</SunnyMutator>
+			<WetClimate>0.05</WetClimate>
+			<WindyMutator>0.05</WindyMutator>
+			<InsectMegahive>0.05</InsectMegahive>
+			<AncientUplink>0.02</AncientUplink>
+			<AnimalLife_Increased>0.25</AnimalLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<ArcheanTrees>0.05</ArcheanTrees>
+			<Fertile>0.25</Fertile>
+			<WildTropicalPlants>1</WildTropicalPlants>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_LaurelForest</defName>
+		<label>laurel forest</label>
+		<drawScale>1</drawScale>
+		<iconTexturePath>World/Landmarks/VEE_TemperateGrasslands</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.25</commonality>
+		<nameMaker>VEE_NamerLandmark_LaurelForest</nameMaker>
+		<mutatorChances>
+			<VEE_LaurelForest Required="True"/>
+			<VEE_Mossy Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<MineralRich>0.03</MineralRich>
+			<Muddy>0.05</Muddy>
+			<FoggyMutator>0.5</FoggyMutator>
+			<SunnyMutator>0.5</SunnyMutator>
+			<WetClimate>0.75</WetClimate>
+			<WindyMutator>0.05</WindyMutator>
+			<InsectMegahive>0.05</InsectMegahive>
+			<AncientUplink>0.02</AncientUplink>
+			<AnimalLife_Increased>0.25</AnimalLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<ArcheanTrees>0.05</ArcheanTrees>
+			<Fertile>0.75</Fertile>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_Moor</defName>
+		<label>moor</label>
+		<iconTexturePath>World/Landmarks/VEE_Moor</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.5</commonality>
+		<nameMaker>VEE_NamerLandmark_Moor</nameMaker>
+		<mutatorChances>
+			<VEE_Moor Required="True"/>
+			<VEE_MoorFlora Required="True"/>
+			<Stockpile>0.05</Stockpile>
+			<FoggyMutator>1</FoggyMutator>
+			<AnimalLife_Increased>0.05</AnimalLife_Increased>
+			<AnimalHabitat>0.15</AnimalHabitat>
+			<Sandy>0.05</Sandy>
+			<Fertile>0.05</Fertile>
+			<Muddy>0.75</Muddy>
+			<ArcheanTrees>0.01</ArcheanTrees>
+			<AncientUplink>0.02</AncientUplink>
+			<PlantLife_Increased>0.05</PlantLife_Increased>
+			<Fish_Increased>0.05</Fish_Increased>
+			<Fish_Decreased>0.01</Fish_Decreased>
+		</mutatorChances>
+	</LandmarkDef>
+	<LandmarkDef>
+		<defName>VEE_LushLavaFields</defName>
+		<label>lush lava fields</label>
+		<iconTexturePath>World/Landmarks/VEE_Moor</iconTexturePath>
+		<atlasSize>(2, 2)</atlasSize>
+		<commonality>0.25</commonality>
+		<nameMaker>VEE_NamerLandmark_LushLavaFields</nameMaker>
+		<mutatorChances>
+			<VEE_LushLavaFields Required="True"/>
+			<VEE_FirewoodTrees Required="True"/>
+			<SteamGeysers_Increased> 0.25</SteamGeysers_Increased>
+			<Stockpile>0.05</Stockpile>
+			<AnimalLife_Increased>0.25</AnimalLife_Increased>
+			<PlantLife_Increased>0.5</PlantLife_Increased>
+			<SunnyMutator>0.1</SunnyMutator>
+			<WindyMutator>0.05</WindyMutator>
+			<Sandy>0.05</Sandy>
+			<Fertile>1</Fertile>
+			<Muddy>0.05</Muddy>
+			<AncientUplink>0.02</AncientUplink>
+			<MineralRich>0.05</MineralRich>
+			<ObsidianDeposits>0.25</ObsidianDeposits>
+		</mutatorChances>
+	</LandmarkDef>
+</Defs>

@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: fin -->
+<BMT_Fin.label>nageoire</BMT_Fin.label>
+
+<!-- EN: gill -->
+<BMT_FishGill.label>branchie</BMT_FishGill.label>
+
+<!-- EN: tail -->
+<BMT_FishTail.label>queue</BMT_FishTail.label>
+
+
+<!-- EN: back -->
+<BMT_Back.label>dos</BMT_Back.label>
+
+<!-- EN: beak -->
+<BMT_DinoBeak.label>bec</BMT_DinoBeak.label>
+
+<!-- EN: blade feather crest -->
+<BMT_FeatherCrest.label>crête de lameplume</BMT_FeatherCrest.label>
+
+<!-- EN: front claw -->
+<BMT_FrontClaw.label>griffe avant</BMT_FrontClaw.label>
+<!-- EN: claw -->
+<BMT_FrontClaw.labelShort>griffe</BMT_FrontClaw.labelShort>
+
+<!-- EN: thumb Spike -->
+<BMT_FrontThumbSpike.label>pouce pointu</BMT_FrontThumbSpike.label>
+
+<!-- EN: neck frill -->
+<BMT_NeckFrill.label>collerette</BMT_NeckFrill.label>
+
+<!-- EN: bony-cored scales -->
+<BMT_Osteoderm.label>écailles à carapace osseuse</BMT_Osteoderm.label>
+
+<!-- EN: bony-cored plates -->
+<BMT_OsteodermPlates.label>plaques à carapace osseuse</BMT_OsteodermPlates.label>
+
+<!-- EN: bony-cored spikes -->
+<BMT_OsteodermSpikes.label>pointes à carapace osseuse</BMT_OsteodermSpikes.label>
+
+<!-- EN: rear claw -->
+<BMT_RearClaw.label>griffe arrière</BMT_RearClaw.label>
+
+<!-- EN: sickle claw -->
+<BMT_RearSickleClaw.label>griffe faucille</BMT_RearSickleClaw.label>
+
+<!-- EN: tail -->
+<BMT_Tail.label>queue</BMT_Tail.label>
+
+<!-- EN: tail -->
+<BMT_TailTip.label>queue</BMT_TailTip.label>
+
+<!-- EN: tail -->
+<BMT_TailWeapon.label>queue</BMT_TailWeapon.label>
+
+
+<!-- EN: wing -->
+<BMT_MothWing.label>aile</BMT_MothWing.label>
+
+
+<!-- EN: tentacle -->
+<BMT_ArmLeg.label>tentacule</BMT_ArmLeg.label>
+
+
+<!-- EN: snail foot -->
+<BiomesCore_SnailFoot.label>pied</BiomesCore_SnailFoot.label>
+
+<!-- EN: mouth -->
+<BiomesCore_SnailMouth.label>bouche</BiomesCore_SnailMouth.label>
+
+<!-- EN: eyestalk -->
+<RWBLeftEyeStalk.label>pédoncule oculaire</RWBLeftEyeStalk.label>
+
+<!-- EN: mucous gland -->
+<RWBMucousGland.label>glande muqueuse</RWBMucousGland.label>
+
+<!-- EN: eyestalk -->
+<RWBRightEyeStalk.label>pédoncule oculaire</RWBRightEyeStalk.label>
+
+
+<!-- EN: caphalothorax -->
+<BMT_Cephalothorax.label>caphalothorax</BMT_Cephalothorax.label>
+
+<!-- EN: left pedipalp -->
+<BMT_LeftPedipalp.label>pédipalpe gauche</BMT_LeftPedipalp.label>
+
+<!-- EN: right pedipalp -->
+<BMT_RightPedipalp.label>pédipalpe droit</BMT_RightPedipalp.label>
+
+<!-- EN: abdomen -->
+<BMT_SpiderAbdomen.label>abdomen</BMT_SpiderAbdomen.label>
+
+<!-- EN: spinneret -->
+<BMT_Spinneret.label>filière</BMT_Spinneret.label>
+
+<!-- EN: stinger -->
+<BMT_Stinger.label>dard</BMT_Stinger.label>
+
+
+</LanguageData>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: make limestone blocks w/ flint byproduct -->
+<VBY_MakeLimestoneBlocksPlusFlint.label>fabriquer des blocs de calcaire et du silex</VBY_MakeLimestoneBlocksPlusFlint.label>
+<!-- EN: A less careful way of cutting limestone blocks that results in both blocks and a flint by-product. -->
+<VBY_MakeLimestoneBlocksPlusFlint.description>Une manière moins prudente de tailler des blocs de calcaire qui permet d'obtenir à la fois des blocs et un sous-produit de silex.</VBY_MakeLimestoneBlocksPlusFlint.description>
+<!-- EN: doing an unknown recipe. -->
+<VBY_MakeLimestoneBlocksPlusFlint.jobString>réalise une recette inconnue.</VBY_MakeLimestoneBlocksPlusFlint.jobString>
+
+<!-- EN: smash limestone rocks -->
+<VBY_SmashRocks.label>fracasser des gravats en calcaire</VBY_SmashRocks.label>
+<!-- EN: Smash two limestone rocks together to break into smaller fragments of flint. -->
+<VBY_SmashRocks.description>Fracasser deux gravats en calcaire l'un contre l'autre pour les briser en petits fragments de silex.</VBY_SmashRocks.description>
+<!-- EN: smashing rocks. -->
+<VBY_SmashRocks.jobString>fracasse les gravats en calcaire.</VBY_SmashRocks.jobString>
+
+
+</LanguageData>

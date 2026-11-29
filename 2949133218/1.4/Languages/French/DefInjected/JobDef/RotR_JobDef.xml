@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<RomanceOnTheRim_GoToLoversPos.reportString>s'approche de TargetA.</RomanceOnTheRim_GoToLoversPos.reportString>
+<RomanceOnTheRim_InitiateKiss.reportString>embrasse TargetA.</RomanceOnTheRim_InitiateKiss.reportString>
+<RomanceOnTheRim_ReceiveKiss.reportString>embrassé par TargetA.</RomanceOnTheRim_ReceiveKiss.reportString>
+<RomanceOnTheRim_PillowTalk.reportString>parle avec TargetB sur l'oreiller.</RomanceOnTheRim_PillowTalk.reportString>
+<RomanceOnTheRim_PlayInstrument.reportString>joue d'un instrument.</RomanceOnTheRim_PlayInstrument.reportString>
+<RomanceOnTheRim_EnjoyPerformance.reportString>apprécie la performance musicale.</RomanceOnTheRim_EnjoyPerformance.reportString>
+<RomanceOnTheRim_SkygazeTogether.reportString>observe les étoiles avec TargetB.</RomanceOnTheRim_SkygazeTogether.reportString>
+
+
+<RotR_Job_CeremonyEntrance.reportString>assiste à la cérémonie de mariage.</RotR_Job_CeremonyEntrance.reportString>
+<RotR_Job_SpectateCeremony.reportString>assiste à la cérémonie de mariage.</RotR_Job_SpectateCeremony.reportString>
+<RotR_Job_Procession.reportString>procession.</RotR_Job_Procession.reportString>
+<RotR_Job_WaitForProcession.reportString>se prépare.</RotR_Job_WaitForProcession.reportString>
+<RotR_Job_Marry.reportString>se marie.</RotR_Job_Marry.reportString>
+<RotR_Job_HostCeremony.reportString>accueille.</RotR_Job_HostCeremony.reportString>
+
+<!-- V1.4.0 -->
+<RotR_Job_TalkWith.reportString>parler avec TargetA.</RotR_Job_TalkWith.reportString>
+
+
+</LanguageData>

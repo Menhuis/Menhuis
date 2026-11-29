@@ -1,0 +1,869 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: RomanceOnTheRim-Get joy together -->
+<RomanceOnTheRim_Interaction_GetJoyTogether.label>La joie de vivre ensemble</RomanceOnTheRim_Interaction_GetJoyTogether.label>
+<!-- EN:
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] found joy in each other's company during their free time.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] took a break from their duties to indulge in a shared hobby.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] spent quality time together, away from the hustle of the colony.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] sought comfort in each other's presence, engaging in their favorite pastime.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] cherished their mutual leisure time, bringing them closer.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] found solace in their shared relaxation, strengthening their bond.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] reveled in their shared downtime, disconnecting from the harsh realities of their surroundings.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] escaped from their routines, finding solace and laughter in their shared pastime.</li>
+-->
+<RomanceOnTheRim_Interaction_GetJoyTogether.logRulesInitiator.rulesStrings>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont trouvé de la joie dans la compagnie de l'autre pendant leur temps libre.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont pris une pause de leurs devoirs pour se consacrer à un hobby commun.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont passé du temps de qualité ensemble, loin de l'agitation de la colonie.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont cherché du réconfort dans la présence de l'autre, se livrant à leur passe-temps favori.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont chéri leur temps de loisirs commun, ce qui les a rapprochés.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont trouvé du réconfort dans leur détente partagée, renforçant ainsi leur lien.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] se sont réjouis de leur temps de repos commun, se déconnectant des réalités difficiles de leur environnement.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont échappé à leur routine, trouvant du réconfort et des rires dans leur passe-temps partagé.</li>
+</RomanceOnTheRim_Interaction_GetJoyTogether.logRulesInitiator.rulesStrings>
+
+<!-- EN: RomanceOnTheRim-Kiss -->
+<RomanceOnTheRim_Interaction_Kiss.label>Embrasser</RomanceOnTheRim_Interaction_Kiss.label>
+<!-- EN:
+  <li>r_interaction(Kiss_type==Common)->[gentle_action], [gentle_kiss].</li>
+  <li>gentle_action->[INITIATOR_nameDef] wrapped [INITIATOR_possessive] arms around [RECIPIENT_nameDef]</li>
+  <li>gentle_action->[INITIATOR_nameDef] softly caressed [RECIPIENT_nameDef]'s cheek</li>
+  <li>gentle_action->[INITIATOR_nameDef] tucked a loose strand of hair behind [RECIPIENT_nameDef]'s ear</li>
+  <li>gentle_action->[INITIATOR_nameDef] lightly traced the contours of [RECIPIENT_nameDef]'s face</li>
+  <li>gentle_action->[INITIATOR_nameDef] took [RECIPIENT_nameDef]'s hand into [INITIATOR_possessive] own</li>
+  <li>gentle_action->[INITIATOR_nameDef] held [RECIPIENT_nameDef] close</li>
+  <li>gentle_action->[INITIATOR_nameDef] gently lifted [RECIPIENT_nameDef]'s chin</li>
+  <li>gentle_action->[INITIATOR_nameDef] ran [INITIATOR_possessive] fingers through [RECIPIENT_nameDef]'s hair</li>
+  <li>gentle_kiss->planting a warm kiss on [RECIPIENT_possessive] cheek</li>
+  <li>gentle_kiss->sealed a promise with a gentle kiss on [RECIPIENT_possessive] lips</li>
+  <li>gentle_kiss->brushed [RECIPIENT_possessive] lips lightly with [INITIATOR_possessive] own</li>
+  <li>gentle_kiss->leaning in to peck [RECIPIENT_objective] on the cheek</li>
+  <li>gentle_kiss->delivered a sweet peck on [RECIPIENT_possessive] forehead</li>
+  <li>gentle_kiss->planted a series of quick kisses on [RECIPIENT_possessive] face</li>
+  <li>gentle_kiss->stole a playful kiss from [RECIPIENT_objective]</li>
+  <li>gentle_kiss->drawing [RECIPIENT_objective] into a slow, intense kiss</li>
+  <li>r_interaction(Kiss_type==Romantic)->[passionate_action], [passionate_kissing].</li>
+  <li>passionate_action->[INITIATOR_nameDef] gripped [RECIPIENT_nameDef]'s waist firmly, pressing their bodies together</li>
+  <li>passionate_action->[INITIATOR_nameDef] tugged [RECIPIENT_nameDef] closer by the belt loops</li>
+  <li>passionate_action->[INITIATOR_nameDef] backed [RECIPIENT_nameDef] against a wall</li>
+  <li>passionate_action->[INITIATOR_nameDef] trapped [RECIPIENT_nameDef] in a heated gaze before pulling [RECIPIENT_objective] in</li>
+  <li>passionate_action->[INITIATOR_nameDef] slid [INITIATOR_possessive] hand around the nape of [RECIPIENT_nameDef]'s neck</li>
+  <li>passionate_action->[INITIATOR_nameDef] leaned into [RECIPIENT_nameDef], [INITIATOR_possessive] hand trailing up [RECIPIENT_possessive] back</li>
+  <li>passionate_action->[INITIATOR_nameDef] latched onto [RECIPIENT_nameDef]'s hand, spinning [RECIPIENT_objective] around</li>
+  <li>passionate_action->[INITIATOR_nameDef] jumped into [RECIPIENT_nameDef]'s embrace, catching [RECIPIENT_objective] off guard</li>
+  <li>passionate_kissing->devoured [RECIPIENT_possessive] lips in a heated kiss</li>
+  <li>passionate_kissing->pulled [RECIPIENT_objective] into a fervent kiss</li>
+  <li>passionate_kissing->explored [RECIPIENT_possessive] mouth with a passionate kiss</li>
+  <li>passionate_kissing->their lips crashing together in a searing kiss</li>
+  <li>passionate_kissing->sniffed the scent of [RECIPIENT_objective] greedily</li>
+  <li>passionate_kissing->grabbed [RECIPIENT_possessive] lower lip and bited it lightly</li>
+  <li>passionate_kissing->puckered up and gave [RECIPIENT_objective] a big smooch</li>
+  <li>passionate_kissing->shared an all-consuming, breath-stealing kiss</li>
+-->
+<RomanceOnTheRim_Interaction_Kiss.logRulesInitiator.rulesStrings>
+  <li>r_interaction(Kiss_type==Common)->[gentle_action] et [gentle_kiss].</li>
+  <li>gentle_action->[INITIATOR_nameDef] a enroulé ses bras autour de [RECIPIENT_nameDef]</li>
+  <li>gentle_action->[INITIATOR_nameDef] a doucement caressé la joue de [RECIPIENT_nameDef]</li>
+  <li>gentle_action->[INITIATOR_nameDef] a glissé une mèche de cheveux derrière l'oreille de [RECIPIENT_nameDef]</li>
+  <li>gentle_action->[INITIATOR_nameDef] a légèrement tracé les contours du visage de [RECIPIENT_nameDef]</li>
+  <li>gentle_action->[INITIATOR_nameDef] a pris la main de [RECIPIENT_nameDef] dans la sienne</li>
+  <li>gentle_action->[INITIATOR_nameDef] a tenu [RECIPIENT_nameDef] près de [INITIATOR_objective]</li>
+  <li>gentle_action->[INITIATOR_nameDef] a doucement soulevé le menton de [RECIPIENT_nameDef]</li>
+  <li>gentle_action->[INITIATOR_nameDef] a passé ses doigts dans les cheveux de [RECIPIENT_nameDef]</li>
+  <li>gentle_kiss->a déposé un baiser chaud sur sa joue</li>
+  <li>gentle_kiss->a scellé une promesse avec un baiser doux sur ses lèvres</li>
+  <li>gentle_kiss->a effleuré ses lèvres avec les siennes</li>
+  <li>gentle_kiss->s'est penché pour lui donner un petit baiser sur la joue</li>
+  <li>gentle_kiss->a déposé un doux baiser sur son front</li>
+  <li>gentle_kiss->lui a donné une série de baisers rapides sur le visage</li>
+  <li>gentle_kiss->a volé un baiser espiègle de sa part</li>
+  <li>gentle_kiss->l'a attirée dans un baiser lent et intense</li>
+  <li>r_interaction(Kiss_type==Romantic)->[passionate_action] [passionate_kissing].</li>
+  <li>passionate_action->[INITIATOR_nameDef] a saisi fermement la taille de [RECIPIENT_nameDef], pressant leurs corps l'un contre l'autre</li>
+  <li>passionate_action->[INITIATOR_nameDef] a attiré [RECIPIENT_nameDef] vers [INITIATOR_objective] par les passants de sa ceinture</li>
+  <li>passionate_action->[INITIATOR_nameDef] a plaqué [RECIPIENT_nameDef] contre un mur</li>
+  <li>passionate_action->[INITIATOR_nameDef] a fixé [RECIPIENT_nameDef] d'un regard intense avant de l'attirer vers [INITIATOR_objective]</li>
+  <li>passionate_action->[INITIATOR_nameDef] a glissé sa main dans la nuque de [RECIPIENT_nameDef]</li>
+  <li>passionate_action->[INITIATOR_nameDef] a penché son corps vers [RECIPIENT_nameDef], a glissé sa main le long de son dos</li>
+  <li>passionate_action->[INITIATOR_nameDef] a attrapé la main de [RECIPIENT_nameDef], l'a fait tourner sur [RECIPIENT_pronoun]-même</li>
+  <li>passionate_action(RECIPIENT_gender!=Female)->[INITIATOR_nameDef] a sauté dans les bras de [RECIPIENT_nameDef], le prenant au dépourvu</li>
+  <li>passionate_action(RECIPIENT_gender==Female)->[INITIATOR_nameDef] a sauté dans les bras de [RECIPIENT_nameDef], la prenant au dépourvu</li>
+  <li>passionate_kissing->, dévorant ses lèvres dans un baiser passionné</li>
+  <li>passionate_kissing->et l'a embrassée passionnément</li>
+  <li>passionate_kissing->et a exploré sa bouche d'un baiser passionné</li>
+  <li>passionate_kissing->, leurs lèvres s'écrasant dans un baiser brûlant</li>
+  <li>passionate_kissing->et a humé son parfum avec avidité</li>
+  <li>passionate_kissing->et a saisi sa lèvre inférieure pour la mordre légèrement</li>
+  <li>passionate_kissing->, a plissé les lèvres et lui a donné un gros baiser</li>
+  <li>passionate_kissing->et lui a donné un baiser passionné qui lui a coupé le souffle</li>
+</RomanceOnTheRim_Interaction_Kiss.logRulesInitiator.rulesStrings>
+<!-- EN:
+  <li>r_interaction(Kiss_type==Common)->[gentle_action], [gentle_kiss][gentle_reaction].</li>
+  <li>gentle_action->[INITIATOR_nameDef] wrapped [INITIATOR_possessive] arms around [RECIPIENT_nameDef]</li>
+  <li>gentle_action->[INITIATOR_nameDef] softly caressed [RECIPIENT_nameDef]'s cheek</li>
+  <li>gentle_action->[INITIATOR_nameDef] tucked a loose strand of hair behind [RECIPIENT_nameDef]'s ear</li>
+  <li>gentle_action->[INITIATOR_nameDef] lightly traced the contours of [RECIPIENT_nameDef]'s face</li>
+  <li>gentle_action->[INITIATOR_nameDef] took [RECIPIENT_nameDef]'s hand into [INITIATOR_possessive] own</li>
+  <li>gentle_action->[INITIATOR_nameDef] held [RECIPIENT_nameDef] close</li>
+  <li>gentle_action->[INITIATOR_nameDef] gently lifted [RECIPIENT_nameDef]'s chin</li>
+  <li>gentle_action->[INITIATOR_nameDef] ran [INITIATOR_possessive] fingers through [RECIPIENT_nameDef]'s hair</li>
+  <li>gentle_kiss->planting a warm kiss on [RECIPIENT_possessive] cheek</li>
+  <li>gentle_kiss->sealed a promise with a gentle kiss on [RECIPIENT_possessive] lips</li>
+  <li>gentle_kiss->brushed [RECIPIENT_possessive] lips lightly with [INITIATOR_possessive] own</li>
+  <li>gentle_kiss->leaning in to peck [RECIPIENT_objective] on the cheek</li>
+  <li>gentle_kiss->delivered a sweet peck on [RECIPIENT_possessive] forehead</li>
+  <li>gentle_kiss->planted a series of quick kisses on [RECIPIENT_possessive] face</li>
+  <li>gentle_kiss->stole a playful kiss from [RECIPIENT_objective]</li>
+  <li>gentle_kiss->drawing [RECIPIENT_objective] into a slow, intense kiss</li>
+  <li>gentle_reaction->. [RECIPIENT_nameDef]'s heart skipped a beat</li>
+  <li>gentle_reaction->, a moment of pure tenderness that made [RECIPIENT_nameDef]'s heart swell</li>
+  <li>gentle_reaction->. [RECIPIENT_nameDef] shivered with pleasure and anticipation</li>
+  <li>gentle_reaction->. [RECIPIENT_nameDef] heard [INITIATOR_possessive] heart beating faster</li>
+  <li>gentle_reaction->. [RECIPIENT_nameDef] felt a rush of warmth spreading through [RECIPIENT_objective]</li>
+  <li>gentle_reaction->, leaving [RECIPIENT_nameDef] laughing and breathless</li>
+  <li>gentle_reaction-> that made [RECIPIENT_nameDef] feel cherished and loved</li>
+  <li>gentle_reaction->, a blush creep onto [RECIPIENT_nameDef]'s cheeks</li>
+  <li>r_interaction(Kiss_type==Romantic)->[passionate_action], [passionate_kissing][passionate_reaction].</li>
+  <li>passionate_action->[INITIATOR_nameDef] gripped [RECIPIENT_nameDef]'s waist firmly, pressing their bodies together</li>
+  <li>passionate_action->[INITIATOR_nameDef] tugged [RECIPIENT_nameDef] closer by the belt loops</li>
+  <li>passionate_action->[INITIATOR_nameDef] backed [RECIPIENT_nameDef] against a wall</li>
+  <li>passionate_action->[INITIATOR_nameDef] trapped [RECIPIENT_nameDef] in a heated gaze before pulling [RECIPIENT_objective] in</li>
+  <li>passionate_action->[INITIATOR_nameDef] slid [INITIATOR_possessive] hand around the nape of [RECIPIENT_nameDef]'s neck</li>
+  <li>passionate_action->[INITIATOR_nameDef] leaned into [RECIPIENT_nameDef], [INITIATOR_possessive] hand trailing up [RECIPIENT_possessive] back</li>
+  <li>passionate_action->[INITIATOR_nameDef] latched onto [RECIPIENT_nameDef]'s hand, spinning [RECIPIENT_objective] around</li>
+  <li>passionate_action->[INITIATOR_nameDef] jumped into [RECIPIENT_nameDef]'s embrace, catching [RECIPIENT_objective] off guard</li>
+  <li>passionate_kissing->devoured [RECIPIENT_possessive] lips in a heated kiss</li>
+  <li>passionate_kissing->pulled [RECIPIENT_objective] into a fervent kiss</li>
+  <li>passionate_kissing->explored [RECIPIENT_possessive] mouth with a passionate kiss</li>
+  <li>passionate_kissing->their lips crashing together in a searing kiss</li>
+  <li>passionate_kissing->sniffed the scent of [RECIPIENT_objective] greedily</li>
+  <li>passionate_kissing->grabbed [RECIPIENT_possessive] lower lip and bited it lightly</li>
+  <li>passionate_kissing->puckered up and gave [RECIPIENT_objective] a big smooch</li>
+  <li>passionate_kissing->shared an all-consuming, breath-stealing kiss</li>
+  <li>passionate_reaction->, until [RECIPIENT_nameDef] can't breathe and pushed [INITIATOR_objective] away gently</li>
+  <li>passionate_reaction->, which [RECIPIENT_nameDef] returned fervently</li>
+  <li>passionate_reaction->, sparking a wlid desire in their hearts</li>
+  <li>passionate_reaction->, which elicited a content sigh from [RECIPIENT_nameDef]</li>
+  <li>passionate_reaction->. [RECIPIENT_nameDef]'s heart thundered in response to the passion</li>
+  <li>passionate_reaction-> that left [RECIPIENT_nameDef] weak in the knees</li>
+  <li>passionate_reaction->, after which [RECIPIENT_pronoun] licked [INITIATOR_possessive] lips contentedly</li>
+  <li>passionate_reaction->, sending a rush of adrenaline coursing through them</li>
+  <li>passionate_reaction->, making [RECIPIENT_nameDef] feel as though they were floating on air</li>
+-->
+<RomanceOnTheRim_Interaction_Kiss.logRulesRecipient.rulesStrings>
+  <li>r_interaction(Kiss_type==Common)->[gentle_action], [gentle_kiss][gentle_reaction].</li>
+  <li>gentle_action->[INITIATOR_nameDef] a enroulé ses bras autour de [RECIPIENT_nameDef]</li>
+  <li>gentle_action->[INITIATOR_nameDef] a doucement caressé la joue de [RECIPIENT_nameDef]</li>
+  <li>gentle_action->[INITIATOR_nameDef] a glissé une mèche de cheveux derrière l'oreille de [RECIPIENT_nameDef]</li>
+  <li>gentle_action->[INITIATOR_nameDef] a légèrement tracé les contours du visage de [RECIPIENT_nameDef]</li>
+  <li>gentle_action->[INITIATOR_nameDef] a pris la main de [RECIPIENT_nameDef] dans la sienne</li>
+  <li>gentle_action->[INITIATOR_nameDef] a tenu [RECIPIENT_nameDef] près de [INITIATOR_objective]</li>
+  <li>gentle_action->[INITIATOR_nameDef] a doucement soulevé le menton de [RECIPIENT_nameDef]</li>
+  <li>gentle_action->[INITIATOR_nameDef] a passé ses doigts dans les cheveux de [RECIPIENT_nameDef]</li>
+  <li>gentle_kiss->a déposé un baiser chaud sur sa joue</li>
+  <li>gentle_kiss->a scellé une promesse avec un baiser doux sur ses lèvres</li>
+  <li>gentle_kiss->a effleuré ses lèvres avec les siennes</li>
+  <li>gentle_kiss->s'est penché pour lui donner un petit baiser sur la joue</li>
+  <li>gentle_kiss->a déposé un doux baiser sur son front</li>
+  <li>gentle_kiss->lui a donné une série de baisers rapides sur le visage</li>
+  <li>gentle_kiss->a volé un baiser espiègle de sa part</li>
+  <li>gentle_kiss->l'a attirée dans un baiser lent et intense</li>
+  <li>gentle_reaction->. Le cœur de [RECIPIENT_nameDef] a sauté un battement</li>
+  <li>gentle_reaction->, un moment de pure tendresse qui a fait gonfler le cœur de [RECIPIENT_nameDef]</li>
+  <li>gentle_reaction->. [RECIPIENT_nameDef] a frissonné de plaisir et d'anticipation</li>
+  <li>gentle_reaction->. [RECIPIENT_nameDef] a entendu son cœur battre plus vite</li>
+  <li>gentle_reaction->. [RECIPIENT_nameDef] a ressenti un frisson de chaleur se répandre à travers elle</li>
+  <li>gentle_reaction->, laissant [RECIPIENT_nameDef] rire et haleter</li>
+  <li>gentle_reaction->, la faisant se sentir chérie et aimée</li>
+  <li>gentle_reaction->, un rose est apparu sur les joues de [RECIPIENT_nameDef]</li>
+  <li>r_interaction(Kiss_type==Romantic)->[passionate_action], [passionate_kissing][passionate_reaction].</li>
+  <li>passionate_action->[INITIATOR_nameDef] a saisi fermement la taille de [RECIPIENT_nameDef], pressant leurs corps l'un contre l'autre</li>
+  <li>passionate_action->[INITIATOR_nameDef] a attiré [RECIPIENT_nameDef] vers [INITIATOR_objective] par les passants de sa ceinture</li>
+  <li>passionate_action->[INITIATOR_nameDef] a plaqué [RECIPIENT_nameDef] contre un mur</li>
+  <li>passionate_action->[INITIATOR_nameDef] a fixé [RECIPIENT_nameDef] d'un regard intense avant de l'attirer vers [INITIATOR_objective]</li>
+  <li>passionate_action->[INITIATOR_nameDef] a glissé sa main dans la nuque de [RECIPIENT_nameDef]</li>
+  <li>passionate_action->[INITIATOR_nameDef] a penché son corps vers [RECIPIENT_nameDef], a glissé sa main le long de son dos</li>
+  <li>passionate_action->[INITIATOR_nameDef] a attrapé la main de [RECIPIENT_nameDef], l'a fait tourner sur [RECIPIENT_pronoun]-même</li>
+  <li>passionate_action(RECIPIENT_gender!=Female)->[INITIATOR_nameDef] a sauté dans les bras de [RECIPIENT_nameDef], le prenant au dépourvu</li>
+  <li>passionate_action(RECIPIENT_gender==Female)->[INITIATOR_nameDef] a sauté dans les bras de [RECIPIENT_nameDef], la prenant au dépourvu</li>
+  <li>passionate_kissing->, dévorant ses lèvres dans un baiser passionné.</li>
+  <li>passionate_kissing->et l'a embrassée passionnément</li>
+  <li>passionate_kissing->et a exploré sa bouche d'un baiser passionné</li>
+  <li>passionate_kissing->, leurs lèvres s'écrasant dans un baiser brûlant</li>
+  <li>passionate_kissing->et a humé son parfum avec avidité</li>
+  <li>passionate_kissing->et a saisi sa lèvre inférieure pour la mordre légèrement</li>
+  <li>passionate_kissing->, a plissé les lèvres et lui a donné un gros baiser</li>
+  <li>passionate_kissing->et lui a donné un baiser passionné qui lui a coupé le souffle</li>
+  <li>passionate_reaction([INITIATOR_gender!=Female)->, jusqu'à ce que [RECIPIENT_nameDef] ne puisse plus respirer et le repousse doucement</li>
+  <li>passionate_reaction([INITIATOR_gender==Female)->, jusqu'à ce que [RECIPIENT_nameDef] ne puisse plus respirer et la repousse doucement</li>
+  <li>passionate_reaction-> que [RECIPIENT_nameDef] lui rendit avec ferveur</li>
+  <li>passionate_reaction-> déclenchant un désir sauvage dans leurs cœurs</li>
+  <li>passionate_reaction-> ce qui arracha un soupir de satisfaction à [RECIPIENT_nameDef]</li>
+  <li>passionate_reaction->. Le cœur de [RECIPIENT_nameDef] battait la chamade en réponse à cette passion</li>
+  <li>passionate_reaction-> qui fit fléchir les genoux de [RECIPIENT_nameDef]</li>
+  <li>passionate_reaction-> après quoi [RECIPIENT_pronoun] lécha ses lèvres avec satisfaction</li>
+  <li>passionate_reaction-> provoquant une montée d'adrénaline chez eux</li>
+  <li>passionate_reaction-> donnant à [RECIPIENT_nameDef] l'impression de flotter dans les airs</li>
+</RomanceOnTheRim_Interaction_Kiss.logRulesRecipient.rulesStrings>
+
+<!-- EN: RomanceOnTheRim-Musical performance -->
+<RomanceOnTheRim_Interaction_MusicPerformance.label>Spectacle musical</RomanceOnTheRim_Interaction_MusicPerformance.label>
+<!-- EN:
+  <li>r_interaction->[performance_desc].</li>
+  <li>performance_desc->[INITIATOR_nameDef] recreated some golden oldies for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] played a hometown tune for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] shared [INITIATOR_possessive] favorite songs with [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] played a melody in [INITIATOR_possessive] dream for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] performed an improvised solo for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] strummed a romantic ballad for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] composed a heartfelt song dedicated to [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] filled the room with soothing melodies for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] showcased [INITIATOR_possessive] talent by playing a complex piece for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] played a nostalgic song that reminded [RECIPIENT_nameDef] of their past</li>
+-->
+<RomanceOnTheRim_Interaction_MusicPerformance.logRulesInitiator.rulesStrings>
+  <li>r_interaction->[performance_desc].</li>
+  <li>performance_desc->[INITIATOR_nameDef] a recréé quelques vieux tubes pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a joué une mélodie de sa ville natale pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a partagé ses chansons préférées avec [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a joué une mélodie de son rêve pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a improvisé un solo pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a joué une ballade romantique pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a composé une chanson sincère dédiée à [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a rempli la pièce de mélodies apaisantes pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a montré son talent en jouant un morceau complexe pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a joué une chanson nostalgique qui a rappelé à [RECIPIENT_nameDef] leur passé</li>
+</RomanceOnTheRim_Interaction_MusicPerformance.logRulesInitiator.rulesStrings>
+<!-- EN:
+  <li>r_interaction->[performance_desc]. [reaction_desc].</li>
+  <li>performance_desc->[INITIATOR_nameDef] recreated some golden oldies for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] played a hometown tune for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] shared [INITIATOR_possessive] favorite songs with [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] played a melody in [INITIATOR_possessive] dream for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] performed an improvised solo for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] strummed a romantic ballad for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] composed a heartfelt song dedicated to [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] filled the room with soothing melodies for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] showcased [INITIATOR_possessive] talent by playing a complex piece for [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] played a nostalgic song that reminded [RECIPIENT_nameDef] of their past</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] shut [RECIPIENT_possessive] eyes and listened quietly</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] stared at [INITIATOR_nameDef]'s face</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] swayed gently to the rhythm</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] clapped enthusiastically after each song</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] sang along with a smile on [RECIPIENT_possessive] face</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] tapped [RECIPIENT_possessive] foot in sync with the beat</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] got lost in the music, forgetting everything else</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] wiped away a tear, touched by the performance</li>
+-->
+<RomanceOnTheRim_Interaction_MusicPerformance.logRulesRecipient.rulesStrings>
+  <li>r_interaction->[performance_desc]. [reaction_desc].</li>
+  <li>performance_desc->[INITIATOR_nameDef] a recréé quelques vieux tubes pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a joué une mélodie de sa ville natale pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a partagé ses chansons préférées avec [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a joué une mélodie de son rêve pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a improvisé un solo pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a joué une ballade romantique pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a composé une chanson sincère dédiée à [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a rempli la pièce de mélodies apaisantes pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a montré son talent en jouant un morceau complexe pour [RECIPIENT_nameDef]</li>
+  <li>performance_desc->[INITIATOR_nameDef] a joué une chanson nostalgique qui a rappelé à [RECIPIENT_nameDef] leur passé</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] a fermé les yeux et a écouté tranquillement</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] a fixé le visage de [INITIATOR_nameDef]</li>
+  <li>reaction_desc(RECIPIENT_gender!=Female)->[RECIPIENT_nameDef] s'est balancé doucement au rythme de la musique</li>
+  <li>reaction_desc(RECIPIENT_gender==Female)->[RECIPIENT_nameDef] s'est balancée doucement au rythme de la musique</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] a applaudi avec enthousiasme après la chanson</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] a chanté avec [INITIATOR_objective], le sourire aux lèvres</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] a tapé du pied en rythme</li>
+  <li>reaction_desc(RECIPIENT_gender!=Female)->[RECIPIENT_nameDef] s'est laissé emporter par la musique, oubliant tout le reste</li>
+  <li>reaction_desc(RECIPIENT_gender==Female)->[RECIPIENT_nameDef] s'est laissée emporter par la musique, oubliant tout le reste</li>
+  <li>reaction_desc(RECIPIENT_gender!=Female)->[RECIPIENT_nameDef] a essuyé une larme, ému par la performance</li>
+  <li>reaction_desc(RECIPIENT_gender==Female)->[RECIPIENT_nameDef] a essuyé une larme, émue par la performance</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] l’a regardé tendrement pendant toute l’interprétation</li>
+  <li>reaction_desc->[RECIPIENT_nameDef] a fermé les yeux et balançait sa tête au rythme de la musique</li>
+</RomanceOnTheRim_Interaction_MusicPerformance.logRulesRecipient.rulesStrings>
+
+<!-- EN: RomanceOnTheRim-Pillow talk -->
+<RomanceOnTheRim_Interaction_PillowTalk.label>Conversation sur l'oreiller</RomanceOnTheRim_Interaction_PillowTalk.label>
+<!-- EN:
+  <li>r_interaction(p=0.5)->[INITIATOR_nameDef] and [RECIPIENT_nameDef] had a pillow talk about [TalkTopicAny].</li>
+  <li>r_interaction(p=1.5)->[gesture_desc]. [topic_and_reaction].</li>
+  <li>gesture_desc->[INITIATOR_nameDef] wrapped [INITIATOR_possessive] arm around [RECIPIENT_nameDef]</li>
+  <li>gesture_desc->[INITIATOR_nameDef] leaned [INITIATOR_possessive] head against [RECIPIENT_nameDef]</li>
+  <li>gesture_desc->[INITIATOR_nameDef] draped [INITIATOR_possessive] thigh over [RECIPIENT_nameDef]'s</li>
+  <li>gesture_desc->[INITIATOR_nameDef] rested [INITIATOR_possessive] hand on [RECIPIENT_nameDef]'s chest</li>
+  <li>gesture_desc->[INITIATOR_nameDef] played footsie under the covers with [RECIPIENT_nameDef]</li>
+  <li>gesture_desc->[INITIATOR_nameDef] brushed [INITIATOR_possessive] lips against [RECIPIENT_nameDef]'s shoulder</li>
+  <li>gesture_desc->[INITIATOR_nameDef] ran [INITIATOR_possessive] fingers up and down [RECIPIENT_nameDef]'s arm</li>
+  <li>gesture_desc->[INITIATOR_nameDef] nestled [INITIATOR_objective]self into the crook of [RECIPIENT_nameDef]'s arm</li>
+  <li>gesture_desc->[INITIATOR_nameDef] intertwined [INITIATOR_possessive] fingers with [RECIPIENT_nameDef]'s</li>
+  <li>gesture_desc->[INITIATOR_nameDef] nuzzled [INITIATOR_possessive] face into [RECIPIENT_nameDef]'s neck</li>
+  <li>gesture_desc->[INITIATOR_nameDef] pulled up the blanket</li>
+  <li>gesture_desc->[INITIATOR_nameDef] rolled over in bed</li>
+  <li>gesture_desc->[INITIATOR_nameDef] clasped [RECIPIENT_nameDef] to [INITIATOR_objective]</li>
+  <li>gesture_desc->[INITIATOR_nameDef] smoothed [RECIPIENT_nameDef]'s hair away from [RECIPIENT_possessive] face</li>
+  <li>gesture_desc->[INITIATOR_nameDef] and [RECIPIENT_nameDef] stretched out and gazed at the ceiling</li>
+  <li>topic_and_reaction->[topic_question]. [question_reaction]</li>
+  <li>topic_question->[INITIATOR_pronoun] asked about [RECIPIENT_nameDef]'s childhood</li>
+  <li>topic_question->[INITIATOR_pronoun] was curious about [RECIPIENT_possessive] dreams for the future</li>
+  <li>topic_question->[INITIATOR_pronoun] asked [RECIPIENT_nameDef] what [RECIPIENT_pronoun] missed most in [RECIPIENT_possessive] past</li>
+  <li>topic_question->[INITIATOR_pronoun] was curious about [RECIPIENT_nameDef]'s favorite part of the day</li>
+  <li>topic_question->[INITIATOR_pronoun] asked [RECIPIENT_nameDef] if [RECIPIENT_pronoun] had any regrets since leaving home</li>
+  <li>topic_question->[INITIATOR_pronoun] wondered what [RECIPIENT_nameDef]'s dream base layout would look like</li>
+  <li>topic_question->[INITIATOR_pronoun] wondered if [RECIPIENT_nameDef] thought their child would be more like [INITIATOR_nameDef] or [RECIPIENT_nameDef]</li>
+  <li>topic_question->[INITIATOR_pronoun] asked [RECIPIENT_nameDef] how [RECIPIENT_pronoun] coped with the isolation of life on the rimworld</li>
+  <li>topic_question->[INITIATOR_pronoun] asked [RECIPIENT_nameDef] how [RECIPIENT_pronoun] handled stress during a raid</li>
+  <li>topic_question->[INITIATOR_pronoun] inquired about [RECIPIENT_nameDef]'s hopes for the future of their colony</li>
+  <li>question_reaction->[RECIPIENT_nameDef] fell silent for a moment, then gave [INITIATOR_objective] a detailed answer</li>
+  <li>question_reaction->[RECIPIENT_nameDef] grinned and teased [INITIATOR_objective] before giving a serious response</li>
+  <li>question_reaction->[RECIPIENT_nameDef] blushed, but responded honestly to [INITIATOR_possessive] question</li>
+  <li>question_reaction->[RECIPIENT_nameDef] smiled warmly, eagerly sharing [RECIPIENT_possessive] perspective</li>
+  <li>question_reaction->[RECIPIENT_nameDef] sighed and shared [RECIPIENT_possessive] feelings openly with [INITIATOR_objective]</li>
+  <li>question_reaction->[RECIPIENT_nameDef] smirked, teasingly asking why [INITIATOR_pronoun] wanted to know</li>
+  <li>question_reaction->[RECIPIENT_nameDef] smiled, touched by [INITIATOR_possessive] curiosity</li>
+  <li>question_reaction->[RECIPIENT_nameDef] nodded thoughtfully, taking [INITIATOR_possessive] question seriously before responding</li>
+  <li>question_reaction->[RECIPIENT_nameDef] listened carefully and shared [RECIPIENT_possessive] thoughts</li>
+  <li>question_reaction->[RECIPIENT_nameDef] whispered in [INITIATOR_possessive] ear</li>
+  <li>topic_and_reaction(p=1.5)->[topic_confession]</li>
+  <li>topic_confession->[subtopic_confession_admiration]</li>
+  <li>subtopic_confession_admiration->[confession_admiration]. [confession_admiration_reaction]</li>
+  <li>confession_admiration->[INITIATOR_pronoun] expressed appreciation for [RECIPIENT_nameDef]'s unwavering support and kindness</li>
+  <li>confession_admiration->[INITIATOR_pronoun] thanked [RECIPIENT_nameDef] for [RECIPIENT_possessive] constant companionship in their isolated life</li>
+  <li>confession_admiration->[INITIATOR_pronoun] thanked [RECIPIENT_nameDef] for always making [INITIATOR_objective] smile even on the hardest days</li>
+  <li>confession_admiration->[INITIATOR_pronoun] acknowledged [RECIPIENT_nameDef]'s sacrifice and hard work for their survival</li>
+  <li>confession_admiration->[INITIATOR_pronoun] told [RECIPIENT_nameDef] how much [INITIATOR_pronoun] valued [RECIPIENT_possessive] courage and commitment in their harsh life</li>
+  <li>confession_admiration->[INITIATOR_pronoun] confessed [INITIATOR_pronoun] couldn't help but admire [RECIPIENT_nameDef]'s bravery and determination</li>
+  <li>confession_admiration->[INITIATOR_pronoun] told [RECIPIENT_nameDef] how much [INITIATOR_pronoun] admired [RECIPIENT_possessive] skills and knowledge</li>
+  <li>confession_admiration->[INITIATOR_pronoun] spoke of [INITIATOR_possessive] deep admiration for [RECIPIENT_nameDef]'s resilience and adaptability</li>
+  <li>confession_admiration->[INITIATOR_pronoun] admitted to [RECIPIENT_nameDef] that [INITIATOR_pronoun] looked up to [RECIPIENT_objective] in many ways</li>
+  <li>confession_admiration->[INITIATOR_pronoun] revealed [INITIATOR_pronoun] was always impressed by [RECIPIENT_nameDef]'s optimism and positivity</li>
+  <li>confession_admiration_reaction->[RECIPIENT_nameDef] blushed, clearly touched by [INITIATOR_possessive] words</li>
+  <li>confession_admiration_reaction->[RECIPIENT_nameDef] looked at [INITIATOR_objective] with surprised appreciation, speechless for a moment</li>
+  <li>confession_admiration_reaction->[RECIPIENT_nameDef] smiled, obviously moved by [INITIATOR_possessive] expression of admiration</li>
+  <li>confession_admiration_reaction->[RECIPIENT_nameDef] chuckled, clearly pleased by [INITIATOR_possessive] confession of appreciation</li>
+  <li>confession_admiration_reaction->[RECIPIENT_nameDef] looked deeply into [INITIATOR_possessive] eyes, gratitude shining in [RECIPIENT_possessive]</li>
+  <li>confession_admiration_reaction->[RECIPIENT_nameDef] was caught off guard, but a warm smile spread across [RECIPIENT_possessive] face</li>
+  <li>confession_admiration_reaction->[RECIPIENT_nameDef] laughed softly, a sparkle in [RECIPIENT_possessive] eyes that spoke volumes</li>
+  <li>confession_admiration_reaction->[RECIPIENT_nameDef] squeezed [INITIATOR_possessive] hand in silent appreciation</li>
+  <li>topic_confession->[subtopic_confession_fear]</li>
+  <li>subtopic_confession_fear->[confession_fear]. [confession_fear_reaction]</li>
+  <li>confession_fear->[INITIATOR_pronoun] confessed to [RECIPIENT_nameDef] [INITIATOR_possessive] fear of the unknown future on the rimworld</li>
+  <li>confession_fear->[INITIATOR_pronoun] shared with [RECIPIENT_nameDef] [INITIATOR_possessive] anxiety about the dangers lurking outside their settlement</li>
+  <li>confession_fear->[INITIATOR_pronoun] admitted to [RECIPIENT_nameDef] that [INITIATOR_pronoun] was terrified of losing [RECIPIENT_objective]</li>
+  <li>confession_fear->[INITIATOR_pronoun] revealed to [RECIPIENT_nameDef] [INITIATOR_possessive] deep-seated fear of failing the colony</li>
+  <li>confession_fear->[INITIATOR_pronoun] confided in [RECIPIENT_nameDef] about [INITIATOR_possessive] dread of dying alone on this strange planet</li>
+  <li>confession_fear->[INITIATOR_pronoun] shared [INITIATOR_possessive] self-doubt about [INITIATOR_possessive] skills and abilities with [RECIPIENT_nameDef]</li>
+  <li>confession_fear->[INITIATOR_pronoun] voiced [INITIATOR_possessive] worry to [RECIPIENT_nameDef] about being a burden to the others</li>
+  <li>confession_fear->[INITIATOR_pronoun] admitted [INITIATOR_possessive] insecurity about [INITIATOR_possessive] past mistakes to [RECIPIENT_nameDef]</li>
+  <li>confession_fear->[INITIATOR_pronoun] confessed [INITIATOR_possessive] concern to [RECIPIENT_nameDef] about not having enough resources for everyone</li>
+  <li>confession_fear->[INITIATOR_pronoun] revealed to [RECIPIENT_nameDef] [INITIATOR_possessive] insecurities about fitting in with the group</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] listened quietly, squeezing [INITIATOR_possessive] hand in silent support</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] hugged [INITIATOR_objective], whispering words of comfort and reassurance</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] touched [INITIATOR_possessive] face gently, promising to face their fears together</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] nodded understandingly, assuring [INITIATOR_objective] that [RECIPIENT_pronoun] was there for [INITIATOR_objective]</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] listened in silence, a sympathetic look in [RECIPIENT_possessive] eyes</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] wrapped [RECIPIENT_possessive] arms around [INITIATOR_nameDef], providing a sense of safety</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] cradled [INITIATOR_nameDef] in [RECIPIENT_possessive] arms, offering soothing words</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] reassured [INITIATOR_nameDef] with a tender kiss on the forehead</li>
+  <li>topic_confession->[subtopic_confession_mistake]</li>
+  <li>subtopic_confession_mistake->[confession_mistake_lesson]. [confession_mistake_lesson_reaction]</li>
+  <li>subtopic_confession_mistake->[confession_mistake_reflection]. [confession_mistake_reflection_reaction]</li>
+  <li>confession_mistake_lesson->[INITIATOR_pronoun] admitted to [RECIPIENT_nameDef] [INITIATOR_possessive] mistake of not learning enough survival skills before the crash</li>
+  <li>confession_mistake_lesson->[INITIATOR_pronoun] shared with [RECIPIENT_nameDef] [INITIATOR_possessive] guilt over a failed mission in the past</li>
+  <li>confession_mistake_lesson->[INITIATOR_pronoun] voiced [INITIATOR_possessive] grief to [RECIPIENT_nameDef] about an old decision that led to a friend's death</li>
+  <li>confession_mistake_lesson->[INITIATOR_pronoun] confessed to [RECIPIENT_nameDef] [INITIATOR_possessive] contrition of not spending enough time with [INITIATOR_possessive] family before the journey</li>
+  <li>confession_mistake_lesson->[INITIATOR_pronoun] revealed to [RECIPIENT_nameDef] [INITIATOR_possessive] remorse over a past relationship that [INITIATOR_pronoun] ruined</li>
+  <li>confession_mistake_reflection->[INITIATOR_pronoun] confessed to [RECIPIENT_nameDef] about a lie [INITIATOR_pronoun] had told early in their relationship</li>
+  <li>confession_mistake_reflection->[INITIATOR_pronoun] admitted to [RECIPIENT_nameDef] about [INITIATOR_possessive] remorse of doubting [RECIPIENT_possessive] intentions in the past</li>
+  <li>confession_mistake_reflection->[INITIATOR_pronoun] shared with [RECIPIENT_nameDef] [INITIATOR_possessive] guilt over an argument they had, where [INITIATOR_pronoun] said things [INITIATOR_pronoun] didn't mean</li>
+  <li>confession_mistake_reflection->[INITIATOR_pronoun] revealed to [RECIPIENT_nameDef] about [INITIATOR_possessive] regret of not standing up for [RECIPIENT_nameDef] when [RECIPIENT_pronoun] was criticized by others</li>
+  <li>confession_mistake_reflection->[INITIATOR_pronoun] confined in [RECIPIENT_nameDef] about [INITIATOR_possessive] penance of taking [RECIPIENT_possessive] hard work for granted</li>
+  <li>confession_mistake_lesson_reaction->[RECIPIENT_nameDef] consoled [INITIATOR_objective] saying that the past cannot be changed but the future can be shaped</li>
+  <li>confession_mistake_lesson_reaction->[RECIPIENT_nameDef] listened silently, understanding the weight of [INITIATOR_possessive] regrets</li>
+  <li>confession_mistake_lesson_reaction->[RECIPIENT_nameDef] suggested they start a new chapter here, leaving past mistakes behind</li>
+  <li>confession_mistake_lesson_reaction->[RECIPIENT_nameDef] softly reminded [INITIATOR_objective] that everyone has things in their past they aren't proud of</li>
+  <li>confession_mistake_lesson_reaction->[RECIPIENT_nameDef] comforted [INITIATOR_objective] that mistakes are what make us human and give us room to grow</li>
+  <li>confession_mistake_lesson_reaction->[RECIPIENT_nameDef] looked at [INITIATOR_objective] with understanding, stating that it's okay to have regrets, but what matters is what [INITIATOR_pronoun] does moving forward</li>
+  <li>confession_mistake_reflection_reaction->[RECIPIENT_nameDef] held [INITIATOR_possessive] hand, acknowledging the courage it took to admit these mistakes</li>
+  <li>confession_mistake_reflection_reaction->[RECIPIENT_nameDef] looked into [INITIATOR_possessive] eyes, assuring [INITIATOR_objective] that honesty is key in their relationship</li>
+  <li>confession_mistake_reflection_reaction->[RECIPIENT_nameDef] hugged [INITIATOR_objective] tightly, promising [INITIATOR_objective] that they can work through these issues together</li>
+  <li>confession_mistake_reflection_reaction->[RECIPIENT_nameDef] reassured [INITIATOR_objective] that [RECIPIENT_pronoun] still loves [INITIATOR_objective], regardless of past mistakes</li>
+  <li>confession_mistake_reflection_reaction->[RECIPIENT_nameDef] took a deep breath, admitting that [RECIPIENT_pronoun] too has things [RECIPIENT_pronoun] needs to confess</li>
+  <li>confession_mistake_reflection_reaction->[RECIPIENT_nameDef] consoled [INITIATOR_objective] that they will always have an open line of communication for such confessions</li>
+  <li>topic_and_reaction->[topic_sharing][sharing_reaction]</li>
+  <li>topic_sharing->[INITIATOR_pronoun] laughed lightly, recalling a shared joke</li>
+  <li>topic_sharing->[INITIATOR_pronoun] shared a moment of love with [RECIPIENT_nameDef]</li>
+  <li>topic_sharing->[INITIATOR_pronoun] reminisced about the first time they met</li>
+  <li>topic_sharing->[INITIATOR_pronoun] softly sang a lullaby to [RECIPIENT_nameDef]</li>
+  <li>topic_sharing->[INITIATOR_pronoun] shared a funny anecdote from [INITIATOR_possessive] day</li>
+  <li>topic_sharing->[INITIATOR_pronoun] whispered sweet nothings into [RECIPIENT_nameDef]'s ear</li>
+  <li>topic_sharing->[INITIATOR_pronoun] promised [RECIPIENT_nameDef] a brighter tomorrow</li>
+  <li>topic_sharing->[INITIATOR_pronoun] talked about [INITIATOR_possessive] dreams for the future</li>
+  <li>topic_sharing->[INITIATOR_pronoun] expressed [INITIATOR_possessive] love for [RECIPIENT_nameDef]</li>
+  <li>topic_sharing->[INITIATOR_pronoun] gently teased [RECIPIENT_nameDef] about an old memory</li>
+  <li>topic_sharing->[INITIATOR_pronoun] told [RECIPIENT_nameDef] about a dream [INITIATOR_pronoun] had last night</li>
+  <li>topic_sharing->[INITIATOR_pronoun] shared [INITIATOR_possessive] insights about the different cultures and people [INITIATOR_pronoun] has encountered in the colony</li>
+  <li>sharing_reaction->, which left [RECIPIENT_objective] deep in thought</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] drifted off to sleep, a content sigh escaping [RECIPIENT_possessive] lips</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] blinked and told [INITIATOR_objective] a story</li>
+  <li>sharing_reaction->, as [RECIPIENT_nameDef] remained silent, absorbing [INITIATOR_possessive] words</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] yawned and nuzzled against [INITIATOR_objective], drifting off to sleep</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] chuckled and pulled [INITIATOR_objective] closer</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] gazed at [INITIATOR_objective], [RECIPIENT_possessive] eyes filled with love and warmth</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] softly stroked [INITIATOR_possessive] face as [INITIATOR_pronoun] spoke</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] snuggled deeper into the embrace, [RECIPIENT_possessive] eyes drooping with sleep</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] laughed along, a sparkle in [RECIPIENT_possessive] eyes</li>
+  <li>topic_and_reaction->[topic_children]</li>
+  <li>topic_children->[subtopic_children_concern]</li>
+  <li>topic_children->[subtopic_children_dreaming]</li>
+  <li>subtopic_children_concern->[children_concern]. [children_concern_reaction]</li>
+  <li>children_concern->[INITIATOR_pronoun] hesitantly shared with [RECIPIENT_nameDef] [INITIATOR_possessive] fear of not being a good enough parent</li>
+  <li>children_concern->[INITIATOR_pronoun] expressed to [RECIPIENT_nameDef] [INITIATOR_possessive] worries about providing a good life for a child</li>
+  <li>children_concern->[INITIATOR_pronoun] confided in [RECIPIENT_nameDef] about [INITIATOR_possessive] concerns regarding the dangers of the world and raising a child in it</li>
+  <li>children_concern->[INITIATOR_pronoun] cautiously brought up the possibility of inherited health issues with [RECIPIENT_nameDef]</li>
+  <li>children_concern->[INITIATOR_pronoun] expressed [INITIATOR_possessive] worry about the emotional toll living on the rimworld could take on a child to [RECIPIENT_nameDef]</li>
+  <li>children_concern->[INITIATOR_pronoun] voiced [INITIATOR_possessive] concerns about the lack of formal education available to [RECIPIENT_nameDef]</li>
+  <li>children_concern_reaction->[RECIPIENT_nameDef] listened attentively, offering comforting words and shared [RECIPIENT_possessive] own concerns</li>
+  <li>children_concern_reaction->[RECIPIENT_nameDef] reassured [INITIATOR_objective] that they'd face all challenges together</li>
+  <li>children_concern_reaction->[RECIPIENT_nameDef] contemplated the discussion with seriousness, expressing [RECIPIENT_possessive] thoughts and concerns too</li>
+  <li>children_concern_reaction->[RECIPIENT_nameDef] acknowledged [INITIATOR_possessive] concerns and admitted to having similar fears</li>
+  <li>children_concern_reaction->[RECIPIENT_nameDef] held [INITIATOR_pronoun] close, expressing that they'd learn and grow together as parents</li>
+  <li>children_concern_reaction->[RECIPIENT_nameDef] gently reminded [INITIATOR_pronoun] that they had time to prepare and learn</li>
+  <li>subtopic_children_dreaming->[children_dreaming]. [children_dreaming_reaction]</li>
+  <li>children_dreaming->[INITIATOR_pronoun] laughingly told [RECIPIENT_nameDef] what naughty kids they'd probably have</li>
+  <li>children_dreaming->[INITIATOR_pronoun] confessed to [RECIPIENT_nameDef] [INITIATOR_possessive] desire for having children</li>
+  <li>children_dreaming->[INITIATOR_pronoun] shared with [RECIPIENT_nameDef] [INITIATOR_possessive] dream of a big family</li>
+  <li>children_dreaming->[INITIATOR_pronoun] softly asked [RECIPIENT_nameDef] about [RECIPIENT_possessive] thoughts on having kids</li>
+  <li>children_dreaming->[INITIATOR_pronoun] wondered aloud to [RECIPIENT_nameDef] what their future children might look like</li>
+  <li>children_dreaming->[INITIATOR_pronoun] voiced [INITIATOR_possessive] deepest wish that their future child would lead the colony to prosperity to [RECIPIENT_nameDef]</li>
+  <li>children_dreaming_reaction->[RECIPIENT_nameDef] blushed and shyly confessed [RECIPIENT_pronoun] too dreamt about having kids</li>
+  <li>children_dreaming_reaction->[RECIPIENT_nameDef] grew quiet, considering [RECIPIENT_possessive] own feelings on the topic</li>
+  <li>children_dreaming_reaction->[RECIPIENT_nameDef] smiled warmly, agreeing with [INITIATOR_nameDef]'s dream of a big family</li>
+  <li>children_dreaming_reaction->[RECIPIENT_nameDef] playfully teased [INITIATOR_nameDef] about the challenges of raising children</li>
+  <li>children_dreaming_reaction->[RECIPIENT_nameDef] chuckled at the idea but didn't dismiss it</li>
+  <li>children_dreaming_reaction->[RECIPIENT_nameDef] shared [RECIPIENT_possessive] own hopes about becoming a parent one day</li>
+-->
+<RomanceOnTheRim_Interaction_PillowTalk.logRulesInitiator.rulesStrings>
+  <li>r_interaction(p=0.5)->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont eu une conversation intime au lit à propos [TalkTopicAny].</li>
+  <li>r_interaction(p=1.5)->[gesture_desc]. [topic_and_reaction].</li>
+  <li>gesture_desc->[INITIATOR_nameDef] a enroulé son bras autour de [RECIPIENT_nameDef]</li>
+  <li>gesture_desc->[INITIATOR_nameDef] a appuyé sa tête contre [RECIPIENT_nameDef]</li>
+  <li>gesture_desc->[INITIATOR_nameDef] a posé sa cuisse sur celle de [RECIPIENT_nameDef]</li>
+  <li>gesture_desc->[INITIATOR_nameDef] a posé sa main sur la poitrine de [RECIPIENT_nameDef]</li>
+  <li>gesture_desc->[INITIATOR_nameDef] a joué avec les pieds de [RECIPIENT_nameDef] sous les couvertures</li>
+  <li>gesture_desc->[INITIATOR_nameDef] a effleuré l'épaule de [RECIPIENT_nameDef] avec ses lèvres</li>
+  <li>gesture_desc->[INITIATOR_nameDef] a fait courir ses doigts le long du bras de [RECIPIENT_nameDef]</li>
+  <li>gesture_desc(INITIATOR_gender!=Female)->[INITIATOR_nameDef] s'est blotti dans le creux du bras de [RECIPIENT_nameDef]</li>
+  <li>gesture_desc(INITIATOR_gender==Female)->[INITIATOR_nameDef] s'est blottie dans le creux du bras de [RECIPIENT_nameDef]</li>
+  <li>gesture_desc->[INITIATOR_nameDef] a entrelacé ses doigts avec ceux de [RECIPIENT_nameDef]</li>
+  <li>gesture_desc->[INITIATOR_nameDef] a enfoui son visage dans le cou de [RECIPIENT_nameDef]</li>
+  <li>gesture_desc->[INITIATOR_nameDef] a tiré la couverture</li>
+  <li>gesture_desc(INITIATOR_gender!=Female)->[INITIATOR_nameDef] s'est retourné dans le lit</li>
+  <li>gesture_desc(INITIATOR_gender==Female)->[INITIATOR_nameDef] s'est retournée dans le lit</li>
+  <li>gesture_desc->[INITIATOR_nameDef] a serré [RECIPIENT_nameDef] contre [INITIATOR_objective]</li>
+  <li>gesture_desc->[INITIATOR_nameDef] a écarté les cheveux de [RECIPIENT_nameDef] de son visage</li>
+  <li>gesture_desc->[INITIATOR_nameDef] et [RECIPIENT_nameDef] se sont allongés et ont regardé le plafond</li>
+  <li>topic_and_reaction->[topic_question]. [question_reaction]</li>
+  <li>topic_question->[INITIATOR_pronoun] lui a posé des questions sur son enfance</li>
+  <li>topic_question(INITIATOR_gender!=Female)->[INITIATOR_pronoun] était curieux de connaître ses rêves pour l'avenir</li>
+  <li>topic_question(INITIATOR_gender==Female)->[INITIATOR_pronoun] était curieuse de connaître ses rêves pour l'avenir</li>
+  <li>topic_question->[INITIATOR_pronoun] lui a demandé ce qui lui manquait le plus dans son passé</li>
+  <li>topic_question(INITIATOR_gender!=Female)->[INITIATOR_pronoun] était curieux de savoir quel était son moment préféré de la journée</li>
+  <li>topic_question(INITIATOR_gender==Female)->[INITIATOR_pronoun] était curieuse de savoir quel était son moment préféré de la journée</li>
+  <li>topic_question->[INITIATOR_pronoun] lui a demandé si [RECIPIENT_pronoun] avait des regrets depuis qu'[RECIPIENT_pronoun] avait quitté la maison</li>
+  <li>topic_question->[INITIATOR_pronoun] se demandait à quoi ressemblerait la base de rêve de [RECIPIENT_nameDef]</li>
+  <li>topic_question->[INITIATOR_pronoun] se demandait si [RECIPIENT_nameDef] pensait que leur enfant ressemblerait davantage à [INITIATOR_nameDef] ou à [RECIPIENT_nameDef]</li>
+  <li>topic_question->[INITIATOR_pronoun] a demandé à [RECIPIENT_nameDef] comment [RECIPIENT_pronoun] gérait l'isolement de la vie sur la Bordure</li>
+  <li>topic_question->[INITIATOR_pronoun] a demandé à [RECIPIENT_nameDef] comment [RECIPIENT_pronoun] gérait le stress pendant un raid</li>
+  <li>topic_question->[INITIATOR_pronoun] a cherché à connaître les espoirs de [RECIPIENT_nameDef] pour l'avenir de leur colonie</li>
+  <li>question_reaction(RECIPIENT_gender!=Female)->[RECIPIENT_nameDef] est resté silencieux pendant un moment, puis lui a donné une réponse détaillée</li>
+  <li>question_reaction(RECIPIENT_gender==Female)->[RECIPIENT_nameDef] est restée silencieuse pendant un moment, puis lui a donné une réponse détaillée</li>
+  <li>question_reaction->[RECIPIENT_nameDef] a souri et l'a taquiné avant de lui donner une réponse sérieuse</li>
+  <li>question_reaction->[RECIPIENT_nameDef] a rougi, mais a répondu honnêtement à sa question</li>
+  <li>question_reaction->[RECIPIENT_nameDef] a souri chaleureusement, partageant avec enthousiasme son point de vue</li>
+  <li>question_reaction->[RECIPIENT_nameDef] a soupiré et lui a ouvertement fait part de ses sentiments</li>
+  <li>question_reaction->[RECIPIENT_nameDef] a souri, lui demandant d'un ton taquin pourquoi [INITIATOR_pronoun] voulait savoir</li>
+  <li>question_reaction(RECIPIENT_gender!=Female)->[RECIPIENT_nameDef] a souri, touché par sa curiosité</li>
+  <li>question_reaction(RECIPIENT_gender==Female)->[RECIPIENT_nameDef] a souri, touchée par sa curiosité</li>
+  <li>question_reaction->[RECIPIENT_nameDef] a hoché la tête d'un air pensif, prenant sa question au sérieux avant de répondre</li>
+  <li>question_reaction->[RECIPIENT_nameDef] a écouté attentivement et a fait part de ses réflexions</li>
+  <li>question_reaction->[RECIPIENT_nameDef] lui a murmuré à l'oreille</li>
+  <li>topic_and_reaction(p=1.5)->[topic_confession]</li>
+  <li>topic_confession->[subtopic_confession_admiration]</li>
+  <li>subtopic_confession_admiration->[confession_admiration]. [confession_admiration_reaction]</li>
+  <li>confession_admiration->[INITIATOR_pronoun] a exprimé sa gratitude envers [RECIPIENT_nameDef] pour son soutien indéfectible et sa gentillesse</li>
+  <li>confession_admiration->[INITIATOR_pronoun] a remercié [RECIPIENT_nameDef] pour sa compagnie constante dans leur vie isolée</li>
+  <li>confession_admiration(INITIATOR_gender!=Female)->[INITIATOR_pronoun] a remercié [RECIPIENT_nameDef] de toujours le faire sourire, même dans les moments les plus difficiles</li>
+  <li>confession_admiration(INITIATOR_gender==Female)->[INITIATOR_pronoun] a remercié [RECIPIENT_nameDef] de toujours la faire sourire, même dans les moments les plus difficiles</li>
+  <li>confession_admiration->[INITIATOR_pronoun] a reconnu le sacrifice et le travail acharné de [RECIPIENT_nameDef] pour leur survie</li>
+  <li>confession_admiration->[INITIATOR_pronoun] a dit à [RECIPIENT_nameDef] à quel point [INITIATOR_pronoun] appréciait son courage et son engagement dans leur vie difficile</li>
+  <li>confession_admiration->[INITIATOR_pronoun] a avoué qu'[INITIATOR_pronoun] ne pouvait s'empêcher d'admirer le courage et la détermination de [RECIPIENT_nameDef]</li>
+  <li>confession_admiration->[INITIATOR_pronoun] a dit à [RECIPIENT_nameDef] à quel point [INITIATOR_pronoun] admirait ses compétences et ses connaissances</li>
+  <li>confession_admiration->[INITIATOR_pronoun] a exprimé sa profonde admiration pour la résilience et la capacité d'adaptation de [RECIPIENT_nameDef]</li>
+  <li>confession_admiration->[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] qu'[INITIATOR_pronoun] l'admirait à bien des égards</li>
+  <li>confession_admiration(INITIATOR_gender!=Female)->[INITIATOR_pronoun] a révélé qu'[INITIATOR_pronoun] était toujours impressionné par l'optimisme et la positivité de [RECIPIENT_nameDef]</li>
+  <li>confession_admiration(INITIATOR_gender==Female)->[INITIATOR_pronoun] a révélé qu'[INITIATOR_pronoun] était toujours impressionnée par l'optimisme et la positivité de [RECIPIENT_nameDef]</li>
+  <li>confession_admiration_reaction(RECIPIENT_gender!=Female)->[RECIPIENT_nameDef] a rougi, visiblement touché par ses paroles</li>
+  <li>confession_admiration_reaction(RECIPIENT_gender==Female)->[RECIPIENT_nameDef] a rougi, visiblement touchée par ses paroles</li>
+  <li>confession_admiration_reaction->[RECIPIENT_nameDef] l'a regardé avec une admiration surprise, restant sans voix pendant un moment</li>
+  <li>confession_admiration_reaction(RECIPIENT_gender!=Female)->[RECIPIENT_nameDef] a souri, visiblement ému par son expression d'admiration</li>
+  <li>confession_admiration_reaction(RECIPIENT_gender==Female)->[RECIPIENT_nameDef] a souri, visiblement émue par son expression d'admiration</li>
+  <li>confession_admiration_reaction(RECIPIENT_gender!=Female)->[RECIPIENT_nameDef] a gloussé, visiblement ravi par sa déclaration d'appréciation</li>
+  <li>confession_admiration_reaction(RECIPIENT_gender==Female)->[RECIPIENT_nameDef] a gloussé, visiblement ravie par sa déclaration d'appréciation</li>
+  <li>confession_admiration_reaction->[RECIPIENT_nameDef] l'a regardé profondément dans les yeux, la gratitude brillant dans son regard</li>
+  <li>confession_admiration_reaction(RECIPIENT_gender!=Female)->[RECIPIENT_nameDef] a été pris au dépourvu, mais un sourire chaleureux s'est dessiné sur son visage</li>
+  <li>confession_admiration_reaction(RECIPIENT_gender==Female)->[RECIPIENT_nameDef] a été prise au dépourvu, mais un sourire chaleureux s'est dessiné sur son visage</li>
+  <li>confession_admiration_reaction->[RECIPIENT_nameDef] a ri doucement, une étincelle dans ses yeux qui en disait long</li>
+  <li>confession_admiration_reaction->[RECIPIENT_nameDef] lui a serré la main en signe d'appréciation silencieuse</li>
+  <li>topic_confession->[subtopic_confession_fear]</li>
+  <li>subtopic_confession_fear->[confession_fear]. [confession_fear_reaction]</li>
+  <li>confession_fear->[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] sa peur de l'avenir inconnu sur la Bordure</li>
+  <li>confession_fear->[INITIATOR_pronoun] a partagé avec [RECIPIENT_nameDef] son inquiétude face aux dangers qui guettaient leur colonie</li>
+  <li>confession_fear(INITIATOR_gender!=Female)->[INITIATOR_pronoun] a admis à [RECIPIENT_nameDef] qu'[INITIATOR_pronoun] était terrifié à l'idée de [ArticleDéfini] perdre</li>
+  <li>confession_fear(INITIATOR_gender==Female)->[INITIATOR_pronoun] a admis à [RECIPIENT_nameDef] qu'[INITIATOR_pronoun] était terrifiée à l'idée de [ArticleDéfini] perdre</li>
+    <li>ArticleDéfini(RECIPIENT_gender!=Female)->le</li>
+    <li>ArticleDéfini(RECIPIENT_gender==Female)->la</li>
+  <li>confession_fear->[INITIATOR_pronoun] a révélé à [RECIPIENT_nameDef] sa peur profonde d'échouer dans la colonie</li>
+  <li>confession_fear(INITIATOR_gender!=Female)->[INITIATOR_pronoun] s'est confié à [RECIPIENT_nameDef] sur sa crainte de mourir seul sur cette planète étrange</li>
+  <li>confession_fear(INITIATOR_gender==Female)->[INITIATOR_pronoun] s'est confiée à [RECIPIENT_nameDef] sur sa crainte de mourir seule sur cette planète étrange</li>
+  <li>confession_fear->[INITIATOR_pronoun] a partagé avec [RECIPIENT_nameDef] ses doutes quant à ses compétences et ses capacités</li>
+  <li>confession_fear->[INITIATOR_pronoun] a exprimé à [RECIPIENT_nameDef] son inquiétude d'être un fardeau pour les autres</li>
+  <li>confession_fear->[INITIATOR_pronoun] a admis à [RECIPIENT_nameDef] son insécurité concernant ses erreurs passées</li>
+  <li>confession_fear->[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] son inquiétude de ne pas avoir assez de ressources pour tout le monde</li>
+  <li>confession_fear->[INITIATOR_pronoun] a révélé à [RECIPIENT_nameDef] son insécurité quant à son intégration au groupe</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] a écouté en silence, lui serrant la main en signe de soutien silencieux</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] l'a serré dans ses bras, lui murmurant des mots réconfortants et rassurants</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] lui a caressé doucement le visage, lui promettant d'affronter leurs peurs ensemble</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] a acquiescé d'un signe de tête, lui assurant qu'[RECIPIENT_pronoun] était là pour lui</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] a écouté en silence, le regard compatissant</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] a enlacé [INITIATOR_nameDef], lui procurant un sentiment de sécurité</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] a bercé [INITIATOR_nameDef] dans ses bras, lui murmurant des mots apaisants</li>
+  <li>confession_fear_reaction->[RECIPIENT_nameDef] a rassuré [INITIATOR_nameDef] en lui déposant un tendre baiser sur le front</li>
+  <li>topic_confession->[subtopic_confession_mistake]</li>
+  <li>subtopic_confession_mistake->[confession_mistake_lesson]. [confession_mistake_lesson_reaction]</li>
+  <li>subtopic_confession_mistake->[confession_mistake_reflection]. [confession_mistake_reflection_reaction]</li>
+  <li>confession_mistake_lesson->[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] son erreur de ne pas avoir suffisamment appris les techniques de survie avant l'accident</li>
+  <li>confession_mistake_lesson->[INITIATOR_pronoun] a partagé avec [RECIPIENT_nameDef] sa culpabilité concernant une mission ratée dans le passé</li>
+  <li>confession_mistake_lesson->[INITIATOR_pronoun] a exprimé à [RECIPIENT_nameDef] son chagrin au sujet d'une ancienne décision qui avait conduit à la mort d'un ami</li>
+  <li>confession_mistake_lesson->[INITIATOR_pronoun] a confessé à [RECIPIENT_nameDef] son regret de ne pas avoir passé suffisamment de temps avec sa famille avant le voyage</li>
+  <li>confession_mistake_lesson->[INITIATOR_pronoun] a révélé à [RECIPIENT_nameDef] ses remords concernant une relation passée qu'[INITIATOR_pronoun] avait ruinée</li>
+  <li>confession_mistake_reflection->[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] un mensonge qu'[INITIATOR_pronoun] lui avait dit au début de leur relation</li>
+  <li>confession_mistake_reflection->[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] ses remords d'avoir douté de ses intentions dans le passé</li>
+  <li>confession_mistake_reflection->[INITIATOR_pronoun] a partagé avec [RECIPIENT_nameDef] sa culpabilité à propos d'une dispute qu'ils avaient eue, au cours de laquelle [INITIATOR_pronoun] avait dit des choses qu'[INITIATOR_pronoun] ne pensait pas</li>
+  <li>confession_mistake_reflection(RECIPIENT_gender!=Female)->[INITIATOR_pronoun] a révélé à [RECIPIENT_nameDef] son regret de ne pas l'avoir défendu lorsqu'il était critiqué par les autres</li>
+  <li>confession_mistake_reflection(RECIPIENT_gender==Female)->[INITIATOR_pronoun] a révélé à [RECIPIENT_nameDef] son regret de ne pas l'avoir défendue lorsqu'elle était critiquée par les autres</li>
+  <li>confession_mistake_reflection(INITIATOR_gender!=Female)->[INITIATOR_pronoun] s'est confié à [RECIPIENT_nameDef] au sujet de sa pénitence d'avoir pris son travail acharné pour acquis</li>
+  <li>confession_mistake_reflection(INITIATOR_gender==Female)->[INITIATOR_pronoun] s'est confiée à [RECIPIENT_nameDef] au sujet de sa pénitence d'avoir pris son travail acharné pour acquis</li>
+  <li>confession_mistake_lesson_reaction(INITIATOR_gender!=Female)->[RECIPIENT_nameDef] le consola en lui disant que le passé ne pouvait être changé, mais que l'avenir pouvait être façonné</li>
+  <li>confession_mistake_lesson_reaction(INITIATOR_gender==Female)->[RECIPIENT_nameDef] la consola en lui disant que le passé ne pouvait être changé, mais que l'avenir pouvait être façonné</li>
+  <li>confession_mistake_lesson_reaction->[RECIPIENT_nameDef] a écouté en silence, comprenant le poids de ses regrets</li>
+  <li>confession_mistake_lesson_reaction->[RECIPIENT_nameDef] lui a suggéré de commencer un nouveau chapitre ici, en laissant derrière eux les erreurs du passé</li>
+  <li>confession_mistake_lesson_reaction->[RECIPIENT_nameDef] lui a gentiment rappelé que tout le monde avait dans son passé des choses dont il n'était pas fier</li>
+  <li>confession_mistake_lesson_reaction->[RECIPIENT_nameDef] l'a réconforté en lui disant que les erreurs font partie de la condition humaine et nous permettent de grandir</li>
+  <li>confession_mistake_lesson_reaction->[RECIPIENT_nameDef] l'a regardé avec compréhension, lui disant qu'il était normal d'avoir des regrets, mais que ce qui comptait, c'était ce qu'[INITIATOR_pronoun] ferait à l'avenir</li>
+  <li>confession_mistake_reflection_reaction->[RECIPIENT_nameDef] lui a pris la main, reconnaissant le courage qu'il lui avait fallu pour admettre ces erreurs</li>
+  <li>confession_mistake_reflection_reaction->[RECIPIENT_nameDef] l'a regardé dans les yeux, lui assurant que l'honnêteté était la clé de leur relation</li>
+  <li>confession_mistake_reflection_reaction->[RECIPIENT_nameDef] l'a serré fort dans ses bras, lui promettant qu'ils pourraient surmonter ces problèmes ensemble</li>
+  <li>confession_mistake_reflection_reaction->[RECIPIENT_nameDef] l'a rassuré en lui disant qu'[RECIPIENT_pronoun] l'aimait toujours, malgré les erreurs du passé</li>
+  <li>confession_mistake_reflection_reaction->[RECIPIENT_nameDef] a pris une profonde inspiration, admettant que [RECIPIENT_objective] aussi avait des choses à avouer</li>
+  <li>confession_mistake_reflection_reaction->[RECIPIENT_nameDef] l'a réconforté en lui disant qu'ils pourraient toujours communiquer ouvertement pour de telles confessions</li>
+  <li>topic_and_reaction->[topic_sharing][sharing_reaction]</li>
+  <li>topic_sharing->[INITIATOR_pronoun] a ri doucement, se rappelant une blague qu'ils avaient partagée</li>
+  <li>topic_sharing->[INITIATOR_pronoun] a partagé un moment d'amour avec [RECIPIENT_nameDef]</li>
+  <li>topic_sharing(INITIATOR_gender!=Female)->[INITIATOR_pronoun] s'est souvenu de leur première rencontre</li>
+  <li>topic_sharing(INITIATOR_gender==Female)->[INITIATOR_pronoun] s'est souvenue de leur première rencontre</li>
+  <li>topic_sharing->[INITIATOR_pronoun] a chanté doucement une berceuse à [RECIPIENT_nameDef]</li>
+  <li>topic_sharing->[INITIATOR_pronoun] a partagé une anecdote amusante de sa journée</li>
+  <li>topic_sharing->[INITIATOR_pronoun] a murmuré des mots doux à l'oreille de [RECIPIENT_nameDef]</li>
+  <li>topic_sharing->[INITIATOR_pronoun] a promis à [RECIPIENT_nameDef] un avenir meilleur</li>
+  <li>topic_sharing->[INITIATOR_pronoun] a parlé de ses rêves pour l'avenir</li>
+  <li>topic_sharing->[INITIATOR_pronoun] a exprimé son amour pour [RECIPIENT_nameDef]</li>
+  <li>topic_sharing->[INITIATOR_pronoun] a gentiment taquiné [RECIPIENT_nameDef] à propos d'un vieux souvenir</li>
+  <li>topic_sharing->[INITIATOR_pronoun] a raconté à [RECIPIENT_nameDef] un rêve qu'[INITIATOR_pronoun] avait fait la nuit dernière</li>
+  <li>topic_sharing->[INITIATOR_pronoun] a partagé ses réflexions sur les différentes cultures et les différentes personnes qu'[INITIATOR_pronoun] avait rencontrées dans la colonie</li>
+  <li>sharing_reaction(RECIPIENT_gender!=Female)->, ce qui l'a laissé plongé dans ses pensées</li>
+  <li>sharing_reaction(RECIPIENT_gender==Female)->, ce qui l'a laissée plongée dans ses pensées</li>
+  <li>sharing_reaction(RECIPIENT_gender!=Female)->. [RECIPIENT_nameDef] s'est endormi, un soupir de satisfaction s'échappant de sa bouche</li>
+  <li>sharing_reaction(RECIPIENT_gender==Female)->. [RECIPIENT_nameDef] s'est endormie, un soupir de satisfaction s'échappant de sa bouche</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] a cligné des yeux et lui a raconté une histoire</li>
+  <li>sharing_reaction(RECIPIENT_gender!=Female)->, qui est resté silencieux, absorbant ses paroles</li>
+  <li>sharing_reaction(RECIPIENT_gender==Female)->, qui est restée silencieuse, absorbant ses paroles</li>
+  <li>sharing_reaction(RECIPIENT_gender!=Female)->. [RECIPIENT_nameDef] a bâillé et s'est blotti contre [INITIATOR_objective], s'endormant peu à peu</li>
+  <li>sharing_reaction(RECIPIENT_gender==Female)->. [RECIPIENT_nameDef] a bâillé et s'est blottie contre [INITIATOR_objective], s'endormant peu à peu</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] a gloussé et l'a serré contre [[RECIPIENT_objective]</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] l'a regardé, les yeux remplis d'amour et de chaleur</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] lui a caressé doucement le visage pendant qu'[INITIATOR_pronoun] parlait</li>
+  <li>sharing_reaction(RECIPIENT_gender!=Female)->. [RECIPIENT_nameDef] s'est blotti davantage dans ses bras, les yeux lourds de sommeil</li>
+  <li>sharing_reaction(RECIPIENT_gender==Female)->. [RECIPIENT_nameDef] s'est blottie davantage dans ses bras, les yeux lourds de sommeil</li>
+  <li>sharing_reaction->. [RECIPIENT_nameDef] a ri avec [INITIATOR_objective], les yeux pétillants</li>
+  <li>topic_and_reaction->[topic_children]</li>
+  <li>topic_children->[subtopic_children_concern]</li>
+  <li>topic_children->[subtopic_children_dreaming]</li>
+  <li>subtopic_children_concern->[children_concern]. [children_concern_reaction]</li>
+  <li>children_concern->[INITIATOR_pronoun] a hésité à confier à [RECIPIENT_nameDef] sa crainte de ne pas être un bon parent</li>
+  <li>children_concern->[INITIATOR_pronoun] lui a fait part de ses inquiétudes quant à sa capacité à offrir une belle vie à un enfant</li>
+  <li>children_concern->[INITIATOR_pronoun] a confié à [RECIPIENT_nameDef] ses inquiétudes concernant les dangers du monde et le fait d'y élever un enfant</li>
+  <li>children_concern->[INITIATOR_pronoun] a prudemment évoqué avec [RECIPIENT_nameDef] la possibilité de problèmes de santé héréditaires</li>
+  <li>children_concern->[INITIATOR_pronoun] a exprimé à [RECIPIENT_nameDef] son inquiétude quant à l'impact émotionnel que pourrait avoir sur un enfant le fait de vivre dans un monde marginal</li>
+  <li>children_concern->[INITIATOR_pronoun] a fait part de ses inquiétudes concernant le manque d'éducation formelle accessible à [RECIPIENT_nameDef]</li>
+  <li>children_concern_reaction->[RECIPIENT_nameDef] l'a écouté attentivement, lui offrant des paroles réconfortantes et partageant ses propres inquiétudes</li>
+  <li>children_concern_reaction->[RECIPIENT_nameDef] l'a rassuré en lui disant qu'ils affronteraient tous les défis ensemble</li>
+  <li>children_concern_reaction->[RECIPIENT_nameDef] a réfléchi sérieusement à la discussion, exprimant également ses pensées et ses inquiétudes</li>
+  <li>children_concern_reaction->[RECIPIENT_nameDef] a reconnu ses inquiétudes et a admis avoir des craintes similaires</li>
+  <li>children_concern_reaction->[RECIPIENT_nameDef] l'a serré dans ses bras, lui disant qu'ils apprendraient et grandiraient ensemble en tant que parents</li>
+  <li>children_concern_reaction->[RECIPIENT_nameDef] lui a gentiment rappelé qu'ils avaient le temps de se préparer et d'apprendre</li>
+  <li>subtopic_children_dreaming->[children_dreaming]. [children_dreaming_reaction]</li>
+  <li>children_dreaming->[INITIATOR_pronoun] a confié en riant à [RECIPIENT_nameDef] qu'ils auraient probablement des enfants espiègles</li>
+  <li>children_dreaming->[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] son désir d'avoir des enfants</li>
+  <li>children_dreaming->[INITIATOR_pronoun] a partagé avec [RECIPIENT_nameDef] son rêve d'avoir une grande famille</li>
+  <li>children_dreaming->[INITIATOR_pronoun] a demandé tendrement à [RECIPIENT_nameDef] ce qu'elle pensait d'avoir des enfants</li>
+  <li>children_dreaming(INITIATOR_gender!=Female)->[INITIATOR_pronoun] s'est demandé à haute voix à [RECIPIENT_nameDef] à quoi pourraient ressembler leurs futurs enfants</li>
+  <li>children_dreaming(INITIATOR_gender==Female)->[INITIATOR_pronoun] s'est demandée à haute voix à [RECIPIENT_nameDef] à quoi pourraient ressembler leurs futurs enfants</li>
+  <li>children_dreaming->[INITIATOR_pronoun] a exprimé à [RECIPIENT_nameDef] son souhait le plus cher que leur futur enfant mène la colonie à la prospérité</li>
+  <li>children_dreaming_reaction->[RECIPIENT_nameDef] a rougi et a timidement avoué qu'[RECIPIENT_pronoun] aussi rêvait d'avoir des enfants</li>
+  <li>children_dreaming_reaction(RECIPIENT_gender!=Female)->[RECIPIENT_nameDef] est devenu silencieux, réfléchissant à ses propres sentiments sur le sujet</li>
+  <li>children_dreaming_reaction(RECIPIENT_gender==Female)->[RECIPIENT_nameDef] est devenue silencieuse, réfléchissant à ses propres sentiments sur le sujet</li>
+  <li>children_dreaming_reaction->[RECIPIENT_nameDef] a souri chaleureusement, approuvant le rêve de [INITIATOR_nameDef] d'avoir une grande famille</li>
+  <li>children_dreaming_reaction->[RECIPIENT_nameDef] a taquiné [INITIATOR_nameDef] de manière espiègle sur les défis liés à l'éducation des enfants</li>
+  <li>children_dreaming_reaction->[RECIPIENT_nameDef] a ri à cette idée, mais ne l'a pas rejetée</li>
+  <li>children_dreaming_reaction(RECIPIENT_gender!=Female)->[RECIPIENT_nameDef] a partagé son propre espoir de devenir un jour père</li>
+  <li>children_dreaming_reaction(RECIPIENT_gender==Female)->[RECIPIENT_nameDef] a partagé son propre espoir de devenir un jour mère</li>
+</RomanceOnTheRim_Interaction_PillowTalk.logRulesInitiator.rulesStrings>
+
+<!-- EN: RomanceOnTheRim-Skygaze -->
+<RomanceOnTheRim_Interaction_SkygazeTogether.label>Regarde les étoiles</RomanceOnTheRim_Interaction_SkygazeTogether.label>
+<!-- EN:
+  <li>r_interaction(Happen_time==Day)->[INITIATOR_nameDef] and [RECIPIENT_nameDef] gazed at the [day_object], [day_desc].</li>
+  <li>r_interaction(Happen_time==Night)->[INITIATOR_nameDef] and [RECIPIENT_nameDef] gazed at the [night_object], [night_desc].</li>
+  <li>day_object->endless blue</li>
+  <li>day_object->soaring birds</li>
+  <li>day_object->hazy horizon</li>
+  <li>day_object->kaleidoscopic rainbow</li>
+  <li>day_object->distant mountains</li>
+  <li>day_object->blossoming tree</li>
+  <li>day_object->moving shadows</li>
+  <li>day_object->cotton-candy clouds drifting lazily</li>
+  <li>day_object->ethereal spectacle of a sundog</li>
+  <li>night_object->night sky</li>
+  <li>night_object->lunar glow</li>
+  <li>night_object->glistening moon</li>
+  <li>night_object->distant galaxies</li>
+  <li>night_object->milky way</li>
+  <li>night_object->mysterious nebulae</li>
+  <li>night_object->twinkling constellations</li>
+  <li>night_object->dark silhouette of the trees</li>
+  <li>night_object->glowing embers of their campfire</li>
+  <li>night_object->mysterious shadows cast by the moonlight</li>
+  <li>night_object->night owls in flight</li>
+  <li>day_desc(p=1.5)->rambling about [TalkTopicAny]</li>
+  <li>day_desc->when a fresh breeze blew through their hair</li>
+  <li>day_desc->when the sunshine softly warmed them</li>
+  <li>day_desc->when clouds were kissed to their heady blush by the sun</li>
+  <li>day_desc->washing their souls with its clearness</li>
+  <li>day_desc->inhaling the fragrance of the soil</li>
+  <li>day_desc->as the sun's rays sparkled off the dewdrops around them</li>
+  <li>day_desc->taking comfort in the steady rhythm of nature</li>
+  <li>day_desc->sharing stories of their past under the wide, welcoming sky</li>
+  <li>day_desc->marveling at the serenity of the day, and each other's company</li>
+  <li>day_desc->feeling the pulse of the earth beneath them</li>
+  <li>day_desc->whispering their dreams into the gentle wind</li>
+  <li>day_desc->as the light refracted through morning dew drops</li>
+  <li>day_desc->as their laughter echoing under the wide blue expanse</li>
+  <li>day_desc->seeking shapes in the shifting clouds, as playful as children</li>
+  <li>night_desc(p=1.5)->rambling about [TalkTopicLight]</li>
+  <li>night_desc->gossiping about other colonists' affairs</li>
+  <li>night_desc->sharing mythologies of constellations</li>
+  <li>night_desc->discussing the infinite possibilities of their shared future</li>
+  <li>night_desc->dumping daily pressures in the eternal night</li>
+  <li>night_desc->allowing the darkness to swallow their fears and insecurities</li>
+  <li>night_desc->dreaming under the shimmering veil of the Milky Way</li>
+  <li>night_desc->lost in the cosmic ballet of shooting stars</li>
+  <li>night_desc->marveling at the constellations, as if they were echoes of their shared dreams</li>
+  <li>night_desc->feeling the hum of the night, its stillness promising endless possibilities</li>
+  <li>night_desc->their whispers carried away by the cool breeze</li>
+  <li>night_desc->their thoughts as vast as the cosmos above</li>
+  <li>night_desc->their hearts mirroring the celestial infinity above</li>
+  <li>night_desc->their souls resonating with the harmonious silence of the night</li>
+  <li>night_desc->the tranquil darkness holding their deepest secrets</li>
+  <li>night_desc->while meteors gliding through their fingertips</li>
+  <li>night_desc->when the moon hung over them silently</li>
+  <li>night_desc->under the watchful eyes of a thousand celestial bodies</li>
+-->
+<RomanceOnTheRim_Interaction_SkygazeTogether.logRulesInitiator.rulesStrings>
+  <li>r_interaction(Happen_time==Day)->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont contemplé [day_object], [day_desc].</li>
+  <li>r_interaction(Happen_time==Night)->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont contemplé [night_object], [night_desc].</li>
+  <li>day_object->le bleu infini</li>
+  <li>day_object->les oiseaux qui s'envolaient</li>
+  <li>day_object->l'horizon brumeux</li>
+  <li>day_object->l'arc-en-ciel kaléidoscopique</li>
+  <li>day_object->les montagnes lointaines</li>
+  <li>day_object->les arbres en fleurs</li>
+  <li>day_object->les ombres mouvantes</li>
+  <li>day_object->les nuages cotonneux qui dérivaient paresseusement</li>
+  <li>day_object->le spectacle éthéré d'un parhélie</li>
+  <li>night_object->le ciel nocturne</li>
+  <li>night_object->le clair de lune</li>
+  <li>night_object->la lune scintillante</li>
+  <li>night_object->les galaxies lointaines</li>
+  <li>night_object->la Voie lactée</li>
+  <li>night_object->les mystérieuses nébuleuses</li>
+  <li>night_object->les constellations scintillantes</li>
+  <li>night_object->la silhouette sombre des arbres</li>
+  <li>night_object->les braises incandescentes de leur feu de camp</li>
+  <li>night_object->les ombres mystérieuses projetées par le clair de lune</li>
+  <li>night_object->les oiseaux nocturnes en plein vol</li>
+  <li>day_desc(p=1.5)->divaguant [TalkTopicAny]</li>
+  <li>day_desc->lorsqu'une brise fraîche souffla dans leurs cheveux</li>
+  <li>day_desc->tandis que les rayons du soleil les réchauffaient doucement</li>
+  <li>day_desc->tandis que les nuages étaient embrassés par le soleil qui leur donnait un teint éclatant</li>
+  <li>day_desc->purifiant leur âme grâce à sa clarté</li>
+  <li>day_desc->respirant le parfum de la terre</li>
+  <li>day_desc->tandis que les rayons du soleil scintillaient sur la rosée autour d'eux</li>
+  <li>day_desc->réconfortés par le rythme régulier de la nature</li>
+  <li>day_desc->partageant des histoires de leur passé sous le ciel vaste et accueillant</li>
+  <li>day_desc->émerveillés par la sérénité de la journée et par la compagnie l'un de l'autre</li>
+  <li>day_desc->sentant battre le cœur de la terre sous leurs pieds</li>
+  <li>day_desc->murmurant leurs rêves dans la douce brise</li>
+  <li>day_desc->tandis que la lumière se réfractait à travers la rosée du matin</li>
+  <li>day_desc->leurs rires résonnant sous la vaste étendue bleue</li>
+  <li>day_desc->cherchant des formes dans les nuages changeants, aussi espiègles que des enfants</li>
+  <li>night_desc(p=1.5)->divaguant [TalkTopicLight]</li>
+  <li>night_desc->qui colportaient des ragots sur les affaires des autres colons</li>
+  <li>night_desc->partageant les mythologies des constellations</li>
+  <li>night_desc->discutant des possibilités infinies de leur avenir commun</li>
+  <li>night_desc->abandonnant les pressions quotidiennes dans la nuit éternelle</li>
+  <li>night_desc->laissant l'obscurité engloutir leurs peurs et leurs insécurités</li>
+  <li>night_desc->rêvant sous le voile scintillant de la Voie lactée</li>
+  <li>night_desc->perdus dans le ballet cosmique des étoiles filantes</li>
+  <li>night_desc->s'émerveillant devant les constellations, comme si elles étaient l'écho de leurs rêves communs</li>
+  <li>night_desc->ressentant le murmure de la nuit, dont le calme promettait des possibilités infinies</li>
+  <li>night_desc->leurs murmures emportés par la brise fraîche</li>
+  <li>night_desc->leurs pensées aussi vastes que le cosmos au-dessus d'eux</li>
+  <li>night_desc->leurs cœurs reflétant l'infini céleste au-dessus d'eux</li>
+  <li>night_desc->leurs âmes résonnant au silence harmonieux de la nuit</li>
+  <li>night_desc->l'obscurité tranquille renfermant leurs secrets les plus profonds</li>
+  <li>night_desc->tandis que des météores glissaient au bout de leurs doigts</li>
+  <li>night_desc->alors que la lune brillait silencieusement au-dessus d'eux</li>
+  <li>night_desc->sous le regard attentif d'un millier d'astres célestes</li>
+</RomanceOnTheRim_Interaction_SkygazeTogether.logRulesInitiator.rulesStrings>
+
+<!-- EN: RomanceOnTheRim-Read together -->
+<RotR_Interaction_ReadTogether.label>Lire ensemble</RotR_Interaction_ReadTogether.label>
+<!-- EN:
+  <li>r_interaction->[action] [vibe]</li>
+  <li>action->[INITIATOR_nameDef] and [RECIPIENT_nameDef] sit side by side, engrossed in their books.</li>
+  <li>action->[INITIATOR_nameDef] and [RECIPIENT_nameDef] are wrapped up in their reading, their bodies leaning into each other.</li>
+  <li>action->[INITIATOR_nameDef] and [RECIPIENT_nameDef] recline side by side on the couch, each lost in their own story.</li>
+  <li>action->[INITIATOR_nameDef] and [RECIPIENT_nameDef] are nestled under a shared blanket on the couch, each holding their own book.</li>
+  <li>action->[INITIATOR_nameDef] and [RECIPIENT_nameDef] sit cross-legged on opposite ends of the sofa, their books held close.</li>
+  <li>action->[INITIATOR_nameDef] and [RECIPIENT_nameDef] sit shoulder to shoulder on the sofa, each with a book propped on their knees.</li>
+  <li>vibe->A profound sense of companionship while the soft rustle of pages turning fills the air.</li>
+  <li>vibe->The quiet moments between them are filled with unspoken affection.</li>
+  <li>vibe->Their legs are comfortably tangled, and they occasionally pause to read a line aloud or comment on their story.</li>
+  <li>vibe->Their legs casually overlap in the middle, a quiet reminder of their shared space even as they lose themselves in different worlds.</li>
+  <li>vibe->Each is absorbed in their own book, but every so often, they exchange a soft comment or laugh.</li>
+  <li>vibe->They read in silence, occasionally shifting to catch the other’s eye with a knowing glance.</li>
+-->
+<RotR_Interaction_ReadTogether.logRulesInitiator.rulesStrings>
+  <li>r_interaction->[action] [vibe]</li>
+  <li>action->[INITIATOR_nameDef] et [RECIPIENT_nameDef] sont assis côte à côte, plongés dans leurs livres.</li>
+  <li>action->[INITIATOR_nameDef] et [RECIPIENT_nameDef] sont absorbés par leur lecture, leurs corps s'appuyant l'un sur l'autre.</li>
+  <li>action->[INITIATOR_nameDef] et [RECIPIENT_nameDef] sont allongés côte à côte sur le canapé, chacun perdu dans sa propre histoire.</li>
+  <li>action->[INITIATOR_nameDef] et [RECIPIENT_nameDef] sont blottis sous une couverture commune sur le canapé, chacun tenant son propre livre.</li>
+  <li>action->[INITIATOR_nameDef] et [RECIPIENT_nameDef] sont assis les jambes croisées aux extrémités opposées du canapé, leurs livres serrés contre eux.</li>
+  <li>action->[INITIATOR_nameDef] et [RECIPIENT_nameDef] sont assis côte à côte sur le canapé, chacun avec un livre sur les genoux.</li>
+  <li>vibe->Un sentiment profond de camaraderie tandis que le doux bruissement des pages qui se tournent remplit l'air.</li>
+  <li>vibe->Les moments de calme entre eux sont remplis d'une affection tacite.</li>
+  <li>vibe->Leurs jambes sont confortablement emmêlées et ils s'arrêtent de temps en temps pour lire une ligne à haute voix ou commenter leur histoire.</li>
+  <li>vibe->Leurs jambes se chevauchent négligemment au milieu, rappelant tranquillement l'espace qu'ils partagent, même s'ils se perdent dans des mondes différents.</li>
+  <li>vibe->Chacun est absorbé dans son propre livre, mais de temps en temps, ils échangent un commentaire ou un sourire.</li>
+  <li>vibe->Ils lisent en silence, bougeant de temps à autre pour croiser le regard de l'autre.</li>
+</RotR_Interaction_ReadTogether.logRulesInitiator.rulesStrings>
+
+<!-- EN: RomanceOnTheRim-Shared Reading -->
+<RotR_Interaction_SharedReading.label>Lecture partagée</RotR_Interaction_SharedReading.label>
+<!-- EN:
+  <li>r_interaction->[action] [vibe]</li>
+  <li>action->[INITIATOR_nameDef] joins [RECIPIENT_nameDef] on the couch, nestling into the crook of [RECIPIENT_possessive] arm.</li>
+  <li>action->[INITIATOR_nameDef] sits down beside [RECIPIENT_nameDef] on the couch, wrapping an arm around [RECIPIENT_objective] as [RECIPIENT_pronoun] reads.</li>
+  <li>action->[INITIATOR_nameDef] joins [RECIPIENT_nameDef] on the couch, sliding in close as [RECIPIENT_nameDef] continues reading.</li>
+  <li>action->[INITIATOR_nameDef] slips onto the couch next to [RECIPIENT_nameDef], who is engrossed in a book.</li>
+  <li>action->[INITIATOR_nameDef] joins [RECIPIENT_nameDef] on the couch, settling in comfortably. [RECIPIENT_nameDef] pauses to make room.</li>
+  <li>action->[INITIATOR_nameDef] sits down next to [RECIPIENT_nameDef] on the couch, resting [INITIATOR_possessive] head on [RECIPIENT_possessive] shoulder.</li>
+  <li>vibe->They laugh softly at the funny parts and pause to share a glance, eyes reflecting the joy of shared moments.</li>
+  <li>vibe->They lean in, enjoying the closeness and the shared book.</li>
+  <li>vibe->They nestle together, sharing the warmth and the story.</li>
+  <li>vibe->They cuddle up, and [RECIPIENT_nameDef] shares the story, their voices low and intimate.</li>
+  <li>vibe->Their fingers occasionally brush as they turn pages, sharing silent glances of warmth.</li>
+  <li>vibe->[RECIPIENT_nameDef] continues reading, their voices mingling in the quiet comfort of the room.</li>
+-->
+<RotR_Interaction_SharedReading.logRulesInitiator.rulesStrings>
+  <li>r_interaction->[action] [vibe]</li>
+  <li>action->[INITIATOR_nameDef] rejoint [RECIPIENT_nameDef] sur le canapé et se blottit dans le creux de son bras.</li>
+  <li>action->[INITIATOR_nameDef] s'assoit à côté de [RECIPIENT_nameDef] sur le canapé et l'entoure de son bras pendant qu'[RECIPIENT_pronoun] lit.</li>
+  <li>action->[INITIATOR_nameDef] rejoint [RECIPIENT_nameDef] sur le canapé et se glisse près de [RECIPIENT_objective] tandis qu'[RECIPIENT_pronoun] poursuit sa lecture.</li>
+  <li>action->[INITIATOR_nameDef] se glisse sur le canapé à côté de [RECIPIENT_nameDef], qui est plongé dans un livre.</li>
+  <li>action->[INITIATOR_nameDef] rejoint [RECIPIENT_nameDef] sur le canapé et s'y installe confortablement. [RECIPIENT_pronoun] s'interrompt pour faire de la place.</li>
+  <li>action->[INITIATOR_nameDef] s'assoit à côté de [RECIPIENT_nameDef] sur le canapé et pose sa tête sur son épaule.</li>
+  <li>vibe->Ils rient doucement des moments drôles et s'arrêtent pour partager un regard, leurs yeux reflétant la joie des moments partagés.</li>
+  <li>vibe->Ils se collent l'un à l'autre, appréciant la proximité et le livre qu'ils partagent.</li>
+  <li>vibe->Ils se blottissent l'un contre l'autre, partageant la chaleur et l'histoire.</li>
+  <li>vibe->Ils se blottissent l'un contre l'autre et [RECIPIENT_nameDef] raconte l'histoire, la voix douce et intime.</li>
+  <li>vibe->Leurs doigts se frôlent de temps en temps en tournant les pages, partageant des regards silencieux et chaleureux.</li>
+  <li>vibe->[RECIPIENT_nameDef] poursuit sa lecture, leurs voix se mêlent dans le confort silencieux de la pièce.</li>
+</RotR_Interaction_SharedReading.logRulesInitiator.rulesStrings>
+
+<!-- EN: RomanceOnTheRim-Snowball Fight -->
+<RotR_Interaction_SnowballFight.label>Bataille de boules de neige</RotR_Interaction_SnowballFight.label>
+<!-- EN:
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] forgot their worries, engaging in a joyful snowball fight and sharing a moment of pure bliss.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] found joy in a snowy skirmish, their laughter ringing through the cold air.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] launched snowballs with abandon, their cheeks flushed with cold and laughter.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] lobbed snowballs back and forth, their laughter punctuating the serene hush of the snowy landscape.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] dodged and weaved through a flurry of snowballs, their merry cries brightening the wintry scene.</li>
+-->
+<RotR_Interaction_SnowballFight.logRulesInitiator.rulesStrings>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] oublient leurs soucis, en se livrant à une joyeuse bataille de boules de neige et partageant un moment de pur bonheur.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont trouvé leur bonheur dans une escarmouche enneigée, leurs rires résonnant dans l'air froid.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] lancent des boules de neige avec enthousiasme, les joues rougies par le froid et les rires.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] se renvoient des boules de neige, leurs rires ponctuant le silence serein du paysage enneigé.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] esquivent et se faufilent entre les boules de neige, leurs cris joyeux égayant la scène hivernale.</li>
+</RotR_Interaction_SnowballFight.logRulesInitiator.rulesStrings>
+
+<!-- EN: RomanceOnTheRim-Stroll Together -->
+<RotR_Interaction_StrollTogether.label>Se promener ensemble</RotR_Interaction_StrollTogether.label>
+<!-- EN:
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] took a quiet stroll together, their steps in sync and their hearts a little lighter.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] wandered together for a while, wrapped in shared thoughts and subtle smiles.</li>
+  <li>r_interaction->Time seemed to slow as [INITIATOR_nameDef] and [RECIPIENT_nameDef] walked together, content in each other’s presence.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] walked hand in hand, their shadows wavering behind them like gentle memories.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] took a break from the world, strolling quietly and savoring the calm between them.</li>
+-->
+<RotR_Interaction_StrollTogether.logRulesInitiator.rulesStrings>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] se promènent tranquillement, leurs pas sont synchronisés et leurs cœurs sont un peu plus légers.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] se sont promenés ensemble pendant un moment, enveloppés dans des pensées communes et des sourires subtils.</li>
+  <li>r_interaction->Le temps semble ralentir tandis que [INITIATOR_nameDef] et [RECIPIENT_nameDef] marchent ensemble, satisfaits de la présence de l'un et de l'autre.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] marchent main dans la main, leurs ombres flottant derrière eux comme de doux souvenirs.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] font une pause, se promènent tranquillement et savourent le calme qui règne entre eux.</li>
+</RotR_Interaction_StrollTogether.logRulesInitiator.rulesStrings>
+
+<!-- EN: RomanceOnTheRim-Swim Together -->
+<RotR_Interaction_SwimTogether.label>Nager ensemble</RotR_Interaction_SwimTogether.label>
+<!-- EN:
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] slipped into the water together, their splashes weaving bright arcs between quiet giggles.</li>
+  <li>r_interaction->Time seemed to dissolve in the gentle current while [INITIATOR_nameDef] and [RECIPIENT_nameDef] swam in lazy loops.</li>
+  <li>r_interaction->Side by side, [INITIATOR_nameDef] and [RECIPIENT_nameDef] floated beneath the open sky, breaths slowing until the world shrank to ripples and quiet heartbeats.</li>
+  <li>r_interaction->[INITIATOR_nameDef] matched [RECIPIENT_nameDef]’s strokes in perfect rhythm, each synchronized kick weaving an unspoken promise between them.</li>
+  <li>r_interaction->[INITIATOR_nameDef] and [RECIPIENT_nameDef] dove and resurfaced together, exhilaration glittering in their eyes before settling into quiet contentment.</li>
+-->
+<RotR_Interaction_SwimTogether.logRulesInitiator.rulesStrings>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] plongent ensemble dans l'eau, leurs éclaboussures formant des arcs lumineux entre leurs rires étouffés.</li>
+  <li>r_interaction->Le temps semblait se dissoudre dans le doux courant tandis que [INITIATOR_nameDef] et [RECIPIENT_nameDef] nageaient langoureusement en boucles.</li>
+  <li>r_interaction->Côte à côte, [INITIATOR_nameDef] et [RECIPIENT_nameDef] flottaient sous le ciel ouvert, leur respiration ralentissant jusqu'à ce que le monde se réduise à des ondulations et à des battements de cœur paisibles.</li>
+  <li>r_interaction->[INITIATOR_nameDef] suivait parfaitement le rythme des mouvements de [RECIPIENT_nameDef], chaque coup de pied synchronisé tissant entre eux une promesse tacite.</li>
+  <li>r_interaction->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont plongé et refait surface ensemble, les yeux brillants d'excitation, avant de retrouver un calme satisfait.</li>
+</RotR_Interaction_SwimTogether.logRulesInitiator.rulesStrings>
+
+
+</LanguageData>

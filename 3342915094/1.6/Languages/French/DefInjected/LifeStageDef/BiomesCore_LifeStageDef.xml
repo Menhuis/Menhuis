@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: adult -->
+<BMT_DiggerAdult.label>adulte</BMT_DiggerAdult.label>
+
+<!-- EN: baby -->
+<BMT_DiggerBaby.label>bébé</BMT_DiggerBaby.label>
+
+<!-- EN: juvenile -->
+<BMT_DiggerJuvenile.label>juvénile</BMT_DiggerJuvenile.label>
+
+<!-- EN: adult -->
+<BMT_EusocialInsectAdult.label>adulte</BMT_EusocialInsectAdult.label>
+
+<!-- EN: nymph -->
+<BMT_EusocialInsectNymphFirst.label>nymphe</BMT_EusocialInsectNymphFirst.label>
+
+<!-- EN: immature -->
+<BMT_EusocialInsectNymphSecond.label>immature</BMT_EusocialInsectNymphSecond.label>
+
+<!-- EN: larva -->
+<BMT_InsectLarvalFirst.label>larve</BMT_InsectLarvalFirst.label>
+
+<!-- EN: larva -->
+<BMT_InsectLarvalNeoteny.label>larve</BMT_InsectLarvalNeoteny.label>
+
+<!-- EN: larva -->
+<BMT_InsectLarvalSecound.label>larve</BMT_InsectLarvalSecound.label>
+
+<!-- EN: larva -->
+<BMT_InsectLarvalThird.label>larve</BMT_InsectLarvalThird.label>
+
+<!-- EN: adult -->
+<BMT_LarvalAdult.label>adulte</BMT_LarvalAdult.label>
+
+<!-- EN: pupa -->
+<BMT_Pupa.label>chrysalide</BMT_Pupa.label>
+
+
+</LanguageData>

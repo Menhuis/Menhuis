@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <GiantCreatureFramework.GiantHealthBarDef>
+    <defName>GCF_HealthBar_Valstrax</defName>
+    <label>Argent Comet Valstrax boss health bar</label>
+
+    <topScreenMargin>18</topScreenMargin>
+    <barWidth>552</barWidth>
+    <mainBarHeight>28</mainBarHeight>
+    <subRowHeight>24</subRowHeight>
+    <subMeterWidth>164</subMeterWidth>
+    <stackSpacing>12</stackSpacing>
+    <maxVisibleSubRows>12</maxVisibleSubRows>
+
+    <enterExpandSeconds>0.48</enterExpandSeconds>
+    <exitCollapseSeconds>0.42</exitCollapseSeconds>
+    <drawerToggleSpeed>12.0</drawerToggleSpeed>
+    <damageLagDecayPerSecond>0.58</damageLagDecayPerSecond>
+
+    <defaultExpanded>false</defaultExpanded>
+    <showExpandButton>true</showExpandButton>
+    <clickBarToSelectAndJump>true</clickBarToSelectAndJump>
+    <hideFullHealthMinorLimbs>false</hideFullHealthMinorLimbs>
+    <drawHierarchyLines>true</drawHierarchyLines>
+
+    <!-- Argent-Silver -> Crimson Dragonheart adaptive theme -->
+    <backgroundColor>(0.055, 0.062, 0.082, 0.94)</backgroundColor>
+    <drawerBackgroundColor>(0.052, 0.058, 0.076, 0.92)</drawerBackgroundColor>
+    <borderColor>(0.68, 0.74, 0.84, 1.00)</borderColor>
+    <activeBorderColor>(0.94, 0.16, 0.24, 1.00)</activeBorderColor>
+    <lagBarColor>(0.96, 0.34, 0.40, 0.92)</lagBarColor>
+    <healthyFillColor>(0.76, 0.82, 0.90, 1.00)</healthyFillColor>
+    <woundedFillColor>(0.92, 0.48, 0.24, 1.00)</woundedFillColor>
+    <criticalFillColor>(0.90, 0.14, 0.22, 1.00)</criticalFillColor>
+    <textColor>(0.95, 0.97, 1.00, 1.00)</textColor>
+    <activeTextColor>(1.00, 0.92, 0.93, 1.00)</activeTextColor>
+
+    <!-- Epithet subtitle -->
+    <subtitleKey>GCF_Valstrax_BossSubtitle</subtitleKey>
+    <subtitleText>« Argent Comet »</subtitleText>
+
+    <!-- Custom Argent-Silver -> Crimson Dragon-Plasma textured fill -->
+    <barFillTexPath>UI/BossBar/ValstraxBar_Fill_Argent</barFillTexPath>
+    <barFillActiveTexPath>UI/BossBar/ValstraxBar_Fill_Dragon</barFillActiveTexPath>
+
+    <!-- Flanking Triple-Lancewing Jet Ornaments -->
+    <leftOrnamentTexPath>UI/BossBar/ValstraxBar_WingLeft_Calm</leftOrnamentTexPath>
+    <leftOrnamentActiveTexPath>UI/BossBar/ValstraxBar_WingLeft_Active</leftOrnamentActiveTexPath>
+    <leftOrnamentGlowTexPath>UI/BossBar/ValstraxBar_WingLeft_Glow</leftOrnamentGlowTexPath>
+    <rightOrnamentTexPath>UI/BossBar/ValstraxBar_WingRight_Calm</rightOrnamentTexPath>
+    <rightOrnamentActiveTexPath>UI/BossBar/ValstraxBar_WingRight_Active</rightOrnamentActiveTexPath>
+    <rightOrnamentGlowTexPath>UI/BossBar/ValstraxBar_WingRight_Glow</rightOrnamentGlowTexPath>
+    <ornamentSize>(108, 61)</ornamentSize>
+    <ornamentOverlapX>18</ornamentOverlapX>
+    <ornamentOffsetY>-2</ornamentOffsetY>
+
+    <!-- Top-Center Falcon-Dragon Horned Crest & Red Dragon Orb Medallion -->
+    <centerCrestTexPath>UI/BossBar/ValstraxBar_Crest_Calm</centerCrestTexPath>
+    <centerCrestActiveTexPath>UI/BossBar/ValstraxBar_Crest_Active</centerCrestActiveTexPath>
+    <centerCrestGlowTexPath>UI/BossBar/ValstraxBar_Crest_Glow</centerCrestGlowTexPath>
+    <centerCrestSize>(58, 47)</centerCrestSize>
+    <centerCrestOffsetY>-4</centerCrestOffsetY>
+
+    <!-- Dragonheart / Chest-Intake Backfire Telemetry Sub-Bar -->
+    <showSecondaryStateBar>true</showSecondaryStateBar>
+    <secondaryBarHeight>6</secondaryBarHeight>
+    <secondaryBarBgColor>(0.042, 0.045, 0.060, 0.95)</secondaryBarBgColor>
+    <secondaryBarFillColor>(0.94, 0.12, 0.22, 1.00)</secondaryBarFillColor>
+  </GiantCreatureFramework.GiantHealthBarDef>
+</Defs>

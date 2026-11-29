@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+
+<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>UNIMPLEMENTED - Vanilla Fishing Expanded</li>
+		</mods>
+<match Class="PatchOperationSequence">
+  <operations>
+        
+<!-- Pink Parexus -->
+		
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+				
+	<ThingDef ParentName="VCEF_RawFishBase">
+		<defName>VCEF_PinkParexus</defName>
+		<label>pink parexus</label>
+		<description>These fish are found all over the New World, show off some amazing primitive biology, AND they're easy fishing even for beginners!</description>
+		<graphicData>
+			<texPath>PinkParexus</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<Mass>0.03</Mass>
+
+			<MarketValue>1.1</MarketValue>
+		</statBases>
+		<ingestible>
+			<specialThoughtDirect>AteRawFood</specialThoughtDirect>
+		</ingestible>
+		<tools>
+			<li>
+				<label>pink parexus</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+		<equippedAngleOffset>-180</equippedAngleOffset>
+		<uiIconForStackCount>1</uiIconForStackCount>
+		<equipmentType>Primary</equipmentType>
+		<techLevel>Neolithic</techLevel>
+		<comps>
+			<li>
+				<compClass>CompEquippable</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+		<VCE_Fishing.FishDef>
+		<defName>VCEF_ParexusFish</defName>
+		<thingDef>VCEF_PinkParexus</thingDef>    
+		<fishSizeCategory>Medium</fishSizeCategory>
+		<canBeFreshwater>true</canBeFreshwater>
+		<canBeSaltwater>true</canBeSaltwater>
+		<allowedBiomes>
+			<li>Warm</li>
+			<li>Cold</li>
+		</allowedBiomes>  		
+		<baseFishingYield>3</baseFishingYield>
+	</VCE_Fishing.FishDef>
+	</value></li>
+
+<!-- Sushifish -->
+		
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+				
+	<ThingDef ParentName="VCEF_RawFishBase">
+		<defName>VCEF_Sushifish</defName>
+		<label>sushifish</label>
+		<description>These fish are useful in restorative items for their high nutritional value! Just wiggle your bait in some deep water, or blast them out!</description>
+		<graphicData>
+			<texPath>Sushifish</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<Mass>0.04</Mass>
+
+			<MarketValue>1.1</MarketValue>
+		</statBases>
+		<ingestible>
+			<specialThoughtDirect>AteRawFood</specialThoughtDirect>
+		</ingestible>
+		<tools>
+			<li>
+				<label>sushifish</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+		<equippedAngleOffset>-180</equippedAngleOffset>
+		<uiIconForStackCount>1</uiIconForStackCount>
+		<equipmentType>Primary</equipmentType>
+		<techLevel>Neolithic</techLevel>
+		<comps>
+			<li>
+				<compClass>CompEquippable</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+		<VCE_Fishing.FishDef>
+		<defName>VCEF_SushifishFish</defName>
+		<thingDef>VCEF_Sushifish</thingDef>    
+		<fishSizeCategory>Medium</fishSizeCategory>
+		<canBeFreshwater>true</canBeFreshwater>
+		<canBeSaltwater>true</canBeSaltwater>
+		<allowedBiomes>
+			<li>Warm</li>
+			<li>Cold</li>
+		</allowedBiomes>  		
+		<baseFishingYield>8</baseFishingYield>
+	</VCE_Fishing.FishDef>
+	</value></li>	
+	
+<!-- Climbing Joyperch -->
+		
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+				
+	<ThingDef ParentName="VCEF_RawFishBase">
+		<defName>VCEF_Joyperch</defName>
+		<label>climbing joyperch</label>
+		<description>This is THE quintessential ancestor of amphibians! Just as masterful in the water as on land... Magnificent!</description>
+		<graphicData>
+			<texPath>Joyperch</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+		<Mass>0.10</Mass>
+			<Nutrition>0.25</Nutrition>
+			<MarketValue>5.5</MarketValue>
+		</statBases>
+		<ingestible>
+			<specialThoughtDirect>AteRawFood</specialThoughtDirect>
+		</ingestible>
+		<tools>
+			<li>
+				<label>climbing joyperch</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+		<equippedAngleOffset>-180</equippedAngleOffset>
+		<uiIconForStackCount>1</uiIconForStackCount>
+		<equipmentType>Primary</equipmentType>
+		<techLevel>Neolithic</techLevel>
+		<comps>
+			<li>
+				<compClass>CompEquippable</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+		<VCE_Fishing.FishDef>
+		<defName>VCEF_JoyperchFish</defName>
+		<thingDef>VCEF_Joyperch</thingDef>    
+		<fishSizeCategory>Large</fishSizeCategory>
+		<canBeFreshwater>true</canBeFreshwater>
+		<canBeSaltwater>true</canBeSaltwater>
+		<allowedBiomes>
+			<li>Warm</li>
+		</allowedBiomes>  		
+		<baseFishingYield>5</baseFishingYield>		
+	</VCE_Fishing.FishDef>
+	</value></li>		
+	
+	<!-- Glass Parexus -->
+		
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+				
+	<ThingDef ParentName="VCEF_RawFishBase">
+		<defName>VCEF_GlassParexus</defName>
+		<label>glass parexus</label>
+		<description>These fish have transparent scales, so you can see their skeleton and organs. They only live in cold environments.</description>
+		<graphicData>
+			<texPath>GlassParexus</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+		<Mass>0.10</Mass>
+			<Nutrition>0.15</Nutrition>
+			<MarketValue>5.5</MarketValue>
+		</statBases>
+		<ingestible>
+			<specialThoughtDirect>AteRawFood</specialThoughtDirect>
+		</ingestible>
+		<tools>
+			<li>
+				<label>glass parexus</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+		<equippedAngleOffset>-180</equippedAngleOffset>
+		<uiIconForStackCount>1</uiIconForStackCount>
+		<equipmentType>Primary</equipmentType>
+		<techLevel>Neolithic</techLevel>
+		<comps>
+			<li>
+				<compClass>CompEquippable</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+		<VCE_Fishing.FishDef>
+		<defName>VCEF_GlassParexusFish</defName>
+		<thingDef>VCEF_GlassParexus</thingDef>    
+		<fishSizeCategory>Large</fishSizeCategory>
+		<canBeFreshwater>true</canBeFreshwater>
+		<canBeSaltwater>true</canBeSaltwater>
+		<allowedBiomes>
+			<li>Cold</li>
+		</allowedBiomes>  		
+		<baseFishingYield>5</baseFishingYield>		
+	</VCE_Fishing.FishDef>
+	</value></li>		
+	
+<!-- Goldenfish -->
+
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+				
+
+<ThingDef ParentName="VCEF_RawFishBase">
+		<defName>VCEF_Goldenfry</defName>
+		<label>goldenfry</label>
+		<description>Small cave-dwelling fish with precious scales, they'll try to psych you out with a nibble, so be patient - and don't wiggle your bait!</description>
+		<graphicData>
+			<texPath>Goldenfry</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<Mass>0.01</Mass>
+
+			<MarketValue>200</MarketValue>
+		</statBases>
+		<ingestible>
+			<specialThoughtDirect>AteRawFood</specialThoughtDirect>
+		</ingestible>
+		<tools>
+			<li>
+				<label>goldenfry</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+		<equippedAngleOffset>-180</equippedAngleOffset>
+		<uiIconForStackCount>1</uiIconForStackCount>
+		<equipmentType>Primary</equipmentType>
+		<techLevel>Neolithic</techLevel>
+		<comps>
+			<li>
+				<compClass>CompEquippable</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+				</value>
+			</li>
+
+			<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+		<VCE_Fishing.FishDef>
+		<defName>VCEF_GoldenfryFish</defName>
+		<thingDef>VCEF_Goldenfry</thingDef>    
+		<fishSizeCategory>Small</fishSizeCategory>
+		<canBeFreshwater>true</canBeFreshwater>
+		<canBeSaltwater>true</canBeSaltwater>
+		<allowedBiomes>
+		<li>Warm</li>
+			<li>Cold</li>
+		</allowedBiomes>  		
+		<baseFishingYield>5</baseFishingYield>		
+	</VCE_Fishing.FishDef>
+	</value></li>	
+
+	<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+
+<ThingDef ParentName="VCEF_RawFishBase">
+		<defName>VCEF_Goldenfish</defName>
+		<label>goldenfish</label>
+		<description>Golden-scaled cave-dwellers, they'll hightail it if you wiggle your bait! They also like to nibble before taking a real bite, so don't get duped!</description>
+		<graphicData>
+			<texPath>Goldenfish</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<Mass>0.03</Mass>
+
+			<MarketValue>500</MarketValue>
+		</statBases>
+		<ingestible>
+			<specialThoughtDirect>AteRawFood</specialThoughtDirect>
+		</ingestible>
+		<tools>
+			<li>
+				<label>goldenfish</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+		<equippedAngleOffset>-180</equippedAngleOffset>
+		<uiIconForStackCount>1</uiIconForStackCount>
+		<equipmentType>Primary</equipmentType>
+		<techLevel>Neolithic</techLevel>
+		<comps>
+			<li>
+				<compClass>CompEquippable</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+				</value>
+			</li>
+			
+						<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+		<VCE_Fishing.FishDef>
+		<defName>VCEF_GoldenfishFish</defName>
+		<thingDef>VCEF_Goldenfish</thingDef>    
+		<fishSizeCategory>Medium</fishSizeCategory>
+		<canBeFreshwater>true</canBeFreshwater>
+		<canBeSaltwater>true</canBeSaltwater>
+		<allowedBiomes>
+		<li>Warm</li>
+			<li>Cold</li>
+		</allowedBiomes>  		
+		<baseFishingYield>1</baseFishingYield>		
+	</VCE_Fishing.FishDef>
+	</value></li>
+
+	<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+
+<ThingDef ParentName="VCEF_RawFishBase">
+		<defName>VCEF_GreatGoldenfish</defName>
+		<label>great goldenfish</label>
+		<description>A jumbo-sized Goldenfish. Not only is it bigger, its color and luster rival the finest craftsman's art.</description>
+		<graphicData>
+			<texPath>GreatGoldenfish</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+						<Mass>0.15</Mass>
+			<Nutrition>0.08</Nutrition>
+			<MarketValue>1000</MarketValue>
+		</statBases>
+		<ingestible>
+			<specialThoughtDirect>AteRawFood</specialThoughtDirect>
+		</ingestible>
+		<tools>
+			<li>
+				<label>great goldenfish</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+		<equippedAngleOffset>-180</equippedAngleOffset>
+		<uiIconForStackCount>1</uiIconForStackCount>
+		<equipmentType>Primary</equipmentType>
+		<techLevel>Neolithic</techLevel>
+		<comps>
+			<li>
+				<compClass>CompEquippable</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+				</value>
+			</li>
+	
+				<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+		<VCE_Fishing.FishDef>
+		<defName>VCEF_GreatGoldenfishFish</defName>
+		<thingDef>VCEF_GreatGoldenfish</thingDef>    
+		<fishSizeCategory>Large</fishSizeCategory>
+		<canBeFreshwater>true</canBeFreshwater>
+		<canBeSaltwater>true</canBeSaltwater>
+		<allowedBiomes>
+		<li>Warm</li>
+			<li>Cold</li>
+		</allowedBiomes>  		
+		<baseFishingYield>1</baseFishingYield>		
+	</VCE_Fishing.FishDef>
+	</value></li>
+
+<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+
+<ThingDef ParentName="VCEF_RawFishBase">
+		<defName>VCEF_Platinumfish</defName>
+		<label>platinumfish</label>
+		<description>A rare fish made of solid platinum. Goes for a tidy sum.</description>
+		<graphicData>
+			<texPath>Platinumfish</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+						<Mass>0.15</Mass>
+			<Nutrition>0.08</Nutrition>
+			<MarketValue>1200</MarketValue>
+		</statBases>
+		<ingestible>
+			<specialThoughtDirect>AteRawFood</specialThoughtDirect>
+		</ingestible>
+		<tools>
+			<li>
+				<label>platinumfish</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+		<equippedAngleOffset>-180</equippedAngleOffset>
+		<uiIconForStackCount>1</uiIconForStackCount>
+		<equipmentType>Primary</equipmentType>
+		<techLevel>Neolithic</techLevel>
+		<comps>
+			<li>
+				<compClass>CompEquippable</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+				</value>
+			</li>
+	
+				<li Class="PatchOperationAdd">
+				<xpath>Defs</xpath>
+				<value>
+		<VCE_Fishing.FishDef>
+		<defName>VCEF_PlatinumfishFish</defName>
+		<thingDef>VCEF_Platinumfish</thingDef>    
+		<fishSizeCategory>Large</fishSizeCategory>
+		<canBeFreshwater>true</canBeFreshwater>
+		<canBeSaltwater>true</canBeSaltwater>
+		<allowedBiomes>
+		<li>Warm</li>
+			<li>Cold</li>
+		</allowedBiomes>  		
+		<baseFishingYield>1</baseFishingYield>		
+	</VCE_Fishing.FishDef>
+	</value></li>
+	
+
+	
+  </operations>
+  </match>
+	</Operation>	
+
+</Patch>

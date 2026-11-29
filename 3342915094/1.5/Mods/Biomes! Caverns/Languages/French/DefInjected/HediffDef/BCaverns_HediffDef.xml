@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: cooling salve -->
+<BMT_CoolingSalve.label>TODO</BMT_CoolingSalve.label>
+<!-- EN: The result of using a mushroom-based cooling salve. Heat tolerance is now much higher. -->
+<BMT_CoolingSalve.description>TODO</BMT_CoolingSalve.description>
+
+<!-- EN: cooling salve addiction -->
+<CoolingSalveAddiction.label>TODO</CoolingSalveAddiction.label>
+<!-- EN: A chemical addiction to cooling salve. Long-term presence of this salve has caused neurological adaptations at the cellular level, so the body can no longer function properly without the salve.\n			\nWithout regular doses of it, withdrawal symptoms will begin. However, extended abstinence will force the body to adapt back to its normal state, resolving the addiction. -->
+<CoolingSalveAddiction.description>TODO</CoolingSalveAddiction.description>
+<!-- EN: withdrawal -->
+<CoolingSalveAddiction.stages.withdrawal.label>TODO</CoolingSalveAddiction.stages.withdrawal.label>
+
+<!-- EN: cooling salve tolerance -->
+<CoolingSalveTolerance.label>TODO</CoolingSalveTolerance.label>
+<!-- EN: A built-up tolerance to cooling salve. The more severe this tolerance is, the more salve it takes to get the same effect. -->
+<CoolingSalveTolerance.description>TODO</CoolingSalveTolerance.description>
+<!-- EN: small -->
+<CoolingSalveTolerance.stages.small.label>TODO</CoolingSalveTolerance.stages.small.label>
+<!-- EN: large -->
+<CoolingSalveTolerance.stages.large.label>TODO</CoolingSalveTolerance.stages.large.label>
+<!-- EN: massive -->
+<CoolingSalveTolerance.stages.massive.label>TODO</CoolingSalveTolerance.stages.massive.label>
+
+
+<!-- EN: retracted into shell -->
+<BMT_ChemSnailDefense.label>TODO</BMT_ChemSnailDefense.label>
+<!-- EN: Retracted into shell for defense. -->
+<BMT_ChemSnailDefense.description>TODO</BMT_ChemSnailDefense.description>
+
+
+<!-- EN: athlete's foot -->
+<BMT_AthleteFoot.label>TODO</BMT_AthleteFoot.label>
+<!-- EN: Athlete's foot is a fungal infection in one of the victim's feet. It can cause itchy rashes, scaling or redness. -->
+<BMT_AthleteFoot.description>TODO</BMT_AthleteFoot.description>
+
+<!-- EN: purple lung -->
+<BMT_PurpleLung.label>TODO</BMT_PurpleLung.label>
+<!-- EN: Microscopic crystal pieces have made their way into the lungs and have begun to grow, absorbing minerals from the bloodstream. While potentially fatal, it can be cured with good medical care. -->
+<BMT_PurpleLung.description>TODO</BMT_PurpleLung.description>
+<!-- EN: minor -->
+<BMT_PurpleLung.stages.minor.label>TODO</BMT_PurpleLung.stages.minor.label>
+<!-- EN: major -->
+<BMT_PurpleLung.stages.major.label>TODO</BMT_PurpleLung.stages.major.label>
+<!-- EN: extreme -->
+<BMT_PurpleLung.stages.extreme.label>TODO</BMT_PurpleLung.stages.extreme.label>
+
+<!-- EN: thermophile mechanites -->
+<BMT_ThermophileMechanites.label>TODO</BMT_ThermophileMechanites.label>
+<!-- EN: Semi-coherent mechanites which create small metallic protrusions in the skin. They increase the victim's tolerance for extreme temperatures, but also cause intense pain. These are probably a mutated strain of exotic environment survival mechanites. -->
+<BMT_ThermophileMechanites.description>TODO</BMT_ThermophileMechanites.description>
+<!-- EN: mild pain -->
+<BMT_ThermophileMechanites.stages.mild_pain.label>TODO</BMT_ThermophileMechanites.stages.mild_pain.label>
+<!-- EN: intense pain -->
+<BMT_ThermophileMechanites.stages.intense_pain.label>TODO</BMT_ThermophileMechanites.stages.intense_pain.label>
+
+
+<!-- EN: spore buildup -->
+<BMT_SporesBuildup.label>TODO</BMT_SporesBuildup.label>
+<!-- EN: Spores accumulated in the respiratory tract. It is generally not dangerous, but if the spores continue to accumulate, the effect can be fatal. -->
+<BMT_SporesBuildup.description>TODO</BMT_SporesBuildup.description>
+<!-- EN: initial -->
+<BMT_SporesBuildup.stages.initial-0.label>TODO</BMT_SporesBuildup.stages.initial-0.label>
+<!-- EN: initial -->
+<BMT_SporesBuildup.stages.initial-1.label>TODO</BMT_SporesBuildup.stages.initial-1.label>
+<!-- EN: minor -->
+<BMT_SporesBuildup.stages.minor.label>TODO</BMT_SporesBuildup.stages.minor.label>
+<!-- EN: moderate -->
+<BMT_SporesBuildup.stages.moderate.label>TODO</BMT_SporesBuildup.stages.moderate.label>
+<!-- EN: serious -->
+<BMT_SporesBuildup.stages.serious.label>TODO</BMT_SporesBuildup.stages.serious.label>
+<!-- EN: extreme -->
+<BMT_SporesBuildup.stages.extreme-0.label>TODO</BMT_SporesBuildup.stages.extreme-0.label>
+<!-- EN: extreme -->
+<BMT_SporesBuildup.stages.extreme-1.label>TODO</BMT_SporesBuildup.stages.extreme-1.label>
+<!-- EN: extreme -->
+<BMT_SporesBuildup.stages.extreme-2.label>TODO</BMT_SporesBuildup.stages.extreme-2.label>
+
+
+<!-- EN: retracted into shell -->
+<BMT_GiantSnailDefense.label>TODO</BMT_GiantSnailDefense.label>
+<!-- EN: Retracted into shell for defense. -->
+<BMT_GiantSnailDefense.description>TODO</BMT_GiantSnailDefense.description>
+
+
+<!-- EN: retracted into shell -->
+<BMT_GlowSnailDefense.label>TODO</BMT_GlowSnailDefense.label>
+<!-- EN: Retracted into shell for defense. -->
+<BMT_GlowSnailDefense.description>TODO</BMT_GlowSnailDefense.description>
+
+
+<!-- EN: glint high -->
+<BMT_GlintHigh.label>TODO</BMT_GlintHigh.label>
+<!-- EN: Recently ingested jade glint. It makes my body feel good. -->
+<BMT_GlintHigh.description>TODO</BMT_GlintHigh.description>
+<!-- EN: a glint high -->
+<BMT_GlintHigh.labelNoun>TODO</BMT_GlintHigh.labelNoun>
+
+<!-- EN: glitter high -->
+<BMT_GlitterHigh.label>TODO</BMT_GlitterHigh.label>
+<!-- EN: Recently ingested glitter. It feels energizing but my mind feels odd. -->
+<BMT_GlitterHigh.description>TODO</BMT_GlitterHigh.description>
+<!-- EN: a glitter high -->
+<BMT_GlitterHigh.labelNoun>TODO</BMT_GlitterHigh.labelNoun>
+
+
+<!-- EN: rolled up -->
+<BMT_JewelbugDefense.label>TODO</BMT_JewelbugDefense.label>
+<!-- EN: Rolled up for defense. -->
+<BMT_JewelbugDefense.description>TODO</BMT_JewelbugDefense.description>
+
+
+<!-- EN: retracted into shell -->
+<BMT_MetalloSnailDefense.label>TODO</BMT_MetalloSnailDefense.label>
+<!-- EN: Retracted into shell for defense. -->
+<BMT_MetalloSnailDefense.description>TODO</BMT_MetalloSnailDefense.description>
+
+
+<!-- EN: rolled up -->
+<BMT_PillbugDefense.label>TODO</BMT_PillbugDefense.label>
+<!-- EN: Rolled up for defense. -->
+<BMT_PillbugDefense.description>TODO</BMT_PillbugDefense.description>
+
+
+<!-- EN: skulltop spores -->
+<BMT_HediffSkulltopSpores.label>TODO</BMT_HediffSkulltopSpores.label>
+<!-- EN: The toxic spores of the fungus settled in the creature's lungs. Prolonged exposure can be fatal. -->
+<BMT_HediffSkulltopSpores.description>TODO</BMT_HediffSkulltopSpores.description>
+<!-- EN: initial -->
+<BMT_HediffSkulltopSpores.stages.initial-0.label>TODO</BMT_HediffSkulltopSpores.stages.initial-0.label>
+<!-- EN: initial -->
+<BMT_HediffSkulltopSpores.stages.initial-1.label>TODO</BMT_HediffSkulltopSpores.stages.initial-1.label>
+<!-- EN: minor -->
+<BMT_HediffSkulltopSpores.stages.minor.label>TODO</BMT_HediffSkulltopSpores.stages.minor.label>
+<!-- EN: moderate -->
+<BMT_HediffSkulltopSpores.stages.moderate.label>TODO</BMT_HediffSkulltopSpores.stages.moderate.label>
+<!-- EN: serious -->
+<BMT_HediffSkulltopSpores.stages.serious.label>TODO</BMT_HediffSkulltopSpores.stages.serious.label>
+<!-- EN: extreme -->
+<BMT_HediffSkulltopSpores.stages.extreme.label>TODO</BMT_HediffSkulltopSpores.stages.extreme.label>
+
+
+<!-- EN: stimquill high -->
+<BMT_StimquillHigh.label>TODO</BMT_StimquillHigh.label>
+<!-- EN: Recently ingested stimquill. Feels stimulating, yet calming at the same time. -->
+<BMT_StimquillHigh.description>TODO</BMT_StimquillHigh.description>
+
+
+<!-- EN: high on gleamcapsules -->
+<GleamcapsuleHigh.label>TODO</GleamcapsuleHigh.label>
+<!-- EN: Gleamcapsules' effect. Efective pain relief without the side effects of the raw mushroom. -->
+<GleamcapsuleHigh.description>TODO</GleamcapsuleHigh.description>
+<!-- EN: a gleamcapsule high -->
+<GleamcapsuleHigh.labelNoun>TODO</GleamcapsuleHigh.labelNoun>
+
+
+<!-- EN: gleamcap smoke -->
+<BMT_HediffGleamcapSmoke.label>TODO</BMT_HediffGleamcapSmoke.label>
+<!-- EN: gleamcap smoke -->
+<BMT_HediffGleamcapSmoke.description>TODO</BMT_HediffGleamcapSmoke.description>
+<!-- EN: minor -->
+<BMT_HediffGleamcapSmoke.stages.minor.label>TODO</BMT_HediffGleamcapSmoke.stages.minor.label>
+<!-- EN: moderate -->
+<BMT_HediffGleamcapSmoke.stages.moderate.label>TODO</BMT_HediffGleamcapSmoke.stages.moderate.label>
+
+
+</LanguageData>

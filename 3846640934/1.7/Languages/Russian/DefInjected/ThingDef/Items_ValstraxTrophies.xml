@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxSpineShell.label>шипастый панцирь Валстракса</GCF_ValstraxSpineShell.label>
+  <GCF_ValstraxSpineShell.description>Панцирь Валстракса, защищающий его спину. Его острые, тускло поблескивающие шипы напоминают отточенные клинки.</GCF_ValstraxSpineShell.description>
+  <GCF_ValstraxLancewing.label>крыло-копьё Валстракса</GCF_ValstraxLancewing.label>
+  <GCF_ValstraxLancewing.description>Крыло Валстракса, способное к бесчисленным изощрённым формам. Для его обработки требуется особое мастерство.</GCF_ValstraxLancewing.description>
+  <GCF_ValstraxCrimsonOrb.label>алая драконья сфера</GCF_ValstraxCrimsonOrb.label>
+  <GCF_ValstraxCrimsonOrb.description>Источник зловещих небесных знамений. Говорят, обретший его способен мчаться по небу подобно алой комете.</GCF_ValstraxCrimsonOrb.description>
+  <GCF_ValstraxIntel.label>сведения о Валстраксе</GCF_ValstraxIntel.label>
+  <GCF_ValstraxIntel.description>Сводка наблюдений за древним драконом, составленная по опалённым следам и алым росчеркам Валстракса и указывающая путь к Разрушенной вершине над облаками.</GCF_ValstraxIntel.description>
+  <GCF_ValstraxIntel.comps.CompUsable.useLabel>Прочитать {0_label}</GCF_ValstraxIntel.comps.CompUsable.useLabel>
+</LanguageData>

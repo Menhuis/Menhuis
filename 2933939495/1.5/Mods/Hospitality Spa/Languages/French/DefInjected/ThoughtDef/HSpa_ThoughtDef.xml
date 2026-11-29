@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<ExpensiveSpa.stages.expensive_spa.label>spa onéreux</ExpensiveSpa.stages.expensive_spa.label>
+<ExpensiveSpa.stages.expensive_spa.description>J'ai dû payer assez cher pour ce spa.</ExpensiveSpa.stages.expensive_spa.description>
+
+<CheapSpa.stages.cheap_spa.label>spa pas cher</CheapSpa.stages.cheap_spa.label>
+<CheapSpa.stages.cheap_spa.description>Ce spa est d'un excellent rapport qualité-prix.</CheapSpa.stages.cheap_spa.description>
+
+
+</LanguageData>

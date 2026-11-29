@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<HospitalitySpa_VendingMachine>Distributeur automatique</HospitalitySpa_VendingMachine>
+<HospitalitySpa_VendingMachineContains>Contient : </HospitalitySpa_VendingMachineContains>
+<HospitalitySpa_VendingMachineTotal>Total des gains : </HospitalitySpa_VendingMachineTotal>
+<HospitalitySpa_VendingMachineToggleDesc>Permettre aux invités d'utiliser cette machine.</HospitalitySpa_VendingMachineToggleDesc>
+<!-- pricing -->
+<HospitalitySpa_SetPricing>Prix d'entrée</HospitalitySpa_SetPricing>
+<HospitalitySpa_Free>Gratuite</HospitalitySpa_Free>
+<HospitalitySpa_Low>Faible</HospitalitySpa_Low>
+<HospitalitySpa_Medium>Par défaut</HospitalitySpa_Medium>
+<HospitalitySpa_High>Élevée</HospitalitySpa_High>
+<HospitalitySpa_EmptyAfterHours>Encaisser l'argent des machines après X heures</HospitalitySpa_EmptyAfterHours>
+<HospitalitySpa_EmptyAfterHoursTooltip>Si l'argent n'a pas été vidé après ce nombre d'heures, quelqu'un devra venir le faire.</HospitalitySpa_EmptyAfterHoursTooltip>
+
+
+</LanguageData>

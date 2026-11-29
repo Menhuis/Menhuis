@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>GCF_ValstraxSpineShell</defName>
+    <label>Valstrax Spineshell</label>
+    <description>A Valstrax shell used to protect its back. Its sharp, glittering points look like sharpened blades.</description>
+    <graphicData>
+      <texPath>Things/Item/Special/GCF_ValstraxSpineShell</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <stackLimit>25</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <MarketValue>980</MarketValue>
+      <Mass>0.6</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>16</Beauty>
+    </statBases>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <genericMarketSellable>false</genericMarketSellable>
+    <preventSpawningInResourcePod>true</preventSpawningInResourcePod>
+    <thingSetMakerTags>
+      <li>NonStandardReward</li>
+    </thingSetMakerTags>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>GCF_ValstraxLancewing</defName>
+    <label>Valstrax Lancewing</label>
+    <description>A Valstrax wing, capable of infinite subtle variety. Requires special handling to work with.</description>
+    <graphicData>
+      <texPath>Things/Item/Special/GCF_ValstraxLancewing</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <stackLimit>25</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <statBases>
+      <MaxHitPoints>210</MaxHitPoints>
+      <MarketValue>760</MarketValue>
+      <Mass>0.55</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>14</Beauty>
+    </statBases>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <genericMarketSellable>false</genericMarketSellable>
+    <preventSpawningInResourcePod>true</preventSpawningInResourcePod>
+    <thingSetMakerTags>
+      <li>NonStandardReward</li>
+    </thingSetMakerTags>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>GCF_ValstraxCrimsonOrb</defName>
+    <label>Red Dragon Orb</label>
+    <description>The source of evil heavenly omens. Fly fleetly, as a comet 'cross the skies.</description>
+    <graphicData>
+      <texPath>Things/Item/Special/GCF_ValstraxCrimsonOrb</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.92</drawSize>
+    </graphicData>
+    <soundInteract>Silver_Drop</soundInteract>
+    <soundDrop>Silver_Drop</soundDrop>
+    <stackLimit>10</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <statBases>
+      <MaxHitPoints>240</MaxHitPoints>
+      <MarketValue>2100</MarketValue>
+      <Mass>0.4</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>36</Beauty>
+    </statBases>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <genericMarketSellable>false</genericMarketSellable>
+    <preventSpawningInResourcePod>true</preventSpawningInResourcePod>
+    <thingSetMakerTags>
+      <li>NonStandardReward</li>
+    </thingSetMakerTags>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>GCF_ValstraxIntel</defName>
+    <label>Valstrax intel</label>
+    <description>An Elder Dragon observation dossier compiled from scorched shells and crimson trails left by Valstrax, pointing toward the Ruined Pinnacle above the clouds.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData>
+      <texPath>Things/Item/Special/GCF_ValstraxIntel</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.90</drawSize>
+    </graphicData>
+    <soundInteract>Standard_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>10</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <MarketValue>450</MarketValue>
+      <Mass>0.2</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>6</Beauty>
+    </statBases>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <genericMarketSellable>false</genericMarketSellable>
+    <preventSpawningInResourcePod>true</preventSpawningInResourcePod>
+    <thingSetMakerTags>
+      <li>NonStandardReward</li>
+    </thingSetMakerTags>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Read {0_label}</useLabel>
+        <useDuration>180</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="GiantCreatureFramework.CompProperties_UseEffectReadValstraxIntel" />
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: awful museum -->
+<BMT_VisitedMuseum.stages.awful_museum.label>musée horrible</BMT_VisitedMuseum.stages.awful_museum.label>
+<!-- EN: This may be the Rim, but I expected better than this trash! -->
+<BMT_VisitedMuseum.stages.awful_museum.description>C'est peut-être la Bordure, mais je m'attendais à mieux que ces déchets !</BMT_VisitedMuseum.stages.awful_museum.description>
+<!-- EN: dull museum -->
+<BMT_VisitedMuseum.stages.dull_museum.label>musée terne</BMT_VisitedMuseum.stages.dull_museum.label>
+<!-- EN: This was not a fun museum. Why did I bother coming here? -->
+<BMT_VisitedMuseum.stages.dull_museum.description>Ce n'était pas un musée amusant. Pourquoi me suis-je donné la peine de venir ici ?</BMT_VisitedMuseum.stages.dull_museum.description>
+<!-- EN: mediocre museum -->
+<BMT_VisitedMuseum.stages.mediocre_museum.label>musée médiocre</BMT_VisitedMuseum.stages.mediocre_museum.label>
+<!-- EN: I expected a museum to be a little interesting, but this was still okay. -->
+<BMT_VisitedMuseum.stages.mediocre_museum.description>Je m'attendais à ce qu'un musée soit un peu plus intéressant, mais c'était tout de même correct.</BMT_VisitedMuseum.stages.mediocre_museum.description>
+<!-- EN: decent museum -->
+<BMT_VisitedMuseum.stages.decent_museum.label>musée décent</BMT_VisitedMuseum.stages.decent_museum.label>
+<!-- EN: While not the most interesting, I at least learned a few things here and had fun.. -->
+<BMT_VisitedMuseum.stages.decent_museum.description>Même si ce n'est pas le plus intéressant, j'ai au moins appris quelques petites choses et je me suis amusé.</BMT_VisitedMuseum.stages.decent_museum.description>
+<!-- EN: slightly impressive museum -->
+<BMT_VisitedMuseum.stages.slightly_impressive_museum.label>musée un peu impressionnant</BMT_VisitedMuseum.stages.slightly_impressive_museum.label>
+<!-- EN: I had fun looking at the museum exhibits. -->
+<BMT_VisitedMuseum.stages.slightly_impressive_museum.description>J'ai pris plaisir à visiter les expositions du musée.</BMT_VisitedMuseum.stages.slightly_impressive_museum.description>
+<!-- EN: somewhat impressive museum -->
+<BMT_VisitedMuseum.stages.somewhat_impressive_museum.label>musée impressionnant</BMT_VisitedMuseum.stages.somewhat_impressive_museum.label>
+<!-- EN: Wow, I learned things as well as had fun, impressive! -->
+<BMT_VisitedMuseum.stages.somewhat_impressive_museum.description>Waouh, j'ai appris des choses tout en m'amusant, c'est impressionnant !</BMT_VisitedMuseum.stages.somewhat_impressive_museum.description>
+<!-- EN: very impressive museum -->
+<BMT_VisitedMuseum.stages.very_impressive_museum.label>musée très impressionnant</BMT_VisitedMuseum.stages.very_impressive_museum.label>
+<!-- EN: Great exhibits and interesting information, I like this museum. -->
+<BMT_VisitedMuseum.stages.very_impressive_museum.description>De belles expositions et des informations intéressantes, j'aime ce musée.</BMT_VisitedMuseum.stages.very_impressive_museum.description>
+<!-- EN: extremely impressive museum -->
+<BMT_VisitedMuseum.stages.extremely_impressive_museum.label>musée extrêmement impressionnant</BMT_VisitedMuseum.stages.extremely_impressive_museum.label>
+<!-- EN: Extremely gorgeous and informative, I'm glad I went! -->
+<BMT_VisitedMuseum.stages.extremely_impressive_museum.description>Extrêmement beau et instructif, je suis heureux d'y être allé !</BMT_VisitedMuseum.stages.extremely_impressive_museum.description>
+<!-- EN: unbelievably impressive museum -->
+<BMT_VisitedMuseum.stages.unbelievably_impressive_museum.label>musée incroyablement impressionnant</BMT_VisitedMuseum.stages.unbelievably_impressive_museum.label>
+<!-- EN: Oh my goodness, I can't believe how much I enjoyed this visit! -->
+<BMT_VisitedMuseum.stages.unbelievably_impressive_museum.description>Oh mon Dieu, je n'arrive pas à croire à quel point j'ai apprécié cette visite !</BMT_VisitedMuseum.stages.unbelievably_impressive_museum.description>
+<!-- EN: wondrously impressive museum -->
+<BMT_VisitedMuseum.stages.wondrously_impressive_museum.label>musée merveilleusement impressionnant</BMT_VisitedMuseum.stages.wondrously_impressive_museum.label>
+<!-- EN: Spectacular and wonderful in every way, this museum is a wonder of the Rim! -->
+<BMT_VisitedMuseum.stages.wondrously_impressive_museum.description>Spectaculaire et merveilleux à tous points de vue, ce musée est une merveille de la Bordure !</BMT_VisitedMuseum.stages.wondrously_impressive_museum.description>
+
+
+</LanguageData>

@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: cooling salve withdrawal -->
+<SalveWithdrawl.stages.cooling_salve_withdrawal.label>TODO</SalveWithdrawl.stages.cooling_salve_withdrawal.label>
+<!-- EN: I feel heavy and hot all the time. I never thought I'd want to smear salve on me this much. -->
+<SalveWithdrawl.stages.cooling_salve_withdrawal.description>TODO</SalveWithdrawl.stages.cooling_salve_withdrawal.description>
+
+
+<!-- EN: ate fungal log -->
+<BMT_AteFungalLog.stages.ate_fungal_log.label>TODO</BMT_AteFungalLog.stages.ate_fungal_log.label>
+<!-- EN: My teeth hurt, why did I do this? -->
+<BMT_AteFungalLog.stages.ate_fungal_log.description>TODO</BMT_AteFungalLog.stages.ate_fungal_log.description>
+
+<!-- EN: ate raw dulcis -->
+<BMT_AteRawDulcis.stages.ate_raw_dulcis.label>TODO</BMT_AteRawDulcis.stages.ate_raw_dulcis.label>
+<!-- EN: I ate a delicious dulcis. It was really sweet! -->
+<BMT_AteRawDulcis.stages.ate_raw_dulcis.description>TODO</BMT_AteRawDulcis.stages.ate_raw_dulcis.description>
+
+
+<!-- EN: glint high -->
+<BMT_GlintThought.stages.glint_high.label>TODO</BMT_GlintThought.stages.glint_high.label>
+<!-- EN: My body feels ready to work. -->
+<BMT_GlintThought.stages.glint_high.description>TODO</BMT_GlintThought.stages.glint_high.description>
+
+<!-- EN: glitter high -->
+<BMT_GlitterThought.stages.glitter_high.label>TODO</BMT_GlitterThought.stages.glitter_high.label>
+<!-- EN: Glitter makes me feel ready to work but my mind feels strangely distant. -->
+<BMT_GlitterThought.stages.glitter_high.description>TODO</BMT_GlitterThought.stages.glitter_high.description>
+
+
+<!-- EN: mesmerizing lights -->
+<BMT_Thought_PhosphoricLights.stages.mesmerizing_lights.label>TODO</BMT_Thought_PhosphoricLights.stages.mesmerizing_lights.label>
+<!-- EN: These beautiful lights fill my heart with joy. -->
+<BMT_Thought_PhosphoricLights.stages.mesmerizing_lights.description>TODO</BMT_Thought_PhosphoricLights.stages.mesmerizing_lights.description>
+
+
+<!-- EN: stimquill high -->
+<BMT_StimquillThought.stages.stimquill_high.label>TODO</BMT_StimquillThought.stages.stimquill_high.label>
+<!-- EN: Stimquill makes me feel calmer, and gives me energy at the same time. -->
+<BMT_StimquillThought.stages.stimquill_high.description>TODO</BMT_StimquillThought.stages.stimquill_high.description>
+
+
+<!-- EN: ate raw shimmershroom -->
+<BMT_AteRawShimmershroom.stages.ate_raw_shimmershroom.label>TODO</BMT_AteRawShimmershroom.stages.ate_raw_shimmershroom.label>
+<!-- EN: I ate a delicious shimmershroom. It was luxuriantly sweet and velvety! -->
+<BMT_AteRawShimmershroom.stages.ate_raw_shimmershroom.description>TODO</BMT_AteRawShimmershroom.stages.ate_raw_shimmershroom.description>
+
+<!-- EN: breathed gleamcap smoke -->
+<BMT_BreathedGleamcapSmoke.stages.breathed_gleamcap_smoke.label>TODO</BMT_BreathedGleamcapSmoke.stages.breathed_gleamcap_smoke.label>
+<!-- EN: I breathed a strange smoke from that gleamcap. I am feeling so gooood! -->
+<BMT_BreathedGleamcapSmoke.stages.breathed_gleamcap_smoke.description>TODO</BMT_BreathedGleamcapSmoke.stages.breathed_gleamcap_smoke.description>
+
+<!-- EN: drank mushroom wine -->
+<BMT_UndergrounderMushroomed.stages.drank_mushroom_wine.label>TODO</BMT_UndergrounderMushroomed.stages.drank_mushroom_wine.label>
+<!-- EN: This is real wine, why do surfacers bother with grapes? Nasty little bubbles of goo, grapes. -->
+<BMT_UndergrounderMushroomed.stages.drank_mushroom_wine.description>TODO</BMT_UndergrounderMushroomed.stages.drank_mushroom_wine.description>
+
+
+</LanguageData>

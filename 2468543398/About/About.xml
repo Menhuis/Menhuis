@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Vanilla Fishing Expanded - Fishing Treasures AddOn</name>
+	<author>Oskar Potocki, Sarg Bjornson</author>
+	<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+		<li>1.5</li>
+	</supportedVersions>
+	<modIconPath IgnoreIfNoMatchingField="True">UI/VELogo</modIconPath>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+		<li>
+			<packageId>VanillaExpanded.VCEF</packageId>
+			<displayName>Vanilla Fishing Expanded</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=1914064942</steamWorkshopUrl>
+			<downloadUrl>https://github.com/Vanilla-Expanded/VanillaFishingExpanded</downloadUrl>
+		</li>
+	</modDependencies>
+	<packageId>VanillaExpanded.VCEFAddon</packageId>
+	<loadAfter>
+		<li>vanillaexpanded.achievements</li>
+		<li>VanillaExpanded.VCEF</li>
+	</loadAfter>
+	<description>The Vanilla Fishing Expanded - Fishing Treasures AddOn adds modded items to the "Special" fishing chance in Vanilla Fishing Expanded.
+
+&lt;size=24&gt;Changelog&lt;/size&gt;
+
+See in GitHub
+</description>
+</ModMetaData>

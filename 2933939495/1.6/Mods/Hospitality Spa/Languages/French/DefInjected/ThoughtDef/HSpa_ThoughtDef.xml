@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: cheap spa -->
+<CheapSpa.stages.cheap_spa.label>spa pas cher</CheapSpa.stages.cheap_spa.label>
+<!-- EN: This spa is really great value. -->
+<CheapSpa.stages.cheap_spa.description>Ce spa est d'un excellent rapport qualité-prix.</CheapSpa.stages.cheap_spa.description>
+
+<!-- EN: expensive spa -->
+<ExpensiveSpa.stages.expensive_spa.label>spa onéreux</ExpensiveSpa.stages.expensive_spa.label>
+<!-- EN: I had to pay rather a lot at this spa. -->
+<ExpensiveSpa.stages.expensive_spa.description>J'ai dû payer assez cher pour ce spa.</ExpensiveSpa.stages.expensive_spa.description>
+
+
+</LanguageData>

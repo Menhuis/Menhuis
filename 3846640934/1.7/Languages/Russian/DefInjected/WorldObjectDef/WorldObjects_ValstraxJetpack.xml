@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_WorldObject_ValstraxJetpackTravelling.label>летящая алая комета</GCF_WorldObject_ValstraxJetpackTravelling.label>
+  <GCF_WorldObject_ValstraxJetpackTravelling.description>Путешественник, рассекающий небеса на парных струях багровой драконьей энергии.</GCF_WorldObject_ValstraxJetpackTravelling.description>
+
+  <GCF_WorldObject_ValstraxJetpackWaiting.label>пилот драконьего ранца (ожидание посадки)</GCF_WorldObject_ValstraxJetpackWaiting.label>
+  <GCF_WorldObject_ValstraxJetpackWaiting.description>Пилот реактивного ранца драконьей энергии, зависший над целевой клеткой.</GCF_WorldObject_ValstraxJetpackWaiting.description>
+</LanguageData>

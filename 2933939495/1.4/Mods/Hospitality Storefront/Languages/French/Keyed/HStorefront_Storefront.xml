@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+<!-- Messages -->
+<MessageIncomeToday>Votre magasin a gagné {0} aujourd'hui.</MessageIncomeToday>
+
+<TabRegisterStore>Magasin</TabRegisterStore>
+
+<!-- Store selection -->
+<StoreDefaultName>magasin n°{0}</StoreDefaultName>
+<StoreTooltipRename>Renommer ce magasin.</StoreTooltipRename>
+
+<!-- Settings -->
+<TabRegisterOpened>Ouvrir l'établissement</TabRegisterOpened>
+<TabRegisterOpenedTooltip>Si activé, les clients peuvent visiter votre établissement pendant que le personnel s’active à la tâche.</TabRegisterOpenedTooltip>
+
+<!-- Stats -->
+<TabRegisterRadius>Rayon</TabRegisterRadius>
+<TabRegisterActiveStaff>Personnel actif :</TabRegisterActiveStaff>
+<TabRegisterCustomers>Clientèle :</TabRegisterCustomers>
+<TabRegisterStocked>Stockage :</TabRegisterStocked>
+<TabRegisterEarnedYesterday>Recette de la veille :</TabRegisterEarnedYesterday>
+<TabRegisterEarnedToday>Recette du jour :</TabRegisterEarnedToday>
+
+<!-- Alerts -->
+<AlertNoRegister>Aucune caisse</AlertNoRegister>
+<AlertNoRegisterExplanation>Pour ouvrir votre magasin, vous avez besoin d'au moins une caisse enregistreuse. Celle-ci peut être construite à partir de l'onglet production.</AlertNoRegisterExplanation>
+<AlertNoCashier>Aucun caissier</AlertNoCashier>
+<AlertNoCashierExplanation>Pour faire fonctionner votre magasin, vous devez mettre en place au moins un poste depuis la caisse enregistreuse et y assigner un caissier.</AlertNoCashierExplanation>
+
+<!-- Shifts -->
+<TabRegisterShifts>Équipes</TabRegisterShifts>
+<TabRegisterShiftsAdd>&#10010;</TabRegisterShiftsAdd> <!-- + -->
+<TabRegisterShiftsRemove>&#x2716;</TabRegisterShiftsRemove> <!-- × -->
+<TabRegisterShiftsEmpty>(personne)</TabRegisterShiftsEmpty>
+<TabRegisterShiftsAssign>Assigner</TabRegisterShiftsAssign>
+<TabRegisterShiftsRejectedMissingMods>Aucun mod n'utilise cette caisse</TabRegisterShiftsRejectedMissingMods>
+<TabRegisterShiftsRejectedNoWork>Ne fait pas ce type de travail</TabRegisterShiftsRejectedNoWork>
+<TabRegisterShiftsStandby>En attente</TabRegisterShiftsStandby>
+<TabRegisterShiftsStandbyDesc>Les colons ayant un poste actif attendront ici. Seules les tâches les plus importantes sont prioritaires.</TabRegisterShiftsStandbyDesc>
+
+
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxJetpack_FailEmpty>龙气喷射背包燃料不足（跨地图起飞至少需要 {0} 单位化合燃料）。</GCF_ValstraxJetpack_FailEmpty>
+  <GCF_ValstraxJetpack_FailJumpFuel>燃料不足：龙气喷射跃迁需要 {0} 单位化合燃料（当前剩余 {1}）。</GCF_ValstraxJetpack_FailJumpFuel>
+  <GCF_ValstraxJetpack_FailThickRoof>厚岩顶下方无法升空。</GCF_ValstraxJetpack_FailThickRoof>
+  <GCF_ValstraxJetpack_FailSameTile>无法向当前所在的同一地块发起跨图飞行。</GCF_ValstraxJetpack_FailSameTile>
+  <GCF_ValstraxJetpack_BeyondRange>超出当前燃料航程上限（最大 {0} 格）</GCF_ValstraxJetpack_BeyondRange>
+  <GCF_ValstraxJetpack_TargetReadout>航程 {0} 格（消耗 {1} / 剩余 {2} 化合燃料）</GCF_ValstraxJetpack_TargetReadout>
+  <GCF_ValstraxJetpack_FailInvalidDest>无效的目标地块。</GCF_ValstraxJetpack_FailInvalidDest>
+  <GCF_ValstraxJetpack_FailImpassable>目标地块地形无法通行且无有效据点，无法降落。</GCF_ValstraxJetpack_FailImpassable>
+  <GCF_ValstraxJetpack_FailNoFuel>燃料不足：本次航程需要 {0} 单位化合燃料，当前仅剩 {1}。</GCF_ValstraxJetpack_FailNoFuel>
+  <GCF_ValstraxJetpack_Launched>{0}点燃龙气喷射背包化作赤红彗星直冲天际！（消耗 {1} 化合燃料）</GCF_ValstraxJetpack_Launched>
+  <GCF_ValstraxJetpack_Landed>龙气喷射背包穿戴者已完成逆向喷射减速着陆。</GCF_ValstraxJetpack_Landed>
+  <GCF_ValstraxJetpack_ArrivedWaiting>已抵达目标上空。</GCF_ValstraxJetpack_ArrivedWaiting>
+  <GCF_ValstraxJetpack_ArrivedCaravan>龙气喷射背包穿戴者已在目标地块着陆并组建远征队。</GCF_ValstraxJetpack_ArrivedCaravan>
+  <GCF_ValstraxJetpack_EnterMap>进入地图降落</GCF_ValstraxJetpack_EnterMap>
+  <GCF_ValstraxJetpack_EnterMapDesc>进入当前地块着陆。</GCF_ValstraxJetpack_EnterMapDesc>
+  <GCF_ValstraxJetpack_FormCaravan>组建远征队</GCF_ValstraxJetpack_FormCaravan>
+  <GCF_ValstraxJetpack_FormCaravanDesc>在当前地块组建远征队。</GCF_ValstraxJetpack_FormCaravanDesc>
+  <GCF_ValstraxJetpack_LandingSpotBlocked>着陆点不可通行或存在厚岩顶遮蔽。</GCF_ValstraxJetpack_LandingSpotBlocked>
+</LanguageData>

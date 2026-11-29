@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_UnfinishedValstraxJetpack.label>unfinished dragonheart jetpack</GCF_UnfinishedValstraxJetpack.label>
+  <GCF_UnfinishedValstraxJetpack.description>An unfinished propulsion harness being forged from Valstrax materials.</GCF_UnfinishedValstraxJetpack.description>
+
+  <GCF_ValstraxJetpack.label>dragonheart jetpack</GCF_ValstraxJetpack.label>
+  <GCF_ValstraxJetpack.description>A waist-mounted propulsion harness wrought in the image of the Argent Comet's twin wings. Dragon energy awakened within its crimson core erupts through twin lancewing vents, hurling the wearer skyward like a streaking red star.</GCF_ValstraxJetpack.description>
+  <GCF_ValstraxJetpack.comps.CompApparelReloadable.chargeNoun>chemfuel</GCF_ValstraxJetpack.comps.CompApparelReloadable.chargeNoun>
+  <GCF_ValstraxJetpack.comps.CompApparelReloadable.cooldownGerund>on cooldown</GCF_ValstraxJetpack.comps.CompApparelReloadable.cooldownGerund>
+  <GCF_ValstraxJetpack.verbs.Verb_ValstraxWorldFlight.label>world flight</GCF_ValstraxJetpack.verbs.Verb_ValstraxWorldFlight.label>
+  <GCF_ValstraxJetpack.verbs.Verb_ValstraxTacticalJump.label>dragon jet jump</GCF_ValstraxJetpack.verbs.Verb_ValstraxTacticalJump.label>
+
+  <GCF_Skyfaller_ValstraxJetpackLeaving.label>dragonheart jetpack (launching)</GCF_Skyfaller_ValstraxJetpackLeaving.label>
+  <GCF_Skyfaller_ValstraxJetpackIncoming.label>dragonheart jetpack (landing)</GCF_Skyfaller_ValstraxJetpackIncoming.label>
+  <GCF_PawnFlyer_ValstraxJetJump.label>dragonheart jet leap</GCF_PawnFlyer_ValstraxJetJump.label>
+</LanguageData>

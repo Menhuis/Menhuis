@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>	
+	
+	<Operation Class="PatchOperationFindMod">        
+        <mods>
+          <li>ZARS Tribalism</li>
+          <li>Tribal Essentials Reborn</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationReplace">					
+		          <xpath>Defs/ThingDef[defName="TailoringSpot"]/statBases/WorkTableWorkSpeedFactor</xpath>
+		            <value>
+						<WorkTableWorkSpeedFactor>0.3</WorkTableWorkSpeedFactor>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+	
+	<Operation Class="PatchOperationFindMod">        
+        <mods>
+          <li>Taki's Random Stuff</li>
+          <li>Taki's Random Stuff (Continued)</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationReplace">					
+		          <xpath>Defs/ThingDef[defName="CraftingSpot"]/statBases/WorkTableWorkSpeedFactor</xpath>
+		            <value>
+						<WorkTableWorkSpeedFactor>0.25</WorkTableWorkSpeedFactor>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Insulation (Continued)  ==================== -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+          <li>Insulation (Continued)</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li MayRequire="dismarzero.VGP.VGPVegetableGarden" Class="PatchOperationAdd">					
+		          <xpath>Defs/RecipeDef[defName="Make_INSSlab_Biomass" or defName="MakeBulk_INSSlab_Biomass"]/ingredients/li/filter/thingDefs</xpath>
+		            <value>
+					  <li>VBY_BambooFiber</li>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Megafauna  ==================== -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+          <li>Megafauna</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationReplace">					
+		          <xpath>Defs/ThingDef[defName="VBY_FangClub"]/costList/VBY_CarnivoreTeeth</xpath>
+		            <value>
+						<SmilodonFangs>2</SmilodonFangs>
+		            </value>
+				</li>
+                <li Class="PatchOperationReplace">					
+		          <xpath>Defs/ThingDef[defName="VBY_FangClub"]/description</xpath>
+		            <value>
+						<description>Smilodon fangs attached to a wooden handle. Bash with one side, stab with the other.</description>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Sugliin  ==================== -->
+	
+    <Operation Class="PatchOperationSequence">			
+      <operations>
+		<li Class="PatchOperationFindMod">
+			<mods>
+			  <li>Deer Extension</li>
+			</mods>	
+			  <match Class="PatchOperationSequence">			
+				<operations>
+					<li Class="PatchOperationAdd">					
+					  <xpath>Defs/ThingDef[defName="VBY_Sugliin"]</xpath>
+						<value>
+						  <costList>
+							<WoodLog>50</WoodLog>
+							<CaribouHorn>4</CaribouHorn>
+						   </costList>
+						</value>
+					</li>
+					<li Class="PatchOperationAdd">					
+					  <xpath>Defs/ThingDef[defName="VBY_Sugliin"]</xpath>
+						<value>
+						  <recipeMaker>
+						    <skillRequirements>
+							  <Crafting>12</Crafting>
+						    </skillRequirements>
+						    <researchPrerequisite>VBY_PrimitiveTools</researchPrerequisite>
+						  </recipeMaker>
+						</value>
+					</li>
+				</operations>
+			  </match>
+		</li>
+		<li Class="PatchOperationFindMod">
+			<mods>
+			  <li>Vanilla Factions Expanded - Vikings</li>
+			</mods>	
+			  <match Class="PatchOperationSequence">			
+				<operations>
+					<li Class="PatchOperationConditional">					
+					  <xpath>Defs/ThingDef[defName="VBY_Sugliin"]/costList</xpath>
+						<match Class="PatchOperationReplace">					
+						  <xpath>Defs/ThingDef[defName="VBY_Sugliin"]costList</xpath>
+							<value>
+							  <costList>
+								<WoodLog>50</WoodLog>
+								<VFEV_LothurrAntler>4</VFEV_LothurrAntler>
+							   </costList>
+							</value>
+						</match>
+						<nomatch Class="PatchOperationAdd">					
+						  <xpath>Defs/ThingDef[defName="VBY_Sugliin"]</xpath>
+							<value>
+							  <costList>
+								<WoodLog>50</WoodLog>
+								<VFEV_LothurrAntler>4</VFEV_LothurrAntler>
+							   </costList>
+							</value>
+						</nomatch>
+					</li>
+					<li Class="PatchOperationConditional">					
+					  <xpath>Defs/ThingDef[defName="VBY_Sugliin"]/recipeMaker</xpath>
+						<nomatch Class="PatchOperationAdd">					
+						  <xpath>Defs/ThingDef[defName="VBY_Sugliin"]</xpath>
+							<value>
+							  <recipeMaker>
+								<skillRequirements>
+								  <Crafting>12</Crafting>
+								</skillRequirements>
+								<researchPrerequisite>VBY_PrimitiveTools</researchPrerequisite>
+							  </recipeMaker>
+							</value>
+						</nomatch>
+					</li>
+					<li Class="PatchOperationReplace">					
+					  <xpath>Defs/ThingDef[defName="VBY_Sugliin"]/description</xpath>
+						<value>
+							<description>The infamous sugliin was created by primitive tribes more to strike terror into the hearts of their enemies rather than to be an effective weapon. This massive polearm consists of several sets of sharpened Lothurr antlers affixed to a long wooden shaft. You attack with the sugliin as if it were a massive axe or scythe, slashing and chopping at the targets with great arcs. This weapon is slow unwieldy and heavy.</description>
+						</value>
+					</li>
+				</operations>
+			  </match>
+		</li>
+	  </operations>
+    </Operation>
+
+	<!-- ============================  VGP Bamboo (Standalone)  ==================== -->
+
+	<!-- ============================  Vanilla Factions Expanded - Classical  ==================== -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+          <li>Vanilla Factions Expanded - Classical</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationReplace">					
+		          <xpath>Defs/PawnKindDef[defName="VFEC_RepublicArcher"]/weaponMoney</xpath>
+		            <value>
+						<weaponMoney>96~96</weaponMoney>
+		            </value>
+				</li>
+				<li Class="PatchOperationReplace">				
+					<xpath>Defs/ResearchProjectDef[defName="Smithing" or defName="Stonecutting"]/techLevel</xpath>
+					<value>
+						<techLevel>Medieval</techLevel>
+					</value>					
+				</li>
+			</operations>
+        </match>
+	</Operation>
+	
+	<!--  =========================  Rice Cultivating Civilization  ======================================= -->
+
+	<!-- ============================  [O21] Outland - Core  ==================== -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+          <li>Outland - Core</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationAdd">					
+		          <xpath>Defs/ItemProcessor.ItemAcceptedDef[defName="Outland_KilnInput"]/items</xpath>
+		            <value>			
+					  <li>VBY_ClayPaste</li>
+		            </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>	
+
+	<!-- ============================  [JPT] Human Resources  ==================== -->
+	
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>[JPT] Human Resources</li>
+		</mods>
+			<match Class="PatchOperationSequence">
+				<operations>
+					<li Class="PatchOperationAdd">
+						<xpath>Defs/WorkGiverDef[defName = "Research"]/fixedBillGiverDefs</xpath>
+						<value>
+							<li>VBY_PrimitiveResearchTable</li>
+							<li>VBY_PrimitiveResearchSpot</li>
+						</value>
+					</li>
+			</operations>
+		</match>
+	</Operation>
+
+
+</Patch>	

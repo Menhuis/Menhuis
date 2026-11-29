@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+<Operation Class="PatchOperationFindMod">
+	<mods>
+		<li>Ideology</li>
+	</mods>
+	<match Class="PatchOperationSequence">
+		<success>Always</success>
+		<operations>
+	<li Class="PatchOperationReplace">
+		<xpath>Defs/ThingStyleDef[defName = "Christian_SculptureLarge"]/graphicData/texPath</xpath>
+		<value>
+				<texPath>Things/Building/Art/SculptureLarge</texPath>
+		</value>
+	</li>
+	<li Class="PatchOperationReplace">
+		<xpath>Defs/ThingStyleDef[defName = "Islamic_SculptureLarge"]/graphicData/texPath</xpath>
+		<value>
+				<texPath>Things/Building/Art/SculptureLarge</texPath>
+		</value>
+	</li>
+	<li Class="PatchOperationReplace">
+		<xpath>Defs/ThingStyleDef[defName = "Buddhist_SculptureLarge"]/graphicData/texPath</xpath>
+		<value>
+				<texPath>Things/Building/Art/SculptureLarge</texPath>
+		</value>
+	</li>
+	<li Class="PatchOperationReplace">
+		<xpath>Defs/ThingStyleDef[defName = "Hindu_SculptureLarge"]/graphicData/texPath</xpath>
+		<value>
+				<texPath>Things/Building/Art/SculptureLarge</texPath>
+		</value>
+	</li>
+	<li Class="PatchOperationReplace">
+		<xpath>Defs/ThingStyleDef[defName = "Morbid_SculptureLarge"]/graphicData/texPath</xpath>
+		<value>
+				<texPath>Things/Building/Art/SculptureLarge</texPath>
+		</value>
+	</li>
+	<li Class="PatchOperationReplace">
+		<xpath>Defs/ThingStyleDef[defName = "Totemic_SculptureLarge"]/graphicData/texPath</xpath>
+		<value>
+				<texPath>Things/Building/Art/SculptureLarge</texPath>
+		</value>
+	</li>
+	<li Class="PatchOperationReplace">
+		<xpath>Defs/ThingStyleDef[defName = "Animalist_SculptureLarge"]/graphicData/texPath</xpath>
+		<value>
+				<texPath>Things/Building/Art/SculptureLarge</texPath>
+		</value>
+	</li>
+		</operations>
+	</match>
+  </Operation>
+</Patch>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: primitive production -->
+<VBY_PrimitiveProduction.label>production primitive</VBY_PrimitiveProduction.label>
+<!-- EN: Learn to make slightly advanced production tables with rudimentary tools and resources. -->
+<VBY_PrimitiveProduction.description>Vous apprend à fabriquer des tables de production légèrement avancées avec des outils et des ressources rudimentaires.</VBY_PrimitiveProduction.description>
+
+<!-- EN: primitive tools -->
+<VBY_PrimitiveTools.label>outils primitifs</VBY_PrimitiveTools.label>
+<!-- EN: Learn to make better tools and weapons using flint, wood, and stone resources. -->
+<VBY_PrimitiveTools.description>Vous apprend à fabriquer de meilleurs outils et armes en utilisant comme ressources le silex, le bois et la pierre.</VBY_PrimitiveTools.description>
+
+
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+	<Operation Class="PatchOperationReplace">
+	  <xpath>Defs/IncidentDef[defName = "RaidEnemy"]/workerClass</xpath>
+	  <value>
+		<workerClass>SometimesRaidsGoWrong.MarvsRandom_RaidEnemy</workerClass>
+	  </value>
+	</Operation>
+
+	
+</Patch>

@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<GU_Title>Graze Up</GU_Title>
+	<GU_ResetToDefault>Default</GU_ResetToDefault>
+
+	<GU_GrazeInSnowName>Graze under snow</GU_GrazeInSnowName>
+	<GU_GrazeInSnowDesc>Can plants be grazed when they are snowed under? Vanilla = OFF</GU_GrazeInSnowDesc>
+	<GU_LifespanName>Plant lifespan</GU_LifespanName>
+	<GU_LifespanDesc>The amount of time that plants live. Vanilla = 100%</GU_LifespanDesc>
+	<GU_LifespanFloorName>Plant lifespan floor</GU_LifespanFloorName>
+	<GU_LifespanFloorDesc>If a plant's lifespan would be lower than this after the lifespan is scaled, it gets nudged halfway towards this value. Vanilla = 0 days</GU_LifespanFloorDesc>
+	<GU_NutritionName>Grazing nutrition</GU_NutritionName>
+	<GU_NutritionDesc>The amount of nutrition that plants give. Vanilla = 100%</GU_NutritionDesc>
+	<GU_NutritionRegrowName>Grazing nutrition, regrowing plants</GU_NutritionRegrowName>
+	<GU_NutritionRegrowDesc>The amount of nutrition that regrowing plants give. Vanilla = 350%</GU_NutritionRegrowDesc>
+	<GU_NutritionDestroyName>Destructive grazing bonus</GU_NutritionDestroyName>
+	<GU_NutritionDestroyDesc>The amount of nutrition that destroying a plant gives. Vanilla = 0%</GU_NutritionDestroyDesc>
+	<GU_DestructiveGrazersName>Destructive grazers</GU_DestructiveGrazersName>
+	<GU_DestructiveGrazersDesc>The creatures that can destroy plants when grazing. Vanilla = ALL</GU_DestructiveGrazersDesc>
+</LanguageData>

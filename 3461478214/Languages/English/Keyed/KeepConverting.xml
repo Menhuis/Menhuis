@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<KC_GizmoKeepConvertingLabel>Keep Converting</KC_GizmoKeepConvertingLabel>
+	<KC_GizmoKeepConvertingDesc>Set target to automatically re-use Convert on, until their ideology matches yours.</KC_GizmoKeepConvertingDesc>
+	<KC_GizmoKeepConvertingCancelLabel>Keep Converting: {0}</KC_GizmoKeepConvertingCancelLabel>
+	<KC_GizmoKeepConvertingCancelDesc>Click to cancel the target for Keep Converting.</KC_GizmoKeepConvertingCancelDesc>
+	<KC_RemoveTargetNoHumanlike>Auto-convert cancelled: Target is not human.</KC_RemoveTargetNoHumanlike>
+	<KC_RemoveTargetSelf>Auto-convert cancelled: Can not be applied to self.</KC_RemoveTargetSelf>
+	<KC_RemoveTargetDeadTarget>Auto-convert cancelled: Target is dead.</KC_RemoveTargetDeadTarget>
+	<KC_RemoveTargetCryptosleepTarget>Auto-convert cancelled: Target is in cryptosleep.</KC_RemoveTargetCryptosleepTarget>
+	<KC_RemoveTargetHostileTarget>Auto-convert cancelled: Target must not be hostile.</KC_RemoveTargetHostileTarget>
+	<KC_RemoveTargetTargetHasSameIdeology>Auto-convert cancelled: Target has the same ideology now.</KC_RemoveTargetTargetHasSameIdeology>
+	<KC_SettingsTitle>Keep Converting</KC_SettingsTitle>
+	<KC_SettingsTicksBetweenChecksLabel>Ticks Between Checks: {0}</KC_SettingsTicksBetweenChecksLabel>
+	<KC_SettingsTicksBetweenChecksDesc>(2500 = 1 in-game hour, 60000 = 1 in-game day)</KC_SettingsTicksBetweenChecksDesc>
+	<KC_SettingsEnableMaxDistanceLabel>Limit Distance to Trigger Auto Convert</KC_SettingsEnableMaxDistanceLabel>
+	<KC_SettingsEnableMaxDistanceDesc>If the Moral Guide is greater than the specified distance away from the Target, they will ignore the Convert action for this check. This is to avoid having the Moral Guide run all over the map to use Convert.</KC_SettingsEnableMaxDistanceDesc>
+	<KC_SettingsMaxDistanceLabel>Max Distance to Target to Trigger Auto Convert (in tiles): {0}</KC_SettingsMaxDistanceLabel>
+	<KC_SettingsAllowWakeupLabel>Allow waking up target</KC_SettingsAllowWakeupLabel>
+	<KC_SettingsAllowWakeupDesc>If unchecked, Moral Guide won't attempt to Convert target, if target is sleeping.</KC_SettingsAllowWakeupDesc>
+	<KC_SettingsSkipWhenConversionRitualOffPenaltyLabel>Skip Convert if Conversion ritual is ready</KC_SettingsSkipWhenConversionRitualOffPenaltyLabel>
+	<KC_SettingsSkipWhenConversionRitualOffPenaltyDesc>Conversion Ritual has a 20 day penalty period after being held. Enabling this option will disable auto-converting while Conversion Ritual is off penalty. Please note that Conversion Rituals are not automated.</KC_SettingsSkipWhenConversionRitualOffPenaltyDesc>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+  
+  <!-- ==================   Stone Blocks  =========================  -->
+  
+  <Operation Class="PatchOperationAdd">
+        <xpath>Defs/RecipeDef[@Name = "MakeStoneBlocksBase"]/recipeUsers</xpath>
+            <value>
+				<li>VBY_PrimitiveStoneCuttingSpot</li>
+            </value>    
+  </Operation>
+  
+</Patch>  

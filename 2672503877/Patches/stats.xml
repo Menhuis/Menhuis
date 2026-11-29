@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+<Operation Class="PatchOperationSequence">
+	
+  <operations>
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "PukeiPukei"]/statBases</xpath>
+				<value>
+			<ToxicSensitivity>0.1</ToxicSensitivity>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Rath"]/statBases</xpath>
+				<value>
+			<ToxicSensitivity>0.1</ToxicSensitivity>
+			<ArmorRating_Heat>10.8</ArmorRating_Heat>
+			<Flammability>0</Flammability>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Anjanath"]/statBases</xpath>
+				<value>
+			<ArmorRating_Heat>10.8</ArmorRating_Heat>
+			<Flammability>0</Flammability>
+				</value>
+			</li>
+
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Diablos"]/statBases</xpath>
+				<value>
+			<ArmorRating_Heat>10.8</ArmorRating_Heat>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Glavenus"]/statBases</xpath>
+				<value>
+			<ArmorRating_Heat>10.8</ArmorRating_Heat>
+			<Flammability>0</Flammability>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "Bazelgeuse"]/statBases</xpath>
+				<value>
+			<ArmorRating_Heat>10.8</ArmorRating_Heat>
+			<Flammability>0</Flammability>
+				</value>
+			</li>
+ 
+  </operations>
+</Operation>		
+	
+</Patch>

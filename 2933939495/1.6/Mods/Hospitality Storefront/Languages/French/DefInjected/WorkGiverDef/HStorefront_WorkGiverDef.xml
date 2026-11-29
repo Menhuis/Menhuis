@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: empty register -->
+<CashRegister_EmptyRegister.label>vider la caisse enregistreuse</CashRegister_EmptyRegister.label>
+<!-- EN: emptying register -->
+<CashRegister_EmptyRegister.gerund>collecte des fonds</CashRegister_EmptyRegister.gerund>
+<!-- EN: empty register -->
+<CashRegister_EmptyRegister.verb>vider la caisse</CashRegister_EmptyRegister.verb>
+
+
+<!-- EN: sell -->
+<Storefront_Sell.label>vendre</Storefront_Sell.label>
+<!-- EN: selling -->
+<Storefront_Sell.gerund>vente</Storefront_Sell.gerund>
+<!-- EN: sell -->
+<Storefront_Sell.verb>vendre</Storefront_Sell.verb>
+
+<!-- EN: stand by -->
+<Storefront_StandBy.label>attendre les clients (magasin)</Storefront_StandBy.label>
+<!-- EN: standing by -->
+<Storefront_StandBy.gerund>attente</Storefront_StandBy.gerund>
+<!-- EN: stand by -->
+<Storefront_StandBy.verb>attendre</Storefront_StandBy.verb>
+
+
+</LanguageData>

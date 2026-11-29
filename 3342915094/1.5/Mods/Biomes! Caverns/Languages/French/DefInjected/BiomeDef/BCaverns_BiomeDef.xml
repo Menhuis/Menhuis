@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: crystalline caverns -->
+<BMT_CrystalCaverns.label>TODO</BMT_CrystalCaverns.label>
+<!-- EN: It is uncertain what led to the formation of the bright blue crystals that dot some caverns, but their presence has led to a variety of new life forms adapting and being engineered to survive. The mysterious crystals are used for a variety of functions by cave dwelling societies. -->
+<BMT_CrystalCaverns.description>TODO</BMT_CrystalCaverns.description>
+
+<!-- EN: earthen depths -->
+<BMT_EarthenDepths.label>TODO</BMT_EarthenDepths.label>
+<!-- EN: Deep within the depths of the planet's crust lie the most inhospitable of environments, forged of the rock and magma near the mantle layer. The molten rock and extreme depth make it both dangerous and difficult to survive here, but those that do survive have a greater chance of finding earthen resources, from ore to gems. -->
+<BMT_EarthenDepths.description>TODO</BMT_EarthenDepths.description>
+
+<!-- EN: fungal forest -->
+<BMT_FungalForest.label>TODO</BMT_FungalForest.label>
+<!-- EN: Underground wetlands formed by subterranean water sources leeching into the stone have provided ample surfaces for a plethora of fungi both dangerous and benign to flourish. The combination of wet, soggy terrain and narrow caves make building here difficult. The unceasing dark and damp makes illness and fungal infections common. -->
+<BMT_FungalForest.description>TODO</BMT_FungalForest.description>
+
+
+</LanguageData>

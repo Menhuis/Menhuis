@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Add the Rearm designator to the vanilla Security tab without replacing its Cancel/Deconstruct designators. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/DesignationCategoryDef[defName="Security"]/specialDesignatorClasses</xpath>
+    <value>
+      <li>BetaTraps.Designator_Rearm</li>
+    </value>
+  </Operation>
+</Patch>

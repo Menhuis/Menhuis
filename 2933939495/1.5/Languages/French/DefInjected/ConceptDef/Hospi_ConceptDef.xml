@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<GuestBeds.label>lits d'invités</GuestBeds.label>
+<GuestBeds.helpText>Les visiteurs préfèrent dormir dans des lits.\n\nVous pouvez convertir les lits en lits d'invités en utilisant le bouton "Pour les invités".</GuestBeds.helpText>
+
+<RecruitGuest.label>recruter des invités</RecruitGuest.label>
+<RecruitGuest.helpText>Vous pouvez recruter des invités.\n\nLe recrutement d'un invité vous coûtera de la bonne volonté avec la faction de l'invité. Assurez-vous d'avoir un colon avec de bonnes compétences sociales assigné pour la négociation.</RecruitGuest.helpText>
+
+<GuestWork.label>les invités apportent leur aide</GuestWork.label>
+<GuestWork.helpText>Les invités heureux aideront à effectuer des travaux à l'intérieur de leur zone s'ils sont suffisamment qualifiés. Vous pouvez désactiver cette fonction ou augmenter le niveau de compétence requis dans les options du mod.</GuestWork.helpText>
+
+<Hospitality.label>hospitalité</Hospitality.label>
+<Hospitality.helpText>Lorsqu'un groupe de visiteurs arrive, ils utilisent vos installations de loisirs, dorment dans des lits d'invités et achètent des articles dans leur zone autorisée.\n\nS'ils ont apprécié leur visite, cela augmentera votre réputation auprès de leur faction.</Hospitality.helpText>
+
+
+</LanguageData>

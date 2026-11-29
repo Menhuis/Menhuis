@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: acidic glands -->
+<BMT_AcidicGlands.label>TODO</BMT_AcidicGlands.label>
+<!-- EN: Carriers of this gene have acid glands covering most of their body that expel acid onto anything attacking them in melee. -->
+<BMT_AcidicGlands.description>TODO</BMT_AcidicGlands.description>
+<!-- EN: Anything attacking the carrier in melee receives 8 acid damage per hit.  -->
+<BMT_AcidicGlands.customEffectDescriptions.0>TODO</BMT_AcidicGlands.customEffectDescriptions.0>
+
+
+<!-- EN: blood explusion -->
+<BMT_BloodExplusion.label>TODO</BMT_BloodExplusion.label>
+<!-- EN: Carriers of this gene have a small filtering organ in their stomach. It increases immunity, but when sick, it causes the carrier to vomit blood. -->
+<BMT_BloodExplusion.description>TODO</BMT_BloodExplusion.description>
+<!-- EN: Whenever a carrier is sick, the gene causes them to randomly puke bloody vomit. -->
+<BMT_BloodExplusion.customEffectDescriptions.0>TODO</BMT_BloodExplusion.customEffectDescriptions.0>
+
+
+<!-- EN: carrion metabolism -->
+<BMT_CarrionMetabolism.label>TODO</BMT_CarrionMetabolism.label>
+<!-- EN: Carriers of this gene have a special organ that allows them to obtain nutrients from rotten corpses. -->
+<BMT_CarrionMetabolism.description>TODO</BMT_CarrionMetabolism.description>
+<!-- EN: Receive <color=#8a8ae6>more nutrition</color> from <color=#8a8ae6>corpses</color>, at the cost of receiving <color=#8a8ae6>-25% nutrition</color> from <color=#8a8ae6>food</color>. -->
+<BMT_CarrionMetabolism.customEffectDescriptions.0>TODO</BMT_CarrionMetabolism.customEffectDescriptions.0>
+<!-- EN: <color=#ff8585>If hungry, the pawn may automatically try to eat a random corpse.</color> -->
+<BMT_CarrionMetabolism.customEffectDescriptions.1>TODO</BMT_CarrionMetabolism.customEffectDescriptions.1>
+
+
+<!-- EN: chronic pains -->
+<BMT_ChronicPains.label>TODO</BMT_ChronicPains.label>
+<!-- EN: Carriers of this gene suffer from periodic chronic pain, ranging from mild to intense. -->
+<BMT_ChronicPains.description>TODO</BMT_ChronicPains.description>
+<!-- EN: Randomly causes bouts of pain in the carrier, ranging from minor to intense. -->
+<BMT_ChronicPains.customEffectDescriptions.0>TODO</BMT_ChronicPains.customEffectDescriptions.0>
+
+
+<!-- EN: cluster eyes -->
+<BMT_ClusterEyes.label>TODO</BMT_ClusterEyes.label>
+<!-- EN: Carriers of this gene have cluster eyes, allowing them to see in multiple directions at once. This makes them more effective in melee. -->
+<BMT_ClusterEyes.description>TODO</BMT_ClusterEyes.description>
+
+
+<!-- EN: conjoined heart -->
+<BMT_ConjoinedHeart.label>TODO</BMT_ConjoinedHeart.label>
+<!-- EN: Carriers of this gene have a growth on the heart that rapidly replenishes blood when bleeding out. It does however have a chance to cause a heart attack due to the cardiovascular stress. -->
+<BMT_ConjoinedHeart.description>TODO</BMT_ConjoinedHeart.description>
+<!-- EN: When a pawn is <color=#8a8ae6>close to bleeding out,</color> it instead has its blood loss reset.When this happens, there is a 21% chance of also causing a <color=#8a8ae6>heart attack</color>. This has around a 1 day cooldown. -->
+<BMT_ConjoinedHeart.customEffectDescriptions.0>TODO</BMT_ConjoinedHeart.customEffectDescriptions.0>
+<!-- EN: conjoined -->
+<BMT_ConjoinedHeart.symbolPack.prefixSymbols.0.symbol>TODO</BMT_ConjoinedHeart.symbolPack.prefixSymbols.0.symbol>
+<!-- EN: heart -->
+<BMT_ConjoinedHeart.symbolPack.prefixSymbols.1.symbol>TODO</BMT_ConjoinedHeart.symbolPack.prefixSymbols.1.symbol>
+<!-- EN: mutant -->
+<BMT_ConjoinedHeart.symbolPack.prefixSymbols.2.symbol>TODO</BMT_ConjoinedHeart.symbolPack.prefixSymbols.2.symbol>
+
+
+<!-- EN: epidermal ossification -->
+<BMT_EpidermalOssification.label>TODO</BMT_EpidermalOssification.label>
+<!-- EN: Carriers of this gene have bone growths protecting much of their body while also making it harder to move. -->
+<BMT_EpidermalOssification.description>TODO</BMT_EpidermalOssification.description>
+
+
+<!-- EN: evermutating cells -->
+<BMT_EvermutatingCells.label>TODO</BMT_EvermutatingCells.label>
+<!-- EN: Carriers of this gene have unstable cellular mutations that can cause the emergence of new mutagenes. -->
+<BMT_EvermutatingCells.description>TODO</BMT_EvermutatingCells.description>
+<!-- EN: Carrier has a chance of receiving more mutagenes over time. -->
+<BMT_EvermutatingCells.customEffectDescriptions.0>TODO</BMT_EvermutatingCells.customEffectDescriptions.0>
+
+
+<!-- EN: goliath arms -->
+<BMT_GoliathArms.label>TODO</BMT_GoliathArms.label>
+<!-- EN: Carriers of this gene have huge, oversized arms and hands. Their strength is much higher, but their agility leaves much to be desired. -->
+<BMT_GoliathArms.description>TODO</BMT_GoliathArms.description>
+
+
+<!-- EN: mutated hands -->
+<BMT_HandsMutated.label>TODO</BMT_HandsMutated.label>
+<!-- EN: Carriers of this gene have one or two extra fingers on their hands, allowing for extra manipulation. -->
+<BMT_HandsMutated.description>TODO</BMT_HandsMutated.description>
+
+
+<!-- EN: impaling claws -->
+<BMT_ImpalingClaws.label>TODO</BMT_ImpalingClaws.label>
+<!-- EN: Carriers of this gene grow two claws on their backs that act as natural weapons. -->
+<BMT_ImpalingClaws.description>TODO</BMT_ImpalingClaws.description>
+<!-- EN: Carrier can attack with claws in melee. -->
+<BMT_ImpalingClaws.customEffectDescriptions.0>TODO</BMT_ImpalingClaws.customEffectDescriptions.0>
+
+
+<!-- EN: molting regeneration -->
+<BMT_MoltingRegeneration.label>TODO</BMT_MoltingRegeneration.label>
+<!-- EN: Carriers of this gene have incredible regeneration, their old wounds and chronic diseases gradually disappear. However, this causes their skin to peel off and they are forced to shed it from time to time. -->
+<BMT_MoltingRegeneration.description>TODO</BMT_MoltingRegeneration.description>
+<!-- EN: Every (*DateTime)7-15 days(/DateTime), one <color=#8a8ae6>old wound</color> or <color=#8a8ae6>chronic illness</color> is healed. -->
+<BMT_MoltingRegeneration.customEffectDescriptions.0>TODO</BMT_MoltingRegeneration.customEffectDescriptions.0>
+
+
+<!-- EN: mutagenic fertility -->
+<BMT_MutagenicFertility.label>TODO</BMT_MutagenicFertility.label>
+<!-- EN: Carriers of this gene have progressive mutations that may appear in their offspring. -->
+<BMT_MutagenicFertility.description>TODO</BMT_MutagenicFertility.description>
+<!-- EN: Children of the carrier receive 1-3 random mutagenes upon birth. -->
+<BMT_MutagenicFertility.customEffectDescriptions.0>TODO</BMT_MutagenicFertility.customEffectDescriptions.0>
+<!-- EN: Birth quality -10% -->
+<BMT_MutagenicFertility.customEffectDescriptions.1>TODO</BMT_MutagenicFertility.customEffectDescriptions.1>
+
+
+<!-- EN: overdeveloped organs -->
+<BMT_OverdevelopedOrgans.label>TODO</BMT_OverdevelopedOrgans.label>
+<!-- EN: Carriers of this gene have overdeveloped organs that accumulate fats with regenerative properties. When injured, this fat significantly accelerates the restoration of damaged tissue. -->
+<BMT_OverdevelopedOrgans.description>TODO</BMT_OverdevelopedOrgans.description>
+<!-- EN: When a pawn takes damage, there is a 20% chance that some of the <color=#8a8ae6>incoming damage</color> will be <color=#8a8ae6>absorbed</color> by one of the organs: <color=#8a8ae6>Heart, liver, kidney, lung, stomach</color> -->
+<BMT_OverdevelopedOrgans.customEffectDescriptions.0>TODO</BMT_OverdevelopedOrgans.customEffectDescriptions.0>
+<!-- EN: The listed organs receive <color=#8a8ae6>absorb HP</color>, which is spent when receiving damage. -->
+<BMT_OverdevelopedOrgans.customEffectDescriptions.1>TODO</BMT_OverdevelopedOrgans.customEffectDescriptions.1>
+<!-- EN: <color=#8a8ae6>Absorb HP</color> slowly regenerates <color=#8a8ae6>3 HP per day</color>, regardless of the pawn's regeneration. -->
+<BMT_OverdevelopedOrgans.customEffectDescriptions.2>TODO</BMT_OverdevelopedOrgans.customEffectDescriptions.2>
+
+
+<!-- EN: protective leprosy -->
+<BMT_ProtectiveLeprosy.label>TODO</BMT_ProtectiveLeprosy.label>
+<!-- EN: Carriers of this gene have an immune defense mechanism that sheds infected organs and body parts, preventing the disease from spreading further. -->
+<BMT_ProtectiveLeprosy.description>TODO</BMT_ProtectiveLeprosy.description>
+<!-- EN: Whenever an <color=#8a8ae6>infection</color> on a bodypart is at 80-100%, the <color=#8a8ae6>bodypart is destroyed</color>, preventing the pawn's death via infection. It has an approximate 2 day cooldown. -->
+<BMT_ProtectiveLeprosy.customEffectDescriptions.0>TODO</BMT_ProtectiveLeprosy.customEffectDescriptions.0>
+
+
+<!-- EN: psychic cortex -->
+<BMT_PsychicCortex.label>TODO</BMT_PsychicCortex.label>
+<!-- EN: Carriers of this gene have enhanced psychic abilities and can create an immobile skipshield that lasts roughly a day. -->
+<BMT_PsychicCortex.description>TODO</BMT_PsychicCortex.description>
+
+
+<!-- EN: toxspewing pores -->
+<BMT_ToxspewingPores.label>TODO</BMT_ToxspewingPores.label>
+<!-- EN: Carriers of this gene have pores that occasionally release toxic gas. -->
+<BMT_ToxspewingPores.description>TODO</BMT_ToxspewingPores.description>
+<!-- EN: The carrier randomly releases toxgas clouds. -->
+<BMT_ToxspewingPores.customEffectDescriptions.0>TODO</BMT_ToxspewingPores.customEffectDescriptions.0>
+
+
+</LanguageData>

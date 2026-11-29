@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Allow Tool [Fr]</name>
+	<author>Joedox</author>
+	<supportedVersions>		
+		<li>1.3</li>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>   
+	<modDependencies>
+		<li>
+			<packageId>UnlimitedHugs.AllowTool</packageId>
+			<displayName>Allow Tool</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/761421485</steamWorkshopUrl>
+		</li>
+	</modDependencies>	
+	<packageId>Joedox.UnlimitedHugs.AllowTool.Fr</packageId>
+	<description>
+&lt;size=18&gt;Traduction &lt;color=#3691FF&gt;fra&lt;/color&gt;&lt;color=#FFFFFF&gt;nça&lt;/color&gt;&lt;color=#E00000&gt;ise&lt;/color&gt; du mod :&lt;b&gt; Allow Tool &lt;/b&gt; &lt;/size&gt;
+
+
+Version : 3.14.0
+
+Un ensemble d'outils pour vous faciliter la vie sur le Rim. Interdisez et refusez facilement les éléments, sélectionnez des éléments similaires, faites transporter les éléments de toute urgence et affectez l'ensemble de la carte avec de nouvelles extensions d'outils puissantes.
+
+Tous les outils se trouvent dans le menu Architecte -> Ordres. Faites un clic droit sur les outils avec une petite icône de souris pour accéder à leurs actions contextuelles spéciales.
+
+En appuyant sur la touche d'action contextuelle ("=" par défaut) activera la première action de menu contextuel de l'outil que vous tenez.
+
+Tous les outils sont accessibles de n'importe où en appuyant sur leur touche de raccourci sans ouvrir le menu. Pour personnaliser les raccourcis clavier, il faut vous rendre dans Menu -> Option -> Configuration du clavier.
+	</description>
+	<loadAfter>
+		<li>UnlimitedHugs.AllowTool</li>
+	</loadAfter>
+</ModMetaData>

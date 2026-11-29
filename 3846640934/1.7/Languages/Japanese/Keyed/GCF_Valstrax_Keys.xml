@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxState_Calm>龍気器官：通常</GCF_ValstraxState_Calm>
+  <GCF_ValstraxState_Charging>龍気器官：蓄積中（{0}/{1}）</GCF_ValstraxState_Charging>
+  <GCF_ValstraxState_Intaking>龍気器官：龍気吸引中</GCF_ValstraxState_Intaking>
+  <GCF_ValstraxState_Active>龍気器官：龍気活性</GCF_ValstraxState_Active>
+  <GCF_ValstraxState_Comet>龍気器官：超音速「彗星」巡航</GCF_ValstraxState_Comet>
+  <GCF_CometAmbushFail_ThickRoof>頭上に厚い岩盤屋根があるため「彗星」を発動できません</GCF_CometAmbushFail_ThickRoof>
+  <GCF_CrewRole_ElderDragonLeadRider>前鞍主騎手</GCF_CrewRole_ElderDragonLeadRider>
+  <GCF_CrewRole_ElderDragonMidRider>中鞍射手</GCF_CrewRole_ElderDragonMidRider>
+  <GCF_CrewRole_ElderDragonAftRider>後鞍同乗員</GCF_CrewRole_ElderDragonAftRider>
+  <GCF_CrewPart_ValstraxThoraxCore>前胸銀甲サドル</GCF_CrewPart_ValstraxThoraxCore>
+  <GCF_CrewPart_ValstraxThoraxRearFore>後胸前段サドル</GCF_CrewPart_ValstraxThoraxRearFore>
+  <GCF_CrewPart_ValstraxThoraxRearAft>後胸後段サドル</GCF_CrewPart_ValstraxThoraxRearAft>
+  <GCF_JetSpinSlashFail_MustBeGrounded>飛行中は発動できない</GCF_JetSpinSlashFail_MustBeGrounded>
+  <GCF_JetWingThrustFail_MustBeGrounded>飛行中は発動できない</GCF_JetWingThrustFail_MustBeGrounded>
+  <GCF_Msg_ValstraxTailSevered>部位破壊！バルファルクの尻尾を切断し、戦場に天彗龍の背尖甲が落ちた！</GCF_Msg_ValstraxTailSevered>
+  <GCF_Msg_ValstraxWingOrbBroken>レア報酬！砕けたバルファルクの頭冠から赫星招く龍氣玉が結晶化して落ちた！</GCF_Msg_ValstraxWingOrbBroken>
+  <GCF_Msg_ValstraxWingBroken>部位破壊！バルファルクの槍翼を破壊し、天彗龍の槍翼が地面に落ちた！</GCF_Msg_ValstraxWingBroken>
+  <GCF_Msg_ValstraxHeadBroken>部位破壊！バルファルクの頭冠を破壊し、天彗龍の背尖甲が地面に落ちた！</GCF_Msg_ValstraxHeadBroken>
+  <GCF_Msg_ValstraxClawBroken>部位破壊！バルファルクの前脚爪を破壊し、天彗龍の背尖甲が地面に落ちた！</GCF_Msg_ValstraxClawBroken>
+  <GCF_Msg_ValstraxKillOrbDropped>バルファルク討伐！戦場に稀少素材「赫星招く龍氣玉」が落ちた！</GCF_Msg_ValstraxKillOrbDropped>
+  <GCF_Letter_ValstraxRaid_Label>天を貫く凶星：バルファルク強襲</GCF_Letter_ValstraxRaid_Label>
+  <GCF_Letter_ValstraxRaid_Text>真紅の軌跡が空を引き裂いた――「銀翼の凶星」バルファルクがコロニーへと舞い降りた。</GCF_Letter_ValstraxRaid_Text>
+  <GCF_Letter_RuinedPinnacleDiscovered_Label>ポイント発見：遺群嶺</GCF_Letter_RuinedPinnacleDiscovered_Label>
+  <GCF_Letter_RuinedPinnacleDiscovered_Text>{READER} は「天彗龍の情報」を読み解き、雲海の上にそびえる「遺群嶺」の位置を特定した。</GCF_Letter_RuinedPinnacleDiscovered_Text>
+  <GCF_Site_RuinedPinnacle_Label>遺群嶺</GCF_Site_RuinedPinnacle_Label>
+  <GCF_ValstraxIntelFail_NoTile>近隣に利用可能なワールドタイルがありません</GCF_ValstraxIntelFail_NoTile>
+  <GCF_Letter_ValstraxHuntReward_Label>天を貫く凶星：討伐完了</GCF_Letter_ValstraxHuntReward_Label>
+  <GCF_Letter_ValstraxHuntReward_Text>ハンターズギルドがバルファルク討伐依頼の達成を確認しました！</GCF_Letter_ValstraxHuntReward_Text>
+  <GCF_Site_ValstraxLair_Label>バルファルクの高嶺棲域</GCF_Site_ValstraxLair_Label>
+  <GCF_ValstraxState_ActiveTimed>龍気器官：龍気活性（{0}秒）</GCF_ValstraxState_ActiveTimed>
+  <GCF_ValstraxIntakeFail_AlreadyActive>龍気活性はすでに発動中です（残り {0} 秒）</GCF_ValstraxIntakeFail_AlreadyActive>
+  <GCF_ValstraxIntakeFail_AlreadyIntaking>胸部吸気器官で龍気吸引中です</GCF_ValstraxIntakeFail_AlreadyIntaking>
+  <GCF_ValstraxAbilityFail_RequiresDragonActive>龍気活性状態ではない</GCF_ValstraxAbilityFail_RequiresDragonActive>
+  <GCF_ValstraxTooltip_ActiveDuration>龍気活性持続時間：{0} 秒</GCF_ValstraxTooltip_ActiveDuration>
+  <GCF_ValstraxTooltip_ActiveRemaining>現在の龍気活性残り時間：{0} 秒</GCF_ValstraxTooltip_ActiveRemaining>
+  <GCF_Valstrax_BossSubtitle>« 銀翼の凶星 »</GCF_Valstrax_BossSubtitle>
+  <GCF_Valstrax_HudIntakePrompt>▲ 龍気吸引 {0}%・胸部攻撃で暴発誘発</GCF_Valstrax_HudIntakePrompt>
+  <GCF_Valstrax_HudIntakeBackfire>▲ 龍気吸引 {0}%・胸部暴発 {1}/{2}</GCF_Valstrax_HudIntakeBackfire>
+  <GCF_Valstrax_Badge_Crest>頭冠</GCF_Valstrax_Badge_Crest>
+  <GCF_Valstrax_Badge_WingL>左槍翼</GCF_Valstrax_Badge_WingL>
+  <GCF_Valstrax_Badge_WingR>右槍翼</GCF_Valstrax_Badge_WingR>
+  <GCF_Valstrax_Badge_Tail>尾槍</GCF_Valstrax_Badge_Tail>
+  <GCF_SkyDiveSlamFail_Intaking>龍気吸引中は急降下を発動できない</GCF_SkyDiveSlamFail_Intaking>
+  <GCF_SkyDiveSlamFail_MustBeAirborne>バルファルクが飛行状態である必要があります</GCF_SkyDiveSlamFail_MustBeAirborne>
+  <GCF_OrganLabel_Valstrax_ThoracicIntake>胸部龍気吸気器官</GCF_OrganLabel_Valstrax_ThoracicIntake>
+  <GCF_OrganLabel_Valstrax_RightJetWing>右ジェット槍翼機構</GCF_OrganLabel_Valstrax_RightJetWing>
+  <GCF_OrganLabel_Valstrax_WingLanceNozzles>槍翼ジェット噴射口</GCF_OrganLabel_Valstrax_WingLanceNozzles>
+  <GCF_OrganLabel_Valstrax_BilateralJetWings>左右の完全なジェット翼</GCF_OrganLabel_Valstrax_BilateralJetWings>
+  <GCF_OrganLabel_Valstrax_BilateralJetLanceWings>左右の完全なジェット槍翼</GCF_OrganLabel_Valstrax_BilateralJetLanceWings>
+  <GCF_Valstrax_SettingsCategory>天を貫く凶星：バルファルク</GCF_Valstrax_SettingsCategory>
+  <GCF_Valstrax_Setting_DisableMusic>バルファルク専用BGMを無効化</GCF_Valstrax_Setting_DisableMusic>
+  <GCF_Valstrax_Setting_DisableMusic_Desc>バルファルク討伐および交戦時の専用戦闘BGMを無効化します。</GCF_Valstrax_Setting_DisableMusic_Desc>
+</LanguageData>

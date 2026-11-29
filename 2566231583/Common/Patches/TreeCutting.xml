@@ -1,0 +1,1117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+
+	<!-- ============================  Toolmetrics Redux (Continued)  ====================  -->
+	
+  <Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Toolmetrics Redux (Continued)</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationRemove">					
+					<xpath>Defs/ThingDef[defName = "Tool_Skill_Saw"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					
+				</li>
+				<li Class="PatchOperationRemove">					
+					<xpath>Defs/ThingDef[defName = "Tool_Skill_Saw"]/equippedStatOffsets/PlantHarvestYield</xpath>					
+					
+				</li>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "Tool_Axe"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.3</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+				<li Class="PatchOperationRemove">					
+					<xpath>Defs/ThingDef[defName = "Tool_Axe"]/equippedStatOffsets/PlantHarvestYield</xpath>					
+					
+				</li>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "Tool_Saw"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.45</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+				<li Class="PatchOperationRemove">					
+					<xpath>Defs/ThingDef[defName = "Tool_Saw"]/equippedStatOffsets/PlantHarvestYield</xpath>					
+					
+				</li>
+				<li Class="PatchOperationAdd">					
+					<xpath>Defs/ThingDef[defName = "TM_Garden_Kit"]/equippedStatOffsets</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.5</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Medieval Madness: Tools of the Trade  ====================  -->
+
+
+  <Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Medieval Madness: Tools of the Trade</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "MM_Woodcutteraxe"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.30</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+				<li Class="PatchOperationAdd">					
+					<xpath>Defs/ThingDef[defName = "MM_hatchet"]</xpath>					
+					<value>  
+						<equippedStatOffsets>
+						  <VBY_TreeChopWorkSpeed>0.18</VBY_TreeChopWorkSpeed>
+						</equippedStatOffsets>  
+				   </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>	
+
+	<!-- ============================  Additional Tools Mod  ====================  -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Additional Tools Mod</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "Chainsaw_Generic"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.6</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+				<li Class="PatchOperationRemove">					
+					<xpath>Defs/ThingDef[defName = "Chainsaw_Generic"]/equippedStatOffsets/PlantHarvestYield</xpath>					
+					
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Power Tools  ====================  -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Power Tools</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "PowerTool_IndustrialChainsaw"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.6</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Vanilla Weapons Expanded - Tribal  ====================  -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Vanilla Weapons Expanded - Tribal</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationConditional">
+				  <xpath>Defs/ThingDef[defName = "VWE_MeleeWeapon_TribalAxe"]/equippedStatOffsets</xpath>
+				  <nomatch Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName = "VWE_MeleeWeapon_TribalAxe"]</xpath>
+					<value>  
+						<equippedStatOffsets>
+						  <VBY_TreeChopWorkSpeed>0.15</VBY_TreeChopWorkSpeed>
+						</equippedStatOffsets>
+					</value>
+				  </nomatch>
+				  <match Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName = "VWE_MeleeWeapon_TribalAxe"]/equippedStatOffsets</xpath>
+					<value>
+					  <VBY_TreeChopWorkSpeed>0.15</VBY_TreeChopWorkSpeed>
+					</value>
+				  </match>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Royalty  ====================  -->
+
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Royalty</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationConditional">
+				  <xpath>Defs/ThingDef[defName = "MeleeWeapon_Axe"]/equippedStatOffsets</xpath>
+				  <nomatch Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName = "MeleeWeapon_Axe"]</xpath>
+					<value>  
+						<equippedStatOffsets>
+						  <VBY_TreeChopWorkSpeed>0.30</VBY_TreeChopWorkSpeed>
+						</equippedStatOffsets>
+					</value>
+				  </nomatch>
+				  <match Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName = "MeleeWeapon_Axe"]/equippedStatOffsets</xpath>
+					<value>
+					  <VBY_TreeChopWorkSpeed>0.30</VBY_TreeChopWorkSpeed>
+					</value>
+				  </match>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  [TMC] EFT Sharpsticks  ====================  -->
+
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>[TMC] EFT Sharpsticks</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "TMC_EFTMelee_CampAxe"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.25</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "TMC_EFTMelee_CrashAxe"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.22</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "TMC_EFTMelee_AntiqueAxe"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.13</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "TMC_EFTMelee_Downrange"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.04</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Stone Axe  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Stone Axe</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationReplace">					
+				<xpath>Defs/ThingDef[defName = "StoneAxe"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+				<value>  
+					<VBY_TreeChopWorkSpeed>0.10</VBY_TreeChopWorkSpeed>
+			   </value>
+			</li>
+			<li Class="PatchOperationRemove">					
+				<xpath>Defs/ThingDef[defName = "StoneAxe"]/equippedStatOffsets/WorkSpeedGlobal</xpath>	
+			</li>
+			<li Class="PatchOperationReplace">					
+				<xpath>Defs/ThingDef[defName = "TazasStoneAxe"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+				<value>  
+					<VBY_TreeChopWorkSpeed>0.20</VBY_TreeChopWorkSpeed>
+			   </value>
+			</li>
+			<li Class="PatchOperationRemove">					
+				<xpath>Defs/ThingDef[defName = "TazasStoneAxe"]/equippedStatOffsets/WorkSpeedGlobal</xpath>	
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Dead Goat's Weapon Pack(continued)  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Dead Goat's Weapon Pack(continued)</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "3dg_MeleeWeapon_Hatchet"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.22</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- =========================  Ancient Rim - Oriental/Desert Edition (Continued)  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Ancient Rim - Oriental/Desert Edition (Continued)</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "AR_SimpleAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.12</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "AR_EyeAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.02</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "AR_FanAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.18</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  [O21] Dragons Not Included  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>[O21] Dragons Not Included</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "O21_TropicalAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.10</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+
+
+	<!-- ============================  Fantasy Goblins Updated  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Fantasy Goblins Updated</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "Goblin_Axe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.07</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "Goblin_OneHandedAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.09</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Lord of the Rims - Dwarves  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Lord of the Rims - Dwarves</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "LotRD_MeleeWeapon_AxeWarGimli"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.27</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Lord of the Rims - Hobbits  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Lord of the Rims - Hobbits</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "LotRH_AnklebiterAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.16</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Medieval Times Unofficial Update  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Medieval Times Unofficial Update</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "MedTimes_Melee_AxeForester"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.25</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "MedTimes_Melee_AxeForester_Nan"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.275</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Melee Please (Continued)  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Melee Please (Continued)</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "Melee_Axe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.20</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationReplace">					
+				<xpath>Defs/ThingDef[defName = "Melee_Chainsaw"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+				<value>
+					  <VBY_TreeChopWorkSpeed>0.60</VBY_TreeChopWorkSpeed>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  More Melee Weapons!  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>More Melee Weapons!</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationReplace">					
+				<xpath>Defs/ThingDef[defName = "Gnm_Melee_StoneAxe"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+				<value>  
+					  <VBY_TreeChopWorkSpeed>0.10</VBY_TreeChopWorkSpeed>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "Gnm_Melee_HeavyStoneAxe"]/equippedStatOffsets</xpath>					
+				<value>  
+					  <VBY_TreeChopWorkSpeed>0.15</VBY_TreeChopWorkSpeed>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Industrial Melee Weaponry  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Industrial Melee Weaponry</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "IMW_Chainsaw"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.60</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Industrial Melee  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Industrial Melee</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "IM_MeleeWeapon_ChainSword"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.60</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "IM_MeleeWeapon_ImpactBlade"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.20</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "IM_MeleeWeapon_HeaterSaw"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.33</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "IM_MeleeWeapon_ImpactAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.25</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Norbal Viking Program (Continued)  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Norbal Viking Program (Continued)</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "NorbalMeleeWeapon_Ax"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.15</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "NorbalMeleeWeapon_Bigax"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.30</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Simply More Melee (Continued)  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Simply More Melee (Continued)</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "SMM_Fireaxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.22</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "SMM_Hatchet"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.15</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Taki's Random Stuff (Continued)  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Taki's Random Stuff (Continued)</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "MeleeWeapon_StoneAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.10</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Thrumbo Horn Melee Weapons  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Thrumbo Horn Melee Weapons</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "MeleeWeapon_ThrumbAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.33</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Vanilla Factions Expanded - Settlers  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Vanilla Factions Expanded - Settlers</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "VFES_Tomahawk"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.12</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Vanilla Factions Expanded - Vikings  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Vanilla Factions Expanded - Vikings</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationConditional">
+			  <xpath>Defs/ThingDef[defName = "VFE_MeleeWeapon_BeardedAxe"]/equippedStatOffsets</xpath>
+			  <nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VFE_MeleeWeapon_BeardedAxe"]</xpath>
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.13</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+				</value>
+			  </nomatch>
+			  <match Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VFE_MeleeWeapon_BeardedAxe"]/equippedStatOffsets</xpath>
+				<value>
+				  <VBY_TreeChopWorkSpeed>0.13</VBY_TreeChopWorkSpeed>
+				</value>
+			  </match>
+			</li>
+			<li Class="PatchOperationConditional">
+			  <xpath>Defs/ThingDef[defName = "VFE_MeleeWeapon_DaneAxe"]/equippedStatOffsets</xpath>
+			  <nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VFE_MeleeWeapon_DaneAxe"]</xpath>
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.28</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+				</value>
+			  </nomatch>
+			  <match Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VFE_MeleeWeapon_DaneAxe"]/equippedStatOffsets</xpath>
+				<value>
+				  <VBY_TreeChopWorkSpeed>0.28</VBY_TreeChopWorkSpeed>
+				</value>
+			  </match>
+			</li>
+			<li Class="PatchOperationConditional">
+			  <xpath>Defs/ThingDef[defName = "VFEV_CryptoHeavyAxe"]/equippedStatOffsets</xpath>
+			  <nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VFEV_CryptoHeavyAxe"]</xpath>
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.33</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+				</value>
+			  </nomatch>
+			  <match Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VFEV_CryptoHeavyAxe"]/equippedStatOffsets</xpath>
+				<value>
+				  <VBY_TreeChopWorkSpeed>0.33</VBY_TreeChopWorkSpeed>
+				</value>
+			  </match>
+			</li>
+			<li Class="PatchOperationConditional">
+			  <xpath>Defs/ThingDef[defName = "VFEV_CryptoLightAxe"]/equippedStatOffsets</xpath>
+			  <nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VFEV_CryptoLightAxe"]</xpath>
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.18</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+				</value>
+			  </nomatch>
+			  <match Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VFEV_CryptoLightAxe"]/equippedStatOffsets</xpath>
+				<value>
+				  <VBY_TreeChopWorkSpeed>0.18</VBY_TreeChopWorkSpeed>
+				</value>
+			  </match>
+			</li>
+			<!--	
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "VFE_MeleeWeapon_BeardedAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.13</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "VFE_MeleeWeapon_DaneAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.28</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "VFEV_CryptoHeavyAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.33</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "VFEV_CryptoLightAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.18</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			-->
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Kit's Roman Weapons  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Kit's Roman Weapons</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "KIT_MeleeWeapon_Dolabra"]/equippedStatOffsets</xpath>
+			   <value>  
+					  <VBY_TreeChopWorkSpeed>0.22</VBY_TreeChopWorkSpeed>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Medieval Overhaul  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Medieval Overhaul</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationReplace">					
+				<xpath>Defs/ThingDef[defName = "DankPyon_MeleeWeapon_Hatchet"]/equippedStatOffsets</xpath>
+			   <value>
+				<equippedStatOffsets>  
+					<VBY_TreeChopWorkSpeed>0.15</VBY_TreeChopWorkSpeed>
+				</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationReplace">					
+				<xpath>Defs/ThingDef[defName = "DankPyon_MeleeWeapon_Handaxe"]/equippedStatOffsets</xpath>
+			   <value>
+				<equippedStatOffsets>  
+					<VBY_TreeChopWorkSpeed>0.20</VBY_TreeChopWorkSpeed>
+				</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "DankPyon_MeleeWeapon_FightingAxe"]</xpath>
+			   <value>
+				<equippedStatOffsets>  
+					<VBY_TreeChopWorkSpeed>0.18</VBY_TreeChopWorkSpeed>
+				</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationReplace">					
+				<xpath>Defs/ThingDef[defName = "DankPyon_MeleeWeapon_WoodcuttersAxe"]/equippedStatOffsets</xpath>
+			   <value>
+				<equippedStatOffsets>  
+					<VBY_TreeChopWorkSpeed>0.28</VBY_TreeChopWorkSpeed>
+				</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "DankPyon_MeleeWeapon_Greataxe"]</xpath>
+			   <value>
+				<equippedStatOffsets>  
+					<VBY_TreeChopWorkSpeed>0.33</VBY_TreeChopWorkSpeed>
+				</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Vanilla Weapons Expanded  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Vanilla Weapons Expanded</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationReplace">					
+				<xpath>Defs/ThingDef[defName = "VWE_MeleeWeapon_Axe"]/equippedStatOffsets</xpath>
+			   <value>
+				<equippedStatOffsets>  
+					<VBY_TreeChopWorkSpeed>0.10</VBY_TreeChopWorkSpeed>
+				</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  [RH2] Rimmu-Nation² - Weapons  ====================  --> <!-- Credit Quz -->
+	
+  <Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>[RH2] Rimmu-Nation² - Weapons</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "RHMelee_ECHO_Chainsaw"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.6</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li><!-- not adding Machetes for chopping trees 
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName="RNMeleeWeapon_Spetsnaz_Machete" or defName="RNMeleeWeapon_TOPS_Machete" or defName="RNMeleeWeapon_GerberGator_Machete"  or defName="RNMeleeWeapon_Kukri_Machete"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.05</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+				<li Class="PatchOperationRemove">					
+					<xpath>Defs/ThingDef[defName="RNMeleeWeapon_Spetsnaz_Machete" or defName = "RNMeleeWeapon_TOPS_Machete" or defName="RNMeleeWeapon_GerberGator_Machete" or defName="RNMeleeWeapon_Kukri_Machete"]/equippedStatOffsets/PlantHarvestYield</xpath>					
+					
+				</li>-->
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName="RNMeleeWeapon_USMC_Tomahawk" or defName="RNMeleeWeapon_Gerber_Tomahawk" or defName="RNMeleeWeapon_Fire_Axe" or defName="RNMeleeWeapon_Felling_Axe"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.30</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName="RNMeleeWeapon_Roughneck_Handaxe" or defName="RNMeleeWeapon_GerberSurvival_Axe"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.20</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Fort's Firefighter gadget  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>Fort's Firefighter gadget</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "MeleeWeapon_FireAxe"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.28</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  YeetBlades  ====================  -->
+  
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+        <li>YeetBlades</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "YeetBlade_Tomahawk"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.12</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "YeetBlade_Francisca"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.16</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+			<li Class="PatchOperationAdd">					
+				<xpath>Defs/ThingDef[defName = "YeetBlade_TomahawkTactical"]</xpath>					
+				<value>  
+					<equippedStatOffsets>
+					  <VBY_TreeChopWorkSpeed>0.18</VBY_TreeChopWorkSpeed>
+					</equippedStatOffsets>
+			   </value>
+			</li>
+		</operations>   
+    </match>
+  </Operation>
+
+	<!-- ============================  Edo Themed Expansion  ====================  -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Edo Themed Expansion</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "HS_BasicMasakari"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.15</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Zel's Tools  ====================  -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Zel's Tools</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "MeleeWeapon_LumberAxe"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.25</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Melee Weapons Extended  ====================  -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Melee Weapons Extended</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationAdd">					
+					<xpath>Defs/ThingDef[defName = "MeleeWeapon_BSP_Chainsaw"]</xpath>					
+					<value>
+						<equippedStatOffsets>  
+							<VBY_TreeChopWorkSpeed>0.60</VBY_TreeChopWorkSpeed>
+						</equippedStatOffsets>
+				   </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Gimmicks (Continued)  ====================  -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Gimmicks (Continued)</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "Tool_Skill_Saw"]/equippedStatOffsets</xpath>					
+					<value>
+						<equippedStatOffsets>  
+							<VBY_TreeChopWorkSpeed>0.05</VBY_TreeChopWorkSpeed>
+							<StonecuttingSpeed>0.25</StonecuttingSpeed>
+							<SculptingSpeed>0.1</SculptingSpeed>
+							<ButcheryMechanoidSpeed>0.25</ButcheryMechanoidSpeed>
+						</equippedStatOffsets>
+				   </value>
+				</li>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "Tool_Saw"]/equippedStatOffsets</xpath>					
+					<value>
+						<equippedStatOffsets>  
+							<VBY_TreeChopWorkSpeed>0.28</VBY_TreeChopWorkSpeed>
+						</equippedStatOffsets>
+				   </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Right Tool For The Job (Continued)  ====================  -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Right Tool For The Job (Continued)</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "RTFTJ_HandAxe"]/equippedStatOffsets</xpath>					
+					<value>
+						<equippedStatOffsets>  
+							<VBY_TreeChopWorkSpeed>0.3</VBY_TreeChopWorkSpeed>
+						</equippedStatOffsets>
+				   </value>
+				</li>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "RTFTJ_Chainsaw"]/equippedStatOffsets</xpath>					
+					<value>
+						<equippedStatOffsets>  
+							<VBY_TreeChopWorkSpeed>0.6</VBY_TreeChopWorkSpeed>
+						</equippedStatOffsets>
+				   </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Tools O' Plenty  ====================  -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Tools O' Plenty</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "Primitive_Axe"]/equippedStatOffsets</xpath>					
+					<value>
+						<equippedStatOffsets>  
+							<VBY_TreeChopWorkSpeed>0.15</VBY_TreeChopWorkSpeed>
+						</equippedStatOffsets>
+				   </value>
+				</li>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "Axe"]/equippedStatOffsets</xpath>					
+					<value>
+						<equippedStatOffsets>  
+							<VBY_TreeChopWorkSpeed>0.3</VBY_TreeChopWorkSpeed>
+						</equippedStatOffsets>
+				   </value>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+
+	<!-- ============================  Axe and Pick Tools  ====================  -->
+	
+	<Operation Class="PatchOperationFindMod">
+        <mods>
+		  <li>Axe and Pick Tools</li>
+        </mods>
+			<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "MeleeWeapon_WTchain"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.6</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+				<li Class="PatchOperationReplace">					
+					<xpath>Defs/ThingDef[defName = "MeleeWeapon_WTaxe"]/equippedStatOffsets/PlantWorkSpeed</xpath>					
+					<value>  
+						<VBY_TreeChopWorkSpeed>0.3</VBY_TreeChopWorkSpeed>
+				   </value>
+				</li>
+				<li Class="PatchOperationRemove">					
+					<xpath>Defs/StatDef[defName = "PlantWorkSpeed"]/parts/li[@Class="StatPart_QualitySpecificTools"] </xpath>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+	
+</Patch>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+<Operation Class="PatchOperationSequence">
+	
+  <operations>
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs/BiomeDef[defName = "BorealForest"]/wildPlants</xpath>
+				<value>
+				<Plant_MHChillshroom>0.2</Plant_MHChillshroom>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.05</Plant_AdamantSeed>
+				<Plant_MightSeed>0.05</Plant_MightSeed>
+				<Plant_Nullberry>0.01</Plant_Nullberry>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/BiomeDef[defName = "Tundra"]/wildPlants</xpath>
+				<value>
+				<Plant_MHChillshroom>0.1</Plant_MHChillshroom>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/BiomeDef[defName = "ColdBog"]/wildPlants</xpath>
+				<value>
+				<Plant_MHChillshroom>0.05</Plant_MHChillshroom>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.05</Plant_AdamantSeed>
+				<Plant_MightSeed>0.05</Plant_MightSeed>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/BiomeDef[defName = "TemperateForest"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.08</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				<Plant_Nullberry>0.01</Plant_Nullberry>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/BiomeDef[defName = "AridShrubland"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				<Plant_Nullberry>0.01</Plant_Nullberry>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/BiomeDef[defName = "TemperateSwamp"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				</value>
+			</li>
+  
+  <li Class="PatchOperationAdd">
+				<xpath>Defs/BiomeDef[defName = "TropicalSwamp"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				<Plant_Nullberry>0.01</Plant_Nullberry>
+				</value>
+			</li>
+  
+  <li Class="PatchOperationAdd">
+				<xpath>Defs/BiomeDef[defName = "TropicalRainforest"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				<Plant_Nullberry>0.01</Plant_Nullberry>
+				</value>
+			</li>
+			
+			  <li Class="PatchOperationAdd" MayRequire="DankPyon.Medieval.Overhaul">
+				<xpath>Defs/BiomeDef[defName = "DankPyon_AncientForest"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				<Plant_Nullberry>0.01</Plant_Nullberry>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd" MayRequire="DankPyon.Medieval.Overhaul">
+				<xpath>Defs/BiomeDef[defName = "DankPyon_DarkForest"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				<Plant_Nullberry>0.01</Plant_Nullberry>
+				</value>
+			</li>
+<li Class="PatchOperationAdd" MayRequire="sarg.alphabiomes">
+				<xpath>Defs/BiomeDef[defName = "AB_MycoticJungle"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.3</Plant_MHBlueMushroom>
+				<Plant_MHChillshroom>0.3</Plant_MHChillshroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				<Plant_Nullberry>0.01</Plant_Nullberry>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd" MayRequire="sarg.alphabiomes">
+				<xpath>Defs/BiomeDef[defName = "AB_RockyCrags"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd" MayRequire="sarg.alphabiomes">
+				<xpath>Defs/BiomeDef[defName = "AB_FeraliskInfestedJungle"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				<Plant_Nullberry>0.01</Plant_Nullberry>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd" MayRequire="sarg.alphabiomes">
+				<xpath>Defs/BiomeDef[defName = "AB_MiasmicMangrove"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				<Plant_Nullberry>0.01</Plant_Nullberry>
+				</value>
+			</li>			
+			<li Class="PatchOperationAdd" MayRequire="sarg.alphabiomes">
+				<xpath>Defs/BiomeDef[defName = "AB_GallatrossGraveyard"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				<Plant_Nullberry>0.01</Plant_Nullberry>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd" MayRequire="sarg.alphabiomes">
+				<xpath>Defs/BiomeDef[defName = "AB_IdyllicMeadows"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				<Plant_Nullberry>0.02</Plant_Nullberry>
+				</value>
+			</li>			
+			<li Class="PatchOperationAdd" MayRequire="zylle.MoreVanillaBiomes">
+				<xpath>Defs/BiomeDef[defName = "ZBiome_AlpineMeadow"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.08</Plant_AdamantSeed>
+				<Plant_MightSeed>0.08</Plant_MightSeed>
+				<Plant_Nullberry>0.01</Plant_Nullberry>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd" MayRequire="zylle.MoreVanillaBiomes">
+				<xpath>Defs/BiomeDef[defName = "ZBiome_CloudForest"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.05</Plant_AdamantSeed>
+				<Plant_MightSeed>0.05</Plant_MightSeed>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd" MayRequire="zylle.MoreVanillaBiomes">
+				<xpath>Defs/BiomeDef[defName = "ZBiome_Grasslands"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.05</Plant_AdamantSeed>
+				<Plant_MightSeed>0.05</Plant_MightSeed>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd" MayRequire="zylle.MoreVanillaBiomes">
+				<xpath>Defs/BiomeDef[defName = "ZBiome_Marsh"]/wildPlants</xpath>
+				<value>
+				<Plant_MHBlueMushroom>0.05</Plant_MHBlueMushroom>
+				<Plant_AdamantSeed>0.05</Plant_AdamantSeed>
+				<Plant_MightSeed>0.05</Plant_MightSeed>
+				</value>
+			</li>
+  </operations>
+</Operation>		
+	
+</Patch>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+<!-- Couch -->
+<CommandThingSetPatientsLabel>Définir les patients</CommandThingSetPatientsLabel>
+<CommandBedSetPatientsDesc>Affecte ce divan à des colons spécifiques. Si personne n'est affecté, tout le monde peut l'utiliser.</CommandBedSetPatientsDesc>
+<NeedsChair>Nécessite une chaise à proximité pour être fonctionnelle.</NeedsChair>
+
+<!-- Patient -->
+<ReceiveTherapyReport>Discute avec le thérapeute.</ReceiveTherapyReport>
+<CounseledTooltip>Séance de thérapie ({0})</CounseledTooltip>
+
+
+</LanguageData>

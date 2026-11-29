@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_Carapace</defName>
+    <label>silver dragon carapace</label>
+    <hitPoints>155</hitPoints>
+    <skinCovered>false</skinCovered>
+    <solid>false</solid>
+    <bleedRate>0.22</bleedRate>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_Skull</defName>
+    <label>falcon dragon skull</label>
+    <hitPoints>140</hitPoints>
+    <skinCovered>false</skinCovered>
+    <solid>false</solid>
+    <bleedRate>0.24</bleedRate>
+    <tags>
+      <li>EatingSource</li>
+    </tags>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_Crest</defName>
+    <label>cranial exhaust crest</label>
+    <hitPoints>26</hitPoints>
+    <skinCovered>false</skinCovered>
+    <solid>true</solid>
+    <bleedRate>0.00</bleedRate>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_DragonOrgan</defName>
+    <label>dragon-energy intake organ</label>
+    <hitPoints>150</hitPoints>
+    <skinCovered>false</skinCovered>
+    <solid>false</solid>
+    <bleedRate>0.30</bleedRate>
+    <tags>
+      <li>BreathingSource</li>
+    </tags>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_Foreleg</defName>
+    <label>dragon forelimb</label>
+    <hitPoints>140</hitPoints>
+    <skinCovered>false</skinCovered>
+    <solid>false</solid>
+    <bleedRate>0.30</bleedRate>
+    <tags>
+      <li>MovingLimbCore</li>
+    </tags>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_ForeTalon</defName>
+    <label>forelimb talon</label>
+    <hitPoints>42</hitPoints>
+    <skinCovered>false</skinCovered>
+    <solid>false</solid>
+    <bleedRate>0.20</bleedRate>
+    <frostbiteVulnerability>0.02</frostbiteVulnerability>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_Hindleg</defName>
+    <label>dragon hindleg</label>
+    <hitPoints>145</hitPoints>
+    <skinCovered>false</skinCovered>
+    <solid>false</solid>
+    <bleedRate>0.32</bleedRate>
+    <tags>
+      <li>MovingLimbCore</li>
+    </tags>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_HindTalon</defName>
+    <label>hind talon</label>
+    <hitPoints>110</hitPoints>
+    <skinCovered>false</skinCovered>
+    <solid>false</solid>
+    <bleedRate>0.22</bleedRate>
+    <frostbiteVulnerability>0.02</frostbiteVulnerability>
+    <tags>
+      <li>MovingLimbSegment</li>
+    </tags>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_WingArm</defName>
+    <label>jet-wing arm</label>
+    <hitPoints>135</hitPoints>
+    <skinCovered>false</skinCovered>
+    <solid>false</solid>
+    <bleedRate>0.28</bleedRate>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_WingProw</defName>
+    <label>spearhead wrist cowl</label>
+    <hitPoints>58</hitPoints>
+    <skinCovered>false</skinCovered>
+    <solid>true</solid>
+    <bleedRate>0.00</bleedRate>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_JetLance</defName>
+    <label>jet-lance wing blade</label>
+    <hitPoints>30</hitPoints>
+    <skinCovered>false</skinCovered>
+    <solid>false</solid>
+    <bleedRate>0.20</bleedRate>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_TailSpear</defName>
+    <label>trident tail-spear</label>
+    <hitPoints>36</hitPoints>
+    <skinCovered>false</skinCovered>
+    <solid>false</solid>
+    <bleedRate>0.20</bleedRate>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_Eye</defName>
+    <label>elder dragon cyan eye</label>
+    <hitPoints>32</hitPoints>
+    <delicate>false</delicate>
+    <skinCovered>false</skinCovered>
+    <socketed>true</socketed>
+    <bleedRate>0.08</bleedRate>
+    <tags>
+      <li>SightSource</li>
+    </tags>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_Brain</defName>
+    <label>elder dragon brain</label>
+    <hitPoints>95</hitPoints>
+    <permanentInjuryChanceFactor>9999999</permanentInjuryChanceFactor>
+    <delicate>true</delicate>
+    <skinCovered>false</skinCovered>
+    <bleedRate>0.25</bleedRate>
+    <canSuggestAmputation>false</canSuggestAmputation>
+    <tags>
+      <li>ConsciousnessSource</li>
+    </tags>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_Heart</defName>
+    <label>elder dragon heart</label>
+    <hitPoints>100</hitPoints>
+    <skinCovered>false</skinCovered>
+    <bleedRate>0.80</bleedRate>
+    <canSuggestAmputation>false</canSuggestAmputation>
+    <tags>
+      <li>BloodPumpingSource</li>
+    </tags>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_Lung</defName>
+    <label>elder dragon intake lung</label>
+    <hitPoints>85</hitPoints>
+    <skinCovered>false</skinCovered>
+    <bleedRate>0.30</bleedRate>
+    <canSuggestAmputation>false</canSuggestAmputation>
+    <tags>
+      <li>BreathingSource</li>
+    </tags>
+  </BodyPartDef>
+  <BodyPartDef>
+    <defName>GCF_Part_Valstrax_Stomach</defName>
+    <label>elder dragon stomach</label>
+    <hitPoints>85</hitPoints>
+    <skinCovered>false</skinCovered>
+    <bleedRate>0.25</bleedRate>
+    <canSuggestAmputation>false</canSuggestAmputation>
+    <tags>
+      <li>MetabolismSource</li>
+    </tags>
+  </BodyPartDef>
+
+  <BodyDef>
+    <defName>GCF_Body_Valstrax</defName>
+    <label>Valstrax comet elder dragon</label>
+    <corePart>
+      <def>GCF_Part_Valstrax_Carapace</def>
+      <customLabel>thorax core</customLabel>
+      <height>Middle</height>
+      <depth>Outside</depth>
+      <parts>
+        <li>
+          <def>GCF_Part_Valstrax_Heart</def>
+          <coverage>0.03</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>GCF_Part_Valstrax_Lung</def>
+          <customLabel>left intake lung</customLabel>
+          <coverage>0.02</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>GCF_Part_Valstrax_Lung</def>
+          <customLabel>right intake lung</customLabel>
+          <coverage>0.02</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>GCF_Part_Valstrax_DragonOrgan</def>
+          <customLabel>chest dragon-energy intake</customLabel>
+          <coverage>0.05</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>GCF_Part_Valstrax_Stomach</def>
+          <coverage>0.02</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>GCF_Part_Valstrax_Carapace</def>
+          <customLabel>neck base</customLabel>
+          <coverage>0.09</coverage>
+          <depth>Outside</depth>
+          <parts>
+            <li>
+              <def>GCF_Part_Valstrax_Carapace</def>
+              <customLabel>mid neck</customLabel>
+              <coverage>0.62</coverage>
+              <depth>Outside</depth>
+              <parts>
+                <li>
+                  <def>GCF_Part_Valstrax_Carapace</def>
+                  <customLabel>upper neck</customLabel>
+                  <coverage>0.62</coverage>
+                  <depth>Outside</depth>
+                  <parts>
+                    <li>
+                      <def>GCF_Part_Valstrax_Skull</def>
+                      <customLabel>falcon skull</customLabel>
+                      <coverage>0.64</coverage>
+                      <depth>Outside</depth>
+                      <parts>
+                        <li>
+                          <def>GCF_Part_Valstrax_Brain</def>
+                          <coverage>0.07</coverage>
+                          <depth>Inside</depth>
+                        </li>
+                        <li>
+                          <def>GCF_Part_Valstrax_Eye</def>
+                          <customLabel>left cyan eye</customLabel>
+                          <coverage>0.04</coverage>
+                          <depth>Outside</depth>
+                        </li>
+                        <li>
+                          <def>GCF_Part_Valstrax_Eye</def>
+                          <customLabel>right cyan eye</customLabel>
+                          <coverage>0.04</coverage>
+                          <depth>Outside</depth>
+                        </li>
+                        <li>
+                          <def>GCF_Part_Valstrax_Crest</def>
+                          <customLabel>left cranial crest</customLabel>
+                          <coverage>0.18</coverage>
+                          <depth>Outside</depth>
+                        </li>
+                        <li>
+                          <def>GCF_Part_Valstrax_Crest</def>
+                          <customLabel>right cranial crest</customLabel>
+                          <coverage>0.18</coverage>
+                          <depth>Outside</depth>
+                        </li>
+                      </parts>
+                    </li>
+                  </parts>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>GCF_Part_Valstrax_Carapace</def>
+          <customLabel>rear thorax</customLabel>
+          <coverage>0.16</coverage>
+          <depth>Outside</depth>
+          <parts>
+            <li>
+              <def>GCF_Part_Valstrax_Carapace</def>
+              <customLabel>lumbar spine</customLabel>
+              <coverage>0.68</coverage>
+              <depth>Outside</depth>
+              <parts>
+                <li>
+                  <def>GCF_Part_Valstrax_Carapace</def>
+                  <customLabel>pelvic girdle</customLabel>
+                  <coverage>0.70</coverage>
+                  <depth>Outside</depth>
+                  <parts>
+                    <li>
+                      <def>GCF_Part_Valstrax_Carapace</def>
+                      <customLabel>sacral plate</customLabel>
+                      <coverage>0.24</coverage>
+                      <depth>Outside</depth>
+                      <parts>
+                        <li>
+                          <def>GCF_Part_Valstrax_Carapace</def>
+                          <customLabel>tail segment 1</customLabel>
+                          <coverage>0.66</coverage>
+                          <depth>Outside</depth>
+                          <parts>
+                            <li>
+                              <def>GCF_Part_Valstrax_Carapace</def>
+                              <customLabel>tail segment 2</customLabel>
+                              <coverage>0.68</coverage>
+                              <depth>Outside</depth>
+                              <parts>
+                                <li>
+                                  <def>GCF_Part_Valstrax_Carapace</def>
+                                  <customLabel>tail segment 3</customLabel>
+                                  <coverage>0.68</coverage>
+                                  <depth>Outside</depth>
+                                  <parts>
+                                    <li>
+                                      <def>GCF_Part_Valstrax_Carapace</def>
+                                      <customLabel>tail segment 4</customLabel>
+                                      <coverage>0.68</coverage>
+                                      <depth>Outside</depth>
+                                      <parts>
+                                        <li>
+                                          <def>GCF_Part_Valstrax_Carapace</def>
+                                          <customLabel>tail segment 5</customLabel>
+                                          <coverage>0.68</coverage>
+                                          <depth>Outside</depth>
+                                          <parts>
+                                            <li>
+                                              <def>GCF_Part_Valstrax_TailSpear</def>
+                                              <customLabel>tail spear base</customLabel>
+                                              <coverage>0.70</coverage>
+                                              <depth>Outside</depth>
+                                              <parts>
+                                                <li>
+                                                  <def>GCF_Part_Valstrax_TailSpear</def>
+                                                  <customLabel>trident tail spear</customLabel>
+                                                  <coverage>0.72</coverage>
+                                                  <depth>Outside</depth>
+                                                </li>
+                                              </parts>
+                                            </li>
+                                          </parts>
+                                        </li>
+                                      </parts>
+                                    </li>
+                                  </parts>
+                                </li>
+                              </parts>
+                            </li>
+                          </parts>
+                        </li>
+                      </parts>
+                    </li>
+                    <li>
+                      <def>GCF_Part_Valstrax_Hindleg</def>
+                      <customLabel>left thigh</customLabel>
+                      <coverage>0.22</coverage>
+                      <depth>Outside</depth>
+                      <parts>
+                        <li>
+                          <def>GCF_Part_Valstrax_Hindleg</def>
+                          <customLabel>left shin</customLabel>
+                          <coverage>0.62</coverage>
+                          <depth>Outside</depth>
+                          <parts>
+                            <li>
+                              <def>GCF_Part_Valstrax_Hindleg</def>
+                              <customLabel>left ankle</customLabel>
+                              <coverage>0.62</coverage>
+                              <depth>Outside</depth>
+                              <parts>
+                                <li>
+                                  <def>GCF_Part_Valstrax_HindTalon</def>
+                                  <customLabel>left hind paw</customLabel>
+                                  <coverage>0.62</coverage>
+                                  <depth>Outside</depth>
+                                </li>
+                              </parts>
+                            </li>
+                          </parts>
+                        </li>
+                      </parts>
+                    </li>
+                    <li>
+                      <def>GCF_Part_Valstrax_Hindleg</def>
+                      <customLabel>right thigh</customLabel>
+                      <coverage>0.22</coverage>
+                      <depth>Outside</depth>
+                      <parts>
+                        <li>
+                          <def>GCF_Part_Valstrax_Hindleg</def>
+                          <customLabel>right shin</customLabel>
+                          <coverage>0.62</coverage>
+                          <depth>Outside</depth>
+                          <parts>
+                            <li>
+                              <def>GCF_Part_Valstrax_Hindleg</def>
+                              <customLabel>right ankle</customLabel>
+                              <coverage>0.62</coverage>
+                              <depth>Outside</depth>
+                              <parts>
+                                <li>
+                                  <def>GCF_Part_Valstrax_HindTalon</def>
+                                  <customLabel>right hind paw</customLabel>
+                                  <coverage>0.62</coverage>
+                                  <depth>Outside</depth>
+                                </li>
+                              </parts>
+                            </li>
+                          </parts>
+                        </li>
+                      </parts>
+                    </li>
+                  </parts>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>GCF_Part_Valstrax_Foreleg</def>
+          <customLabel>left upper foreleg</customLabel>
+          <coverage>0.08</coverage>
+          <depth>Outside</depth>
+          <parts>
+            <li>
+              <def>GCF_Part_Valstrax_Foreleg</def>
+              <customLabel>left forearm</customLabel>
+              <coverage>0.62</coverage>
+              <depth>Outside</depth>
+              <parts>
+                <li>
+                  <def>GCF_Part_Valstrax_ForeTalon</def>
+                  <customLabel>left forepaw</customLabel>
+                  <coverage>0.62</coverage>
+                  <depth>Outside</depth>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>GCF_Part_Valstrax_Foreleg</def>
+          <customLabel>right upper foreleg</customLabel>
+          <coverage>0.08</coverage>
+          <depth>Outside</depth>
+          <parts>
+            <li>
+              <def>GCF_Part_Valstrax_Foreleg</def>
+              <customLabel>right forearm</customLabel>
+              <coverage>0.62</coverage>
+              <depth>Outside</depth>
+              <parts>
+                <li>
+                  <def>GCF_Part_Valstrax_ForeTalon</def>
+                  <customLabel>right forepaw</customLabel>
+                  <coverage>0.62</coverage>
+                  <depth>Outside</depth>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>GCF_Part_Valstrax_WingArm</def>
+          <customLabel>left wing shoulder</customLabel>
+          <coverage>0.12</coverage>
+          <depth>Outside</depth>
+          <parts>
+            <li>
+              <def>GCF_Part_Valstrax_WingArm</def>
+              <customLabel>left wing humerus</customLabel>
+              <coverage>0.68</coverage>
+              <depth>Outside</depth>
+              <parts>
+                <li>
+                  <def>GCF_Part_Valstrax_WingArm</def>
+                  <customLabel>left wing forearm</customLabel>
+                  <coverage>0.68</coverage>
+                  <depth>Outside</depth>
+                  <parts>
+                    <li>
+                      <def>GCF_Part_Valstrax_WingProw</def>
+                      <customLabel>left spearhead wrist cowl</customLabel>
+                      <coverage>0.20</coverage>
+                      <depth>Outside</depth>
+                    </li>
+                    <li>
+                      <def>GCF_Part_Valstrax_JetLance</def>
+                      <customLabel>left outer jet lance</customLabel>
+                      <coverage>0.20</coverage>
+                      <depth>Outside</depth>
+                    </li>
+                    <li>
+                      <def>GCF_Part_Valstrax_JetLance</def>
+                      <customLabel>left middle jet lance</customLabel>
+                      <coverage>0.20</coverage>
+                      <depth>Outside</depth>
+                    </li>
+                    <li>
+                      <def>GCF_Part_Valstrax_JetLance</def>
+                      <customLabel>left inner jet lance</customLabel>
+                      <coverage>0.20</coverage>
+                      <depth>Outside</depth>
+                    </li>
+                  </parts>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>GCF_Part_Valstrax_WingArm</def>
+          <customLabel>right wing shoulder</customLabel>
+          <coverage>0.12</coverage>
+          <depth>Outside</depth>
+          <parts>
+            <li>
+              <def>GCF_Part_Valstrax_WingArm</def>
+              <customLabel>right wing humerus</customLabel>
+              <coverage>0.68</coverage>
+              <depth>Outside</depth>
+              <parts>
+                <li>
+                  <def>GCF_Part_Valstrax_WingArm</def>
+                  <customLabel>right wing forearm</customLabel>
+                  <coverage>0.68</coverage>
+                  <depth>Outside</depth>
+                  <parts>
+                    <li>
+                      <def>GCF_Part_Valstrax_WingProw</def>
+                      <customLabel>right spearhead wrist cowl</customLabel>
+                      <coverage>0.20</coverage>
+                      <depth>Outside</depth>
+                    </li>
+                    <li>
+                      <def>GCF_Part_Valstrax_JetLance</def>
+                      <customLabel>right outer jet lance</customLabel>
+                      <coverage>0.20</coverage>
+                      <depth>Outside</depth>
+                    </li>
+                    <li>
+                      <def>GCF_Part_Valstrax_JetLance</def>
+                      <customLabel>right middle jet lance</customLabel>
+                      <coverage>0.20</coverage>
+                      <depth>Outside</depth>
+                    </li>
+                    <li>
+                      <def>GCF_Part_Valstrax_JetLance</def>
+                      <customLabel>right inner jet lance</customLabel>
+                      <coverage>0.20</coverage>
+                      <depth>Outside</depth>
+                    </li>
+                  </parts>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+      </parts>
+    </corePart>
+  </BodyDef>
+</Defs>

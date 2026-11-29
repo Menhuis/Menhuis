@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <GiantCreatureFramework.GiantCreatureDef>
+    <defName>GCF_Creature_Valstrax</defName>
+    <label>Valstrax</label>
+    <raceDef>GCF_Valstrax</raceDef>
+    <pawnKindDef>GCF_Valstrax</pawnKindDef>
+    <rigDef>GCF_Rig_Valstrax</rigDef>
+    <blockCrossWallTargetLock>true</blockCrossWallTargetLock>
+    <entryAnimation>
+      <enabled>true</enabled>
+      <autoTriggerOnLiveMapSpawn>true</autoTriggerOnLiveMapSpawn>
+      <triggerForPlayerFaction>false</triggerForPlayerFaction>
+      <style>SupersonicComet</style>
+      <landingZone>ColonyOutskirtsEdge</landingZone>
+      <approachAnim>GCF_Anim_Valstrax_EntryApproach</approachAnim>
+      <maneuverAnim>GCF_Anim_Valstrax_EntryManeuver</maneuverAnim>
+      <circleAnim>GCF_Anim_Valstrax_EntryCircle</circleAnim>
+      <diveAnim>GCF_Anim_Valstrax_EntryDive</diveAnim>
+      <flareLandAnim>GCF_Anim_Valstrax_Land</flareLandAnim>
+      <durationTicks>210</durationTicks>
+      <flareDurationTicks>11</flareDurationTicks>
+      <postLandWingFoldTicks>26</postLandWingFoldTicks>
+      <postLandTakeoffLockoutTicks>300</postLandTakeoffLockoutTicks>
+      <startOffsetCells>42</startOffsetCells>
+      <startAltitudeCells>24</startAltitudeCells>
+      <minDistanceFromColony>46</minDistanceFromColony>
+      <minEdgeMarginCells>6</minEdgeMarginCells>
+      <maxEdgeBandDepthCells>26</maxEdgeBandDepthCells>
+      <landingDustScale>4.6</landingDustScale>
+      <landingCameraShake>0.68</landingCameraShake>
+      <cometTint>(0.96, 0.10, 0.18, 0.96)</cometTint>
+      <approachSoundDef>GCF_Sound_Valstrax_CometLiftoff</approachSoundDef>
+      <approachSoundTicksBeforeImpact>210</approachSoundTicksBeforeImpact>
+      <landingSoundDef>GCF_Sound_Valstrax_CometImpact</landingSoundDef>
+    </entryAnimation>
+  </GiantCreatureFramework.GiantCreatureDef>
+</Defs>

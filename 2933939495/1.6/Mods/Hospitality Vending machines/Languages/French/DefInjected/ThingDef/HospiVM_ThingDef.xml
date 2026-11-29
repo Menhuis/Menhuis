@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: medieval vending machine -->
+<MedievalVendingMachine.label>étalage médiéval</MedievalVendingMachine.label>
+<!-- EN: A vending machine for guests that requires no power. -->
+<MedievalVendingMachine.description>Un distributeur automatique médiéval pour les invités et qui ne nécessite pas d'alimentation électrique.</MedievalVendingMachine.description>
+
+<!-- EN: vending machine -->
+<VendingMachine.label>distributeur automatique</VendingMachine.label>
+<!-- EN: A standard vending machine for guests. -->
+<VendingMachine.description>Un distributeur automatique standard pour les invités.</VendingMachine.description>
+
+
+</LanguageData>

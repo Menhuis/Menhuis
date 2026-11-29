@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Dubs Bad Hygiene</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Normal</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="primitive_fridge"]/comps/li[@Class="CompProperties_Refuelable"]</xpath>
+          <value>
+            <li Class="CompProperties_Refuelable">
+              <compClass>DubsBadHygiene.CompWaterFillable</compClass>
+              <fuelConsumptionRate>10.0</fuelConsumptionRate>
+              <fuelCapacity>50.0</fuelCapacity>
+              <fuelFilter></fuelFilter>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="primitive_doublerefrigerator"]/comps/li[@Class="CompProperties_Refuelable"]</xpath>
+          <value>
+            <li Class="CompProperties_Refuelable">
+              <compClass>DubsBadHygiene.CompWaterFillable</compClass>
+              <fuelConsumptionRate>10.0</fuelConsumptionRate>
+              <fuelCapacity>100.0</fuelCapacity>
+              <fuelFilter></fuelFilter>
+            </li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

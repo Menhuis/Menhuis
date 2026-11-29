@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SitePartDef>
+    <defName>GCF_SitePart_RuinedPinnacle</defName>
+    <label>Ruined Pinnacle</label>
+    <description>A craggy mountain peak piercing the sea of clouds, strewn with weathered ancient ruins.</description>
+    <workerClass>GiantCreatureFramework.SitePartWorker_RuinedPinnacle</workerClass>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>World/WorldObjects/Expanding/Sites/Manhunters</expandingIconTexture>
+    <minMapSize>(160, 1, 160)</minMapSize>
+    <wantsThreatPoints>false</wantsThreatPoints>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+    <considerEnteringAsAttack>false</considerEnteringAsAttack>
+    <gravShipsCanLandOn>true</gravShipsCanLandOn>
+    <approachingReportString>approaching the Ruined Pinnacle.</approachingReportString>
+    <arrivedLetter>High above the drifting sea of clouds, ancient stone bridges link the weathered ruins of the Ruined Pinnacle. Upon the northern summit, a wild Valstrax rests in silence.</arrivedLetter>
+    <arrivedLetterDef>NeutralEvent</arrivedLetterDef>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>GCF_GenStep_RuinedPinnacle</defName>
+    <linkWithSite>GCF_SitePart_RuinedPinnacle</linkWithSite>
+    <order>1650</order>
+    <genStep Class="GiantCreatureFramework.GenStep_RuinedPinnacle" />
+  </GenStepDef>
+
+  <SitePartDef>
+    <defName>GCF_SitePart_ValstraxLair</defName>
+    <label>Valstrax high-crag perch</label>
+    <description>A windswept high-altitude crag scarred by scorched rock, where the Argent Comet has alighted.</description>
+    <workerClass>GiantCreatureFramework.SitePartWorker_ValstraxLair</workerClass>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>World/WorldObjects/Expanding/Sites/Ambush</expandingIconTexture>
+    <wantsThreatPoints>true</wantsThreatPoints>
+    <approachingReportString>approaching the Valstrax high-crag perch.</approachingReportString>
+    <arrivedLetter>Your party has reached the windswept crag. Scorched earth and crimson sparks linger in the thin mountain air — the Argent Comet awaits above.</arrivedLetter>
+    <arrivedLetterDef>ThreatBig</arrivedLetterDef>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>GCF_GenStep_ValstraxLair</defName>
+    <linkWithSite>GCF_SitePart_ValstraxLair</linkWithSite>
+    <order>1555</order>
+    <genStep Class="GiantCreatureFramework.GenStep_ValstraxLair" />
+  </GenStepDef>
+</Defs>

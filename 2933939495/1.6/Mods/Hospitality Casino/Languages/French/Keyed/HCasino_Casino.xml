@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Slot machine -->
+<HospitalityCasino_VendingMachine>Machine à sous</HospitalityCasino_VendingMachine>
+<!-- EN: Contains: -->
+<HospitalityCasino_VendingMachineContains>Contient : </HospitalityCasino_VendingMachineContains>
+<!-- EN: Lifetime earnings: -->
+<HospitalityCasino_VendingMachineTotal>Total des gains : </HospitalityCasino_VendingMachineTotal>
+<!-- EN: Allow guests to use this facility. -->
+<HospitalityCasino_VendingMachineToggleDesc>Permettre aux invités d'utiliser cette machine.</HospitalityCasino_VendingMachineToggleDesc>
+<!-- pricing -->
+<!-- EN: Set Pricing -->
+<HospitalityCasino_SetPricing>Fixer le prix</HospitalityCasino_SetPricing>
+<!-- EN: Free play -->
+<HospitalityCasino_Free>Gratuit</HospitalityCasino_Free>
+<!-- EN: Low stake - low housecut -->
+<HospitalityCasino_Low>Mise faible</HospitalityCasino_Low>
+<!-- EN: Default stake - default housecut -->
+<HospitalityCasino_Medium>Mise par défaut</HospitalityCasino_Medium>
+<!-- EN: High stake - high housecut -->
+<HospitalityCasino_High>Mise élevée</HospitalityCasino_High>
+<!-- EN: Empty every slot machine after X hours -->
+<HospitalityCasino_EmptyAfterHours>Encaisser toutes les machines à sous après X heures</HospitalityCasino_EmptyAfterHours>
+<!-- EN: If a slot machine has not been emptied after this number of hours, somebody will need to come and empty it. -->
+<HospitalityCasino_EmptyAfterHoursTooltip>Si une machine à sous n'a pas été vidée après ce nombre d'heures, quelqu'un devra venir la vider.</HospitalityCasino_EmptyAfterHoursTooltip>
+
+
+</LanguageData>

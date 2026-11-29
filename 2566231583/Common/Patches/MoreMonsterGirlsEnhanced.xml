@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>More Monster Girls Enhanced Patch</li>
+    </mods>
+    <match Class="PatchOperationAdd">
+		<xpath>Defs/ThinkTreeDef[defName="Insert_Monstergirls"]/thinkRoot[@Class="ThinkNode_ConditionalOfPlayerFaction"]/subNodes/li[@Class="ThinkNode_ConditionalTrainableCompleted"]/subNodes/li[@Class="monstergirls.ThinkNode_ConditionalColonyHasPawnKindDef"]/subNodes/li[@Class="monstergirls.ThinkNode_ConditionalPawnMatchesAnyDef"]/subNodes</xpath>
+		<value>
+          <li Class="monstergirls.JobGiver_GenericWorkGiver">
+            <workGiverDef>TreesChop</workGiverDef>
+		  </li>
+		</value>
+	</match>
+  </Operation>
+
+</Patch>

@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<Line.label>Lignes</Line.label>
+
+<Rectangle.label>Rectangles</Rectangle.label>
+<Rectangle_Input.label>Rectangles fixes</Rectangle_Input.label>
+<Rectangle_Input.description>Rectangles de tailles fixes que l'utilisateur détermine.</Rectangle_Input.description>
+
+<Ellipse.label>Ellipses</Ellipse.label>
+<Ellipse_Input.label>Ellipses fixes</Ellipse_Input.label>
+<Ellipse_Input.description>Ellipses de tailles fixes que l'utilisateur détermine.</Ellipse_Input.description>
+
+<MoreShapes.label>Plus de formes</MoreShapes.label>
+<MoreShapes.description>Plus de formes géométriques.</MoreShapes.description>
+
+<FloodFill.label>Remplissage</FloodFill.label>
+<FloodFill.description>Remplit une zone délimitée.</FloodFill.description>
+
+<Etc.label>Etc.</Etc.label>
+<Etc.description>Formes prédéfinies de RimWorld.</Etc.description>
+
+
+</LanguageData>

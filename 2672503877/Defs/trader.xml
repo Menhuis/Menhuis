@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <TraderKindDef>
+    <defName>MHE_Potionseller</defName>
+	<label>potion seller</label>
+    <stockGenerators>
+
+
+<li Class="StockGenerator_SingleDef">
+        <thingDef>MedicineHerbal</thingDef>
+        <countRange>10~100</countRange>
+      </li>
+
+<li Class="StockGenerator_SingleDef">
+        <thingDef>BlueMushroom</thingDef>
+        <countRange>10~50</countRange>
+      </li>
+
+<li Class="StockGenerator_SingleDef">
+        <thingDef>Chillshroom</thingDef>
+        <countRange>10~50</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>MHCatalyst</thingDef>
+        <countRange>0~10</countRange>
+      </li>
+
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>DashExtract</thingDef>
+        <countRange>10~50</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>MHHotDrink</thingDef>
+        <countRange>1~20</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>MHCoolDrink</thingDef>
+        <countRange>1~20</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>DashJuice</thingDef>
+        <countRange>0~5</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>MHPotion</thingDef>
+        <countRange>1~20</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>MHBasicPotion</thingDef>
+        <countRange>1~20</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>MHArmorskin</thingDef>
+        <countRange>0~4</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>MHMegaArmorskin</thingDef>
+        <countRange>0~4</countRange>
+      </li>
+	  
+	 	  <li Class="StockGenerator_SingleDef">
+        <thingDef>MHDemondrug</thingDef>
+        <countRange>0~4</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>MHMegaDemondrug</thingDef>
+        <countRange>0~4</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>NourishingExtract</thingDef>
+        <countRange>0~4</countRange>
+      </li>
+
+      <!-- Buying -->
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag"><tag>Art</tag></li>
+      <li Class="StockGenerator_BuyTradeTag"><tag>ImplantEmpireCommon</tag></li>
+      <li Class="StockGenerator_BuyTradeTag"><tag>ImplantEmpireRoyal</tag></li>
+      <li Class="StockGenerator_BuyTradeTag"><tag>MusicalInstrument</tag></li>
+    </stockGenerators>
+  </TraderKindDef>
+
+<TraderKindDef>
+    <defName>MHE_Trader</defName>
+	<label>mysterious trader</label>
+    <stockGenerators>
+
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>DashExtract</thingDef>
+        <countRange>10~50</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>MHHotDrink</thingDef>
+        <countRange>1~20</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>MHCoolDrink</thingDef>
+        <countRange>1~20</countRange>
+      </li>
+	  
+	  <li Class="StockGenerator_SingleDef">
+        <thingDef>NourishingExtract</thingDef>
+        <countRange>0~4</countRange>
+      </li>
+	  
+	  	  <li Class="StockGenerator_SingleDef">
+        <thingDef>MHCatalyst</thingDef>
+        <countRange>0~10</countRange>
+      </li>
+	  
+<li Class="StockGenerator_Category">
+        <categoryDef>MHLeathers</categoryDef>
+        <thingDefCountRange>0~5</thingDefCountRange>
+        <totalPriceRange>0~300</totalPriceRange>
+      </li>
+      <!-- Buying -->
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag"><tag>Art</tag></li>
+      <li Class="StockGenerator_BuyTradeTag"><tag>ImplantEmpireCommon</tag></li>
+      <li Class="StockGenerator_BuyTradeTag"><tag>ImplantEmpireRoyal</tag></li>
+      <li Class="StockGenerator_BuyTradeTag"><tag>MusicalInstrument</tag></li>
+    </stockGenerators>
+  </TraderKindDef>
+
+</Defs>

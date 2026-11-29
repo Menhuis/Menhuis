@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Genes -->
+<VRE_TabAnimalGenes>Gènes</VRE_TabAnimalGenes>
+<!-- EN: Animal genes -->
+<VRE_AnimalGenes>Gènes animaux</VRE_AnimalGenes>
+<!-- EN: Gene family -->
+<VRE_FamilyTag>Famille de gènes</VRE_FamilyTag>
+<!-- EN: The genes associated with this feratype. -->
+<VRE_AnimalGenesFeratypeDesc>TODO</VRE_AnimalGenesFeratypeDesc>
+<!-- EN: Feratype -->
+<VRE_Feratype>TODO</VRE_Feratype>
+<!-- EN: Genes present in this animal -->
+<VRE_AnimalGenesDesc>Gènes présents chez cet animal</VRE_AnimalGenesDesc>
+<!-- EN: Relevant animal genes -->
+<VRE_StatsReport_Genes>Gènes animaux pertinents</VRE_StatsReport_Genes>
+<!-- EN: More information is available on this feratype's information screen. -->
+<VRE_MoreInfoInInfoScreen>TODO</VRE_MoreInfoInInfoScreen>
+<!-- EN: Animal illness MTB -->
+<VRE_AnimalIllness>TODO</VRE_AnimalIllness>
+<!-- EN: Animal tantrum MTB -->
+<VRE_AnimalTantrum>TODO</VRE_AnimalTantrum>
+<!-- EN: Trainability set to -->
+<VRE_Trainability>TODO</VRE_Trainability>
+<!-- EN: Stability -->
+<VRE_Stability>Stabilité</VRE_Stability>
+<!-- EN: Stability represents the complexity of an animal's genetic code and affecting predictability of gene inheritance.\n\nHigh stability ensures offspring typically inherit the average of their parents' genes, whereas low stability increases the likelihood that offspring will deviate from parental traits towards the natural median. -->
+<VRE_StabilityDesc>La stabilité reflète la complexité du code génétique d'un animal et influe sur la prévisibilité de la transmission génétique.\n\nUne stabilité élevée garantit que la progéniture hérite généralement de la moyenne des gènes de ses parents, tandis qu'une faible stabilité augmente la probabilité que la progéniture s'écarte des caractères parentaux pour se rapprocher de la médiane naturelle.</VRE_StabilityDesc>
+<!-- EN: days -->
+<VRE_Days>jours</VRE_Days>
+<!-- EN: Lifespan -->
+<VRE_LifespanFactor>Durée de vie</VRE_LifespanFactor>
+<!-- EN: Lifespan factor of this animal according to its genetic stability -->
+<VRE_LifespanFactorDesc>Facteur de durée de vie de cet animal en fonction de sa stabilité génétique.</VRE_LifespanFactorDesc>	
+<!-- EN: feratype family -->
+<VRE_FeratypeFamily>TODO</VRE_FeratypeFamily>
+<!-- EN: This feratype belongs to the {0} feratype family:\n\n{1} -->
+<VRE_FeratypeFamilyDesc>TODO</VRE_FeratypeFamilyDesc>
+<!-- EN: Allowed partners -->
+<VRE_AllowedPartners>Partenaires autorisés</VRE_AllowedPartners>
+<!-- EN: A list of all feratypes belonging to the {0} feratype family that this animal can make offspring with. -->
+<VRE_AllowedPartnersDesc>TODO</VRE_AllowedPartnersDesc>
+<!-- EN: This animal is not pregnant -->
+<VRE_NotPregnant>Cet animal n'est pas gestante.</VRE_NotPregnant>
+<!-- EN: Stillborn {0} -->
+<VRE_StillbornLabel>Mort-né {0}</VRE_StillbornLabel>
+<!-- EN: Your {0}, {1} gave birth to a stillborn offspring. -->
+<VRE_StillbornDesc>Votre {0}, {1} a donné naissance à un petit mort-né.</VRE_StillbornDesc>
+<!-- EN: Specialized gene -->
+<VRE_SpecializedGene>Gène spécialisé</VRE_SpecializedGene>
+<!-- EN: This gene is only inherited by offspring whose feratype contains a gene from this family. -->
+<VRE_SpecializedGeneDesc>TODO</VRE_SpecializedGeneDesc>
+
+
+</LanguageData>

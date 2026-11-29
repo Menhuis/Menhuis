@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: calm -->
+  <BMT_Calm.label>TODO</BMT_Calm.label>
+  <!-- EN: The ground is calm and undisturbed. No penalties or modifiers. -->
+  <BMT_Calm.description>TODO</BMT_Calm.description>
+  
+  <!-- EN: Cavern -->
+  <BMT_FungalCavern.label>TODO</BMT_FungalCavern.label>
+  <!-- EN: The ground is calm and undisturbed. No penalties or modifiers. -->
+  <BMT_FungalCavern.description>TODO</BMT_FungalCavern.description>
+  
+</LanguageData>

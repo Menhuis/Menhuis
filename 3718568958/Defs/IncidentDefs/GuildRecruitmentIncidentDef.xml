@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    NOTE: the storyteller never selects this incident on its own. A GiveQuest
+    incident targeting Map_PlayerHome is not drawn from any random storyteller
+    pool — vanilla fires its equivalents (GiveQuest_Beggars, etc.) by naming
+    them explicitly inside StorytellerComp entries. Cadence is therefore owned
+    by GuildDuelGameComponent.TickRecruitmentScheduler, which calls
+    GuildIncidentScheduler.TryFire on a randomized 8-15 day cycle.
+
+    baseChance / minRefireDays below are inert for selection purposes; the
+    fields that still matter are targetTags, earliestDay and workerClass,
+    because the scheduler honours IncidentWorker.CanFireNow.
+  -->
+  <IncidentDef>
+    <defName>GuildFaction_RecruitmentDuel</defName>
+    <label>guild recruitment duel</label>
+    <category>GiveQuest</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>GuildFactionAddon.IncidentWorker_GuildRecruitmentDuel</workerClass>
+    <baseChance>0.6</baseChance>
+    <minRefireDays>5</minRefireDays>
+    <earliestDay>10</earliestDay>
+    <pointsScaleable>false</pointsScaleable>
+  </IncidentDef>
+
+  <QuestScriptDef>
+    <defName>GuildFaction_RecruitmentDuelQuestScript</defName>
+    <label>guild recruitment duel</label>
+    <isRootSpecial>true</isRootSpecial>
+    <autoAccept>false</autoAccept>
+    <expireDaysRange>3~5</expireDaysRange>
+    <defaultChallengeRating>2</defaultChallengeRating>
+    <root Class="QuestNode_Sequence">
+      <nodes />
+    </root>
+  </QuestScriptDef>
+
+</Defs>

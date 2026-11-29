@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: tree chopping speed -->
+<VBY_TreeChopWorkSpeed.label>vitesse d'abattage d'arbre</VBY_TreeChopWorkSpeed.label>
+<!-- EN: The speed at which this person chops down trees. -->
+<VBY_TreeChopWorkSpeed.description>La vitesse à laquelle cette personne abat des arbres.</VBY_TreeChopWorkSpeed.description>
+
+
+<!-- EN: sculpting speed -->
+<SculptingSpeed.label>vitesse de sculpture</SculptingSpeed.label>
+<!-- EN: The speed at which this person creates sculptures.\n\nThis stat only affects how fast sculptures are produced, not their quality. Quality is determined by the sculptor's artistic skill. -->
+<SculptingSpeed.description>La vitesse à laquelle cette personne crée des sculptures.\n\nCette caractéristique n'affecte que la vitesse à laquelle les sculptures sont produites, et non pas leur qualité. La qualité est déterminée par la compétence artiste du sculpteur.</SculptingSpeed.description>
+
+<!-- EN: tailoring speed -->
+<TailoringSpeed.label>vitesse de couture</TailoringSpeed.label>
+<!-- EN: The speed at which this person makes clothes.\n\nThis stat only affects how fast clothes are produced, not their quality. Quality is determined by the tailor's crafting skill. -->
+<TailoringSpeed.description>La vitesse à laquelle cette personne fabrique des vêtements.\n\nCette caractéristique n'affecte que la vitesse de fabrication des vêtements, et non pas leur qualité. La qualité est déterminée par la compétence artisanale du couturier.</TailoringSpeed.description>
+
+<!-- EN: smithing speed -->
+<SmithingSpeed.label>vitesse de forgeage</SmithingSpeed.label>
+<!-- EN: Speed at which this person crafts weapons, machinery, and ammunition.\n\nThis stat only affects how fast items are produced, not their quality. Quality is determined by the crafter's skill. -->
+<SmithingSpeed.description>Vitesse à laquelle cette personne fabrique des armes, des équipements et des munitions.\n\nCette caractéristique n'affecte que la vitesse de fabrication des objets, et non pas leur qualité. La qualité est déterminée par la compétence artisanale du forgeron.</SmithingSpeed.description>
+
+<!-- EN: stonecutting speed -->
+<StonecuttingSpeed.label>vitesse de taille de pierre</StonecuttingSpeed.label>
+<!-- EN: Speed at which this person cuts rough stone into blocks. -->
+<StonecuttingSpeed.description>Vitesse à laquelle cette personne taille des pierres brutes en blocs.</StonecuttingSpeed.description>
+
+
+</LanguageData>

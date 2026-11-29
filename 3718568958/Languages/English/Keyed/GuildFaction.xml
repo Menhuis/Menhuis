@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Quest Board UI -->
+  <GuildFaction_QuestBoard_GizmoLabel>Quest Board</GuildFaction_QuestBoard_GizmoLabel>
+  <GuildFaction_QuestBoard_GizmoDesc>Browse the contracts posted on the Adventurer's Guild quest board. Pinned listings refresh once per day.</GuildFaction_QuestBoard_GizmoDesc>
+  <GuildFaction_QuestBoard_Title>Adventurer's Guild — Quest Board</GuildFaction_QuestBoard_Title>
+  <GuildFaction_QuestBoard_Subtitle><![CDATA[Listings refresh in approximately <color=#E9B14C>{0} hours</color>.]]></GuildFaction_QuestBoard_Subtitle>
+  <GuildFaction_QuestBoard_Footer>Complete quests to earn XP, silver, and enhance your reputation.</GuildFaction_QuestBoard_Footer>
+  <GuildFaction_QuestBoard_FlavorHunt>Track and dispatch a {0} that's been harassing trade routes near the colony.</GuildFaction_QuestBoard_FlavorHunt>
+  <GuildFaction_QuestBoard_FlavorExpedition>Mount an expedition against a {0} that has grown bold enough to challenge seasoned adventurers.</GuildFaction_QuestBoard_FlavorExpedition>
+  <GuildFaction_QuestBoard_FlavorRaid>Only the strongest may answer this contract — a {0} of legendary fame stalks the wilds.</GuildFaction_QuestBoard_FlavorRaid>
+  <GuildFaction_QuestBoard_FlavorBounty>A bounty has been posted: bring proof of the {0}'s death and claim your reward.</GuildFaction_QuestBoard_FlavorBounty>
+  <GuildFaction_QuestBoard_Reward>Reward:</GuildFaction_QuestBoard_Reward>
+  <GuildFaction_QuestBoard_RewardXP>{0} XP</GuildFaction_QuestBoard_RewardXP>
+  <GuildFaction_QuestBoard_RewardSilver>{0} silver</GuildFaction_QuestBoard_RewardSilver>
+  <GuildFaction_QuestBoard_Empty>The board is empty. Come back tomorrow.</GuildFaction_QuestBoard_Empty>
+  <GuildFaction_QuestBoard_RowTitle>{0} — {1}-Rank {2}</GuildFaction_QuestBoard_RowTitle>
+  <GuildFaction_QuestBoard_RowReward>Reward: {0} XP, {1} silver</GuildFaction_QuestBoard_RowReward>
+  <GuildFaction_QuestBoard_Accept>Accept</GuildFaction_QuestBoard_Accept>
+  <GuildFaction_QuestBoard_KindHunt>Hunt</GuildFaction_QuestBoard_KindHunt>
+  <GuildFaction_QuestBoard_KindExpedition>Expedition</GuildFaction_QuestBoard_KindExpedition>
+  <GuildFaction_QuestBoard_KindRaid>Raid</GuildFaction_QuestBoard_KindRaid>
+  <GuildFaction_QuestBoard_KindBounty>Bounty</GuildFaction_QuestBoard_KindBounty>
+  <GuildFaction_QuestBoard_NoMap>No suitable settlement was found to host the quest.</GuildFaction_QuestBoard_NoMap>
+  <GuildFaction_QuestBoard_KindMissing>The contract target is no longer available.</GuildFaction_QuestBoard_KindMissing>
+  <GuildFaction_QuestBoard_Posted>{0} ({1}-Rank) has been posted to your quest log.</GuildFaction_QuestBoard_Posted>
+  <GuildFaction_QuestBoard_Failed>Could not post the contract — see log for details.</GuildFaction_QuestBoard_Failed>
+
+  <!-- Guild Board building -->
+  <GuildFaction_Board_NoGuild>The Adventurers' Guild does not exist in this world, so the board carries no contracts.</GuildFaction_Board_NoGuild>
+  <GuildFaction_Board_GuildHostile>The Adventurers' Guild is hostile to your colony — they no longer post contracts for you.</GuildFaction_Board_GuildHostile>
+
+  <GuildFaction_AdventurersGuild.label>adventurers' guild</GuildFaction_AdventurersGuild.label>
+
+  <GuildFaction_Rank_F>Rank F</GuildFaction_Rank_F>
+  <GuildFaction_Rank_E>Rank E</GuildFaction_Rank_E>
+  <GuildFaction_Rank_D>Rank D</GuildFaction_Rank_D>
+  <GuildFaction_Rank_C>Rank C</GuildFaction_Rank_C>
+  <GuildFaction_Rank_B>Rank B</GuildFaction_Rank_B>
+  <GuildFaction_Rank_A>Rank A</GuildFaction_Rank_A>
+  <GuildFaction_Rank_S>Rank S</GuildFaction_Rank_S>
+  <GuildFaction_Rank_SS>Rank SS</GuildFaction_Rank_SS>
+  <GuildFaction_Rank_SSS>Rank SSS</GuildFaction_Rank_SSS>
+
+  <!-- Version mismatch between the add-on and Isekai RPG Leveling -->
+  <GuildFaction_VersionMismatch_Title>Guild Add-on Out Of Date</GuildFaction_VersionMismatch_Title>
+  <GuildFaction_VersionMismatch_Desc><![CDATA[<color=#FF8888>━━━ VERSION MISMATCH ━━━</color>
+
+The Guild Faction add-on and Isekai RPG Leveling are out of sync, so the quest could not start.
+
+<color=#88FF88>Update both mods to their latest versions</color>, then restart RimWorld. Guild quests will work again once they match.
+
+<color=#666666>This is not a problem with your colony or your map.</color>]]></GuildFaction_VersionMismatch_Desc>
+
+  <!-- Mid-save faction prompt -->
+  <GuildFaction_AddMissingFaction_Title>Adventurers' Guild is missing</GuildFaction_AddMissingFaction_Title>
+  <GuildFaction_AddMissingFaction_Desc><![CDATA[The Guild Faction add-on is loaded, but the Adventurers' Guild doesn't exist in this world — likely because the mod was installed after the world was generated.
+
+Spawn the Guild now? This will create the Guild Hall settlement, generate the 40-pawn roster (Arthur, Magnus, and the rest), and place the Guild Hall on a random temperate tile.
+
+You can decline and add it later by reloading.]]></GuildFaction_AddMissingFaction_Desc>
+  <GuildFaction_AddMissingFaction_Confirm>Spawn the Guild</GuildFaction_AddMissingFaction_Confirm>
+  <GuildFaction_AddMissingFaction_Cancel>Not now</GuildFaction_AddMissingFaction_Cancel>
+  <GuildFaction_FactionAdded>The Adventurers' Guild has arrived in your world.</GuildFaction_FactionAdded>
+  <GuildFaction_FactionAddFailed>Failed to spawn the Adventurers' Guild — see log for details.</GuildFaction_FactionAddFailed>
+
+  <!-- Quest integration -->
+  <GuildFaction_QuestsBlocked_Title>Guild Quests Suspended</GuildFaction_QuestsBlocked_Title>
+  <GuildFaction_QuestsBlocked_Desc>The Adventurer's Guild has become hostile toward your colony. They will no longer post hunt quests for you.\n\nRestore your standing with the Guild to resume receiving quests.</GuildFaction_QuestsBlocked_Desc>
+
+  <!-- Arthur notification -->
+  <GuildFaction_ArthurSighted_Title>Hero Sighted: Arthur Excalibur</GuildFaction_ArthurSighted_Title>
+  <GuildFaction_ArthurSighted_Desc>Arthur Excalibur, the legendary SSS-rank hero of the Adventurer's Guild, has been spotted nearby. His presence alone is said to shift the tide of any battle — approach with caution.</GuildFaction_ArthurSighted_Desc>
+
+  <!-- Recruitment Duel quest -->
+  <GuildFaction_RecruitmentDuel_QuestName>[Guild] {0}-Rank Recruitment Duel</GuildFaction_RecruitmentDuel_QuestName>
+  <GuildFaction_RecruitmentDuel_QuestDesc><![CDATA[<color=#FFD700>━━━ RECRUITMENT CONTRACT ━━━</color>
+
+Candidate: <color=#FFD700>{0}-Rank</color> {1}
+
+<color=#888888>⚔ A duel of honor — not a death match. The Guild expects their candidate returned alive, defeated but not destroyed.</color>
+
+Mission Briefing:
+The Adventurer's Guild has heard of your colony's growing renown. They have nominated one of their own — an aspiring <color=#FFD700>{0}-rank</color> {1} — to test their mettle against your champions. The candidate will travel to your settlement and challenge you to single combat.
+
+Victory Conditions:
+• Reduce the duelist's overall health below <color=#88FF88>{2}%</color> — they will yield.
+• Or simply knock them down — a downed adventurer concedes the match.
+
+Upon a successful duel, the candidate will <color=#88FF88>abandon the Guild</color> and join your faction, recognizing your colony as their new home.
+
+<color=#FF8888>⚠ Warning:</color> Killing the duelist outright will <color=#FF8888>damage your standing</color> with the Guild. They came in good faith. Show restraint.
+
+<color=#666666>— Adventurer's Guild, Recruitment Bureau</color>]]></GuildFaction_RecruitmentDuel_QuestDesc>
+
+  <GuildFaction_RecruitmentDuel_Offer_Title>[Guild] Recruitment Duel: {0}-Rank Candidate</GuildFaction_RecruitmentDuel_Offer_Title>
+  <GuildFaction_RecruitmentDuel_Offer_Desc><![CDATA[<color=#FFD700>━━━ CANDIDATE NOMINATED ━━━</color>
+
+A <color=#FFD700>{0}-rank</color> {1} of the Adventurer's Guild has volunteered to test themselves against your colony.
+
+If you can defeat them in honorable combat — bringing them below <color=#88FF88>{2}% health</color> or simply knocking them down — they will <color=#88FF88>yield and join you</color>.
+
+<color=#FF8888>Killing the candidate will damage your standing with the Guild.</color>
+
+Open the quest tab to review the full briefing and accept the contract.
+
+<color=#666666>— Adventurer's Guild</color>]]></GuildFaction_RecruitmentDuel_Offer_Desc>
+
+  <GuildFaction_RecruitmentDuel_Started_Title>The Duelist Arrives</GuildFaction_RecruitmentDuel_Started_Title>
+  <GuildFaction_RecruitmentDuel_Started_Desc><![CDATA[<color=#FFD700>━━━ DUEL ENGAGED ━━━</color>
+
+<color=#FFD700>{0}</color> ({1}-Rank) has arrived at the edge of your map and now advances toward your colony, weapon drawn.
+
+Bring them <color=#88FF88>below {2}% health</color> or knock them <color=#88FF88>down</color>, and they will yield.
+
+<color=#FF8888>Do not kill them.</color> The Guild is watching.]]></GuildFaction_RecruitmentDuel_Started_Desc>
+
+  <GuildFaction_RecruitmentDuel_Won_Title>The Duelist Yields</GuildFaction_RecruitmentDuel_Won_Title>
+  <GuildFaction_RecruitmentDuel_Won_Desc><![CDATA[<color=#FFD700>━━━ DUEL WON ━━━</color>
+
+<color=#88FF88>{0}</color> lowers their weapon and bows their head.
+
+"You have bested me. By Guild custom, I forsake my prior allegiance and join your colony as your sworn companion."
+
+The <color=#FFD700>{1}-rank</color> adventurer has <color=#88FF88>abandoned the Adventurer's Guild</color> and joined your faction. The Guild itself has taken note of your colony's strength — your standing has improved.
+
+<color=#666666>— Adventurer's Guild</color>]]></GuildFaction_RecruitmentDuel_Won_Desc>
+
+  <GuildFaction_RecruitmentDuel_Killed_Title>Recruit Slain</GuildFaction_RecruitmentDuel_Killed_Title>
+  <GuildFaction_RecruitmentDuel_Killed_Desc><![CDATA[<color=#FF4444>━━━ CANDIDATE KILLED ━━━</color>
+
+<color=#FF8888>{0}</color> lies dead — slain before they could yield.
+
+The Adventurer's Guild does not take the loss of a candidate lightly. Word of the killing will spread through every chapter house. Your standing with the Guild has dropped by <color=#FF8888>{1}</color>.
+
+<color=#666666>— Adventurer's Guild, Recruitment Bureau</color>]]></GuildFaction_RecruitmentDuel_Killed_Desc>
+
+  <GuildFaction_RecruitmentDuel_KilledByOthers_Title>Candidate Lost</GuildFaction_RecruitmentDuel_KilledByOthers_Title>
+  <GuildFaction_RecruitmentDuel_KilledByOthers_Desc><![CDATA[<color=#FFAA66>━━━ DUEL INTERRUPTED ━━━</color>
+
+<color=#FFAA66>{0}</color> was cut down by {1} before the duel could be decided.
+
+The Guild mourns a lost candidate, but it saw whose hand struck the blow. Your standing with the Guild is unchanged.
+
+<color=#666666>— Adventurer's Guild, Recruitment Bureau</color>]]></GuildFaction_RecruitmentDuel_KilledByOthers_Desc>
+
+  <GuildFaction_RecruitmentDuel_Fled_Title>Duelist Withdrew</GuildFaction_RecruitmentDuel_Fled_Title>
+  <GuildFaction_RecruitmentDuel_Fled_Desc><![CDATA[<color=#FFAA66>━━━ DUEL ABANDONED ━━━</color>
+
+{0} disengaged and left the map before the duel was decided.
+
+The Guild is mildly disappointed — a Guild adventurer is expected to see a contract through. Your standing with the Guild has dropped slightly.
+
+<color=#666666>— Adventurer's Guild</color>]]></GuildFaction_RecruitmentDuel_Fled_Desc>
+
+  <GuildFaction_RecruitmentDuel_SpawnFailed_Title>Recruitment Duel Cancelled</GuildFaction_RecruitmentDuel_SpawnFailed_Title>
+  <GuildFaction_RecruitmentDuel_SpawnFailed_Desc>The Guild duelist could not reach your colony. The recruitment opportunity has been cancelled.</GuildFaction_RecruitmentDuel_SpawnFailed_Desc>
+
+  <GuildFaction_RecruitmentDuel_NoMap_Title>Recruitment Duel Cancelled</GuildFaction_RecruitmentDuel_NoMap_Title>
+  <GuildFaction_RecruitmentDuel_NoMap_Desc>No suitable settlement was available to host the recruitment duel.</GuildFaction_RecruitmentDuel_NoMap_Desc>
+
+  <GuildFaction_RecruitmentDuel_OfferExpiry>Offer expires in</GuildFaction_RecruitmentDuel_OfferExpiry>
+  <GuildFaction_RecruitmentDuel_OfferExpiry_Tip>If not accepted before this timer runs out, the candidate will return to the Guild and the recruitment opportunity will be lost.</GuildFaction_RecruitmentDuel_OfferExpiry_Tip>
+  <GuildFaction_RecruitmentDuel_CompletionExpiry>Time to defeat the duelist</GuildFaction_RecruitmentDuel_CompletionExpiry>
+  <GuildFaction_RecruitmentDuel_CompletionExpiry_Tip>If the duelist is not defeated within this time, the contract is forfeit and your standing with the Guild will suffer.</GuildFaction_RecruitmentDuel_CompletionExpiry_Tip>
+
+  <GuildFaction_RecruitmentDuel_DescPart_Pending><![CDATA[<color=#FFD700>Status:</color> Awaiting acceptance — a {0}-rank Guild candidate stands ready to travel to your colony.]]></GuildFaction_RecruitmentDuel_DescPart_Pending>
+  <GuildFaction_RecruitmentDuel_DescPart_Active><![CDATA[<color=#FFD700>Status:</color> Active duel — <color=#FFD700>{0}</color> ({1}-rank). Bring them below 40% health, or knock them down, to recruit.]]></GuildFaction_RecruitmentDuel_DescPart_Active>
+  <GuildFaction_RecruitmentDuel_DescPart_Lost><![CDATA[<color=#FF8888>Status:</color> The duelist was killed before yielding. Standing with the Guild has suffered.]]></GuildFaction_RecruitmentDuel_DescPart_Lost>
+  <GuildFaction_RecruitmentDuel_DescPart_Resolved><![CDATA[<color=#888888>Duel resolved.</color>]]></GuildFaction_RecruitmentDuel_DescPart_Resolved>
+
+  <!-- Hero's Party Visit quest -->
+  <GuildFaction_HeroVisit_QuestName>[Guild] The Hero's Visit</GuildFaction_HeroVisit_QuestName>
+  <GuildFaction_HeroVisit_QuestDesc><![CDATA[<color=#FFD700>━━━ HERO'S COURIER ━━━</color>
+
+The Adventurer's Guild requests the honor of a stay at your colony.
+
+<color=#FFD700>Arthur Excalibur</color>, the legendary SSS-rank hero of the Guild, will travel to your settlement accompanied by three of his closest companions — the Guild Master and two of his S-rank brothers-in-arms. They wish to rest, share stories, and witness firsthand the rise of the colony their Guild now calls ally.
+
+The visit will last <color=#88FF88>3 days</color>. During that time:
+• The Hero and his party will live as <color=#88FF88>guests</color> — they will eat your food, sleep in your beds, and walk freely.
+• <color=#FFD700>Keep the Hero in good spirits.</color> If his mood collapses, he will leave in disgust.
+• <color=#FF4444>Do not raise a hand against him.</color> If the Hero is harmed, the Guild will respond.
+• <color=#FF0000>Do not let him die.</color> The Guild will swear blood vengeance.
+
+If the visit ends well, the Hero will reward you generously and your standing with the Guild will rise considerably.
+
+<color=#666666>— Adventurer's Guild, Office of the Hero</color>]]></GuildFaction_HeroVisit_QuestDesc>
+
+  <GuildFaction_HeroVisit_Offer_Title>[Guild] The Hero Requests a Visit</GuildFaction_HeroVisit_Offer_Title>
+  <GuildFaction_HeroVisit_Offer_Desc><![CDATA[<color=#FFD700>━━━ HERO'S COURIER ━━━</color>
+
+<color=#FFD700>Arthur Excalibur</color>, the SSS-rank hero of the Adventurer's Guild, asks to spend three days at your colony as your honored guest, accompanied by the Guild Master and two of his S-rank companions.
+
+Keep him content for the duration and you will be richly rewarded. Allow him to come to harm and the Guild will not forget.
+
+Open the quest tab to review the full briefing and accept the contract.
+
+<color=#666666>— Adventurer's Guild</color>]]></GuildFaction_HeroVisit_Offer_Desc>
+
+  <GuildFaction_HeroVisit_Started_Title>The Hero Arrives</GuildFaction_HeroVisit_Started_Title>
+  <GuildFaction_HeroVisit_Started_Desc><![CDATA[<color=#FFD700>━━━ HERO'S VISIT BEGINS ━━━</color>
+
+<color=#FFD700>{0}</color> and his three companions have arrived at the edge of your settlement. They will stay for <color=#88FF88>3 days</color>.
+
+Keep the Hero happy, fed, and safe. Provide guest beds, decent food, and a clean place to rest.
+
+<color=#FF8888>If his mood collapses, or if he is harmed, the Guild will hear of it.</color>]]></GuildFaction_HeroVisit_Started_Desc>
+
+  <GuildFaction_HeroVisit_Won_Title>The Hero Departs Satisfied</GuildFaction_HeroVisit_Won_Title>
+  <GuildFaction_HeroVisit_Won_Desc><![CDATA[<color=#FFD700>━━━ VISIT CONCLUDED ━━━</color>
+
+The three days are over. <color=#88FF88>{0}</color> bows to your colony before turning to leave.
+
+"You have honored us. The Guild will remember this colony as we remember the great houses of old. Until we meet again, friends."
+
+A heavy purse of <color=#88FF88>silver</color> and a parting gift have been left in your care. Your standing with the Adventurer's Guild has risen considerably.
+
+<color=#666666>— Adventurer's Guild, Office of the Hero</color>]]></GuildFaction_HeroVisit_Won_Desc>
+
+  <GuildFaction_HeroVisit_MoodFail_Title>The Hero Leaves in Disgust</GuildFaction_HeroVisit_MoodFail_Title>
+  <GuildFaction_HeroVisit_MoodFail_Desc><![CDATA[<color=#FF8888>━━━ HERO DEPARTS EARLY ━━━</color>
+
+<color=#FF8888>{0}</color> can no longer abide the conditions of his stay. The food, the lodging, the squalor — whatever the cause, his patience is at an end.
+
+He gathers his companions and leaves the map without another word. Your standing with the Guild has dropped.
+
+<color=#666666>— Adventurer's Guild</color>]]></GuildFaction_HeroVisit_MoodFail_Desc>
+
+  <GuildFaction_HeroVisit_Attacked_Title>The Hero Was Attacked</GuildFaction_HeroVisit_Attacked_Title>
+  <GuildFaction_HeroVisit_Attacked_Desc><![CDATA[<color=#FF4444>━━━ HERO HARMED ━━━</color>
+
+<color=#FF8888>{0}</color> has been wounded under your roof. By Guild custom, no harm should ever befall a hero in the home of an ally.
+
+The hero and his party leave the map. Your standing with the Guild has suffered greatly.
+
+<color=#666666>— Adventurer's Guild</color>]]></GuildFaction_HeroVisit_Attacked_Desc>
+
+  <GuildFaction_HeroVisit_Killed_Title>THE HERO HAS FALLEN</GuildFaction_HeroVisit_Killed_Title>
+  <GuildFaction_HeroVisit_Killed_Desc><![CDATA[<color=#FF0000>━━━ THE HERO IS DEAD ━━━</color>
+
+<color=#FF0000>{0}</color> lies dead at your colony.
+
+The Adventurer's Guild swears blood vengeance. Every chapter house will know your name by sunrise. The Guild has declared <color=#FF0000>permanent war</color> on your colony.
+
+<color=#666666>— Adventurer's Guild</color>]]></GuildFaction_HeroVisit_Killed_Desc>
+
+  <GuildFaction_HeroVisit_LeftEarly_Title>The Hero's Party Departed Early</GuildFaction_HeroVisit_LeftEarly_Title>
+  <GuildFaction_HeroVisit_LeftEarly_Desc><![CDATA[<color=#FFAA66>━━━ VISIT CUT SHORT ━━━</color>
+
+<color=#FFAA66>{0}</color> and his companions left your settlement before their stay was over.
+
+The Guild takes no offence — but with the visit unfinished, there is no reward to collect.
+
+<color=#666666>— Adventurer's Guild</color>]]></GuildFaction_HeroVisit_LeftEarly_Desc>
+
+  <GuildFaction_HeroVisit_SpawnFailed_Title>Hero's Visit Cancelled</GuildFaction_HeroVisit_SpawnFailed_Title>
+  <GuildFaction_HeroVisit_SpawnFailed_Desc>The Hero's party could not reach your colony. The visit has been cancelled.</GuildFaction_HeroVisit_SpawnFailed_Desc>
+
+  <GuildFaction_HeroVisit_NoMap_Title>Hero's Visit Cancelled</GuildFaction_HeroVisit_NoMap_Title>
+  <GuildFaction_HeroVisit_NoMap_Desc>No suitable settlement was available to host the Hero's visit.</GuildFaction_HeroVisit_NoMap_Desc>
+
+  <GuildFaction_HeroVisit_OfferExpiry>Offer expires in</GuildFaction_HeroVisit_OfferExpiry>
+  <GuildFaction_HeroVisit_OfferExpiry_Tip>If not accepted before this timer runs out, the Hero's party will postpone their visit.</GuildFaction_HeroVisit_OfferExpiry_Tip>
+
+  <GuildFaction_HeroVisit_DescPart_Pending><![CDATA[<color=#FFD700>Status:</color> Awaiting acceptance — the Hero and his three companions are ready to travel to your colony.]]></GuildFaction_HeroVisit_DescPart_Pending>
+  <GuildFaction_HeroVisit_DescPart_Active><![CDATA[<color=#FFD700>Status:</color> The Hero <color=#FFD700>{0}</color> is staying at your colony. Time remaining: <color=#88FF88>{1}</color>.]]></GuildFaction_HeroVisit_DescPart_Active>
+  <GuildFaction_HeroVisit_DescPart_Resolved><![CDATA[<color=#888888>Visit resolved.</color>]]></GuildFaction_HeroVisit_DescPart_Resolved>
+
+</LanguageData>

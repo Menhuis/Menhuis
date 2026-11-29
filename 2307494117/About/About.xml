@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>AI Upscaled Textures - Core</name>
+	<packageId>AIRetexture.Core</packageId>
+	<author>Cosmo Corban</author>
+	<url></url>
+	<supportedVersions>
+		<li>1.0</li>
+		<li>1.1</li>
+		<li>1.2</li>
+		<li>1.3</li>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<description>Upscaled textures through AI for all core and royalty assets.
+
+Please note that AI has its limitations, mainly on the textures that are not very detailed.
+This will NOT replace the quality of textures designed by the talented Artist in this community, but at least it could be a cushion for pixelated textures.
+
+The game loads new textures for plants based on the folder name, making it imposible to change them without changing the folder paths.
+So I split the plants textures into another mod to keep this mod's compatibility.
+
+Includes:
+- Pawns
+- Items
+- Buildings
+- Motes
+- Overlays
+- Everything!
+
+PD: UI elements have been taken due to being so tiny it didn't even make a difference.</description>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+    </modDependencies>
+    <loadAfter>
+        <li>Ludeon.RimWorld</li>
+        <li>Ludeon.RimWorld.Royalty</li>
+		<li>Ludeon.RimWorld.Ideology</li>
+		<li>Ludeon.RimWorld.Biotech</li>
+		<li>Ludeon.RimWorld.Anomaly</li>
+		<li>Ludeon.RimWorld.Odyssey</li>
+    </loadAfter>
+	<loadBefore>
+        <li>vanillaexpanded.vtexe</li>
+        <li>erin.body.texture</li>
+		<li>neronix17.retexture.vanillahair</li>
+		<li>tenthwit.apparel</li>
+		<li>tenthwit.sculptures</li>
+		<li>jintuzilamian.gene.xenocosmetic</li>
+		<li>el.biotechmechrt</li>
+    </loadBefore>
+</ModMetaData>

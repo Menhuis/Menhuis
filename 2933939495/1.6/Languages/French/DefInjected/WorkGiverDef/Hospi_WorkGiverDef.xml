@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: entertain guests -->
+<Diplomat.label>divertir les invités</Diplomat.label>
+<!-- EN: engaging -->
+<Diplomat.gerund>divertissement</Diplomat.gerund>
+<!-- EN: engage -->
+<Diplomat.verb>divertir</Diplomat.verb>
+
+<!-- EN: empty vending machine -->
+<Hospitality_WithdrawVendingMachineEarnings.label>vider les distributeurs automatiques</Hospitality_WithdrawVendingMachineEarnings.label>
+<!-- EN: emptying vending machine -->
+<Hospitality_WithdrawVendingMachineEarnings.gerund>encaissement du</Hospitality_WithdrawVendingMachineEarnings.gerund>
+<!-- EN: empty vending machine -->
+<Hospitality_WithdrawVendingMachineEarnings.verb>encaisser</Hospitality_WithdrawVendingMachineEarnings.verb>
+
+<!-- EN: recruit visitors and prisoners -->
+<Recruiter.label>recruter des visiteurs et des prisonniers</Recruiter.label>
+<!-- EN: recruiting -->
+<Recruiter.gerund>recrutement</Recruiter.gerund>
+<!-- EN: recruit -->
+<Recruiter.verb>recruter</Recruiter.verb>
+
+
+</LanguageData>

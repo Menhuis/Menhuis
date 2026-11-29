@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: flammability offset -->
+<BC_FlammabilityOffset.label>décalage de l'inflammabilité</BC_FlammabilityOffset.label>
+<!-- EN: Affects how easily an object catches fire and how quickly a fire will grow as it burns. -->
+<BC_FlammabilityOffset.description>Affecte la facilité avec laquelle un objet s'enflamme et la rapidité avec laquelle le feu se propage à mesure qu'il brûle.</BC_FlammabilityOffset.description>
+<!-- EN: Flammability offset (apparel stat) -->
+<BC_FlammabilityOffset.labelForFullStatList>Décalage de l'inflammabilité (stat d'armure)</BC_FlammabilityOffset.labelForFullStatList>
+
+<!-- EN: Flammability offset -->
+<BC_StuffPower_FlammabilityOffset.label>décalage de l'inflammabilité</BC_StuffPower_FlammabilityOffset.label>
+<!-- EN: Affects how easily an object catches fire and how quickly a fire will grow as it burns. -->
+<BC_StuffPower_FlammabilityOffset.description>Affecte la facilité avec laquelle un objet s'enflamme et la rapidité avec laquelle le feu se propage à mesure qu'il brûle.</BC_StuffPower_FlammabilityOffset.description>
+<!-- EN: Flammability (material offset) -->
+<BC_StuffPower_FlammabilityOffset.labelForFullStatList>Décalage de l'inflammabilité (facteur matériel)</BC_StuffPower_FlammabilityOffset.labelForFullStatList>
+
+
+</LanguageData>

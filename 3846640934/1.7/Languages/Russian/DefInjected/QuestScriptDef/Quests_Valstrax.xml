@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Quest_ValstraxHunt.questNameRules.rulesStrings>
+    <li>questName-&gt;Зловещая звезда, пронзающая небеса</li>
+  </GCF_Quest_ValstraxHunt.questNameRules.rulesStrings>
+  <GCF_Quest_ValstraxHunt.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Хозяйка таверны:\nНу что ж, дорогой, на этот раз дело будет жарким с большой буквы. Твоя цель? Оно рассекает небо, оставляя алые следы, и всякий, кто его видел, слагает предания о бедах и несчастьях. Короче говоря, это Валстракс. Не теряй бдительности ни на секунду.</li>
+  </GCF_Quest_ValstraxHunt.questDescriptionRules.rulesStrings>
+
+  <GCF_Quest_RuinedPinnacle.questNameRules.rulesStrings>
+    <li>questName-&gt;Разрушенная вершина</li>
+  </GCF_Quest_RuinedPinnacle.questNameRules.rulesStrings>
+  <GCF_Quest_RuinedPinnacle.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Над морем облаков возвышаются обветренные каменные руины на вершинах скал: [site_label]. Вдали от мира людей на этой выси покоится Серебряная комета.</li>
+  </GCF_Quest_RuinedPinnacle.questDescriptionRules.rulesStrings>
+</LanguageData>

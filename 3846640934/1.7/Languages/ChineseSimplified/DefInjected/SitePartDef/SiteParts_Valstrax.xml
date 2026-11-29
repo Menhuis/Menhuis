@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_SitePart_RuinedPinnacle.label>遗群岭</GCF_SitePart_RuinedPinnacle.label>
+  <GCF_SitePart_RuinedPinnacle.description>直插云海的险峻群峰，遍布古老风化的砖石遗迹。</GCF_SitePart_RuinedPinnacle.description>
+  <GCF_SitePart_RuinedPinnacle.approachingReportString>正在接近遗群岭。</GCF_SitePart_RuinedPinnacle.approachingReportString>
+  <GCF_SitePart_RuinedPinnacle.arrivedLetter>云海翻涌的群峰之巅，古老石桥连通着风化的遗迹高台。北侧绝巅之上，银翼的天彗龙正静静停驻。</GCF_SitePart_RuinedPinnacle.arrivedLetter>
+
+  <GCF_SitePart_ValstraxLair.label>天彗龙高崖栖域</GCF_SitePart_ValstraxLair.label>
+  <GCF_SitePart_ValstraxLair.description>高空劲风呼啸、岩石焦黑的险峻断崖，银翼凶星天彗龙正栖息于此。</GCF_SitePart_ValstraxLair.description>
+  <GCF_SitePart_ValstraxLair.approachingReportString>正在接近天彗龙高崖栖域。</GCF_SitePart_ValstraxLair.approachingReportString>
+  <GCF_SitePart_ValstraxLair.arrivedLetter>调查小队已抵达风蚀高崖。稀薄的山风中残留着焦灼的气息与赤红余烬，银翼的凶星正盘踞于前方的绝壁之上。</GCF_SitePart_ValstraxLair.arrivedLetter>
+</LanguageData>

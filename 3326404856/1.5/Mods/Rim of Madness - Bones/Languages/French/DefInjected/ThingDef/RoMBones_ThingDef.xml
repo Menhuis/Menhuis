@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<VBY_BoneNeedle.label>aiguille en os</VBY_BoneNeedle.label>
+<VBY_BoneNeedle.description>Un mince morceau d'os qui a été façonné pour tenir un fil pour les travaux de couture.</VBY_BoneNeedle.description>
+<VBY_BoneNeedle.tools.bone_point.label>pointe d'os</VBY_BoneNeedle.tools.bone_point.label>
+
+<VBY_BoneShovel.label>pelle en os</VBY_BoneShovel.label>
+<VBY_BoneShovel.description>Un large morceau d'os attaché à un manche. Utilisé principalement pour creuser.</VBY_BoneShovel.description>
+<VBY_BoneShovel.tools.handle.label>manche</VBY_BoneShovel.tools.handle.label>
+<VBY_BoneShovel.tools.head.label>tête</VBY_BoneShovel.tools.head.label>
+
+<VBY_BoneKnife.label>couteau en os</VBY_BoneKnife.label>
+<VBY_BoneKnife.description>Une longue tige d'os aiguisé attachée à un solide morceau de bois. Elle est tranchante et efficace.</VBY_BoneKnife.description>
+<VBY_BoneKnife.tools.handle.label>poignée</VBY_BoneKnife.tools.handle.label>
+<VBY_BoneKnife.tools.blade.label>lame</VBY_BoneKnife.tools.blade.label>
+<VBY_BoneKnife.tools.point.label>pointe</VBY_BoneKnife.tools.point.label>
+
+<VBY_BoneWhistle.label>sifflet en os</VBY_BoneWhistle.label>
+<VBY_BoneWhistle.description>Un morceau d'os qui a été évidé et transformé en sifflet qui fonctionne bien pour dresser les animaux.</VBY_BoneWhistle.description>
+<VBY_BoneWhistle.tools.jab.label>sifflet</VBY_BoneWhistle.tools.jab.label>
+
+<VBY_BoneHarpoon.label>harpon en os</VBY_BoneHarpoon.label>
+<VBY_BoneHarpoon.description>Os aiguisé attaché à un morceau de bois, semblable à une lance, mais avec des crochets (alias des griffes) conçus pour se fixer dans la créature chassée afin que le chasseur puisse la tirer vers lui et s'en approcher pour la tuer. Le harpon peut, bien sûr, être utilisé comme une arme.</VBY_BoneHarpoon.description>
+<VBY_BoneHarpoon.tools.shaft.label>manche</VBY_BoneHarpoon.tools.shaft.label>
+<VBY_BoneHarpoon.tools.point.label>pointe</VBY_BoneHarpoon.tools.point.label>
+<VBY_BoneHarpoon.tools.hooks.label>crochets</VBY_BoneHarpoon.tools.hooks.label>
+
+<VBY_BoneSaw.label>scie en os</VBY_BoneSaw.label>
+<VBY_BoneSaw.description>Os dentelé fixé à un morceau de bois courbé. Les dents en os permettent d'abattre rapidement un tronc d'arbre.</VBY_BoneSaw.description>
+<VBY_BoneSaw.tools.handle.label>poignée</VBY_BoneSaw.tools.handle.label>
+<VBY_BoneSaw.tools.edge.label>tranchant</VBY_BoneSaw.tools.edge.label>
+
+<VBY_BoneSpear.label>lance en os</VBY_BoneSpear.label>
+<VBY_BoneSpear.description>Une pièce de bois solide avec un fragment d'os attaché à l'extrémité. Parfait pour chasser le gibier ou défendre la colonie.</VBY_BoneSpear.description>
+<VBY_BoneSpear.tools.shaft.label>manche</VBY_BoneSpear.tools.shaft.label>
+<VBY_BoneSpear.tools.point.label>pointe</VBY_BoneSpear.tools.point.label>
+
+<VBY_BoneTotem.label>totem en os</VBY_BoneTotem.label>
+<VBY_BoneTotem.description>Une grande statue artistique faite d'os. Reconnaissez-vous quelqu'un ?</VBY_BoneTotem.description>
+
+
+</LanguageData>

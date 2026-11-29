@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: blood drinking from TargetA. -->
+<BC_BloodDrinking.reportString>boit le sang de TargetA.</BC_BloodDrinking.reportString>
+
+<!-- EN: eating. -->
+<BC_BottomFeeder.reportString>mange.</BC_BottomFeeder.reportString>
+
+<!-- EN: eating TargetA. -->
+<BC_EatCustomThing.reportString>mange TargetA.</BC_EatCustomThing.reportString>
+
+<!-- EN: harvesting animal product from TargetA. -->
+<BC_HarvestAnimalProduct.reportString>récolte les produits animaliers sur TargetA.</BC_HarvestAnimalProduct.reportString>
+
+<!-- EN: mating with TargetA. -->
+<BC_HermaphroditicMate.reportString>s'accouple avec TargetA.</BC_HermaphroditicMate.reportString>
+
+<!-- EN: devouring TargetA. -->
+<BMT_DevourHungering.reportString>dévore TargetA.</BMT_DevourHungering.reportString>
+
+
+</LanguageData>

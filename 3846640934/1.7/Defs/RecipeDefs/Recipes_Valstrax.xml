@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef>
+    <defName>GCF_Make_ValstraxIntel</defName>
+    <label>make Valstrax intel</label>
+    <description>Compile high-altitude traces from Valstrax materials into an Elder Dragon observation dossier.</description>
+    <jobString>Compiling Valstrax ecological intel.</jobString>
+    <workAmount>900</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Intellectual</workSkill>
+    <workSkillLearnFactor>0.8</workSkillLearnFactor>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>GCF_ValstraxSpineShell</li>
+            <li>GCF_ValstraxLancewing</li>
+            <li>GCF_ValstraxCrimsonOrb</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>GCF_ValstraxSpineShell</li>
+        <li>GCF_ValstraxLancewing</li>
+        <li>GCF_ValstraxCrimsonOrb</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>GCF_ValstraxSpineShell</li>
+        <li>GCF_ValstraxLancewing</li>
+        <li>GCF_ValstraxCrimsonOrb</li>
+      </thingDefs>
+    </defaultIngredientFilter>
+    <products>
+      <GCF_ValstraxIntel>1</GCF_ValstraxIntel>
+    </products>
+    <recipeUsers>
+      <li>CraftingSpot</li>
+      <li>HandTailoringBench</li>
+      <li>ElectricTailoringBench</li>
+      <li>FueledSmithy</li>
+      <li>ElectricSmithy</li>
+      <li>TableMachining</li>
+      <li>FabricationBench</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>

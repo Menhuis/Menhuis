@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: had to wait to be served -->
+<Storefront_HadToWait.stages.had_to_wait_to_be_served.label>a dû attendre pour être servi</Storefront_HadToWait.stages.had_to_wait_to_be_served.label>
+<!-- EN: I had to wait long in the store. -->
+<Storefront_HadToWait.stages.had_to_wait_to_be_served.description>J'ai dû attendre longtemps dans le magasin.</Storefront_HadToWait.stages.had_to_wait_to_be_served.description>
+
+<!-- EN: awful service -->
+<Storefront_Serviced.stages.awful_service.label>service horrible</Storefront_Serviced.stages.awful_service.label>
+<!-- EN: bad service -->
+<Storefront_Serviced.stages.bad_service.label>mauvais service</Storefront_Serviced.stages.bad_service.label>
+<!-- EN: decent service -->
+<Storefront_Serviced.stages.decent_service.label>service décent</Storefront_Serviced.stages.decent_service.label>
+<!-- EN: good service -->
+<Storefront_Serviced.stages.good_service.label>bon service</Storefront_Serviced.stages.good_service.label>
+<!-- EN: excellent service -->
+<Storefront_Serviced.stages.excellent_service.label>excellent service</Storefront_Serviced.stages.excellent_service.label>
+
+<!-- EN: had awful service -->
+<Storefront_ServicedMood.stages.had_awful_service.label>avait un service horrible</Storefront_ServicedMood.stages.had_awful_service.label>
+<!-- EN: I've been treated awfully. -->
+<Storefront_ServicedMood.stages.had_awful_service.description>J'ai été très mal traité.</Storefront_ServicedMood.stages.had_awful_service.description>
+<!-- EN: had bad service -->
+<Storefront_ServicedMood.stages.had_bad_service.label>avait un mauvais service</Storefront_ServicedMood.stages.had_bad_service.label>
+<!-- EN: I've been treated poorly. -->
+<Storefront_ServicedMood.stages.had_bad_service.description>J'ai été mal traité.</Storefront_ServicedMood.stages.had_bad_service.description>
+<!-- EN: had decent service -->
+<Storefront_ServicedMood.stages.had_decent_service.label>avait un service décent</Storefront_ServicedMood.stages.had_decent_service.label>
+<!-- EN: I've been treated decently. -->
+<Storefront_ServicedMood.stages.had_decent_service.description>J'ai été traité décemment.</Storefront_ServicedMood.stages.had_decent_service.description>
+<!-- EN: had good service -->
+<Storefront_ServicedMood.stages.had_good_service.label>avait un bon service</Storefront_ServicedMood.stages.had_good_service.label>
+<!-- EN: I've been treated well. -->
+<Storefront_ServicedMood.stages.had_good_service.description>J'ai été bien traité.</Storefront_ServicedMood.stages.had_good_service.description>
+<!-- EN: had excellent service -->
+<Storefront_ServicedMood.stages.had_excellent_service.label>avait un excellent service</Storefront_ServicedMood.stages.had_excellent_service.label>
+<!-- EN: I've been treated exceptionally well. -->
+<Storefront_ServicedMood.stages.had_excellent_service.description>J'ai été exceptionnellement bien traité.</Storefront_ServicedMood.stages.had_excellent_service.description>
+
+
+</LanguageData>

@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+<!-- Messages -->
+<!-- EN: Your store has earned {0} today. -->
+<StoreMessageIncomeToday>Votre magasin a gagné {0} aujourd'hui.</StoreMessageIncomeToday>
+
+<!-- EN: Shop -->
+<TabRegisterStore>Magasin</TabRegisterStore>
+
+<!-- Store selection -->
+<!-- EN: store {0} -->
+<StoreDefaultName>magasin n°{0}</StoreDefaultName>
+<!-- EN: Rename this store. -->
+<StoreTooltipRename>Renommer ce magasin.</StoreTooltipRename>
+
+<!-- Settings -->
+<!-- EN: Opened -->
+<TabRegisterOpened>Ouvrir l'établissement</TabRegisterOpened>
+<!-- EN: When checked, customers can visit while a shift is active. -->
+<TabRegisterOpenedTooltip>Si activé, les clients peuvent visiter votre établissement pendant que le personnel s’active à la tâche.</TabRegisterOpenedTooltip>
+
+<!-- Stats -->
+<!-- EN: Radius -->
+<TabRegisterRadius>Rayon</TabRegisterRadius>
+<!-- EN: Active staff: -->
+<TabRegisterActiveStaff>Personnel actif :</TabRegisterActiveStaff>
+<!-- EN: Customers: -->
+<TabRegisterCustomers>Clientèle :</TabRegisterCustomers>
+<!-- EN: Stocked: -->
+<TabRegisterStocked>Stockage :</TabRegisterStocked>
+<!-- EN: Earned yesterday: -->
+<TabRegisterEarnedYesterday>Recette de la veille :</TabRegisterEarnedYesterday>
+<!-- EN: Earned today: -->
+<TabRegisterEarnedToday>Recette du jour :</TabRegisterEarnedToday>
+
+<!-- Alerts -->
+<!-- EN: No register -->
+<AlertNoRegister>Aucune caisse</AlertNoRegister>
+<!-- EN: To open your store, you need at least one register. This can be built from the production tab. -->
+<AlertNoRegisterExplanation>Pour ouvrir votre magasin, vous avez besoin d'au moins une caisse enregistreuse. Celle-ci peut être construite à partir de l'onglet production.</AlertNoRegisterExplanation>
+<!-- EN: No cashier -->
+<AlertNoCashier>Aucun caissier</AlertNoCashier>
+<!-- EN: To operate your store, you need to set up at least one shift at a register and assign a capable cashier. -->
+<AlertNoCashierExplanation>Pour faire fonctionner votre magasin, vous devez mettre en place au moins un poste depuis la caisse enregistreuse et y assigner un caissier.</AlertNoCashierExplanation>
+
+
+<!-- Tabletop -->
+<!-- EN: Must be placed on a table. -->
+<MustPlaceOnTable>Doit être placé sur une table.</MustPlaceOnTable>
+<!-- EN: Must be placed on clear surface. -->
+<MustPlaceOnFreeSurface>Doit être placé sur une surface libre.</MustPlaceOnFreeSurface>
+
+<!-- Shifts -->
+<!-- EN: Shifts -->
+<TabRegisterShifts>Équipes</TabRegisterShifts>
+<!-- EN: + -->
+<TabRegisterShiftsAdd>&#10010;</TabRegisterShiftsAdd><!-- + -->
+<!-- EN: × -->
+<TabRegisterShiftsRemove>&#x2716;</TabRegisterShiftsRemove><!-- - -->
+<!-- EN: No one -->
+<TabRegisterShiftsEmpty>(personne)</TabRegisterShiftsEmpty>
+<!-- EN: Assign -->
+<TabRegisterShiftsAssign>Assigner</TabRegisterShiftsAssign>
+<!-- EN: No mod uses this register -->
+<TabRegisterShiftsRejectedMissingMods>Aucun mod n'utilise cette caisse</TabRegisterShiftsRejectedMissingMods>
+<!-- EN: Doesn't do this kind of work -->
+<TabRegisterShiftsRejectedNoWork>Ne fait pas ce type de travail</TabRegisterShiftsRejectedNoWork>
+<!-- EN: Stand by -->
+<TabRegisterShiftsStandby>En attente</TabRegisterShiftsStandby>
+<!-- EN: Colonists with an active shift will wait here. Only more important tasks have priority. -->
+<TabRegisterShiftsStandbyDesc>Les colons ayant un poste actif attendront ici. Seules les tâches les plus importantes sont prioritaires.</TabRegisterShiftsStandbyDesc>
+
+<!-- Settings -->
+<!-- EN: Inactive if everyone sleeps -->
+<InactiveIfEveryoneIsSleeping>Inactif si tout le monde dort</InactiveIfEveryoneIsSleeping>
+<!-- EN: This register and all active shifts are disabled when all currently assigned colonists are sleeping. If they are downed or traveling, the same happens either way. -->
+<InactiveIfEveryoneIsSleepingDesc>Cette caisse et tous les équipes actives sont désactivées lorsque tous les colons actuellement assignés dorment. S'ils sont abattus ou en voyage, il en va de même.</InactiveIfEveryoneIsSleepingDesc>
+<!-- EN: Radius -->
+<RegisterRadiusTitle>Rayon</RegisterRadiusTitle>
+<!-- EN: Radius -->
+<RegisterRadiusValue>Rayon</RegisterRadiusValue>
+<!-- EN: Include room -->
+<RegisterRadiusIncludeRegion>Inclure la pièce</RegisterRadiusIncludeRegion>
+
+
+</LanguageData>

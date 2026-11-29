@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Mint.Setup>Configurer</Mint.Setup>
+  <EnablePinningResources>Activer épingler ressource</EnablePinningResources>
+  <EnablePinningResourcesTip>Ctrl clic sur les éléments de la ressource affichée pour les placer en haut de la liste (mode catégorie uniquement)</EnablePinningResourcesTip>
+  <ShowHideResourceList>Cacher affichage ressources</ShowHideResourceList>
+  <ShowHideResourceListTip>Cacher l'affichage des ressources à gauche de l'écran</ShowHideResourceListTip>
+  <dragdropdes>Glisser\n&amp;\nDéposer</dragdropdes>
+  <ReplacePlantMenu>Menu Icônes Plantes</ReplacePlantMenu>
+  <ResearchCompletionMode>Recherche terminée</ResearchCompletionMode>
+  <MintHelpLinks>Liens de Support</MintHelpLinks>
+  <MintDiscord>Discord Mods Dubs</MintDiscord>
+  <ProjectStalled>Les exigences du projet de recherche ne sont pas respectées</ProjectStalled>
+  <ProjectStopped>Recherche arrêté</ProjectStopped>
+  <MintWiki>Menus Wiki Mint</MintWiki>
+  <SetButtonsFromBuildo>Ajouter des boutons à l'aide du menu de construction Mint (ctrl clic sur le menu architecte)</SetButtonsFromBuildo>
+  <BillSearchTip>Les mots consultables comprennent:\n\nTous les mots dans les étiquettes notes produits, ex. un pantalon\n\nCatégories d'objets, ex. cuir\n\nGroupes de parties du corps, par ex. tête\n\nTags, ex. industriel\n\nCouches, ex. plafond</BillSearchTip>
+  <NoActiveProject>Aucune recherche sélectionnée</NoActiveProject>
+  <TargetProject>Recherche cible: {0}</TargetProject>
+  <MintWheelDesc>Mint Roue {0}/{1} Ctrl + Clic pour assigner</MintWheelDesc>
+  <MintWheelEditMode>Cliquer sur les désignateurs dans le menu de l'architecte pour les ajouter à la roue.\nGlisser-déposer pour les ajouter à la roue</MintWheelEditMode>
+  <MintWheelMenu>Menu Icône Roue</MintWheelMenu>
+  <MintWheelonrightclick>Menu Roue sur clic droit</MintWheelonrightclick>
+  <MintWheelRightClickDesc>Ouvrir Icône Roue sur un clic droit au lieu d'ouvrir le menu d'architecte</MintWheelRightClickDesc>
+  <MintWheel>Mint roue</MintWheel>
+  <MintBuildMenu>Menu Construction</MintBuildMenu>
+  <AutoFocusSearch>Zone de recherche mise au point auto</AutoFocusSearch>
+  <AutoFocusSearchDesc>Concentrer automatiquement la zone de recherche pour commencer à taper chaque fois que le menu de construction est ouvert</AutoFocusSearchDesc>
+  <OverrideArchitectTab>Remplacer l'onglet architecte</OverrideArchitectTab>
+  <OverrideArchitectTabDesc>Faire du menu de construction l'onglet par défaut de architecte (maintener la touche ctrl pour la valeur par défaut)</OverrideArchitectTabDesc>
+  <ResearchMenu>Menu Recherche</ResearchMenu>
+  <MintListWidth>Largeur de la liste</MintListWidth>
+  <OverrideResearchTab>Remplacer l'onglet de recherche</OverrideResearchTab>
+  <OverrideResearchTabDesc>Faire du menu de recherche Mint l'onglet de recherche par défaut (maintener la touche Ctrl pour la valeur par défaut)</OverrideResearchTabDesc>
+  <UnlockedThings>Débloquer les choses</UnlockedThings>
+  <HideFinishedProjects>Masquer recherche terminée</HideFinishedProjects>
+  <HideLockedProjects>Masquer recherche verrouillée</HideLockedProjects>
+  <PinnedRes>Epinglé</PinnedRes>
+
+  <MintExperimental>Extras </MintExperimental>
+  <Autoprojectstep>Étape de projet automatique</Autoprojectstep>
+  <AutoprojectstepDesc>Lancer automatiquement la prochaine étape du projet de recherche pour terminer le projet cible</AutoprojectstepDesc>
+  <MintBills>Menu Tâches :</MintBills>
+  <ListWidth>Largeur de liste</ListWidth>
+  <RowHeight>Hauteur de ligne</RowHeight>
+  <InfocardWidth>Largeur liste information</InfocardWidth>
+  <TopOffset>Décalage supérieur</TopOffset>
+  <MaxHeight>Hauteur maximum</MaxHeight>
+  <MintPlants>Menu Plantes :</MintPlants>
+  <BoxSizeX>Largeur icône</BoxSizeX>
+  <BoxSizeY>Hauteur icône</BoxSizeY>
+  <MintResetAll>Réinitialiser</MintResetAll>
+
+<Mint.AssignMenu>Attribuer Mint Menu</Mint.AssignMenu>
+<Mint.AssignMenuDesc>Remplacer le menu d'affectation par défaut par Mint Menu</Mint.AssignMenuDesc>
+
+<MessageCantEquipWhileDowned>On ne peut pas s'équiper quand on est à terre</MessageCantEquipWhileDowned>
+<Mint.ShowMintBillsButton>Afficher Mint Menu barre du bas</Mint.ShowMintBillsButton>
+<Mint.ShowMintBillsButtonTip>Afficher le bouton "Mint Menu" dans la liste des onglets principaux en bas de l'écran.</Mint.ShowMintBillsButtonTip>
+<ReplacePlantMenuTip>Ouvrir le menu Mint Menu au lieu du menu déroulant de la vanilla, si désactivé, vous pouvez faire un Ctrl-Clic pour ouvrir Mint Menu à la place.</ReplacePlantMenuTip>
+<Mint.ShowBillWorkIcons>Montrer le travail pour faire des icônes</Mint.ShowBillWorkIcons>
+<Mint.ShowBillIngredientIcons>Afficher les icônes des ingrédients</Mint.ShowBillIngredientIcons>
+<Mint.ConfirmDeleteTemplate>Confirmer la suppression du clone</Mint.ConfirmDeleteTemplate>
+<Mint.RenameTemplateTip>Renommer</Mint.RenameTemplateTip>
+<Mint.Clones>Dupliquer</Mint.Clones>
+<Mint.Bills>Tâches</Mint.Bills>
+<Mint.PasteTemplateTip>Coller la liste des projets dans les tâches</Mint.PasteTemplateTip>
+<Mint.CloneBills>Dupliquer</Mint.CloneBills>
+<Mint.DeleteTemplate>Supprimer</Mint.DeleteTemplate>
+<Mint.CloneWorktable>Dupliquer la liste des projets de cet atelier</Mint.CloneWorktable>
+<Mint.SelectABenchToAddBills>Sélectionner un atelier pour ajouter un projet</Mint.SelectABenchToAddBills>
+<AutoCloseArchitect>Fermer la sélection</AutoCloseArchitect>
+<AutoCloseArchitectDesc>Ferme le menu architecte lorsqu'un désignateur est sélectionné.</AutoCloseArchitectDesc>
+<ResearchQueueTip>File d'attente Recherche - Glisser pour commander</ResearchQueueTip>
+<QueueResearchProj>File d'attente</QueueResearchProj>
+<MintResourceReadout>Lecture données Mint</MintResourceReadout>
+
+
+<Mint.GearMenu>Mint Gear Menu (Expérimental)</Mint.GearMenu>
+<Mint.GearMenuVisible>Bouton principal visible</Mint.GearMenuVisible>
+<Mint.GearMenuDesc>Activer un bouton pour ouvrir un menu de gestion des équipements qui vous permet de glisser et déposer les équipements disponibles sur n'importe quel colon</Mint.GearMenuDesc>
+
+
+</LanguageData>

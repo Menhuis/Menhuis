@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>GCF_Hediff_ValstraxDragonEnergy</defName>
+    <label>Dragonheart</label>
+    <description>Overflowing crimson dragon energy courses through the elder dragon's body, darkening its crests and wingblades while supercharging its jet propulsion.</description>
+    <hediffClass>GiantCreatureFramework.Hediff_ValstraxDragonEnergy</hediffClass>
+    <defaultLabelColor>(0.96, 0.22, 0.24)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>inhaling air</label>
+        <statOffsets>
+          <MoveSpeed>-0.40</MoveSpeed>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.60</minSeverity>
+        <label>active</label>
+        <statOffsets>
+          <MoveSpeed>1.65</MoveSpeed>
+          <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+          <ArmorRating_Heat>0.35</ArmorRating_Heat>
+        </statOffsets>
+        <statFactors>
+          <MeleeDamageFactor>1.20</MeleeDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

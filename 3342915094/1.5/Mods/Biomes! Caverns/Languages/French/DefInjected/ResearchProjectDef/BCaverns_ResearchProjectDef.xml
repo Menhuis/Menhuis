@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: specialized fungi -->
+<BMT_AdvancedFungi.label>TODO</BMT_AdvancedFungi.label>
+<!-- EN: Research how to grow strange fungi with unique functions, from cooling to exploding. -->
+<BMT_AdvancedFungi.description>TODO</BMT_AdvancedFungi.description>
+
+<!-- EN: crystallization -->
+<BMT_CrystalIncubator.label>TODO</BMT_CrystalIncubator.label>
+<!-- EN: Research methods of artificial crystal growth. -->
+<BMT_CrystalIncubator.description>TODO</BMT_CrystalIncubator.description>
+
+
+<!-- EN: mushroom mastery -->
+<BMT_ResearchMushrooms.label>TODO</BMT_ResearchMushrooms.label>
+<!-- EN: Research how to grow delicate cave fungi, and how to use their products. -->
+<BMT_ResearchMushrooms.description>TODO</BMT_ResearchMushrooms.description>
+
+
+</LanguageData>

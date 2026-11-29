@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: excise megaphorid larvae -->
+<BMT_ExciseLarvae.label>TODO</BMT_ExciseLarvae.label>
+<!-- EN: Excise parasitic larvae that are eating the infected alive. -->
+<BMT_ExciseLarvae.description>TODO</BMT_ExciseLarvae.description>
+<!-- EN: Excising larvae. -->
+<BMT_ExciseLarvae.jobString>TODO</BMT_ExciseLarvae.jobString>
+<!-- EN: {0} has successfully excised {1}'s parasitic infection. -->
+<BMT_ExciseLarvae.successfullyRemovedHediffMessage>TODO</BMT_ExciseLarvae.successfullyRemovedHediffMessage>
+
+
+</LanguageData>

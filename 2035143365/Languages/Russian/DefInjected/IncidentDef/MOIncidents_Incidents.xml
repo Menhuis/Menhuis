@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Not working correctly right now
+  <IncidentDef>
+    <defName>MO_Recovery</defName>
+    <label>recover</label>
+    <targetType>BaseMap</targetType>
+    <WorkerClass>MoreIncidents.MOIncidentWorker_Recovery</WorkerClass>
+    <baseChance>2</baseChance>
+    <minRefireDays>30</minRefireDays>
+  </IncidentDef> -->
+  <!-- Bugged
+  <IncidentDef>
+    <defName>MO_Calm</defName>
+    <label>calm weather</label>
+    <targetType>BaseMap</targetType>
+    <WorkerClass>MoreIncidents.MOIncidentWorker_CalmWeather</WorkerClass>
+    <baseChance>2</baseChance>
+    <minRefireDays>8</minRefireDays>
+  </IncidentDef> -->
+  <!-- Not working like I want to right now
+  <IncidentDef>
+    <defName>MO_GoodRest</defName>
+    <label>good rest</label>
+    <targetType>BaseMap</targetType>
+    <WorkerClass>MoreIncidents.MOIncidentWorker_GoodRest</WorkerClass>
+    <baseChance>4</baseChance>
+    <minRefireDays>5</minRefireDays>
+  </IncidentDef> -->
+  <!-- What's this? -->
+</LanguageData>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<loadFolders>
+    <v1.0>
+        <li IfModActive="ludeon.rimworld">Core</li>
+        <li IfModActive="ludeon.rimworld.royalty">Royalty</li>
+        <li IfModActive="ludeon.rimworld.ideology">Ideology</li>
+        <li IfModActive="ludeon.rimworld.biotech">Biotech</li>
+        <li IfModActive="ludeon.rimworld.anomaly">Anomaly</li>
+        <li IfModActive="ludeon.rimworld.odyssey">Odyssey</li>
+    </v1.0>
+    <v1.1>
+        <li IfModActive="ludeon.rimworld">Core</li>
+        <li IfModActive="ludeon.rimworld.royalty">Royalty</li>
+        <li IfModActive="ludeon.rimworld.ideology">Ideology</li>
+        <li IfModActive="ludeon.rimworld.biotech">Biotech</li>
+        <li IfModActive="ludeon.rimworld.anomaly">Anomaly</li>
+        <li IfModActive="ludeon.rimworld.odyssey">Odyssey</li>
+    </v1.1>
+    <v1.2>
+        <li IfModActive="ludeon.rimworld">Core</li>
+        <li IfModActive="ludeon.rimworld.royalty">Royalty</li>
+        <li IfModActive="ludeon.rimworld.ideology">Ideology</li>
+        <li IfModActive="ludeon.rimworld.biotech">Biotech</li>
+        <li IfModActive="ludeon.rimworld.anomaly">Anomaly</li>
+        <li IfModActive="ludeon.rimworld.odyssey">Odyssey</li>
+    </v1.2>
+    <v1.3>
+        <li IfModActive="ludeon.rimworld">Core</li>
+        <li IfModActive="ludeon.rimworld.royalty">Royalty</li>
+        <li IfModActive="ludeon.rimworld.ideology">Ideology</li>
+        <li IfModActive="ludeon.rimworld.biotech">Biotech</li>
+        <li IfModActive="ludeon.rimworld.anomaly">Anomaly</li>
+        <li IfModActive="ludeon.rimworld.odyssey">Odyssey</li>
+    </v1.3>
+    <v1.4>
+        <li IfModActive="ludeon.rimworld">Core</li>
+        <li IfModActive="ludeon.rimworld.royalty">Royalty</li>
+        <li IfModActive="ludeon.rimworld.ideology">Ideology</li>
+        <li IfModActive="ludeon.rimworld.biotech">Biotech</li>
+        <li IfModActive="ludeon.rimworld.anomaly">Anomaly</li>
+        <li IfModActive="ludeon.rimworld.odyssey">Odyssey</li>
+    </v1.4>
+    <v1.5>
+        <li IfModActive="ludeon.rimworld">Core</li>
+        <li IfModActive="ludeon.rimworld.royalty">Royalty</li>
+        <li IfModActive="ludeon.rimworld.ideology">Ideology</li>
+        <li IfModActive="ludeon.rimworld.biotech">Biotech</li>
+        <li IfModActive="ludeon.rimworld.anomaly">Anomaly</li>
+        <li IfModActive="ludeon.rimworld.odyssey">Odyssey</li>
+    </v1.5>
+    <v1.6>
+        <li IfModActive="ludeon.rimworld">Core</li>
+        <li IfModActive="ludeon.rimworld.royalty">Royalty</li>
+        <li IfModActive="ludeon.rimworld.ideology">Ideology</li>
+        <li IfModActive="ludeon.rimworld.biotech">Biotech</li>
+        <li IfModActive="ludeon.rimworld.anomaly">Anomaly</li>
+        <li IfModActive="ludeon.rimworld.odyssey">Odyssey</li>
+    </v1.6>
+</loadFolders>

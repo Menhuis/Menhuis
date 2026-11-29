@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<Line.label>ligne</Line.label>
+<Line.description>Désigner en une ligne.</Line.description>
+
+<LineFreeform.label>ligne libre</LineFreeform.label>
+<LineFreeform.description>Désigner avec une ligne de forme libre, comme un crayon.</LineFreeform.description>
+
+<Rectangle.label>rectangle</Rectangle.label>
+<Rectangle.description>Désigner en un rectangle.</Rectangle.description>
+
+<RectangleFilled.label>rectangle plein</RectangleFilled.label>
+<RectangleFilled.description>Désigner en un rectangle rempli.</RectangleFilled.description>
+
+<Rectangle_Input.label>rectangle</Rectangle_Input.label>
+<Rectangle_Input.description>Désigner en un rectangle.</Rectangle_Input.description>
+
+<RectangleFilled_Input.label>rectangle plein</RectangleFilled_Input.label>
+<RectangleFilled_Input.description>Désigner en un rectangle rempli.</RectangleFilled_Input.description>
+
+<Ellipse.label>ellipse</Ellipse.label>
+<Ellipse.description>Désigner en une ellipse.</Ellipse.description>
+
+<EllipseFilled.label>ellipse pleine</EllipseFilled.label>
+<EllipseFilled.description>Désigner en une ellipse remplie.</EllipseFilled.description>
+
+<Ellipse_Input.label>ellipse</Ellipse_Input.label>
+<Ellipse_Input.description>Désigner en une ellipse.</Ellipse_Input.description>
+
+<EllipseFilled_Input.label>ellipse pleine</EllipseFilled_Input.label>
+<EllipseFilled_Input.description>Désigner en une ellipse remplie.</EllipseFilled_Input.description>
+
+<Hexagon.label>hexagone</Hexagon.label>
+<Hexagon.description>Désigner en un hexagone.</Hexagon.description>
+
+<HexagonFilled.label>hexagone plein</HexagonFilled.label>
+<HexagonFilled.description>Désigner en un hexagone rempli.</HexagonFilled.description>
+
+<MidpointHexagon.label>hexagone centré</MidpointHexagon.label>
+<MidpointHexagon.description>Désigner un hexagone à partir du centre.</MidpointHexagon.description>
+
+<MidpointHexagonFilled.label>hexagone plein centré</MidpointHexagonFilled.label>
+<MidpointHexagonFilled.description>Désigner un hexagone plein à partir du centre.</MidpointHexagonFilled.description>
+
+<Pentagon.label>pentagone</Pentagon.label>
+<Pentagon.description>Désigner en un pentagone.</Pentagon.description>
+
+<PentagonFilled.label>pentagone plein</PentagonFilled.label>
+<PentagonFilled.description>Désigner en un pentagone rempli.</PentagonFilled.description>
+
+<Circle.label>cercle</Circle.label>
+<Circle.description>Désigner en un cercle.</Circle.description>
+
+<CircleFilled.label>cercle plein</CircleFilled.label>
+<CircleFilled.description>Désigner en un cercle rempli.</CircleFilled.description>
+
+<FloodFill.label>remplir</FloodFill.label>
+<FloodFill.description>Remplir entre une zone murée.</FloodFill.description>
+
+<SunLamp.label>lampe horticole</SunLamp.label>
+<SunLamp.description>Désigner en forme de rayon d'une lampe horticole.</SunLamp.description>
+
+<SunLampOutline.label>contour lampe horticole</SunLampOutline.label>
+<SunLampOutline.description>Désigner le contour d'une forme de rayon d'une lampe horticole.</SunLampOutline.description>
+
+<TradeBeacon.label>balise de commerce</TradeBeacon.label>
+<TradeBeacon.description>Désigner en forme de rayon d'une balise de commerce.</TradeBeacon.description>
+
+<TradeBeaconOutline.label>contour balise de commerce</TradeBeaconOutline.label>
+<TradeBeaconOutline.description>Désigner le contour d'une forme de rayon d'une balise de commerce.</TradeBeaconOutline.description>
+
+<Undo.label>annuler</Undo.label>
+<Undo.description>Annuler la dernière action.</Undo.description>
+
+<Redo.label>rétablir</Redo.label>
+<Redo.description>Rétablir la dernière annulation.</Redo.description>
+
+
+</LanguageData>

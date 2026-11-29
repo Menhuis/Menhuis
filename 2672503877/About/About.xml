@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+	<name>Monster Hunter Rimworld Expansion</name>
+	<author>Holgast</author>
+	<url></url>
+	<supportedVersions>
+		<li>1.3</li>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+  	</supportedVersions>
+	<packageId>Hol.MHRWE</packageId>
+	<description>An expansion to Monster Hunter Rimworld that adds plants, potions, some QoL stuff, might add more in the future.\n\nWorks with both Legacy and later versions of MHRW - pre 1.6 doesn't have an 'alternative dependencies' capability so you'll just get dependency errors if you are using Legacy. But that's a 1.3 mod so what are you doing if you're still on that?</description>
+	<modDependenciesByVersion>
+  <v1.3>
+    <li>
+      <packageId>AsGAlligator.MHRW</packageId>
+      <displayName>Monster Hunter RimWorld</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2798478679</steamWorkshopUrl>
+    </li>
+  </v1.3>
+  <v1.4>
+    <li>
+      <packageId>AsGAlligator.MHRW</packageId>
+      <displayName>Monster Hunter RimWorld</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2798478679</steamWorkshopUrl>
+    </li>
+  </v1.4>
+  <v1.5>
+    <li>
+      <packageId>AsGAlligator.MHRW</packageId>
+      <displayName>Monster Hunter RimWorld</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2798478679</steamWorkshopUrl>
+    </li>
+  </v1.5>
+    <v1.6>
+    <li>
+      <packageId>BigBone87.MHRW</packageId>
+      <displayName>Monster Hunter RimWorld (Continued)</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3656798567</steamWorkshopUrl>
+    </li>
+  </v1.6>
+</modDependenciesByVersion>
+</ModMetaData>

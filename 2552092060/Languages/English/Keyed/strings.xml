@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<CommandResearchWhateverToggleLabel>Research whatever</CommandResearchWhateverToggleLabel>
+	<CommandResearchWhateverToggleDescActive>Active - colonists will choose something to research on their own.</CommandResearchWhateverToggleDescActive>
+	<CommandResearchWhateverToggleDescInactive>Inactive - colonists will not choose something to research on their own.</CommandResearchWhateverToggleDescInactive>
+	<ResearchWhateverNothingLeftToResearch>{0} has nothing left to research</ResearchWhateverNothingLeftToResearch>
+	<ResearchWhateverNewResearch>{0} has started a new research: {1}</ResearchWhateverNewResearch>
+	<CommandResearchWhateverToggleMute>Mute</CommandResearchWhateverToggleMute>
+	<CommandResearchWhateverToggleDefault>Default</CommandResearchWhateverToggleDefault>
+	<CommandResearchWhateverToggleLetter>Letter</CommandResearchWhateverToggleLetter>
+	<CommandResearchWhateverToggleNotice>Notice</CommandResearchWhateverToggleNotice>
+</LanguageData>

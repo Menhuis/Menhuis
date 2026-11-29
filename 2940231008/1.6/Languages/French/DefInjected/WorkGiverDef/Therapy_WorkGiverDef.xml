@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: wait for therapist -->
+<ReceiveTherapy.label>attendre un thérapeute</ReceiveTherapy.label>
+<!-- EN: waiting for therapist -->
+<ReceiveTherapy.gerund>attente du thérapeute</ReceiveTherapy.gerund>
+<!-- EN: wait for therapist -->
+<ReceiveTherapy.verb>attendre le thérapeute</ReceiveTherapy.verb>
+
+<!-- EN: counsel colonists -->
+<Therapy.label>conseillent les colons</Therapy.label>
+<!-- EN: counseling -->
+<Therapy.gerund>thérapie</Therapy.gerund>
+<!-- EN: counsel -->
+<Therapy.verb>conseiller</Therapy.verb>
+
+
+</LanguageData>

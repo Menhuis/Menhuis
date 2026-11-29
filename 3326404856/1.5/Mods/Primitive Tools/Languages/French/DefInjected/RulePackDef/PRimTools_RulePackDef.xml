@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN:
+  <li>r_logentry->[INITIATOR_definite] tried to sweep [TOOL_label] in [RECIPIENT_definite]'s eyes, but [RECIPIENT_definite] dodged out of the way.</li>
+  <li>r_logentry->[INITIATOR_definite] tried to sweep [TOOL_label] in [RECIPIENT_definite]'s eyes, but [RECIPIENT_definite] blocked it.</li>
+  <li>r_logentry->[INITIATOR_definite] tried to fling [TOOL_label] in [RECIPIENT_definite]'s eyes, but [RECIPIENT_definite] dodged out of the way.</li>
+  <li>r_logentry->[INITIATOR_definite] tried to fling [TOOL_label] in [RECIPIENT_definite]'s eyes, but [RECIPIENT_definite] blocked it.</li>
+  <li>r_logentry->[INITIATOR_definite] tried to spray [TOOL_label] in [RECIPIENT_definite]'s eyes, but [RECIPIENT_definite] dodged out of the way.</li>
+  <li>r_logentry->[INITIATOR_definite] tried to spray [TOOL_label] in [RECIPIENT_definite]'s eyes, but [RECIPIENT_definite] blocked it.</li>
+-->
+<Maneuver_SweepDebrisInEyes_MeleeDodge.rulePack.rulesStrings>
+  <li>r_logentry->[INITIATOR_definite] a essayé de balayer [TOOL_label] dans l'œil de [RECIPIENT_definite], mais [RECIPIENT_definite] a esquivé.</li>
+  <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_definite] a essayé de balayer [TOOL_label] dans l'œil de [RECIPIENT_definite], mais [RECIPIENT_definite] l'a bloqué.</li>
+  <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_definite] a essayé de balayer [TOOL_label] dans l'œil de [RECIPIENT_definite], mais [RECIPIENT_definite] l'a bloquée.</li>
+
+  <li>r_logentry->[INITIATOR_definite] a essayé de projeter [TOOL_label] dans l'œil de [RECIPIENT_definite], mais [RECIPIENT_definite] a esquivé.</li>
+  <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_definite] a essayé de projeter [TOOL_label] dans l'œil de [RECIPIENT_definite], mais [RECIPIENT_definite] l'a bloqué.</li>
+  <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_definite] a essayé de projeter [TOOL_label] dans l'œil de [RECIPIENT_definite], mais [RECIPIENT_definite] l'a bloquée.</li>
+
+  <li>r_logentry->[INITIATOR_definite] a essayé de pulvériser [TOOL_label] dans l'œil de [RECIPIENT_definite], mais [RECIPIENT_definite] a esquivé.</li>
+  <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_definite] a essayé de pulvériser [TOOL_label] dans l'œil de [RECIPIENT_definite], mais [RECIPIENT_definite] l'a bloqué.</li>
+  <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_definite] a essayé de pulvériser [TOOL_label] dans l'œil de [RECIPIENT_definite], mais [RECIPIENT_definite] l'a bloquée.</li>
+</Maneuver_SweepDebrisInEyes_MeleeDodge.rulePack.rulesStrings>
+
+<!-- EN:
+  <li>r_logentry->[INITIATOR_definite] tried to sweep [TOOL_label] in [RECIPIENT_definite]'s eyes, but missed.</li>
+  <li>r_logentry->[INITIATOR_definite] tried to fling [TOOL_label] in [RECIPIENT_definite]'s eyes, but missed.</li>
+  <li>r_logentry->[INITIATOR_definite] tried to spray [TOOL_label] in [RECIPIENT_definite]'s eyes, but missed.</li>
+-->
+<Maneuver_SweepDebrisInEyes_MeleeMiss.rulePack.rulesStrings>
+  <li>r_logentry->[INITIATOR_definite] a essayé de balayer [TOOL_label] dans l'œil de [RECIPIENT_definite], mais l'a raté.</li>
+  <li>r_logentry->[INITIATOR_definite] a essayé de projeter [TOOL_label] dans l'œil de [RECIPIENT_definite], mais l'a raté.</li>
+  <li>r_logentry->[INITIATOR_definite] a essayé de pulvériser [TOOL_label] dans l'œil de [RECIPIENT_definite], mais l'a raté.</li>
+</Maneuver_SweepDebrisInEyes_MeleeMiss.rulePack.rulesStrings>
+
+<!-- EN:
+  <li>r_logentry->[INITIATOR_definite] swept [TOOL_label] in [RECIPIENT_definite]'s eyes.</li>
+  <li>r_logentry(p=0.2)->[INITIATOR_definite] flung a spray of [TOOL_label] in [RECIPIENT_definite]'s eyes with [INITIATOR_possessive] [WEAPON_label].</li>
+  <li>r_logentry(p=0.2)->[INITIATOR_definite] sprayed [TOOL_label] in [RECIPIENT_definite]'s eyes with [INITIATOR_possessive] [WEAPON_label].</li>
+-->
+<VBY_Maneuver_SweepDebrisInEyes_MeleeHit.rulePack.rulesStrings>
+    <li>r_logentry->[INITIATOR_definite] a balayé [TOOL_label] dans l'œil de [RECIPIENT_definite].</li>
+  <li>r_logentry(p=0.2)->[INITIATOR_definite] a envoyé un jet [TOOL_label] dans les yeux de [RECIPIENT_definite] avec [WEAPON_indefinite].</li>
+  <li>r_logentry(p=0.2)->[INITIATOR_definite] a pulvérisé [TOOL_label] dans les yeux de [RECIPIENT_definite] avec [WEAPON_indefinite].</li>
+</VBY_Maneuver_SweepDebrisInEyes_MeleeHit.rulePack.rulesStrings>
+
+
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<JobDef>
+		<defName>MHRW_EatRocks</defName>
+		<driverClass>MonsterHunterRimworld.JobDriverEatRocks</driverClass>
+		<reportString>eating rocks.</reportString>
+		<casualInterruptible>true</casualInterruptible>
+		<suspendable>true</suspendable>
+	</JobDef>
+
+</Defs>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!--settings -->
+  <MFI_ticksToUpgrade>Время до того, как аванпост бандитов станет полноценной базой</MFI_ticksToUpgrade>
+  <MFI_pirateBaseUpgraderModifier>Частота распределения пиратов</MFI_pirateBaseUpgraderModifier>
+  <MFI_timeModifierBetweenFactionInteraction>Время между взаимодействиями фракций</MFI_timeModifierBetweenFactionInteraction>
+  <MFI_traderWealthOffsetFromTimesTraded>Количество серебра, переносимое торговцами (шкала с частотой появления)</MFI_traderWealthOffsetFromTimesTraded>
+  <MFI_LetterLabelBanditOutpostUpgraded>Аванпост бандитов увеличился</MFI_LetterLabelBanditOutpostUpgraded>
+  <MFI_LetterBanditOutpostUpgraded>Пираты из фракции {0} перестроили ближайший аванпост в базу!\n\nИногда они будут отправлять бойцов, которые проверят Вашу обороноспособность или оснуют новый авонпост, который вскоре может стать новой базой.</MFI_LetterBanditOutpostUpgraded>
+  <MFI_DesperateTrader>Отчаявшийся торговец</MFI_DesperateTrader>
+  <MFI_TraderSent>Спасибо, {0}. Их караван прибудет через {1}.</MFI_TraderSent>
+  <MFI_Trader>Торговец</MFI_Trader>
+  <MFI_CaravanWorking>Караван не может передвигаться, пока происходит уборка урожая.</MFI_CaravanWorking>
+  <MFI_FactionWarPeaceTalksIntroduction>Лидеры двух противостоящих фракций {0} и {1} соорудили аванпосты в разных углах временного лагеря. Напряжение между ними увеличилось после того, как Ваш переговорщик {2} пришел. Ваш переговорщик знает, что все его слова приведут к неизбежным последствиям.\n\n{2} может сказать следующее:</MFI_FactionWarPeaceTalksIntroduction>
+  <MFI_FactionWarPeaceTalksCurryFavour>Встреча с {0}</MFI_FactionWarPeaceTalksCurryFavour>
+  <MFI_FactionWarPeaceTalksSabotage>Подорвать мирные переговоры для улучшения колонии</MFI_FactionWarPeaceTalksSabotage>
+  <MFI_FactionWarPeaceTalksBrokerPeace>Мионый посредник между двумя фракциями</MFI_FactionWarPeaceTalksBrokerPeace>
+  <!-- Faction war, favour one faction over the other -->
+  <MFI_FactionWarFavourFactionDisaster>Переговоры прошли ужасно. Ни одна фракция не оценила стремление Вашего переговорщика уладить проблемы {0}. Попытки найти виновного расценились как признаки агрессии и, как результат, мирные переговоры сорвались.\n\nОношение с фракцией {0} немного ухудшилось.\n\nОтношение с фракцией {1} сильно ухудшились.</MFI_FactionWarFavourFactionDisaster>
+  <MFI_FactionWarFavourFactionBackFire>Переговоры привели к необратимым последствиям. Пока делегации фракций обменивались словами, Ваш переговорщик не смог найти правильный подход  ним, что вскоре привело к окончанию переговоров.\n\nОтношение с фракцией {0} ухудшились.\n\nОтношение с фракцией {1} сильно ухудшились.</MFI_FactionWarFavourFactionBackFire>
+  <MFI_FactionWarFavourFactionFlounder>Переговоры были запутанными. Делегации фракций довольно таки просто выразили свои претензии к друг другу, Но Ваш переговорщик не смог внести значимый вклад в решение этих проблем.\n\nОтношение с {0} немного улучшилось.\n\nОтношение с {1} значительно ухудшилось.</MFI_FactionWarFavourFactionFlounder>
+  <MFI_FactionWarFavourFactionSuccess>Переговоры прошли успешно. Вашему переговорщику удалось убедить {1} выплатить компенсацию {0}, и их делегации заключили соглашение.\n\nОтнношение с {0} сильно улучшилось.\n\nОтношение с {1} немного ухудшилось.</MFI_FactionWarFavourFactionSuccess>
+  <MFI_FactionWarFavourFactionTriumph>Переговоры прошли великолепно! Ваш переговорщик внес значительный вклад в решение этой проблемы. Он вынудил {1} выплачивать репарации за свою агрессию, на что {0} сильно обрадовались.\n\nОтношение {0} значительно улучшилось.\n\nОтношение с {1} ухудшилось.</MFI_FactionWarFavourFactionTriumph>
+  <!-- Faction war, sabotage to benefit colony -->
+  <MFI_FactionWarSabotageDisaster>Диверсия провалился. Делегации быстро расскрыли планы Вашего переговорщика и сплотились против Вас! Ваш караван быстро ретироввался, Но воины фракций не медлили, догнали караван и атаковали его!\n\nОтношение с {0} испорчено. Теперь они для Вас враги.\n\nОтношение с {1} испорчено. Теперь они Вам враги.</MFI_FactionWarSabotageDisaster>
+  <MFI_FactionWarSabotageBackFire>Диверсия привел к необратимым последствиям. После того, как делегации обменялись пожеланиями они обратили внимание на не ествественное поведение Вашего переговорщика и удалили его с переговоров.\n\nОтношение с {0} значительно ухудшилось.\n\nОтношение с {1} значительно ухудшилось.</MFI_FactionWarSabotageBackFire>
+  <MFI_FactionWarSabotageFlounder>Диверсия была никакой. Ваш переговорщик показал свою неспособность высказаться или, так или иначе, внести значительные последствия в переговоры .\n\nОтношение с {0} и {1} не изменились.</MFI_FactionWarSabotageFlounder>
+  <MFI_FactionWarSabotageSuccess>Диверсия прошел с сомнительным успехом. Пока делегации решали важные вопросы, Ваш переговорщик направил переговоры в нужное политическое русло и произвел хорошее впечатление на обе фракции.\n\nОтношение с {0} сильно улучшилось.\n\nОтношение с {1} сильно улучшилось.</MFI_FactionWarSabotageSuccess>
+  <MFI_FactionWarSabotageTriumph>Диверсия прошла великолепно! Делегации ожидаемо выступили против друг друга, вскоре после первого приветствия, Вместо дисскусии они начали оскорблять и обвинять друг друга после чего ушли с хорошими впечатлениями о Вашей фракции.\n\nОтношение с {0} значительно улучшилось.\n\nОтношение с {1} значительно улучшилось.</MFI_FactionWarSabotageTriumph>
+  <!-- Faction war, broker peace -->
+  <MFI_FactionWarBrokerPeaceDisaster>Переговоры прошли ужасно. Делегации не успели поздороваться, как переговоры перешли во взаимные оскорбления и обвинения. На любые слова Вашего переговорщика не обращали внимания, и отношение с этими фракциями только ухудшилась.\n\nОтношение с {0} ухудшилось.\n\nОтношение с {1} ухудшилось.</MFI_FactionWarBrokerPeaceDisaster>
+  <MFI_FactionWarBrokerPeaceBackFire>Переговоры привели к необратимым последствиям. Не смотря на то, что делегации обменивались любезностями, они не продвинулись в решении своей проблемы, а только увеличили количество вопросов и претензий друг к другу. TОни решили пересмотреть и продолжить переговоры в другое время.\n\nОтношение с {0} и {1} не изменились.</MFI_FactionWarBrokerPeaceBackFire>
+  <MFI_FactionWarBrokerPeaceFlounder>Переговоры были запутанными. Хоть делегации и смогли найти общий язык и они даже старались быть уважительными, но они были не в состоянии решить свою проблему до тех пор, пока не явился переговорщик. Но не смотря на это решать эту проблему, в большей степени им пришлось самим.\n\nОтношение с {0} немного  улучшилось.\n\nОтношение с {1} немного  улучшилось</MFI_FactionWarBrokerPeaceFlounder>
+  <MFI_FactionWarBrokerPeaceSuccess>Переговоры прошли удачно. Благодоря большому взносу Вашего переговорщика делегации достигли новых соглашений по нескольким важным вопросам.\n\nОтношение с {0} сильно улучшилось.\n\nОтношение с {1} сильно улучшилось.</MFI_FactionWarBrokerPeaceSuccess>
+  <MFI_FactionWarBrokerPeaceTriumph>Переговоры прошли великолепно! Ваш переговорщик быстро нашел общий язык с делегациями и нашел решения их важнейших на сей день проблем, которые устраивали обе стороны.\n\nОтншение с {0} значительно улучшилось.\n\nОтншение с {1} значительно улучшилось.</MFI_FactionWarBrokerPeaceTriumph>
+  <MFI_FactionWarProgress>Прогресс фракционной войны</MFI_FactionWarProgress>
+  <MFI_UnrestIsBrewing>назревают фракционные волнения</MFI_UnrestIsBrewing>
+  <MFI_FactionWarBaseBattleTookPlaceLabel>База фракции атакована</MFI_FactionWarBaseBattleTookPlaceLabel>
+  <MFI_FactionWarBaseAttacked>База, принадлежащая {0} атакована {1}!</MFI_FactionWarBaseAttacked>
+  <MFI_FactionWarBaseDefeated>Они были не в состоянии защитить себя от нападающих и получили существенный урон.</MFI_FactionWarBaseDefeated>
+  <MFI_FactionWarBaseTakenOver>После эвакуации {0}, фракция {1} захватила территорию и получила единоличное управление над сдавшейся территорией.</MFI_FactionWarBaseTakenOver>
+  <MFI_FactionWarBaseDestroyed>Атакующие из {1} разграбили базу и сожгли её до тла. Это тяжелейший удар для {0}.</MFI_FactionWarBaseDestroyed>
+  <MFI_FactionWarBaseSuccessfullyDefended>Защитники браво сдержали набег атакующих и контр атаковали их. {0} провозгласили себя победителями в этой фракционной войне.</MFI_FactionWarBaseSuccessfullyDefended>
+  <MFI_FactionWarStarted>Фракционная война началась</MFI_FactionWarStarted>
+  <MFI_FactionWarExplanation>Разгорелась война между {0} и {1}. Они одназначно начнут наступательные действия против друг друга. Если Вы предпочитаете одну из фракций, то вы можете вступиться за нее, когда Вас призовут.\n\nВы можете следить за процессом войны в разделе "фракции".</MFI_FactionWarExplanation>
+  <MFI_FactionWarOverLabel>Война окончена</MFI_FactionWarOverLabel>
+  <MFI_FactionWarOver>Спустя множество битв и больших потерь, война между {0} и {1} окончилась.</MFI_FactionWarOver>
+  <MFI_FactionWarLeaderDecidedLabel>Итоги мирных переговоров</MFI_FactionWarLeaderDecidedLabel>
+  <MFI_FactionWarLeaderDecidedOnWar>Мирные переговоры не дали результатов, и между {0} и {1} началась война.  Они одназначно начнут наступательные действия против друг друга. Если Вы предпочитаете одну из фракций, то вы можете вступиться за нее, когда Вас призовут.\n\nВы можете следить за процессом войны в разделе "фракции".</MFI_FactionWarLeaderDecidedOnWar>
+  <MFI_FactionWarLeaderDecidedAgainstWar>Мирные переговоры окончились. Напряженность между фракциями {0} и {1} спала и были достигнуты первоначальные договоренности.</MFI_FactionWarLeaderDecidedAgainstWar>
+  <MFI_WoundedCombatant>Высокопоставленный военный офицер из {0} отправил сигнал бедствия. Несколько его бойцов получили серьезные ранения и им требуется немедленный врачебный уход. Их погрузили в транспортные капсулы, но ближайший медицинский аванпост находится слишком далеко, чтобы эти мужчины и женщины остались в живых, поэтому он написал Вам, как своему союзнику. Ответите ли Вы на его призыв о спасении и выхаживании его воинов??</MFI_WoundedCombatant>
+  <MFI_WoundedCombatantRejected>То, как хорошо Вы слышите ругательства офицера, не смотря на разрывы минометных снарядов, поражает, Он явно не желает ничего хорошего Вашей колонии и обвиняет Вас в смерти своих людей.\n\n Отношение {0} ухудшено по {1}.</MFI_WoundedCombatantRejected>
+  <MFI_WoundedCombatantTitle>Союзный сигнал бедствия {0}</MFI_WoundedCombatantTitle>
+  <MFI_WoundedCombatantAmbush>Это ловушка! Врагам {0} как то удалось испортить Вашу связь и они использовали это в войне. {1}</MFI_WoundedCombatantAmbush>
+  <MFI_WoundedCombatantGratitude>Офицер искренне и сердечно отдал Вам честь. Но для Вас это не имеет никакого значения, так как Вы не видите этого через радио, поэтому Вы окончили разговор.</MFI_WoundedCombatantGratitude>
+  <MFI_WoundedCombatantAmbushAvoided>На фоне вы слышите голос, который спрашивает: "Они уже повелись". Вы быстро бросили трубку и находитесь в шоке от того, что только что предотвратили потенциальную угрозу.</MFI_WoundedCombatantAmbushAvoided>
+  <!--The following translations were generated by https://www.deepl.com/-->
+  <MFI_CurrentModVersion>Установленная версия мода: {0}</MFI_CurrentModVersion>
+  <MFI_enableannualexpo>Включить ежегодную выставку</MFI_enableannualexpo>
+  <MFI_enableannualexpotooltip>Поскольку это событие, похоже, вызывает проблемы у некоторых пользователей, его можно отключить здесь</MFI_enableannualexpotooltip>
+  <MFI_ticksToUpgradeDesc>Большие значения означают, что пиратам требуется больше времени, чтобы превратить аванпосты в базы.</MFI_ticksToUpgradeDesc>
+  <MFI_pirateBaseUpgraderModifierDesc>Более высокие значения означают повышенный шанс распространения пиратов. Низкие значения = ленивые пираты.</MFI_pirateBaseUpgraderModifierDesc>
+  <MFI_timeModifierBetweenFactionInteractionDesc>Более высокие значения означают больше времени между взаимодействиями с дружественными фракциями. Положительно зависит от доброжелательности (больше доброжелательности = больше посещений) и отрицательно от количества дружественных фракций (много друзей = меньше посещений на друга, общее количество примерно одинаково. Для тех, у кого установлены десятки модов фракций).</MFI_timeModifierBetweenFactionInteractionDesc>
+  <MFI_SellingWarBondsNeedSteelLaunchable>нужна {0} сталь вблизи торговых маяков</MFI_SellingWarBondsNeedSteelLaunchable>
+  <MFI_AnnualExpoLetterLabel>{0} ежегодная выставка</MFI_AnnualExpoLetterLabel>
+  <MFI_AnnualExpoLetterText>Пришло время ежегодной {0} экспозиции {1}, и ваша фракция была приглашена. В этом году хозяин - {2}, а тема - {3}. {4}\n\nГодовая экспозиция - это очень уважаемое мирное собрание. Исторически почти все фракции использовали ее как возможность обменяться культурой, опытом и показать себя.</MFI_AnnualExpoLetterText>
+  <MFI_AnnualExpoDialogueIntroduction>Ваш караван прибыл на ежегодную экспозицию. Поскольку тема этого года - {0}, здесь собралось множество экспертов по этой теме. Большинство из них готовятся, другие уже начали демонстрировать свои умения.\n\nВыставка представляет собой солянку из прилавков, некоторые из которых скромны и сделаны из местных материалов, а другие - высокотехнологичные сборки из миров Урба. Они образуют круг вокруг главной сцены, где {1}.\n\nБезусловно, она будет использована для чего-то более полезного позже.</MFI_AnnualExpoDialogueIntroduction>
+  <MFI_AnnualExpoFirstOption>Давайте начнем!</MFI_AnnualExpoFirstOption>
+  <MFI_buffPemmican>Новый способ консервирования пеммикана, чтобы он больше не гнил.</MFI_buffPemmican>
+  <MFI_buffEmanator>Вы узнаете о разгоне; получите больше производительности, подстраивая милливольты, проходящие через полулунные обмотки катушек на герконах. Теперь {0} имеет увеличенный диапазон и эффект, ценой повышенного энергопотребления и долговечности.</MFI_buffEmanator>
+  <MFI_buffChemfuel>Путем снятия панели A с надписью "Service Latch" и активации теперь открытого кулисного переключателя типа 2-A с надписью "GO FASTER" {0} теперь чаще выдает {1}.</MFI_buffChemfuel>
+  <MFI_buffPsychite>Благодаря более длительному завариванию {0} стал более мощным. Поистине чудо современной техники.</MFI_buffPsychite>
+  <MFI_SinceYouSuckAndDidntHaveIt>Поскольку у вас его еще не было, вам дали {0}!</MFI_SinceYouSuckAndDidntHaveIt>
+  <MFI_culturalSwapOutcomeWhoaYouActuallyBroughtArt>Произведение искусства, которое ваш караван привез на выставку, заняло второе место на конкурсе, но понравилось зрителям. Один эксперт подошел к вашему каравану после выставки и предложил купить {0} за {1}, рыночную стоимость которого судьи оценили в {2}.</MFI_culturalSwapOutcomeWhoaYouActuallyBroughtArt>
+  <MFI_AnnualExpoXPGain>{0} получил {1} {2} опыта.</MFI_AnnualExpoXPGain>
+  <MFI_AnnualExpoMedicalEmergency>Несколько синяков, небольшое сотрясение мозга и пара помятых эго.</MFI_AnnualExpoMedicalEmergency>
+  <MFI_AnnualExpoMedicalEmergencySerious>Вывих лодыжки, больные мышцы и неловкий сбой в гардеробе.</MFI_AnnualExpoMedicalEmergencySerious>
+  <MFI_AnnualExpoMessageNoRepresentative>Нет сознательного, дееспособного представителя.</MFI_AnnualExpoMessageNoRepresentative>
+  <MFI_LetterLabelSquatters>Сквоттеры</MFI_LetterLabelSquatters>
+  <MFI_LetterSquatters>Группа скваттеров из {0} разбила лагерь в соседнем пустом поселении и решила поселиться в его руинах. Они назвали свой новый дом {1}.</MFI_LetterSquatters>
+  <MFI_EstTimeOfCompletion>Предполагаемое время выполнения</MFI_EstTimeOfCompletion>
+  <MFI_RoadWorks>Дорожные работы</MFI_RoadWorks>
+  <MFI_RoadSectionCompleted>Завершено строительство нового участка дороги.</MFI_RoadSectionCompleted>
+  <MFI_RoadWorksDialogue>{0} предлагает идею, которая, по их мнению, увеличит торговлю и экономическое процветание в регионе. Они хотят построить дорогу длиной {1} плиток, начинающуюся в их поселении. Чтобы компенсировать стоимость материалов и рабочей силы, они просят все поселения в окрестностях сделать единый взнос в размере {2} серебра.\n\nЕсли вы не дадите им требуемую сумму, они направят свои усилия в другое место.</MFI_RoadWorksDialogue>
+  <MFI_doNotAffectTraders>Не влияют на торговцев</MFI_doNotAffectTraders>
+  <MFI_doNotAffectTradersDesc>Измененные взаимодействия фракций не повлияют на торговые караваны.</MFI_doNotAffectTradersDesc>
+  <!-- equivalent to NeedSilverLaunchable, just with steel. (currently unused) -->
+  <!-- Annual Expo start -->
+  <!-- it is time for the {ORDINALNUMBER} annual {WORLDNAME}. This year's host is {FACTIONLABEL} and the theme is {MFI_gameOfUrComp / MFI_shootingComp / MFI_culturalSwap / etc} {MFI_gameOfUrCompExpl / MFI_shootingCompExpl / etc} -->
+  <!-- It's gotta *sound* fancy, it doesn't necessarily has to make sense. {0} is the label for the Psychic Emitter; replaced automagically. -->
+  <!-- like the emanator above, only for the infinite chemfuel reactor generator doodad thing. -->
+  <!-- {Pawn.LabelShort} has gained {amount} {SkillDef.label} experience. -->
+  <!-- Annual Expo end -->
+  <MFI_Reject>Отклонить</MFI_Reject>
+</LanguageData>

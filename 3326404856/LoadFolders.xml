@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<loadFolders>
+	<v1.5>
+		<li>1.5</li>
+
+		<!-- Primitive -->
+			<li IfModActive="primitivestorage.velcroboy333">1.5/Mods/Primitive Storage</li>
+			<li IfModActive="primitivetools.velcroboy333">1.5/Mods/Primitive Tools</li>
+			<li IfModActive="primitiveproduction.velcroboy333">1.5/Mods/Primitive Workbenches</li>
+			<li IfModActive="treechoppingspeed.velcroboy333">1.5/Mods/Tree Chopping Speed Stat</li>
+
+		<!-- Rim of Madness -->
+			<li IfModActive="sihv.rombones">1.5/Mods/Rim of Madness - Bones</li>
+
+	</v1.5>
+</loadFolders>

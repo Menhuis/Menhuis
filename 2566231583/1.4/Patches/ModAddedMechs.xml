@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+<!-- Tiered Mechs -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName = "Mech_AgrihandPlus" or defName = "Mech_AgrihandUltra"]</xpath>		
+		  <match Class="PatchOperationSequence">			
+			  <operations>
+				<li Class="PatchOperationInsert">
+					<xpath>Defs/ThingDef[defName = "Mech_AgrihandPlus"]/statBases/PlantWorkSpeed</xpath>	
+					  <value>
+						<VBY_TreeChopWorkSpeed>0.2</VBY_TreeChopWorkSpeed>
+					  </value>
+				</li>
+				<li Class="PatchOperationInsert">
+					<xpath>Defs/ThingDef[defName = "Mech_AgrihandUltra"]/statBases/PlantWorkSpeed</xpath>	
+					  <value>
+						<VBY_TreeChopWorkSpeed>0.3</VBY_TreeChopWorkSpeed>
+					  </value>
+				</li>
+			  </operations>
+		  </match>
+	</Operation>
+
+</Patch>

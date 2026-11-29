@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- mirrored copy of the east profile -->
+  <g transform="translate(512,0) scale(-1,1)">
+    <!-- ground shadow -->
+    <ellipse cx="256" cy="472" rx="64" ry="14" fill="#000000" opacity="0.22"/>
+
+    <!-- post -->
+    <rect x="234" y="200" width="44" height="270" fill="#6b5236" stroke="#000000" stroke-width="5"/>
+    <rect x="266" y="204" width="8" height="262" fill="#57422b"/>
+    <rect x="228" y="456" width="56" height="14" rx="4" fill="#4a3826" stroke="#000000" stroke-width="5"/>
+
+    <!-- board edge-on -->
+    <rect x="239" y="92" width="34" height="256" rx="5" fill="#4a3826" stroke="#000000" stroke-width="5"/>
+    <rect x="245" y="100" width="12" height="240" fill="#5a4632"/>
+
+    <!-- paper edges peeking past the face (board faces west/left) -->
+    <rect x="271" y="140" width="7" height="26" fill="#ecdcba" stroke="#000000" stroke-width="3"/>
+    <rect x="271" y="190" width="7" height="34" fill="#e4d3ae" stroke="#000000" stroke-width="3"/>
+    <rect x="271" y="248" width="7" height="22" fill="#f0e6cf" stroke="#000000" stroke-width="3"/>
+
+    <!-- header cap -->
+    <rect x="230" y="44" width="52" height="56" rx="8" fill="#5a4632" stroke="#000000" stroke-width="5"/>
+    <rect x="234" y="48" width="44" height="10" rx="5" fill="#6b5539"/>
+    <circle cx="256" cy="74" r="8" fill="#d9a933" stroke="#000000" stroke-width="3"/>
+  </g>
+</svg>

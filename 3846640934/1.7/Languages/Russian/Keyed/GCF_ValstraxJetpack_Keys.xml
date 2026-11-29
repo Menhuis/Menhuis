@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxJetpack_FailEmpty>Недостаточно химтоплива в реактивном ранце драконьей энергии (требуется минимум {0} ед. для взлёта).</GCF_ValstraxJetpack_FailEmpty>
+  <GCF_ValstraxJetpack_FailJumpFuel>Недостаточно химтоплива: для реактивного прыжка требуется {0} ед. (осталось {1}).</GCF_ValstraxJetpack_FailJumpFuel>
+  <GCF_ValstraxJetpack_FailThickRoof>Невозможно взлететь под горным сводом.</GCF_ValstraxJetpack_FailThickRoof>
+  <GCF_ValstraxJetpack_FailSameTile>Нельзя совершить межкартовый перелёт в текущую клетку.</GCF_ValstraxJetpack_FailSameTile>
+  <GCF_ValstraxJetpack_BeyondRange>Вне дальности полёта при текущем запасе топлива (макс. {0} клеток)</GCF_ValstraxJetpack_BeyondRange>
+  <GCF_ValstraxJetpack_TargetReadout>{0} клеток (расход {1} / остаток {2} химтоплива)</GCF_ValstraxJetpack_TargetReadout>
+  <GCF_ValstraxJetpack_FailInvalidDest>Недопустимая целевая клетка.</GCF_ValstraxJetpack_FailInvalidDest>
+  <GCF_ValstraxJetpack_FailImpassable>Целевая клетка непроходима и не содержит доступного объекта.</GCF_ValstraxJetpack_FailImpassable>
+  <GCF_ValstraxJetpack_FailNoFuel>Недостаточно химтоплива: требуется {0} ед., осталось только {1}.</GCF_ValstraxJetpack_FailNoFuel>
+  <GCF_ValstraxJetpack_Launched>{0} зажигает реактивный ранец драконьей энергии и взмывает в небо подобно алой комете! (израсходовано {1} химтоплива)</GCF_ValstraxJetpack_Launched>
+  <GCF_ValstraxJetpack_Landed>Пилот реактивного ранца драконьей энергии совершил торможение и посадку.</GCF_ValstraxJetpack_Landed>
+  <GCF_ValstraxJetpack_ArrivedWaiting>Прибытие над целевой точкой.</GCF_ValstraxJetpack_ArrivedWaiting>
+  <GCF_ValstraxJetpack_ArrivedCaravan>Пилот реактивного ранца драконьей энергии приземлился и сформировал караван.</GCF_ValstraxJetpack_ArrivedCaravan>
+  <GCF_ValstraxJetpack_EnterMap>Войти на карту и приземлиться</GCF_ValstraxJetpack_EnterMap>
+  <GCF_ValstraxJetpack_EnterMapDesc>Спуститься на карту этой клетки.</GCF_ValstraxJetpack_EnterMapDesc>
+  <GCF_ValstraxJetpack_FormCaravan>Сформировать караван</GCF_ValstraxJetpack_FormCaravan>
+  <GCF_ValstraxJetpack_FormCaravanDesc>Сформировать караван на этой клетке.</GCF_ValstraxJetpack_FormCaravanDesc>
+  <GCF_ValstraxJetpack_LandingSpotBlocked>Точка посадки занята или перекрыта горным сводом.</GCF_ValstraxJetpack_LandingSpotBlocked>
+</LanguageData>

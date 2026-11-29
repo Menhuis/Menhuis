@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: questDescription->Placeholder. -->
+<RotR_Quest_AdoptChance.questDescriptionRules.rulesStrings.0>questDescription->Placeholder.</RotR_Quest_AdoptChance.questDescriptionRules.rulesStrings.0>
+<!-- EN: questName->Adopt Chance -->
+<RotR_Quest_AdoptChance.questNameRules.rulesStrings.0>questName->Chance d'adoption</RotR_Quest_AdoptChance.questNameRules.rulesStrings.0>
+
+
+<!-- EN: questDescription->Placeholder. -->
+<RotR_Quest_AHeartsReturn.questDescriptionRules.rulesStrings.0>questDescription->Placeholder.</RotR_Quest_AHeartsReturn.questDescriptionRules.rulesStrings.0>
+<!-- EN: questName->A Heart's Return -->
+<RotR_Quest_AHeartsReturn.questNameRules.rulesStrings.0>questName->Le retour d'un grand amour</RotR_Quest_AHeartsReturn.questNameRules.rulesStrings.0>
+
+
+<!-- EN: questDescription->[slave_nameFull] and [lover_nameFull] are in love. [lover_nameDef] wishes to free [lover_possessive] lover from slavery out of sympathy.\nIf accept, [slave_nameDef] will join the colony. However, other colonists may be unhappy about that. -->
+<RotR_Quest_BondOfFreedom.questDescriptionRules.rulesStrings.0>questDescription->[slave_nameFull] et [lover_nameFull] sont amoureux. Par sympathie, [lover_nameFull] souhaite libérer son amant de l'esclavage.\nSi vous acceptez, [slave_nameFull] rejoindra la colonie. Cependant, les autres colons risquent d'être mécontents.</RotR_Quest_BondOfFreedom.questDescriptionRules.rulesStrings.0>
+<!-- EN: questName->Bond of Freedom -->
+<RotR_Quest_BondOfFreedom.questNameRules.rulesStrings.0>questName->Lien de liberté</RotR_Quest_BondOfFreedom.questNameRules.rulesStrings.0>
+
+
+<!-- EN: questDescription->Placeholder. -->
+<RotR_Quest_Crush.questDescriptionRules.rulesStrings.0>questDescription->Placeholder.</RotR_Quest_Crush.questDescriptionRules.rulesStrings.0>
+<!-- EN: questName->Crush -->
+<RotR_Quest_Crush.questNameRules.rulesStrings.0>questName->Béguin</RotR_Quest_Crush.questNameRules.rulesStrings.0>
+
+
+<!-- EN: questDescription->Placeholder. -->
+<RotR_Quest_DiplomaticMarriage.questDescriptionRules.rulesStrings.0>questDescription->Placeholder.</RotR_Quest_DiplomaticMarriage.questDescriptionRules.rulesStrings.0>
+<!-- EN: questName->Diplomatic Marriage -->
+<RotR_Quest_DiplomaticMarriage.questNameRules.rulesStrings.0>questName->Mariage diplomatique</RotR_Quest_DiplomaticMarriage.questNameRules.rulesStrings.0>
+
+<!-- EN: questDescription->Placeholder. -->
+<RotR_Quest_DiplomaticMarriage_Followup.questDescriptionRules.rulesStrings.0>questDescription->Placeholder.</RotR_Quest_DiplomaticMarriage_Followup.questDescriptionRules.rulesStrings.0>
+<!-- EN: questName->Diplomatic Marriage Followup -->
+<RotR_Quest_DiplomaticMarriage_Followup.questNameRules.rulesStrings.0>questName->Suivi du mariage diplomatique</RotR_Quest_DiplomaticMarriage_Followup.questNameRules.rulesStrings.0>
+
+
+<!-- EN: questDescription->A nearby settlement, [settlement_label], sended a special diplomatic marriage proposal. -->
+<RotR_Quest_DiplomaticMarriageAway.questDescriptionRules.rulesStrings.0>questDescription->Une colonie voisine, [settlement_label], vous a envoyé une demande en mariage diplomatique spéciale.</RotR_Quest_DiplomaticMarriageAway.questDescriptionRules.rulesStrings.0>
+<!-- EN: questName->Diplomatic Marriage -->
+<RotR_Quest_DiplomaticMarriageAway.questNameRules.rulesStrings.0>questName->Mariage diplomatique</RotR_Quest_DiplomaticMarriageAway.questNameRules.rulesStrings.0>
+
+
+<!-- EN: questDescription->Placeholder. -->
+<RotR_Quest_FromTheAshes.questDescriptionRules.rulesStrings.0>questDescription->Placeholder.</RotR_Quest_FromTheAshes.questDescriptionRules.rulesStrings.0>
+<!-- EN: questName->From the Ashes -->
+<RotR_Quest_FromTheAshes.questNameRules.rulesStrings.0>questName->Depuis les cendres</RotR_Quest_FromTheAshes.questNameRules.rulesStrings.0>
+
+
+<!-- EN: questDescription->Placeholder. -->
+<RotR_Quest_KidneyTrade.questDescriptionRules.rulesStrings.0>questDescription->Placeholder.</RotR_Quest_KidneyTrade.questDescriptionRules.rulesStrings.0>
+<!-- EN: questName->KidneyTrade -->
+<RotR_Quest_KidneyTrade.questNameRules.rulesStrings.0>questName->Marchand de reins</RotR_Quest_KidneyTrade.questNameRules.rulesStrings.0>
+
+
+<!-- EN: questDescription->Two young wanderers, [boy_nameFull] and [girl_nameFull] have arrived at our colony's gates.\nBound not by blood but by a shared history of loss and survival, they have journeyed through perilous landscapes, evading threats both human and natural in search of a sanctuary.\nWill we extend our compassion and resources to help them or prioritize our colony's safety and stability by turning them away? -->
+<RotR_Quest_OrphanLover.questDescriptionRules.rulesStrings.0>questDescription->Deux jeunes vagabonds, [boy_nameFull] et [girl_nameFull], sont arrivés aux portes de notre colonie.\n\nLiés, mais non par le sang, dans une histoire commune de tragédie et de survie, ils ont traversé des lieux périlleux, échappant aux menaces humaines et naturelles à la recherche d'un nouveau sanctuaire.\n\nAllons-nous étendre notre compassion et nos ressources pour les aider ou donner la priorité à la sécurité et à la stabilité de notre colonie en les rejetant ?</RotR_Quest_OrphanLover.questDescriptionRules.rulesStrings.0>
+<!-- EN: questName->Orphan Lover -->
+<RotR_Quest_OrphanLover.questNameRules.rulesStrings.0>questName->Orphelin amoureux</RotR_Quest_OrphanLover.questNameRules.rulesStrings.0>
+
+
+</LanguageData>

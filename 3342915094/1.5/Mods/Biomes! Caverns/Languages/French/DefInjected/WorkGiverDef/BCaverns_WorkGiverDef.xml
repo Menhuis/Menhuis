@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: fill mushroom fermenting barrels -->
+  <BMT_FillMushroomFermentingBarrel.label>TODO</BMT_FillMushroomFermentingBarrel.label>
+  <!-- EN: filling -->
+  <BMT_FillMushroomFermentingBarrel.gerund>TODO</BMT_FillMushroomFermentingBarrel.gerund>
+  <!-- EN: fill -->
+  <BMT_FillMushroomFermentingBarrel.verb>TODO</BMT_FillMushroomFermentingBarrel.verb>
+  
+  <!-- EN: take mushroom wine out of mushroom wine barrels -->
+  <BMT_TakeMushroomWineOutOfFermentingBarrel.label>TODO</BMT_TakeMushroomWineOutOfFermentingBarrel.label>
+  <!-- EN: taking wine from -->
+  <BMT_TakeMushroomWineOutOfFermentingBarrel.gerund>TODO</BMT_TakeMushroomWineOutOfFermentingBarrel.gerund>
+  <!-- EN: take wine -->
+  <BMT_TakeMushroomWineOutOfFermentingBarrel.verb>TODO</BMT_TakeMushroomWineOutOfFermentingBarrel.verb>
+  
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- ================ Pour afficher le menu pour les options des mods Vanilla Expanded [Fr]. ================ -->
+	<Operation Class="ModSettingsFramework.PatchOperationModOption">
+		<defaultValue>False</defaultValue>
+		<label></label>
+		<tooltip>Cette option ne fait rien, elle est présente juste pour afficher le menu "Vanilla Expanded [Fr]".\n\nCela servira dans un futur, si j’ajoute des options dans mes mods de traductions.\n\nActuellement seuls les mods suivants possèdent des options :\n - Vanilla Ideology Expanded - Memes and Structures [Fr]\n - Vanilla Psycasts Expanded [Fr]\n - Vanilla Races Expanded - Lycanthrope [Fr]\n - Vanilla Gravship Expanded - Chapter 1 [Fr]</tooltip>
+		<id>VanillaOption</id>
+		<category>VanillaOption</category>
+		<order>0</order>
+	</Operation>
+
+
+</Patch>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<Operation Class="PatchOperationAdd">
+		
+		<xpath>Defs/TileMutatorDef[defName="MineralRich"]/resourceBlacklist</xpath>
+		<value>
+			<li>VEE_MineableJadeite</li>
+			<li>VEE_SmoothedJadeite</li>
+			<li>VEE_MineableComponentSpacer</li>
+			<li MayRequire="vanillaexpanded.gravship">VGE_Compressed_Steel</li>
+			<li MayRequire="vanillaexpanded.gravship">VGE_Compressed_Silver</li>
+			<li MayRequire="vanillaexpanded.gravship">VGE_Compressed_Gold</li>
+			<li MayRequire="vanillaexpanded.gravship">VGE_Compressed_Uranium</li>
+			<li MayRequire="vanillaexpanded.gravship">VGE_Compressed_Plasteel</li>
+			<li MayRequire="vanillaexpanded.gravship">VGE_Compressed_Jade</li>
+		</value>
+	</Operation>
+</Patch>
+

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<MFI_HuntersLodgePart.label>pavillon des chasseurs</MFI_HuntersLodgePart.label>
+<MFI_HuntersLodgePart.description>Un petit avant-poste, utilisé par des factions alliées comme base de chasse.</MFI_HuntersLodgePart.description>
+<MFI_HuntersLodgePart.approachingReportString>Visite le {0}</MFI_HuntersLodgePart.approachingReportString>
+<MFI_HuntersLodgePart.approachOrderString>Visiter le {0}</MFI_HuntersLodgePart.approachOrderString>
+<MFI_HuntersLodgePart.arrivedLetter>Votre caravane est arrivée au pavillon des chasseurs. Il semblerait qu'il n'y a plus personne ici, mais ils vous attendaient visiblement et ont rendu l'endroit hospitalier.</MFI_HuntersLodgePart.arrivedLetter>
+
+
+</LanguageData>

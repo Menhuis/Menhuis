@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: three headed turtle -->
+<BMT_TurtleThreeHead.label>TODO</BMT_TurtleThreeHead.label>
+<!-- EN: left lung -->
+<BMT_TurtleThreeHead.corePart.parts.left_lung.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.left_lung.customLabel>
+<!-- EN: right lung -->
+<BMT_TurtleThreeHead.corePart.parts.right_lung.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.right_lung.customLabel>
+<!-- EN: left kidney -->
+<BMT_TurtleThreeHead.corePart.parts.left_kidney.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.left_kidney.customLabel>
+<!-- EN: right kidney -->
+<BMT_TurtleThreeHead.corePart.parts.right_kidney.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.right_kidney.customLabel>
+<!-- EN: left eye -->
+<BMT_TurtleThreeHead.corePart.parts.Head-0.parts.left_eye.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.Head-0.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_TurtleThreeHead.corePart.parts.Head-0.parts.right_eye.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.Head-0.parts.right_eye.customLabel>
+<!-- EN: left eye -->
+<BMT_TurtleThreeHead.corePart.parts.Head-1.parts.left_eye.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.Head-1.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_TurtleThreeHead.corePart.parts.Head-1.parts.right_eye.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.Head-1.parts.right_eye.customLabel>
+<!-- EN: left eye -->
+<BMT_TurtleThreeHead.corePart.parts.Head-2.parts.left_eye.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.Head-2.parts.left_eye.customLabel>
+<!-- EN: right eye -->
+<BMT_TurtleThreeHead.corePart.parts.Head-2.parts.right_eye.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.Head-2.parts.right_eye.customLabel>
+<!-- EN: front left leg -->
+<BMT_TurtleThreeHead.corePart.parts.front_left_leg.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.front_left_leg.customLabel>
+<!-- EN: front right leg -->
+<BMT_TurtleThreeHead.corePart.parts.front_right_leg.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.front_right_leg.customLabel>
+<!-- EN: rear left leg -->
+<BMT_TurtleThreeHead.corePart.parts.rear_left_leg.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.rear_left_leg.customLabel>
+<!-- EN: rear right leg -->
+<BMT_TurtleThreeHead.corePart.parts.rear_right_leg.customLabel>TODO</BMT_TurtleThreeHead.corePart.parts.rear_right_leg.customLabel>
+
+
+</LanguageData>

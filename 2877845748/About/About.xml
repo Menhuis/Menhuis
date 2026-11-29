@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+
+  <name>Primitive Core</name>
+  <author>Velcroboy</author>
+  <packageId>PrimitiveCore.velcroboy333</packageId>	
+  <supportedVersions>
+	 <li>1.4</li>
+	 <li>1.5</li>
+  </supportedVersions>
+  <loadBefore>
+	<li>PrimitiveProduction.velcroboy333</li>     <!-- 2327252470 -->
+	<li>PrimitiveTools.velcroboy333</li>     <!-- 2352893469 -->
+  </loadBefore>
+  <loadAfter>
+	<li>vindar.medievaltimes</li>     <!-- 2018388116 -->
+	<li>dracoix.zars.tribalism</li>  <!-- 1820484592 -->
+	<li>zal.tribalessentials</li>  <!-- 2597790751 -->
+	<li>BuckTaki.RandomStuff</li>   <!-- 1672676409 -->
+	<li>sihv.rombones</li>   <!-- 1180573408 -->
+	<li>dismarzero.VGP.VGPVegetableGarden</li>   <!-- 2007061826 -->
+    <li>PartyCowboy.ThinkingSpot</li>   <!-- 1819265371 -->
+	<li>RD.EarlyTimes</li>   <!-- 2025987215 -->
+	<li>OskarPotocki.VFE.Classical</li>   <!-- 2787850474 -->
+	<li>Bombadier.ExtraWallsAndFloors</li>   <!-- 1882432197 -->
+	<li>DankPyon.Medieval.Overhaul</li>   <!-- 2553700067 -->
+  </loadAfter>
+  <incompatibleWith>
+  </incompatibleWith>
+  <description>Adds flint for the basis of the Primitive mod series.</description>
+
+</ModMetaData>

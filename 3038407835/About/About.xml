@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+  <name>Primitive Workbenches Retexture</name>
+  <author>Phaneron</author>
+  <supportedVersions>
+    <li>1.4</li>
+    <li>1.5</li>
+  </supportedVersions>
+  <packageId>Phaneron.PrimitiveWorkbenchesRetexture</packageId>
+  <description>A retexture of Primitive Workbenches</description>
+  <loadAfter>			
+        <li>primitiveproduction.velcroboy333</li>
+    </loadAfter>
+</ModMetaData>

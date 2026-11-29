@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<WeddingCeremony_Behavior.roles.0.label>officiant</WeddingCeremony_Behavior.roles.0.label><!-- TODO -->
+<WeddingCeremony_Behavior.roles.0.categoryLabel>officiant</WeddingCeremony_Behavior.roles.0.categoryLabel><!-- TODO -->
+<WeddingCeremony_Behavior.roles.1.label>mariée</WeddingCeremony_Behavior.roles.1.label>
+<WeddingCeremony_Behavior.roles.1.categoryLabel>mariée</WeddingCeremony_Behavior.roles.1.categoryLabel>
+<WeddingCeremony_Behavior.roles.1.missingDesc>un couple non marié</WeddingCeremony_Behavior.roles.1.missingDesc>
+<WeddingCeremony_Behavior.roles.2.label>marié</WeddingCeremony_Behavior.roles.2.label>
+<WeddingCeremony_Behavior.roles.2.categoryLabel>marié</WeddingCeremony_Behavior.roles.2.categoryLabel>
+<WeddingCeremony_Behavior.roles.3.label>parent de la mariée</WeddingCeremony_Behavior.roles.3.label>
+<WeddingCeremony_Behavior.roles.3.categoryLabel>parent de la mariée</WeddingCeremony_Behavior.roles.3.categoryLabel>
+<WeddingCeremony_Behavior.roles.4.label>parent du marié</WeddingCeremony_Behavior.roles.4.label>
+<WeddingCeremony_Behavior.roles.4.categoryLabel>parent du marié</WeddingCeremony_Behavior.roles.4.categoryLabel>
+<WeddingCeremony_Behavior.roles.5.label>demoiselle d'honneur</WeddingCeremony_Behavior.roles.5.label>
+<WeddingCeremony_Behavior.roles.5.categoryLabel>demoiselle d'honneur</WeddingCeremony_Behavior.roles.5.categoryLabel>
+<WeddingCeremony_Behavior.roles.6.label>garçon d'honneur</WeddingCeremony_Behavior.roles.6.label>
+<WeddingCeremony_Behavior.roles.6.categoryLabel>garçon d'honneur</WeddingCeremony_Behavior.roles.6.categoryLabel>
+<WeddingCeremony_Behavior.roles.7.label>enfant d'honneur</WeddingCeremony_Behavior.roles.7.label>
+<WeddingCeremony_Behavior.roles.7.categoryLabel>enfant d'honneur</WeddingCeremony_Behavior.roles.7.categoryLabel>
+<WeddingCeremony_Behavior.roles.8.label>porteur d'anneau</WeddingCeremony_Behavior.roles.8.label>
+<WeddingCeremony_Behavior.roles.8.categoryLabel>porteur d'anneau</WeddingCeremony_Behavior.roles.8.categoryLabel>
+<WeddingCeremony_Behavior.spectatorGerund>spectateur</WeddingCeremony_Behavior.spectatorGerund>
+<WeddingCeremony_Behavior.spectatorsLabel>Invités</WeddingCeremony_Behavior.spectatorsLabel>
+
+
+</LanguageData>

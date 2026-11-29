@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Dubs Mint Menus [Fr]</name>
+	<author>Joedox</author>
+	<supportedVersions>		
+		<li>1.3</li>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>Dubwise.DubsMintMenus</packageId>
+			<displayName>Dubs Mint Menus</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/1662119905</steamWorkshopUrl>
+		</li>
+	</modDependencies>	
+	<packageId>Joedox.Dubwise.DubsMintMenus.Fr</packageId>
+	<description>
+&lt;size=18&gt;Traduction &lt;color=#3691FF&gt;fra&lt;/color&gt;&lt;color=#FFFFFF&gt;nça&lt;/color&gt;&lt;color=#E00000&gt;ise&lt;/color&gt; du mod :&lt;b&gt; Dubs Mint Menus &lt;/b&gt; &lt;/size&gt;
+
+
+Ajout de nouvelles fenêtres pour la fabrication de l’artisanat, santé, la sélection des plantes, le menu architecte, le menu de recherche et un menu de sélection rapide pour les ateliers, ce qui facilite la recherche lorsque de nombreux mods sont en cours d'exécution.
+	</description>
+	<loadAfter>
+		<li>Dubwise.DubsMintMenus</li>		
+	</loadAfter>
+</ModMetaData>

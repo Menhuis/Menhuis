@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    
+<!--
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overhaul</li>
+	  <li>Rim of Madness - Bones</li>
+	  <li>[O21] Outland - Core</li>
+    </mods>
+		<nomatch Class="PatchOperationSequence">
+		  <operations>
+			 <li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName = "VBY_BoneTotem"]</xpath>
+			  </li>	
+		  </operations>
+		</nomatch>
+  </Operation>
+-->
+
+  <Operation Class="PatchOperationSequence">	
+	<operations>
+	  <li Class="PatchOperationFindMod">
+		<mods>
+		  <li>Medieval Overhaul</li>
+		  <li>Rim of Madness - Bones</li>
+		  <li>Outland - Core</li>
+		</mods>
+			<nomatch Class="PatchOperationSequence">
+			  <operations>
+				 <li Class="PatchOperationRemove">
+					<xpath>Defs/ThingDef[defName = "VBY_BoneTotem" or defName = "VBY_BambooBoneSpear" or defName = "VBY_BoneSpear"]</xpath>
+				  </li>	
+			  </operations>
+			</nomatch>
+			<match Class="PatchOperationSequence">
+			  <operations>
+				 <li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[@Name = "VBY_TotemPoleBase"]/comps/li[@Class="CompProperties_MeditationFocus"]/offsets/li[@Class="FocusStrengthOffset_BuildingDefsWithQuality"]/defs</xpath>
+					  <value>
+						<li>VBY_BoneTotem</li>
+					  </value>
+				  </li>	
+			  </operations>
+			</match>
+	  </li>
+	  <li Class="PatchOperationFindMod">
+		<mods>
+		  <li>Outland - Core</li>
+		</mods>
+			<match Class="PatchOperationSequence">
+				<operations>
+				  <li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName = "VBY_BoneTotem"]/costList</xpath>
+					  <value>
+						<Outland_Bones>125</Outland_Bones>
+					  </value>
+				  </li>	
+				  <li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName = "VBY_BambooBoneSpear" or defName = "VBY_BoneSpear"]/costList</xpath>
+					  <value>
+						<Outland_Bones>15</Outland_Bones>
+					  </value>
+				  </li>	
+				</operations>
+			</match>
+		    <nomatch Class="PatchOperationFindMod">
+			  <mods>
+			    <li>Medieval Overhaul</li>
+			  </mods>
+				  <match Class="PatchOperationFindMod">
+					<mods>
+					  <li>Rim of Madness - Bones</li>
+					</mods>
+					  <match Class="PatchOperationFindMod">
+						<mods>
+							<li>Rim of Madness x Medieval Overhaul Bones Compatibility</li>
+						</mods>
+							<match Class="PatchOperationSequence">
+								<operations>
+								  <li Class="PatchOperationAdd">
+									<xpath>Defs/ThingDef[defName = "VBY_BoneTotem"]/costList</xpath>
+									  <value>
+										<DankPyon_Bone>125</DankPyon_Bone>
+									  </value>
+								  </li>	
+								  <li Class="PatchOperationAdd">
+									<xpath>Defs/ThingDef[defName = "VBY_BambooBoneSpear" or defName = "VBY_BoneSpear"]/costList</xpath>
+									  <value>
+										<DankPyon_Bone>15</DankPyon_Bone>
+									  </value>
+								  </li>		
+								</operations>
+							</match>
+							<nomatch Class="PatchOperationSequence">
+								<operations>
+								  <li Class="PatchOperationAdd">
+									<xpath>Defs/ThingDef[defName = "VBY_BoneTotem"]/costList</xpath>
+									  <value>
+										<BoneItem>125</BoneItem>
+									  </value>
+								  </li>	
+								  <li Class="PatchOperationAdd">
+									<xpath>Defs/ThingDef[defName = "VBY_BambooBoneSpear" or defName = "VBY_BoneSpear"]/costList</xpath>
+									  <value>
+										<BoneItem>15</BoneItem>
+									  </value>
+								  </li>		
+								</operations>
+							</nomatch>
+					  </match>
+					  <nomatch Class="PatchOperationSequence">
+						<operations>
+						  <li Class="PatchOperationAdd">
+							<xpath>Defs/ThingDef[defName = "VBY_BoneTotem"]/costList</xpath>
+							  <value>
+								<DankPyon_Bone>125</DankPyon_Bone>
+							  </value>
+						  </li>	
+						  <li Class="PatchOperationAdd">
+							<xpath>Defs/ThingDef[defName = "VBY_BambooBoneSpear" or defName = "VBY_BoneSpear"]/costList</xpath>
+							  <value>
+								<DankPyon_Bone>15</DankPyon_Bone>
+							  </value>
+						  </li>		
+						</operations>
+					  </nomatch>
+				  </match>
+				  <nomatch Class="PatchOperationFindMod">
+					<mods>
+					  <li>Rim of Madness - Bones</li>
+					</mods>
+						<match Class="PatchOperationSequence">
+							<operations>
+							  <li Class="PatchOperationAdd">
+								<xpath>Defs/ThingDef[defName = "VBY_BoneTotem"]/costList</xpath>
+								  <value>
+									<BoneItem>125</BoneItem>
+								  </value>
+							  </li>		
+							  <li Class="PatchOperationAdd">
+								<xpath>Defs/ThingDef[defName = "VBY_BambooBoneSpear" or defName = "VBY_BoneSpear"]/costList</xpath>
+								  <value>
+									<BoneItem>15</BoneItem>
+								  </value>
+							  </li>	
+							</operations>
+						</match>
+				  </nomatch>
+			</nomatch>
+	  </li>	
+	</operations>
+  </Operation>
+
+<!-- Remove after next Major update 
+
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overhaul</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+    <mods>
+      <li>[O21] Outland - Core</li>
+    </mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+			  <li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VBY_BoneTotemMO"]</xpath>
+					<value>
+						<designationCategory Inherit="false">
+					</value>
+			  </li>
+			  <li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VBY_BoneTotemMO"]</xpath>
+					<value>
+						<designationHotKey Inherit="false">
+					</value>
+			  </li>
+			</operations>
+		</match>
+	</match>
+  </Operation>
+-->
+
+<!--
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overhaul</li>
+	  <li>Rim of Madness - Bones</li>
+    </mods>
+	  <match Class="PatchOperationFindMod">
+		<mods>
+		  <li>[O21] Outland - Core</li>
+		</mods>
+			<match Class="PatchOperationSequence">
+				<operations>
+				  <li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName = "VBY_BoneTotem"]/costList</xpath>
+					  <value>
+						<Outland_Bones>125</Outland_Bones>
+					  </value>
+				  </li>	
+				</operations>
+			</match>
+  </Operation>  
+
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overhaul</li>
+    </mods>
+		<match Class="PatchOperationFindMod">
+		<mods>
+		  <li>Rim of Madness - Bones</li>
+		</mods>
+			<match Class="PatchOperationFindMod">
+			<mods>
+			  <li>Rim of Madness x Medieval Overhaul Bones Compatibility</li>
+			</mods>
+				<match Class="PatchOperationSequence">
+					<operations>
+					  <li Class="PatchOperationAdd">
+						<xpath>Defs/ThingDef[defName = "VBY_BoneTotem"]/costList</xpath>
+						  <value>
+							<DankPyon_Bone>125</DankPyon_Bone>
+						  </value>
+					  </li>	
+					</operations>
+				</match>
+				<nomatch Class="PatchOperationSequence">
+					<operations>
+					  <li Class="PatchOperationAdd">
+						<xpath>Defs/ThingDef[defName = "VBY_BoneTotem"]/costList</xpath>
+						  <value>
+							<BoneItem>125</BoneItem>
+						  </value>
+					  </li>	
+					</operations>
+				</nomatch>
+			</match>
+			<nomatch Class="PatchOperationSequence">
+			  <operations>
+				 <li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName = "VBY_BoneTotem"]/costList</xpath>
+					  <value>
+						<DankPyon_Bone>125</DankPyon_Bone>
+					  </value>
+				  </li>	
+			  </operations>
+			</nomatch>
+		</match>
+  </Operation>   
+
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+	  <li>Rim of Madness - Bones</li>
+    </mods>
+		<match Class="PatchOperationFindMod">
+		<mods>
+			<li>Medieval Overhaul</li>
+			<li>[O21] Outland - Core</li>
+		</mods>
+		  <nomatch Class="PatchOperationSequence">
+			<operations>
+			  <li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VBY_BoneTotem"]/costList</xpath>
+				  <value>
+					<BoneItem>125</BoneItem>
+				  </value>
+			  </li>	
+			</operations>
+		  </nomatch>
+		</match>
+  </Operation>   
+
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+	  <li>[O21] Outland - Core</li>
+    </mods>
+	  <match Class="PatchOperationSequence">
+		<operations>
+		  <li Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName = "VBY_BoneTotem"]/costList</xpath>
+			  <value>
+				<Outland_Bones>125</Outland_Bones>
+			  </value>
+		  </li>	
+		</operations>
+	  </match>
+  </Operation>
+
+
+-->
+ <!--
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overhaul</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+    <mods>
+      <li>Rim of Madness - Bones</li>
+    </mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+			  <li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName = "VBY_BoneTotemMO"]</xpath>
+			  </li>
+			</operations>
+		</match>
+		<nomatch Class="PatchOperationSequence">
+			<operations>
+			  <li Class="PatchOperationAdd">					
+				  <xpath>Defs/ThingDef[@Name="VBY_TotemPoleBase"]/comps/li[@Class="CompProperties_MeditationFocus"]/offsets/li[@Class="FocusStrengthOffset_BuildingDefsWithQuality"]/defs</xpath>
+					<value>
+					  <li>VBY_BoneTotemMO</li>
+					</value>
+			  </li>
+			</operations>
+		</nomatch>
+	</match>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overhaul</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+    <mods>
+      <li>[O21] Outland - Core</li>
+    </mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+			  <li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VBY_BoneTotemMO"]</xpath>
+					<value>
+						<designationCategory Inherit="false">
+					</value>
+			  </li>
+			  <li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName = "VBY_BoneTotemMO"]</xpath>
+					<value>
+						<designationHotKey Inherit="false">
+					</value>
+			  </li>
+			</operations>
+		</match>
+	</match>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[O21] Outland - Core</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+    <mods>
+      <li>Rim of Madness - Bones</li>
+    </mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+			  <li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName = "VBY_BoneTotemMO"]</xpath>
+			  </li>
+			</operations>
+		</match>
+		<nomatch Class="PatchOperationSequence">
+			<operations>
+			  <li Class="PatchOperationAdd">					
+				  <xpath>Defs/ThingDef[@Name="VBY_TotemPoleBase"]/comps/li[@Class="CompProperties_MeditationFocus"]/offsets/li[@Class="FocusStrengthOffset_BuildingDefsWithQuality"]/defs</xpath>
+					<value>
+					  <li>VBY_BoneTotemOP</li>
+					</value>
+			  </li>
+			</operations>
+		</nomatch>
+	</match>
+  </Operation>
+-->
+</Patch>

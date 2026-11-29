@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Internal Target Temperature -->
+<PrimitiveCooling.InternalTemperature>Température cible interne</PrimitiveCooling.InternalTemperature>
+<!-- EN: Internal Storage Temperature -->
+<PrimitiveCooling.CurrentTemperature>Température de stockage interne</PrimitiveCooling.CurrentTemperature>
+<!-- EN: Cannot dig here.\nToo close to other underground storage. -->
+<CannotDigTooClose>Impossible de creuser ici. Trop proche d'une autre fosse de stockage.</CannotDigTooClose>
+
+
+</LanguageData>

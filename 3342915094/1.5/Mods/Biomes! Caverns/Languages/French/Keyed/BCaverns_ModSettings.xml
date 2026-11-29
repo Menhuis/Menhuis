@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+	<!-- EN: Cool enclosed thick roof areas -->
+  <BiomesCaverns_CoolEnclosedThickRoofAreasLabel>TODO</BiomesCaverns_CoolEnclosedThickRoofAreasLabel>
+	<!-- EN: By default, the game will cool enclosed areas under thick mountain roof. You can disable this setting to ignore this feature. This will apply to every map, making biomes such as Earthen Depths more challenging. -->
+  <BiomesCaverns_CoolEnclosedThickRoofAreasHover>TODO</BiomesCaverns_CoolEnclosedThickRoofAreasHover>
+
+	<!-- EN: Powergen fungus output multiplier: {0}% -->
+  <BiomesCaverns_PowerGenFungusMultiplierLabel>TODO</BiomesCaverns_PowerGenFungusMultiplierLabel>
+	<!-- EN: Multiply the total watts produced by the powergen fungus by this %. -->
+  <BiomesCaverns_PowerGenFungusMultiplierHover>TODO</BiomesCaverns_PowerGenFungusMultiplierHover>
+	
+	<!-- EN: Reset -->
+  <BiomesCaverns_ResetSettingsLabel>TODO</BiomesCaverns_ResetSettingsLabel>
+	<!-- EN: Reset all options of the mod to their default values. -->
+  <BiomesCaverns_ResetSettingsHover>TODO</BiomesCaverns_ResetSettingsHover>
+</LanguageData>

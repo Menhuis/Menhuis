@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+<!-- EN: Ruined by lack of water. -->
+<BMT_RuinedByLackOfWater>Gâté par un manque d'eau.</BMT_RuinedByLackOfWater>
+
+<!-- EN: Immunity: {0} -->
+<DI_Immune>Immunité : {0}</DI_Immune>
+<!-- EN: Immunity: {0} -->
+<HE_Immune>Immunité : {0}</HE_Immune>
+
+<!-- EN: {0} % -->
+<BMT_SpawnPercentage>{0}%</BMT_SpawnPercentage>
+
+<!-- EN: Producing {0} in {1}. -->
+<BMT_AnimalThingSpawner>Produit {0} dans {1}.</BMT_AnimalThingSpawner>
+
+
+</LanguageData>

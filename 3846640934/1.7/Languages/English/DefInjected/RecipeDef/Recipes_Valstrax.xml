@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Make_ValstraxIntel.label>make Valstrax intel</GCF_Make_ValstraxIntel.label>
+  <GCF_Make_ValstraxIntel.description>Compile high-altitude traces from Valstrax materials into an Elder Dragon observation dossier.</GCF_Make_ValstraxIntel.description>
+  <GCF_Make_ValstraxIntel.jobString>Compiling Valstrax ecological intel.</GCF_Make_ValstraxIntel.jobString>
+</LanguageData>

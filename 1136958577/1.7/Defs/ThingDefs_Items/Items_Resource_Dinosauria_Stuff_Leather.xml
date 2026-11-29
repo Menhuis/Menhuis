@@ -1,0 +1,273 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--========== Basic leathers ============-->
+
+  <ThingDef ParentName="LeatherBase">
+    <defName>Leather_Raptor</defName>
+    <label>raptor leather</label>
+    <description>The semi-strong leather of a raptor, covered in stage-one feathers, also known as dino-fuzz. Compared to most leather, it is a bit tougher and while it insulates against all kinds of temperature, this particular type works better against the cold.</description>
+    <graphicData>
+      <color>(70,70,70)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>3</MarketValue>
+      <StuffPower_Armor_Sharp>1.04</StuffPower_Armor_Sharp>
+      <StuffPower_Insulation_Cold>20</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>10</StuffPower_Insulation_Heat>
+    </statBases>
+    <stuffProps>
+      <color>(70,70,70)</color>
+      <commonality>0.05</commonality>
+    </stuffProps>
+  </ThingDef>
+
+  <ThingDef ParentName="LeatherBase">
+    <defName>Leather_DinosaurFuzz</defName>
+    <label>dinosaur fuzz</label>
+    <description>The semi-strong leather of a fuzzy dinosaur, covered in stage-one and stage-two feathers, also known as dino-fuzz. Compared to most leather, it is a bit tougher and while it insulates against all kinds of temperature, this particular type works better against the hot.</description>
+    <graphicData>
+      <color>(107,123,156)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>3</MarketValue>
+      <StuffPower_Armor_Sharp>1.04</StuffPower_Armor_Sharp>
+      <StuffPower_Insulation_Cold>10</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>20</StuffPower_Insulation_Heat>
+    </statBases>
+    <stuffProps>
+      <color>(107,123,156)</color>
+      <commonality>0.05</commonality>
+    </stuffProps>
+  </ThingDef>
+  
+  <ThingDef ParentName="LeatherBase">
+    <defName>Leather_DinosaurHide</defName>
+    <label>dinosaur hide</label>
+    <description>The thick leather of a big dinosaur. Neither feathered nor scaled, it is a bit on the tougher side but insulates well against the heat.</description>
+    <graphicData>
+      <color>(107,123,156)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>3</MarketValue>
+      <StuffPower_Armor_Sharp>1.04</StuffPower_Armor_Sharp>
+      <StuffPower_Insulation_Heat>20</StuffPower_Insulation_Heat>
+    </statBases>
+    <stuffProps>
+      <color>(107,123,156)</color>
+      <commonality>0.05</commonality>
+    </stuffProps>
+  </ThingDef>
+  
+  <!--========== Thin leathers ============-->
+  
+  <ThingDef ParentName="LeatherBase">
+    <defName>Leather_DinosaurSkin</defName>
+    <label>dinosaur skin</label>
+    <description>The tanned skin of a smaller sized dinosaur. Although reasonably tough, this type of skin insulates poorly.</description>
+    <statBases>
+      <MarketValue>2.1</MarketValue>
+      <StuffPower_Armor_Sharp>0.81</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>0.17</StuffPower_Armor_Blunt>
+      <StuffPower_Insulation_Cold>12</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>12</StuffPower_Insulation_Heat>
+    </statBases>
+    <graphicData>
+      <color>(107,101,0)</color>
+    </graphicData>
+    <stuffProps>
+      <color>(107,101,0)</color>
+      <commonality>0.075</commonality>
+      <statFactors>
+        <MaxHitPoints>1.0</MaxHitPoints>
+      </statFactors>
+    </stuffProps>
+  </ThingDef>
+  
+   <ThingDef ParentName="LeatherBase">
+    <defName>Leather_PterosaurSkin</defName>
+    <label>pterosaur skin</label>
+    <description>The tanned skin of a smaller sized pterosaur. Very light, this type of skin insulates very poorly.</description>
+    <statBases>
+      <MarketValue>1.8</MarketValue>
+      <StuffPower_Armor_Sharp>0.75</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>0.20</StuffPower_Armor_Blunt>
+      <StuffPower_Insulation_Cold>10</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>10</StuffPower_Insulation_Heat>
+    </statBases>
+    <graphicData>
+      <color>(240,216,199)</color>
+    </graphicData>
+    <stuffProps>
+      <color>(240,216,199)</color>
+      <commonality>0.085</commonality>
+      <statFactors>
+        <MaxHitPoints>1.0</MaxHitPoints>
+      </statFactors>
+    </stuffProps>
+  </ThingDef>
+
+  <!--========== Tough leathers ============-->
+
+  <ThingDef ParentName="LeatherBase">
+    <defName>Leather_Theropod</defName>
+    <label>theropod leather</label>
+    <description>Thick leather partially covered in scales and dino-fuzz. Harvested from a large theropod, this thick skin insulates and protects very well.</description>
+    <graphicData>
+      <color>(82,97,108)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>3.8</MarketValue>
+      <StuffPower_Armor_Sharp>1.12</StuffPower_Armor_Sharp>
+	  <StuffPower_Armor_Blunt>0.22</StuffPower_Armor_Blunt>
+      <StuffPower_Insulation_Cold>30</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>15</StuffPower_Insulation_Heat>
+    </statBases>
+    <stuffProps>
+      <color>(82,97,108)</color>
+      <commonality>0.025</commonality>
+      <statFactors>
+        <MaxHitPoints>1.5</MaxHitPoints>
+      </statFactors>
+    </stuffProps>
+  </ThingDef>
+  
+  <ThingDef ParentName="LeatherBase">
+    <defName>Leather_Sauropod</defName>
+    <label>sauropod leather</label>
+    <description>Very thick leather from a gigantic sauropod. This thick skin insulates and protects very well.</description>
+    <graphicData>
+      <color>(95,90,86)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>3.7</MarketValue>
+      <StuffPower_Armor_Sharp>1.22</StuffPower_Armor_Sharp>
+      <StuffPower_Insulation_Cold>18</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>24</StuffPower_Insulation_Heat>
+    </statBases>
+    <stuffProps>
+      <color>(95,90,86)</color>
+      <commonality>0.025</commonality>
+      <statFactors>
+        <MaxHitPoints>1.5</MaxHitPoints>
+      </statFactors>
+    </stuffProps>
+  </ThingDef>
+
+  <ThingDef ParentName="LeatherBase">
+    <defName>Leather_Redhide</defName>
+    <label>redhide</label>
+    <description>Thick scaly leather harvested from a carnotaurus. This skin, despite its thickness, keeps the wearer quite cool, while offering good  protection.</description>
+    <graphicData>
+      <color>(156,72,60)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>4.2</MarketValue>
+      <StuffPower_Armor_Sharp>1.10</StuffPower_Armor_Sharp>
+	  <StuffPower_Armor_Blunt>0.25</StuffPower_Armor_Blunt>
+      <StuffPower_Insulation_Cold>15</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>30</StuffPower_Insulation_Heat>
+    </statBases>
+    <stuffProps>
+      <color>(156,72,60)</color>
+      <commonality>0.025</commonality>
+      <statFactors>
+        <MaxHitPoints>1.5</MaxHitPoints>
+      </statFactors>
+    </stuffProps>
+  </ThingDef>
+  
+  <!--========== Super leathers ============-->
+
+  <ThingDef ParentName="LeatherBase">
+    <defName>Leather_Tyrannosaurus</defName>
+    <label>tyrannosaurus leather</label>
+    <description>Strong leather, almost as strong as the animal it came from. It's definitely prestigious to wear anything made out of tyrannosaurus leather, as a legacy of the hunt. This leather particularly insulates well against cold.</description>
+    <graphicData>
+      <color>(104,85,52)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>8.0</MarketValue>
+      <StuffPower_Armor_Sharp>1.88</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>0.36</StuffPower_Armor_Blunt>
+      <StuffPower_Insulation_Cold>32</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>22</StuffPower_Insulation_Heat>
+    </statBases>
+    <stuffProps>
+      <color>(104,85,52)</color>
+      <commonality>0.0025</commonality>
+      <statFactors>
+        <MaxHitPoints>2.0</MaxHitPoints>
+      </statFactors>
+    </stuffProps>
+  </ThingDef>
+  
+  <ThingDef ParentName="LeatherBase">
+    <defName>Leather_Spinosaurus</defName>
+    <label>spinosaurus leather</label>
+    <description>Strong leather, almost as strong as the animal it came from. It's definitely prestigious to wear anything made out of spinosaurus leather, as a legacy of the hunt. This leather particularly insulates well against heat.</description>
+    <graphicData>
+      <color>(88,85,82)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>8.0</MarketValue>
+      <StuffPower_Armor_Sharp>1.88</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>0.36</StuffPower_Armor_Blunt>
+      <StuffPower_Insulation_Cold>22</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>32</StuffPower_Insulation_Heat>
+    </statBases>
+    <stuffProps>
+      <color>(88,85,82)</color>
+      <commonality>0.0025</commonality>
+      <statFactors>
+        <MaxHitPoints>2.0</MaxHitPoints>
+      </statFactors>
+    </stuffProps>
+  </ThingDef>
+  
+  <ThingDef ParentName="LeatherBase">
+    <defName>Leather_Bluefuzz</defName>
+    <label>bluefuzz</label>
+    <description>Strong leather obtained from skinning a Yutyrannus, covered in dino-fuzz of various densities, which are simply stage-one and stage-two dinosaur feathers. This leather particularly insulates well against the cold.</description>
+    <graphicData>
+      <color>(91,144,155)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>7.0</MarketValue>
+      <StuffPower_Armor_Sharp>1.4</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>0.3</StuffPower_Armor_Blunt>
+      <StuffPower_Insulation_Cold>40</StuffPower_Insulation_Cold>
+    </statBases>
+    <stuffProps>
+      <color>(91,144,155)</color>
+      <commonality>0.0025</commonality>
+      <statFactors>
+        <MaxHitPoints>2.0</MaxHitPoints>
+      </statFactors>
+    </stuffProps>
+  </ThingDef>
+  
+  <ThingDef ParentName="LeatherBase">
+    <defName>Leather_ArmoredDino</defName>
+    <label>armored dinosaur hide</label>
+    <description>Super strong leather obtained from a heavily armored dinosaur, such as an ankylosaurus or a minmi.</description>
+    <graphicData>
+      <color>(179,147,34)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>10.0</MarketValue>
+      <StuffPower_Armor_Sharp>2.04</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>0.6</StuffPower_Armor_Blunt>
+      <StuffPower_Insulation_Cold>18</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>18</StuffPower_Insulation_Heat>
+    </statBases>
+    <stuffProps>
+      <color>(179,147,34)</color>
+      <commonality>0.0025</commonality>
+      <statFactors>
+        <MaxHitPoints>2.0</MaxHitPoints>
+      </statFactors>
+    </stuffProps>
+  </ThingDef>
+
+</Defs>

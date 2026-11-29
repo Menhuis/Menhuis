@@ -1,0 +1,418 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!--============================ Flowers =============================-->
+	<ThingDef ParentName="PlantBase">
+		<defName>VEE_Plant_AnimaBell</defName>
+		<label>anima bell</label>
+		<description>Clumps of vines that burst through the soil to bloom into beautiful flowers. Believed to be part of great collective roots that spread deep under the terrain which occasionally breach the surface to pollinate. The attractive qualities of the flowers encourage humans not to remove them.</description>
+		<statBases>
+			<MaxHitPoints>85</MaxHitPoints>
+			<Beauty>4</Beauty>
+			<Nutrition>0.18</Nutrition>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Plant/AnimaBell</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+		</graphicData>
+		<hideAtSnowOrSandDepth>0.5</hideAtSnowOrSandDepth>
+		<ingestible/>
+		<plant>
+			<fertilitySensitivity>0.0</fertilitySensitivity>
+			<growDays>2.5</growDays>
+			<maxMeshCount>4</maxMeshCount>
+			<fertilityMin>0.05</fertilityMin>
+			<visualSizeRange>0.7~0.8</visualSizeRange>
+			<topWindExposure>0.3</topWindExposure>
+			<wildClusterRadius>4</wildClusterRadius>
+			<wildClusterWeight>200</wildClusterWeight>
+			<wildOrder>1</wildOrder>
+			<purpose>Beauty</purpose>
+		</plant>
+	</ThingDef>
+	<ThingDef ParentName="PlantBase">
+		<defName>VEE_Plant_MysticCap</defName>
+		<label>mystic cap</label>
+		<description>A small, vividly colored mushroom with a faintly iridescent cap. Can be harvested for raw fungus.</description>
+		<descriptionHyperlinks>
+			<ThingDef>RawFungus</ThingDef>
+		</descriptionHyperlinks>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<Beauty>2</Beauty>
+			<Nutrition>0.35</Nutrition>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Plant/MysticCap</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+		</graphicData>
+		<selectable>true</selectable>
+		<neverMultiSelect>false</neverMultiSelect>
+		<pathCost>10</pathCost>
+		<ingestible/>
+		<plant>
+			<fertilityMin>0.01</fertilityMin>
+			<fertilitySensitivity>0.0</fertilitySensitivity>
+			<growDays>10</growDays>
+			<dieIfLeafless>true</dieIfLeafless>
+			<harvestYield>10</harvestYield>
+			<harvestTag>Standard</harvestTag>
+			<harvestedThingDef>RawFungus</harvestedThingDef>
+			<maxMeshCount>4</maxMeshCount>
+			<neverBlightable>true</neverBlightable>
+			<visualSizeRange>0.4~0.7</visualSizeRange>
+			<topWindExposure>0</topWindExposure>
+			<wildClusterRadius>3</wildClusterRadius>
+			<wildClusterWeight>5</wildClusterWeight>
+			<mustBeWildToSow>true</mustBeWildToSow>
+			<purpose>Food</purpose>
+			<sowTags>
+				<li>Ground</li>
+			</sowTags>
+			<wildOrder>1</wildOrder>
+			<wildEqualLocalDistribution>false</wildEqualLocalDistribution>
+		</plant>
+	</ThingDef>
+	<!--============================= Bushes ================================-->
+	<ThingDef ParentName="BushBase" Name="Plant_Bush">
+		<defName>VEE_Plant_AnimaBush</defName>
+		<label>anima bush</label>
+		<description>A short shrub. Does talk, but only when you're not around.</description>
+		<graphicData>
+			<texPath>Things/Plant/AnimaBush</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<drawSize>1.15</drawSize>
+			<shadowData>
+				<volume>(0.55, 0.2, 0.2)</volume>
+			</shadowData>
+		</graphicData>
+		<uiIconScale>0.85</uiIconScale>
+		<plant>
+			<growDays>3</growDays>
+		</plant>
+	</ThingDef>
+	<ThingDef ParentName="PlantBase">
+		<defName>VEE_Plant_AnimaRoot</defName>
+		<label>anima root</label>
+		<description>Pale, twisting roots shot through with a soft inner glow, drawn from anima-touched soil. Can be harvested for wood.</description>
+		<statBases>
+			<MaxHitPoints>90</MaxHitPoints>
+			<Nutrition>0.25</Nutrition>
+		</statBases>
+		<descriptionHyperlinks>
+			<ThingDef>WoodLog</ThingDef>
+		</descriptionHyperlinks>
+		<pathCost>14</pathCost>
+		<graphicData>
+			<texPath>Things/Plant/AnimaRoot</texPath>
+		</graphicData>
+		<hideAtSnowOrSandDepth>0.5</hideAtSnowOrSandDepth>
+		<ingestible/>
+		<plant>
+			<fertilitySensitivity>0.7</fertilitySensitivity>
+			<growDays>3</growDays>
+			<harvestWork>60</harvestWork>
+			<maxMeshCount>4</maxMeshCount>
+			<visualSizeRange>0.55~0.95</visualSizeRange>
+			<topWindExposure>0.5</topWindExposure>
+			<wildClusterRadius>3</wildClusterRadius>
+			<wildClusterWeight>40</wildClusterWeight>
+			<wildOrder>1</wildOrder>
+			<harvestYield>5</harvestYield>
+			<harvestTag>Standard</harvestTag>
+			<harvestedThingDef>WoodLog</harvestedThingDef>
+		</plant>
+		<comps>
+			<li Class="CompProperties_Glower">
+				<glowRadius>1</glowRadius>
+				<glowColor>(110,116,125,0)</glowColor>
+			</li>
+		</comps>
+	</ThingDef>
+	<ThingDef ParentName="PlantBase">
+		<defName>VEE_Plant_AnimaBrambles</defName>
+		<label>anima brambles</label>
+		<description>Thorny, fast-growing vines infused with faint anima energy. Their barbs are humming softly to the touch.</description>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<Nutrition>0.2</Nutrition>
+		</statBases>
+		<pathCost>100</pathCost>
+		<graphicData>
+			<texPath>Things/Plant/AnimaBrambles</texPath>
+			<drawSize>1.4</drawSize>
+			<graphicClass>Graphic_Random</graphicClass>
+		</graphicData>
+		<ingestible/>
+		<plant>
+			<fertilityMin>0.01</fertilityMin>
+			<fertilitySensitivity>0.0</fertilitySensitivity>
+			<growDays>3</growDays>
+			<harvestWork>60</harvestWork>
+			<maxMeshCount>4</maxMeshCount>
+			<leaflessGraphicPath>Things/Plant/Brambles_Leafless</leaflessGraphicPath>
+			<visualSizeRange>0.7~0.85</visualSizeRange>
+			<topWindExposure>0.15</topWindExposure>
+			<wildClusterRadius>4</wildClusterRadius>
+			<wildClusterWeight>200</wildClusterWeight>
+			<wildOrder>1</wildOrder>
+			<wildEqualLocalDistribution>false</wildEqualLocalDistribution>
+		</plant>
+	</ThingDef>
+	<ThingDef ParentName="BushBase">
+		<defName>VEE_Plant_AnimaHeartBlossom</defName>
+		<label>anima heart blossom</label>
+		<description>A delicate, softly glowing flower that blooms near anima trees, resonating faintly with psychic energy. Can be harvested to acquire anima pearls.</description>
+		<statBases>
+			<Beauty>6</Beauty>
+		</statBases>
+		<descriptionHyperlinks>
+			<ThingDef>VEE_AnimaPearls</ThingDef>
+		</descriptionHyperlinks>
+		<graphicData>
+			<texPath>Things/Plant/AnimaHeartBlossom</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<drawSize>1</drawSize>
+			<shadowData>
+				<volume>(0.55, 0.2, 0.2)</volume>
+				<offset>(0,0,-0.1)</offset>
+			</shadowData>
+		</graphicData>
+		<plant>
+			<topWindExposure>0.07</topWindExposure>
+			<wildClusterRadius>-1</wildClusterRadius>
+			<harvestYield>2</harvestYield>
+			<harvestTag>Standard</harvestTag>
+			<harvestedThingDef>VEE_AnimaPearls</harvestedThingDef>
+		</plant>
+	</ThingDef>
+	<!--============================ Trees ============================-->
+	<ThingDef ParentName="DeciduousTreeBase">
+		<defName>VEE_Plant_YoungAnimaTree</defName>
+		<label>anima sapling</label>
+		<description>A small anima-touched tree. It lacks the psychic potency of a true anima tree, but still hums faintly with psychic life.</description>
+		<graphicData>
+			<texPath>Things/Plant/AnimaSapling</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<shadowData>
+				<volume>(0.2, 0.35, 0.13)</volume>
+				<offset>(-0.03,0,-0.44)</offset>
+			</shadowData>
+		</graphicData>
+		<statBases>
+			<Beauty>2</Beauty>
+			<BeautyOutdoors>2</BeautyOutdoors>
+		</statBases>
+		<plant>
+			<growDays>30</growDays>
+			<harvestWork>1400</harvestWork>
+			<harvestYield>15</harvestYield>
+			<wildClusterWeight>35</wildClusterWeight>
+		</plant>
+	</ThingDef>
+	<ThingDef ParentName="DeciduousTreeBase">
+		<defName>VEE_Plant_FakeAnimaTree</defName>
+		<label>anima tree</label>
+		<description>An anima-touched tree. It lacks the psychic potency of a true anima tree, but still hums faintly with psychic life.</description>
+		<graphicData>
+			<texPath>Things/Plant/AnimaTreeFake</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<shadowData>
+				<volume>(0.2, 0.35, 0.13)</volume>
+				<offset>(-0.03,0,-0.44)</offset>
+			</shadowData>
+		</graphicData>
+		<statBases>
+			<Beauty>2</Beauty>
+			<BeautyOutdoors>2</BeautyOutdoors>
+		</statBases>
+		<plant>
+			<growDays>30</growDays>
+			<harvestWork>1400</harvestWork>
+			<harvestYield>35</harvestYield>
+			<wildClusterWeight>35</wildClusterWeight>
+		</plant>
+	</ThingDef>
+	<ThingDef ParentName="TreeBase">
+		<defName>VEE_Plant_GrandAnimaTree</defName>
+		<label>grand anima tree</label>
+		<description>A grand anima-touched tree. It lacks the psychic potency of a true anima tree, but still hums faintly with psychic life.</description>
+		<graphicData>
+			<texPath>Things/Plant/GrandAnimaTree</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<shadowData>
+				<volume>(0.12, 0.08, 0.1)</volume>
+				<offset>(0,0,-0.25)</offset>
+			</shadowData>
+		</graphicData>
+		<drawGUIOverlay>True</drawGUIOverlay>
+		<statBases>
+			<Beauty>7</Beauty>
+			<MeditationFocusStrength>0.28</MeditationFocusStrength>
+			<Flammability>0</Flammability>
+			<MaxHitPoints>800</MaxHitPoints>
+		</statBases>
+		<ingestible/>
+		<preventSkyfallersLandingOn>true</preventSkyfallersLandingOn>
+		<plant>
+			<growDays>25</growDays>
+			<visualSizeRange>2.5~3.5</visualSizeRange>
+			<sowMinSkill>0</sowMinSkill>
+			<sowTags Inherit="False"/>
+			<dieIfNoSunlight>False</dieIfNoSunlight>
+			<dieFromToxicFallout>False</dieFromToxicFallout>
+			<lifespanDaysPerGrowDays>6</lifespanDaysPerGrowDays>
+			<fertilityMin>0.02</fertilityMin>
+			<fertilitySensitivity>0</fertilitySensitivity>
+			<sowResearchPrerequisites Inherit="False"/>
+			<topWindExposure>0.03</topWindExposure>
+			<harvestYield>2</harvestYield>
+			<forceIsTree>true</forceIsTree>
+			<harvestTag>Standard</harvestTag>
+			<harvestedThingDef>VEE_AnimaPearls</harvestedThingDef>
+			<harvestAfterGrowth>0.20</harvestAfterGrowth>
+		</plant>
+		<comps>
+			
+			
+		</comps>
+	</ThingDef>
+	<ThingDef ParentName="TreeBase" MayRequire="Ludeon.RimWorld.Royalty">
+		<defName>VEE_Plant_TreeAnima_Ancient</defName>
+		<label>ancient anima tree</label>
+		<description>A huge rare tree with warm, skin-smooth bark and long iridescent leaves. Infused with bioluminescent micro-organisms, ancient anima trees develop a unique form of psychic symbiosis with surrounding lifeforms.\n\nIf a person (psycaster or not) meditates near an ancient anima tree, it will grow anima grass around its base. Once enough grass is grown, it becomes possible to carry out a psychic linking ritual with the tree and upgrade a person's psychic powers. Only tribal peoples know the secret of this ritual. Tribal psycasters are also able to draw psyfocus from ancient anima trees while meditating to them.\n\nAncient anima trees' psychic properties are weakened if artificial structures are placed nearby. They refuse to be caged or studied, and must remain part of nature.\n\nMost tribes believe that ancient anima trees are not simply trees, but are rather the physical extremities of a single world spirit.</description>
+		<graphicData>
+			<texPath>Things/Plant/AncientAnimaTree</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<shadowData>
+				<volume>(0.2, 0.35, 0.13)</volume>
+				<offset>(0,0,-0.25)</offset>
+			</shadowData>
+		</graphicData>
+		<drawGUIOverlay>True</drawGUIOverlay>
+		<minifiedDef IsNull="True"/>
+		<statBases>
+			<Beauty>15</Beauty>
+			<BeautyOutdoors>15</BeautyOutdoors>
+			<MeditationFocusStrength>0.35</MeditationFocusStrength>
+			<Flammability>0</Flammability>
+			<MaxHitPoints>600</MaxHitPoints>
+			<MeditationPlantGrowthOffset>0</MeditationPlantGrowthOffset>
+		</statBases>
+		<ingestible/>
+		<preventSkyfallersLandingOn>true</preventSkyfallersLandingOn>
+		<canScatterOver>false</canScatterOver>
+		<plant>
+			<growDays>25</growDays>
+			<visualSizeRange>4~6</visualSizeRange>
+			<sowMinSkill>0</sowMinSkill>
+			<sowTags Inherit="False"/>
+			<dieIfNoSunlight>False</dieIfNoSunlight>
+			<dieFromToxicFallout>False</dieFromToxicFallout>
+			<lifespanDaysPerGrowDays>0</lifespanDaysPerGrowDays>
+			<fertilityMin>0.08</fertilityMin>
+			<fertilitySensitivity>0</fertilitySensitivity>
+			<sowResearchPrerequisites Inherit="False"/>
+			<treeCategory>Super</treeCategory>
+			<allowAutoCut>false</allowAutoCut>
+			<warnIfMarkedForCut>true</warnIfMarkedForCut>
+			<choppedThingDef>ChoppedStump_Anima</choppedThingDef>
+			<smashedThingDef>SmashedStump_Anima</smashedThingDef>
+			<harvestYield>12</harvestYield>
+			<harvestTag>Standard</harvestTag>
+			<harvestedThingDef>VEE_AnimaPearls</harvestedThingDef>
+			<harvestAfterGrowth>0.20</harvestAfterGrowth>
+		</plant>
+		<comps>
+			<li Class="CompProperties_MeditationFocus">
+				<statDef>MeditationFocusStrength</statDef>
+				<focusTypes>
+					<li>Natural</li>
+				</focusTypes>
+				<offsets>
+					<li Class="FocusStrengthOffset_ArtificialBuildings">
+						<radius>32.9</radius>
+						<curve>
+							<points>
+								<li>(0,   0.0)</li>
+								<li>(5,  -0.15)</li>
+								<li>(10, -0.3)</li>
+								<li>(50, -0.5)</li>
+							</points>
+						</curve>
+					</li>
+					<li Class="FocusStrengthOffset_BuildingDefs">
+						<defs>
+							<AnimusStone>0.04</AnimusStone>
+							<NatureShrine_Small>0.02</NatureShrine_Small>
+							<NatureShrine_Large>0.02</NatureShrine_Large>
+						</defs>
+						<radius>9.9</radius>
+						<maxBuildings>4</maxBuildings>
+						<explanationKey>MeditationFocusPerAnimusStoneAndShrine</explanationKey>
+						<explanationKeyAbstract>MeditationFocusPerAnimusStoneAndShrineAbstract</explanationKeyAbstract>
+					</li>
+				</offsets>
+			</li>
+			<li Class="CompProperties_Glower">
+				<glowRadius>6.75</glowRadius>
+				<glowColor>(110,116,125,0)</glowColor>
+			</li>
+			<li Class="CompProperties_SpawnSubplant">
+				<compClass>CompSpawnSubplant</compClass>
+				<subplant>Plant_GrassAnima</subplant>
+				<spawnSound>AnimaTreeProgress</spawnSound>
+			</li>
+			<li Class="CompProperties_Psylinkable">
+				<requiredSubplantCountPerPsylinkLevel>
+					<li>20</li>
+					<li>20</li>
+					<li>20</li>
+					<li>20</li>
+					<li>20</li>
+					<li>20</li>
+				</requiredSubplantCountPerPsylinkLevel>
+				<requiredFocus>Natural</requiredFocus>
+				<linkSound>AnimaTreeLink</linkSound>
+				<enoughPlantsLetterLabel>About: Ancient anima tree linking</enoughPlantsLetterLabel>
+				<enoughPlantsLetterText>The ancient anima tree now has {0} anima grass around it. This is enough for a tribal person to begin their first linking ritual!\n\nThe linking ritual gives a level of psylink and the ability to use psychic powers. Upgrading to a higher level requires 20 grass.\n\nThe anima grass requirements for linking rituals to upgrade psycasters are:\n\n{1}\n\nNote: Only those with the nature focus type can meditate to or link with ancient anima trees. You can see a person's focus types by looking at their info card with the 'i' button.</enoughPlantsLetterText>
+			</li>
+			<li Class="CompProperties_GiveThoughtToAllMapPawnsOnDestroy">
+				<thought>AnimaScream</thought>
+				<message>The ancient anima tree has died and emitted a disturbing psychic scream.</message>
+			</li>
+			<li Class="CompProperties_PlaySoundOnDestroy">
+				<sound>AnimaTreeScream</sound>
+			</li>
+			<li Class="CompProperties_SelfhealHitpoints">
+				<ticksPerHeal>2000</ticksPerHeal>
+				<!-- 30 hp per day, must be a multiple of 2000, since plants have Long ticker -->
+			</li>
+			<li Class="CompProperties_ToggleDrawAffectedMeditationFoci"/>
+			<li Class="CompProperties_PlantPreventCutting"/>
+		</comps>
+	</ThingDef>
+	<ThingDef MayRequire="Ludeon.RimWorld.Biotech" ParentName="PollutionTreeWithStumpBase">
+		<defName>VEE_Plant_AnimaHusk</defName>
+		<label>anima husk</label>
+		<description>A withered anima tree whose bark has hardened into a gray, lifeless shell under relentless pollution. Its psychic presence is muted and distorted, yet a stubborn echo of anima still clings to the husk, refusing to fully fade.</description>
+		<graphicData>
+			<texPath>Things/Plant/AnimaHusk</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<shadowData>
+				<volume>(0.15, 0.3, 0.15)</volume>
+				<offset>(0,0,-0.38)</offset>
+			</shadowData>
+		</graphicData>
+		<statBases>
+			<Beauty>-5</Beauty>
+			<BeautyOutdoors>0</BeautyOutdoors>
+		</statBases>
+		<ingestible/>
+		<plant>
+			<growDays>28</growDays>
+			<visualSizeRange>1.3~3.0</visualSizeRange>
+			<harvestWork>800</harvestWork>
+			<harvestYield>8</harvestYield>
+		</plant>
+	</ThingDef>
+</Defs>

@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Vanilla Expanded Framework [Fr]</name>
+	<author>Joedox</author>
+	<supportedVersions>		
+		<li>1.3</li>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<modVersion>1.6.0.4</modVersion>
+	<modDependencies>
+		<li>
+			<packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+			<displayName>Vanilla Expanded Framework</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2023507013</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<packageId>Joedox.OskarPotocki.VanillaFactionsExpanded.Core.Fr</packageId>
+	<description>
+&lt;size=18&gt;Traduction &lt;color=#3691FF&gt;fra&lt;/color&gt;&lt;color=#FFFFFF&gt;nça&lt;/color&gt;&lt;color=#E00000&gt;ise&lt;/color&gt; du mod :&lt;b&gt; Vanilla Expanded Framework &lt;/b&gt; &lt;/size&gt;
+
+
+Vanilla Expanded Framework intègre une multitude de fonctionnalités pour différents mods afin de nous permettre d'améliorer les performances en évitant de dupliquer le code entre plusieurs mods. Parmi les exemples de fonctionnalités partagées, citons le code de génération de base personnalisé avec un outil d'exportation de bâtiments étonnant, des sièges personnalisables, des textures d'animaux de meute basées sur les factions, un système de coloration des vêtements basé sur les factions, Orion's Faction Discovery revu et amélioré, le code du processeur d'objets, les boucliers, et bien d'autres encore.
+
+	Orion's Faction Discovery ?
+
+Oui, nous avons négocié un accord avec Orion et inclus son mod Faction Discovery dans Vanilla Expanded Framework. Maintenant, si vous décidez d'ajouter une faction à un jeu existant, au chargement de votre sauvegarde, vous aurez la possibilité de faire apparaître ses colonies et de définir leur nombre, ainsi que leur distance par rapport à votre position.
+	</description>
+	<loadBefore>
+		<li></li>
+	</loadBefore>
+
+	<loadAfter>
+		<li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+	</loadAfter>
+
+	<incompatibleWith>
+		<li>joedox.vanillamegapack.fr</li>
+	</incompatibleWith>
+
+</ModMetaData>

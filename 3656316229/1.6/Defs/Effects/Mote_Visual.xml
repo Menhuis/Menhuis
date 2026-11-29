@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef ParentName="MoteBase">
+		<defName>VEE_RotstinkMote</defName>
+		<graphicData>
+			<texPath>Things/Mote/VEE_RotstinkMote</texPath>
+		</graphicData>
+		<altitudeLayer>MoteOverhead</altitudeLayer>
+		<mote>
+			<fadeInTime>0.04</fadeInTime>
+			<solidTime>0.03</solidTime>
+			<fadeOutTime>3</fadeOutTime>
+		</mote>
+	</ThingDef>
+	<ThingDef ParentName="MoteBase">
+		<defName>VEE_ToxicMote</defName>
+		<graphicData>
+			<texPath>Things/Mote/VEE_ToxicMote</texPath>
+		</graphicData>
+		<altitudeLayer>MoteOverhead</altitudeLayer>
+		<mote>
+			<fadeInTime>0.04</fadeInTime>
+			<solidTime>0.03</solidTime>
+			<fadeOutTime>3</fadeOutTime>
+		</mote>
+	</ThingDef>
+	<ThingDef ParentName="MoteBase">
+		<defName>VEE_SmokeMote</defName>
+		<graphicData>
+			<texPath>Things/Mote/VEE_SmokeMote</texPath>
+		</graphicData>
+		<altitudeLayer>MoteOverhead</altitudeLayer>
+		<mote>
+			<fadeInTime>0.04</fadeInTime>
+			<solidTime>0.03</solidTime>
+			<fadeOutTime>3</fadeOutTime>
+		</mote>
+	</ThingDef>
+	<ThingDef ParentName="MoteBase">
+		<defName>VEE_DeadlifeMote</defName>
+		<graphicData>
+			<texPath>Things/Mote/VEE_DeadlifeMote</texPath>
+		</graphicData>
+		<altitudeLayer>MoteOverhead</altitudeLayer>
+		<mote>
+			<fadeInTime>0.04</fadeInTime>
+			<solidTime>0.03</solidTime>
+			<fadeOutTime>3</fadeOutTime>
+		</mote>
+	</ThingDef>
+	
+	  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>VEE_SulfurCloud</defName>
+    <graphicData>
+      <texPath>Things/Mote/SulfurCloudLowContrast</texPath>
+      <renderInstanced>true</renderInstanced>
+      <color>(0.46,0.38,0.25,0.3)</color>
+      <drawSize>(1.5, 1.5)</drawSize>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.5</fadeInTime>
+    <solidTime>0.5</solidTime>
+    <fadeOutTime>16.2</fadeOutTime>
+    <growthRate>0.04</growthRate>
+    <acceleration>(0.05, 0.0, 0.0)</acceleration>
+  </FleckDef>
+</Defs>

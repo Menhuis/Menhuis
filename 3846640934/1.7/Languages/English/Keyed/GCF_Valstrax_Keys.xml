@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxState_Calm>Dragon Organ: Calm</GCF_ValstraxState_Calm>
+  <GCF_ValstraxState_Charging>Dragon Organ: Charging ({0}/{1})</GCF_ValstraxState_Charging>
+  <GCF_ValstraxState_Intaking>Dragon Organ: Dragon Intake</GCF_ValstraxState_Intaking>
+  <GCF_ValstraxState_Active>Dragon Organ: Dragonheart</GCF_ValstraxState_Active>
+  <GCF_ValstraxState_Comet>Dragon-energy organ: supersonic Comet overdrive</GCF_ValstraxState_Comet>
+  <GCF_CometAmbushFail_ThickRoof>Cannot dive through overhead mountain roof</GCF_CometAmbushFail_ThickRoof>
+  <GCF_CrewRole_ElderDragonLeadRider>Lead Dragon Rider</GCF_CrewRole_ElderDragonLeadRider>
+  <GCF_CrewRole_ElderDragonMidRider>Dorsal Marksman</GCF_CrewRole_ElderDragonMidRider>
+  <GCF_CrewRole_ElderDragonAftRider>Aft Saddle Rider</GCF_CrewRole_ElderDragonAftRider>
+  <GCF_CrewPart_ValstraxThoraxCore>Thorax Carapace Saddle</GCF_CrewPart_ValstraxThoraxCore>
+  <GCF_CrewPart_ValstraxThoraxRearFore>Rear Thorax Fore Saddle</GCF_CrewPart_ValstraxThoraxRearFore>
+  <GCF_CrewPart_ValstraxThoraxRearAft>Rear Thorax Aft Saddle</GCF_CrewPart_ValstraxThoraxRearAft>
+  <GCF_JetSpinSlashFail_MustBeGrounded>Cannot use while airborne</GCF_JetSpinSlashFail_MustBeGrounded>
+  <GCF_JetWingThrustFail_MustBeGrounded>Cannot use while airborne</GCF_JetWingThrustFail_MustBeGrounded>
+  <GCF_Msg_ValstraxTailSevered>Part Broken! Severed Valstrax's tail — a Valstrax Spineshell dropped onto the battlefield!</GCF_Msg_ValstraxTailSevered>
+  <GCF_Msg_ValstraxWingOrbBroken>Rare Drop! A Red Dragon Orb crystallized from Valstrax's shattered cranial dragon-vent!</GCF_Msg_ValstraxWingOrbBroken>
+  <GCF_Msg_ValstraxWingBroken>Part Broken! Shattered Valstrax's lancewing — a Valstrax Lancewing dropped onto the ground!</GCF_Msg_ValstraxWingBroken>
+  <GCF_Msg_ValstraxHeadBroken>Part Broken! Shattered Valstrax's cranial crest — a Valstrax Spineshell dropped onto the ground!</GCF_Msg_ValstraxHeadBroken>
+  <GCF_Msg_ValstraxClawBroken>Part Broken! Shattered Valstrax's foreclaw — a Valstrax Spineshell dropped onto the ground!</GCF_Msg_ValstraxClawBroken>
+  <GCF_Msg_ValstraxKillOrbDropped>Valstrax slain! A prized Red Dragon Orb dropped onto the battlefield!</GCF_Msg_ValstraxKillOrbDropped>
+  <GCF_Letter_ValstraxRaid_Label>Sky Render: Valstrax Assault</GCF_Letter_ValstraxRaid_Label>
+  <GCF_Letter_ValstraxRaid_Text>A blazing crimson trail tears across the sky — the Argent Comet, Valstrax, has descended upon the colony.</GCF_Letter_ValstraxRaid_Text>
+  <GCF_Letter_RuinedPinnacleDiscovered_Label>Point of Interest: Ruined Pinnacle</GCF_Letter_RuinedPinnacleDiscovered_Label>
+  <GCF_Letter_RuinedPinnacleDiscovered_Text>{READER} has studied the Valstrax intel and charted the Ruined Pinnacle above the clouds.</GCF_Letter_RuinedPinnacleDiscovered_Text>
+  <GCF_Site_RuinedPinnacle_Label>Ruined Pinnacle</GCF_Site_RuinedPinnacle_Label>
+  <GCF_ValstraxIntelFail_NoTile>No suitable world tile nearby</GCF_ValstraxIntelFail_NoTile>
+  <GCF_Letter_ValstraxHuntReward_Label>Sky Render: Hunt Complete</GCF_Letter_ValstraxHuntReward_Label>
+  <GCF_Letter_ValstraxHuntReward_Text>The Hunters' Guild has verified your successful commission against the Argent Comet!</GCF_Letter_ValstraxHuntReward_Text>
+  <GCF_Site_ValstraxLair_Label>Valstrax High-Crag Perch</GCF_Site_ValstraxLair_Label>
+  <GCF_ValstraxState_ActiveTimed>Dragon Organ: Dragonheart ({0}s)</GCF_ValstraxState_ActiveTimed>
+  <GCF_ValstraxIntakeFail_AlreadyActive>Dragonheart already active ({0}s remaining)</GCF_ValstraxIntakeFail_AlreadyActive>
+  <GCF_ValstraxIntakeFail_AlreadyIntaking>Already performing Dragon Intake</GCF_ValstraxIntakeFail_AlreadyIntaking>
+  <GCF_ValstraxAbilityFail_RequiresDragonActive>Dragonheart is not active</GCF_ValstraxAbilityFail_RequiresDragonActive>
+  <GCF_ValstraxTooltip_ActiveDuration>Dragonheart active duration: {0}s</GCF_ValstraxTooltip_ActiveDuration>
+  <GCF_ValstraxTooltip_ActiveRemaining>Current Dragonheart time remaining: {0}s</GCF_ValstraxTooltip_ActiveRemaining>
+  <GCF_Valstrax_BossSubtitle>« Argent Comet »</GCF_Valstrax_BossSubtitle>
+  <GCF_Valstrax_HudIntakePrompt>▲ Dragon Intake {0}% · Strike chest to backfire</GCF_Valstrax_HudIntakePrompt>
+  <GCF_Valstrax_HudIntakeBackfire>▲ Intake {0}% · Chest Backfire {1}/{2}</GCF_Valstrax_HudIntakeBackfire>
+  <GCF_Valstrax_Badge_Crest>Crest</GCF_Valstrax_Badge_Crest>
+  <GCF_Valstrax_Badge_WingL>L.Wing</GCF_Valstrax_Badge_WingL>
+  <GCF_Valstrax_Badge_WingR>R.Wing</GCF_Valstrax_Badge_WingR>
+  <GCF_Valstrax_Badge_Tail>Tail</GCF_Valstrax_Badge_Tail>
+  <GCF_SkyDiveSlamFail_Intaking>Cannot dive while intaking Dragon Energy</GCF_SkyDiveSlamFail_Intaking>
+  <GCF_SkyDiveSlamFail_MustBeAirborne>Requires Valstrax to be airborne</GCF_SkyDiveSlamFail_MustBeAirborne>
+  <GCF_OrganLabel_Valstrax_ThoracicIntake>thoracic dragon-energy intake</GCF_OrganLabel_Valstrax_ThoracicIntake>
+  <GCF_OrganLabel_Valstrax_RightJetWing>right jet-wing lance assembly</GCF_OrganLabel_Valstrax_RightJetWing>
+  <GCF_OrganLabel_Valstrax_WingLanceNozzles>jet-wing lance nozzles</GCF_OrganLabel_Valstrax_WingLanceNozzles>
+  <GCF_OrganLabel_Valstrax_BilateralJetWings>intact bilateral jet-wings</GCF_OrganLabel_Valstrax_BilateralJetWings>
+  <GCF_OrganLabel_Valstrax_BilateralJetLanceWings>intact bilateral jet-lance wings</GCF_OrganLabel_Valstrax_BilateralJetLanceWings>
+  <GCF_Valstrax_SettingsCategory>Sky Render - Valstrax</GCF_Valstrax_SettingsCategory>
+  <GCF_Valstrax_Setting_DisableMusic>Disable Valstrax Battle Music</GCF_Valstrax_Setting_DisableMusic>
+  <GCF_Valstrax_Setting_DisableMusic_Desc>Disable the custom battle background music during Valstrax hunts and combat encounters.</GCF_Valstrax_Setting_DisableMusic_Desc>
+</LanguageData>

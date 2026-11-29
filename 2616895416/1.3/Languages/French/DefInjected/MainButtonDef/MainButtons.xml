@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <MintMenus.label>menus Mint</MintMenus.label>
+  <MintMenus.description>Rechercher tous les bâtiments de tous les mods.</MintMenus.description>
+
+  <MintResearch.label>recherche Mint</MintResearch.label>
+  <MintResearch.description>Rechercher des projets de recherche.</MintResearch.description>
+
+  <MintDesignators.label>désignateurs Mint</MintDesignators.label>
+  <MintDesignators.description>Désignateurs à sélection rapide.</MintDesignators.description>
+  
+<MintBillMenu.label>menus projet Mint</MintBillMenu.label>
+<MintBillMenu.description>Voir tous les projets.</MintBillMenu.description>
+
+<MintGearMenu.label>Roue de Mint</MintGearMenu.label>
+<MintGearMenu.description>Voir tous les équipements des colons.</MintGearMenu.description>
+
+</LanguageData>

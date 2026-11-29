@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: hermetic suit -->
+<BMT_HermeticSuitHediff.label>combinaison hermétique</BMT_HermeticSuitHediff.label>
+<!-- EN: Clears Toxic Buildup periodically -->
+<BMT_HermeticSuitHediff.description>Élimine périodiquement l'accumulation toxique.</BMT_HermeticSuitHediff.description>
+
+
+<!-- EN: hungering -->
+<BMT_HungeringHediff.label>affamé</BMT_HungeringHediff.label>
+<!-- EN: A disease causing a state of perpetual starvation. Afflicted creatures search for food near human settlements, destroying doors and buildings to reach food. -->
+<BMT_HungeringHediff.description>Maladie provoquant un état de famine perpétuelle. Les créatures affectées cherchent de la nourriture près des installations humaines, détruisant les portes et les bâtiments pour atteindre la nourriture.</BMT_HungeringHediff.description>
+<!-- EN: A disease causing a state of perpetual starvation. -->
+<BMT_HungeringHediff.descriptionShort>Maladie provoquant un état de famine perpétuelle.</BMT_HungeringHediff.descriptionShort>
+
+
+<!-- EN: paralysis -->
+<BMT_Paralysis.label>paralysie</BMT_Paralysis.label>
+<!-- EN: Paralysis-inducing chemicals in the bloodstream. It rapidly renders creatures immobile. -->
+<BMT_Paralysis.description>Produits chimiques induisant la paralysie dans la circulation sanguine. Il rend rapidement les créatures immobiles.</BMT_Paralysis.description>
+<!-- EN: initial -->
+<BMT_Paralysis.stages.initial-0.label>initial</BMT_Paralysis.stages.initial-0.label>
+<!-- EN: initial -->
+<BMT_Paralysis.stages.initial-1.label>initial</BMT_Paralysis.stages.initial-1.label>
+<!-- EN: minor -->
+<BMT_Paralysis.stages.minor.label>mineure</BMT_Paralysis.stages.minor.label>
+<!-- EN: moderate -->
+<BMT_Paralysis.stages.moderate.label>modérée</BMT_Paralysis.stages.moderate.label>
+<!-- EN: serious -->
+<BMT_Paralysis.stages.serious.label>sérieuse</BMT_Paralysis.stages.serious.label>
+<!-- EN: extreme -->
+<BMT_Paralysis.stages.extreme.label>extrême</BMT_Paralysis.stages.extreme.label>
+
+
+</LanguageData>

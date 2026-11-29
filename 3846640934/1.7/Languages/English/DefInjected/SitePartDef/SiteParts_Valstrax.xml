@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_SitePart_RuinedPinnacle.label>Ruined Pinnacle</GCF_SitePart_RuinedPinnacle.label>
+  <GCF_SitePart_RuinedPinnacle.description>A craggy mountain peak piercing the sea of clouds, strewn with weathered ancient ruins.</GCF_SitePart_RuinedPinnacle.description>
+  <GCF_SitePart_RuinedPinnacle.approachingReportString>Approaching the Ruined Pinnacle.</GCF_SitePart_RuinedPinnacle.approachingReportString>
+  <GCF_SitePart_RuinedPinnacle.arrivedLetter>High above the drifting sea of clouds, ancient stone bridges link the weathered ruins of the Ruined Pinnacle. Upon the northern summit, a wild Valstrax rests in silence.</GCF_SitePart_RuinedPinnacle.arrivedLetter>
+
+  <GCF_SitePart_ValstraxLair.label>Valstrax high-crag perch</GCF_SitePart_ValstraxLair.label>
+  <GCF_SitePart_ValstraxLair.description>A windswept high-altitude crag scarred by scorched rock, where the Argent Comet has alighted.</GCF_SitePart_ValstraxLair.description>
+  <GCF_SitePart_ValstraxLair.approachingReportString>Approaching the Valstrax high-crag perch.</GCF_SitePart_ValstraxLair.approachingReportString>
+  <GCF_SitePart_ValstraxLair.arrivedLetter>Your party has reached the windswept crag. Scorched earth and crimson sparks linger in the thin mountain air — the Argent Comet awaits above.</GCF_SitePart_ValstraxLair.arrivedLetter>
+</LanguageData>

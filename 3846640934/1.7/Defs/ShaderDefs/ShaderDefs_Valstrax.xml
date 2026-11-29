@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ShaderDef>
+    <defName>GCF_ValstraxDragonEnergy</defName>
+    <shaderProgram>
+      <vertexShaderFileName>SceneDefault.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>GCF_ValstraxDragonEnergy.frag.glsl</fragmentShaderFileName>
+      <useTexture>true</useTexture>
+      <flipTextureST>true</flipTextureST>
+      <transparent>true</transparent>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <renderQueue>2900</renderQueue>
+      <textureWrapOverrides>
+        <li>
+          <key>_MainTex</key>
+          <value>Clamp</value>
+        </li>
+        <li>
+          <key>_MaskTex</key>
+          <value>Clamp</value>
+        </li>
+      </textureWrapOverrides>
+    </shaderProgram>
+  </ShaderDef>
+
+  <ShaderTypeDef>
+    <defName>GCF_ValstraxDragonEnergy</defName>
+    <shaderPath>Map/GCF_ValstraxDragonEnergy</shaderPath>
+  </ShaderTypeDef>
+
+  <ShaderDef>
+    <defName>GCF_ValstraxDragonJetVfx</defName>
+    <shaderProgram>
+      <vertexShaderFileName>SceneDefault.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>GCF_ValstraxDragonJetVfx.frag.glsl</fragmentShaderFileName>
+      <useTexture>true</useTexture>
+      <flipTextureST>false</flipTextureST>
+      <transparent>true</transparent>
+      <blendMode>Custom</blendMode>
+      <blendSrcFactor>One</blendSrcFactor>
+      <blendDstFactor>OneMinusSrcAlpha</blendDstFactor>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <renderQueue>3165</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+
+  <ShaderTypeDef>
+    <defName>GCF_ValstraxDragonJetVfx</defName>
+    <shaderPath>Map/GCF_ValstraxDragonJetVfx</shaderPath>
+  </ShaderTypeDef>
+
+</Defs>

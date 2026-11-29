@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+  <ResearchProjectDef>
+    <defName>VBY_PrimitiveStonecutting</defName>
+    <label>primitive stonecutting</label>
+    <description>Learn basic techniques for carving and shaping stone into blocks.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>4.70</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>VBY_PrimitiveSmithing</defName>
+    <label>primitive metallurgy</label>
+    <description>Learn basic techniques for manipulating metals with heat and blunt force.</description>
+    <baseCost>700</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>5.20</researchViewY>
+	<prerequisites>
+      <li>VBY_PrimitiveProductionAdvanced</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  
+  <ResearchProjectDef>
+    <defName>VBY_PrimitiveProductionAdvanced</defName>
+    <label>advanced primitive intelligence</label>
+    <description>Take the next steps towards understanding medieval technology.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>5.70</researchViewY>
+	<requiredResearchBuilding>VBY_PrimitiveResearchTable</requiredResearchBuilding>
+	<prerequisites>
+      <li>VBY_PrimitiveProduction</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>VBY_MedievalAdvancement</defName>
+    <label>Medieval Advancment</label>
+    <description>You found it, the spark that advances your understanding of the world to the next level.</description>
+    <baseCost>1</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>5.90</researchViewY>
+  </ResearchProjectDef>
+  
+</Defs>  

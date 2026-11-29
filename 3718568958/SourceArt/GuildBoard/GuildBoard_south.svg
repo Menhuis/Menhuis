@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- ground shadow -->
+  <ellipse cx="256" cy="474" rx="218" ry="20" fill="#000000" opacity="0.22"/>
+
+  <!-- posts (drawn first so the board overlaps them) -->
+  <rect x="64" y="200" width="34" height="270" fill="#6b5236" stroke="#000000" stroke-width="5"/>
+  <rect x="88" y="204" width="6" height="262" fill="#57422b"/>
+  <rect x="414" y="200" width="34" height="270" fill="#6b5236" stroke="#000000" stroke-width="5"/>
+  <rect x="438" y="204" width="6" height="262" fill="#57422b"/>
+  <rect x="56" y="456" width="50" height="14" rx="4" fill="#4a3826" stroke="#000000" stroke-width="5"/>
+  <rect x="406" y="456" width="50" height="14" rx="4" fill="#4a3826" stroke="#000000" stroke-width="5"/>
+
+  <!-- board frame + cork panel -->
+  <rect x="24" y="92" width="464" height="256" rx="10" fill="#4a3826" stroke="#000000" stroke-width="6"/>
+  <rect x="40" y="108" width="432" height="224" fill="#8a7048"/>
+  <rect x="40" y="150" width="432" height="4" fill="#7d6543"/>
+  <rect x="40" y="196" width="432" height="4" fill="#7d6543"/>
+  <rect x="40" y="242" width="432" height="4" fill="#7d6543"/>
+  <rect x="40" y="288" width="432" height="4" fill="#7d6543"/>
+  <rect x="40" y="108" width="432" height="16" fill="#ffffff" opacity="0.08"/>
+  <rect x="40" y="308" width="432" height="24" fill="#000000" opacity="0.12"/>
+  <circle cx="38" cy="106" r="4" fill="#33281c"/>
+  <circle cx="474" cy="106" r="4" fill="#33281c"/>
+  <circle cx="38" cy="334" r="4" fill="#33281c"/>
+  <circle cx="474" cy="334" r="4" fill="#33281c"/>
+
+  <!-- header plank -->
+  <rect x="116" y="46" width="280" height="54" rx="9" fill="#5a4632" stroke="#000000" stroke-width="6"/>
+  <rect x="122" y="50" width="268" height="10" rx="5" fill="#6b5539"/>
+  <circle cx="132" cy="73" r="4" fill="#33281c"/>
+  <circle cx="380" cy="73" r="4" fill="#33281c"/>
+
+  <!-- gold guild compass emblem -->
+  <circle cx="256" cy="73" r="18" fill="#d9a933" stroke="#000000" stroke-width="4"/>
+  <circle cx="256" cy="73" r="12" fill="#5a4632"/>
+  <path d="M256 57 L260 73 L256 89 L252 73 Z" fill="#f0cf6e"/>
+  <path d="M240 73 L256 69 L272 73 L256 77 Z" fill="#b8891f"/>
+  <circle cx="256" cy="73" r="3.5" fill="#f0cf6e"/>
+
+  <!-- pinned quest notices -->
+  <g transform="rotate(-3 106 184)">
+    <rect x="64" y="128" width="84" height="112" fill="#ecdcba" stroke="#000000" stroke-width="4"/>
+    <rect x="76" y="150" width="60" height="5" fill="#a8967a"/>
+    <rect x="76" y="164" width="60" height="5" fill="#a8967a"/>
+    <rect x="76" y="178" width="46" height="5" fill="#a8967a"/>
+    <rect x="76" y="192" width="54" height="5" fill="#a8967a"/>
+    <circle cx="106" cy="136" r="5" fill="#8a2f23"/>
+  </g>
+  <g transform="rotate(2 206 162)">
+    <rect x="170" y="118" width="72" height="88" fill="#f0e6cf" stroke="#000000" stroke-width="4"/>
+    <rect x="180" y="138" width="50" height="5" fill="#b0a184"/>
+    <rect x="180" y="152" width="42" height="5" fill="#b0a184"/>
+    <rect x="180" y="166" width="50" height="5" fill="#b0a184"/>
+    <circle cx="206" cy="126" r="4" fill="#303030"/>
+  </g>
+  <g transform="rotate(-1 300 186)">
+    <rect x="252" y="126" width="96" height="120" fill="#e4d3ae" stroke="#000000" stroke-width="4"/>
+    <rect x="255" y="129" width="90" height="12" fill="#c9b28a"/>
+    <rect x="264" y="152" width="72" height="5" fill="#a8967a"/>
+    <rect x="264" y="166" width="60" height="5" fill="#a8967a"/>
+    <rect x="264" y="180" width="72" height="5" fill="#a8967a"/>
+    <rect x="264" y="194" width="52" height="5" fill="#a8967a"/>
+    <circle cx="330" cy="226" r="10" fill="#a63a2e"/>
+    <circle cx="330" cy="226" r="5" fill="#7e241b"/>
+    <circle cx="300" cy="133" r="4" fill="#303030"/>
+  </g>
+  <g transform="rotate(3 406 180)">
+    <rect x="368" y="132" width="76" height="96" fill="#ead9b6" stroke="#000000" stroke-width="4"/>
+    <rect x="378" y="152" width="54" height="5" fill="#a8967a"/>
+    <rect x="378" y="166" width="46" height="5" fill="#a8967a"/>
+    <rect x="378" y="180" width="54" height="5" fill="#a8967a"/>
+    <polygon points="444,212 444,228 428,228" fill="#c9b28a" stroke="#000000" stroke-width="3"/>
+    <circle cx="406" cy="140" r="4" fill="#8a2f23"/>
+  </g>
+  <g transform="rotate(-2 228 260)">
+    <rect x="196" y="224" width="64" height="72" fill="#f0e6cf" stroke="#000000" stroke-width="4"/>
+    <rect x="206" y="244" width="44" height="5" fill="#b0a184"/>
+    <rect x="206" y="258" width="36" height="5" fill="#b0a184"/>
+    <circle cx="228" cy="232" r="4" fill="#8a2f23"/>
+  </g>
+  <g transform="rotate(2 329 286)">
+    <rect x="300" y="258" width="58" height="56" fill="#d9c9a3" stroke="#000000" stroke-width="4"/>
+    <rect x="310" y="276" width="38" height="5" fill="#a8967a"/>
+    <rect x="310" y="290" width="30" height="5" fill="#a8967a"/>
+    <circle cx="329" cy="266" r="4" fill="#303030"/>
+  </g>
+</svg>

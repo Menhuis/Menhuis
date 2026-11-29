@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>More Faction Interaction (Continued)</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+
+		<!-- +++++ Ajout du chemin des fichiers +++++ -->
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/RulePackDef[defName="GlobalUtility"]/rulePack/rulesStrings</xpath>
+
+            <value>
+              <!-- Les rumeurs sur MariageA et MariageB de Josy sont parvenus à Dox. -->
+              <li>MariageMFI->[MariageA] et [MariageB]</li>
+
+              <li>MariageA->la beauté</li>
+              <li>MariageA->le charme</li>
+              <li>MariageA->la splendeur</li>
+              <li>MariageA->l'éclat</li>
+              <li>MariageA->la magnificence</li>
+              <li>MariageA->la finesse</li>
+              <li>MariageA->la grâce</li>
+              <li>MariageA->l'attrait</li>
+              <li>MariageA->la délicatesse</li>
+              <li>MariageA->la perfection</li>
+              <li>MariageA->l'esthétique</li>
+              <li>MariageA->la distinction</li>
+              <li>MariageA->l'élégance</li>
+              <li>MariageA->la gentillesse</li>
+
+              <li>MariageB->l'adiction au chocolat</li>
+              <li>MariageB->l'adiction au [Game]</li>
+              <li>MariageB->l'adiction à la [Games_Feminine]</li>
+              <li>MariageB->la préférance des chats</li>
+              <li>MariageB->la préférance des chiens</li>
+              <li>MariageB->la préférance des [AnimalBadass_FemPlural]</li>
+              <li>MariageB->la préférance des [AnimalBadass_Plural]</li>
+              <li>MariageB->les tartes à la myrtilles</li>
+              <li>MariageB->les taches de rousseur</li>
+              <li>MariageB->les cheveux soyeux</li>
+              <li>MariageB->le grain de beauté</li>
+              <li>MariageB->les yeux</li>
+              <li>MariageB->le nez</li>
+              <li>MariageB->les oreilles</li>
+              <li>MariageB->les formes [Curious_FemP]</li>
+
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/RulePackDef[defName="GlobalUtility"]/rulePack/rulesFiles</xpath>
+          <value>
+            <li>Curious_FemP->Words/Curious_FemPlural</li>
+          </value>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

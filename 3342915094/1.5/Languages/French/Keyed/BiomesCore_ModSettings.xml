@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<!-- EN: Plants with custom growing hours grow all the time -->
+<BiomesCore_SetCustomGrowingHoursToAllLabel>Plantes avec des heures de croissance personnalisées</BiomesCore_SetCustomGrowingHoursToAllLabel>
+<!-- EN: Some of the plants in Biomes! have a custom growing hours interval. Mods that modify the growing hours of regular plants might fail to work with these plants. If this setting is set to true, Biomes! plants with custom growing hours will grow for the entire day period instead. -->
+<BiomesCore_SetCustomGrowingHoursToAllHover>Certaines plantes de Biomes! ont un intervalle d'heures de croissance personnalisé. Les mods qui modifient les heures de croissance des plantes normales peuvent ne pas fonctionner avec ces plantes.\nSi activé, les plantes de Biomes! ayant des heures de croissance personnalisées pousseront pendant toute la période de la journée.</BiomesCore_SetCustomGrowingHoursToAllHover>
+
+<!-- EN: Reset -->
+<BiomesCore_ResetSettingsLabel>Réinitialiser</BiomesCore_ResetSettingsLabel>
+<!-- EN: Reset all options of the mod to their default values. -->
+<BiomesCore_ResetSettingsHover>Réinitialise toutes les options du mod à leurs valeurs par défaut.</BiomesCore_ResetSettingsHover>
+
+
+</LanguageData>

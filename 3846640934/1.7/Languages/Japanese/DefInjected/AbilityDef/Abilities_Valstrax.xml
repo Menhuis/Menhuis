@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Ability_Valstrax_JetSpinSlash.label>回転翼薙ぎ払い</GCF_Ability_Valstrax_JetSpinSlash.label>
+  <GCF_Ability_Valstrax_JetSpinSlash.description>翼から噴き出す龍気の推力で全身を高速回転させ、伸ばした槍翼で周囲を一閃する。</GCF_Ability_Valstrax_JetSpinSlash.description>
+  <GCF_Ability_Valstrax_JetSpinSlash.verbProperties.label>回転翼薙ぎ払い</GCF_Ability_Valstrax_JetSpinSlash.verbProperties.label>
+  <GCF_Ability_Valstrax_DragonCannon.label>龍気砲</GCF_Ability_Valstrax_DragonCannon.label>
+  <GCF_Ability_Valstrax_DragonCannon.description>双翼を前方へ翻して全ての噴射口を向け、凝縮した赤黒の龍気を一斉に撃ち放つ。</GCF_Ability_Valstrax_DragonCannon.description>
+  <GCF_Ability_Valstrax_DragonCannon.verbProperties.label>龍気砲</GCF_Ability_Valstrax_DragonCannon.verbProperties.label>
+  <GCF_Ability_Valstrax_JetWingThrust.label>ジェット突進</GCF_Ability_Valstrax_JetWingThrust.label>
+  <GCF_Ability_Valstrax_JetWingThrust.description>双翼を後方へすぼめ、六つの噴射口から龍気を全開で噴射し、真紅の閃光となって超音速で一直線に突き抜ける。</GCF_Ability_Valstrax_JetWingThrust.description>
+  <GCF_Ability_Valstrax_JetWingThrust.verbProperties.label>ジェット突進</GCF_Ability_Valstrax_JetWingThrust.verbProperties.label>
+  <GCF_Ability_Valstrax_CometAmbush.label>彗星</GCF_Ability_Valstrax_CometAmbush.label>
+  <GCF_Ability_Valstrax_CometAmbush.description>双翼の噴射で高空へと舞い上がり、深紅の尾を引く凶星となって旋回した後、超音速で大地へと急降下する。</GCF_Ability_Valstrax_CometAmbush.description>
+  <GCF_Ability_Valstrax_CometAmbush.verbProperties.label>彗星</GCF_Ability_Valstrax_CometAmbush.verbProperties.label>
+  <GCF_Ability_Valstrax_SkyDiveSlam.label>滑空急降下・翼槍強襲</GCF_Ability_Valstrax_SkyDiveSlam.label>
+  <GCF_Ability_Valstrax_SkyDiveSlam.description>上空から双翼をデルタ状に絞って全噴射し、地上の獲物めがけて超音速で斜め急降下して双翼槍で大地ごと叩き斬る。</GCF_Ability_Valstrax_SkyDiveSlam.description>
+  <GCF_Ability_Valstrax_SkyDiveSlam.verbProperties.label>滑空急降下・翼槍強襲</GCF_Ability_Valstrax_SkyDiveSlam.verbProperties.label>
+</LanguageData>

@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<WeddingCeremony_Outcome.description>En fonction de la qualité du rituel, les participants obtiendront une humeur comprise entre {MINMOOD} et {MAXMOOD} pendant {MOODDAYS} jours.</WeddingCeremony_Outcome.description>
+<WeddingCeremony_Outcome.comps.0.label>témoin présent</WeddingCeremony_Outcome.comps.0.label>
+<WeddingCeremony_Outcome.comps.1.label>invité</WeddingCeremony_Outcome.comps.1.label>
+<WeddingCeremony_Outcome.comps.2.label>demoiselle d'honneur</WeddingCeremony_Outcome.comps.2.label>
+<WeddingCeremony_Outcome.comps.3.label>garçon d'honneur</WeddingCeremony_Outcome.comps.3.label>
+<WeddingCeremony_Outcome.comps.4.label>enfant d'honneur</WeddingCeremony_Outcome.comps.4.label>
+<WeddingCeremony_Outcome.comps.5.label>porteur d'anneau</WeddingCeremony_Outcome.comps.5.label>
+<WeddingCeremony_Outcome.comps.6.label>prestige de la pièce</WeddingCeremony_Outcome.comps.6.label>
+<WeddingCeremony_Outcome.outcomeChances.0.label>Atroce</WeddingCeremony_Outcome.outcomeChances.0.label>
+<WeddingCeremony_Outcome.outcomeChances.0.description>La {0} était un désastre ! La coordination n'était pas au rendez-vous, ce qui a entraîné une série d'incidents et une atmosphère générale désordonnée.</WeddingCeremony_Outcome.outcomeChances.0.description>
+<WeddingCeremony_Outcome.outcomeChances.1.label>Sans intérêt</WeddingCeremony_Outcome.outcomeChances.1.label>
+<WeddingCeremony_Outcome.outcomeChances.1.description>La {0} était quelque peu décevante et manquait de moments mémorables ou spéciaux. Les décorations étaient rares, manquant à la fois d'éclat et d'élégance.</WeddingCeremony_Outcome.outcomeChances.1.description>
+<WeddingCeremony_Outcome.outcomeChances.2.label>Magnifique</WeddingCeremony_Outcome.outcomeChances.2.label>
+<WeddingCeremony_Outcome.outcomeChances.2.description>La {0} était magnifique. Mélange parfait d'élégance et de charme, il a captivé tout le monde avec ses moments sincères et ses décors époustouflants.</WeddingCeremony_Outcome.outcomeChances.2.description>
+<WeddingCeremony_Outcome.outcomeChances.3.label>Inoubliable</WeddingCeremony_Outcome.outcomeChances.3.label>
+<WeddingCeremony_Outcome.outcomeChances.3.description>La {0} était inoubliable ! Chaque moment était un mélange harmonieux de beauté et de joie, laissant tout le monde hypnotisé par cet événement enchanteur et parfaitement orchestré.</WeddingCeremony_Outcome.outcomeChances.3.description>
+
+
+</LanguageData>

@@ -1,0 +1,330 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+<!-- Recruiting -->
+<!-- EN: {0} upset {1} {2}x in a row. -->
+<RecruitAngerMultiple>{0} a contrarié {1} {2} fois d'affilée.</RecruitAngerMultiple>
+<!-- EN: {0} of {1} is upset with you for recruiting {2} ({3}). -->
+<RecruitFactionAnger>{0} de {1} est contrarié contre vous pour avoir recruté {2} ({3}).</RecruitFactionAnger>
+<!-- EN: The members of {0} never heard back of their delegation ({2}). -->
+<RecruitFactionAngerLeaderless>Les membres de {0} n'ont jamais eu de nouvelles de leur délégation ({2}).</RecruitFactionAngerLeaderless>
+<!-- EN: {0} of {1} never heard back of this delegation ({2}). -->
+<LostGroupFactionAnger>{0} de {1} n'ont jamais eu de nouvelles de cette délégation ({2}).</LostGroupFactionAnger>
+<!-- EN: The members of {0} are upset with you for recruiting ({1}). -->
+<LostGroupFactionAngerLeaderless>Les membres de {0} sont contrariés contre vous pour avoir recruté ({1}).</LostGroupFactionAngerLeaderless>
+<!-- EN: {0} of {1} is glad that you took {2} off his hands ({3}). -->
+<RecruitFactionPlease>{0} de {1} est heureu{0_gender ? x : se } que vous ayez recruté {2} ({3}).</RecruitFactionPlease>
+<!-- EN: The members of {0} are glad that you took {1} off their hands ({2}). -->
+<RecruitFactionPleaseLeaderless>Les membres de {0} sont heureux que vous ayez recruté {1} ({2}).</RecruitFactionPleaseLeaderless>
+<!-- EN: {0} happily decided to join your colony! -->
+<MessageGuestRecruitSuccess>{0} est heureu{0_gender ? x : se } de rejoindre votre colonie !</MessageGuestRecruitSuccess>
+<!-- EN: {0} has been forced to join your colony! -->
+<MessageGuestForcedRecruit>{0} a été forcé de rejoindre votre colonie !</MessageGuestForcedRecruit>
+<!-- EN: Chief angered -->
+<LetterLabelRecruitFactionChiefAnger>Chef en colère</LetterLabelRecruitFactionChiefAnger>
+<!-- EN: Faction angered -->
+<LetterLabelRecruitFactionAnger>Faction en colère</LetterLabelRecruitFactionAnger>
+<!-- EN: Chief pleased -->
+<LetterLabelRecruitFactionChiefPlease>Chef heureux</LetterLabelRecruitFactionChiefPlease>
+<!-- EN: Faction pleased -->
+<LetterLabelRecruitFactionPlease>Faction heureuse</LetterLabelRecruitFactionPlease>
+
+<!-- EN: {PAWN_labelShort} has enough friends now to be recruited. -->
+<GuestCanBeRecruitedNow>{PAWN_labelShort} a assez d'amis à présent pour être recruté.</GuestCanBeRecruitedNow>
+
+<!-- EN: Offended -->
+<TextMote_CharmFail>Offensé</TextMote_CharmFail>
+<!-- EN: Charmed -->
+<TextMote_CharmSuccess>Charmé</TextMote_CharmSuccess>
+
+<!-- Incident Results -->
+<!-- EN: They are absolutely amazed by your hospitality! (Score: {1}) -->
+<VisitorsLeavingGreat>Ils sont absolument émerveillés par votre hospitalité ! (Note : {1})</VisitorsLeavingGreat>
+<!-- EN: They really enjoyed their stay! (Score: {1}) -->
+<VisitorsLeavingGood>Ils ont vraiment apprécié leur séjour ! (Note : {1})</VisitorsLeavingGood>
+<!-- EN: Their stay was okay. (Score: {1}) -->
+<VisitorsLeavingNormal>Leur séjour s'est bien passé. (Note : {1})</VisitorsLeavingNormal>
+<!-- EN: They expected more from you. (Score: {1}) -->
+<VisitorsLeavingBad>Ils attendaient mieux de vous. (Note : {1})</VisitorsLeavingBad>
+<!-- EN: They were awfully disappointed by their stay. (Score: {1}) -->
+<VisitorsLeavingAwful>Ils ont été terriblement déçus par leur séjour. (Note : {1})</VisitorsLeavingAwful>
+<!-- EN: The visitors from {0} are leaving again because it is too cold. -->
+<MessageVisitorsLeavingCold>Les visiteurs de {0} repartent car il fait trop froid.</MessageVisitorsLeavingCold>
+<!-- EN: You have sent them away. -->
+<VisitorsSentAway>Vous les avez renvoyés.</VisitorsSentAway>
+
+<!-- EN: They will visit again in a few days. -->
+<VisitorsReturnSoon>Ils reviendront nous voir dans quelques jours.</VisitorsReturnSoon>
+<!-- EN: They will visit again in a while. -->
+<VisitorsReturnWhile>Ils reviendront nous voir dans quelque temps.</VisitorsReturnWhile>
+<!-- EN: They won't come back any time soon. -->
+<VisitorsReturnNotSoon>Ils ne reviendront pas de sitôt.</VisitorsReturnNotSoon>
+<!-- EN: They've had enough of you. -->
+<VisitorsReturnNot>Ils en ont assez de vous.</VisitorsReturnNot>
+
+<!-- EN: Visitors from {FACTION_name} have arrived at {WORLDOBJECT_label} (from {1}) -->
+<VisitorsArrivedTitle>Des visiteurs de {FACTION_name} sont arrivés à {WORLDOBJECT_label} (du {1})</VisitorsArrivedTitle>
+<!-- EN: They are afraid to enter your territory for the following reasons:\n{1}\n\nIf you send them away they might stay in the area and come back later. -->
+<VisitorsArrivedDesc>Ils ont peur de pénétrer sur votre territoire pour les raisons suivantes :\n{1}\n\nSi vous les renvoyez, ils risquent de rester dans la zone et de revenir plus tard.</VisitorsArrivedDesc>
+<!-- EN: Assure safety -->
+<VisitorsArrivedAccept>Garantir leur sécurité</VisitorsArrivedAccept>
+<!-- EN: Send away -->
+<VisitorsArrivedRefuse>Renvoyer</VisitorsArrivedRefuse>
+<!-- EN: Refuse visitors until I have guest beds -->
+<VisitorsArrivedRefuseUntilBeds>Refuser les visiteurs tant que je n'ai pas de lits d'invités</VisitorsArrivedRefuseUntilBeds>
+<!-- EN: No guest beds -->
+<VisitorsArrivedReasonNoBeds>Aucun lit d'invité</VisitorsArrivedReasonNoBeds>
+<!-- EN: Always let them come (don't ask this again) -->
+<VisitorsArrivedDontAskAgain>Laissez-les venir (ne plus le demander)</VisitorsArrivedDontAskAgain>
+
+<!-- EN: {PAWN_labelShort} became a guest -->
+<LetterLabelPawnBecameGuest>{PAWN_labelShort} est devenu{PAWN_gender ? : e } un{PAWN_gender ? : e } invité{PAWN_gender ? : e }</LetterLabelPawnBecameGuest>
+<!-- EN: {PAWN_labelShort} joined guests -->
+<LetterLabelPawnJoinedGroup>{PAWN_labelShort} a rejoint les invités</LetterLabelPawnJoinedGroup>
+<!-- EN: {PAWN_nameDef}, who you rescued, is now a guest and {PAWN_pronoun} will stay for a few more hours. You can wait, send {PAWN_objective} home or recruit {PAWN_objective}.\n\nWhen {PAWN_labelShort} leaves the map safely, {PAWN_possessive} faction will be grateful. -->
+<RescuedPawnBecameGuest>{PAWN_nameDef}, que vous avez sauvé, est maintenant un{PAWN_gender ? : e } invité{PAWN_gender ? : e } et {PAWN_pronoun} va rester quelques heures de plus. Vous pouvez attendre, {PAWN_gender ? le : la } renvoyer chez {PAWN_objective} ou {PAWN_gender ? le : la } recruter.\n\nLorsque {PAWN_nameDef} quittera la carte sain{PAWN_gender ? : e } et sau{PAWN_gender ? f : ve }, sa faction vous en sera reconnaissante.</RescuedPawnBecameGuest>
+<!-- EN: {PAWN_nameDef}, who you rescued, has joined a visiting group of {PAWN_possessive} faction. When {PAWN_pronoun} leaves the map with them safely, they will be grateful. -->
+<RescuedPawnJoinedGroup>{PAWN_nameDef}, que vous avez sauvé, a rejoint un groupe de visiteurs de sa faction. Quand ils quitteront la carte avec {PAWN_objective} en toute sécurité, ils vous en seront reconnaissants.</RescuedPawnJoinedGroup>
+<!-- EN: {PAWN_nameDef} is now a guest and {PAWN_pronoun} will stay for a few more hours. You can wait, send {PAWN_objective} home or recruit {PAWN_objective}. -->
+<DownedPawnBecameGuest>{PAWN_nameDef} est maintenant un{PAWN_gender ? : e } invité{PAWN_gender ? : e } et {PAWN_pronoun} restera pour quelques heures encore. Vous pouvez attendre, {PAWN_gender ? le : la } renvoyer chez {PAWN_objective} ou {PAWN_gender ? le : la } recruter.</DownedPawnBecameGuest>
+<!-- EN: {PAWN_nameDef} has joined a visiting group of {PAWN_possessive} faction. -->
+<DownedPawnJoinedGroup>{PAWN_nameDef} rejoint un groupe de visiteurs de sa faction.</DownedPawnJoinedGroup>
+
+<!-- EN: {PAWN_labelShort} wants to stay -->
+<LetterLabelHappyGuestJoins>{PAWN_labelShort} souhaite rester</LetterLabelHappyGuestJoins>
+<!-- EN: {PAWN_labelShort} of {0} made a deal with {PAWN_possessive} faction to let them join you as an ambassador. It will not worsen the relationship with {PAWN_possessive} faction.\n\nYou have time to decide until they leave. -->
+<HappyGuestJoins>{PAWN_labelShort} de {0} a passé un accord avec sa faction pour les laisser vous rejoindre en tant qu'ambassadeur. Cela ne détériorera pas les relations avec sa faction.\n\nVous avez le temps de décider jusqu'à leur départ.</HappyGuestJoins>
+
+<!-- EN: A member of {FACTION_name} has bought {ITEM_label} for {1} silver. -->
+<GuestBoughtItem>Un membre de {FACTION_name} a acheté {ITEM_label} pour {1} d'argent.</GuestBoughtItem>
+<!-- EN: A member of {FACTION_name} has taken {ITEM_label} for free. -->
+<GuestTookFreeItem>Un membre de {FACTION_name} a pris {ITEM_label} gratuitement.</GuestTookFreeItem>
+
+<!-- Communication -->
+<!-- EN: Invite for a visit -->
+<InviteGuests>Inviter pour une visite</InviteGuests>
+<!-- EN: can't be hostile -->
+<GuestsCantBeHostile>ne peut être hostile</GuestsCantBeHostile>
+<!-- EN: currently not interested in visiting you -->
+<GuestsDontWantToCome>actuellement non intéressé à vous rendre visite</GuestsDontWantToCome>
+<!-- EN: are already on their way and will arrive in {0} -->
+<GuestsAlreadyComing>sont déjà en route et arriveront dans {0}</GuestsAlreadyComing>
+<!-- EN: They are sending a delegation. Expect them to arrive in {0}. -->
+<GuestsOnTheirWay>Ils envoient une délégation. Attendez-vous à ce qu'ils arrivent dans {0}.</GuestsOnTheirWay>
+
+<!-- Pawn Tab -->
+<!-- EN: Allowed area -->
+<AreaToStay>Zone autorisée</AreaToStay>
+<!-- EN: Shopping area -->
+<AreaToBuy>Zone de commerce</AreaToBuy>
+<!-- EN: No shopping -->
+<AreaNoShopping>Pas d'achats</AreaNoShopping>
+<!-- EN: This is where guests may sleep and hang out. -->
+<AreaToStayTooltip>C'est ici que les invités peuvent dormir et passer du temps.</AreaToStayTooltip>
+<!-- EN: Guests may buy items in this zone. Has to be inside the area of accommodation. -->
+<AreaToBuyTooltip>Les invités peuvent acheter des articles dans cette zone. Doit être à l'intérieur de la zone autorisée.</AreaToBuyTooltip>
+<!-- EN: Enough friends to recruit: {0}/{1} -->
+<FriendsRequirement>Assez d'amis pour être recrutés : {0}/{1}</FriendsRequirement>
+<!-- EN: Enough royal friend ranks to recruit: {0}/{1} -->
+<SeniorityRequirement>Assez d'amis royaux pour être recrutés : {0}/{1}</SeniorityRequirement>
+<!-- EN: Relationship damage when recruited: {0} ({1} forced) -->
+<RecruitmentPenalty>Dégradation des relations lors du recrutement : {0} (forcé : {1})</RecruitmentPenalty>
+<!-- EN: Try to entertain -->
+<ImproveRelationship>Divertir les invités</ImproveRelationship>
+<!-- EN: Try to create friendships -->
+<MakeFriends>Créer des liens d'amitiés</MakeFriends>
+<!-- EN: Leave alone -->
+<LeaveAlone>Laisser seul</LeaveAlone>
+<!-- EN: Faction goodwill -->
+<FactionGoodwill>Relation avec la faction </FactionGoodwill>
+<!-- EN: Hospitality -->
+<Hospitality>Hospitalité </Hospitality>
+<!-- EN: Make Default -->
+<MakeDefault>Par défaut</MakeDefault>
+<!-- EN: Send away... -->
+<SendAway>Renvoyer...</SendAway>
+<!-- EN: Are you sure you want to send the visitors from {FACTION_name} away?\nIf you send them away immediately after appearing, this will have no effect on relations. -->
+<SendAwayQuestion>Êtes-vous sûr de vouloir renvoyer les visiteurs de {FACTION_name} ?\nSi vous les renvoyez immédiatement après leur apparition, cela n'aura aucun effet sur les relations.</SendAwayQuestion>
+<!-- EN: Recruit... -->
+<Recruit>Recruter...</Recruit>
+<!-- EN: This guest can not be recruited (right now). -->
+<CantRecruit>Cet invité ne peut pas être recruté (pour le moment).</CantRecruit>
+<!-- EN: This guest can not be recruited by force. -->
+<CantForceRecruit>Cet invité ne peut être recruté par la force.</CantForceRecruit>
+<!-- EN: You can recruit {PAWN_nameDef} now.\n\nBecause {PAWN_pronoun} has enough friends, this only costs you {0} points of relationship with {PAWN_possessive} faction.{1}\n\n\nAre you sure you want to recruit {PAWN_objective}? -->
+<RecruitQuestion>Vous pouvez recruter {PAWN_nameDef} maintenant.\n\nComme {PAWN_pronoun} a suffisamment d'amis, cela ne vous coûte que {0} points de relation avec sa faction.{1}\n\n\nEtes-vous sûr de vouloir {PAWN_gender ? le : la } recruter ?</RecruitQuestion>
+<!-- EN: Force recruit... -->
+<ForceRecruit>Recruter de force</ForceRecruit>
+<!-- EN: You can recruit {PAWN_nameDef} immediately.\n\nBecause {PAWN_pronoun} doesn't have enough friends yet to join you on {PAWN_possessive} own accord, this costs you {0} points of relationship with {PAWN_possessive} faction. This will be less if {PAWN_pronoun} has more friends. {1}{2}\n\n\nAre you sure? -->
+<ForceRecruitQuestion>Vous pouvez recruter {PAWN_nameDef} immédiatement.\n\nComme {PAWN_pronoun} n'a pas encore assez d'amis pour vous rejoindre de son propre chef, cela vous coûte {0} points de relation avec sa faction. Ce coût sera moindre {PAWN_gender ? s'il : si elle } a plus d'amis. {1}{2}\n\n\nÊtes-vous sûr de {PAWN_gender ? le : la } recruter ?</ForceRecruitQuestion>
+<!-- EN: \n\nThis will cause them to become hostile immediately. -->
+<ForceRecruitWarning>\n\nCela les rendra immédiatement hostiles.</ForceRecruitWarning>
+<!-- EN: \n\nThey will trigger {PAWN_possessive} death acidifier. -->
+<ForceAcidifierWarning>\n\nIls vont déclencher le dispositif dissolvant post-mortem.</ForceAcidifierWarning>
+<!-- EN: [PAWN_nameDef] does not like enough of your colonists (opinion > {0}). -->
+<NotEnoughFriends>[PAWN_nameDef] n'apprécie pas assez vos colons (opinion > {0}).</NotEnoughFriends>
+<!-- EN: [PAWN_nameDef] can now be recruited. -->
+<CanNowBeRecruited>[PAWN_nameDef] peut maintenant être recruté.</CanNowBeRecruited>
+<!-- EN: [PAWN_nameDef] will only join by force. -->
+<OnlyJoinsByForce>[PAWN_nameDef] vous rejoindra que par la force.</OnlyJoinsByForce>
+<!-- EN: [PAWN_nameDef] can not be recruited. -->
+<CanNeverRecruit>[PAWN_nameDef] ne peut pas être recruté.</CanNeverRecruit>
+<!-- EN: [PAWN_nameDef] is part of a trading caravan and not a guest. -->
+<IsATrader>[PAWN_nameDef] fait partie d'une caravane commerciale, [PAWN_pronoun] n'est pas un invité.</IsATrader>
+<!-- EN: Your diplomats will try to temporarily improve the guest's mood. Good diplomats are more effective at this. Bad diplomats can anger the guest. -->
+<ImproveTooltip>Vos diplomates tenteront d'améliorer temporairement l'humeur de vos invités.\n\nLes bons diplomates sont plus efficaces dans ce domaine.\nLes mauvais diplomates peuvent mettre vos invités en colère.</ImproveTooltip>
+<!-- EN: Your diplomats will try to befriend the guest with your other colonists. Good diplomats are more effective at this. Bad diplomats can anger the guest. When the guest has enough friends, he will join your colony. -->
+<TryRecruitTooltip>Vos diplomates essaieront de se lier d'amitié avec vos invités. Quand l'invité aura assez d'amis, il pourra rejoindre votre colonie.\n\nLes bons diplomates sont plus efficaces à cet égard.\nLes mauvais diplomates peuvent mettre vos invités en colère.</TryRecruitTooltip>
+<!-- EN: Your guest has enough friendships in the colony and can be recruited now. Recruiting causes damage to your relationship with this faction, though. -->
+<RecruitTooltip>L'invité a suffisamment d'amitiés dans votre colonie et peut être recruté maintenant. Cependant, le recrutement dégrade vos relations avec sa faction.</RecruitTooltip>
+<!-- EN: Applies the areas and the entertain settings to all current and future visitors. -->
+<MakeDefaultTooltip>Applique les zones et les paramètres de divertissement à tous les visiteurs actuels et à venir.</MakeDefaultTooltip>
+<!-- EN: Instead of waiting for your diplomats to convince this guest, you can also force them to stay. The relationship damage with this faction will be much higher, though. -->
+<ForceRecruitTooltip>Au lieu d'attendre que vos diplomates convainquent cet invité, vous pouvez également le recruter de force. Toutefois, la dégradation des relations avec cette faction sera bien plus importante.</ForceRecruitTooltip>
+<!-- EN: Ask the group of this guest to go home again. -->
+<SendAwayTooltip>Demandez au groupe de cet invité de rentrer chez eux.</SendAwayTooltip>
+
+<!-- Main Tab -->
+<!-- EN: Beds in use: {0}/{1} -->
+<BedsFilled>Lit{0_multiple ? s : } utilisé{0_multiple ? s : } : {0}/{1}</BedsFilled>
+<!-- EN: Map settings... -->
+<MapSettings>Paramètres de carte...</MapSettings>
+<!-- EN: Allow new guests -->
+<GuestsWelcome>Autoriser de nouveaux invités</GuestsWelcome>
+<!-- EN: If you turn this off, no new guest groups will arrive at this colony. -->
+<GuestsWelcomeTooltip>Si activé, des groupes d’invités pourront rejoindre votre colonie.\nSi désactivé, aucun nouveau groupe d’invités ne rejoindra votre colonie.</GuestsWelcomeTooltip>
+<!-- EN: Refuse guests until guest beds are built -->
+<RefuseGuestsUntilBeds>Refuser les invités si aucun lit</RefuseGuestsUntilBeds>
+<!-- EN: If you turn this on, no new guest groups will arrive, until you've built guest beds. -->
+<RefuseGuestsUntilBedsTooltip>Si activé, aucun nouveau groupe d'invités ne vous rejoindra, jusqu'à ce que vous ayez construit des lits.\nSi désactivé, des groupes d’invités pourront rejoindre votre colonie.</RefuseGuestsUntilBedsTooltip>
+<!-- EN: Guests may take food for free -->
+<GuestsCanTakeFoodForFree>Nourriture gratuite</GuestsCanTakeFoodForFree>
+<!-- EN: If you turn this on, guests may take and eat food from your stockpile for free. -->
+<GuestsCanTakeFoodForFreeTooltip>Si activé, les invités peuvent prendre et manger de la nourriture de votre réserve gratuitement.\nSi désactivé, les invités mangeront la nourriture en leur possession ou l’achèteront à votre colonie.</GuestsCanTakeFoodForFreeTooltip>
+<!-- EN: Guests ask if it is safe to come -->
+<GuestsAskForSafety>Invités prudent</GuestsAskForSafety>
+<!-- EN: If you turn this off, guests will not ask if they may come if there is danger present. -->
+<GuestsAskForSafetyTooltip>Si activé, les invités vous demanderont votre permission pour entrer dans votre colonie en cas de danger.\nSi désactivé, les invités entreront dans votre colonie quel que soit le danger.</GuestsAskForSafetyTooltip>
+
+<!-- Infos -->
+<!-- EN: Missing friends -->
+<StatsReport_MissingFriends>Amis disparus</StatsReport_MissingFriends>
+
+<!-- Vending Machine -->
+<!-- EN: Vending machine -->
+<Hospitality_VendingMachine>Distributeur automatique</Hospitality_VendingMachine>
+<!-- EN: Price: -->
+<Hospitality_VendingMachinePrice>Prix :</Hospitality_VendingMachinePrice>
+<!-- EN: Contains: -->
+<Hospitality_VendingMachineContains>Contient :</Hospitality_VendingMachineContains>
+<!-- EN: Allow guests to use this facility. -->
+<Hospitality_VendingMachineToggleDesc>Autorise les invités à utiliser cette installation.</Hospitality_VendingMachineToggleDesc>
+<!-- EN: Empty at: -->
+<Hospitality_VendingMachineThreshold>Vider à :</Hospitality_VendingMachineThreshold>
+<!-- EN: Content -->
+<Hospitality_VendingMachineContent>Contenu</Hospitality_VendingMachineContent>
+
+<!-- Bed -->
+<!-- EN: guest {0} -->
+<GuestBedFormat>{0} d'invité</GuestBedFormat>
+<!-- EN: For guests -->
+<CommandBedSetAsGuestLabel>Pour les invités</CommandBedSetAsGuestLabel>
+<!-- EN: Whether this bed is for guests. -->
+<CommandBedSetAsGuestDesc>Rend ce lit utilisable pour les invités.</CommandBedSetAsGuestDesc>
+<!-- EN: Attractiveness: -->
+<BedGizmoAttractiveness>Attractivité :</BedGizmoAttractiveness>
+<!-- EN: These royal titles will accept this bed: -->
+<BedSatisfiedTitles>Les titres royaux acceptent ce lit :</BedSatisfiedTitles>
+<!-- EN: Only one bed -->
+<BedroomMustBeSingle>Seulement un lit</BedroomMustBeSingle>
+<!-- EN: Requirements for the next title:\n- {0} -->
+<NextTitleRequirements>Exigences pour le prochain titre :\n- {0}</NextTitleRequirements>
+
+<!-- Alerts -->
+<!-- EN: Guest can't claim bed -->
+<AlertCantClaimBed>Un invité ne peut pas réclamer de lit</AlertCantClaimBed>
+<!-- EN: These guests can't afford to claim a bed:\n\n{0}\nProvide cheaper or free beds or gift the guests some silver.\nFactions with a better relationship will bring more silver. -->
+<AlertCantClaimBedDesc>Ces invités ne peuvent pas se payer un lit :\n\n{0}\nFournissez des lits gratuits ou moins chers ou offrez de l'argent aux invités.\nLes factions ayant de meilleures relations apporteront plus d'argent.</AlertCantClaimBedDesc>
+<!-- EN: Not enough guest beds -->
+<AlertNotEnoughBeds>Pas assez de lits d'invités</AlertNotEnoughBeds>
+<!-- EN: There are not enough beds for the following pawns:\n\n{0}\nYou should provide more beds for guests. -->
+<AlertNotEnoughBedsDesc>Il n'y a pas assez de lits pour les invités suivants :\n\n{0}\nVous devriez fournir plus de lits pour vos invités.</AlertNotEnoughBedsDesc>
+<!-- EN: Guest has nothing to eat -->
+<AlertHasNoFood>Un invité n'a rien à manger</AlertHasNoFood>
+<!-- EN: These guests have nothing to eat:\n\n{0}\nPut some food on sale, set up a nutrient dispenser as a vending machine or gift the guests some silver or rations. You can also allow guests to take food for free.\nFactions with a better relationship will bring more silver. -->
+<AlertHasNoFoodDesc>Ces invités n'ont rien à manger :\n\n{0}\nMettez de la nourriture en vente, installez un distributeur de nutriments comme un distributeur automatique ou offrez aux invités de l'argent ou des rations. Vous pouvez également autoriser les invités à prendre de la nourriture gratuitement.\nLes factions ayant de meilleures relations apporteront plus d'argent.</AlertHasNoFoodDesc>
+
+<!-- Settings -->
+<!-- EN: Disable option limits -->
+<DisableLimits>Désactiver les limites d'options</DisableLimits>
+<!-- EN: When this option is turned on, you can tweak the settings further than recommended for a fair game. -->
+<DisableLimitsDesc>Si activé, vous pouvez modifier les paramètres au-delà de ce qui est recommandé pour obtenir un jeu équitable.</DisableLimitsDesc>
+<!-- EN: Disable visitors -->
+<DisableVisitors>Désactiver les visiteurs</DisableVisitors>
+<!-- EN: You actually hate visitors and wonder why you even have this mod. -->
+<DisableVisitorsDesc>Vous détestez vraiment les visiteurs et vous vous demandez pourquoi vous avez ce mod.</DisableVisitorsDesc>
+<!-- EN: Disable guests helping -->
+<DisableGuestsHelping>Désactiver l'aide des invités</DisableGuestsHelping>
+<!-- EN: When checked, guests will not perform any work in your colony. -->
+<DisableGuestsHelpingDesc>Si activé, les invités n'effectueront aucun travail dans votre colonie.</DisableGuestsHelpingDesc>
+<!-- EN: Disable guests helping with art and crafting -->
+<DisableArtAndCraft>Désactiver l'aide des invités (Art et Artisanat)</DisableArtAndCraft>
+<!-- EN: When checked, guests will not perform any artistic or crafting tasks. -->
+<DisableArtAndCraftDesc>Si activé, les invités n'effectueront aucune tâche artistique ou artisanale.</DisableArtAndCraftDesc>
+<!-- EN: Disable guests helping with operations -->
+<DisableOperations>Désactiver les invités médecins</DisableOperations>
+<!-- EN: When checked, guests will not perform any medical operations. -->
+<DisableOperationsDesc>Si activé, les invités n'effectueront aucune opération médicale.</DisableOperationsDesc>
+<!-- EN: Disable guests healing pawns -->
+<DisableMedical>Désactiver les invités soignants</DisableMedical>
+<!-- EN: When checked, guests will not perform any tending work. -->
+<DisableMedicalDesc>Si activé, les invités ne réaliseront aucun travail de soins.</DisableMedicalDesc>
+<!-- EN: Disable guests leaving gifts -->
+<DisableGifts>Désactiver cadeaux des invités</DisableGifts>
+<!-- EN: When checked, guests will never leave items behind when satisfied. -->
+<DisableGiftsDesc>Si activé, les invités ne vous offriront jamais de cadeaux lorsqu'ils sont satisfaits.</DisableGiftsDesc>
+<!-- EN: Minimum skill for work -->
+<MinGuestWorkSkill>Compétences minimum pour travailler</MinGuestWorkSkill>
+<!-- EN: The minimum skill a guest needs to have to perform a task when helping out. (recommended: 7) -->
+<MinGuestWorkSkillDesc>La compétence minimum qu'un invité doit avoir pour effectuer une tâche lorsqu'il donne un coup de main. (recommandé : 7)</MinGuestWorkSkillDesc>
+<!-- EN: Guest group size -->
+<GuestGroupSize>Taille du groupe d'invités</GuestGroupSize>
+<!-- EN: The size a group of guests can be. (recommended: 1-16) -->
+<GuestGroupSizeDesc>Le nombre de personnes que peut compter un groupe d'invités. (recommandé : 1-16)</GuestGroupSizeDesc>
+<!-- EN: Maximum groups within 3 days -->
+<MaxIncidentsPer3Days>Groupes maximum dans les 3 jours</MaxIncidentsPer3Days>
+<!-- EN: The maximum amount of guest groups that can come within 3 days. (recommended: 5) -->
+<MaxIncidentsPer3DaysDesc>Le nombre maximum de groupes d'invités qui peuvent venir dans les 3 jours. (recommandé : 5)</MaxIncidentsPer3DaysDesc>
+<!-- EN: Silver multiplier -->
+<SilverMultiplier>Multiplicateur d'argent</SilverMultiplier>
+<!-- EN: Scales up how much silver guests bring. Higher faction relationship still means more silver. (recommended: 1) -->
+<SilverMultiplierDesc>Augmente la quantité d'argent que les invités possèdent. Une relation de faction plus élevée signifie toujours plus d'argent. (recommandé : 1)</SilverMultiplierDesc>
+<!-- EN: Disable guests tab -->
+<DisableGuestsTab>Désactiver l'onglet "invités"</DisableGuestsTab>
+<!-- EN: Hide the guests tab from the main tab bar. -->
+<DisableGuestsTabDesc>Masquer l'onglet "invités" dans la barre d'onglets principale.</DisableGuestsTabDesc>
+<!-- EN: Enable purchase notification -->
+<EnableBuyNotification>Activer la notification d'achat</EnableBuyNotification>
+<!-- EN: Receive a message when a guest buys something. Can be reviewed in the message history. -->
+<EnableBuyNotificationDesc>Recevez un message lorsqu'un invité achète quelque chose. Peut être consulté dans l'historique des messages.</EnableBuyNotificationDesc>
+<!-- EN: Enable enough friends notification -->
+<EnableRecruitNotification>Activer la notification d'amis</EnableRecruitNotification>
+<!-- EN: Receive a message when a guest has enough friends to be recruited. -->
+<EnableRecruitNotificationDesc>Recevez un message lorsqu'un invité a suffisamment d'amis pour être recruté.</EnableRecruitNotificationDesc>
+<!-- EN: No friendly inventory spill -->
+<DisableFriendlyGearDrops>L’invité garde son inventaire</DisableFriendlyGearDrops>
+<!-- EN: When a friendly pawn is downed, they will no longer drop their inventory. -->
+<DisableFriendlyGearDropsDesc>Lorsqu'un invité est abattu, il ne laisse plus tomber son inventaire.</DisableFriendlyGearDropsDesc>
+<!-- EN: Show guest tab icon -->
+<UseIcon>Afficher l'icône d'invité</UseIcon>
+<!-- EN: Show an icon on the guests tab instead of text -->
+<UseIconDesc>Afficher une icône sur l'onglet "invités" au lieu du texte.</UseIconDesc>
+<!-- EN: It is recommended to leave this setting on. -->
+<Hospitality_RecommendedOn>Paramètre recommandé sur : activé</Hospitality_RecommendedOn>
+<!-- EN: It is recommended to leave this setting off. -->
+<Hospitality_RecommendedOff>Paramètre recommandé sur : désactivé.</Hospitality_RecommendedOff>
+<!-- EN: It is recommended to leave this setting between {0} and {1}. -->
+<Hospitality_RecommendedRange>Paramètre recommandé entre {0} et {1}.</Hospitality_RecommendedRange>
+
+
+</LanguageData>

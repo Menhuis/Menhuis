@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Hungering animals -->
+<BMT_HungeringAnimalsConcept.label>animaux affamés</BMT_HungeringAnimalsConcept.label>
+<!-- EN: Hungering animals will try to eat the food and sown plants of your colony by any means. This pack will even destroy walls to steal your food. -->
+<BMT_HungeringAnimalsConcept.helpText>Les animaux affamés essaieront de manger la nourriture et les plantes semées de votre colonie par tous les moyens. Cette meute détruira même les murs pour voler votre nourriture.</BMT_HungeringAnimalsConcept.helpText>
+
+
+</LanguageData>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+
+<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Factions Expanded - Medieval</li>
+		</mods>
+<match Class="PatchOperationSequence">
+  <operations>
+
+ 		<li Class="PatchOperationAdd">
+				<xpath>Defs/FactionDef[@Name = "VFEM_MedievalFactionBase"]/visitorTraderKinds</xpath>
+				<value>
+				<li>MHE_Potionseller</li>
+				<li>MHE_Trader</li>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/FactionDef[@Name = "VFEM_MedievalFactionBase"]/caravanTraderKinds</xpath>
+				<value>
+				<li>MHE_Potionseller</li>
+				<li>MHE_Trader</li>
+				</value>
+			</li>
+  </operations>
+  </match>
+	</Operation>	
+
+</Patch>

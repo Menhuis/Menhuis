@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Browsing wares. -->
+<BrowseItems.reportString>regarde les marchandises.</BrowseItems.reportString>
+
+<!-- EN: Checking out TargetA. -->
+<BuyItem.reportString>achète TargetA.</BuyItem.reportString>
+
+<!-- EN: Trying to recruit TargetA. -->
+<CharmGuest.reportString>essaie de recruter TargetA.</CharmGuest.reportString>
+
+<!-- EN: Claiming a bed. -->
+<ClaimGuestBed.reportString>revendique le lit.</ClaimGuestBed.reportString>
+
+<!-- EN: Trying to improve relationship with TargetA's faction. -->
+<GuestImproveRelationship.reportString>essaie d'améliorer les relations avec la faction de TargetA.</GuestImproveRelationship.reportString>
+
+<!-- EN: Scrounging food from TargetA. -->
+<ScroungeFood.reportString>récupère de la nourriture dans TargetA.</ScroungeFood.reportString>
+
+<!-- EN: Swiping food from TargetA. -->
+<SwipeFood.reportString>vole la nourriture de TargetA.</SwipeFood.reportString>
+
+<!-- EN: Emptying vending machine. -->
+<VendingMachine_EmptyVendingMachine.reportString>vide le distributeur automatique.</VendingMachine_EmptyVendingMachine.reportString>
+
+
+</LanguageData>

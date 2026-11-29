@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: Biomes! Prehistoric -->
+<BMT_BiomesPrehistoric>Biomes! Prehistoric </BMT_BiomesPrehistoric>
+
+<!-- EN: General -->
+<BMT_GeneralTab>Général</BMT_GeneralTab>
+
+<!-- EN: You can change your settings at any time, including mid-game. It will affect plant/animal spawns after you change it, but not anything that's already spawned.\n\nSettings will only apply to supported biomes. If your favorite biome isn't patched yet, tell us on Steam or on Discord! -->
+<BMT_PrehistoricSettingsDesc>Vous pouvez modifier les paramètres à tout moment, y compris en cours de partie. Les réglages affecteront les plantes et les animaux qui apparaîtront après que vous les aurez modifiés, mais pas les plantes et les animaux déjà présents.\n\nLes paramètres ne s'appliquent qu'aux biomes pris en charge. Si votre biome préféré n'est pas encore patché, dites-le nous sur Steam ou sur Discord !</BMT_PrehistoricSettingsDesc>
+
+<!-- EN: Animals Only -->
+<BMT_DinoAndVanillaLabel>Animaux uniquement</BMT_DinoAndVanillaLabel>
+<!-- EN: Prehistoric animals will spawn but prehistoric plants will not. They will spawn alongside both vanilla and modded plants and animals. -->
+<BMT_DinoAndVanillaDesc>Les animaux préhistoriques apparaîtront, mais pas les plantes préhistoriques. Elles apparaîtront aux côtés des plantes et des animaux de la version vanilla et moddés.</BMT_DinoAndVanillaDesc>
+
+<!-- EN: Animals and Plants -->
+<BMT_DinoAndPlantLabel>Animaux et plantes</BMT_DinoAndPlantLabel>
+<!-- EN: Adds prehistoric animals and plants to your game. They will spawn like any others in a biome. -->
+<BMT_DinoAndPlantDesc>Ajoute des animaux et des plantes préhistoriques à votre jeu. Ils se reproduisent comme les autres dans un biome.</BMT_DinoAndPlantDesc>
+
+<!-- EN: Prehistoric World -->
+<BMT_DinoWorldLabel>Monde préhistorique</BMT_DinoWorldLabel>
+<!-- EN: A complete overhaul to your world: Only prehistoric animals and plants can spawn wild or be sold by traders. -->
+<BMT_DinoWorldDesc>Une révision complète de votre monde : Seuls les animaux et les plantes préhistoriques peuvent apparaître à l'état sauvage ou être vendus par les marchands.</BMT_DinoWorldDesc>
+
+<!-- EN: Prehistoric Animal Commonality: {0}% -->
+<BMT_PrehistoricAnimalCommonality>Animaux préhistoriques : {0}%</BMT_PrehistoricAnimalCommonality>
+<!-- EN: Changes how common wild prehistoric animals are when compared to other animals. By default they are as common as other animals. Values below 100% will make prehistoric animals less common, while values above it will make them appear more frequently. -->
+<BMT_PrehistoricAnimalCommonalityTooltip>Modifie la fréquence des animaux préhistoriques sauvages par rapport aux autres animaux.\n\nPar défaut, ils sont aussi communs que les autres animaux. Les valeurs inférieures à 100 % rendent les animaux préhistoriques moins courants, tandis que les valeurs supérieures les font apparaître plus fréquemment.</BMT_PrehistoricAnimalCommonalityTooltip>
+
+<!-- EN: Prehistoric Plant Commonality: {0}% -->
+<BMT_PrehistoricPlantCommonality>Plantes préhistoriques : {0}%</BMT_PrehistoricPlantCommonality>
+<!-- EN: Changes how common wild prehistoric plants are when compared to other plants. By default they are as common as other plants. Values below 100% will make prehistoric plants less common, while values above it will make them appear more frequently. -->
+<BMT_PrehistoricPlantCommonalityTooltip>Modifie la fréquence des plantes préhistoriques sauvages par rapport aux autres plantes.\n\nPar défaut, elles sont aussi communes que les autres plantes. Les valeurs inférieures à 100 % rendent les plantes préhistoriques moins communes, tandis que les valeurs supérieures les font apparaître plus fréquemment.</BMT_PrehistoricPlantCommonalityTooltip>
+
+<!-- EN: Prehistoric Animals -->
+<BMT_PrehistoricAnimalsTab>Animaux préhistoriques</BMT_PrehistoricAnimalsTab>
+<!-- EN: Choose which animals will be considered prehistoric animals. -->
+<BMT_PrehistoricAnimalsTabDescription>Choisissez les animaux qui seront considérés comme des animaux préhistoriques.</BMT_PrehistoricAnimalsTabDescription>
+
+<!-- EN: Reset -->
+<BMT_ResetSettingsLabel>Réinitialiser</BMT_ResetSettingsLabel>
+<!-- EN: Reset all options of the mod to their default values. -->
+<BMT_ResetSettingsHover>Réinitialise toutes les options du mod à leurs valeurs par défaut.</BMT_ResetSettingsHover>
+
+<!-- EN: Custom main menu music (requires restart to apply) -->
+<BMT_MainMenuMusicEnabled>Musique personnalisée pour le menu principal (nécessite un redémarrage pour être appliquée)</BMT_MainMenuMusicEnabled>
+
+<!-- EN: Select -->
+<BMT_Select>Sélectionner</BMT_Select>
+
+<!-- EN: {0_indefinite} has angered nearby dinosaurs by getting too close to their nests! -->
+<BMT_NestAlert>{0_indefinite} a provoqué la colère des dinosaures alentours en s'approchant trop près de leurs nids !</BMT_NestAlert>
+
+<!-- EN: Rare saurumbos -->
+<BMT_LetterLabelSaurumboPasses>Saurumbos</BMT_LetterLabelSaurumboPasses>
+<!-- EN: A small herd of saurumbos have wandered into the area.\n\nPeaceful by nature, these rare creatures are extremely dangerous when confronted. Some traders are willing to pay a lot of money for their precious razor feather.\n\nSaurumbos will leave the area in a few days. -->
+<BMT_LetterSaurumboPasses>Un petit groupe de saurumbos errent dans la zone.\n\nDe nature paisible, ces créatures sont extrêmement dangereuses lorsqu'elles sont combattues. Certains commerçants donneront cher pour sa lameplume.\n\nLe groupe de saurumbos quittera la zone dans quelques jours.</BMT_LetterSaurumboPasses>
+
+
+</LanguageData>

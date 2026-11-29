@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<GuestClaimedBed.stages.free_bed.label>lit gratuit</GuestClaimedBed.stages.free_bed.label>
+<GuestClaimedBed.stages.free_bed.description>Mon lit était gratuit donc je ne peux pas me plaindre.</GuestClaimedBed.stages.free_bed.description>
+<GuestClaimedBed.stages.extremely_overpriced_bed.label>lit excessivement cher</GuestClaimedBed.stages.extremely_overpriced_bed.label>
+<GuestClaimedBed.stages.extremely_overpriced_bed.description>Mon lit était absurdement plus cher que ce qu'il vaut.</GuestClaimedBed.stages.extremely_overpriced_bed.description>
+<GuestClaimedBed.stages.overpriced_bed.label>lit trop cher</GuestClaimedBed.stages.overpriced_bed.label>
+<GuestClaimedBed.stages.overpriced_bed.description>Mon lit était bien trop cher pour ce qu'il vaut.</GuestClaimedBed.stages.overpriced_bed.description>
+<GuestClaimedBed.stages.lame_bed.label>lit bancal</GuestClaimedBed.stages.lame_bed.label>
+<GuestClaimedBed.stages.lame_bed.description>Mon lit ne valait pas ce prix.</GuestClaimedBed.stages.lame_bed.description>
+<GuestClaimedBed.stages.appropriate_bed.label>lit adapté</GuestClaimedBed.stages.appropriate_bed.label>
+<GuestClaimedBed.stages.appropriate_bed.description>Le prix du lit est correct ici.</GuestClaimedBed.stages.appropriate_bed.description>
+<GuestClaimedBed.stages.good_value_bed.label>lit au bon prix</GuestClaimedBed.stages.good_value_bed.label>
+<GuestClaimedBed.stages.good_value_bed.description>Mon lit était une bonne affaire.</GuestClaimedBed.stages.good_value_bed.description>
+<GuestClaimedBed.stages.great_value_bed.label>lit d'excellent rapport qualité-prix</GuestClaimedBed.stages.great_value_bed.label>
+<GuestClaimedBed.stages.great_value_bed.description>Mon lit était une excellente affaire !</GuestClaimedBed.stages.great_value_bed.description>
+
+<GuestAngered.stages.angered_by_recruitment.label>fâché par le recrutement</GuestAngered.stages.angered_by_recruitment.label>
+<GuestAngered.stages.angered_by_recruitment.description>Ces types essaient de nous voler nos membres !</GuestAngered.stages.angered_by_recruitment.description>
+
+<GuestRecruitmentForced.stages.involuntarily_recruited.label>recruté involontairement</GuestRecruitmentForced.stages.involuntarily_recruited.label>
+<GuestRecruitmentForced.stages.involuntarily_recruited.description>Je ne sais pas si je devrais être ici.</GuestRecruitmentForced.stages.involuntarily_recruited.description>
+
+<GuestOffendedRelationship.stages.insulted_by_colonist.label>insulté par un colon</GuestOffendedRelationship.stages.insulted_by_colonist.label>
+<GuestOffendedRelationship.stages.insulted_by_colonist.description>Ces gars-là sont des perdants !</GuestOffendedRelationship.stages.insulted_by_colonist.description>
+<GuestOffendedRelationship.stages.insulted_by_colonist.labelSocial>m'a insulté</GuestOffendedRelationship.stages.insulted_by_colonist.labelSocial>
+
+<GuestPleasedRelationship.stages.charmed_by_colonist.label>séduit par le colon</GuestPleasedRelationship.stages.charmed_by_colonist.label>
+<GuestPleasedRelationship.stages.charmed_by_colonist.description>Des gens si gentils !</GuestPleasedRelationship.stages.charmed_by_colonist.description>
+<GuestPleasedRelationship.stages.charmed_by_colonist.labelSocial>m'a séduit</GuestPleasedRelationship.stages.charmed_by_colonist.labelSocial>
+
+<EndorsedByRecruiter.stages.endorsed_by_recruiter.label>soutenu par le recruteur</EndorsedByRecruiter.stages.endorsed_by_recruiter.label>
+<EndorsedByRecruiter.stages.endorsed_by_recruiter.description>Cette personne m'a été recommandée.</EndorsedByRecruiter.stages.endorsed_by_recruiter.description>
+<EndorsedByRecruiter.stages.endorsed_by_recruiter.labelSocial>m'a été approuvé</EndorsedByRecruiter.stages.endorsed_by_recruiter.labelSocial>
+
+<GuestDismissiveAttitude.stages.tired_of_talking.label>fatigué de parler</GuestDismissiveAttitude.stages.tired_of_talking.label>
+<GuestDismissiveAttitude.stages.tired_of_talking.description>J'ai fini de parler pour le moment. Laissez-moi tranquille.</GuestDismissiveAttitude.stages.tired_of_talking.description>
+
+<GuestExpensiveFood.stages.expensive_food.label>nourriture chère</GuestExpensiveFood.stages.expensive_food.label>
+<GuestExpensiveFood.stages.expensive_food.description>J'ai dû payer de la nourriture chère à un distributeur.</GuestExpensiveFood.stages.expensive_food.description>
+
+<GuestCheapFood.stages.cheap_food.label>nourriture bon marché</GuestCheapFood.stages.cheap_food.label>
+<GuestCheapFood.stages.cheap_food.description>Je pourrais acheter de la nourriture bon marché à un distributeur.</GuestCheapFood.stages.cheap_food.description>
+
+<GuestCantAffordBed.stages.cant_afford_a_bed.label>ne peut pas se payer un lit</GuestCantAffordBed.stages.cant_afford_a_bed.label>
+<GuestCantAffordBed.stages.cant_afford_a_bed.description>Je ne peux pas m'offrir un des lits.</GuestCantAffordBed.stages.cant_afford_a_bed.description>
+
+<GuestHasNoFood.stages.no_food.label>pas de nourriture</GuestHasNoFood.stages.no_food.label>
+<GuestHasNoFood.stages.no_food.description>Je n'ai rien à manger.</GuestHasNoFood.stages.no_food.description>
+
+<GuestBedCount.stages.no_guest_beds.label>pas de lits d'invités</GuestBedCount.stages.no_guest_beds.label>
+<GuestBedCount.stages.no_guest_beds.description>Ils n'ont même pas de lits ici.</GuestBedCount.stages.no_guest_beds.description>
+<GuestBedCount.stages.not_enough_guest_beds.label>pas assez de lits d'invités</GuestBedCount.stages.not_enough_guest_beds.label>
+<GuestBedCount.stages.not_enough_guest_beds.description>Il devrait y avoir plus de lits pour les invités.</GuestBedCount.stages.not_enough_guest_beds.description>
+<GuestBedCount.stages.enough_beds.label>suffisamment de lits</GuestBedCount.stages.enough_beds.label>
+<GuestBedCount.stages.enough_beds.description>Il y a assez de lits dans notre chambre pour nous tous.</GuestBedCount.stages.enough_beds.description>
+<GuestBedCount.stages.lots_of_beds.label>beaucoup de lits</GuestBedCount.stages.lots_of_beds.label>
+<GuestBedCount.stages.lots_of_beds.description>Waouh, tant de lits !</GuestBedCount.stages.lots_of_beds.description>
+
+
+</LanguageData>

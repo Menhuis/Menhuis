@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TerrainDef ParentName="NaturalTerrainBase">
+    <defName>GCF_Terrain_SkyChasm</defName>
+    <label>sky chasm</label>
+    <texturePath>Terrain/Surfaces/GCF_SkyChasm</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>10</renderPrecedence>
+    <passability>Impassable</passability>
+    <forcePassableByFlyingPawns>true</forcePassableByFlyingPawns>
+    <exposesToVacuum>false</exposesToVacuum>
+    <pathCost>300</pathCost>
+    <fertility>0</fertility>
+    <changeable>false</changeable>
+    <canFreeze>false</canFreeze>
+    <holdSnowOrSand>false</holdSnowOrSand>
+    <takeFootprints>false</takeFootprints>
+    <takeSplashes>false</takeSplashes>
+    <preventCraters>true</preventCraters>
+    <layerable>false</layerable>
+    <avoidWander>true</avoidWander>
+    <canBePolluted>false</canBePolluted>
+    <designationCategory />
+    <affordances Inherit="false" />
+    <filthAcceptanceMask>
+      <li>None</li>
+    </filthAcceptanceMask>
+    <statBases>
+      <WorkToBuild>0</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>8</Beauty>
+    </statBases>
+  </TerrainDef>
+</Defs>

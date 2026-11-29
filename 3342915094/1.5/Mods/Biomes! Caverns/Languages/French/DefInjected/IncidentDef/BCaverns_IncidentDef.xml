@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: athlete foot -->
+<BMT_Disease_AthleteFoot.label>TODO</BMT_Disease_AthleteFoot.label>
+<!-- EN: Disease: Athlete's foot -->
+<BMT_Disease_AthleteFoot.letterLabel>TODO</BMT_Disease_AthleteFoot.letterLabel>
+<!-- EN: {0} of your {1} have gotten sick from {2}.\n\nEnsure you have a medical bed and a doctor. Make sure that they get proper treatment and spend as much time in bed as possible.\n\nThe following {1} have gotten sick -->
+<BMT_Disease_AthleteFoot.letterText>TODO</BMT_Disease_AthleteFoot.letterText>
+
+<!-- EN: purple lung -->
+<BMT_Disease_PurpleLung.label>TODO</BMT_Disease_PurpleLung.label>
+<!-- EN: Disease: Purple Lung -->
+<BMT_Disease_PurpleLung.letterLabel>TODO</BMT_Disease_PurpleLung.letterLabel>
+<!-- EN: {0} of your {1} have gotten sick from {2}.\n\nEnsure you have a medical bed and a doctor. Make sure that they get proper treatment and spend as much time in bed as possible.\n\nThe following {1} have gotten sick -->
+<BMT_Disease_PurpleLung.letterText>TODO</BMT_Disease_PurpleLung.letterText>
+
+<!-- EN: thermophile mechanites -->
+<BMT_Disease_ThermophileMechanites.label>TODO</BMT_Disease_ThermophileMechanites.label>
+<!-- EN: Disease: Thermophile mechanites -->
+<BMT_Disease_ThermophileMechanites.letterLabel>TODO</BMT_Disease_ThermophileMechanites.letterLabel>
+<!-- EN: {0} of your {1} have gotten sick from {2}.\n\nEnsure you have a medical bed and a doctor. Make sure that they get proper treatment and spend as much time in bed as possible.\n\nThe following {1} have gotten sick -->
+<BMT_Disease_ThermophileMechanites.letterText>TODO</BMT_Disease_ThermophileMechanites.letterText>
+
+
+<!-- EN: hungering hydras -->
+<BMT_HungeringHydraIncident.label>TODO</BMT_HungeringHydraIncident.label>
+
+
+<!-- EN: ambrosyx sprout -->
+<BMT_AmbrosyxSprout.label>TODO</BMT_AmbrosyxSprout.label>
+<!-- EN: Ambrosyx sprout -->
+<BMT_AmbrosyxSprout.letterLabel>TODO</BMT_AmbrosyxSprout.letterLabel>
+<!-- EN: A grove of the mysterious fungi mushroom has sprouted nearby! If you wait for the fungi to grow, you'll be able to harvest the delicious, pleasurable, and slightly addictive mushroom. -->
+<BMT_AmbrosyxSprout.letterText>TODO</BMT_AmbrosyxSprout.letterText>
+
+<!-- EN: exploding angel -->
+<BMT_ExplodingAngel.label>TODO</BMT_ExplodingAngel.label>
+<!-- EN: Angel sprout -->
+<BMT_ExplodingAngel.letterLabel>TODO</BMT_ExplodingAngel.letterLabel>
+<!-- EN: A grove of the mysterious fungi mushroom has sprouted nearby! Fully grown, they can get dangerous. -->
+<BMT_ExplodingAngel.letterText>TODO</BMT_ExplodingAngel.letterText>
+
+<!-- EN: skulltop sprout -->
+<BMT_SkulltopSprout.label>TODO</BMT_SkulltopSprout.label>
+<!-- EN: Skulltop sprout -->
+<BMT_SkulltopSprout.letterLabel>TODO</BMT_SkulltopSprout.letterLabel>
+<!-- EN: A grove of the mysterious skulltop mushrooms has sprouted nearby! Fully grown, they can get dangerous. -->
+<BMT_SkulltopSprout.letterText>TODO</BMT_SkulltopSprout.letterText>
+
+<!-- EN: spore cloud -->
+<BMT_SporeCloud.label>TODO</BMT_SporeCloud.label>
+<!-- EN: Spore cloud -->
+<BMT_SporeCloud.letterLabel>TODO</BMT_SporeCloud.letterLabel>
+
+
+<!-- EN: phosphoric lights -->
+<BMT_Incident_PhosphoricLights.label>TODO</BMT_Incident_PhosphoricLights.label>
+<!-- EN: Phosphoric Lights -->
+<BMT_Incident_PhosphoricLights.letterLabel>TODO</BMT_Incident_PhosphoricLights.letterLabel>
+
+
+<!-- EN: thrumbungus pass -->
+<BMT_ThrumbungusPasses.label>TODO</BMT_ThrumbungusPasses.label>
+
+
+</LanguageData>

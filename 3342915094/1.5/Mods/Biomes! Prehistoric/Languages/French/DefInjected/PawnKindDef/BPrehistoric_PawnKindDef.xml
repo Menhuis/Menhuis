@@ -1,0 +1,235 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: aboomasaurus -->
+<BMT_Aboomasaurus.label>aboomasaure</BMT_Aboomasaurus.label>
+
+<!-- EN: allosaurus -->
+<BMT_Allosaurus.label>allosaure</BMT_Allosaurus.label>
+
+<!-- EN: amargasaurus -->
+<BMT_Amargasaurus.label>amargasaurus</BMT_Amargasaurus.label>
+
+<!-- EN: ankylosaurus -->
+<BMT_Ankylosaurus.label>ankylosaure</BMT_Ankylosaurus.label>
+
+<!-- EN: anteosaurus -->
+<BMT_Anteosaurus.label>anteosaurus</BMT_Anteosaurus.label>
+
+<!-- EN: apatosaurus -->
+<BMT_Apatosaurus.label>apatosaure</BMT_Apatosaurus.label>
+
+<!-- EN: arthropleura -->
+<BMT_Arthropleura.label>arthropleura</BMT_Arthropleura.label>
+
+<!-- EN: baryonyx -->
+<BMT_Baryonyx.label>baryonyx</BMT_Baryonyx.label>
+<!-- EN: baryonyx -->
+<BMT_Baryonyx.labelPlural>baryonyx</BMT_Baryonyx.labelPlural>
+
+<!-- EN: boomasaurolophus -->
+<BMT_Boomasaur.label>boomasaurolophus</BMT_Boomasaur.label>
+
+<!-- EN: borealopelta -->
+<BMT_Borealopelta.label>borealopelta</BMT_Borealopelta.label>
+
+<!-- EN: brachiosaurus -->
+<BMT_Brachiosaurus.label>brachiosaure</BMT_Brachiosaurus.label>
+
+<!-- EN: camarasaurus -->
+<BMT_Camarasaurus.label>camarasaure</BMT_Camarasaurus.label>
+
+<!-- EN: carcharodontosaurus -->
+<BMT_Carcharodontosaurus.label>carcharodontosaure</BMT_Carcharodontosaurus.label>
+
+<!-- EN: carnotaurus -->
+<BMT_Carnotaurus.label>carnotaure</BMT_Carnotaurus.label>
+
+<!-- EN: centrosaurus -->
+<BMT_Centrosaurus.label>centrosaurus</BMT_Centrosaurus.label>
+
+<!-- EN: chasmosaurus -->
+<BMT_Chasmosaurus.label>chasmosaure</BMT_Chasmosaurus.label>
+
+<!-- EN: chungkingosaurus -->
+<BMT_Chungkingosaurus.label>chungkingosaure</BMT_Chungkingosaurus.label>
+
+<!-- EN: compsognathus -->
+<BMT_Compsognathus.label>compsognathus</BMT_Compsognathus.label>
+
+<!-- EN: corythosaurus -->
+<BMT_Corythosaurus.label>corythosaure</BMT_Corythosaurus.label>
+
+<!-- EN: deinonychus -->
+<BMT_Deinonychus.label>deinonychus</BMT_Deinonychus.label>
+
+<!-- EN: dilophosaurus -->
+<BMT_Dilophosaurus.label>dilophosaure</BMT_Dilophosaurus.label>
+
+<!-- EN: dimetrodon -->
+<BMT_Dimetrodon.label>dimétrodon</BMT_Dimetrodon.label>
+
+<!-- EN: diplocaulus -->
+<BMT_Diplocaulus.label>diplocaulus</BMT_Diplocaulus.label>
+
+<!-- EN: dryosaurus -->
+<BMT_Dryosaurus.label>dryosaure</BMT_Dryosaurus.label>
+
+<!-- EN: edmontosaurus -->
+<BMT_Edmontosaurus.label>edmontosaure</BMT_Edmontosaurus.label>
+
+<!-- EN: gallimimus -->
+<BMT_Gallimimus.label>gallimimus</BMT_Gallimimus.label>
+
+<!-- EN: homalocephale -->
+<BMT_Homalocephale.label>homalocéphale</BMT_Homalocephale.label>
+
+<!-- EN: hypsilophodon -->
+<BMT_Hypsilophodon.label>hypsilophodon</BMT_Hypsilophodon.label>
+
+<!-- EN: iguanodon -->
+<BMT_Iguanodon.label>iguanodon</BMT_Iguanodon.label>
+
+<!-- EN: inostrancevia -->
+<BMT_Inostrancevia.label>inostrancevia</BMT_Inostrancevia.label>
+
+<!-- EN: juravenator -->
+<BMT_Juravenator.label>juravenator</BMT_Juravenator.label>
+
+<!-- EN: kaprosuchus -->
+<BMT_Kaprosuchus.label>kaprosuchus</BMT_Kaprosuchus.label>
+
+<!-- EN: kentrosaurus -->
+<BMT_Kentrosaurus.label>kentrosaure</BMT_Kentrosaurus.label>
+
+<!-- EN: leaellynasaura -->
+<BMT_Leaellynasaura.label>leaellynasaura</BMT_Leaellynasaura.label>
+
+<!-- EN: lystrosaur -->
+<BMT_Lystrosaur.label>lystrosaure</BMT_Lystrosaur.label>
+
+<!-- EN: maiasaura -->
+<BMT_Maiasaura.label>maiasaura</BMT_Maiasaura.label>
+
+<!-- EN: meganeura -->
+<BMT_Meganeura.label>méganeura</BMT_Meganeura.label>
+
+<!-- EN: minmi -->
+<BMT_Minmi.label>minmi</BMT_Minmi.label>
+
+<!-- EN: nanosaurus -->
+<BMT_Nanosaurus.label>nanosaurus</BMT_Nanosaurus.label>
+
+<!-- EN: olorotitan -->
+<BMT_Olorotitan.label>olorotitan</BMT_Olorotitan.label>
+
+<!-- EN: onchiodon -->
+<BMT_Onchiodon.label>actinodon</BMT_Onchiodon.label>
+
+<!-- EN: ornithomimus -->
+<BMT_Ornithomimus.label>ornithomimus</BMT_Ornithomimus.label>
+
+<!-- EN: ouranosaurus -->
+<BMT_Ouranosaurus.label>ouranosaure</BMT_Ouranosaurus.label>
+
+<!-- EN: oviraptor -->
+<BMT_Oviraptor.label>oviraptor</BMT_Oviraptor.label>
+
+<!-- EN: pachycephalosaurus -->
+<BMT_Pachycephalosaurus.label>pachycephalosaure</BMT_Pachycephalosaurus.label>
+
+<!-- EN: pachyrhinosaurus -->
+<BMT_Pachyrhinosaurus.label>pachyrhinosaure</BMT_Pachyrhinosaurus.label>
+
+<!-- EN: panphagia -->
+<BMT_Panphagia.label>panphagia</BMT_Panphagia.label>
+
+<!-- EN: parasaurolophus -->
+<BMT_Parasaur.label>parasaurolophus</BMT_Parasaur.label>
+
+<!-- EN: pisanosaurus -->
+<BMT_Pisanosaurus.label>pisanosaure</BMT_Pisanosaurus.label>
+
+<!-- EN: polacanthus -->
+<BMT_Polacanthus.label>polacanthe</BMT_Polacanthus.label>
+
+<!-- EN: protoceratops -->
+<BMT_Protoceratops.label>protocératops</BMT_Protoceratops.label>
+
+<!-- EN: psittacosaurus -->
+<BMT_Psittacosaurus.label>psittacosaure</BMT_Psittacosaurus.label>
+
+<!-- EN: pulmonoscorpius -->
+<BMT_Pulmonoscorpius.label>pulmonoscorpius</BMT_Pulmonoscorpius.label>
+
+<!-- EN: sarcosuchus -->
+<BMT_Sarcosuchus.label>crocodile d'Aoulef</BMT_Sarcosuchus.label>
+<!-- EN: sarcosuchus -->
+<BMT_Sarcosuchus.labelPlural>crocodiles d'Aoulef</BMT_Sarcosuchus.labelPlural>
+
+<!-- EN: saurumbo -->
+<BMT_Saurumbo.label>saurumbo</BMT_Saurumbo.label>
+<!-- EN: saurumbo calf -->
+<BMT_Saurumbo.lifeStages.saurumbo_calf.label>bébé saurumbo</BMT_Saurumbo.lifeStages.saurumbo_calf.label>
+<!-- EN: saurumbo calves -->
+<BMT_Saurumbo.lifeStages.saurumbo_calf.labelPlural>bébés saurumbo</BMT_Saurumbo.lifeStages.saurumbo_calf.labelPlural>
+
+<!-- EN: sinornithosaurus -->
+<BMT_Sinornithosaurus.label>sinornithosaurus</BMT_Sinornithosaurus.label>
+
+<!-- EN: spinosaurus -->
+<BMT_Spinosaurus.label>spinosaure</BMT_Spinosaurus.label>
+
+<!-- EN: stegoceras -->
+<BMT_Stegoceras.label>stegoceras</BMT_Stegoceras.label>
+
+<!-- EN: stegosaurus -->
+<BMT_Stegosaurus.label>stégosaure</BMT_Stegosaurus.label>
+
+<!-- EN: struthiomimus -->
+<BMT_Struthiomimus.label>struthiomimus</BMT_Struthiomimus.label>
+
+<!-- EN: stygimoloch -->
+<BMT_Stygimoloch.label>stygimoloch</BMT_Stygimoloch.label>
+
+<!-- EN: styracosaurus -->
+<BMT_Styracosaurus.label>styracosaure</BMT_Styracosaurus.label>
+
+<!-- EN: therizinosaurus -->
+<BMT_Therizinosaurus.label>thérizinosaure</BMT_Therizinosaurus.label>
+
+<!-- EN: timimus -->
+<BMT_Timimus.label>timimus</BMT_Timimus.label>
+
+<!-- EN: titanoboa -->
+<BMT_Titanoboa.label>titanoboa</BMT_Titanoboa.label>
+
+<!-- EN: tyrannosaurus -->
+<BMT_TRex.label>tyrannosaure</BMT_TRex.label>
+
+<!-- EN: triceratops -->
+<BMT_Triceratops.label>tricératops</BMT_Triceratops.label>
+
+<!-- EN: troodon -->
+<BMT_Troodon.label>troodon</BMT_Troodon.label>
+
+<!-- EN: utahraptor -->
+<BMT_Utahraptor.label>utahraptor</BMT_Utahraptor.label>
+
+<!-- EN: velociraptor -->
+<BMT_Velociraptor.label>vélociraptor</BMT_Velociraptor.label>
+
+<!-- EN: wannanosaurus -->
+<BMT_Wannanosaurus.label>wannanosaurus</BMT_Wannanosaurus.label>
+
+<!-- EN: wuerhosaurus -->
+<BMT_Wuerhosaurus.label>wuerhosaurus</BMT_Wuerhosaurus.label>
+
+<!-- EN: yinlong -->
+<BMT_Yinlong.label>yinlong</BMT_Yinlong.label>
+
+<!-- EN: yutyrannus -->
+<BMT_Yutyrannus.label>yutyrannus</BMT_Yutyrannus.label>
+
+
+</LanguageData>

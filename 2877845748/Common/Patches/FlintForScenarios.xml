@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Playable Savage Tribe</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+			  <li Class="PatchOperationAdd">
+					<xpath>Defs/ScenarioDef[defName = "Player_Savage_Tribe"]/scenario/parts</xpath>
+						<value>
+							<li Class="ScenPart_StartingThing_Defined">
+								<def>StartingThing_Defined</def>
+								<thingDef>VBY_PrimitiveFlint</thingDef>
+								<count>28</count>
+							</li>
+						</value>    
+			  </li><!--
+			  <li Class="PatchOperationRemove">  
+				<xpath>Defs/ScenarioDef[defName = "Player_Savage_Tribe"]/scenario/parts/li[@Class = "ScenPart_StartingThing_Defined"]/thingDef [text() = "MeleeWeapon_Ikwa"]/../stuff</xpath>
+			  </li>
+			  <li Class="PatchOperationRemove">  
+				<xpath>Defs/ScenarioDef[defName = "Player_Savage_Tribe"]/scenario/parts/li[@Class = "ScenPart_StartingThing_Defined"]/thingDef [text() = "MeleeWeapon_Spear"]/../stuff</xpath>
+			  </li>-->
+			</operations>
+	   </match>
+	</Operation>
+  
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Factions Expanded - Classical</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+			  <li Class="PatchOperationAdd">
+				<xpath>Defs/ScenarioDef[defName="VFEC_NewEmpire"]/scenario/parts</xpath>
+				  <value>
+					<li Class="ScenPart_StartingThing_Defined">
+						<def>StartingThing_Defined</def>
+						<thingDef>VBY_PrimitiveFlint</thingDef>
+						<count>18</count>
+					</li>
+				  </value>
+			  </li>
+			</operations>
+	   </match>
+	</Operation>
+ 
+  <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ScenarioDef/scenario/parts</xpath>
+            <value>
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>ChunkLimestone</thingDef>
+					<count>50</count>
+				</li>
+            </value>    
+  </Operation> 
+  <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ScenarioDef/scenario/parts</xpath>
+            <value>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VBY_PrimitiveFlint</thingDef>
+					<count>2</count>
+				</li>
+            </value>    
+  </Operation>
+
+ 
+  <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ScenarioDef[defName = "Crashlanded"]/scenario/parts</xpath>
+            <value>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VBY_PrimitiveFlint</thingDef>
+					<count>18</count>
+				</li>
+            </value>    
+  </Operation>
+  
+  <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ScenarioDef[defName = "Tutorial"]/scenario/parts</xpath>
+            <value>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VBY_PrimitiveFlint</thingDef>
+					<count>18</count>
+				</li>
+            </value>    
+  </Operation>
+  
+  <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ScenarioDef[defName = "LostTribe"]/scenario/parts</xpath>
+            <value>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VBY_PrimitiveFlint</thingDef>
+					<count>28</count>
+				</li>
+            </value>    
+  </Operation>
+  
+  <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ScenarioDef[defName = "TheRichExplorer"]/scenario/parts</xpath>
+            <value>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VBY_PrimitiveFlint</thingDef>
+					<count>18</count>
+				</li>
+            </value>    
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+	  <li Class="PatchOperationRemove">  
+        <xpath>Defs/ScenarioDef[defName = "LostTribe"]/scenario/parts/li[@Class = "ScenPart_StartingThing_Defined"]/thingDef [text() = "MeleeWeapon_Ikwa"]/../stuff</xpath>
+	  </li>
+	</operations>  
+  </Operation>
+  
+  <Operation Class="PatchOperationFindMod">
+        <mods>
+          <li>Rim of Madness - Bones</li>
+		  <li>VGP Vegetable Garden</li>
+        </mods>
+        <match Class="PatchOperationSequence">			
+            <operations>
+                <li Class="PatchOperationRemove">  
+					<xpath>Defs/ScenarioDef[defName = "LostTribe"]/scenario/parts/li[11]/stuff</xpath>
+				</li>
+				<li Class="PatchOperationRemove">  
+					<xpath>Defs/ScenarioDef[defName = "LostTribe"]/scenario/parts/li[12]/stuff</xpath>
+				</li>
+			</operations>
+        </match>
+	</Operation>
+   
+</Patch> 

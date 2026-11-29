@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_WorldObject_ValstraxJetpackTravelling.label>赤红彗星飞行者</GCF_WorldObject_ValstraxJetpackTravelling.label>
+  <GCF_WorldObject_ValstraxJetpackTravelling.description>拖曳着双翼赤红龙气尾焰在天际高速巡航的穿戴者。</GCF_WorldObject_ValstraxJetpackTravelling.description>
+
+  <GCF_WorldObject_ValstraxJetpackWaiting.label>龙气飞行者（待命着陆）</GCF_WorldObject_ValstraxJetpackWaiting.label>
+  <GCF_WorldObject_ValstraxJetpackWaiting.description>悬停于目标地块上空的龙气喷射背包穿戴者。</GCF_WorldObject_ValstraxJetpackWaiting.description>
+</LanguageData>

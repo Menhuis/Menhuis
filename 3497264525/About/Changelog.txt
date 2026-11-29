@@ -1,0 +1,51 @@
+# Changelog for RealisticHumanSounds
+
+1.6.5 - Last update of the AssetBundle version of the mod
+
+
+1.6.4 - Additional nullchecks, thanks Spagles
+
+
+1.6.3 - Fix for pawns damaged inside transports
+
+
+1.6.2 - Volume can now be set to 0
+
+
+1.6.1 - Fixed unique asset bundle filename
+
+
+1.6.0 - Mod updated for 1.6 and passed autotests
+
+
+1.5.0 - Mod updated for 1.5 and passed autotests
+
+
+1.4.2 - Fixed the soundDefs.
+Used DeepL to update translations for ChineseSimplified, French, German, Russian
+
+
+1.4.1 - Mod updated for 1.4 and passed autotests.
+Used DeepL to update translations for ChineseSimplified, French, German, Russian
+
+
+1.3.2 - Added settings to select to not play death or wounded sounds
+
+
+1.3.1 - Added volume-settings. Opened the setting-strings for translations.
+
+
+1.0.11.0 - New version of 1SettingsHelper
+
+
+1.0.10.0 - Mod updated for 1.3 and passed autotests
+
+
+1.0.9.0 - vanillaAlternate now has all sounds for both genders
+
+
+1.0.8.0 - Added alternate version of the male vanilla soundpack, thanks Battlefleet Covfefe!
+
+
+1.0.7.0 - Added 1.2 support
+

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: null terrain -->
+<VEF_NullTerrain.label>terrain non défini</VEF_NullTerrain.label>
+
+<!-- EN: prefab border (blue) -->
+<VEF_PrefabBorderBlue.label>bordure préfabriquée (bleue)</VEF_PrefabBorderBlue.label>
+
+<!-- EN: prefab border (green) -->
+<VEF_PrefabBorderGreen.label>bordure préfabriquée (verte)</VEF_PrefabBorderGreen.label>
+
+<!-- EN: prefab border (red) -->
+<VEF_PrefabBorderRed.label>bordure préfabriquée (rouge)</VEF_PrefabBorderRed.label>
+
+<!-- EN: prefab border (white) -->
+<VEF_PrefabBorderWhite.label>bordure préfabriquée (blanche)</VEF_PrefabBorderWhite.label>
+
+<!-- EN: prefab border (yellow) -->
+<VEF_PrefabBorderYellow.label>bordure préfabriquée (jaune)</VEF_PrefabBorderYellow.label>
+
+
+</LanguageData>

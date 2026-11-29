@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_WorldObject_ValstraxJetpackTravelling.label>crimson comet flyer</GCF_WorldObject_ValstraxJetpackTravelling.label>
+  <GCF_WorldObject_ValstraxJetpackTravelling.description>A traveller rocketing across the sky on twin dragon-energy exhaust plumes.</GCF_WorldObject_ValstraxJetpackTravelling.description>
+
+  <GCF_WorldObject_ValstraxJetpackWaiting.label>dragonheart flyer (awaiting touchdown)</GCF_WorldObject_ValstraxJetpackWaiting.label>
+  <GCF_WorldObject_ValstraxJetpackWaiting.description>A dragonheart jetpack flyer hovering above the destination tile.</GCF_WorldObject_ValstraxJetpackWaiting.description>
+</LanguageData>

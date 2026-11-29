@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: dune strider -->
+<BMT_DuneStrider.label>chevaucheur des dunes</BMT_DuneStrider.label>
+<!-- EN: dune strider calf -->
+<BMT_DuneStrider.lifeStages.dune_strider_calf.label>bébé chevaucheur des dunes</BMT_DuneStrider.lifeStages.dune_strider_calf.label>
+
+<!-- EN: gem scorpion -->
+<BMT_GemScorpion.label>scorpion gemme</BMT_GemScorpion.label>
+
+<!-- EN: heron -->
+<BMT_Heron.label>héron</BMT_Heron.label>
+
+<!-- EN: orchid okapi -->
+<BMT_OrchidOkapi.label>okapi</BMT_OrchidOkapi.label>
+<!-- EN: orchid okapi calf -->
+<BMT_OrchidOkapi.lifeStages.orchid_okapi_calf.label>bébé okapi</BMT_OrchidOkapi.lifeStages.orchid_okapi_calf.label>
+<!-- EN: orchid okapi calves -->
+<BMT_OrchidOkapi.lifeStages.orchid_okapi_calf.labelPlural>bébés okapis</BMT_OrchidOkapi.lifeStages.orchid_okapi_calf.labelPlural>
+
+<!-- EN: palm warbler -->
+<BMT_PalmWarbler.label>fauvette d'oasis</BMT_PalmWarbler.label>
+
+<!-- EN: scarab -->
+<BMT_Scarab.label>scarabée</BMT_Scarab.label>
+
+<!-- EN: Sunsnake -->
+<BMT_Sunsnake.label>serpent soleil</BMT_Sunsnake.label>
+
+<!-- EN: sutekh -->
+<BMT_Sutekh.label>sutekh</BMT_Sutekh.label>
+<!-- EN: sutekhi -->
+<BMT_Sutekh.labelPlural>sutekhs</BMT_Sutekh.labelPlural>
+<!-- EN: sutekh puppy -->
+<BMT_Sutekh.lifeStages.sutekh_puppy.label>bébé sutekh</BMT_Sutekh.lifeStages.sutekh_puppy.label>
+<!-- EN: sutekh puppies -->
+<BMT_Sutekh.lifeStages.sutekh_puppy.labelPlural>bébés sutekhs</BMT_Sutekh.lifeStages.sutekh_puppy.labelPlural>
+
+<!-- EN: tamarin -->
+<BMT_Tamarin.label>tamarin doré</BMT_Tamarin.label>
+
+<!-- EN: tarimtula -->
+<BMT_Tarimtula.label>tarentule cobalt</BMT_Tarimtula.label>
+
+
+</LanguageData>

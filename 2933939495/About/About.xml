@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Hospitality [Fr]</name>
+	<author>Joedox</author>
+	<supportedVersions>		
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>orion.hospitality</packageId>
+			<displayName>Hospitality (Continued)</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3509486825</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+    <modDependenciesByVersion>
+        <v1.5>
+			<li>
+				<packageId>orion.hospitality</packageId>
+				<displayName>Hospitality</displayName>
+				<steamWorkshopUrl>steam://url/CommunityFilePage/753498552</steamWorkshopUrl>
+			</li>
+        </v1.5>
+        <v1.4>
+			<li>
+				<packageId>orion.hospitality</packageId>
+				<displayName>Hospitality</displayName>
+				<steamWorkshopUrl>steam://url/CommunityFilePage/753498552</steamWorkshopUrl>
+			</li>
+        </v1.4>
+    </modDependenciesByVersion>
+	<packageId>Joedox.orion.hospitality.Fr</packageId>
+	<description>
+&lt;size=18&gt;Traduction &lt;color=#3691FF&gt;fra&lt;/color&gt;&lt;color=#FFFFFF&gt;nça&lt;/color&gt;&lt;color=#E00000&gt;ise&lt;/color&gt; du mod :&lt;b&gt; Hospitality &lt;/b&gt; &lt;/size&gt;
+  (Si présent : Hospitality: Casino ; Hospitality: Storefront ; Hospitality: Spa ; Hospitality: Vending machines)
+
+
+Vous permet de recruter des visiteurs. Moyennant un prix, bien sûr. 
+
+Vous pouvez également améliorer vos relations avec les factions en visite et leur vendre des objets. Les invités achèteront et utiliseront des objets à l'intérieur de leur zone autorisée.
+
+
+Erreurs et bugs : Si vous obtenez des erreurs, il est fort probable que Hospitality entre en conflit avec un autre mod que vous utilisez.
+
+Pour m'aider à corriger les bugs, décrivez clairement ce qui s'est passé. J'ai également besoin d'un log. Vous le créez en appuyant sur Ctrl-F12 après que vous ayez obtenu une erreur ou que le problème soit apparu. Vous obtiendrez un lien que vous pourrez poster avec votre description. 
+
+Hospitality doit être chargée le plus tard possible dans l'ordre de chargement.
+	</description>
+
+	<loadBefore>
+		<li></li>
+	</loadBefore>
+
+	<loadAfter>			
+		<li>orion.hospitality</li>
+		<li>adamas.hospitalitycasino</li>
+		<li>adamas.storefront</li>
+		<li>adamas.hospitalityspa</li>
+		<li>adamas.vendingmachines</li>
+	</loadAfter>
+
+	<incompatibleWith>
+		<li></li>
+	</incompatibleWith>
+
+</ModMetaData>

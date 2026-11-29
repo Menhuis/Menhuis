@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<RomanceOnTheRim>Romance on the Rim </RomanceOnTheRim>
+<TryStartMarriageButtonLabel>Commencer le mariage</TryStartMarriageButtonLabel>
+<TryStartMarriageButtonDesc>Sélectionner des fiancés et commencer leur mariage immédiatement.</TryStartMarriageButtonDesc>
+<AssignedFiances>Assignés :</AssignedFiances>
+<CeremonyFiancesUnassign>Annuler</CeremonyFiancesUnassign>
+<FiancesCandidates>Candidats :</FiancesCandidates>
+<CeremonyFiancesReassign>Réassigner</CeremonyFiancesReassign>
+<CeremonyFiancesAssign>Assigner</CeremonyFiancesAssign>
+<CancelButton>Annuler</CancelButton>
+<ConfirmButton>Confirmer</ConfirmButton>
+<Setting_EnableNeedAndInteraction>Activer le besoin de romance et les interactions</Setting_EnableNeedAndInteraction>
+<Setting_EnableThoughts>Activer les pensées</Setting_EnableThoughts>
+<Setting_NeedFallPerDay>Taux de chute des besoins en romance par jour (Défaut : 0.25) : </Setting_NeedFallPerDay>
+<Setting_InteractionSelectionWeight>Modifier les poids des interactions (Affecte les chances de réussite) :</Setting_InteractionSelectionWeight>
+<Setting_InteractionSelectionWeightToolTip>La valeur par défaut est 1. Mettez-la à 0 pour désactiver ce type d'interaction ou augmentez-la pour accroître les chances d'interaction.</Setting_InteractionSelectionWeightToolTip>
+<Setting_KissSelectionWeight>Embrasser : </Setting_KissSelectionWeight>
+<Setting_GetJoyTogetherSelectionWeight>La joie de vivre ensemble : </Setting_GetJoyTogetherSelectionWeight>
+<Setting_PillowTalkSelectionWeight>Conversation sur l'oreiller : </Setting_PillowTalkSelectionWeight>
+<Setting_MusicalPerformanceSelectionWeight>Spectacle musical : </Setting_MusicalPerformanceSelectionWeight>
+<Setting_SkygazeTogetherSelectionWeight>Admirer les étoiles ensemble : </Setting_SkygazeTogetherSelectionWeight>
+<Setting_MaxDistanceForInteractions>Distance min. pour que les colons interagissent ensemble : </Setting_MaxDistanceForInteractions>
+<NeedTab_DisableRomanceNeedTip>Désactive le besoin de romance sur ce colon. /!\ IRRÉVERSIBLE, À UTILISER AVEC PRÉCAUTION /!\</NeedTab_DisableRomanceNeedTip>
+
+<!-- Supprimé
+<SocialTab_RelationshipSpanTooltip>Sont ensemble depuis {0}.</SocialTab_RelationshipSpanTooltip>
+<SocialTab_AnniversaryTooltip>Anniversaire : {0}</SocialTab_AnniversaryTooltip>
+-->
+
+</LanguageData>

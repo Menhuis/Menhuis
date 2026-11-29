@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>	
+
+<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Rim of Madness - Bones</li>
+		</mods>
+<match Class="PatchOperationFindMod">
+	<mods><li>Medieval Overhaul</li></mods>
+	<nomatch Class="PatchOperationSequence">
+	<operations>
+	<li Class="PatchOperationReplace" MayRequire="AsGAlligator.MonsterHunterRimWorld">
+				<xpath>Defs/ThingDef[defName = "MH_Hammer_Bone"]/costList</xpath>
+				<value>
+      <costList>
+      <BoneItem>160</BoneItem>
+    </costList>
+				</value>
+				</li>
+				</operations>
+				</nomatch>
+			</match>
+	</Operation>	
+
+<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Medieval Overhaul</li>
+		</mods>
+	<match Class="PatchOperationSequence">
+	<operations>
+	<li Class="PatchOperationReplace" MayRequire="AsGAlligator.MonsterHunterRimWorld">
+				<xpath>Defs/ThingDef[defName = "MH_Hammer_Bone"]/costList</xpath>
+				<value>
+      <costList>
+      <DankPyon_Bone>160</DankPyon_Bone>
+    </costList>
+				</value>
+				</li>
+				</operations>
+			</match>
+	</Operation>	
+
+	
+</Patch>

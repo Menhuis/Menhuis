@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <DesignatorDropdownGroupDef>
+    <defName>Floor_Bamboo</defName>
+    <label>bamboo floor</label>    
+    <useGridMenu>false</useGridMenu> 
+	<iconSource>Placed</iconSource>
+	<includeEyeDropperTool>false</includeEyeDropperTool>   
+  </DesignatorDropdownGroupDef>
+
+<DesignatorDropdownGroupDef>
+    <defName>Floor_Tiki</defName>
+    <label>tiki floor</label>    
+    <useGridMenu>false</useGridMenu> 
+	<iconSource>Placed</iconSource>
+	<includeEyeDropperTool>false</includeEyeDropperTool>   
+  </DesignatorDropdownGroupDef>
+
+<DesignatorDropdownGroupDef>
+    <defName>Floor_Log</defName>
+    <label>log floor</label>    
+    <useGridMenu>false</useGridMenu> 
+	<iconSource>Placed</iconSource>
+	<includeEyeDropperTool>false</includeEyeDropperTool>   
+  </DesignatorDropdownGroupDef>
+
+<DesignatorDropdownGroupDef>
+    <defName>Floor_Weave</defName>
+    <label>woven floor</label>    
+    <useGridMenu>false</useGridMenu> 
+	<iconSource>Placed</iconSource>
+	<includeEyeDropperTool>false</includeEyeDropperTool>   
+  </DesignatorDropdownGroupDef>
+
+<DesignatorDropdownGroupDef>
+    <defName>Floor_Thatch</defName>
+    <label>thatch floor</label>    
+    <useGridMenu>false</useGridMenu> 
+	<iconSource>Placed</iconSource>
+	<includeEyeDropperTool>false</includeEyeDropperTool>   
+  </DesignatorDropdownGroupDef>
+
+</Defs>

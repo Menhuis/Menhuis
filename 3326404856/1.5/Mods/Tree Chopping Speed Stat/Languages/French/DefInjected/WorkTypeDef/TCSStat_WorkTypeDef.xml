@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<TreeChopping.label>abattage d'arbres</TreeChopping.label>
+<!-- EN: Chop down trees as designated -->
+<TreeChopping.description>Abattre les arbres désignés.</TreeChopping.description>
+<!-- EN: chopping trees -->
+<TreeChopping.gerundLabel>abattre des arbres</TreeChopping.gerundLabel>
+<!-- EN: Tree Chop -->
+<TreeChopping.labelShort>bûcheron</TreeChopping.labelShort>
+<!-- EN: Tree chopper -->
+<TreeChopping.pawnLabel>Bûcheron</TreeChopping.pawnLabel>
+<!-- EN: Chop -->
+<TreeChopping.verb>abattre</TreeChopping.verb>
+
+
+</LanguageData>

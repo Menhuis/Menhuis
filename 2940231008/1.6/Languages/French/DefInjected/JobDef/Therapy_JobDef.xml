@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: counseling TargetB. -->
+<PerformTherapy.reportString>discute et conseille TargetB.</PerformTherapy.reportString>
+
+<!-- EN: waiting for therapy. -->
+<ReceiveTherapy.reportString>attend le thérapeute.</ReceiveTherapy.reportString>
+
+
+</LanguageData>

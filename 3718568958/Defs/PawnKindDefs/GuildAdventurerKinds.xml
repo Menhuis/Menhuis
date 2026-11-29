@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Rank-tiered PawnKindDefs for the Adventurers' Guild.
+    Inherit from vanilla OutlanderBase so we get race=Human, apparelTags,
+    and safe defaults. One kind per rank F-SSS with combatPower and gear
+    quality escalating sharply so encounters reflect the Isekai power curve.
+
+    We do NOT assign rank traits here; the Isekai rank Trait is applied at
+    runtime by GuildRosterGenerator via PawnStatGenerator.AssignRankTrait,
+    so the visible rank stays consistent with IsekaiLeveling's systems.
+  -->
+
+  <PawnKindDef Abstract="True" Name="GuildFaction_AdventurerBase" ParentName="OutlanderBase">
+    <defaultFactionDef>GuildFaction_AdventurersGuild</defaultFactionDef>
+    <isFighter>true</isFighter>
+    <allowOldAgeInjuries>true</allowOldAgeInjuries>
+    <maxGenerationAge>60</maxGenerationAge>
+    <minGenerationAge>19</minGenerationAge>
+    <chemicalAddictionChance>0</chemicalAddictionChance>
+    <combatEnhancingDrugsChance>0</combatEnhancingDrugsChance>
+    <biocodeWeaponChance>0</biocodeWeaponChance>
+    <gearHealthRange>0.6~1.4</gearHealthRange>
+    <weaponTags>
+      <li>Gun</li>
+      <li>MedievalMeleeBasic</li>
+      <li>IndustrialMeleeAdvanced</li>
+    </weaponTags>
+    <apparelTags>
+      <li>IndustrialBasic</li>
+      <li>IndustrialAdvanced</li>
+      <li>IndustrialMilitaryBasic</li>
+      <li>IndustrialMilitaryAdvanced</li>
+    </apparelTags>
+    <initialResistanceRange>12~22</initialResistanceRange>
+    <initialWillRange>1~3</initialWillRange>
+  </PawnKindDef>
+
+  <!-- F Rank -->
+  <PawnKindDef ParentName="GuildFaction_AdventurerBase">
+    <defName>GuildFaction_Adventurer_F</defName>
+    <label>adventurer</label>
+    <combatPower>40</combatPower>
+    <itemQuality>Awful</itemQuality>
+    <apparelMoney>150~300</apparelMoney>
+    <weaponMoney>80~180</weaponMoney>
+  </PawnKindDef>
+
+  <!-- E Rank -->
+  <PawnKindDef ParentName="GuildFaction_AdventurerBase">
+    <defName>GuildFaction_Adventurer_E</defName>
+    <label>adventurer</label>
+    <combatPower>55</combatPower>
+    <itemQuality>Poor</itemQuality>
+    <apparelMoney>200~400</apparelMoney>
+    <weaponMoney>120~280</weaponMoney>
+  </PawnKindDef>
+
+  <!-- D Rank -->
+  <PawnKindDef ParentName="GuildFaction_AdventurerBase">
+    <defName>GuildFaction_Adventurer_D</defName>
+    <label>adventurer</label>
+    <combatPower>75</combatPower>
+    <itemQuality>Normal</itemQuality>
+    <apparelMoney>300~600</apparelMoney>
+    <weaponMoney>200~500</weaponMoney>
+  </PawnKindDef>
+
+  <!-- C Rank -->
+  <PawnKindDef ParentName="GuildFaction_AdventurerBase">
+    <defName>GuildFaction_Adventurer_C</defName>
+    <label>adventurer</label>
+    <combatPower>110</combatPower>
+    <itemQuality>Normal</itemQuality>
+    <apparelMoney>500~900</apparelMoney>
+    <weaponMoney>350~800</weaponMoney>
+  </PawnKindDef>
+
+  <!--
+    Dedicated trader kind for Guild caravan / visitor trade events. Mirrors
+    C-rank stats but flagged <trader>true</trader> so RimWorld's
+    PawnGroupKindWorker_Trader / IncidentWorker_TraderCaravanArrival accept it.
+    Without this, listing a non-trader kind in <traders> made the trade
+    incident fail-and-retry forever ("there is a pawn kind who is not a
+    trader but is in a traders list").
+  -->
+  <PawnKindDef ParentName="GuildFaction_AdventurerBase">
+    <defName>GuildFaction_Adventurer_Trader</defName>
+    <label>guild trader</label>
+    <combatPower>110</combatPower>
+    <itemQuality>Normal</itemQuality>
+    <apparelMoney>500~900</apparelMoney>
+    <weaponMoney>350~800</weaponMoney>
+    <trader>true</trader>
+  </PawnKindDef>
+
+  <!-- B Rank -->
+  <PawnKindDef ParentName="GuildFaction_AdventurerBase">
+    <defName>GuildFaction_Adventurer_B</defName>
+    <label>adventurer</label>
+    <combatPower>170</combatPower>
+    <itemQuality>Good</itemQuality>
+    <apparelMoney>800~1400</apparelMoney>
+    <weaponMoney>600~1200</weaponMoney>
+  </PawnKindDef>
+
+  <!-- A Rank -->
+  <PawnKindDef ParentName="GuildFaction_AdventurerBase">
+    <defName>GuildFaction_Adventurer_A</defName>
+    <label>adventurer</label>
+    <combatPower>260</combatPower>
+    <itemQuality>Excellent</itemQuality>
+    <apparelMoney>1400~2400</apparelMoney>
+    <weaponMoney>1100~2000</weaponMoney>
+  </PawnKindDef>
+
+  <!-- S Rank -->
+  <PawnKindDef ParentName="GuildFaction_AdventurerBase">
+    <defName>GuildFaction_Adventurer_S</defName>
+    <label>adventurer</label>
+    <combatPower>420</combatPower>
+    <itemQuality>Excellent</itemQuality>
+    <apparelMoney>2400~4000</apparelMoney>
+    <weaponMoney>2000~3500</weaponMoney>
+  </PawnKindDef>
+
+  <!-- SS Rank (Guild Master candidate) -->
+  <PawnKindDef ParentName="GuildFaction_AdventurerBase">
+    <defName>GuildFaction_Adventurer_SS</defName>
+    <label>guild master</label>
+    <combatPower>700</combatPower>
+    <itemQuality>Masterwork</itemQuality>
+    <apparelMoney>4500~7000</apparelMoney>
+    <weaponMoney>3500~6000</weaponMoney>
+    <factionLeader>true</factionLeader>
+  </PawnKindDef>
+
+  <!-- SSS Rank (Leo, "The Hero") -->
+  <PawnKindDef ParentName="GuildFaction_AdventurerBase">
+    <defName>GuildFaction_Adventurer_SSS</defName>
+    <label>hero</label>
+    <combatPower>1200</combatPower>
+    <itemQuality>Masterwork</itemQuality>
+    <apparelMoney>7000~12000</apparelMoney>
+    <weaponMoney>6000~10000</weaponMoney>
+  </PawnKindDef>
+
+</Defs>

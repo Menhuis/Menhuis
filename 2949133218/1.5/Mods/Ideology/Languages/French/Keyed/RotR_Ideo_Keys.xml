@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: Cannot court {0} -->
+<CannotAttemptRomanceManually>Impossible de faire la cour à {0}</CannotAttemptRomanceManually>
+<!-- EN: Try court {0} -->
+<TryAttemptRomanceManually>Faire la cour à {0}</TryAttemptRomanceManually>
+<!-- EN: Cannot breakup with {0} -->
+<CannotBreakupManually>Impossible de rompre avec {0}</CannotBreakupManually>
+<!-- EN: Try breakup with {0} -->
+<TryBreakupManually>Rompre avec {0}</TryBreakupManually>
+<!-- EN: Cannot propose to {0} -->
+<CannotProposeManually>Impossible de demander en mariage {0}</CannotProposeManually>
+<!-- EN: Try propose to {0} -->
+<TryProposeManually>Demander en mariage {0}</TryProposeManually>
+<!-- EN: Breakup -->
+<TryBreakupButtonLabel>Rupture</TryBreakupButtonLabel>
+<!-- EN: Nobody for {0_labelShort} to breakup. -->
+<TryBreakupNoOptsMessage>Personne avec qui {0_labelShort} pourrait rompre.</TryBreakupNoOptsMessage>
+<!-- EN: Propose -->
+<TryProposalButtonLabel>Proposer</TryProposalButtonLabel>
+<!-- EN: Nobody for {0_labelShort} to propose. -->
+<TryProposalNoOptsMessage>Personne avec qui {0_labelShort} pourrait faire sa demande en mariage.</TryProposalNoOptsMessage>
+
+<!-- EN: Should right-click interactions (romance attempt and propose) show success chance? (May make right click menu less performant) -->
+<RotR_Setting_EnableSuccessChanceTips>Les interactions par clic droit (tentative de romance et proposition) devraient-elles indiquer les chances de succès ?\n(Cela pourrait rendre le menu contextuel moins performant)</RotR_Setting_EnableSuccessChanceTips>
+<!-- EN: Interact with other factions' pawns with right-click when having according precepts? -->
+<RotR_Setting_EnableManualInteractionWithPawnsFromOtherFaction>Le joueur peut-il interagir avec les colons des autres factions par clic droit lorsqu'il dispose de préceptes conformes ?</RotR_Setting_EnableManualInteractionWithPawnsFromOtherFaction>
+
+<!-- wedding ceremony ritual -->
+<!-- EN: Ritual was called off after {0} leaves. -->
+<RitualCalledOffAfterRoleLeave>Le rituel a été annulé après le départ de {0}.</RitualCalledOffAfterRoleLeave>
+<!-- EN: Bride must have fiance. -->
+<MessageRitualRoleMustHaveFiance>La mariée doit avoir un fiancé.</MessageRitualRoleMustHaveFiance>
+<!-- EN: Bride must be fiancee of groom. -->
+<MessageRitualRoleMustBeFianceOfGroom>La mariée doit être la fiancée du marié.</MessageRitualRoleMustBeFianceOfGroom>
+<!-- EN: Bridesmaid must be friend of bride (opinion>30.) -->
+<MessageRitualRoleMustBeFriendOfBride>La demoiselle d'honneur doit être une amie de la mariée (opinion>30).</MessageRitualRoleMustBeFriendOfBride>
+<!-- EN: Brides and grooms must be assigned first. -->
+<MessageRitualRoleMustAssignGroomAndBrideFirst>Les mariés doivent être désignés en premier.</MessageRitualRoleMustAssignGroomAndBrideFirst>
+<!-- EN: Only child (4-13) is allowed. -->
+<MessageRitualRoleMustBeChild>Seuls les enfants (4-13 ans) sont autorisés.</MessageRitualRoleMustBeChild>
+<!-- EN: Only girl is allowed. -->
+<MessageRitualRoleMustBeGirl>Seule une fille est autorisée.</MessageRitualRoleMustBeGirl>
+<!-- EN: Only boy is allowed. -->
+<MessageRitualRoleMustBeBoy>Seul un garçon est autorisé.</MessageRitualRoleMustBeBoy>
+<!-- EN: Only adult is allowed. -->
+<MessageRitualRoleMustAdult>Seul un adulte est autorisé.</MessageRitualRoleMustAdult>
+<!-- EN: Groom must be fiance of bride. -->
+<MessageRitualRoleMustBeFianceOfBride>Le marié doit être le fiancé de la mariée.</MessageRitualRoleMustBeFianceOfBride>
+<!-- EN: Groomsman must be friend of groom (opinion>30.) -->
+<MessageRitualRoleMustBeFriendOfGroom>Le garçon d'honneur doit être un ami du marié (opinion>30).</MessageRitualRoleMustBeFriendOfGroom>
+<!-- EN: Only leader, moral guide, or royalty is allowed. -->
+<MessageRitualRoleMustBeLeaderOrMoralGuide>Seul un chef, un guide moral ou un membre de la famille royale est autorisé.</MessageRitualRoleMustBeLeaderOrMoralGuide>
+<!-- EN: Must be parent of any brides. -->
+<MessageRitualRoleMustBeParentOfBride>Doit être un parent de la mariée.</MessageRitualRoleMustBeParentOfBride>
+<!-- EN: Must be parent of any grooms. -->
+<MessageRitualRoleMustBeParentOfGroom>Doit être un parent du marié.</MessageRitualRoleMustBeParentOfGroom>
+<!-- EN: Error in positions searching when starting wedding ceremony. -->
+<RotR_CantStartRitualPatherError>Erreur dans le positionnement de la recherche au début de la cérémonie de mariage.</RotR_CantStartRitualPatherError>
+<!-- EN: {0} and {1} have married. -->
+<RotR_MarryNotification>Les époux {0} et {1} se sont mariés.</RotR_MarryNotification>
+<!-- EN: Wedding room of size {0} can't accomodate {1} people. -->
+<MessageWeddingRoomTooSmall>La salle de mariage de {0} cases ne peut accueillir {1} personnes.</MessageWeddingRoomTooSmall>
+<!-- EN: {0} have left from wedding ceremony. (No available space) -->
+<MessagePawnLeaveWeddingCeremonyCantReach>{0} a quitté la cérémonie de mariage. (Manque d'espace disponible)</MessagePawnLeaveWeddingCeremonyCantReach>
+<!-- EN: Wedding ceremony called off. Can't find preparing spot for bride {0}. -->
+<MessageCantFindPreparingSpotForBride>Cérémonie de mariage annulée. Impossible de trouver un lieu de préparation pour {0} la mariée.</MessageCantFindPreparingSpotForBride>
+
+
+</LanguageData>

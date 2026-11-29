@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Vanilla Pawns Retextured</name>
+	<author>Neronix17</author>
+	<packageId>neronix17.hd.pawns</packageId>
+	<url></url>
+	<supportedVersions>
+		<li>1.3</li>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>High resolution pawn textures, mostly true to vanilla, with some adjustments where I felt necessary. Includes the same treatment for genes.</description>
+</ModMetaData>

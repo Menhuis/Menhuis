@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- Shield -->
+<!-- EN: Equip {0} as shield -->
+<VanillaFactionsExpanded.EquipShield>Équiper {0} comme bouclier</VanillaFactionsExpanded.EquipShield>
+<!-- EN: (unusable with {0}) -->
+<VanillaFactionsExpanded.EquipWarningShieldUnusable>(inutilisable avec {0})</VanillaFactionsExpanded.EquipWarningShieldUnusable>
+<!-- EN: ({0} will be unusable) -->
+<VanillaFactionsExpanded.EquipWarningShieldUnusableWithWeapon>({0} sera inutilisable)</VanillaFactionsExpanded.EquipWarningShieldUnusableWithWeapon>
+
+<!-- EN: Protects -->
+<VanillaFactionsExpanded.Protects>Protège</VanillaFactionsExpanded.Protects>
+<!-- EN: What body parts the shield protects. -->
+<VanillaFactionsExpanded.Protects_Desc>Quelles sont les parties du corps que le bouclier protège.</VanillaFactionsExpanded.Protects_Desc>
+
+<!-- Scenario parts -->
+<!-- EN: Faction relation modifiers -->
+<VanillaFactionsExpanded.ScenPart_ForcedFactionRelations>Modifier les relations entre factions</VanillaFactionsExpanded.ScenPart_ForcedFactionRelations>
+<!-- EN: {0} to {1} -->
+<VanillaFactionsExpanded.NumberRange>{0} à {1}</VanillaFactionsExpanded.NumberRange>
+<!-- EN: All factions -->
+<VanillaFactionsExpanded.AllFactions>Toutes les factions</VanillaFactionsExpanded.AllFactions>
+<!-- EN: All factions including hidden -->
+<VanillaFactionsExpanded.AllFactionsIncludingHidden>Toutes les factions, y compris les cachés</VanillaFactionsExpanded.AllFactionsIncludingHidden>
+<!-- EN: Always hostile -->
+<VanillaFactionsExpanded.AlwaysHostile>Toujours hostile</VanillaFactionsExpanded.AlwaysHostile>
+<!-- EN: Affect hidden -->
+<VanillaFactionsExpanded.AffectHiddenFactions>Effet caché</VanillaFactionsExpanded.AffectHiddenFactions>
+<!-- EN: Starting -->
+<VanillaFactionsExpanded.StartingGoodwill>Démarrage</VanillaFactionsExpanded.StartingGoodwill>
+<!-- EN: Natural -->
+<VanillaFactionsExpanded.NaturalGoodwill>Naturel</VanillaFactionsExpanded.NaturalGoodwill>
+
+<!-- Stat Draw Entries -->
+<!-- EN: Usable with shields -->
+<VanillaFactionsExpanded.UsableWithShield>Utilisable avec un bouclier</VanillaFactionsExpanded.UsableWithShield>
+<!-- EN: Whether or not this weapon can be used if the character also has a shield equipped. -->
+<VanillaFactionsExpanded.UsableWithShield_Desc>Cette arme peut être utilisée ou non si le personnage a un bouclier d’équipé.</VanillaFactionsExpanded.UsableWithShield_Desc>
+<!-- EN: Ammo per charge -->
+<VEF.Weapons.Stat_Thing_MaterialPerCharge>Munitions par charge</VEF.Weapons.Stat_Thing_MaterialPerCharge>
+<!-- EN: {0} {1} per charge (total {2} charges) -->
+<VEF.Weapons.Stat_Thing_MaterialPerCharge_Value>{0} {1} par charge (total {2} charges)</VEF.Weapons.Stat_Thing_MaterialPerCharge_Value>
+<!-- EN: The amount of {0} per charge this ability needs to be recharged. -->
+<VEF.Weapons.Stat_Thing_MaterialPerCharge_Desc>La quantité de {0} par charge nécessaire pour recharger cette capacité.</VEF.Weapons.Stat_Thing_MaterialPerCharge_Desc>
+
+<!-- New Faction Spawning -->
+<!-- EN: New faction: {FactionName} -->
+<VanillaFactionsExpanded.FactionTitle>Nouvelle faction : {FactionName}</VanillaFactionsExpanded.FactionTitle>
+<!-- EN: This faction is added by {ModName} and not currently present in your game. -->
+<VanillaFactionsExpanded.ModInfo>Cette faction a été ajoutée par {ModName} et n'est actuellement pas présente dans votre jeu.</VanillaFactionsExpanded.ModInfo>
+<!-- EN: an unknown mod -->
+<VanillaFactionsExpanded.AnUnknownMod>mod inconnu</VanillaFactionsExpanded.AnUnknownMod>
+<!-- EN: This is a hidden faction and won't show up in your faction list. -->
+<VanillaFactionsExpanded.HiddenFactionInfo>Il s'agit d'une faction cachée qui n'apparaîtra pas dans votre liste de factions.</VanillaFactionsExpanded.HiddenFactionInfo>
+<!-- EN: It is marked as required by {ModName}. -->
+<VanillaFactionsExpanded.RequiredFactionInfo>Il est marqué comme requis par {ModName}.</VanillaFactionsExpanded.RequiredFactionInfo>
+<!-- EN: This faction is marked as non-spawning and you should probably just ignore it. -->
+<VanillaFactionsExpanded.NonSpawningFactionInfo>Cette faction est marquée comme non disponible et vous devriez probablement l'ignorer.</VanillaFactionsExpanded.NonSpawningFactionInfo>
+<!-- EN: Please select how to proceed: -->
+<VanillaFactionsExpanded.FactionSelectOption>Veuiller choisir comment procéder:</VanillaFactionsExpanded.FactionSelectOption>
+<!-- EN: Add the faction -->
+<VanillaFactionsExpanded.FactionButtonAdd>Ajouter la faction</VanillaFactionsExpanded.FactionButtonAdd>
+<!-- EN: Add the faction with settlements -->
+<VanillaFactionsExpanded.FactionButtonAddFull>Ajouter la faction avec ses colonies</VanillaFactionsExpanded.FactionButtonAddFull>
+<!-- EN: Do nothing -->
+<VanillaFactionsExpanded.FactionButtonSkip>Ne rien faire</VanillaFactionsExpanded.FactionButtonSkip>
+<!-- EN: Don't ask for this faction again -->
+<VanillaFactionsExpanded.FactionButtonIgnore>Ne plus demander cette faction</VanillaFactionsExpanded.FactionButtonIgnore>
+<!-- EN: Failed to add the faction. -->
+<VanillaFactionsExpanded.FactionMessageFailed>Impossible d'ajouter la faction.</VanillaFactionsExpanded.FactionMessageFailed>
+<!-- EN: Failed to create a faction with settlements. -->
+<VanillaFactionsExpanded.FactionMessageFailedFull>Impossible de créer une faction avec ses colonies.</VanillaFactionsExpanded.FactionMessageFailedFull>
+<!-- EN: Added {FactionName} with {Amount} settlements. -->
+<VanillaFactionsExpanded.FactionMessageSuccessFull>Ajout de {FactionName} avec ses colonies {Amount}.</VanillaFactionsExpanded.FactionMessageSuccessFull>
+<!-- EN: Added {FactionName}. -->
+<VanillaFactionsExpanded.FactionMessageSuccess>Ajouté {FactionName}.</VanillaFactionsExpanded.FactionMessageSuccess>
+<!-- EN: It is marked as required, and you must add it to the game. -->
+<VanillaFactionsExpanded.FactionDiscoveryRequired>Marqué comme obligatoire, vous devez l'ajouter au jeu.</VanillaFactionsExpanded.FactionDiscoveryRequired>
+<!-- EN: Failed to generate this faction. It is recommended to try again, but you can now skip adding this faction. Skipping may cause issues. -->
+<VanillaFactionsExpanded.FactionFailedMessage>La génération de cette faction a échoué. Il est recommandé de réessayer, mais il est possible d'ignorer l'ajout de cette faction. Le fait d'ignorer l'ajout de cette faction peut entraîner des problèmes.</VanillaFactionsExpanded.FactionFailedMessage>
+<!-- EN: {FACTION} cannot be disabled{REQUIRED_multiple ? , you need at least {REQUIRED} factions of that type. : .} -->
+<VanillaFactionsExpanded.FactionRequired>{FACTION} ne peut pas être désactivée{REQUIRED_multiple ? , vous avez besoin d'au moins {REQUIRED} factions de ce type : }.</VanillaFactionsExpanded.FactionRequired>
+<!-- EN: {REQUIRED_multiple ? It is recommended to have at least {REQUIRED} factions of {FACTION} type, but currently there's only {COUNT}. : It is recommended to enable {FACTION}.} -->
+<VanillaFactionsExpanded.FactionRecommended>{REQUIRED_multiple ? Il est recommandé d'avoir au moins {REQUIRED} factions de type {FACTION}, mais il n'y en a actuellement que {COUNT}. : Il est recommandé d'activer {FACTION}.}</VanillaFactionsExpanded.FactionRecommended>
+
+<!-- EN: Settlements to spawn (recommended are {0}): {1} -->
+<VanillaFactionsExpanded.FactionSettlementsToSpawn>Colonie à créer (recommandée {0}) : {1}</VanillaFactionsExpanded.FactionSettlementsToSpawn>
+<!-- EN: The minimum distance from player bases (recommended are {0}): {1} -->
+<VanillaFactionsExpanded.FactionMinDistance>Distance minimum du joueur (distance recommandée {0}) : {1}</VanillaFactionsExpanded.FactionMinDistance>
+<!-- EN: Spawn -->
+<VanillaFactionsExpanded.FactionButtonSpawn>Créer</VanillaFactionsExpanded.FactionButtonSpawn>
+<!-- EN: Cancel -->
+<VanillaFactionsExpanded.FactionButtonCancel>Annuler</VanillaFactionsExpanded.FactionButtonCancel>
+
+<!-- EN: Reinforcements -->
+<VSE.Reinforcements>Renforts</VSE.Reinforcements>
+<!-- EN: Seeing that your forces suffered losses, {FACTION_name} has decided to reinforce their raiding force -->
+<VSE.ReinforcementsDesc>Voyant que vos forces ont subi des pertes, {FACTION_name} a décidé d’appeler des renforts.</VSE.ReinforcementsDesc>
+<!-- EN: cost: {0} goodwill -->
+<VSE.CostGoodwill>coût : {0} relation</VSE.CostGoodwill>
+
+<!-- EN: Weapon warm-up -->
+<VWEL_ToggleHotshotLabel>Échauffement de l'arme</VWEL_ToggleHotshotLabel>
+<!-- EN: Shots fired when standing still warm-up the weapon allowing for increased firing speed. Overheating can lead to detonation. -->
+<VWEL_ToggleHotshotDesc>Les tirs effectués à l'arrêt échauffent l'arme, ce qui permet d'augmenter la vitesse de tir. La surchauffe peut entraîner une explosion.</VWEL_ToggleHotshotDesc>
+
+<!-- EN: Deep drill cannot be used with {0}. -->
+<VFE_DeepDrillNo>La foreuse profonde ne peut pas être utilisée avec {0}.</VFE_DeepDrillNo>
+
+<!-- EN: Teleport to {0} -->
+<VEF.TeleportTo>Téléportation vers {0}</VEF.TeleportTo>
+
+<!-- Lootboxes -->
+
+<!-- EN: Market value range (base) -->
+<VEF.TotalMarketValueRange>Fourchette de valeur (de base)</VEF.TotalMarketValueRange>
+<!-- EN: Total market value range (minimum and maximum) of the objects that can be found by opening this loot box. -->
+<VEF.TotalMarketValueRange_Desc>Fourchette totale de la valeur marchande (minimum et maximum) des objets pouvant être trouvés en ouvrant cette boîte.</VEF.TotalMarketValueRange_Desc>
+<!-- EN: Market value range (by quality) -->
+<VEF.TotalMarketValueRange_Quality>Fourchette de valeur (qualité)</VEF.TotalMarketValueRange_Quality>
+<!-- EN: Total market value range (minimum and maximum) of the objects that can be found by opening this loot box. Box quality has modified the base value by a factor of {0} -->
+<VEF.TotalMarketValueRange_Quality_Desc>Fourchette totale de la valeur marchande (minimum et maximum) des objets pouvant être trouvés en ouvrant cette boîte.\n\nLa qualité de cette boîte a modifié la valeur de base par un facteur de x{0}.</VEF.TotalMarketValueRange_Quality_Desc>
+
+<!-- Extractable plants -->
+<!-- EN: Extracted flower will die in {time} unless replanted. -->
+<VPE_MinifiedFlowerWillDieIn>La fleur déterrée mourra dans {time} à moins d'être replantée.</VPE_MinifiedFlowerWillDieIn>
+<!-- EN: Extract flower -->
+<VPE_ExtractFlower>Déraciner</VPE_ExtractFlower>
+<!-- EN: Extract this flower while keeping it alive, so that it can be replanted elsewhere. -->
+<VPE_ExtractFlower_Desc>Déracine cette fleur, sans l'abîmer, afin de la replanter ailleurs.</VPE_ExtractFlower_Desc>
+<!-- EN: Cancel extraction -->
+<VPE_CancelExtractFlower>Annuler</VPE_CancelExtractFlower>
+<!-- EN: Cancel extracting this flower. -->
+<VPE_CancelExtractFlower_Desc>Annule le déracinement de cette fleur.</VPE_CancelExtractFlower_Desc>
+<!-- EN: Replant -->
+<VPE_ReplantFlower>Replanter</VPE_ReplantFlower>
+<!-- EN: The flower is currently packaged up for storage and transport. Use this command to replant it in the new location. -->
+<VPE_ReplantFlower_Desc>Cette fleur est actuellement emballée pour le stockage et le transport. Utiliser cette commande pour la replanter dans un nouvel emplacement.</VPE_ReplantFlower_Desc>
+
+<!-- Blooming plants -->
+<!-- EN: Age: {0} -->
+<VPE_RealAge>Âge : {0}</VPE_RealAge>
+<!-- EN: Flower is blooming -->
+<VPE_FlowerIsBlooming>Fleurit</VPE_FlowerIsBlooming>
+<!-- EN: Beauty by age: +{0} -->
+<VPE_BeautyByAge>Beauté selon l'âge : +{0}</VPE_BeautyByAge>
+<!-- EN: Beauty by blooming: x{0} -->
+<VPE_BeautyByBloming>Beauté selon la floraison : x{0}</VPE_BeautyByBloming>
+<!-- EN: Beauty because of weeds: {0} -->
+<VPE_BeautyByWeeds>Beauté à cause des mauvaises herbes : {0}</VPE_BeautyByWeeds>
+<!-- EN: Leafless beauty: {0} -->
+<VPE_BeautyByLeafless>Beauté sans feuilles : {0}</VPE_BeautyByLeafless>
+<!-- EN: Leafless beauty -->
+<VPE_LeaflessBeauty>Beauté sans feuilles</VPE_LeaflessBeauty>
+<!-- EN: Blooming flowers are pretty ugly when leafless due to cold. They won't die just for being leafless, but their beauty will be greatly affected. -->
+<VPE_LeaflessBeauty_Desc>Les fleurs en pleine floraison sont plutôt laides lorsqu'elles sont dépourvues de feuilles à cause du froid. Elles ne mourront pas simplement parce qu'elles n'ont pas de feuilles, mais leur beauté en sera grandement affectée.</VPE_LeaflessBeauty_Desc>
+<!-- EN: Plant must be fully grown before you can add age to it -->
+<VPE_MustBeGrown>La plante doit être entièrement mature avant que vous puissiez lui ajouter de l’âge.</VPE_MustBeGrown>
+<!-- EN: Age beauty modifier -->
+<VPE_AgeBeautyModifier>Modificateur de beauté lié à l'âge</VPE_AgeBeautyModifier>
+<!-- EN: The beauty of this plant will increase by this amount for every year it is kept alive, up to a maximum of +{0}. -->
+<VPE_AgeBeautyModifier_Desc>La beauté de cette plante augmentera de cette valeur chaque année où elle restera en vie, jusqu'à un maximum de +{0}.</VPE_AgeBeautyModifier_Desc>
+<!-- EN: Bloom beauty modifier -->
+<VPE_BloomBeautyModifier>Modificateur de beauté de floraison</VPE_BloomBeautyModifier>
+<!-- EN: The beauty of this plant will be multiplied by this amount when in its blooming stage. -->
+<VPE_BloomBeautyModifier_Desc>La beauté de cette plante sera multipliée par cette valeur lorsqu’elle sera en période de floraison.</VPE_BloomBeautyModifier_Desc>
+<!-- EN: Blooming period -->
+<VPE_BloomingPeriod>Période de floraison</VPE_BloomingPeriod>
+<!-- EN: This flower will enter a blooming stage in this period, or the equivalent in days of the year in permanent summer / winter. -->
+<VPE_BloomingPeriod_Desc>Cette fleur entrera en période de floraison à cette période, ou à l'équivalent en nombre de jours de l'année dans un climat d'été ou d'hiver permanent.</VPE_BloomingPeriod_Desc>
+<!-- EN: Minimum bloom temperature -->
+<VPE_BloomTemperatureMin>Température minimale de floraison</VPE_BloomTemperatureMin>
+<!-- EN: The minimum temperature the plant will need to enter a blooming stage.\n\n{0} -->
+<VPE_BloomTemperatureMin_Desc>La température minimale nécessaire pour que la plante entre en phase de floraison.\n\n{0}</VPE_BloomTemperatureMin_Desc>
+<!-- EN: Maximum bloom temperature -->
+<VPE_BloomTemperatureMax>Température maximale de floraison</VPE_BloomTemperatureMax>
+<!-- EN: The maximum temperature the plant will need to be below to enter a blooming stage.\n\n{0} -->
+<VPE_BloomTemperatureMax_Desc>La température maximale à laquelle la plante doit se trouver pour entrer en phase de floraison.\n\n{0}</VPE_BloomTemperatureMax_Desc>
+<!-- EN: If the blooming stops due to low temperature, this flower can enter a blooming stage again if the conditions improve. -->
+<VPE_CanBloom>Si la floraison s'interrompt en raison d'une température trop basse, cette fleur peut recommencer sa floraison dès que les conditions s'améliorent.</VPE_CanBloom>
+<!-- EN: If the blooming stops due to low temperature, this flower won't be able to bloom again until next year! -->
+<VPE_CantBloom>Si la floraison s'arrête à cause d'une température trop basse, cette fleur ne pourra pas fleurir avant l'année prochaine !</VPE_CantBloom>
+<!-- EN: Deadly cold temperature -->
+<VPE_DeadlyColdTemperature>Température de froid mortelle</VPE_DeadlyColdTemperature>
+<!-- EN: Below this temperature, the plant will start dying. -->
+<VPE_DeadlyColdTemperature_Desc>En dessous de cette température, la plante commencera à dépérir.</VPE_DeadlyColdTemperature_Desc>
+<!-- EN: Temperature too low for blooming -->
+<VPE_TempTooLowForBlooming>Température trop basse pour la floraison</VPE_TempTooLowForBlooming>
+<!-- EN: Temperature too high for blooming -->
+<VPE_TempTooHighForBlooming>Température trop élevée pour la floraison</VPE_TempTooHighForBlooming>
+<!-- EN: Remove weeds -->
+<VPE_RemoveWeeds>Désherber</VPE_RemoveWeeds>
+<!-- EN: Remove the weeds that are negatively impacting this flower's beauty. -->
+<VPE_RemoveWeeds_Desc>Arrache les mauvaises herbes qui nuisent à la beauté de cette fleur.</VPE_RemoveWeeds_Desc>
+<!-- EN: Cancel weed removal -->
+<VPE_CancelWeedRemoval>Annuler</VPE_CancelWeedRemoval>
+<!-- EN: Cancel removing the weeds from this flower. -->
+<VPE_CancelWeedRemoval_Desc>Annule le désherbage de cette fleur.</VPE_CancelWeedRemoval_Desc>
+<!-- EN: Weeds: {PLANTDEF_labelPlural} -->
+<VEF_LetterLabelWeeds>Mauvaises herbes : {PLANTDEF_labelPlural}</VEF_LetterLabelWeeds>
+<!-- EN: Weeds have spread across your {PLANTDEF_labelPlural}, as well as other nearby blooming flowers, greatly affecting their beauty.\n\nYou can order your colonists to remove the weeds, though it is a time consuming process. -->
+<VEF_LetterWeeds>Des mauvaises herbes ont envahi vos {PLANTDEF_labelPlural}, ainsi que d'autres fleurs en floraison à proximité, ce qui nuit considérablement à leur beauté.\n\nVous pouvez ordonner à vos colons d'arracher les mauvaises herbes, mais c'est une tâche qui prend beaucoup de temps.</VEF_LetterWeeds>
+
+
+</LanguageData>

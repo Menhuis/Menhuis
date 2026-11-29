@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+<!-- Couch -->
+<!-- EN: Set patients -->
+<CommandThingSetPatientsLabel>Définir les patients</CommandThingSetPatientsLabel>
+<!-- EN: Assign this couch to specific colonists. If noone is assigned, everyone can use it. -->
+<CommandBedSetPatientsDesc>Affecte ce divan à des colons spécifiques. Si personne n'est affecté, tout le monde peut l'utiliser.</CommandBedSetPatientsDesc>
+<!-- EN: Requires a chair nearby to be usable. -->
+<NeedsChair>Nécessite une chaise à proximité pour être fonctionnelle.</NeedsChair>
+
+<!-- Patient -->
+<!-- EN: Being counseled. -->
+<ReceiveTherapyReport>Discute avec le thérapeute.</ReceiveTherapyReport>
+<!-- EN: Being counseled ({0}) -->
+<CounseledTooltip>Séance de thérapie ({0})</CounseledTooltip>
+
+
+</LanguageData>

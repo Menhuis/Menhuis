@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Quest_ValstraxHunt.questNameRules.rulesStrings>
+    <li>questName-&gt;Sky Render</li>
+  </GCF_Quest_ValstraxHunt.questNameRules.rulesStrings>
+  <GCF_Quest_ValstraxHunt.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Pub Manager:\nWell, darling, this one will be hairy with a capital H. Your target? It tears through the sky, leaving red trails, and all who see it relay tales of woe and misfortune. In short, it's a Valstrax. Don't let your guard down for a second.</li>
+  </GCF_Quest_ValstraxHunt.questDescriptionRules.rulesStrings>
+
+  <GCF_Quest_RuinedPinnacle.questNameRules.rulesStrings>
+    <li>questName-&gt;Ruined Pinnacle</li>
+  </GCF_Quest_RuinedPinnacle.questNameRules.rulesStrings>
+  <GCF_Quest_RuinedPinnacle.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Piercing high above the sea of clouds stand weathered stone ruins atop windswept crags: [site_label]. Far from the world below, the Argent Comet rests upon its lofty summit.</li>
+  </GCF_Quest_RuinedPinnacle.questDescriptionRules.rulesStrings>
+</LanguageData>

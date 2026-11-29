@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!-- EN: mint bill menu -->
+<MintBillMenu.label>menus projet Mint</MintBillMenu.label>
+<!-- EN: View all bills. -->
+<MintBillMenu.description>Voir tous les projets.</MintBillMenu.description>
+
+<!-- EN: mint designators -->
+<MintDesignators.label>désignateurs Mint</MintDesignators.label>
+<!-- EN: Quick select designators. -->
+<MintDesignators.description>Désignateurs à sélection rapide.</MintDesignators.description>
+
+<!-- EN: mint gear menu -->
+<MintGearMenu.label>Roue de Mint</MintGearMenu.label>
+<!-- EN: View all pawns gear. -->
+<MintGearMenu.description>Voir tous les équipements des colons.</MintGearMenu.description>
+
+<!-- EN: mint menus -->
+<MintMenus.label>menus Mint</MintMenus.label>
+<!-- EN: Search all buildings of all mods. -->
+<MintMenus.description>Rechercher tous les bâtiments de tous les mods.</MintMenus.description>
+
+<!-- EN: mint research -->
+<MintResearch.label>recherche Mint</MintResearch.label>
+<!-- EN: Search research projects. -->
+<MintResearch.description>Rechercher des projets de recherche.</MintResearch.description>
+
+
+</LanguageData>

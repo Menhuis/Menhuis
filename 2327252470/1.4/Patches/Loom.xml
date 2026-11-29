@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+ <Operation Class="PatchOperationFindMod">
+    <mods>
+	  <li>VGP Garden Fabrics</li>
+	  <li>VGP Garden Fabrics Simplified</li>
+    </mods>
+      <match Class="PatchOperationSequence">
+      <operations>
+		<li Class="PatchOperationAdd">					
+		  <xpath>Defs/RecipeDef[defName="MakePlasteelThread"]</xpath>
+	      <value>
+			<researchPrerequisite>VG_ClothI</researchPrerequisite>
+	      </value>
+		</li>
+		<li Class="PatchOperationAdd">					
+		  <xpath>Defs/ThingDef[defName="TableLoom" or defName="TableElecLoom"]/recipes</xpath>
+	      <value>
+			<li>VBY_HayclothRecipe</li>
+			<li>VBY_HayclothRecipeBulk</li>
+			<li MayRequire="dismarzero.VGP.VGPVegetableGarden">VBY_BambooFiberRecipe</li>
+			<li MayRequire="dismarzero.VGP.VGPVegetableGarden">VBY_BambooFiberRecipeBulk</li>
+	      </value>
+		</li>
+	   </operations>			
+      </match>
+  </Operation>
+
+</Patch>

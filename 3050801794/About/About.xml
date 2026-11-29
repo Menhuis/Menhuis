@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>More Faction Interaction (Continued) [Fr]</name>
+	<author>Joedox</author>
+	<supportedVersions>		
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>mlie.morefactioninteraction</packageId>
+			<displayName>More Faction Interaction (Continued)</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2379076640</steamWorkshopUrl>
+		</li>
+	</modDependencies>	
+	<packageId>Joedox.mlie.morefactioninteraction.Fr</packageId>
+	<description>
+&lt;size=18&gt;Traduction &lt;color=#3691FF&gt;fra&lt;/color&gt;&lt;color=#FFFFFF&gt;nça&lt;/color&gt;&lt;color=#E00000&gt;ise&lt;/color&gt; du mod :&lt;b&gt; More Faction Interaction (Continued) &lt;/b&gt; &lt;/size&gt;
+
+
+- Mis à jour tel quel, n'a pas été testé avec d'autres mods que ceux listés ci-dessous. Merci de nous signaler si un mod n'est pas compatible.
+- Augmentation de la valeur maximale du modificateur de temps pour l'interaction des factions à 10.
+- Ajout d'une option pour désactiver l'Exposition Annuelle car elle semble causer des problèmes à certains utilisateurs.
+
+- Fonctionne avec Dynamic Diplomacy (DD) et la série de factions 'Vanilla Expanded'. Merci Black Goat.
+- Il semble que cela fonctionne mieux lorsqu'il est chargé en bas de la liste des mods.
+
+Concernant l'obtention de trop de caravanes : (via Black Goat)
+"More Faction Interaction (MFI) augmente la probabilité d'arrivée des caravanes commerciales en fonction de la bonne volonté des factions. Cela fonctionne comme prévu, mais je soupçonne que cette fonctionnalité peut être aggravée de manière indésirable pour les joueurs qui utilisent beaucoup de mods de faction et/ou qui utilisent la Diplomatie Dynamique avec certains paramètres.
+
+Je recommande aux joueurs qui utilisent MFI + DD ou des mods de faction d'augmenter le curseur "Modificateur de temps des interactions entre les factions" dans le menu des paramètres du mod MFI de 1 à 3 et de désactiver les options "Allow Alliance" et "Allow permanent enemy factions to change relationships" pour DD."
+	</description>
+
+	<loadBefore>
+		<li></li>
+	</loadBefore>
+
+	<loadAfter>			
+		<li>mlie.morefactioninteraction</li>
+	</loadAfter>
+
+	<incompatibleWith>
+		<li></li>
+	</incompatibleWith>
+
+</ModMetaData>

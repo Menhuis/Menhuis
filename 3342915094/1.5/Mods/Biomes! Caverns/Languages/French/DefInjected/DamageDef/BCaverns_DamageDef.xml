@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: blood suck -->
+  <BMT_BloodSuck.label>TODO</BMT_BloodSuck.label>
+  <!-- EN: {0} has been bitten to death. -->
+  <BMT_BloodSuck.deathMessage>TODO</BMT_BloodSuck.deathMessage>
+  
+  <!-- EN: crystal bomb -->
+  <BMT_Crystalope_SharpBomb.label>TODO</BMT_Crystalope_SharpBomb.label>
+  <!-- EN: {0} has died in an explosion. -->
+  <BMT_Crystalope_SharpBomb.deathMessage>TODO</BMT_Crystalope_SharpBomb.deathMessage>
+  
+  <!-- EN: stunning spores -->
+  <BMT_StunningSpores.label>TODO</BMT_StunningSpores.label>
+  <!-- EN: {0} has been torn to death. -->
+  <BMT_StunningSpores.deathMessage>TODO</BMT_StunningSpores.deathMessage>
+  
+  <!-- EN: toxic spores -->
+  <BMT_ToxicSpores.label>TODO</BMT_ToxicSpores.label>
+  <!-- EN: {0} has been torn to death. -->
+  <BMT_ToxicSpores.deathMessage>TODO</BMT_ToxicSpores.deathMessage>
+  
+</LanguageData>

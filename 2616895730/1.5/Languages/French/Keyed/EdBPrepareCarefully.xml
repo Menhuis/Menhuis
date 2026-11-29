@@ -1,0 +1,310 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+      <!--AddParentChild-->
+<EdB.PC.AddParentChild.Header.AddParent>Ajouter un parent</EdB.PC.AddParentChild.Header.AddParent>
+<EdB.PC.AddParentChild.Error.ParentRequired>Vous devez sélectionner un parent</EdB.PC.AddParentChild.Error.ParentRequired>
+<EdB.PC.AddParentChild.Header.AddChild>Ajouter un enfant</EdB.PC.AddParentChild.Header.AddChild>
+<EdB.PC.AddParentChild.Error.ChildRequired>Vous devez sélectionner un enfant</EdB.PC.AddParentChild.Error.ChildRequired>
+<EdB.PC.AddParentChild.Header.SelectColonist>Sélectionner un colon</EdB.PC.AddParentChild.Header.SelectColonist>
+<EdB.PC.AddParentChild.Header.SelectWorldPawn>Sélectionner un autre personnage dans ce monde</EdB.PC.AddParentChild.Header.SelectWorldPawn>
+<EdB.PC.AddParentChild.Header.CreateTemporaryPawn>Créer un personnage temporaire reliant deux autres personnages</EdB.PC.AddParentChild.Header.CreateTemporaryPawn>
+<EdB.PC.AddParentChild.NewHiddenCharacter>Nouveau personnage temporaire</EdB.PC.AddParentChild.NewHiddenCharacter>
+<EdB.PC.AddParentChild.Temporary>Temporaire</EdB.PC.AddParentChild.Temporary>
+<EdB.PC.AddParentChild.Colony>Colonie</EdB.PC.AddParentChild.Colony>
+<EdB.PC.AddParentChild.World>Monde</EdB.PC.AddParentChild.World>
+
+      <!--AddRelationship-->
+<EdB.PC.AddRelationship.Header.Relationship>Sélectionner la relation</EdB.PC.AddRelationship.Header.Relationship>
+<EdB.PC.AddRelationship.Header.Source>Sélectionner un personnage</EdB.PC.AddRelationship.Header.Source>
+<EdB.PC.AddRelationship.Header.Target>Sélectionner un personnage cible</EdB.PC.AddRelationship.Header.Target>
+<EdB.PC.AddRelationship.Error.RelationshipRequired>Vous devez sélectionner une relation</EdB.PC.AddRelationship.Error.RelationshipRequired>
+<EdB.PC.AddRelationship.Error.SourceRequired>Vous devez sélectionner un personnage</EdB.PC.AddRelationship.Error.SourceRequired>
+<EdB.PC.AddRelationship.Error.TargetRequired>Vous devez sélectionner un personnage</EdB.PC.AddRelationship.Error.TargetRequired>
+
+      <!--Animals-->
+<EdB.PC.Animals.LabelWithGender>{0}, {1}</EdB.PC.Animals.LabelWithGender>
+<EdB.PC.Animals.LabelWithoutGender>{0}</EdB.PC.Animals.LabelWithoutGender>
+
+      <!--BodyParts-->
+<EdB.PC.BodyParts.WholeBody>Ensemble du corps</EdB.PC.BodyParts.WholeBody>
+
+      <!--Common-->
+<EdB.PC.Common.Add>Ajouter</EdB.PC.Common.Add>
+<EdB.PC.Common.Next>Suivant</EdB.PC.Common.Next>
+<EdB.PC.Common.NoOptionSelected>Aucun</EdB.PC.Common.NoOptionSelected>
+<EdB.PC.Common.NoOptionAvailable>Indisponible</EdB.PC.Common.NoOptionAvailable>
+<EdB.PC.Common.Cancel>Annuler</EdB.PC.Common.Cancel>
+<EdB.PC.Common.Close>Fermer</EdB.PC.Common.Close>
+<EdB.PC.Common.Confirm>Confirmer</EdB.PC.Common.Confirm>
+<EdB.PC.Common.Default>Défaut</EdB.PC.Common.Default>
+<EdB.PC.Common.Select>Ok</EdB.PC.Common.Select>
+
+      <!--Dialog-->
+<EdB.PC.Dialog.Abilities.Header>Sélectionner les capacités</EdB.PC.Dialog.Abilities.Header>
+<EdB.PC.Dialog.Abilties.PsycastLevelLabel>Niveau du psysort : {0}</EdB.PC.Dialog.Abilties.PsycastLevelLabel>
+
+<EdB.PC.Dialog.Backstory.Filter.Add>Ajouter filtre</EdB.PC.Dialog.Backstory.Filter.Add>
+<EdB.PC.Dialog.Backstory.Filter.NoDisabledWorkTypes>Aucun type de travail invalidé</EdB.PC.Dialog.Backstory.Filter.NoDisabledWorkTypes>
+<EdB.PC.Dialog.Backstory.Filter.NoSkillPenalties>Aucune pénalité de compétence</EdB.PC.Dialog.Backstory.Filter.NoSkillPenalties>
+<EdB.PC.Dialog.Backstory.Filter.SkillBonus>Bonus : {0} +{1}</EdB.PC.Dialog.Backstory.Filter.SkillBonus>
+<EdB.PC.Dialog.Backstory.Filter.SkillBonusFull>Bonus : {0}, +{1} ou mieux</EdB.PC.Dialog.Backstory.Filter.SkillBonusFull>
+<EdB.PC.Dialog.Backstory.Filter.MatchesFaction>Histoires de faction seulement</EdB.PC.Dialog.Backstory.Filter.MatchesFaction>
+
+<EdB.PC.Dialog.BodyPart.Header>Choisir une zone</EdB.PC.Dialog.BodyPart.Header>
+<EdB.PC.Dialog.BodyPart.Error.Required>Vous devez choisir une zone</EdB.PC.Dialog.BodyPart.Error.Required>
+
+<EdB.PC.Dialog.Faction.ChooseFaction>Choisir une faction</EdB.PC.Dialog.Faction.ChooseFaction>
+<EdB.PC.Dialog.Faction.LeaderFaction>Leader : {0}</EdB.PC.Dialog.Faction.LeaderFaction>
+<EdB.PC.Dialog.Faction.NumberedFaction>{1} : {0}</EdB.PC.Dialog.Faction.NumberedFaction>
+<EdB.PC.Dialog.Faction.Random>Aléatoire</EdB.PC.Dialog.Faction.Random>
+<EdB.PC.Dialog.Faction.RandomFaction>Aléatoire : {0}</EdB.PC.Dialog.Faction.RandomFaction>
+<EdB.PC.Dialog.Faction.SelectLeaderFaction>Faire de ce personnage le leader d'une faction</EdB.PC.Dialog.Faction.SelectLeaderFaction>
+<EdB.PC.Dialog.Faction.SelectRandomFaction>Placer ce personnage dans une faction aléatoirement</EdB.PC.Dialog.Faction.SelectRandomFaction>
+<EdB.PC.Dialog.Faction.SelectSpecificFaction>Choisir une faction spécifique pour ce personnage</EdB.PC.Dialog.Faction.SelectSpecificFaction>
+
+<EdB.PC.Dialog.FavoriteColor.Header>Choisir la couleur préférée</EdB.PC.Dialog.FavoriteColor.Header>
+
+<EdB.PC.Dialog.Implant.Alert>Vous avez sélectionné au moins un implant qui ne sera pas installé parce qu'il entre en conflit avec une autre sélection :\n{0}</EdB.PC.Dialog.Implant.Alert>
+<EdB.PC.Dialog.Implant.Alert.Item>- {0}, {1}</EdB.PC.Dialog.Implant.Alert.Item>
+<EdB.PC.Dialog.Implant.Button.Confirm>Appliquer</EdB.PC.Dialog.Implant.Button.Confirm>
+<EdB.PC.Dialog.Implant.Conflict>Cet implant ne peut pas être installé car il entre en conflit avec les éléments suivants :\n\n- {0}, {1}</EdB.PC.Dialog.Implant.Conflict>
+<EdB.PC.Dialog.Implant.Header>Sélectionner Implants et Bioniques</EdB.PC.Dialog.Implant.Header>
+<EdB.PC.Dialog.Implant.InstallImplantLabel>Implant {0}</EdB.PC.Dialog.Implant.InstallImplantLabel>
+<EdB.PC.Dialog.Implant.RequiredImplantMessage>Cet implant doit être ajouté car il est nécessaire à l'un des autres implants que vous avez sélectionnés.</EdB.PC.Dialog.Implant.RequiredImplantMessage>
+<EdB.PC.Dialog.Implant.LevelLabel>{0} :</EdB.PC.Dialog.Implant.LevelLabel>
+
+<EdB.PC.Dialog.Injury.Header>Sélectionner un état de santé</EdB.PC.Dialog.Injury.Header>
+<EdB.PC.Dialog.Injury.Error.Required>Vous devez sélectionner un état de santé</EdB.PC.Dialog.Injury.Error.Required>
+<EdB.PC.Dialog.Injury.OldInjury.Label>{0} ({1})</EdB.PC.Dialog.Injury.OldInjury.Label>
+
+<EdB.PC.Dialog.ManageApparel.AllLayers>Toutes les couches</EdB.PC.Dialog.ManageApparel.AllLayers>
+<EdB.PC.Dialog.ManageApparel.AddApparelButton>Ajouter</EdB.PC.Dialog.ManageApparel.AddApparelButton>
+<EdB.PC.Dialog.ManageApparel.UpdateApparelButton>Mettre à jour</EdB.PC.Dialog.ManageApparel.UpdateApparelButton>
+
+<EdB.PC.Dialog.PawnPreset.Button.Load>Charger</EdB.PC.Dialog.PawnPreset.Button.Load>
+<EdB.PC.Dialog.PawnPreset.Button.Save>Sauvegarder</EdB.PC.Dialog.PawnPreset.Button.Save>
+<EdB.PC.Dialog.PawnPreset.DeleteTooltip>Supprimer ce colon</EdB.PC.Dialog.PawnPreset.DeleteTooltip>
+<EdB.PC.Dialog.PawnPreset.ConfirmDelete>Êtes-vous sûr de vouloir supprimer ce colon ?</EdB.PC.Dialog.PawnPreset.ConfirmDelete>
+<EdB.PC.Dialog.PawnPreset.Loaded>Personnage chargé {0}</EdB.PC.Dialog.PawnPreset.Loaded>
+<EdB.PC.Dialog.PawnPreset.Error.Failed>Impossible de charger le personnage.  Vérifiez que tous les mods requis sont activés.</EdB.PC.Dialog.PawnPreset.Error.Failed>
+<EdB.PC.Dialog.PawnPreset.Error.PreAlpha13NotSupported>Les versions pre-alpha 13  de sauvegarde de colons ne sont pas pris en charge.</EdB.PC.Dialog.PawnPreset.Error.PreAlpha13NotSupported>
+
+<EdB.PC.Dialog.Preset.Button.Load>Charger</EdB.PC.Dialog.Preset.Button.Load>
+<EdB.PC.Dialog.Preset.Button.Save>Sauvegarder</EdB.PC.Dialog.Preset.Button.Save>
+<EdB.PC.Dialog.Preset.ConfirmDelete>Êtes-vous sûr de vouloir supprimer ce préréglage ?</EdB.PC.Dialog.Preset.ConfirmDelete>
+<EdB.PC.Dialog.Preset.DeleteTooltip>Supprimer ce préréglage</EdB.PC.Dialog.Preset.DeleteTooltip>
+<EdB.PC.Dialog.Preset.Error.EquipmentFailed>Impossible de charger l'équipement à partir du préréglage.</EdB.PC.Dialog.Preset.Error.EquipmentFailed>
+<EdB.PC.Dialog.Preset.Error.Failed>Impossible de charger les personnages à partir du préréglage. Vérifiez que tous les mods requis sont activés.</EdB.PC.Dialog.Preset.Error.Failed>
+<EdB.PC.Dialog.Preset.Error.PartialSaveFailure>Il y a eu des problèmes pour sauvegarder le préréglage. Certaines personnalisations n'ont pas été incluses.</EdB.PC.Dialog.Preset.Error.PartialSaveFailure>
+<EdB.PC.Dialog.Preset.Error.PreAlpha13NotSupported>Les versions pre-alpha 13  de préréglages ne sont pas pris en charge.</EdB.PC.Dialog.Preset.Error.PreAlpha13NotSupported>
+<EdB.PC.Dialog.Preset.Error.RelationshipFailed>Impossible de charger une relation personnalisée à partir du préréglage.</EdB.PC.Dialog.Preset.Error.RelationshipFailed>
+<EdB.PC.Dialog.Preset.Error.SaveFailed>Il y a eu un problème lors de la sauvegarde.  Il se peut que vous ne puissiez pas charger le préréglage.</EdB.PC.Dialog.Preset.Error.SaveFailed>
+<EdB.PC.Dialog.Preset.Error.ThingDefFailed>Impossible de charger complètement le préréglage. Vérifiez que tous les mods requis sont activés.</EdB.PC.Dialog.Preset.Error.ThingDefFailed>
+<EdB.PC.Dialog.Preset.Error.NoCharacter>Impossible de charger le personnage sauvegardé. Vérifiez que tous les mods requis sont activés.</EdB.PC.Dialog.Preset.Error.NoCharacter>
+<EdB.PC.Dialog.Preset.Error.FailedToLoad>Échec du chargement du préréglage {0}</EdB.PC.Dialog.Preset.Error.FailedToLoad>
+<EdB.PC.Dialog.Preset.Loaded>Préréglage chargé : {0}</EdB.PC.Dialog.Preset.Loaded>
+
+<EdB.PC.Dialog.Severity.Header>Sélectionner un niveau de gravité</EdB.PC.Dialog.Severity.Header>
+<EdB.PC.Dialog.Severity.Error.Required>Vous devez sélectionner un niveau de gravité</EdB.PC.Dialog.Severity.Error.Required>
+<EdB.PC.Dialog.Severity.OldInjury.Label.2>Dégâts 2</EdB.PC.Dialog.Severity.OldInjury.Label.2>
+<EdB.PC.Dialog.Severity.OldInjury.Label.3>Dégâts 3</EdB.PC.Dialog.Severity.OldInjury.Label.3>
+<EdB.PC.Dialog.Severity.OldInjury.Label.4>Dégâts 4</EdB.PC.Dialog.Severity.OldInjury.Label.4>
+<EdB.PC.Dialog.Severity.OldInjury.Label.5>Dégâts 5</EdB.PC.Dialog.Severity.OldInjury.Label.5>
+<EdB.PC.Dialog.Severity.OldInjury.Label.6>Dégâts 6</EdB.PC.Dialog.Severity.OldInjury.Label.6>
+<EdB.PC.Dialog.Severity.Stage.Label.>{0} {1}</EdB.PC.Dialog.Severity.Stage.Label.>
+
+<EdB.PC.Dialog.Titles.Header>Ajouter un titre</EdB.PC.Dialog.Titles.Header>
+
+<EdB.PC.Dialog.UnrecoverableError.Header>Erreur irrécupérable</EdB.PC.Dialog.UnrecoverableError.Header>
+<EdB.PC.Dialog.UnrecoverableError.Message>Quelque chose a mal tourné, et Prepare Carefully n'a pas pu s'en remettre. Le message d'erreur suivant peut aider à identifier le problème:\n\n"{0}"</EdB.PC.Dialog.UnrecoverableError.Message>
+
+      <!--Equipment-->
+<EdB.PC.Equipment.AnimalLabel>{0} {1}</EdB.PC.Equipment.AnimalLabel>
+<EdB.PC.Equipment.DefaultOption>Par défaut</EdB.PC.Equipment.DefaultOption>
+<EdB.PC.Equipment.Type.Animals>Animaux</EdB.PC.Equipment.Type.Animals>
+<EdB.PC.Equipment.Type.Apparel>Vêtements</EdB.PC.Equipment.Type.Apparel>
+<EdB.PC.Equipment.Type.Buildings>Meubles</EdB.PC.Equipment.Type.Buildings>
+<EdB.PC.Equipment.Type.Food>Aliments</EdB.PC.Equipment.Type.Food>
+<EdB.PC.Equipment.Type.Mechs>Mécanoïdes</EdB.PC.Equipment.Type.Mechs>
+<EdB.PC.Equipment.Type.Medical>Eqp. Médical</EdB.PC.Equipment.Type.Medical>
+<EdB.PC.Equipment.Type.Resources>Ressources</EdB.PC.Equipment.Type.Resources>
+<EdB.PC.Equipment.Type.Weapons>Armes</EdB.PC.Equipment.Type.Weapons>
+<EdB.PC.Equipment.LoadingProgress.Initializing>Initialisation...</EdB.PC.Equipment.LoadingProgress.Initializing>
+<EdB.PC.Equipment.LoadingProgress.StuffDefs>Traitement des materiels...</EdB.PC.Equipment.LoadingProgress.StuffDefs>
+<EdB.PC.Equipment.LoadingProgress.ThingDefs>Traitement des objets...</EdB.PC.Equipment.LoadingProgress.ThingDefs>
+<EdB.PC.Equipment.LoadingProgress.Finished>Fin</EdB.PC.Equipment.LoadingProgress.Finished>
+<EdB.PC.Equipment.SelectedEquipment.OverseenChanceLabel>{0} : {1}%</EdB.PC.Equipment.SelectedEquipment.OverseenChanceLabel>
+<EdB.PC.Equipment.SelectedEquipment.SpawnType.SpawnsWith>Commencer avec</EdB.PC.Equipment.SelectedEquipment.SpawnType.SpawnsWith>
+<EdB.PC.Equipment.SelectedEquipment.SpawnType.SpawnsNear>Commencer proche</EdB.PC.Equipment.SelectedEquipment.SpawnType.SpawnsNear>
+<EdB.PC.Equipment.SelectedEquipment.SpawnType.Possession>Possessions - {0}</EdB.PC.Equipment.SelectedEquipment.SpawnType.Possession>
+<EdB.PC.Equipment.SelectedEquipment.SpawnType.Animal>Animaux</EdB.PC.Equipment.SelectedEquipment.SpawnType.Animal>
+<EdB.PC.Equipment.SelectedEquipment.SpawnType.Mech>Mécanoïdes</EdB.PC.Equipment.SelectedEquipment.SpawnType.Mech>
+<EdB.PC.Equipment.AvailableEquipment.AllCategoriesOption>Toutes les catégories</EdB.PC.Equipment.AvailableEquipment.AllCategoriesOption>
+<EdB.PC.Equipment.AvailableEquipment.AllModsOption>Tous les Mods</EdB.PC.Equipment.AvailableEquipment.AllModsOption>
+<EdB.PC.Equipment.AvailableEquipment.CostLabelAndValue>Coût : {0}</EdB.PC.Equipment.AvailableEquipment.CostLabelAndValue>
+<EdB.PC.Equipment.AvailableEquipment.DefaultSpawnTypeOption>Par défaut</EdB.PC.Equipment.AvailableEquipment.DefaultSpawnTypeOption>
+<EdB.PC.Equipment.AvailableEquipment.DefaultStyleOption>Par défaut</EdB.PC.Equipment.AvailableEquipment.DefaultStyleOption>
+<EdB.PC.Equipment.AvailableEquipment.GenderLabel>Sexe :</EdB.PC.Equipment.AvailableEquipment.GenderLabel>
+<EdB.PC.Equipment.AvailableEquipment.HitPointsLabel>Points de vie :</EdB.PC.Equipment.AvailableEquipment.HitPointsLabel>
+<EdB.PC.Equipment.AvailableEquipment.MaterialLabel>Matériau :</EdB.PC.Equipment.AvailableEquipment.MaterialLabel>
+<EdB.PC.Equipment.AvailableEquipment.MechCategoryLabel>Mécanoïdes</EdB.PC.Equipment.AvailableEquipment.MechCategoryLabel>
+<EdB.PC.Equipment.AvailableEquipment.QualityLabel>Qualité :</EdB.PC.Equipment.AvailableEquipment.QualityLabel>
+<EdB.PC.Equipment.AvailableEquipment.OverseenChanceLabel>{0} :</EdB.PC.Equipment.AvailableEquipment.OverseenChanceLabel>
+<EdB.PC.Equipment.AvailableEquipment.RandomAnimalLabel>Animal aléatoire</EdB.PC.Equipment.AvailableEquipment.RandomAnimalLabel>
+<EdB.PC.Equipment.AvailableEquipment.RandomMechLabel>Mécanoïde aléatoire</EdB.PC.Equipment.AvailableEquipment.RandomMechLabel>
+<EdB.PC.Equipment.AvailableEquipment.SpawnTypeLabel>Apparition :</EdB.PC.Equipment.AvailableEquipment.SpawnTypeLabel>
+<EdB.PC.Equipment.AvailableEquipment.StyleLabel>Style :</EdB.PC.Equipment.AvailableEquipment.StyleLabel>
+
+      <!--Error-->
+<EdB.PC.Error.GameVersion>Prepare Carefully n'a pas réussi à s'initialiser.\n\nCela peut être dû au fait que vous utilisez une version de RimWorld plus ancienne que celle requise.\n\nVous utilisez la version {0} du jeu. Prepare Carefully exige que vous utilisiez au moins la version {1}.\n\nVeuillez effectuer une mise à jour vers la version minimale requise ou une version plus récente pour voir si cela résout votre problème.\n</EdB.PC.Error.GameVersion>
+<EdB.PC.Error.NotEnoughPoints>Vous avez utilisé trop de points.</EdB.PC.Error.NotEnoughPoints>
+<EdB.PC.Error.NotEnoughColonists1>Vous devez avoir au moins un colon.</EdB.PC.Error.NotEnoughColonists1>
+<EdB.PC.Error.NotEnoughColonists>Vous devez avoir au moins {0} colons.</EdB.PC.Error.NotEnoughColonists>
+<EdB.PC.AddRelationship.Compatibility>Score de compatibilité : {0}</EdB.PC.AddRelationship.Compatibility>
+<EdB.PC.AddRelationship.UnknownCompatibility>Inconnu</EdB.PC.AddRelationship.UnknownCompatibility>
+
+<EdB.PC.Error.Initialization>Prepare Carefully n'a pas pu s'initialiser.\n\nC'est généralement dû à une incompatibilité de Prepare Carefully et d'un autre mod, ou un bug dans Prepare Carefully.\n\nAvant de signaler une erreur, veuillez essayer de déterminer quel mod pourrait être à l'origine du problème.  Si vous avez beaucoup de mods, vous pouvez utiliser une approche "diviser pour régner" pour désactiver les mods jusqu'à ce que vous trouviez celui qui déclenche le problème.</EdB.PC.Error.Initialization>
+
+      <!--Pawn-->
+<EdB.PC.Pawn.AgeWithChronological>{0} ({1})</EdB.PC.Pawn.AgeWithChronological>
+<EdB.PC.Pawn.AgeWithoutChronological>{0}</EdB.PC.Pawn.AgeWithoutChronological>
+<EdB.PC.Pawn.BodyType.Average>Normal</EdB.PC.Pawn.BodyType.Average>
+<EdB.PC.Pawn.BodyType.Heavyset>Gros</EdB.PC.Pawn.BodyType.Heavyset>
+<EdB.PC.Pawn.BodyType.Hulking>Musclé</EdB.PC.Pawn.BodyType.Hulking>
+<EdB.PC.Pawn.BodyType.Oval>Rond</EdB.PC.Pawn.BodyType.Oval>
+<EdB.PC.Pawn.BodyType.Thin>Mince</EdB.PC.Pawn.BodyType.Thin>
+<EdB.PC.Pawn.BodyType.Unnamed>Inconnu</EdB.PC.Pawn.BodyType.Unnamed>
+<EdB.PC.Pawn.HiddenPawnDescriptionWithGender>{0}, {1}</EdB.PC.Pawn.HiddenPawnDescriptionWithGender>
+<EdB.PC.Pawn.HiddenPawnDescriptionNoGender>{0}</EdB.PC.Pawn.HiddenPawnDescriptionNoGender>
+<EdB.PC.Pawn.HiddenPawnNameFull>Caché {0}</EdB.PC.Pawn.HiddenPawnNameFull>
+<EdB.PC.Pawn.HiddenPawnNameShort>Caché {0}</EdB.PC.Pawn.HiddenPawnNameShort>
+<EdB.PC.Pawn.HiddenPawnProfession>Inconnu</EdB.PC.Pawn.HiddenPawnProfession>
+<EdB.PC.Pawn.PawnDescriptionWithGender>{0}, {1}, âge {2}</EdB.PC.Pawn.PawnDescriptionWithGender>
+<EdB.PC.Pawn.PawnDescriptionNoGender>{0}, âge {1}</EdB.PC.Pawn.PawnDescriptionNoGender>
+<EdB.PC.Pawn.PawnLayer.Accessory>Accessoire</EdB.PC.Pawn.PawnLayer.Accessory>
+<EdB.PC.Pawn.PawnLayer.AlienAddonOption>Option {0}</EdB.PC.Pawn.PawnLayer.AlienAddonOption>
+<EdB.PC.Pawn.PawnLayer.BodyType>Type de corps</EdB.PC.Pawn.PawnLayer.BodyType>
+<EdB.PC.Pawn.PawnLayer.BottomClothingLayer>Vêtement : Peau</EdB.PC.Pawn.PawnLayer.BottomClothingLayer>
+<EdB.PC.Pawn.PawnLayer.Hair>Cheveux</EdB.PC.Pawn.PawnLayer.Hair>
+<EdB.PC.Pawn.PawnLayer.Hat>Chapeau</EdB.PC.Pawn.PawnLayer.Hat>
+<EdB.PC.Pawn.PawnLayer.HeadType>Forme du visage</EdB.PC.Pawn.PawnLayer.HeadType>
+<EdB.PC.Pawn.PawnLayer.MiddleClothingLayer>Vêtement : Milieu</EdB.PC.Pawn.PawnLayer.MiddleClothingLayer>
+<EdB.PC.Pawn.PawnLayer.Pants>Pantalon</EdB.PC.Pawn.PawnLayer.Pants>
+<EdB.PC.Pawn.PawnLayer.TopClothingLayer>Vêtement : Extérieur</EdB.PC.Pawn.PawnLayer.TopClothingLayer>
+<EdB.PC.Pawn.PawnLayer.Beard>Barbe</EdB.PC.Pawn.PawnLayer.Beard>
+<EdB.PC.Pawn.PawnLayer.BodyTattoo>Tatouage : Corps</EdB.PC.Pawn.PawnLayer.BodyTattoo>
+<EdB.PC.Pawn.PawnLayer.EyeCovering>Cache-œil</EdB.PC.Pawn.PawnLayer.EyeCovering>
+<EdB.PC.Pawn.PawnLayer.FaceTattoo>Tatouage : Visage</EdB.PC.Pawn.PawnLayer.FaceTattoo>
+<EdB.PC.Pawn.TemporaryPawnNameFull>Temporaire {0}</EdB.PC.Pawn.TemporaryPawnNameFull>
+<EdB.PC.Pawn.TemporaryPawnNameShort>Temp {0}</EdB.PC.Pawn.TemporaryPawnNameShort>
+
+      <!--Page-->
+<EdB.PC.Page.Button.LoadPreset>Charger réglage</EdB.PC.Page.Button.LoadPreset>
+<EdB.PC.Page.Button.PrepareCarefully>Préparez-Vous !</EdB.PC.Page.Button.PrepareCarefully>
+<EdB.PC.Page.Button.SavePreset>Sauver réglage</EdB.PC.Page.Button.SavePreset>
+<EdB.PC.Page.ConfirmExit>Êtes-vous sûr de ne pas vouloir utiliser Prepare Carefully ?  Tous les changements que vous avez effectués seront perdus.</EdB.PC.Page.ConfirmExit>
+<EdB.PC.Page.ConfirmStart>Êtes-vous sûr d'avoir terminé vos personnalisations ?  Confirmez si vous êtes prêt à commencer !</EdB.PC.Page.ConfirmStart>
+<EdB.PC.Page.Points.CostSummary.Total>Total dépensé : {0}</EdB.PC.Page.Points.CostSummary.Total>
+<EdB.PC.Page.Points.CostSummary.Equipment>Équipement : {0}</EdB.PC.Page.Points.CostSummary.Equipment>
+<EdB.PC.Page.Points.CostSummary.Apparel>Vêtements : {0}</EdB.PC.Page.Points.CostSummary.Apparel>
+<EdB.PC.Page.Points.CostSummary.Colonist>{0} : {1}</EdB.PC.Page.Points.CostSummary.Colonist>
+<EdB.PC.Page.Points.CostSummary.Implants>Implants : {0}</EdB.PC.Page.Points.CostSummary.Implants>
+<EdB.PC.Page.Points.CostSummary.Possessions>Possessions : {0}</EdB.PC.Page.Points.CostSummary.Possessions>
+<EdB.PC.Page.Points.DisablePoints>Désactiver la limite des points</EdB.PC.Page.Points.DisablePoints>
+<EdB.PC.Page.Points.NotEnoughPoints>Vous avez utilisé trop de points.</EdB.PC.Page.Points.NotEnoughPoints>
+<EdB.PC.Page.Points.Remaining>Points restants : {0}</EdB.PC.Page.Points.Remaining>
+<EdB.PC.Page.Points.ScenarioPoints>Les colons de départ et les ressources générées au hasard pour ce scénario valent {0} points.</EdB.PC.Page.Points.ScenarioPoints>
+<EdB.PC.Page.Points.Spent>Points dépensés : {0}</EdB.PC.Page.Points.Spent>
+<EdB.PC.Page.Points.Unlimited>Illimité</EdB.PC.Page.Points.Unlimited>
+<EdB.PC.Page.Points.UsePoints>Activer la limite des points</EdB.PC.Page.Points.UsePoints>
+<EdB.PC.Page.Points.UsePoints.Tip>Activez les limites de points si vous voulez maintenir un départ équilibré en payant les compétences, les colons supplémentaires et l'équipement à partir d'un nombre fixe de points disponibles.  Vos points de départ correspondront au coût en points des personnages et des ressources qui ont été générés au hasard pour le scénario choisi.\n\nDésactivez les limites de points pour préparer vos colons de départ sans aucune limite.</EdB.PC.Page.Points.UsePoints.Tip>
+<EdB.PC.Page.Title>Prepare Carefully </EdB.PC.Page.Title>
+
+      <!--Panel-->
+<EdB.PC.Panel.Abilities.None>Aucune capacité</EdB.PC.Panel.Abilities.None>
+
+<EdB.PC.Panel.Age.Header>Âge :</EdB.PC.Panel.Age.Header>
+<EdB.PC.Panel.Age.Label.BiologicalAge>Biologique</EdB.PC.Panel.Age.Label.BiologicalAge>
+<EdB.PC.Panel.Age.Label.ChronologicalAge>Chronologique</EdB.PC.Panel.Age.Label.ChronologicalAge>
+<EdB.PC.Panel.Age.Label.Years>Années</EdB.PC.Panel.Age.Label.Years>
+<EdB.PC.Panel.Age.Label.Days>Jours</EdB.PC.Panel.Age.Label.Days>
+<EdB.PC.Panel.Age.Biological>Âge biologique</EdB.PC.Panel.Age.Biological>
+<EdB.PC.Panel.Age.Chronological>Âge chronologique</EdB.PC.Panel.Age.Chronological>
+
+<EdB.PC.Panel.Apparel.ApparelLocked>Ce personnage ne peut pas porter de vêtements.</EdB.PC.Panel.Apparel.ApparelLocked>
+
+<EdB.PC.Panel.Appearance.ApparelConflict.Description>Impossible de porter la sélection {0} avec les vêtements suivants :</EdB.PC.Panel.Appearance.ApparelConflict.Description>
+<EdB.PC.Panel.Appearance.ApparelConflict.LineItem> - {0}</EdB.PC.Panel.Appearance.ApparelConflict.LineItem>
+<EdB.PC.Panel.Appearance.NoneSelected>Aucun</EdB.PC.Panel.Appearance.NoneSelected>
+<EdB.PC.Panel.Appearance.WorldPawnAlert>Le jeu va souvent "revêtir" les personnages dans ce monde, en leur donnant de nouveaux vêtements et équipements avant de les faire apparaître sur la carte. Si vous sélectionnez une option de vêtement personnalisé, ces personnalisations seront probablement perdues si vous rencontrez éventuellement le personnage.\n\nCe n'est pas le cas des chefs de faction. Si vous faites de ce personnage un chef de faction, vos vêtements personnalisés seront préservés.</EdB.PC.Panel.Appearance.WorldPawnAlert>
+
+<EdB.PC.Panel.AvailableEquipment.AddButtonLabel>Ajouter</EdB.PC.Panel.AvailableEquipment.AddButtonLabel>
+<EdB.PC.Panel.AvailableEquipment.Add>Ajouter équipement</EdB.PC.Panel.AvailableEquipment.Add>
+<EdB.PC.Panel.AvailableEquipment.Materials.All>Tous les matériaux</EdB.PC.Panel.AvailableEquipment.Materials.All>
+<EdB.PC.Panel.AvailableEquipment.Materials.None>Aucun matériau</EdB.PC.Panel.AvailableEquipment.Materials.None>
+
+<EdB.PC.Panel.Backstory.FavoriteColorLabel>Couleur favorite :</EdB.PC.Panel.Backstory.FavoriteColorLabel>
+
+<EdB.PC.Panel.ColonyPawnList.Title>Colonie</EdB.PC.Panel.ColonyPawnList.Title>
+
+<EdB.PC.Panel.Health.Error.MustSelectBodyPart>Vous devez sélectionner une zone</EdB.PC.Panel.Health.Error.MustSelectBodyPart>
+<EdB.PC.Panel.Health.Error.MustSelectImplant>Vous devez sélectionner une procédure d'implant</EdB.PC.Panel.Health.Error.MustSelectImplant>
+<EdB.PC.Panel.Health.Error.MustSelectOption>Vous devez sélectionner une option</EdB.PC.Panel.Health.Error.MustSelectOption>
+<EdB.PC.Panel.Health.Error.MustSelectSeverity>Vous devez sélectionner un niveau de gravité</EdB.PC.Panel.Health.Error.MustSelectSeverity>
+<EdB.PC.Panel.Health.HediffTypeInjury>Ajouter une blessure ou un problème de santé</EdB.PC.Panel.Health.HediffTypeInjury>
+<EdB.PC.Panel.Health.HediffTypeImplant>Gérer les implants et bioniques</EdB.PC.Panel.Health.HediffTypeImplant>
+<EdB.PC.Panel.Health.InjuryLabel.Stage>{0}, {1}</EdB.PC.Panel.Health.InjuryLabel.Stage>
+<EdB.PC.Panel.Health.InjuryLabel.Severity>{0}</EdB.PC.Panel.Health.InjuryLabel.Severity>
+<EdB.PC.Panel.Health.None>Pas de blessure, de problème de santé ou d'implants</EdB.PC.Panel.Health.None>
+<EdB.PC.Panel.Health.SelectBodyPart>Sélectionner une zone</EdB.PC.Panel.Health.SelectBodyPart>
+<EdB.PC.Panel.Health.SelectSeverity>Sélectionner un degré de gravité</EdB.PC.Panel.Health.SelectSeverity>
+<!--EdB.PC.Panel.Health.PartWithInjury>{0}: &lt;color={2}&gt;{1}&lt;/color&gt;</EdB.PC.Panel.Health.PartWithInjury-->
+
+<EdB.PC.Panel.Incapable.None>Aucun</EdB.PC.Panel.Incapable.None>
+<EdB.PC.Panel.Incapable.Warning>Aucun de vos personnages n'est capable des types de travail suivants, considérés comme requis dans le jeu de base.\n\n{0}\n\nVous pouvez jouer le jeu avec vos colons tels qu'ils sont, mais il vous sera demandé de confirmer avant de commencer le scénario.</EdB.PC.Panel.Incapable.Warning>
+<EdB.PC.Panel.Incapable.WarningItem> - {0}</EdB.PC.Panel.Incapable.WarningItem>
+
+<EdB.PC.Panel.LoadSave.Load>Charger...</EdB.PC.Panel.LoadSave.Load>
+<EdB.PC.Panel.LoadSave.Save>Sauvegarder...</EdB.PC.Panel.LoadSave.Save>
+
+<EdB.PC.Panel.PawnList.Delete.Confirm>Êtes-vous sûr de vouloir supprimer ce personnage ?</EdB.PC.Panel.PawnList.Delete.Confirm>
+<EdB.PC.Panel.PawnList.Error.MustSelectFaction>Il faut choisir une faction</EdB.PC.Panel.PawnList.Error.MustSelectFaction>
+<EdB.PC.Panel.PawnList.SelectFaction>Sélectionner à partir d'un modèle de faction</EdB.PC.Panel.PawnList.SelectFaction>
+<EdB.PC.Panel.PawnList.Error.FactionPawnFailed>Il y a eu une erreur inattendue en essayant de créer le nouveau personnage</EdB.PC.Panel.PawnList.Error.FactionPawnFailed>
+<EdB.PC.Panel.PawnList.PawnCount>({0})</EdB.PC.Panel.PawnList.PawnCount>
+<EdB.PC.Panel.PawnList.Add>Ajouter...</EdB.PC.Panel.PawnList.Add>
+<EdB.PC.Panel.PawnList.Load>Charger...</EdB.PC.Panel.PawnList.Load>
+
+<EdB.PC.Panel.Randomize.Tip.DevelopmentalStage>{0}\nCliquer sur les dés pour générer un colon dans la fourchette d'âge de cette étape de croissance.</EdB.PC.Panel.Randomize.Tip.DevelopmentalStage>
+<EdB.PC.Panel.Randomize.Tip.Xenotype>{0}\nCliquer sur les dés pour générer un colon avec ce xénotype.</EdB.PC.Panel.Randomize.Tip.Xenotype>
+
+<EdB.PC.Panel.RelationshipsOther.Title>Autres relations</EdB.PC.Panel.RelationshipsOther.Title>
+
+<EdB.PC.Panel.RelationshipsParentChild.Title>Relations parent, enfant et entre frères et sœurs</EdB.PC.Panel.RelationshipsParentChild.Title>
+
+<EdB.PC.Panel.SelectedEquipment.Remove>Enlever équipement</EdB.PC.Panel.SelectedEquipment.Remove>
+
+<EdB.PC.Panel.Skills.ResetTip>Rétablir toutes les compétences et les passions à leurs valeurs d'origine.</EdB.PC.Panel.Skills.ResetTip>
+<EdB.PC.Panel.Skills.ClearTip>Mettre toutes les compétences et les passions à leur niveau le plus bas possible.</EdB.PC.Panel.Skills.ClearTip>
+
+<EdB.PC.Panel.Titles.Header>Titres</EdB.PC.Panel.Titles.Header>
+<EdB.PC.Panel.Titles.None>Aucun titre</EdB.PC.Panel.Titles.None>
+
+<EdB.PC.Panel.Traits.None>Aucun trait</EdB.PC.Panel.Traits.None>
+<!--EdB.PC.Panel.Traits.Warning.TooManyTraits>Normalement, le maximum est de trois traits de caractère par personnage. Vous pouvez en ajouter d'autres ici, mais il se peut que ces traits ne s'affichent pas correctement dans tous les écrans d'information des personnages du jeu.</EdB.PC.Panel.Traits.Warning.TooManyTraits-->
+<EdB.PC.Panel.Traits.Tip.Conflict>{0}\n\nConflits avec :\n{1}</EdB.PC.Panel.Traits.Tip.Conflict>
+<EdB.PC.Panel.Traits.Tip.Conflict.List.1> - {0}</EdB.PC.Panel.Traits.Tip.Conflict.List.1>
+<EdB.PC.Panel.Traits.Tip.Conflict.List.2> - {0}\n - {1}</EdB.PC.Panel.Traits.Tip.Conflict.List.2>
+<EdB.PC.Panel.Traits.Tip.Conflict.List.Many> - {0}\n{1}</EdB.PC.Panel.Traits.Tip.Conflict.List.Many>
+<EdB.PC.Panel.Traits.Tip.Conflict.List.Last> - {0}\n - {1}</EdB.PC.Panel.Traits.Tip.Conflict.List.Last>
+
+<EdB.PC.Panel.WorldPawnList.Title>Monde</EdB.PC.Panel.WorldPawnList.Title>
+
+      <!--TabView-->
+<EdB.PC.TabView.Animals.Title>Animaux</EdB.PC.TabView.Animals.Title>
+<EdB.PC.TabView.Equipment.Title>Équipement</EdB.PC.TabView.Equipment.Title>
+<EdB.PC.TabView.Pawns.Title>Personnages</EdB.PC.TabView.Pawns.Title>
+<EdB.PC.TabView.Relationships.Title>Relations</EdB.PC.TabView.Relationships.Title>
+
+</LanguageData>

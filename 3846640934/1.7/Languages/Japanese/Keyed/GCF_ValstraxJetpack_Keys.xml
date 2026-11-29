@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_ValstraxJetpack_FailEmpty>龍気噴射パックの化合燃料が不足しています（離陸には最低 {0} 必要です）。</GCF_ValstraxJetpack_FailEmpty>
+  <GCF_ValstraxJetpack_FailJumpFuel>化合燃料不足：龍気ジェット跳躍には化合燃料が {0} 必要です（残り {1}）。</GCF_ValstraxJetpack_FailJumpFuel>
+  <GCF_ValstraxJetpack_FailThickRoof>厚い岩盤の下では離陸できない。</GCF_ValstraxJetpack_FailThickRoof>
+  <GCF_ValstraxJetpack_FailSameTile>現在地と同じタイルへは長距離飛行できません。</GCF_ValstraxJetpack_FailSameTile>
+  <GCF_ValstraxJetpack_BeyondRange>現在の燃料による航続距離を超えています（最大 {0} タイル）</GCF_ValstraxJetpack_BeyondRange>
+  <GCF_ValstraxJetpack_TargetReadout>距離 {0} タイル（消費 {1} / 残り {2} 化合燃料）</GCF_ValstraxJetpack_TargetReadout>
+  <GCF_ValstraxJetpack_FailInvalidDest>無効な目標タイルです。</GCF_ValstraxJetpack_FailInvalidDest>
+  <GCF_ValstraxJetpack_FailImpassable>目標タイルは通行不能であり、降下可能な拠点も存在しません。</GCF_ValstraxJetpack_FailImpassable>
+  <GCF_ValstraxJetpack_FailNoFuel>燃料不足：この飛行には化合燃料 {0} が必要ですが、残り {1} しかありません。</GCF_ValstraxJetpack_FailNoFuel>
+  <GCF_ValstraxJetpack_Launched>{0}は龍気噴射パックを点火し、深紅の彗星の如く大空へ飛び立った！（化合燃料 {1} 消費）</GCF_ValstraxJetpack_Launched>
+  <GCF_ValstraxJetpack_Landed>龍気噴射パック装着者が逆噴射制動で着陸しました。</GCF_ValstraxJetpack_Landed>
+  <GCF_ValstraxJetpack_ArrivedWaiting>目標地点の上空に到着した。</GCF_ValstraxJetpack_ArrivedWaiting>
+  <GCF_ValstraxJetpack_ArrivedCaravan>龍気噴射パック装着者が着陸し、キャラバンを編成しました。</GCF_ValstraxJetpack_ArrivedCaravan>
+  <GCF_ValstraxJetpack_EnterMap>マップへ入り着陸</GCF_ValstraxJetpack_EnterMap>
+  <GCF_ValstraxJetpack_EnterMapDesc>この地点のマップへ降下着陸する。</GCF_ValstraxJetpack_EnterMapDesc>
+  <GCF_ValstraxJetpack_FormCaravan>キャラバン編成</GCF_ValstraxJetpack_FormCaravan>
+  <GCF_ValstraxJetpack_FormCaravanDesc>この地点でキャラバンを編成する。</GCF_ValstraxJetpack_FormCaravanDesc>
+  <GCF_ValstraxJetpack_LandingSpotBlocked>着陸地点が通行不可か、厚い岩盤に覆われている。</GCF_ValstraxJetpack_LandingSpotBlocked>
+</LanguageData>

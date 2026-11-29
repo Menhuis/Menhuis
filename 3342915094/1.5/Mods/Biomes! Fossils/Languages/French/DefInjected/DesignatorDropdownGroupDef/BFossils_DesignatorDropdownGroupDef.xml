@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: 1x3 infographic -->
+<BMT_InfoLarge.label>infographie 1x3</BMT_InfoLarge.label>
+
+<!-- EN: 1x2 infographic -->
+<BMT_InfoMed.label>infographie 1x2</BMT_InfoMed.label>
+
+<!-- EN: 1x1 infographic -->
+<BMT_InfoSmall.label>infographie 1x1</BMT_InfoSmall.label>
+
+
+<!-- EN: large skeleton -->
+<BMT_SkeleLarge.label>grand squelette</BMT_SkeleLarge.label>
+
+<!-- EN: medium skeleton -->
+<BMT_SkeleMed.label>squelette</BMT_SkeleMed.label>
+
+<!-- EN: small skeleton -->
+<BMT_SkeleSmall.label>petit squelette</BMT_SkeleSmall.label>
+
+
+</LanguageData>

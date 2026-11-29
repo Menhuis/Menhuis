@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GCF_Ability_Valstrax_JetSpinSlash.label>Круговой взмах крылом</GCF_Ability_Valstrax_JetSpinSlash.label>
+  <GCF_Ability_Valstrax_JetSpinSlash.description>Запуская сопла на крыле, с ослепительной скоростью разворачивается в полный оборот и сметает всё вокруг вытянутым крылом-копьём.</GCF_Ability_Valstrax_JetSpinSlash.description>
+  <GCF_Ability_Valstrax_JetSpinSlash.verbProperties.label>Круговой взмах крылом</GCF_Ability_Valstrax_JetSpinSlash.verbProperties.label>
+  <GCF_Ability_Valstrax_DragonCannon.label>Орудие драконьей энергии</GCF_Ability_Valstrax_DragonCannon.label>
+  <GCF_Ability_Valstrax_DragonCannon.description>Выворачивает оба крыла вперёд и раскрывает все сопла, обрушивая на цель шквал концентрированной багровой энергии дракона.</GCF_Ability_Valstrax_DragonCannon.description>
+  <GCF_Ability_Valstrax_DragonCannon.verbProperties.label>Орудие драконьей энергии</GCF_Ability_Valstrax_DragonCannon.verbProperties.label>
+  <GCF_Ability_Valstrax_JetWingThrust.label>Реактивный прорыв</GCF_Ability_Valstrax_JetWingThrust.label>
+  <GCF_Ability_Valstrax_JetWingThrust.description>Складывает крылья-копья назад в обтекаемый клин и на полной тяге всех шести сопел устремляется вперёд со сверхзвуковой скоростью.</GCF_Ability_Valstrax_JetWingThrust.description>
+  <GCF_Ability_Valstrax_JetWingThrust.verbProperties.label>Реактивный прорыв</GCF_Ability_Valstrax_JetWingThrust.verbProperties.label>
+  <GCF_Ability_Valstrax_CometAmbush.label>Комета</GCF_Ability_Valstrax_CometAmbush.label>
+  <GCF_Ability_Valstrax_CometAmbush.description>Взмывает в верхние слои атмосферы на алых шлейфах, кружит в вышине зловещей звездой и камнем обрушивается вниз подобно багровой комете.</GCF_Ability_Valstrax_CometAmbush.description>
+  <GCF_Ability_Valstrax_CometAmbush.verbProperties.label>Комета</GCF_Ability_Valstrax_CometAmbush.verbProperties.label>
+  <GCF_Ability_Valstrax_SkyDiveSlam.label>Пикирующий удар крыльями</GCF_Ability_Valstrax_SkyDiveSlam.label>
+  <GCF_Ability_Valstrax_SkyDiveSlam.description>Находясь в воздухе, складывает пылающие крылья-копья клином и на сверхзвуковой скорости пикирует на наземную цель, рассекая землю двойным ударом при приземлении.</GCF_Ability_Valstrax_SkyDiveSlam.description>
+  <GCF_Ability_Valstrax_SkyDiveSlam.verbProperties.label>Пикирующий удар крыльями</GCF_Ability_Valstrax_SkyDiveSlam.verbProperties.label>
+</LanguageData>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<!-- EN: spore cloud -->
+<BMT_SporeCloud.label>TODO</BMT_SporeCloud.label>
+<!-- EN: A cloud of fungal spores from some distant source is slowly settling over this entire region. Any living thing not under a roof will be suffocating. -->
+<BMT_SporeCloud.description>TODO</BMT_SporeCloud.description>
+<!-- EN: a cloud of fungal spores will blanket the area around [map_definite] for [gameConditionDuration_duration], killing outdoor animal life. -->
+<BMT_SporeCloud.descriptionFuture>TODO</BMT_SporeCloud.descriptionFuture>
+<!-- EN: The worst of the fungal spores has settled. -->
+<BMT_SporeCloud.endMessage>TODO</BMT_SporeCloud.endMessage>
+<!-- EN: A distant fungal forest has released a plume of spores over this entire region.\n\nAny person or creature not under a roof will be slowly suffocating by the fungal spores settling out of the atmosphere.\n\nIt will last for anywhere between a few days to over a quadrum. -->
+<BMT_SporeCloud.letterText>TODO</BMT_SporeCloud.letterText>
+
+<!-- EN: phosphoric lights -->
+<BMT_GameCondition_PhosphoricLights.label>TODO</BMT_GameCondition_PhosphoricLights.label>
+<!-- EN: Ethereal phosphoric lights fill the cavern, enchanting all who see them and lifting their spirits. -->
+<BMT_GameCondition_PhosphoricLights.description>TODO</BMT_GameCondition_PhosphoricLights.description>
+<!-- EN: The phosphoric lights are ending. -->
+<BMT_GameCondition_PhosphoricLights.endMessage>TODO</BMT_GameCondition_PhosphoricLights.endMessage>
+<!-- EN: Ethereal phosphoric lights fill the cavern, enchanting all who see them and lifting their spirits. -->
+<BMT_GameCondition_PhosphoricLights.letterText>TODO</BMT_GameCondition_PhosphoricLights.letterText>
+
+
+</LanguageData>
