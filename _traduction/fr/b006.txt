@@ -1,0 +1,53 @@
+9695	Stats des PNJ selon leur rôle
+9696	Les PNJ générés dépensent leurs points de stats selon leur rôle : les combattants au corps à corps en FOR et VIT, les tireurs en DEX et VIT, et les habitants des colonies en INT, SAG ou CHA selon leur métier. Sans cela, les points sont répartis au hasard, et un pillard de haut rang peut être complètement mal construit et perdre face à un adversaire de rang inférieur mais spécialisé. Vos propres colons ne sont jamais affectés, et environ un PNJ sur sept a quand même une répartition inhabituelle.
+9697	Pression d'aura
+9698	Libère une impulsion d'aura écrasante. Les créatures non alliées ayant TROIS rangs ou plus de moins que vous s'effondrent sous la pression — plus elles sont faibles, plus elles restent à terre longtemps. Celles qui n'ont qu'un ou deux rangs de moins chancellent : la pression pèse sur leur conscience en proportion de l'écart de niveau, mais elles restent debout. Les rangs égaux ou supérieurs y résistent totalement, et votre colonie et vos alliés ne sont jamais affectés. La portée augmente fortement avec votre rang.\n\nNécessite le rang S ou plus.
+9699	Rayon de l'impulsion : {0} cases (augmente avec le rang).
+9700	En recharge : encore {0}.
+9701	Impossible à utiliser pour l'instant.
+9702	Résiste
+9703	{0} a libéré son aura — {1} effondré(s), {2} chancelant(s), {3} résistant(s).
+9704	Aura écrasante
+9705	{0} a libéré une aura écrasante. Le simple poids de sa présence a fait tomber {1} des vôtres sur place.\n\nSeuls ceux de rang égal ou supérieur peuvent y résister. Plus ils sont faibles, plus ils restent à terre longtemps.
+9706	{0} a libéré son aura — {1} y a résisté.
+9707	Les ennemis peuvent utiliser la pression d'aura
+9708	Les humanoïdes hostiles de rang S et plus peuvent libérer une pression d'aura sur votre colonie, faisant s'effondrer vos pions de rang inférieur. Faites monter le rang de vos colons pour y résister. Désactivez si vous préférez réserver cette capacité au joueur.
+9709	Titre défié : {TITLE}
+9710	Duel : {0}
+9711	{CHALLENGER} entre sur le terrain.
+9712	Rien de tel n'était jamais arrivé à la colonie. Un défi de titres en bonne et due forme, rédigé selon les anciens codes du duel : un nom contre un autre, sur un terrain marqué, jusqu'au bout.
+9713	Un défi de titres est arrivé, et cette fois, le nom inscrit est celui de {CHAMPION}.
+9714	Un nouveau défi est arrivé pour {CHAMPION}. Ce nom fait ce que font les noms puissants : il attire les lames.
+9715	L'encre du titre de {CHAMPION} est à peine sèche, et déjà quelqu'un y voit une invitation.
+9716	{CHALLENGER} a passé des années à se hisser jusqu'au seuil de ce que {CHAMPION} détient déjà. Un nom de Saint est le premier échelon dont on se souvient, et vaincre son détenteur est la seule preuve que le monde accepte. Ce n'est pas de la haine. {CHAMPION} est simplement la porte, et {CHALLENGER} compte bien la franchir.
+9717	Un nom de Roi est une revendication : le plus fort de sa discipline, et il n'est pas censé y en avoir un second. {CHALLENGER} suit la même voie et a entendu le nom de {CHAMPION} prononcé là où le sien aurait dû l'être, une fois de trop. Deux revendications, une couronne. Le duel n'est qu'une affaire d'arithmétique.
+9718	{CHALLENGER} a déjà battu tous ceux qui en valaient la peine ; la route derrière lui est une liste de noms retraités. Au rang d'Empereur, il n'y a plus d'échelle, seulement un terrain occupé, et {CHAMPION} est le dernier nom entre lui et le sommet qu'il a décidé de faire sien.
+9719	Celui-ci ne concerne pas le titre. {CHALLENGER} se tient là où se tient {CHAMPION}, au sommet du même art, et croit sincèrement que le monde a commis une erreur administrative en citant le nom de {CHAMPION} avant le sien. Il ne vient rien tester. Il vient avoir raison, et un seul des deux repartira capable de dire où se trouve le sommet de cet art.
+9720	Le défi est arrivé sous la forme d'une longueur d'épée de tissu rouge, tranchée d'un seul coup. {CHALLENGER} n'a pas jugé utile d'ajouter des mots.
+9721	{CHALLENGER} n'a envoyé aucune lettre. Seulement un plastron cabossé, dont chaque marque a été laissée par quelqu'un qui n'est plus là pour en discuter.
+9722	Une flèche à l'empennage blanc était plantée dans le poteau du portail ce matin. Personne ne l'a entendue arriver, et la distance d'où elle a dû être tirée est franchement insultante.
+9723	Le défi s'est écrit sur la table en givre, qui n'a pas fondu depuis. {CHALLENGER} était, vraisemblablement, confortablement installé ailleurs à ce moment-là.
+9724	{CHALLENGER} n'a rien envoyé du tout. {CHAMPION} s'est simplement réveillé en connaissant l'heure, le lieu, et le fait que quelqu'un l'attend déjà.
+9725	Le défi est arrivé de seconde main : trois marchands différents l'ont répété mot pour mot, et aucun n'a pu dire pourquoi il l'avait mémorisé.
+9726	La lettre était clouée à un poteau. Le poteau était enfoncé d'une longueur de bras dans le sol gelé. À la main.
+9727	L'émissaire qui l'a apportée n'arrêtait pas de trembler. Il dit que {CHALLENGER} a dégainé, salué et rengainé avant qu'il n'ait eu le temps de sursauter.
+9728	Le parchemin est brûlé de part en part en forme de lame, et la brûlure elle-même énonce les conditions. Un tour tape-à-l'œil. Qui a quand même fonctionné.
+9729	Aucune arme ne l'accompagnait, et aucune n'est demandée. {CHALLENGER} compte répondre à tout ce qu'est {CHAMPION} les mains nues.
+9730	Cela ressemble moins à un défi qu'à une convocation. {CHALLENGER} a l'habitude d'être obéi et attend de la ponctualité.
+9731	Le coursier jure que la même silhouette l'a dépassé trois fois sur la même route le même jour. {CHALLENGER} n'a pas l'intention de rester immobile face à {CHAMPION} non plus.
+9732	La lettre énumère, dans l'ordre, chaque défense que {CHAMPION} pourrait songer à opposer, et comment chacune échoue. La dernière ligne dit : apporte-les toutes.
+9733	C'est rédigé comme un serment, témoigné et scellé. {CHALLENGER} ne considère pas cela comme un combat. Plutôt comme un devoir.
+9734	Le sceau est une tour. Les conditions sont courtoises, patientes et totalement inébranlables, un peu comme ce que {CHAMPION} va devoir affronter.
+9735	La flèche qui l'a apporté vibrait encore de charge électrique quand on l'a retirée. Le papier a survécu. Le mur, c'est discutable.
+9736	Il n'y avait pas de lettre. Il y avait des traces : un seul ensemble de pas, qui a fait le tour de la colonie à exactement une portée d'arc, puis s'est éloigné tranquillement.
+9737	{CHAMPION} l'a trouvé dans sa propre poche. Personne ne se souvient d'un inconnu. {CHALLENGER} voulait que le premier échange soit terminé avant qu'on sache qu'il avait commencé.
+9738	Ce n'est pas tant un défi qu'une démonstration, en étapes numérotées, de la raison pour laquelle {CHAMPION} perdra. La dernière étape l'invite à vérifier les calculs.
+9739	C'est magnifiquement argumenté et abondamment annoté, et la conclusion est que le titre de {CHAMPION} est une erreur de catégorie que {CHALLENGER} compte désormais corriger en personne.
+9740	Ce n'est pas adressé à {CHAMPION} mais à tout son entourage, qu'on invite gentiment à prier. {CHALLENGER} a déjà décidé de l'issue.
+9741	La lettre contient six défis en un : la lame, l'arc, l'esprit, la volonté, la parole et l'endurance. {CHALLENGER} laisse le choix du terrain, car pour lui, cela n'a aucune importance.
+9742	Le défi de {CHALLENGER} est court, formel et impossible à mal interpréter.
+9743	Les conditions sont les anciennes. {CHAMPION} vient seul, et en personne : une seule autre âme sur ce terrain, colon ou machine, et le duel est nul et la mise retirée. Le combat s'arrête quand l'un des deux ne peut plus tenir debout. Le challenger a misé {SILVER} pièces d'argent sur sa propre victoire et les porte sur lui. Le terrain reste marqué pendant {DAYS} jours.
+9744	Duel annulé
+9745	Le terrain était surveillé. Dès que plus d'un membre de la colonie y a mis le pied, les conditions sont devenues caduques. {CHALLENGER} ne s'est jamais montré, la mise n'a jamais été posée, et l'histoire qui circulera dira que les gens de {CHAMPION} sont venus en nombre.
+9746	{ARRIVED} est venu seul, mais le défi nommait {CHAMPION}, et un duel de titres répond à son nom. {CHALLENGER} a observé depuis un endroit hors de vue, puis est reparti. Le duel est annulé.
+9747	Dès que des renforts ont touché le terrain, ce n'était plus un duel. {CHALLENGER} a empoché la mise, baissé son arme et est parti. Ce qui peut lui arriver maintenant n'est pas une victoire. C'est juste un meurtre.

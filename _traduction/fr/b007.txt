@@ -1,0 +1,111 @@
+9748	{CHALLENGER} a quitté le terrain avant que quoi que ce soit ne soit décidé, et un duel avec un seul duelliste n'est pas un duel. Le défi est annulé : {CHAMPION} garde son titre, et la mise est repartie avec {CHALLENGER}.
+9749	Titre défendu
+9750	Ça s'est terminé comme ces choses sont censées se terminer : un nom prouvé sur un terrain marqué, sans témoin et sans doute possible. {CHALLENGER} est venu chercher le titre de {CHAMPION} et n'a pas pu le soulever. La mise de {SILVER} pièces d'argent repose avec le corps, avec tout ce sur quoi il comptait pour arriver jusqu'ici.
+9751	Titre brisé
+9752	{CHAMPION} n'a pas tenu. Une fois le combat fini, {CHALLENGER} a stoppé le pire des saignements, repris sa mise et est parti sans un mot, ce qui en dit plus long que n'importe quelle blessure. Le titre tient toujours, mais tous ceux qui comptent sauront à quelle clémence il doit sa survie.
+9753	{CHAMPION} a quitté le terrain marqué sans que le duel soit tranché, et il y a un mot pour ça, que tout le monde connaît. {CHALLENGER} ne l'a pas poursuivi. Il n'en avait pas besoin.
+9754	Tombé sur le terrain marqué
+9755	{CHAMPION} a répondu seul, comme l'exigeaient les conditions, et n'est pas reparti du terrain. {CHALLENGER} a remporté la victoire et s'en est allé. Le corps, et tout ce pour quoi le duel a été livré, restent sur le terrain.
+9756	Défi retiré
+9757	Les jours marqués se sont écoulés. {CHALLENGER} a repris sa mise et est parti en laissant une seule ligne : « Le nom s'est dérobé. » Ce que cela coûte à {CHAMPION} n'est écrit nulle part. Ce n'est pas nécessaire.
+9758	Duels de titres (Saint et plus)
+9759	Des rivaux défient parfois les colons dont le titre de build a atteint Saint ou plus à un duel formel en tête-à-tête sur un site marqué près de la colonie, environ une fois par an et par pion titré. Le pion défié doit s'y rendre seul. Désactiver cette option arrête les nouveaux défis ; un défi déjà en cours se termine normalement.
+9760	le titre tient : coma évité
+9761	concentration du duel : résiste
+9762	chancelant
+9763	Débloquer le chemin : {0} nœuds ({1} pts)
+9764	{0} nœuds débloqués pour {1} points.
+9765	Ce chemin nécessite {0} points sur {1} nœuds ; {2} disponibles.
+9766	Aucun chemin relié n'atteint ce nœud.
+9767	la flamme s'éteint
+9768	Humeurs Isekai : colons uniquement
+9769	Limite les pensées d'humeur liées à l'identité Isekai (points non dépensés, stagnation, rang, équipement, adéquation au travail) à vos colons, esclaves et prisonniers. Les visiteurs, marchands et invités de quête arrivent sans opinion préconçue sur une colonie qu'ils ne font que traverser. Désactivez pour les appliquer à tous les pions humanoïdes.
+9770	Humeurs Isekai
+9771	Choisissez les humeurs Isekai que vos colons peuvent avoir dans cette partie. Les changements s'appliquent à la fermeture de cette fenêtre. Survolez une humeur pour voir quand elle s'applique.
+9772	Force des bonnes humeurs
+9773	Modifie toutes les bonnes humeurs et opinions Isekai. 100 % = comme prévu, 0 % = toutes désactivées.
+9774	Force des mauvaises humeurs
+9775	Modifie toutes les mauvaises humeurs et opinions Isekai. 100 % = comme prévu, 0 % = toutes désactivées.
+9776	Activer toutes les humeurs
+9777	Désactiver toutes les mauvaises humeurs
+9778	Les humeurs RPG sont désactivées : seules les humeurs liées aux traits s'appliquent encore.
+9779	Événements (durent quelques jours)
+9780	Continues (tant que la situation dure)
+9781	Opinions sur les autres pions
+9782	Liées aux traits (l'interrupteur principal les laisse actives)
+9783	{0} à {1}
+9784	{0} d'opinion
+9785	Dure {0} jours.
+9786	quelqu'un
+9787	A des points de stats ou d'étoile non dépensés depuis 2 jours. Les points d'étoile ne comptent que lorsqu'ils sont utilisables (classe choisie, ou niveau 11). Vos colons uniquement.
+9788	Aucun niveau gagné depuis 10 jours (à partir de sa première montée de niveau).
+9789	Manie une arme affinée à +5 ou plus.
+9790	De rang A ou plus et manie une arme non affinée qui pourrait l'être.
+9791	Le colon le plus fort de la carte est de rang S ou plus et le surpasse.
+9792	A le rang le plus bas des colons de la carte, deux rangs ou plus sous le plus fort.
+9793	A le rang le plus élevé des colons de la carte, deux rangs ou plus au-dessus du plus faible.
+9794	Fait ce pour quoi sa classe existe : combattre pour un chevalier, duelliste, berserker ou paladin ; fabriquer pour un artisan ; rechercher pour un sage ou mage ; chasser pour un rôdeur ; s'occuper des animaux pour un maître des bêtes ; soigner ou cuisiner pour un alchimiste ; garder les prisonniers pour un meneur ; cultiver, miner ou couper des plantes pour un survivant.
+9795	Un chevalier, duelliste, berserker ou paladin de rang B ou plus obligé de nettoyer ou transporter.
+9796	Un chevalier, duelliste, berserker ou paladin qui ne s'est pas battu depuis 15 jours (après avoir combattu au moins une fois).
+9797	Son opinion d'une connaissance qui a trois rangs ou plus au-dessus de lui.
+9798	L'opinion d'un pion de rang A ou plus envers une connaissance qui a trois rangs ou plus en dessous de lui.
+9799	Son opinion d'une connaissance de la même classe.
+9800	Son opinion d'une connaissance dont la classe s'oppose à la sienne : paladin et berserker, berserker et sage, meneur et survivant.
+9801	Son opinion d'une connaissance dont le titre surpasse le sien : un, trois ou cinq paliers au-dessus (ou toute personne titrée s'il n'en a pas).
+9802	Son opinion d'une connaissance ayant le même type de titre, tous deux Saint ou plus et à un palier d'écart au maximum.
+9803	Détient un titre de Saint ou plus (davantage pour Roi, Empereur et Dieu).
+9804	L'opinion de tout le monde envers un pion ayant le trait Antagoniste, sauf les autres antagonistes.
+9805	A le trait Héros invoqué.
+9806	A le trait Chanceux.
+9807	A le trait Malchance maudite.
+9808	A le trait Immortel et a récemment trompé la mort.
+9809	Dans un donjon non nettoyé (davantage dans les donjons plus mortels). Isekai Dungeons a aussi son propre interrupteur pour cela.
+9810	Son opinion de quelqu'un qui a atteint la divinité.
+9811	Dégâts à distance (créatures et mécas)
+9812	Dégâts à distance (humanoïdes)
+9813	Constellation {0}
+9814	palier {0}
+9815	{0} nœuds
+9816	Nœuds pris : {0} sur {1}
+9817	{0} [palier {1} sur 4] : {2}
+9818	{0} : pas encore débloqué
+9819	dégâts au corps à corps
+9820	dégâts au corps à corps et vitesse de déplacement
+9821	au prochain coup
+9822	qualité des soins et de la chirurgie
+9823	précision au tir
+9824	vitesse de travail
+9825	impact social
+9826	gain d'immunité et repos
+9827	apprivoisement et dressage
+9828	{0} cumuls
+9829	{0} charges
+9830	{0} dégâts stockés
+9831	calme croissant
+9832	aucun autre colon
+9833	humeur trop haute
+9834	aucun animal lié
+9835	clairvoyance de l'alchimiste
+9836	lien du maître des bêtes
+9837	sang du berserker
+9838	mains de l'artisan
+9839	aplomb du duelliste
+9840	discipline du chevalier
+9841	présence du meneur
+9842	harmonie du mage
+9843	vœu du paladin
+9844	instinct du rôdeur
+9845	sérénité du sage
+9846	ténacité du survivant
+9847	Livraison de la Guilde arrivée
+9848	Une capsule de messagerie de la Guilde a atterri sur votre zone de largage.\n\nLivré : {0}
+9849	{0} objet(s) de butin de quête
+9850	récompenses de quête
+9851	constellation
+9852	Un chemin à travers les étoiles, parcouru assez loin pour laisser une trace. Ce qu'il accorde est indiqué avec la constellation elle-même.
+9853	En furie berserk : dégâts accrus mais défense réduite.
+9854	enragé
+9855	Protégé par une barrière magique qui absorbe les dégâts.
+9856	protégé
+9857	Guérit rapidement de ses blessures.
+9858	en guérison
