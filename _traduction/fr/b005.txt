@@ -1,0 +1,194 @@
+9501	Multiplicateur des bonus de constellation
+9502	Modifie tous les bonus de stats des nœuds de constellation. À 0,50x, un nœud de +10 % donne +5 %. À 2,00x, il donne +20 %. ClassGimmickTier n'est pas affecté.
+9503	Protagoniste
+9504	Antagoniste
+9505	Réincarné
+9506	Régresseur
+9507	Héros invoqué
+9508	Talent naturel
+9509	Prodige
+9510	Éclosion tardive
+9511	Apprend vite
+9512	Progression lente
+9513	Pic de puissance
+9514	Potentiel éveillé
+9515	Génie
+9516	Maniaque du combat
+9517	Sang de berserker
+9518	Volonté de fer
+9519	Canon de verre
+9520	Forteresse
+9521	Pas de l'ombre
+9522	Instinct de prédateur
+9523	Immortel
+9524	Puissant
+9525	Agile
+9526	Résilient
+9527	Brillant
+9528	Éclairé
+9529	Langue d'argent
+9530	Œil de marchand
+9531	Âme d'artisan
+9532	Murmureur des bêtes
+9533	Toucher guérisseur
+9534	Chanceux
+9535	Malchance maudite
+9536	Noyau creux
+9537	Réceptacle fragile
+9538	Écho de la défaite
+9539	Pouvoir scellé
+9540	Parchemin d'éveil du héros
+9541	Un parchemin ancien rayonnant d'une lumière dorée. Une fois utilisé, il éveille le trait Protagoniste chez un pion, lui donnant un gain d'XP x10 au prix de sa réputation sociale.
+9542	Cristal de réincarnation
+9543	Un cristal chatoyant contenant les souvenirs d'une autre vie. Une fois utilisé, il réinitialise le niveau et les stats du pion, puis lui donne le trait Réincarné : gain d'XP x5, +10 points d'étoile et croissance de constellation accélérée. La progression de l'arbre de constellation est conservée.
+9544	Masque du méchant
+9545	Un masque sinistre rayonnant d'énergie malveillante. Une fois porté, il éveille le trait Antagoniste : gain d'XP x8 et puissance de combat dévastatrice, mais son porteur est haï de tous.
+9546	Parchemin de cercle d'invocation
+9547	Un parchemin mystique gravé de runes d'un autre monde. L'activer ouvre une faille entre les mondes et invoque un nouveau colon doté du trait Héros invoqué. N'affecte pas l'utilisateur.
+9548	Orbe de régression
+9549	Un orbe temporel qui renvoie la conscience dans le passé. Donne le trait Régresseur : gain d'XP x4 et redistribution de constellation gratuite à volonté.
+9550	Le pouvoir scellé de {0} s'est libéré ! Une énergie écrasante déferle en lui !
+9551	Le potentiel endormi de {0} s'est enfin éveillé ! Toutes les stats augmentent de 50 % !
+9552	{0} aurait dû mourir, mais le trait Immortel l'a sauvé !
+9553	{0} apprend de sa défaite : XP doublée pendant 3 jours !
+9554	Un héros arrive : {0} !
+9555	Un cercle d'invocation a ouvert une faille entre les mondes !\n\n{0} a été arraché à une autre dimension et rejoint votre colonie en tant que héros invoqué.
+9556	Un héros a été invoqué !
+9557	{0} s'est réincarné ! Niveau et stats remis à zéro — progression de constellation conservée.
+9558	Forge d'affinage
+9559	Le système de forge est désactivé dans les réglages du mod.
+9560	Choisissez l'équipement à affiner
+9561	Affinage
+9562	Affiner
+9563	Affiner au-delà de +5 risque de détruire l'objet !\n\nRéussite : {0} %\nRégression : {1} %\nDestruction : {2} %\n\nContinuer ?
+9564	Affinage réussi ! {0} est maintenant +{1}.
+9565	{0} a raté l'affinage et redescend à +{1}.
+9566	{0} a été détruit pendant l'affinage !
+9567	Matériaux requis
+9568	Taux de réussite
+9569	Risque de destruction
+9570	Station runique
+9571	Choisissez un équipement pour voir ses emplacements de runes
+9572	Emplacements de runes
+9573	[ Emplacement vide ]
+9574	Runes disponibles
+9575	Retirer {0} de {1} ?\n\nLa rune sera DÉTRUITE définitivement.
+9576	Emplacements pleins
+9577	Aucune rune compatible trouvée sur la carte. Fabriquez des runes dans l'onglet commandes de la station runique.
+9578	MAÎTRISE DES ARMES
+9579	Novice
+9580	Compagnon
+9581	Expert
+9582	Maître
+9583	Grand maître
+9584	{0} a lâché un noyau de renforcement !
+9585	{0} a lâché un {1} !
+9586	Ouvrir la forge
+9587	Ouvrir la forge d'affinage pour affiner armes et armures.
+9588	Ouvrir la station runique pour appliquer ou retirer des runes sur l'équipement.
+9589	Ouvrir la forge d'affinage
+9590	Ouvrir la station runique
+9591	Rechercher...
+9592	En stock
+9593	Vitesse d'attaque au corps à corps
+9594	Précision à distance
+9595	Chance d'étourdir
+9596	Dégâts de feu
+9597	Chance de ralentir
+9598	Pénétration d'armure
+9599	Éclaboussure de zone
+9600	Dégâts à distance
+9601	Vitesse de guérison
+9602	vitesse d'attaque au corps à corps
+9603	précision à distance
+9604	vol de vie
+9605	chance d'étourdir
+9606	dégâts de feu bonus
+9607	chance de ralentir
+9608	pénétration d'armure
+9609	dégâts d'éclaboussure de zone
+9610	dégâts à distance
+9611	santé max
+9612	chance d'esquive
+9613	réduction des dégâts
+9614	vitesse de guérison
+9615	seuil de crise mentale
+9616	vitesse de gain d'immunité
+9617	vitesse de déplacement
+9618	Affinage : +{0} ({1})
+9619	+{0} % dgt, -{1} % recharge, -{2} % masse
+9620	+{0} % dgt, -{1} % recharge, +{2} % précision
+9621	+{0} % armure, +{1} % vitesse, -{2} % masse
+9622	Runes ({0}/{1}) : {2}
+9623	Emplacements de runes : {0}/{1}
+9624	Cet objet a été affiné à la forge d'affinage jusqu'à +{0}.
+9625	Dégâts au corps à corps : +{0} %
+9626	Recharge d'attaque : -{0} %
+9627	Masse de l'arme : -{0} %
+9628	Dégâts à distance : +{0} %
+9629	Recharge : -{0} %
+9630	Précision : +{0} %
+9631	Indice d'armure : +{0} %
+9632	Vitesse de déplacement : +{0} %
+9633	Masse de l'armure : -{0} %
+9634	L'affinage peut monter jusqu'à +10 à la forge d'affinage.
+9635	Affinage à la forge
+9636	Cet objet a {0} emplacement(s) de rune. {1} utilisé(s).
+9637	Runes appliquées :
+9638	Les runes s'appliquent à une station runique.
+9639	Total {0} : {1}
+9640	Sources :
+9641	Rune : {0}
+9642	Affinage +{0} : +{1} %
+9643	Affinage +{0} : -{1} % de recharge
+9644	Affinage à la forge : +{0} %
+9645	Affinage +{0} : +{1} % de précision
+9646	Affinage +{0} : -{1} % de masse
+9647	Affinage à la forge : +{0} % de vitesse
+9648	Affinage +{0} : +{1} % de durabilité
+9649	Affinage +{0} : +{1} % de dégâts
+9650	Maîtrise d'arme : {0}
+9651	Enchantement runique : {0}
+9652	Enchantements runiques : +{0} %
+9653	Choisissez un équipement\ndans la liste
+9654	Cet objet ne peut pas être amélioré.
+9655	Qualité : {0}
+9656	Affinage : +{0}
+9657	Affinage : aucun
+9658	+{0} % de dégâts au corps à corps
+9659	-{0} % de recharge d'attaque
+9660	-{0} % de masse de l'arme
+9661	+{0} % de dégâts à distance
+9662	-{0} % de recharge
+9663	+{0} % de précision
+9664	+{0} % d'indice d'armure
+9665	+{0} % de vitesse de déplacement
+9666	-{0} % de masse de l'armure
+9667	AFFINAGE MAX\n+10
+9668	Affiner à +{0}
+9669	Matériaux :
+9670	Réussite : {0} %
+9671	Régression : {0} %
+9672	Sans effet : {0} %
+9673	DESTRUCTION : {0} %
+9674	Matériaux manquants
+9675	Affiner à +{0} a {1} % de chances de DÉTRUIRE l'objet.\n\nContinuer ?
+9676	Affiner à +{0} réussit {1} % du temps.\n\nEn cas d'échec, l'objet perd un niveau et les matériaux sont perdus. Il ne sera pas détruit.\n\nContinuer ?
+9677	Durabilité : {0}/{1} ({2} %)
+9678	Essence de mana nécessaire
+9679	Réparer
+9680	Réparé !
+9681	RÉUSSITE ! +{0}
+9682	Échec... →+{0}
+9683	Sans effet…
+9684	DÉTRUIT !
+9685	Choisissez un équipement\npour voir ses emplacements de runes
+9686	Cet objet ne peut pas recevoir de runes.
+9687	Type : arme
+9688	Type : armure
+9689	Emplacements de runes ({0}/{1})
+9690	Retirer {0} (détruite)
+9691	Choisissez d'abord un équipement
+9692	DÉV
+9693	Activer les pensées d'humeur RPG
+9694	Les pions réagissent émotionnellement à leur vie d'aventurier : monter de niveau, passer un rang, débloquer des nœuds de constellation, forger des chefs-d'œuvre (ou les détruire), tuer des monstres de rang supérieur, terminer des donjons, et se comparer au reste de la colonie. Désactivez pour un onglet humeur épuré. Les humeurs liées aux traits ne sont pas affectées : désactivez-les une par une ci-dessous.

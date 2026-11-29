@@ -1,0 +1,108 @@
+9393	[Guilde] Contrat de rang {0} : {1}
+9394	<color=#FFD700>━━━ CONTRAT DE CHASSE ━━━</color>\n\nCible : {1} (rang {0})\n\nBriefing de mission :\nUne créature a été signalée dans la zone. La Guilde offre une prime pour son élimination.\n\nÀ la fin de la mission :\n• {2} XP répartis entre tous les chasseurs\n• {3} pièces d'argent de prime\n• Butin supplémentaire de la créature\n\nAcceptez ce contrat pour faire venir la cible sur votre terrain de chasse.\n\n<color=#666666>— Guilde des aventuriers</color>
+9395	<color=#FFD700>━━━ CONTRAT D'EXPÉDITION ━━━</color>\n\nCible : {1} (rang {0})\nEmplacement : à ~{4} cases\n\nBriefing de mission :\nUne créature puissante s'est établie dans une région lointaine. La Guilde offre une prime importante aux chasseurs prêts à voyager pour éliminer cette menace.\n\nÀ la fin de la mission :\n• {2} XP répartis entre tous les chasseurs\n• {3} pièces d'argent de prime\n• Butin supplémentaire de la créature\n\nFormez une caravane et rendez-vous à l'emplacement indiqué. La mission commence à votre arrivée.\n\n<color=#666666>— Guilde des aventuriers</color>
+9396	En attente d'acceptation... La cible {0} apparaîtra sur votre carte.
+9397	Contrat accepté. {0} apparaîtra à votre arrivée dans une colonie.
+9398	En attente d'acceptation... Acceptez pour révéler l'emplacement de {0}.
+9399	Rendez-vous à {0} pour commencer la mission.
+9400	Cible : {0} (en vie)
+9401	Cible : éliminée ✓
+9402	L'offre de contrat expire dans {0}
+9403	La Guilde réattribuera ce contrat s'il n'est pas accepté à temps.
+9404	Délai d'exécution du contrat de chasse
+9405	La Guilde exige que les contrats acceptés soient remplis à temps. Ne pas les terminer dans les délais entraîne l'annulation du contrat.
+9406	Prime : {0} pièces d'argent + {1} XP
+9407	✦ Bonus : {0} XP (répartis entre tous les participants)
+9408	Butin supplémentaire :
+9409	[GUILDE] Contrat accepté ! Le {1} (rang {0}) a été localisé. Rendez-vous à l'emplacement indiqué pour commencer.
+9410	⚔ ALERTE COMBAT ⚔\n\nLe {1} de rang {0} a détecté votre présence ! Il est hostile — défendez-vous !
+9411	<color=#FFD700>✓ CONTRAT TERMINÉ</color>\n\nLa cible a été éliminée. Ramassez le butin avant de partir. Votre prime sera livrée à votre retour.\n\n<color=#666666>— Guilde des aventuriers</color>
+9412	Expérience répartie entre tous les chasseurs participants
+9413	━━ CONTRAT DE LA GUILDE DES AVENTURIERS ━━
+9414	Cible : {0}
+9415	Niveau de menace : rang {0}
+9416	Prime : {0} pièces d'argent + {1} XP
+9417	Envoyez une caravane pour commencer la chasse.
+9418	Voir le contrat
+9419	Ouvrez l'onglet des quêtes pour voir les détails de ce contrat.
+9420	Aller à la cible
+9421	Déplacer la caméra sur {0} sur la carte
+9422	Cible de chasse : {0} est apparu à {1}. Cliquez pour aller à la cible.
+9423	Emplacement inconnu
+9424	Commencer la chasse
+9425	[Guilde] Membre de la meute vaincu ! {0} restant(s).
+9426	État de la meute : {0}/{1} restant(s)
+9427	— Guilde des aventuriers
+9428	Lève-toi. Chasse. Conquiers.
+9429	Ce pion n'a pas de stats Isekai à réinitialiser.
+9430	Ce pion n'a rien à réinitialiser (pas de points de stats ni de nœuds de constellation).
+9431	{0} a utilisé un orbe de redistribution ! {1} points de stats rendus à redistribuer.
+9432	{0} a utilisé un orbe de redistribution ! {1} points de stats et {2} points de constellation rendus. Classe réinitialisée — choisissez une nouvelle constellation.
+9433	+{0} points rendus !
+9434	{0} a déjà utilisé ses 3 redistributions de constellation.
+9435	Redistributions : {0}/3
+9436	Plus de redistribution disponible
+9437	Mise à l'échelle des mécas du mécanicien
+9438	Les mécas du joueur héritent des bonus de stats liés au niveau et aux stats Isekai de leur mécanicien, et progressent donc avec vous.
+9439	Pts de stats
+9440	Niveau : {0}
+9441	Rang : {0} — {1}
+9442	XP : {0} / {1}
+9443	Points de stats non dépensés : {0}
+9444	Titre actif : {0}
+9445	Progression d'XP : {0} / {1} ({2} %)
+9446	Ce pion a des points de stats non dépensés ! Ouvrez l'onglet Isekai pour les répartir.
+9447	<color=#9933FF>Boss mondial</color> : {0}
+9448	<color=#FF4444>⚠ ALERTE D'URGENCE DE LA GUILDE ⚠</color>\n\nUne entité catastrophique a été détectée — un <color=#9933FF>{0}</color> d'une puissance si immense qu'il a été classé <color=#9933FF>rang Nation</color>, une menace capable de ravager des colonies entières.\n\nLa Guilde des aventuriers offre une prime astronomique pour son élimination :\n  • <color=#FFD700>{1} XP</color>\n  • <color=#FFD700>{2} pièces d'argent</color>\n  • <color=#FFD700>Équipement légendaire, pièces archotechs et matériaux rares</color>\n\nLa créature a été aperçue à environ {3} cases de votre colonie. Vous avez <color=#FF4444>7 jours</color> pour atteindre le site avant que la piste ne refroidisse.\n\n<color=#FF4444>ATTENTION</color> : les créatures de <color=#9933FF>rang Nation</color> ont une force écrasante. Amenez vos troupes les plus puissantes. D'autres factions affrontent peut-être déjà la cible.\n\n— Guilde des aventuriers, division des urgences
+9449	<color=#FF4444>[GUILDE]</color> <color=#9933FF>Boss mondial</color> repéré !
+9450	<color=#FF4444>URGENT — DÉPÊCHE D'URGENCE</color>\n\nÀ tous les aventuriers de <color=#FFD700>rang S</color> et plus :\n\nUne créature d'une puissance inimaginable a été localisée — un <color=#9933FF>{0}</color>, désormais classé <color=#9933FF>rang Nation</color>. Sa seule signature énergétique a déclenché toutes les balises de détection dans un rayon de cent lieues.\n\nLa créature a été aperçue à environ {1} cases de votre position. La Guilde mobilise toutes ses ressources, mais vous êtes notre meilleur espoir.\n\n<color=#FF4444>Ce n'est pas une chasse. C'est une guerre.</color>\n\nAvancez avec une extrême prudence. D'autres factions ont été alertées et pourraient intervenir de leur côté.\n\nPrime : <color=#FFD700>CLASSIFICATION MAXIMALE</color>\n\n— Guilde des aventuriers, division des urgences
+9451	Territoire du <color=#9933FF>boss mondial</color> : {0}
+9452	<color=#FFD700>[Guilde]</color> Territoire du <color=#9933FF>boss mondial</color> indiqué sur la carte du monde ! Un <color=#9933FF>{0}</color> de <color=#9933FF>rang Nation</color> vous attend. Allez-y avant que la piste ne refroidisse.
+9453	<color=#9933FF>Le boss mondial s'éveille</color>
+9454	Le sol tremble. L'air s'alourdit.\n\n<color=#9933FF>{0}</color> se dresse devant vous — une entité de <color=#9933FF>rang Nation</color> d'une puissance terrifiante. Sa seule présence vous hérisse les poils de la nuque.\n\n<color=#FF4444>C'est le combat de votre vie. Il n'y a pas de retraite possible.</color>\n\nBattez-vous de toutes vos forces.
+9455	{0} a envoyé <color=#FFD700>{1} guerriers</color> affronter le <color=#9933FF>boss mondial</color> !
+9456	<color=#FFD700>{0}</color> combat à vos côtés contre le <color=#9933FF>boss mondial</color>.
+9457	<color=#FF4444>{0} est hostile !</color> Ils vous attaqueront, vous et le <color=#9933FF>boss mondial</color>.
+9458	<color=#FF4444>Le boss mondial enrage !</color>
+9459	Le <color=#9933FF>{0}</color> pousse un rugissement assourdissant tandis que son corps pulse d'énergie brute !\n\nSa puissance se fracture. Des copies de la créature — plus petites mais encore dévastatrices — se matérialisent à partir de son énergie débordante.\n\n<color=#FF4444>Des créatures de rang S apparaissent ! Tenez bon !</color>
+9460	<color=#FF4444>[ALERTE]</color> Vague {2} : <color=#FF4444>{0}x {1} de rang S</color> sont apparus de l'énergie du <color=#9933FF>boss mondial</color> !
+9461	<color=#FFD700>[GUILDE]</color> Le <color=#9933FF>boss mondial {0}</color> a été <color=#FFD700>VAINCU</color> ! Une victoire extraordinaire ! La Guilde salue votre courage.
+9462	<color=#9933FF>Boss mondial {0}</color> — <color=#FFD700>VAINCU !</color>
+9463	<color=#FFD700>[URGENCE DE LA GUILDE — RÉSOLUE]</color>\n\nLa menace de <color=#9933FF>rang Nation</color> « <color=#9933FF>{0}</color> » a été éliminée.\n\nLa Guilde des aventuriers rend ses plus grands honneurs à tous ceux qui ont participé à cette chasse légendaire.\n\n<color=#FFD700>Récompenses distribuées :</color>\n• <color=#FFD700>{1} XP</color> partagés entre tous les aventuriers participants\n• <color=#FFD700>{2} pièces d'argent</color> récupérées sur le champ de bataille\n• <color=#FFD700>Butin légendaire et matériaux rares sécurisés</color>\n\nCette victoire restera dans les mémoires de toutes les nations. La Guilde salue votre courage extraordinaire.
+9464	La Guilde des aventuriers a détecté un <color=#9933FF>{0}</color> de <color=#9933FF>rang Nation</color>. Acceptez cette quête pour recevoir les coordonnées.
+9465	Rendez-vous à {0} et affrontez le <color=#9933FF>boss mondial</color>. <color=#FF4444>Le temps presse.</color>
+9466	Le <color=#9933FF>{0} de rang Nation</color> a été tué. <color=#FFD700>Une victoire légendaire.</color>
+9467	<color=#FF4444>COMBAT EN COURS</color> : <color=#9933FF>{0}</color>\nSanté du boss : {1} %
+9468	Nation
+9469	Boss mondial
+9470	<color=#FFD700>Des renforts arrivent !</color>
+9471	<color=#FFD700>[DIFFUSION DE LA GUILDE]</color>\n\nUn groupe de {0} est arrivé sur le champ de bataille du <color=#9933FF>boss mondial</color> pour se joindre au combat contre <color=#9933FF>{1}</color>.\n\n<color=#FF4444>La bataille fait rage !</color>
+9472	{0} points d'étoile
+9473	{0} attribués
+9474	Redistribuer
+9475	Bientôt disponible !
+9476	Aucune donnée de constellation trouvée
+9477	CLÉ DE VOÛTE
+9478	Passif notable
+9479	Passif mineur
+9480	Nœud de départ
+9481	Attribué
+9482	Coût : {0} point(s)
+9483	Sélectionnez un nœud pour voir les détails
+9484	Cliquez pour attribuer
+9485	Débloquer le nœud
+9486	Pas assez de points
+9487	Non relié
+9488	Résumé de la constellation
+9489	Nœuds
+9490	Clés de voûte
+9491	Points dépensés
+9492	Points disponibles
+9493	Bonus actifs :
+9494	Aucun bonus pour l'instant
+9495	Choisissez cette classe pour l'activer
+9496	Nécessite : fragment d'étoile absorbé (multiclasse)
+9497	Déblocage multiclasse : prêt ✓
+9498	Nécessite : rang D (niveau 11)
+9499	Activer le butin de fragments d'étoile
+9500	Les fragments d'étoile tombent des créatures d'élite de rang S/SS/SSS et des boss mondiaux. Absorbé par un aventurier, chacun donne 1 point d'étoile et 1 déblocage multiclasse pour l'arbre de constellation.
