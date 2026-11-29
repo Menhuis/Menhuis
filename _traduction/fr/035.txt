@@ -1,0 +1,67 @@
+4059	chanteur présent
+4060	Sans intérêt
+4061	L'{0} était incroyablement inintéressant. Oui, oui, les insectes c'est cool. Bof.\n\nLe rituel n'a eu aucun effet sur la capacité de construction de nid de l'éleveur d'insectoïdes.
+4062	L'{0} était maladroit. Le discours était répétitif et ne nous a pas du tout convaincus de la divinité de nos chers insectes.\n\nLe rituel n'a eu aucun effet sur la capacité de construction de nid de l'éleveur d'insectoïdes.
+4063	Entraînant
+4064	L'{0} était très entraînant. Le chanteur a fait preuve d'un talent impressionnant et l'hymne a vanté comme il se doit les vertus de notre mode de vie.\n\nLe rituel a réinitialisé le temps de recharge de la capacité de construction de nid de l'éleveur d'insectoïdes.
+4065	Envoûtant
+4066	L'{0} était envoûtant ! Nous entendons encore les paroles hypnotiques de l'hymne, comme une myriade de pattes d'insectes rampant sur nos corps.\n\nLe rituel a réinitialisé le temps de recharge de la capacité de construction de nid de l'éleveur d'insectoïdes.\n\nLe rituel a aussi fait fuir tous les insectoïdes qui attaquaient la colonie.
+4067	gardien du feu
+4068	Selon la qualité du rituel, les participants reçoivent un bonus de loisirs de 4 heures à 3 jours qui fait monter leur barre de loisirs. Ils auront aussi entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.\n\nLe feu de joie rituel restera allumé au moins deux quadrimestres, apportant un bonus de beauté aux alentours et comptant dans le nombre de feux pour le précepte Feu : désiré.
+4069	Le {0} était terrible ! Quelques flammèches pathétiques ont dansé avant de s'éteindre bien trop tôt (aucun effet de loisirs).
+4070	Décevant
+4071	Le {0} était décevant. Nous attendions un brasier merveilleux, et nous avons eu un feu de camp un peu trop grand. Au moins, c'était un peu divertissant.\n\nLes loisirs de tous les participants augmenteront pendant 4 heures.
+4072	Le {0} était bon. Les flammes se sont élevées en crépitant majestueusement au-dessus de la colonie, et cela nous a considérablement remonté le moral.\n\nLes loisirs de tous les participants augmenteront pendant 1 jour.
+4073	Glorieux
+4074	Le {0} était glorieux ! C'était super amusant et nous nous sommes vraiment rapprochés grâce à cette expérience partagée.\n\nLes loisirs de tous les participants augmenteront pendant 3 jours.
+4075	esclaves
+4076	Démagogique
+4077	L'{0} était horriblement démagogique ! Au final, c'est nous qui passons pour les méchants... Avec un tel spectacle, il est peu probable que quelqu'un veuille rejoindre la colonie de son plein gré.
+4078	Libre-penseuse
+4079	L'{0} était une belle démonstration de libre pensée. Le discours de notre chef était clair et succinct, expliquant de façon concise tous les maux de l'esclavage. Les esclaves participants ont 25 % de chances de rejoindre la colonie.
+4080	Libératrice
+4081	L'{0} était libératrice. Le discours de notre chef était très inspirant, détaillant tous les maux causés par l'esclavage et les immenses avantages d'une société libre. Les esclaves participants ont 50 % de chances de rejoindre la colonie.
+4082	Salvatrice
+4083	L'{0} était salvatrice ! Le discours de notre chef était une leçon magistrale vantant les vertus d'une société libre, débarrassée des chaînes de l'esclavage. Les esclaves participants ont 75 % de chances de rejoindre la colonie.
+4084	Extraordinaire
+4085	L'{0} était extraordinaire ! On racontera des légendes sur le discours de notre chef, et ces mots résonneront dans l'avenir pour faire progresser la cause de l'émancipation. Les esclaves participants ont 100 % de chances de rejoindre la colonie.
+4086	Les spectateurs doivent accepter d'assister au bûcher de l'homme d'osier.
+4087	Un prisonnier de la colonie sera enfermé dans une cage à laquelle on mettra le feu, ce qui le tuera. Selon la qualité du rituel, les participants auront entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.
+4088	Le {0} était terrible ! Le prisonnier n'a pas arrêté de secouer la cage et ça sentait le bacon pourri.
+4089	Le {0} était décevant. Le prisonnier a brûlé trop vite, et le feu ne nous a même pas vraiment remonté le moral.
+4090	Le {0} était bon. Les cris d'angoisse du prisonnier résonneront longtemps en nous : une âme de plus consumée par les flammes.
+4091	Le {0} était glorieux ! Nous nous souviendrons à jamais des convulsions du prisonnier et du crescendo terrifié de ses cris, tandis qu'une âme de plus était consumée par les flammes sacrées.
+4092	meilleur psylanceur
+4093	Nous ne serons dirigés que par celui qui s'est révélé être le plus puissant psyker parmi nous.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Le rôle de chef sera régulièrement attribué de force au psylanceur de plus haut niveau de la colonie (ne fonctionne que si l'idéologie est l'idéologie principale). Le rôle revient au dernier pion ayant atteint le plus haut niveau de psylien, même si le chef actuel a le même niveau.
+4094	plus haut titre
+4095	Le rang à la cour impériale est la qualité la plus importante qu'un chef puisse avoir.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Le rôle de chef sera régulièrement attribué de force au titre royal le plus élevé de la colonie (ne fonctionne que si l'idéologie est l'idéologie principale). Le rôle revient au dernier pion ayant atteint le plus haut titre royal, même si le chef actuel a le même niveau.
+4096	méditation
+4097	exquise
+4098	Entendre, sentir, penser... Au-delà de la méditation, entrez en transe et abandonnez-vous à votre âme et à celles qui l'entourent.
+4099	temps de recharge des permis
+4100	réduit
+4101	La royauté exige une action rapide ; le temps de recharge des permis est donc réduit, permettant de répondre plus vite aux caprices changeants des nobles.
+4102	La patience est une vertu, et désormais une nécessité, car le temps de recharge des permis est doublé. Le temps s'étire tandis que la cour attend la prochaine invocation d'un privilège royal.
+4103	coût des permis
+4104	divisé par deux
+4105	Les honorés ont le privilège de faire appel à leurs alliés plus souvent ; leurs demandes d'aide sont accueillies d'un signe de tête et à moitié prix, allégeant le fardeau du commandement.
+4106	doublé
+4107	Chaque demande d'aide coûte cher : un prix en honneur deux fois plus élevé que d'habitude. C'est le prix de l'urgence, à ne payer que lorsque le besoin est le plus pressant.
+4108	sensibilité psychique
+4109	Barricadez votre esprit contre toute pensée qui n'est pas la vôtre. Que votre esprit soit une véritable forteresse d'une constitution mentale inébranlable.
+4110	accrue
+4111	Étendez votre esprit pour embrasser le monde entier. Que votre esprit soit l'arme rapide d'un châtiment psychique.
+4112	gain de psyconcentration
+4113	En vous plongeant vous-même en transe et en atteignant l'érudition, vous vous libérez des chaînes du physique et manipulez le monde aussi facilement que vous respirez.
+4114	majordome
+4115	Spécialiste de la gestion, le majordome est l'intendant de la noblesse et le surveillant des domaines. Il a l'autorité pour organiser, gérer et assurer le bon fonctionnement de chaque aspect de la vie aristocratique, mais ne peut pas lui-même porter de titre. Il peut inciter tout son entourage à se surpasser, au prix d'une forte baisse de ses loisirs.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Gagne des loisirs en effectuant n'importe quel travail.
+4116	royauté
+4117	Ceux qui revêtent les habits de la royauté s'élèvent au-dessus des simples mortels. Chaque échelon de la noblesse apporte davantage de vénération du peuple, d'un signe de respect pour un franc-tenancier à une révérence émerveillée pour un haut stellarque.
+4118	Chaque couronne et chaque titre symbolisent un fardeau porté pour le bien de tous. Quel que soit le rang, un titre inspire un respect uniforme, reconnaissance de la place élevée de son porteur dans notre ordre.
+4119	Les titres et les couronnes, reliques d'une époque révolue, attirent davantage la colère que l'admiration. Ceux qui affichent leur statut de noble subissent un mépris égal.
+4120	haïe
+4121	Les titres royaux sont des chaînes qui entravent la liberté, chacun plus maudit que le précédent. Du franc-tenancier au haut stellarque, le mépris grandit avec le poids de la couronne : lourde est la tête qui la porte.
+4122	royauté : franc-tenancier
+4123	royauté : acolyte
+4124	royauté : chevalier
+4125	royauté : préteur

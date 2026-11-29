@@ -1,0 +1,90 @@
+3969	impressionnabilité de la pièce
+3970	nombre de participants
+3971	impact social de {PAWN_labelShort}
+3972	Squameux
+3973	Le {0} était anormal ! Un baragouin d'une hideur indescriptible ! Nous le dirions même squameux, mais nous ne savons même pas ce que ça veut dire ! Un mot imprononçable !
+3974	Maudit
+3975	Le {0} était maudit comme il se doit. Une litanie de sombres morbidités exprimées dans le crime, la perversion et la folie.
+3976	Blasphématoire
+3977	Le {0} était blasphématoire. La promesse de mondes cachés et insondables d'une vie étrange qui palpite dans les gouffres au-delà des étoiles et pèse hideusement sur notre propre globe dans des dimensions impies que seuls les morts et les lunatiques peuvent entrevoir.
+3978	Abject
+3979	Le {0} était abject ! Nous vivons sur une île paisible d'ignorance au milieu de noires mers d'infini, et il n'était pas prévu que nous voyagions loin.
+3980	sacrifice
+3981	un animal d'une taille corporelle d'au moins 0,8
+3982	Selon la qualité du rituel, les participants auront entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours. Si le rituel est au moins ennuyeux, tous les participants seront récompensés par la peste.
+3983	guide moral présent
+3984	commencé à un autel
+3985	Raté
+3986	Le {0} était terrible ! Le discours était bégayant et incohérent, et la mise à mort a été bâclée. Le cadavre est resté là, inerte, sans libérer le moindre miasme sacré. Quelle perte de temps !
+3987	Ennuyeux
+3988	Le {0} était ennuyeux. Le discours était répétitif et la technique de mise à mort laissait à désirer. Mais la peste bénie est désormais parmi nous.
+3989	Satisfaisant
+3990	Le {0} était satisfaisant. Le discours avait du sens, et un miasme sacré s'est libéré du cadavre, nous baignant tous d'un vent de peste sacré.
+3991	Spectaculaire
+3992	Le {0} était spectaculaire ! Le discours a mené tout le monde au bord de la frénésie, et un vent de peste sacré s'est échappé du cadavre de l'animal pour nous bénir.
+3993	colon suicidaire
+3994	Selon la qualité du rituel, les participants auront entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours. Tous les participants doivent être en bonne santé pour y assister.
+3995	Le {0} était terrible ! La lame a été enfoncée de travers et il y avait du sang et des entrailles partout. Répugnant !
+3996	Le {0} était ennuyeux. Le discours semblait forcé. Au moins, nous avons restauré l'honneur de notre colonie.
+3997	Honorable
+3998	Le {0} a restauré l'honneur de notre colonie. L'ombre de la défaite n'obscurcit plus nos esprits.
+3999	Inoubliable
+4000	Le {0} était inoubliable ! Tout le monde se souviendra du courage, de la maîtrise de soi et de la détermination. L'honneur de notre colonie est désormais sans tache.
+4001	converti
+4002	Si tout se passe bien, la certitude idéologique de la cible baisse ou elle se convertit. Si ça tourne mal, elle gagne en certitude dans ses anciennes croyances.
+4003	attentes de {PAWN_labelShort}
+4004	Le {0} était terrible ! Dès le premier mot, ce fut une dispute stérile, qui s'est éternisée de façon gênante.
+4005	Inefficace
+4006	Le {0} était inefficace. La plupart des arguments étaient confus, et le converti a contré ceux qui tenaient la route.
+4007	Efficace
+4008	Le {0} était efficace. Le discours a non seulement avancé des arguments solides et visiblement ébranlé les convictions du converti, mais a aussi diverti le public.
+4009	Magistral
+4010	Le {0} était magistral ! Les anciennes croyances semblaient se dissoudre sans effort et inévitablement, et notre vraie connaissance a été acceptée.
+4011	Les spectateurs doivent accepter d'assister à la conversion violente.
+4012	inquisiteur
+4013	prisonnier
+4014	un prisonnier
+4015	La conversion violente a 50 % de chances de convertir complètement le participant à votre idéoreligion, sinon il est exécuté. Selon la qualité du rituel, les participants auront entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.
+4016	commencé à un autel ou un idéogramme
+4017	Maladroit
+4018	Le {0} était maladroit. Le discours s'est éternisé en une dispute stérile. Les mots étaient vagues et peu convaincants.
+4019	Le {0} était satisfaisant. Le discours était émouvant et agréable à écouter.
+4020	Le {0} était spectaculaire ! Nos croyances l'emporteront à coup sûr sur toutes les autres !
+4021	organisateur de la foire commerciale
+4022	Selon la qualité du rituel, et tant qu'elle est positive, entre 1 et 6 caravanes marchandes de factions amies arrivent. Selon la qualité du rituel, les participants auront aussi entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.\n\nSi la microélectronique a été recherchée, il faudra au moins 200 pièces d'argent près d'une balise commerciale valide pour que la foire fonctionne correctement, sinon les participants recevront un malus d'humeur « foire commerciale au rabais ».
+4023	organisateur de la foire commerciale présent
+4024	Mal organisée
+4025	La {0} était très mal organisée ! Avec un effort d'aussi piètre qualité, aucune caravane supplémentaire ne sera attirée par notre colonie...
+4026	Sans intérêt
+4027	La {0} était sans intérêt. Quelques transactions passionnantes ont eu lieu, mais c'était surtout d'ennuyeuses discussions d'affaires. Heureusement, c'était assez intéressant pour attirer une caravane vers notre colonie, qui devrait bientôt arriver.
+4028	Bien organisée
+4029	La {0} était très bien organisée. Il y a eu beaucoup d'échanges et de réseautage. Heureusement, au moins trois caravanes seront attirées vers notre colonie et devraient bientôt arriver.
+4030	Merveilleuse
+4031	La {0} était un événement merveilleux ! Nous avons discuté de paradigmes économiques passionnants et innovants, et notre colonie sera réputée comme un centre d'enseignement de la finance. Avec un tel spectacle, au moins six caravanes seront attirées vers notre colonie et devraient bientôt arriver.
+4032	duelliste
+4033	le chef actuel
+4034	duelliste 2
+4035	le colon ayant la meilleure compétence de corps à corps
+4036	Selon la qualité du rituel, les participants auront entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.
+4037	organisateur du défi présent
+4038	Le défi pour la direction était terrible ! Les combattants ont tâtonné en s'évitant maladroitement, dans une longue démonstration de lâcheté et de faiblesse. Le regarder n'a fait que rendre les gens tristes.
+4039	Le défi pour la direction était ennuyeux. Les combattants ne se sont pas engagés, donc aucun moment palpitant. Au moins, notre chef est le plus fort.
+4040	Bon
+4041	Le défi pour la direction était bon. Les combattants voulaient du sang et ont montré un vrai courage. Nous savons maintenant que notre chef est le plus fort.
+4042	Le défi pour la direction était inoubliable ! Les deux combattants ont tout donné, et nous savons que notre chef est désormais le plus fort d'entre nous !
+4043	astrologue
+4044	Les participants obtiendront des résultats totalement aléatoires, sans tenir compte de la qualité du rituel.
+4045	Impénétrable
+4046	Notre destin a été révélé par les étoiles.
+4047	Les participants doivent être des adultes consentants.
+4048	organisateur de l'orgie
+4049	Chaque participant aura le souvenir « a eu sa dose d'amour », mais les effets négatifs d'une orgie de mauvaise qualité seront bien plus graves que d'habitude. Selon la qualité du rituel, les participants auront entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.\nRemarque : tous les participants doivent être des adultes consentants. Si le guide moral n'est pas adulte, le rituel apparaîtra comme bloqué.
+4050	organisateur de l'orgie présent
+4051	Grotesque
+4052	L'{0} était grotesque ! Quand on pense à une orgie, on imagine des gens séduisants. Là, c'était... tout le contraire. Ces images mettront du temps à s'effacer.
+4053	L'{0} était gênante. Tout le monde est resté assis sans trop savoir quoi faire, avec des corps nus étendus partout. Plutôt décevant.
+4054	Sexy
+4055	L'{0} était très sexy. Nous nous sommes donnés les uns aux autres dans une expression commune de nos passions les plus profondes.
+4056	Grisante
+4057	L'{0} était grisante ! Nous avons tous mis nos masques de bal mondain et dévoilé nos corps. Un déferlement d'extase sans pareil a fait trembler nos corps d'une excitation à peine contenue.
+4058	chanteur
