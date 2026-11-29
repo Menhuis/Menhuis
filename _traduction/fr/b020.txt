@@ -1,0 +1,140 @@
+11968	Dusk Striker
+11969	Le Dusk Striker, un fusil à pompe entièrement automatique chambré en cartouches de calibre 10.\n\nFaisant partie de l'ensemble Dusk, ces armes rares sont entourées de mystère. La légende dit qu'avant que leurs plans ne soient débloqués pour la reproduction, le seul moyen de les obtenir était de gagner un sport sanglant de survivants dans un ancien monde perdu à cause d'une épidémie virale. Un voyageur entre les mondes connu seulement sous le nom d'« AdminPwn » est l'auteur reconnu de l'ensemble Dusk, et c'est lui qui choisissait à qui remettre l'équipement dans la ville intérieure de Fairview.
+11970	Dusk Enforcer
+11971	Le Dusk Enforcer, un pistolet semi-automatique déroutant. Cette arme de poing peut tirer à l'infini sans munitions. Comment c'est possible, nul ne le sait, à part ses créateurs. D'après les études balistiques, la balle qui sort du canon ressemble à une munition d'arme de poing de calibre .50 au vu des blessures d'entrée et de sortie.\n\nFaisant partie de l'ensemble Dusk, ces armes rares sont entourées de mystère. La légende dit qu'avant que leurs plans ne soient débloqués pour la reproduction, le seul moyen de les obtenir était de gagner un sport sanglant de survivants dans un ancien monde perdu à cause d'une épidémie virale, le monde clos de Fairview. Un voyageur entre les mondes connu seulement sous le nom d'« AdminPwn » est l'auteur reconnu de l'ensemble Dusk, et c'est lui qui choisissait à qui remettre l'équipement dans la ville intérieure de Fairview.
+11972	corpse destroyer
+11973	Destructrice et abominable, personne ne sait comment cette arme a été créée, qui l'a réellement conçue et construite, ni même d'où elle vient. C'est une mitrailleuse polyvalente chambrée en 7,62x51 mm. Elle est fabriquée à partir des restes conservés de « morts-vivants » N-4 ; la superstition veut qu'elle ait sa propre volonté et qu'on entende encore, quand on tire, les cris des infectés qui composent ses pièces.
+11974	Dusk Carbine
+11975	La Dusk Carbine. Une arme semi-automatique élégante à canon long, chambrée en 12,7x99 mm.\n\nFaisant partie de l'ensemble Dusk, ces armes rares sont entourées de mystère. La légende dit qu'avant que leurs plans ne soient débloqués pour la reproduction, le seul moyen de les obtenir était de gagner un sport sanglant de survivants dans un ancien monde perdu à cause d'une épidémie virale, le monde clos de Fairview. Un voyageur entre les mondes connu seulement sous le nom d'« AdminPwn » est l'auteur reconnu de l'ensemble Dusk, et c'est lui qui choisissait à qui remettre l'équipement dans la ville intérieure de Fairview.
+11976	Un fusil fabriqué à l'origine sur mesure pour un membre de V.O.I.D.\n\nUn voyageur entre les mondes connu sous le nom d'AdminPwn l'a fabriqué pour cette personne après avoir découvert des ressources extraterrestres sur leur ancien monde natal. Le fusil GAUSS offrait un avantage indispensable face aux variantes de Nérotonine type 4 qui sévissaient dans la ville intérieure, un enfer où les survivants devaient se battre chaque jour pour rester en vie.
+11977	chambre de conversion N-4
+11978	Une chambre de conversion à la Nérotonine-4. Elle semble provenir du laboratoire d'un vaisseau spatial.\n\nElle libère lentement des vapeurs qui détruisent la végétation alentour.
+11979	Une chambre de conversion à la Nérotonine-4. Elle semble provenir du laboratoire d'un vaisseau spatial. Quelque chose cloche avec celle-ci ; ceux qui s'en approchent sentent à l'intérieur une présence incroyablement menaçante.\n\nElle libère lentement des vapeurs qui détruisent la végétation alentour.
+11980	chambre de renaissance N-4
+11981	Une chambre de renaissance à la Nérotonine-4. Elle semble provenir du laboratoire d'un vaisseau spatial.\n\nUn écran endommagé aux mots inintelligibles vous supplie, par des symboles d'avertissement, de rester à l'écart.\n\nElle libère lentement des vapeurs qui détruisent la végétation alentour.
+11982	chambre du diable N-4
+11983	Une chambre de conversion à la Nérotonine-4. Elle semble provenir du laboratoire d'un vaisseau spatial.\n\nUn écran mourant semble lutter pour rester allumé, clignotant en rouge et affichant des symboles d'avertissement. Votre regard est attiré par un mot en particulier : « Devil » ; le reste du texte est illisible à cause des fissures et des dégâts internes.\n\nElle libère lentement des vapeurs qui détruisent la végétation alentour.
+11984	Moteur d'Azathoth
+11985	Dans les recoins oubliés de l'univers se trouve un appareil abominable, né d'une race de fous qui cherchaient à accéder au rang de dieux. Ils ont construit cette arme apocalyptique pour anéantir des mondes entiers et tout ce qu'ils contiennent, dans une tentative grotesque de devenir maîtres de la création. Le nom de l'arme est murmuré à voix basse par ceux qui craignent sa terrible puissance : le Moteur d'Azathoth. Quand il est déclenché, le noyau de la planète s'effondre sur lui-même, libérant une force cataclysmique qui engloutit tout sur son passage et ne laisse derrière elle que cendres cosmiques et désespoir.
+11986	utilise une puce de contrôle Secronom.
+11987	contacte TargetA.
+11988	avale TargetA.
+11989	relâche TargetA.
+11990	Raid : V.O.I.D.
+11991	$customLetterText
+11992	$customLetterLabel
+11993	{BASELABEL} à la poursuite de [../joiner_nameDef]
+11994	{BASETEXT}\n              \nLes [enemyFaction_pawnsPlural] sont venus chercher [../joiner_nameDef].
+11995	arme tueuse de planètes
+11996	Un avant-poste de V.O.I.D. qui contient l'arme tueuse de planètes.
+11997	cache d'objets
+11998	Une cache d'objets de valeur.
+11999	Souche Mère de Nérotonine type 4. Ce sujet était autrefois une femme enceinte ; son enfant à naître a visiblement fusionné avec le ventre de la mère, formant un second visage.\n\nLa Mère est l'un des résultats les plus abominables du virus N4 : un cadavre ambulant portant le rappel permanent de ce qu'aurait pu être la vie d'un enfant. Lente par rapport aux autres variantes de sa catégorie, la Mère possède une attaque à distance : elle vomit un acide volatil qui se dissipe vite et peut faire fondre armures et bâtiments.\n\nLa souche N-4 rend ce sujet très résistant au feu.
+12000	vomi acide
+12001	titan
+12002	Variante Titan de Nérotonine type 4, un sujet hypertrophié et musculeux dont les os sortent du corps.\n\nLa force du Titan tient à sa capacité à déferler dans les rues, traversant les véhicules sur son chemin en ne perdant presque pas de vitesse pour poursuivre sa proie. La souche N4 a rendu les os de ce sujet aussi solides que le béton, voire plus. Le Titan est donc un char vivant, capable d'encaisser de nombreux coups violents avant de tomber.\n\nLa souche N-4 rend ce sujet très résistant au feu.
+12003	Wraith
+12004	Variante Wraith de Nérotonine type 4, aussi appelée « l'Ange destructeur ».\n\nLes tentacules du Wraith peuvent percer le blindage lourd des chars. Ce sont l'archétype de toutes les mutantes N-4. Les Wraiths sont peut-être les moins atteintes mentalement par les mutations de la Nérotonine-4, ce qui leur permet de garder leur acuité mentale d'avant la mort. Dans leur monde, on les voyait comme un rappel inquiétant de ce que l'humanité avait de meilleur.\n\nLa souche N-4 rend ce sujet très résistant au feu.
+12005	araignée géante
+12006	Variante Araignée géante de Nérotonine type 4, une souche que l'on trouve généralement chez les sujets de morphologie athlétique.\n\nCette souche est une forme évoluée de la mutation « Araignée », qui fait pousser aux infectés une paire supplémentaire de 4 bras.\n\nOn ne sait pas comment elles ont pu grandir à ce point. L'hypothèse est que le virus N4 a muté l'hypophyse pour lui faire sécréter d'énormes quantités d'hormone de croissance, la même mutation que l'on trouverait chez les Titans et les Wraiths. L'intelligence de cette créature est à peu près celle de son prédécesseur, un défaut qui permet de la piéger facilement.\n\nLa souche N-4 rend ce sujet très résistant au feu.
+12007	Mère
+12008	wraith
+12009	traqueur
+12010	Nouvelle variante de Nérotonine type 4, le Traqueur est une créature incroyablement intelligente qui semble prendre plaisir à chasser sa proie. Les survivants qui lui ont échappé racontent avoir entendu une respiration lourde et menaçante en approchant de sa présence, hors de vue.
+12011	corps de mutant N4
+12012	clavicule gauche
+12013	auriculaire gauche
+12014	annulaire gauche
+12015	majeur gauche
+12016	index gauche
+12017	pouce gauche
+12018	clavicule droite
+12019	auriculaire droit
+12020	annulaire droit
+12021	majeur droit
+12022	index droit
+12023	pouce droit
+12024	fémur gauche
+12025	tibia gauche
+12026	petit orteil gauche
+12027	quatrième orteil gauche
+12028	orteil médian gauche
+12029	deuxième orteil gauche
+12030	gros orteil gauche
+12031	fémur droit
+12032	tibia droit
+12033	petit orteil droit
+12034	quatrième orteil droit
+12035	orteil médian droit
+12036	deuxième orteil droit
+12037	gros orteil droit
+12038	première épaule gauche
+12039	première épaule droite
+12040	deuxième épaule gauche
+12041	deuxième clavicule gauche
+12042	deuxième bras gauche
+12043	deuxième humérus gauche
+12044	deuxième radius gauche
+12045	deuxième griffe gauche
+12046	deuxième auriculaire gauche
+12047	deuxième annulaire gauche
+12048	deuxième majeur gauche
+12049	deuxième index gauche
+12050	deuxième épaule droite
+12051	deuxième clavicule droite
+12052	deuxième bras droit
+12053	deuxième humérus droit
+12054	deuxième radius droit
+12055	deuxième griffe droite
+12056	troisième épaule gauche
+12057	troisième clavicule gauche
+12058	troisième bras gauche
+12059	troisième humérus gauche
+12060	troisième radius gauche
+12061	troisième griffe gauche
+12062	troisième épaule droite
+12063	troisième clavicule droite
+12064	troisième bras droit
+12065	troisième humérus droit
+12066	troisième radius droit
+12067	troisième griffe droite
+12068	cerveau
+12069	œil
+12070	oreille
+12071	nez
+12072	mâchoire
+12073	cage thoracique
+12074	colonne vertébrale
+12075	pied
+12076	langue
+12077	lame droite
+12078	lame gauche
+12079	tentacule gauche
+12080	tentacule droit
+12081	torse
+12082	épaule
+12083	bras
+12084	main
+12085	doigt
+12086	taille
+12087	orteil
+12088	clavicule
+12089	sternum
+12090	humérus
+12091	radius
+12092	bassin
+12093	fémur
+12094	tibia
+12095	cœur
+12096	poumon
+12097	rein
+12098	foie
+12099	estomac
+12100	rumbler évolué
+12101	Un rumbler évolué. Cette créature est une variante de Nérotonine type 4 que l'on trouvait souvent dans des zones dangereuses appelées « zones violettes » sur les cartes où la peste s'est répandue. Ces zones sont réputées plus dangereuses que les zones noires et les survivants les ont surnommées « couloir de la mort » à cause de la forte mortalité des pillards qui s'y aventurent.
+12102	long-bras évolué
+12103	Un long-bras évolué : la créature a des os renforcés qui sortent de ses bras allongés et forment une lame. Cette créature est une variante de Nérotonine type 4 que l'on trouvait souvent dans des zones dangereuses appelées « zones violettes » sur les cartes où la peste s'est répandue. Ces zones sont réputées plus dangereuses que les zones noires et les survivants les ont surnommées « couloir de la mort » à cause de la forte mortalité des pillards qui s'y aventurent.
+12104	lame du bras gauche
+12105	lame du bras droit
+12106	long-bras irradié
+12107	Le long-bras irradié, une étape au-delà de la variante long-bras évolué : il grandit, change de couleur de peau et gagne en férocité. Cette créature est une variante de Nérotonine type 4 que l'on trouvait souvent dans des zones dangereuses appelées « zones violettes » sur les cartes où la peste s'est répandue. Ces zones sont réputées plus dangereuses que les zones noires et les survivants les ont surnommées « couloir de la mort » à cause de la forte mortalité des pillards qui s'y aventurent.
