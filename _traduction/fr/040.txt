@@ -1,0 +1,154 @@
+4685	Renommer
+4686	Renommer cette porte de saut.
+4687	Se téléporter vers {0}
+4688	Annuler la barrière de saut
+4689	Cliquez pour annuler la barrière de saut sur le lanceur.
+4690	Modifier
+4691	Sans titre
+4692	Contenu :
+4693	Cliquez pour retirer
+4694	Vendre de l'eltex est contraire à la loi impériale. Cela pourrait affecter vos relations futures avec l'Empire.
+4695	Offrir de l'eltex est contraire à la loi impériale. Cela pourrait affecter vos relations futures avec l'Empire.
+4696	Empire en colère
+4697	L'Empire a appris que vous faisiez du {0} d'eltex dans son dos. Il considère cela comme contraire à la loi impériale, et vos relations se sont dégradées.
+4698	don
+4699	La bonne volonté de {FACTION_name} est maintenant de {1}. (Réduite de {2})
+4700	Choisir un psysort :
+4701	Créer un psyanneau
+4702	Verrouillé
+4703	Corps consommés : +{0}
+4704	Mode développeur
+4705	Pas assez de points disponibles
+4706	Psysorts inclus :
+4707	survol
+4708	{0}\n\nCapturer des psylanceurs est une stratégie viable et peut être avantageux.
+4709	Verrouillé : nécessite un titre royal
+4710	Verrouillé : ne peut pas être débloqué avec des points
+4711	Chance de succès
+4712	Coma psychique pendant
+4713	ouragan
+4714	Le vent extrême ralentit tous ceux qui ne sont pas sous un toit.
+4715	facteur de coût de psyconcentration
+4716	Multiplicateur du coût en psyconcentration des psysorts.
+4717	chaleur neurale minimale
+4718	La quantité minimale de chaleur neurale. Elle augmente en maintenant certains psysorts, qui donnent une chaleur qui ne disparaît jamais.
+4719	masque en eltex
+4720	Un masque d'une beauté artistique impressionnante qui émane de l'énergie psychique. Cache le visage de son porteur mais offre peu de protection physique. Ses matériaux spéciaux augmentent la sensibilité psychique de son porteur et dissipent la chaleur neurale.
+4721	cape en eltex
+4722	Une longue cape au motif mystique, qui pend d'un côté du torse. Ses matériaux spéciaux augmentent la sensibilité psychique de son porteur et dissipent la chaleur neurale.
+4723	armure de plates de prestige
+4724	Des plaques d'armure solides qui se chevauchent et couvrent tout le corps, du cou aux pieds.\n\nCoûteuse et magnifique, une armure de prestige comme celle-ci est généralement réservée aux personnes de haut rang. Des fils d'eltex intégrés augmentent aussi la sensibilité psychique de son porteur.
+4725	psyanneau
+4726	Un anneau en eltex créé par un technomancien expérimenté. Il contient le savoir d'un psysort précis et peut être utilisé par d'autres psylanceurs pour le lancer.
+4727	scories métalliques
+4728	gravats de roche
+4729	dague en eltex
+4730	Une dague médiévale parcourue de matériaux de concentration psychique. Elle augmente la sensibilité psychique et la dissipation de la chaleur neurale de son porteur, tout en étant une excellente arme de corps à corps, sur le même principe que tout couteau : un manche pour la tenir et un tranchant pour couper.
+4731	masse en eltex
+4732	Une masse médiévale parcourue de matériaux de concentration psychique. Elle augmente la sensibilité psychique et la dissipation de la chaleur neurale de son porteur, tout en étant une excellente arme de corps à corps, conçue pour des coups efficaces et des impacts mortels.
+4733	épée en eltex
+4734	Une épée médiévale parcourue de matériaux de concentration psychique. Elle augmente la sensibilité psychique et la dissipation de la chaleur neurale de son porteur, tout en étant une excellente arme de corps à corps. Idéale pour percer ou trancher. Légère et agile, elle peut parfois battre des armes plus grandes et plus lourdes.
+4735	perles de chaleur
+4736	Des perles de chaleur mystiques créées par un technomancien en condensant la chaleur psychique sous forme physique. On peut les lancer sur d'autres psylanceurs pour libérer une quantité folle de chaleur psychique, désactivant brièvement leur capacité à lancer des psysorts.
+4737	lancer une perle de chaleur
+4738	utilisation
+4739	transfère l'essence à TargetA
+4740	debout.
+4741	minerai d'eltex
+4742	Roche contenant des fragments d'eltex.
+4743	météore d'eltex
+4744	L'emplacement d'un météore d'eltex, très convoité par l'Empire. Vous y rendre vous permettra d'obtenir de l'eltex pour fabriquer de l'équipement de psysort.
+4745	eltex
+4746	Un minéral extrêmement mystérieux, à la fois malléable et servant de conduit physique aux psysorts. Comme les psysorts proviennent des moteurs archotechs, certains supposent que ces minéraux ont été fabriqués par les archotechs, ou qu'ils ont développé leurs moteurs grâce à cet étrange minéral.
+4747	tête rocheuse
+4748	corps rocheux
+4749	tête métallique
+4750	corps métallique
+4751	crâne
+4752	jambe squelettique
+4753	bras squelettique
+4754	construction de roche
+4755	construction de métal
+4756	squelette
+4757	porte de saut
+4758	Un point d'entrée psychique vers un réseau de portails.
+4759	cristal de glace
+4760	Un petit cristal de glace qui refroidit la pièce. Peut aider à congeler les denrées périssables.
+4761	mur de glace
+4762	Un mur fragile fait de glace. Il fond à la chaleur.
+4763	rayon de feu
+4764	tornade de feu
+4765	vortex
+4766	générateur d'ouragan
+4767	sphère temporelle
+4768	modificateur de ciel
+4769	émergence
+4770	petit bouclier sacré
+4771	grand bouclier sacré
+4772	ténèbres
+4773	leurre
+4774	boule de feu
+4775	Une boule de feu lancée par un embraseur
+4776	rayon oculaire
+4777	éclair
+4778	Un éclair lancé par un seigneur statique
+4779	éclair en chaîne
+4780	boule de foudre
+4781	pic de glace
+4782	Un pic de glace lancé par le façonneur de givre.
+4783	rayon de givre
+4784	souffle de feu
+4785	souffle de glace
+4786	petite météorite
+4787	âme
+4788	Basilicus Bestower
+4789	Basilicus impose la volonté de l'empereur partout où il va, accordant de grands pouvoirs à ceux qui le méritent. Les ballades épiques deviennent encore plus fantastiques quand tout le monde a accès aux pouvoirs psychiques.
+4790	explosion de chaleur neurale
+4791	pourriture
+4792	{0} a pourri jusqu'à la mort.
+4793	errance triste
+4794	{0} n'erre plus dans la tristesse.
+4795	errance triste
+4796	{0} a craqué et erre dans la tristesse.
+4797	État mental : errance triste
+4798	enragé territorial
+4799	{0} est devenu un enragé territorial !
+4800	L'instinct de défense territoriale de {0} a pris fin.
+4801	Enragé : territorial
+4802	rage
+4803	{0} est en rage !
+4804	La rage de {0} a pris fin.
+4805	En rage
+4806	fuite
+4807	fuir
+4808	{0} prend la fuite.
+4809	{0} ne fuit plus.
+4810	État mental : fuite
+4811	raid en pause
+4812	Un chronopathe met un raid en pause.
+4813	séisme temporel
+4814	Une perturbation temporelle massive.
+4815	ouragan forcé
+4816	Un seigneur statique crée un ouragan.
+4817	tempête d'éclairs
+4818	Une tempête localisée anormale frappe une petite zone d'éclairs à répétition.
+4819	Une tempête d'éclairs localisée anormale frappe une petite zone. Cela peut provoquer d'énormes incendies.
+4820	ombres intensifiées
+4821	Toutes les zones de cet endroit à moins de 50 % de luminosité sont plongées dans l'obscurité totale.
+4822	fabriquer une robe en eltex
+4823	Fabriquer une robe en eltex.
+4824	Fabrique une robe en eltex.
+4825	fabriquer un masque en eltex
+4826	Fabriquer un masque en eltex.
+4827	Fabrique un masque en eltex.
+4828	fabriquer une cape en eltex
+4829	Fabriquer une cape en eltex.
+4830	Fabrique une cape en eltex.
+4831	fabriquer un gilet en eltex
+4832	Fabriquer un gilet en eltex.
+4833	Fabrique un gilet en eltex.
+4834	fabriquer une chemise en eltex
+4835	Fabriquer une chemise en eltex.
+4836	Fabrique une chemise en eltex.
+4837	fabriquer un bâton en eltex
+4838	Fabriquer un bâton en eltex.

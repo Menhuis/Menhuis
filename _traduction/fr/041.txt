@@ -1,0 +1,142 @@
+4839	Fabrique un bâton en eltex.
+4840	fabriquer un casque en eltex
+4841	Fabriquer un casque en eltex.
+4842	Fabrique un casque en eltex.
+4843	fabriquer une calotte en eltex
+4844	Fabriquer une calotte en eltex.
+4845	Fabrique une calotte en eltex.
+4846	contrôle mental
+4847	Contrôle mental d'origine psychique, donnant un contrôle absolu à une autre personne.
+4848	confusion mentale
+4849	Confusion mentale d'origine psychique, causée par la tentative d'être deux personnes à la fois.
+4850	guidage psychique
+4851	Guidage d'origine psychique par une autre personne.
+4852	guide psychique
+4853	Absence d'esprit d'origine psychique causée par le guidage d'une autre personne.
+4854	chanceux
+4855	Chance d'origine psychique qui permet à cette personne de toujours toucher sa cible et de ne jamais être touchée par l'ennemi.
+4856	malchanceux
+4857	Malchance d'origine psychique qui empêche cette personne de toucher sa cible, tout en se faisant toujours toucher par l'ennemi.
+4858	recharge
+4859	De l'électricité est canalisée vers une batterie proche.
+4860	Un vortex électrique rend les déplacements difficiles.
+4861	Un ouragan rend les déplacements et la vision difficiles.
+4862	béatitude
+4863	Des vagues de sérénité émanent du plus profond de soi, apportant la paix de l'esprit et réduisant la conscience.
+4864	mal de l'âge
+4865	Maladie psychique liée à l'âge qui réduit fortement la manipulation et la conscience.
+4866	onde psychique
+4867	Une puissante force psychique qui affecte tous les ennemis humanoïdes de la zone, les rendant plus troublés, terrifiés et paranoïaques.
+4868	bouclier de glace
+4869	Un bouclier psychique qui protège de l'hypothermie et gèle les ennemis qui le touchent.
+4870	Un rayon de givre très destructeur et glacial.
+4871	gelé
+4872	Cette entité est entièrement prise dans un bloc de glace et ne pourra pas bouger avant qu'il ne fonde.
+4873	lance un blizzard
+4874	Cette entité lance un blizzard.
+4875	blizzard
+4876	Un vent violent chargé de neige qui réduit la vue, la manipulation et la vitesse de déplacement.
+4877	détraqué
+4878	Programmation piratée psychiquement qui perturbe les opérations IFF.
+4879	alimentation
+4880	Génère une alimentation électrique infinie pour une structure donnée.
+4881	bouclier animal
+4882	Un surbouclier qui protège l'animal de toutes les attaques à distance.
+4883	vivacité d'esprit
+4884	Sensation de clarté et de curiosité d'origine psychique. Améliore la vitesse de recherche et d'apprentissage des compétences.
+4885	Essence de
+4886	Fragment psychiquement séparé de la personnalité de quelqu'un, insufflé dans cet être.
+4887	vision nocturne
+4888	Capacité d'origine psychique à voir à travers l'obscurité et les ombres.
+4889	Vision nocturne d'origine psychique.
+4890	productivité psychique
+4891	Amélioration de la vitesse de travail d'origine psychique.
+4892	apaisement psychique
+4893	Distorsions perceptives d'origine psychique, agréables, qui donnent un bonus d'humeur temporaire.
+4894	lien de groupe
+4895	Lien d'origine psychique entre plusieurs entités. Tout psysort de type « parole de » résonne entre tous les individus liés.
+4896	douleur psychique
+4897	Douleur physique extrême d'origine psychique.
+4898	protection psychique
+4899	Protection physique d'origine psychique contre les dégâts subis.
+4900	hallucination
+4901	Une puissante suggestion psychique qui remodèle la réalité aux yeux des personnes affectées, leur faisant percevoir leur quotidien comme une vie de luxe.
+4902	pourriture vitale
+4903	Nécrose de masse d'origine psychique, qui fait pourrir les membres et organes vivants et sains de la victime.
+4904	une pourriture
+4905	Une pourriture.
+4906	Pourri
+4907	vitalité psychique
+4908	Vitalité d'origine psychique volée à une autre personne.
+4909	faiblesse psychique
+4910	Faiblesse d'origine psychique causée par le vol de vitalité par une autre personne.
+4911	marche fantôme
+4912	Déphasage de la matière d'origine psychique.
+4913	parole des morts
+4914	Lien d'origine psychique avec l'esprit d'une personne décédée.
+4915	corps consommés
+4916	Le nombre de corps consommés grâce au psysort Consommer les corps. Chaque corps consommé augmente la chaleur neurale maximale de 1.
+4917	bouclier de mort
+4918	Immortalité d'origine psychique qui dure une journée.
+4919	dissimulé
+4920	Invisibilité d'origine psychique.
+4921	focus d'ombre
+4922	Augmentation de la sensibilité psychique d'origine psychique, selon le manque de lumière autour du psylanceur.
+4923	sacrifié
+4924	Ablation d'un membre d'origine psychique causée par un puissant psysort. Cette partie du corps ne repoussera en aucun cas, même avec de puissants artefacts de soin.
+4925	Cette créature a une sensibilité à la douleur réduite et met plus de temps à tomber à terre à cause de la douleur.
+4926	aucune sensibilité à la douleur
+4927	choc psychique
+4928	un choc psychique
+4929	Un état de chaos psychique dans le cerveau et l'esprit. Causé par des attaques psychiques ou un niveau critique de chaleur neurale, cet effet est invalidant jusqu'à ce qu'il se dissipe.
+4930	guérison psychique
+4931	Accélération de la guérison d'origine psychique.
+4932	stabilisation psychique
+4933	Stase d'origine psychique qui stoppe tout saignement.
+4934	immunité psychique
+4935	Renforcement de l'immunité d'origine psychique.
+4936	surbouclier psychique
+4937	Barrière de saut personnelle d'origine psychique. Impénétrable aux projectiles.
+4938	barrière de saut gardienne
+4939	Barrière défensive façonnée psychiquement, qui génère beaucoup de chaleur psychique pour se maintenir.
+4940	coma de régénération psychique
+4941	Régénération des tissus d'origine psychique, capable de refermer les plaies et de régénérer les parties du corps manquantes.
+4942	régénération
+4943	Régénère les blessures, nouvelles comme anciennes.
+4944	Détruit
+4945	psylien
+4946	Va-t'en, tricheur
+4947	bouclier de feu
+4948	Un bouclier de feu qui enflamme les attaquants au corps à corps
+4949	aura statique
+4950	Une aura d'électricité statique qui inflige des dégâts IEM à tout ce qui l'entoure
+4951	agilité psychique
+4952	Augmentation de l'agilité d'origine psychique, qui accroît fortement la vitesse de déplacement.
+4953	focus de lame
+4954	Concentration au combat d'origine psychique, qui améliore fortement les capacités au corps à corps.
+4955	focus de tir
+4956	Concentration au combat d'origine psychique, qui améliore fortement les capacités de tir.
+4957	montée psychique
+4958	Montée d'adrénaline d'origine psychique, qui améliore la vue, l'ouïe et les déplacements.
+4959	frénésie psychique
+4960	Frénésie temporaire d'origine psychique. L'énergie se restaure à chaque victime successive.
+4961	tir guidé
+4962	Précision démentielle d'origine psychique.
+4963	construction d'acier
+4964	Un morceau de scories d'acier animé par une puissante énergie psychique. Il engage les menaces proches et protège son maître de tout danger.\n\n<color=#E5E54C>Effet en jeu :</color> les constructions génèrent une chaleur constante pour le lanceur qui les a invoquées. En garder trop en vie peut empêcher le psylanceur de lancer d'autres capacités.
+4965	VPE_BreakLink
+4966	VPE_BreakLinkDesc
+4967	Un morceau de roche animé par une puissante énergie psychique. Il effectue des tâches simples dans la colonie, sans relâche et avec un dévouement total.\n\n<color=#E5E54C>Effet en jeu :</color> les constructions génèrent une chaleur constante pour le lanceur qui les a invoquées. En garder trop en vie peut empêcher le psylanceur de lancer d'autres capacités.
+4968	La dépouille d'un défunt réanimée psychiquement. Extrêmement agressive, mais elle finira bientôt par se désagréger.
+4969	Ce n'est peut-être pas si mal.
+4970	Je crois que les choses s'arrangent.
+4971	Tout s'améliore, lentement mais sûrement.
+4972	Je me sens bien en ce moment, les choses s'arrangent.
+4973	Je me sens tout chose, simplement être en vie, c'est génial.
+4974	Je suis sur le point d'exploser de joie. J'adore cette colonie, j'adore ce monde et toutes les vies qui l'habitent.
+4975	Toutes les couleurs de ce monde sont si vives, les sons si paisibles, l'air si pur. Cette vie me coupe le souffle.
+4976	C'est ça, n'est-ce pas ? J'ai vraiment atteint le nirvana. La vie elle-même est l'incarnation du bonheur.
+4977	esprit effacé
+4978	Je ne me souviens de rien, je redécouvre tout !
+4979	Tous ceux que je connaissais ont tellement changé. Ce séisme temporel m'a vraiment chamboulé.
+4980	Je connais mon avenir !
