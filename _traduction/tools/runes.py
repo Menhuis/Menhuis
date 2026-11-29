@@ -25,6 +25,12 @@ for f in sys.argv[1:]:
         m=re.fullmatch(r'([Rr])une of (\w+)( (?:I|II|III|IV|V))?',t)
         if m and m.group(2).lower() in N:
             print(f"{i}\t{'R' if m.group(1)=='R' else 'r'}une de {N[m.group(2).lower()]}{m.group(3) or ''}"); continue
+        m=re.fullmatch(r'craft rune of (\w+)( (?:I|II|III|IV|V))',t)
+        if m and m.group(1).lower() in N: print(f"{i}\tfabriquer une rune de {N[m.group(1).lower()]}{m.group(2)}"); continue
+        m=re.fullmatch(r'Crafting rune of (\w+)( (?:I|II|III|IV|V))\.',t)
+        if m and m.group(1).lower() in N: print(f"{i}\tFabrique une rune de {N[m.group(1).lower()]}{m.group(2)}."); continue
+        m=re.fullmatch(r'Inscribe a Rank ([IVX]+) Rune of (\w+) for socketing into (weapons|armors?)\.',t)
+        if m and m.group(2).lower() in N: print(f"{i}\tGraver une rune de {N[m.group(2).lower()]} de rang {m.group(1)} à sertir dans {'les armes' if m.group(3)=='weapons' else 'les armures'}."); continue
         m=re.fullmatch(r'(.+?) Rank ([IVX]+) rune - apply to (a weapon|armor) at a Runic Station\.',t)
         if m and m.group(1) in D:
             tgt="une arme" if m.group(3)=="a weapon" else "une armure"

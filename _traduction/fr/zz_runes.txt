@@ -168,6 +168,261 @@
 10212	Une rune protectrice massive qui réduit tous les dégâts subis. Rune de rang IV — à appliquer sur une armure à une station runique.
 10213	rune de rempart V
 10214	Une rune protectrice massive qui réduit tous les dégâts subis. Rune de rang V — à appliquer sur une armure à une station runique.
+10241	fabriquer une rune de furie I
+10242	Graver une rune de furie de rang I à sertir dans les armes.
+10243	Fabrique une rune de furie I.
+10244	fabriquer une rune de furie II
+10245	Graver une rune de furie de rang II à sertir dans les armes.
+10246	Fabrique une rune de furie II.
+10247	fabriquer une rune de furie III
+10248	Graver une rune de furie de rang III à sertir dans les armes.
+10249	Fabrique une rune de furie III.
+10250	fabriquer une rune de furie IV
+10251	Graver une rune de furie de rang IV à sertir dans les armes.
+10252	Fabrique une rune de furie IV.
+10253	fabriquer une rune de furie V
+10254	Graver une rune de furie de rang V à sertir dans les armes.
+10255	Fabrique une rune de furie V.
+10256	fabriquer une rune de précision I
+10257	Graver une rune de précision de rang I à sertir dans les armes.
+10258	Fabrique une rune de précision I.
+10259	fabriquer une rune de précision II
+10260	Graver une rune de précision de rang II à sertir dans les armes.
+10261	Fabrique une rune de précision II.
+10262	fabriquer une rune de précision III
+10263	Graver une rune de précision de rang III à sertir dans les armes.
+10264	Fabrique une rune de précision III.
+10265	fabriquer une rune de précision IV
+10266	Graver une rune de précision de rang IV à sertir dans les armes.
+10267	Fabrique une rune de précision IV.
+10268	fabriquer une rune de précision V
+10269	Graver une rune de précision de rang V à sertir dans les armes.
+10270	Fabrique une rune de précision V.
+10271	fabriquer une rune de vampirisme I
+10272	Graver une rune de vampirisme de rang I à sertir dans les armes.
+10273	Fabrique une rune de vampirisme I.
+10274	fabriquer une rune de vampirisme II
+10275	Graver une rune de vampirisme de rang II à sertir dans les armes.
+10276	Fabrique une rune de vampirisme II.
+10277	fabriquer une rune de vampirisme III
+10278	Graver une rune de vampirisme de rang III à sertir dans les armes.
+10279	Fabrique une rune de vampirisme III.
+10280	fabriquer une rune de vampirisme IV
+10281	Graver une rune de vampirisme de rang IV à sertir dans les armes.
+10282	Fabrique une rune de vampirisme IV.
+10283	fabriquer une rune de vampirisme V
+10284	Graver une rune de vampirisme de rang V à sertir dans les armes.
+10285	Fabrique une rune de vampirisme V.
+10286	fabriquer une rune de tonnerre I
+10287	Graver une rune de tonnerre de rang I à sertir dans les armes.
+10288	Fabrique une rune de tonnerre I.
+10289	fabriquer une rune de tonnerre II
+10290	Graver une rune de tonnerre de rang II à sertir dans les armes.
+10291	Fabrique une rune de tonnerre II.
+10292	fabriquer une rune de tonnerre III
+10293	Graver une rune de tonnerre de rang III à sertir dans les armes.
+10294	Fabrique une rune de tonnerre III.
+10295	fabriquer une rune de tonnerre IV
+10296	Graver une rune de tonnerre de rang IV à sertir dans les armes.
+10297	Fabrique une rune de tonnerre IV.
+10298	fabriquer une rune de tonnerre V
+10299	Graver une rune de tonnerre de rang V à sertir dans les armes.
+10300	Fabrique une rune de tonnerre V.
+10301	fabriquer une rune de flamme I
+10302	Graver une rune de flamme de rang I à sertir dans les armes.
+10303	Fabrique une rune de flamme I.
+10304	fabriquer une rune de flamme II
+10305	Graver une rune de flamme de rang II à sertir dans les armes.
+10306	Fabrique une rune de flamme II.
+10307	fabriquer une rune de flamme III
+10308	Graver une rune de flamme de rang III à sertir dans les armes.
+10309	Fabrique une rune de flamme III.
+10310	fabriquer une rune de flamme IV
+10311	Graver une rune de flamme de rang IV à sertir dans les armes.
+10312	Fabrique une rune de flamme IV.
+10313	fabriquer une rune de flamme V
+10314	Graver une rune de flamme de rang V à sertir dans les armes.
+10315	Fabrique une rune de flamme V.
+10316	fabriquer une rune de givre I
+10317	Graver une rune de givre de rang I à sertir dans les armes.
+10318	Fabrique une rune de givre I.
+10319	fabriquer une rune de givre II
+10320	Graver une rune de givre de rang II à sertir dans les armes.
+10321	Fabrique une rune de givre II.
+10322	fabriquer une rune de givre III
+10323	Graver une rune de givre de rang III à sertir dans les armes.
+10324	Fabrique une rune de givre III.
+10325	fabriquer une rune de givre IV
+10326	Graver une rune de givre de rang IV à sertir dans les armes.
+10327	Fabrique une rune de givre IV.
+10328	fabriquer une rune de givre V
+10329	Graver une rune de givre de rang V à sertir dans les armes.
+10330	Fabrique une rune de givre V.
+10331	fabriquer une rune de tranchant I
+10332	Graver une rune de tranchant de rang I à sertir dans les armes.
+10333	Fabrique une rune de tranchant I.
+10334	fabriquer une rune de tranchant II
+10335	Graver une rune de tranchant de rang II à sertir dans les armes.
+10336	Fabrique une rune de tranchant II.
+10337	fabriquer une rune de tranchant III
+10338	Graver une rune de tranchant de rang III à sertir dans les armes.
+10339	Fabrique une rune de tranchant III.
+10340	fabriquer une rune de tranchant IV
+10341	Graver une rune de tranchant de rang IV à sertir dans les armes.
+10342	Fabrique une rune de tranchant IV.
+10343	fabriquer une rune de tranchant V
+10344	Graver une rune de tranchant de rang V à sertir dans les armes.
+10345	Fabrique une rune de tranchant V.
+10346	fabriquer une rune de ravage I
+10347	Graver une rune de ravage de rang I à sertir dans les armes.
+10348	Fabrique une rune de ravage I.
+10349	fabriquer une rune de ravage II
+10350	Graver une rune de ravage de rang II à sertir dans les armes.
+10351	Fabrique une rune de ravage II.
+10352	fabriquer une rune de ravage III
+10353	Graver une rune de ravage de rang III à sertir dans les armes.
+10354	Fabrique une rune de ravage III.
+10355	fabriquer une rune de ravage IV
+10356	Graver une rune de ravage de rang IV à sertir dans les armes.
+10357	Fabrique une rune de ravage IV.
+10358	fabriquer une rune de ravage V
+10359	Graver une rune de ravage de rang V à sertir dans les armes.
+10360	Fabrique une rune de ravage V.
+10361	fabriquer une rune de dévastation I
+10362	Graver une rune de dévastation de rang I à sertir dans les armes.
+10363	Fabrique une rune de dévastation I.
+10364	fabriquer une rune de dévastation II
+10365	Graver une rune de dévastation de rang II à sertir dans les armes.
+10366	Fabrique une rune de dévastation II.
+10367	fabriquer une rune de dévastation III
+10368	Graver une rune de dévastation de rang III à sertir dans les armes.
+10369	Fabrique une rune de dévastation III.
+10370	fabriquer une rune de dévastation IV
+10371	Graver une rune de dévastation de rang IV à sertir dans les armes.
+10372	Fabrique une rune de dévastation IV.
+10373	fabriquer une rune de dévastation V
+10374	Graver une rune de dévastation de rang V à sertir dans les armes.
+10375	Fabrique une rune de dévastation V.
+10376	fabriquer une rune de robustesse I
+10377	Graver une rune de robustesse de rang I à sertir dans les armures.
+10378	Fabrique une rune de robustesse I.
+10379	fabriquer une rune de robustesse II
+10380	Graver une rune de robustesse de rang II à sertir dans les armures.
+10381	Fabrique une rune de robustesse II.
+10382	fabriquer une rune de robustesse III
+10383	Graver une rune de robustesse de rang III à sertir dans les armures.
+10384	Fabrique une rune de robustesse III.
+10385	fabriquer une rune de robustesse IV
+10386	Graver une rune de robustesse de rang IV à sertir dans les armures.
+10387	Fabrique une rune de robustesse IV.
+10388	fabriquer une rune de robustesse V
+10389	Graver une rune de robustesse de rang V à sertir dans les armures.
+10390	Fabrique une rune de robustesse V.
+10391	fabriquer une rune de esquive I
+10392	Graver une rune de esquive de rang I à sertir dans les armures.
+10393	Fabrique une rune de esquive I.
+10394	fabriquer une rune de esquive II
+10395	Graver une rune de esquive de rang II à sertir dans les armures.
+10396	Fabrique une rune de esquive II.
+10397	fabriquer une rune de esquive III
+10398	Graver une rune de esquive de rang III à sertir dans les armures.
+10399	Fabrique une rune de esquive III.
+10400	fabriquer une rune de esquive IV
+10401	Graver une rune de esquive de rang IV à sertir dans les armures.
+10402	Fabrique une rune de esquive IV.
+10403	fabriquer une rune de esquive V
+10404	Graver une rune de esquive de rang V à sertir dans les armures.
+10405	Fabrique une rune de esquive V.
+10406	fabriquer une rune de résistance I
+10407	Graver une rune de résistance de rang I à sertir dans les armures.
+10408	Fabrique une rune de résistance I.
+10409	fabriquer une rune de résistance II
+10410	Graver une rune de résistance de rang II à sertir dans les armures.
+10411	Fabrique une rune de résistance II.
+10412	fabriquer une rune de résistance III
+10413	Graver une rune de résistance de rang III à sertir dans les armures.
+10414	Fabrique une rune de résistance III.
+10415	fabriquer une rune de résistance IV
+10416	Graver une rune de résistance de rang IV à sertir dans les armures.
+10417	Fabrique une rune de résistance IV.
+10418	fabriquer une rune de résistance V
+10419	Graver une rune de résistance de rang V à sertir dans les armures.
+10420	Fabrique une rune de résistance V.
+10421	fabriquer une rune de régénération I
+10422	Graver une rune de régénération de rang I à sertir dans les armures.
+10423	Fabrique une rune de régénération I.
+10424	fabriquer une rune de régénération II
+10425	Graver une rune de régénération de rang II à sertir dans les armures.
+10426	Fabrique une rune de régénération II.
+10427	fabriquer une rune de régénération III
+10428	Graver une rune de régénération de rang III à sertir dans les armures.
+10429	Fabrique une rune de régénération III.
+10430	fabriquer une rune de régénération IV
+10431	Graver une rune de régénération de rang IV à sertir dans les armures.
+10432	Fabrique une rune de régénération IV.
+10433	fabriquer une rune de régénération V
+10434	Graver une rune de régénération de rang V à sertir dans les armures.
+10435	Fabrique une rune de régénération V.
+10436	fabriquer une rune de protection I
+10437	Graver une rune de protection de rang I à sertir dans les armures.
+10438	Fabrique une rune de protection I.
+10439	fabriquer une rune de protection II
+10440	Graver une rune de protection de rang II à sertir dans les armures.
+10441	Fabrique une rune de protection II.
+10442	fabriquer une rune de protection III
+10443	Graver une rune de protection de rang III à sertir dans les armures.
+10444	Fabrique une rune de protection III.
+10445	fabriquer une rune de protection IV
+10446	Graver une rune de protection de rang IV à sertir dans les armures.
+10447	Fabrique une rune de protection IV.
+10448	fabriquer une rune de protection V
+10449	Graver une rune de protection de rang V à sertir dans les armures.
+10450	Fabrique une rune de protection V.
+10451	fabriquer une rune de vitalité I
+10452	Graver une rune de vitalité de rang I à sertir dans les armures.
+10453	Fabrique une rune de vitalité I.
+10454	fabriquer une rune de vitalité II
+10455	Graver une rune de vitalité de rang II à sertir dans les armures.
+10456	Fabrique une rune de vitalité II.
+10457	fabriquer une rune de vitalité III
+10458	Graver une rune de vitalité de rang III à sertir dans les armures.
+10459	Fabrique une rune de vitalité III.
+10460	fabriquer une rune de vitalité IV
+10461	Graver une rune de vitalité de rang IV à sertir dans les armures.
+10462	Fabrique une rune de vitalité IV.
+10463	fabriquer une rune de vitalité V
+10464	Graver une rune de vitalité de rang V à sertir dans les armures.
+10465	Fabrique une rune de vitalité V.
+10466	fabriquer une rune de célérité I
+10467	Graver une rune de célérité de rang I à sertir dans les armures.
+10468	Fabrique une rune de célérité I.
+10469	fabriquer une rune de célérité II
+10470	Graver une rune de célérité de rang II à sertir dans les armures.
+10471	Fabrique une rune de célérité II.
+10472	fabriquer une rune de célérité III
+10473	Graver une rune de célérité de rang III à sertir dans les armures.
+10474	Fabrique une rune de célérité III.
+10475	fabriquer une rune de célérité IV
+10476	Graver une rune de célérité de rang IV à sertir dans les armures.
+10477	Fabrique une rune de célérité IV.
+10478	fabriquer une rune de célérité V
+10479	Graver une rune de célérité de rang V à sertir dans les armures.
+10480	Fabrique une rune de célérité V.
+10481	fabriquer une rune de rempart I
+10482	Graver une rune de rempart de rang I à sertir dans les armures.
+10483	Fabrique une rune de rempart I.
+10484	fabriquer une rune de rempart II
+10485	Graver une rune de rempart de rang II à sertir dans les armures.
+10486	Fabrique une rune de rempart II.
+10487	fabriquer une rune de rempart III
+10488	Graver une rune de rempart de rang III à sertir dans les armures.
+10489	Fabrique une rune de rempart III.
+10490	fabriquer une rune de rempart IV
+10491	Graver une rune de rempart de rang IV à sertir dans les armures.
+10492	Fabrique une rune de rempart IV.
+10493	fabriquer une rune de rempart V
+10494	Graver une rune de rempart de rang V à sertir dans les armures.
+10495	Fabrique une rune de rempart V.
 11467	Rune de robustesse
 11469	Rune de esquive
 11471	Rune de résistance
