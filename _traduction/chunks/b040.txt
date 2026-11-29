@@ -1,0 +1,69 @@
+### MOD: Perspective Shift
+13048	Harvest cursor
+13049	Swaps the cursor to a sickle when hovering over a plant your character could harvest.
+13050	Cut cursor
+13051	Show a scythe cursor when holding left click would cut a plant marked for cutting.
+13052	Plant cursor
+13053	Show a cursor when hovering a growing zone, hydroponics basin or plant pot cell your character could sow right now. Only shows when Growing is assigned to your character.
+13054	Plow cursor
+13055	Show a cursor when hovering snow or sand inside the snow/sand clear area that your character could clear right now. Only shows when Cleaning is assigned to your character.
+13056	Traverse cursor
+13057	Show a cursor when hovering stairs, ladders or an elevator the avatar can use to change level. Requires As above, So below II.
+13058	Reload cursors
+13059	Show an arrow, ammo or charge cursor when hovering a resupply building that can reload the avatar's equipped weapon. Requires Progression: Ammunition.
+13060	Open cursor
+13061	Show a cursor when hovering something the avatar can open, such as a crate, a casket or a filled grave.
+13062	Launch cursor
+13063	Swaps the cursor when hovering over a pilot console your character could launch the gravship from. Hidden while the gravship cannot launch, for example without fuel or with blocked thrusters.
+13064	Sleep cursor
+13065	Swaps the cursor when hovering over a bed your character could sleep in. Hidden while you are already resting.
+13066	Recreation cursor
+13067	Show a cursor when hovering a recreation building the avatar can use, like a chess or billiards table. Watched buildings such as a television show it while the avatar stands somewhere it can watch from.
+13068	Research cursor
+13069	Swaps the cursor when hovering over a research bench your character could work at. Hidden while you are already researching.
+13070	Cook cursor
+13071	Show a cursor when hovering a stove or campfire where clicking would start cooking. Only shows when a cooking bill is ready, its ingredients are within reach, and Cooking is assigned to your character. While carrying an ingredient, it also shows where clicking would drop it and start cooking.
+13072	Butcher cursor
+13073	Show a cursor when hovering a butcher table or spot where clicking would start butchering. Only shows when a butchering bill is ready, a corpse is within reach, and Cooking is assigned to your character. While carrying a corpse, it also shows where clicking would drop it and start butchering.
+13074	Stonecutting cursor
+13075	Show a cursor when hovering a stonecutter's table where clicking would start cutting stone blocks. Only shows when a stonecutting bill is ready, a stone chunk is within reach, and Crafting is assigned to your character. While carrying a stone chunk, it also shows where clicking would drop it and start cutting.
+13076	Brew cursor
+13077	Show a cursor when hovering a brewery where clicking would start brewing. Only shows when a brewing bill is ready, its ingredients are within reach, and Cooking is assigned to your character. While carrying an ingredient, it also shows where clicking would drop it and start brewing.
+13078	Smelt cursor
+13079	Show a cursor when hovering a smelter where clicking would start smelting. Only shows when a smelting bill is ready, something to smelt is within reach, and Crafting is assigned to your character. While carrying something to smelt, it also shows where clicking would drop it and start smelting.
+13080	Tailor cursor
+13081	Show a cursor when hovering a tailoring bench where clicking would start tailoring. Only shows when a tailoring bill is ready, its materials are within reach, and Tailoring is assigned to your character. While carrying materials, it also shows where clicking would drop them and start tailoring.
+13082	Tame cursor
+13083	Show a cursor when hovering an animal marked for taming that your character could tame right now. Only shows when Handling is assigned to your character and suitable food is on them or within reach.
+13084	Slaughter cursor
+13085	Show a cursor when hovering an animal marked for slaughter that your character could slaughter right now. Only shows when Handling is assigned to your character.
+13086	Release to wild cursor
+13087	Show a cursor when hovering an animal marked for release that your character could release to the wild right now. Only shows when Handling is assigned to your character.
+13088	Roof cursor
+13089	Swaps the cursor when hovering over a cell marked for roofing that your character could roof.
+13090	Fishing minigame
+13091	Replaces fishing zones with a hands-on minigame. Right-click any fishable water as your character to cast a line, wait for a bite, then reel it in. While this is on, the inhabited pawn no longer can automatically fish.
+13092	Reel in
+13093	HIT!
+13094	Caught!
+13095	It got away.
+13096	The catch slipped off the line.
+13097	Caught {0}.
+13098	Nothing is biting here.
+13099	fishing.
+13100	Perspective Shift
+13101	Controls for direct character control.
+13102	Move Forward
+13103	Move Back
+13104	Move Left
+13105	Move Right
+13106	Walk
+13107	Open Gear Tab
+13108	Open Health Tab
+13109	Open Needs Tab
+13110	Eat Food
+13111	Toggle director view
+13112	Do Recreation
+### MOD: Resource Delivery Helper
+13113	Display radius: {0} tiles
+13114	Display radius: all tiles

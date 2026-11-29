@@ -1,0 +1,69 @@
+### MOD: ISEKAI RPG LEVELING
+11525	genius
+11526	A towering intellect in a mediocre body. Mental stats grow twice as fast, but physical stats grow at half speed.\n\n• INT and WIS stat gains doubled\n• STR and VIT stat gains halved
+11527	battle maniac
+11528	Lives only for battle. Gains massively increased combat XP but is nearly incapable of learning from peaceful activities.\n\n• x3 combat XP (damage, kills)\n• x0.1 work/social XP\n• +15% melee dodge chance
+11529	berserker blood
+11530	When wounded, primal rage surges through their veins. The more they bleed, the harder they fight.\n\n• Below 50% HP: +30% melee damage, +15% move speed\n• Below 25% HP: +60% melee damage, +30% move speed\n• -10% mental break threshold (easier to break)
+11531	iron will
+11532	An unbreakable mind forged through hardship. Nearly immune to mental breaks and pain, but emotionally distant.\n\n• -25% mental break threshold\n• +30% pain shock threshold\n• -20% social impact
+11533	glass cannon
+11534	Devastatingly powerful but dangerously fragile. Every attack hits like a truck, but they can't take a hit.\n\n• +50% melee damage\n• +30% ranged combat effectiveness\n• VIT effectiveness halved
+11535	fortress
+11536	An immovable defensive bastion. Incredibly tough and resistant to damage, but slow and lacks offensive punch.\n\n• +20% natural armor (all types)\n• -25% move speed\n• -20% melee damage
+11537	shadow step
+11538	Moves like a shadow, nearly impossible to pin down. Exceptional evasion and speed, but lacks the constitution to take hits.\n\n• +25% move speed\n• +20% melee dodge chance\n• -10% melee damage
+11539	predator's instinct
+11540	Possesses primal hunting instincts — an innate sense for combat and danger that enhances all fighting capabilities.\n\n• +15% melee hit chance\n• +15% shooting accuracy\n• -15% trap spring chance
+11541	undying
+11542	Fate refuses to let this individual die. When struck by a killing blow, they miraculously survive — but the experience leaves a permanent mark on their psyche.\n\n• Cheat death: Survive lethal damage once every 3 days\n• +20% pain shock threshold\n• -5 mood (touched by death) after triggering
+11543	mighty
+11544	Blessed with exceptional physical strength but lacks finesse.\n\n• STR stat effectiveness x1.5\n• DEX stat effectiveness x0.75
+11545	agile
+11546	Graceful and quick with exceptional reflexes, but physically weaker.\n\n• DEX stat effectiveness x1.5\n• STR stat effectiveness x0.75
+11547	resilient
+11548	An iron constitution that shrugs off what would fell others, but spiritually dulled.\n\n• VIT stat effectiveness x1.5\n• WIS stat effectiveness x0.75
+11549	brilliant
+11550	A sharp analytical mind that processes information at incredible speeds, but socially awkward.\n\n• INT stat effectiveness x1.5\n• CHA stat effectiveness x0.75
+11551	enlightened
+11552	Deeply perceptive and spiritually attuned. Great wisdom comes at the cost of physical endurance.\n\n• WIS stat effectiveness x1.5\n• VIT stat effectiveness x0.75
+11553	silver tongue
+11554	A natural-born leader and diplomat whose words carry weight, but lacks analytical depth.\n\n• CHA stat effectiveness x1.5\n• INT stat effectiveness x0.75
+11555	merchant's eye
+11556	An innate sense for value and negotiation. Always gets the best deals.\n\n• +25% trade price improvement\n• +20% negotiation ability
+11557	craftsman's soul
+11558	A born artisan with an instinctive understanding of materials and construction. Everything they make is a cut above.\n\n• +25% work speed (all types)\n• +1 crafting quality tier chance
+11559	beast whisperer
+11560	Has an uncanny bond with animals. Creatures of all kinds are drawn to this individual, making taming and training trivially easy.\n\n• +40% tame animal chance\n• +30% train animal chance\n• +25% animal gather yield\n• Animals won't attack unprovoked
+11561	healer's touch
+11562	Healing flows through their hands like magic. Their medical skills far exceed what training alone could explain.\n\n• +30% medical tend quality\n• +25% surgery success chance\n• +20% immunity gain speed
+11563	Fortune favors them endlessly. Good things just seem to happen around this individual.\n\n• +15% surgery success\n• +10% shooting accuracy\n• +10% trade prices\n• +5 mood (feeling lucky)
+11564	cursed luck
+11565	Terrible luck plagues them, yet somehow they thrive in adversity. Misfortune strengthens them in mysterious ways.\n\n• x2 XP multiplier\n• -15% surgery success\n• -10% trade prices\n• +20% melee damage\n• -5 mood (cursed by fate)
+11566	hollow core
+11567	Their spiritual core is shattered — they can channel raw power but cannot form the connections needed for constellation skills.\n\n• x3 XP multiplier\n• Cannot unlock any constellation nodes\n• No star points gained
+11568	fragile vessel
+11569	Their body wasn't built to contain this much power. They grow rapidly but their physical form deteriorates under the strain.\n\n• x2.5 XP multiplier\n• -50% max health\n• VIT effectiveness halved
+11570	echo of defeat
+11571	Grows stronger through failure. Each defeat fuels their determination to improve.\n\n• Permanent +10% XP bonus\n• x2 XP for 3 days after being downed\n• -5% melee damage
+11572	sealed power
+11573	Immense power sealed away, waiting to be unleashed. Weak and stunted until the seal breaks at level 25, then gains an explosive power surge.\n\n• Before level 25: -30% all stats, no star points\n• At level 25: Seal breaks!\n• After level 25: Double stat points per level (up to +2 bonus), +2 star points per 5 levels
+11574	This individual is recognized as an F-Rank - the weakest classification. Others look down on them with pity or contempt, and their presence commands no respect.
+11575	This individual is classified as E-Rank - below average but not completely worthless. They are often overlooked and struggle to gain recognition.
+11576	This individual holds a D-Rank classification - thoroughly average. They neither stand out nor fall behind, blending into the crowd.
+11577	This individual is recognized as C-Rank - a competent person above the common masses. They command modest respect and are seen as reliable.
+11578	This individual has achieved B-Rank status - a skilled veteran worthy of respect. Their reputation precedes them, and others treat them with deference.
+11579	This individual is an A-Rank elite - among the finest in existence. Their very presence commands attention, and they exude an aura of power and authority that few can match.
+11580	This individual holds the legendary S-Rank - a hero of incredible power. Their name is spoken with reverence, and their mere glance can silence a room. Others feel humbled in their presence.
+11581	This individual has transcended to SS-Rank - a demigod walking among mortals. Their power is the stuff of legends, and entire nations would pay any price to secure their loyalty. They radiate an otherworldly magnificence.
+11582	This individual has achieved the impossible - SSS-Rank, the absolute apex of existence. They are a god among mortals, their power beyond comprehension. Kingdoms would fall to possess them, and their very existence reshapes the world around them.
+11583	Rank Nation
+11584	This individual is no longer measured against people. Nations weigh them against armies, and treaties are written with them in mind. Their name is spoken in war rooms a continent away, and every guild on the Rim has a standing file on where they were last seen.
+11585	sword
+11586	Everything spent on the arm that swings. Strength with an edge put on it, and no second answer to anything.
+11587	retired title
+11588	A title from an earlier version of this mod. It is replaced automatically the first time this save is loaded.
+11589	Sword Disciple
+11590	Everything spent on the arm that swings. Strength with an edge put on it, and no second answer to anything.\n\nThe blade still argues back. They win more of those arguments than they lose now, which is new.\n\nNo one has heard of them yet, and that is fair enough.\n\n+5% move speed and melee dodge.
+11591	Sword Expert
+11592	Everything spent on the arm that swings. Strength with an edge put on it, and no second answer to anything.\n\nThe blade still argues back. They win more of those arguments than they lose now, which is new.\n\nThe one people send for when it matters locally.\n\n+9% move speed and melee dodge.

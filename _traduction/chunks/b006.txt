@@ -1,0 +1,54 @@
+### MOD: ISEKAI RPG LEVELING
+9695	Role-Based NPC Stats
+9696	Generated NPCs spend their stat points where their role would: melee fighters into STR and VIT, shooters into DEX and VIT, and settlement folk into INT, WIS or CHA depending on their trade. Without this, stat points are spread at random, so a high-rank raider could be built entirely wrong and lose to a lower-ranked but focused one. Your own colonists are never affected, and about one NPC in seven still rolls an unusual build.
+9697	Aura Pressure
+9698	Release an overwhelming aura pulse. Non-allied creatures THREE or more ranks below you are crushed by the pressure and collapse — the weaker they are, the longer they stay down. Those only one or two ranks below stagger instead: the pressure weighs on their consciousness in proportion to the gulf in level between you, but they keep their feet. Equal or higher ranks resist it entirely, and your own colony and allies are never affected. Your reach widens sharply with your rank.\n\nRequires rank S or higher.
+9699	Impulse radius: {0} tiles (grows with rank).
+9700	Recharging: {0} left.
+9701	Cannot use this right now.
+9702	Resisted
+9703	{0} unleashed their aura — {1} collapsed, {2} staggered, {3} resisted.
+9704	Overwhelming aura
+9705	{0} released a crushing aura. The sheer weight of their presence dropped {1} of your people where they stood.\n\nOnly those of equal or greater rank can withstand it. The weaker they are, the longer they stay down.
+9706	{0} unleashed their aura — {1} withstood it.
+9707	Enemies Can Use Aura Pressure
+9708	Hostile S-rank and above humanlikes can unleash Aura Pressure on your colony, collapsing any of your pawns of a lower rank. Rank your colonists up to resist it. Turn off if you'd rather the ability stay player-only.
+9709	Title challenged: {TITLE}
+9710	Duel: {0}
+9711	{CHALLENGER} steps onto the field.
+9712	Nothing like this has ever come to the colony. A formal challenge of titles, written in the old duelling forms: one name against another, on marked ground, to the end.
+9713	A challenge of titles has come, and this time the name on it is {CHAMPION}'s.
+9714	Another challenge has come for {CHAMPION}. The name is doing what strong names do: drawing edges toward it.
+9715	The ink on {CHAMPION}'s title is barely dry, and already someone has read it as an invitation.
+9716	{CHALLENGER} has spent years clawing toward the edge of what {CHAMPION} already holds. A Saint's name is the first rung anyone remembers, and beating its holder is the only proof the world accepts. This is not hatred. {CHAMPION} is simply the door, and they mean to walk through it.
+9717	A King's name is a claim: strongest of the discipline, and there is not meant to be a second. {CHALLENGER} walks the same road and has heard {CHAMPION}'s name said where theirs should be, once too often. Two claims, one crown. The duel is just the arithmetic.
+9718	{CHALLENGER} has already beaten everyone else worth beating; the road behind them is a list of retired names. At Emperor there is no ladder left, only occupied ground, and {CHAMPION} is the last name between them and the summit they have decided is theirs.
+9719	This one is not about the title. {CHALLENGER} stands where {CHAMPION} stands, at the top of the same art, and genuinely believes the world made a clerical error in speaking {CHAMPION}'s name before theirs. They are not coming to test anything. They are coming to be proven right, and only one of them leaves able to say what the art's summit is.
+9720	The challenge came as a sword-length of red cloth, severed in a single stroke. {CHALLENGER} did not feel the need for words.
+9721	{CHALLENGER} sent no letter. They sent a dented breastplate, every mark in it left by somebody who is no longer around to argue.
+9722	An arrow was standing in the gatepost this morning, fletched in white. Nobody heard it arrive, and the range it must have been loosed from is frankly insulting.
+9723	The challenge wrote itself across the table in frost that has not melted since. {CHALLENGER} was, presumably, somewhere comfortable at the time.
+9724	{CHALLENGER} sent nothing at all. {CHAMPION} simply woke knowing the time, the place, and the fact that someone is already waiting.
+9725	The challenge arrived second-hand: three separate traders repeated it word for word, and none of them could say why they had memorised it.
+9726	The letter was nailed to a post. The post was driven an arm's length into frozen ground. By hand.
+9727	The envoy who carried it could not stop shaking. He said {CHALLENGER} drew, saluted and sheathed before he managed to flinch.
+9728	The parchment is scorched through in the shape of a blade, and the burn itself spells out the terms. A showy trick. It worked anyway.
+9729	No weapon came with it, and none is asked for. {CHALLENGER} intends to answer everything {CHAMPION} is with two empty hands.
+9730	It reads less like a challenge than a summons. {CHALLENGER} is used to being obeyed, and expects punctuality.
+9731	The courier swears the same figure passed him three times on one road in one day. {CHALLENGER} does not intend to stand still for {CHAMPION} either.
+9732	The letter names, in order, every defence {CHAMPION} would think to raise, and how each one fails. The last line says: bring them all.
+9733	It is written like a vow, witnessed and sealed. {CHALLENGER} does not consider this a fight. They consider it a duty.
+9734	The seal is a tower. The terms are courteous, patient, and completely immovable, much like what {CHAMPION} will be fighting.
+9735	The arrow that carried it was still humming with charge when it was pulled out. The paper survived. The wall is debatable.
+9736	There was no letter. There were tracks: one set, circling the colony once at exactly bowshot, and then walking calmly away.
+9737	{CHAMPION} found it in their own pocket. Nobody remembers a stranger. {CHALLENGER} wanted the first exchange over before it was known to have begun.
+9738	It is not a challenge so much as a proof, laid out in numbered steps, of why {CHAMPION} loses. The final step invites them to check the working.
+9739	It is beautifully argued and generously footnoted, and it concludes that {CHAMPION}'s title is a category error which {CHALLENGER} now intends to correct in person.
+9740	It is addressed not to {CHAMPION} but to everyone around them, and it asks them, gently, to pray. {CHALLENGER} has already decided how this ends.
+9741	The letter is six challenges in one hand: blade, bow, wit, will, word and endurance. {CHALLENGER} offers the choice of ground, because to them it does not matter.
+9742	{CHALLENGER}'s challenge is short, formal, and impossible to misread.
+9743	The terms are the old ones. {CHAMPION} comes alone, and comes in person: one other soul on that ground, colonist or machine, and the duel is void and the stake withdrawn. The fight ends when one of them can no longer stand. The challenger has staked {SILVER} silver on their own victory, and carries it on their body. The ground stays marked for {DAYS} days.
+9744	Duel void
+9745	The ground was watched. The moment more than one of the colony crossed onto it, the terms died. {CHALLENGER} never showed, the stake was never laid, and the story that will travel is that {CHAMPION}'s people came in numbers.
+9746	{ARRIVED} came alone, but the challenge named {CHAMPION}, and a duel of titles answers to its name. {CHALLENGER} watched from somewhere out of sight, and left. The duel is void.
+9747	The moment reinforcements touched the field, this stopped being a duel. {CHALLENGER} pocketed the stake, lowered their weapon and walked. Whatever happens to them now is not victory. It is just killing.

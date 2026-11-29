@@ -1,0 +1,147 @@
+### MOD: ISEKAI RPG LEVELING
+9202	Odyssey takes over the soundtrack whenever a map sits on a space tile or a mechhive is in play. Turn this on and the Isekai OST plays there instead. Turn it off to hear Odyssey's orbital music.
+9203	Interface Style
+9204	Custom Isekai Interface
+9205	Use the custom themed Isekai interface for status tabs and panels. Disable to use standard vanilla RimWorld UI style.
+9206	Visual Effects Settings
+9207	Enable Mana Core Drops
+9208	Toggle mana crystal drops from all ranked creatures (D rank and above). Uncheck to disable all mana core loot.
+9209	Auto-Allow Crystal Hauling
+9210	When enabled, mana cores and star fragments spawn allowed for hauling instead of forbidden. Useful for peaceful/community builder playstyles where pawns won't run into danger.
+9211	Mana Core
+9212	This pawn cannot absorb mana cores.
+9213	A hollow core cannot use star points.
+9214	Absorb all mana cores ({0}, {1} XP)
+9215	{0} absorbed {1} mana cores for {2} XP.
+9216	Drafted Aura Effects (DBZ Style)
+9217	Vertical energy flames with glow and particles
+9218	Enable Drafted Aura
+9219	Show energy aura around drafted pawns (B rank and above only)
+9220	Aura Opacity
+9221	Aura Size Multiplier
+9222	Enable Aura Pulse
+9223	Flames pulse and flicker dynamically
+9224	Pulse Speed
+9225	Use Pawn's Favorite Color
+9226	When enabled, aura color will match the pawn's favorite color instead of the rank-based color scheme. Great for personal flair!
+9227	Aura: {0}
+9228	Default Flame
+9229	Constellation-Specific Auras
+9230	Each constellation gets its own aura palette, flame behavior, and a unique secondary effect (Paladin pillar, Sage runes, Mage glyphs, Crafter sparks, etc.). Rank still tints the accent at high tiers. Disable to use the plain rank-only aura.
+9231	Stat Points Per Level
+9232	Strength (STR) Multipliers
+9233	Dexterity (DEX) Multipliers
+9234	Vitality (VIT) Multipliers
+9235	Intelligence (INT) Multipliers
+9236	Wisdom (WIS) Multipliers
+9237	Charisma (CHA) Multipliers
+9238	Bonus per point above base 5
+9239	Aiming Time Reduction
+9240	Ranged Weapon Range
+9241	High Rank Psycast Bonus (VPE)
+9242	With Vanilla Psycasts Expanded installed, NPCs of B rank and above get a second psycast roll on top of the normal one. Higher ranks are far more likely to be strong psycasters, and an SSS or Nation pawn can arrive near the psycast level cap with several abilities. Does not affect your own colonists, ranks below B, or the roll VPE already makes.
+9243	Learning Speed
+9244	Crafting Quality Boost
+9245	Construction Speed
+9246	Melee Hit Chance
+9247	Melee Dodge Chance
+9248	Shooting Accuracy
+9249	Health Regen Factor
+9250	Toxic Resistance
+9251	Immunity Gain Speed
+9252	Damage Reduction
+9253	Lifespan Factor
+9254	Rest Rate (Sleep Speed)
+9255	Refinement Component Def
+9256	ThingDef name of the component item refinement consumes. Change this if a mod (e.g. Medieval Overhaul) removes or disables industrial components — enter that mod's component defName. Invalid names fall back to ComponentIndustrial.
+9257	General Work Speed
+9258	Mental Break Threshold Reduction
+9259	Meditation Focus
+9260	Medical Tend Quality
+9261	Surgery Success Chance
+9262	Train Animal Chance
+9263	Animal Gather Yield
+9264	Psychic Sensitivity (INT+WIS avg)
+9265	Neural Heat Limit (VIT+WIS avg)
+9266	Neural Heat Recovery
+9267	Psyfocus Cost Reduction
+9268	Negotiation Ability
+9269	Trade Price Bonus
+9270	Arrest Success Chance
+9271	Immunity Gain
+9272	Sharp Armor
+9273	Blunt Armor
+9274	Heat Armor
+9275	Pain Threshold
+9276	Bleed Rate
+9277	Rest Rate
+9278	Adult Aging Speed
+9279	VIT slows this pawn's aging once grown: they age at {SPEED} of the normal rate, so the {BASE} years their race is built for last them about {YEARS}.
+9280	Dodge Chance
+9281	Aiming Delay
+9282	Psychic Sensitivity
+9283	Neural Heat Limit
+9284	Psyfocus Cost
+9285	Isekai WIS: -{0}% psyfocus cost
+9286	Tend Quality
+9287	Surgery Success
+9288	Train Animal
+9289	Weapon Range
+9290	Bond Chance
+9291	{0} skill lv
+9292	{0} tiers
+9293	Damage Taken
+9294	XP Gain
+9295	Mental Break Threshold
+9296	Increases melee damage and carry capacity.
+9297	Improves movement speed, melee hit and dodge chance, and ranged damage.
+9298	Boosts max health, injury healing, immunity gain, rest, toxic resistance and natural armor, and slows aging.
+9299	Has no effect on creatures.
+9300	Increases XP gain speed. Higher WIS means faster leveling.
+9301	No effect on creatures
+9302	A mechanoid fights with its mechanitor's stats, not its own.
+9303	Elite: melee damage x1.15
+9304	Elite: hit, dodge and move speed x1.15
+9305	Elite: armor +10%, health x1.2
+9306	Strength
+9307	Dexterity
+9308	Wisdom
+9309	World Threat
+9310	Apex Predator
+9311	Alpha Beast
+9312	Legendary
+9313	Deadly
+9314	Dangerous
+9315	Threatening
+9316	Common
+9317	Weak
+9318	Harmless
+9319	Negotiation
+9320	Taming
+9321	Arrest Success
+9322	Class Gimmick Tier
+9323	Class Passive
+9324	Tier
+9325	Value multiplier x{0}
+9326	Isekai Stats
+9327	Lv.
+9328	Reroll Stats
+9329	Suitable for any awakened adventurer.
+9330	Recommended: E-Rank adventurer or higher.
+9331	Recommended: D-Rank adventurer or a small party.
+9332	Recommended: C-Rank adventurer or a well-equipped party.
+9333	Recommended: B-Rank party with proper gear.
+9334	Recommended: A-Rank party or multiple B-Rank adventurers.
+9335	Required: Full party of A-Rank adventurers minimum.
+9336	Required: Multiple S-Rank adventurers working together.
+9337	Required: Elite team of S-Rank adventurers. Legendary threat.
+9338	Required: A coalition. Nation-rank is a threat measured against armies, not adventurers.
+9339	[Guild] {0}-Rank Hunt Contract
+9340	<color=#FFD700>━━━ ADVENTURER'S GUILD ━━━</color>\n\nA new hunt contract has been posted!\n\nTarget: {1}\nThreat Level: {0}-Rank\nBounty: {3} silver + {2} XP\n\n<color=#888888>Difficulty: Suitable for beginner to intermediate adventurers.</color>\n\n<color=#999999>The Guild has marked this creature for elimination. A simple job for aspiring hunters.</color>\n\n<color=#666666>— Sent by the Adventurer's Guild</color>
+9341	[Guild] {0}-Rank Hunt: {1}
+9342	<color=#FFD700>━━━ HUNT CONTRACT ━━━</color>\n\nTarget: {1} ({0}-Rank)\n\n<color=#888888>⚔ Difficulty: Suitable for beginner to intermediate adventurers.\nAny colonist with basic combat training can handle this.</color>\n\nMission Briefing:\nA creature has been reported in the area. The Guild is offering a bounty for its elimination.\n\nUpon Completion:\n• {2} XP distributed among all hunters\n• {3} Silver bounty payment\n• Additional loot from the creature\n\nAccept this contract to summon the target to your hunting grounds.\n\n<color=#666666>— Adventurer's Guild</color>
+9343	[GUILD] Hunt contract activated! Your target {1} ({0}-Rank) awaits.
+9344	[Guild] {0}-Rank Hunt Complete!
+9345	<color=#FFD700>━━━ CONTRACT FULFILLED ━━━</color>\n\nWell done, Hunter!\n\nYou have successfully eliminated the {0}-Rank target.\n\nRewards Claimed:\n• {1} XP <color=#888888>(distributed among colonists)</color>\n• {2} silver\n\n<color=#999999>The Guild takes note of your growing skill.</color>\n\n<color=#666666>— Sent by the Adventurer's Guild</color>
+9346	[Guild] {0}-Rank Expedition Contract
+9347	<color=#FFD700>━━━ ADVENTURER'S GUILD ━━━</color>\n\nAn expedition contract has been issued!\n\nTarget: {1}\nThreat Level: {0}-Rank\nBounty: {3} silver + {2} XP\n\n<color=#FFAA00>⚔ Difficulty: Recommended for B-Rank parties or multiple experienced adventurers.</color>\n\n<color=#999999>This creature has established territory beyond your borders. The Guild seeks experienced hunters willing to form an expedition and eliminate this threat.</color>\n\n<color=#666666>— Sent by the Adventurer's Guild</color>

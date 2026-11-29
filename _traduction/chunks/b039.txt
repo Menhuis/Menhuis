@@ -1,0 +1,145 @@
+### MOD: Perspective Shift
+12904	Disable custom gizmo UI
+12905	Disables the custom Perspective Shift gizmo overlay. You will need to manually click/select your character to see their gizmos, just like in vanilla RimWorld.
+12906	Enable fulfill needs gizmo
+12907	Shows a gizmo that lets your controlled character take care of its own needs when you are not busy with something else.
+12908	Fulfill needs
+12909	While enabled, your character will go eat, sleep and otherwise look after itself when it is idle.\n\nRight-click to choose which needs it handles.
+12910	Food
+12911	Sleep
+12912	Bladder
+12913	Hygiene
+12914	Recreation
+12915	Below {0}
+12916	Return to original location after fulfillment job
+12917	After your character finishes seeing to a need on their own, they walk back to where they were standing when it started.
+12918	Show job callouts
+12919	Your character announces what they are going off to do, and says when they are back.
+12920	Play done sound
+12921	Play a sound when the avatar finishes fulfilling their needs.
+12922	Eating...
+12923	Sleeping...
+12924	Defecating...
+12925	Washing...
+12926	Relaxing...
+12927	Done.
+12928	Would you like to attend the party?
+12929	Would you like to attend the wedding?
+12930	Choose your character
+12931	Choose your starting character
+12932	You must select a character before continuing.
+12933	(you)
+12934	Return to character
+12935	Direct control
+12936	Direct control accuracy bonus
+12937	You are trying to place {0} into {1}, but it is not permitted to be stored there in it's storage settings. Would you like to enable storing this item?\n\nNote: This will let other colonists store this item here too.
+12938	{0} cannot be stored here.
+12939	You cannot carry any more weight. Consider dropping some items.
+12940	This blueprint has all materials necessary to build.
+12941	Chat with {0}
+12942	Insult {0}
+12943	You are incapable of doing {0}.
+12944	No research project selected.
+12945	Player only
+12946	Player only restrictions
+12947	No restriction
+12948	Colonists cannot store
+12949	Colonists cannot take
+12950	Only player can use
+12951	Perspective settings
+12952	Modify
+12953	Storage does not accept this item.
+12954	Drop item here to take
+12955	Keep
+12956	Wear
+12957	Equip
+12958	You died.
+12959	Inhabit a new character
+12960	Continue in dynamic mode
+12961	Continue in swap mode
+12962	Continue in director mode
+12963	End run
+12964	{0} is making a romantic advance on you.
+12965	{0} is asking for your hand in marriage.
+12966	Reciprocate
+12967	Respond back and become lovers.
+12968	Rebuff
+12969	Turn down the romantic advance.
+12970	Go with your gut
+12971	Leave it up to the numbers, what this character would do if not under your control.
+12972	Accept the proposal.
+12973	Turn down the proposal.
+12974	Permadeath
+12975	With this toggle enabled, for the duration of this run you will not be able to swap to any other pawns or back to director mode to continue your run after you die. You are your only hope.\n\nRecommended only for players willing to lose everything, there is no going back after using this toggle.
+12976	Allow switching to director mode
+12977	With this toggle enabled, for the duration of this run you may switch to director mode whenever you'd like. However, you are still forced to embody only one colonist and to protect their life.\n\nRecommended for players who want to embody a specific character, but would like to optionally keep the original gameplay fully intact.
+12978	Sprint food drain multiplier: {0}
+12979	Sprint sleep drain multiplier: {0}
+12980	Passively seek
+12981	Automatically seek and attack enemies within range. Not available while drafted.
+12982	Seek at will is not available while drafted. Draft mode is for manual control only.
+12983	Play as somebody else in your game. This will send you back into director mode, where you can click a new character and choose to permanently embody them.
+12984	Continue your game in total freedom, where you can swap between any of your characters or director mode at will.
+12985	Continue your game from the perspective of your characters, freely swapping between them.
+12986	Continue your game from an omniscient point of view, directing and managing your characters.
+12987	{0} cancelled due to movement.
+12988	{0} has no free seat.
+12989	{0} cannot be deposited as the storage is full.
+12990	Save and end run
+12991	This bed is for prisoners only.
+12992	This bed is for slaves only.
+12993	This bed is for colonists only.
+12994	Eating {0}
+12995	You are {0}
+12996	No recreation available
+12997	Loaded {0}
+12998	Hold to fire
+12999	Holding the left mouse button while drafted will continuously fire your weapon without disabling cooldowns.
+13000	Enable camera easing
+13001	Smoothly interpolates the camera toward your character. Disable if you experience motion sickness.
+13002	Require held click for some jobs (cut, mine, etc)
+13003	You must hold the left mouse button to continue jobs like mining or harvesting. Disable for accessibility.
+13004	Disable double-click to equip
+13005	Double-clicking a destination while carrying a weapon or apparel will no longer wear or equip it instead of dropping it.
+13006	Disable double-click to eat
+13007	Double-clicking a destination while carrying food will no longer eat it instead of dropping it.
+13008	Work speed multiplier: {0}
+13009	Direct control work speed
+13010	You are fully rested.
+13011	Your {1} need has hit bottom.
+13012	You are starving.
+13013	You need to rest.
+13014	You are having a mental break.
+13015	You are feeling very uncomfortable.
+13016	You feel very bored.
+13017	Cannot drop here: blueprint does not need this material.
+13018	{PAWN_nameDef} has been kidnapped.
+13019	{PAWN_nameDef} is no longer under your control.
+13020	You are too exhausted to sprint.
+13021	This holding platform is already occupied.
+13022	This entity cannot be captured to a holding platform.
+13023	Start fishing
+13024	requires {0}
+13025	incapable of fishing
+13026	Mine cursor
+13027	Swaps the cursor to a pickaxe when hovering over rock or a wall your character could mine.
+13028	Smooth cursor
+13029	Show a cursor when hovering a wall marked for smoothing that your character could smooth right now. Takes priority over the mine cursor on that wall. Only shows when Construction is assigned to your character.
+13030	Lift {0}
+13031	Overhead press {0}
+13032	Squat with {0}
+13033	too tired
+13034	already worked out enough
+13035	Reset to default...
+13036	Reset {0} tab
+13037	Reset all settings
+13038	Reset every Perspective Shift setting back to its default value?
+13039	Camera
+13040	Interaction
+13041	Cursors
+13042	Interface
+13043	Gameplay
+13044	Build cursor
+13045	Swaps the cursor to a hammer when hovering over a construction frame that has all of its materials.
+13046	Chop cursor
+13047	Swaps the cursor to an axe when hovering over a tree your character could chop.

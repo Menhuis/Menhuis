@@ -1,0 +1,145 @@
+### MOD: Perspective Shift
+12760	Select your role
+12761	Play as a director
+12762	Experience the game from an omniscient point of view, only managing the characters. The classic experience.
+12763	Play as characters
+12764	Experience the game from the point of view of one or many of your characters. Customizable.
+12765	RECOMMENDED
+12766	Setup
+12767	Configure
+12768	These settings can be changed at any time under 'Gameplay' options in the pause menu.
+12769	List of controls while inhabited
+12770	Never show this again
+12771	Show controls on first ever inhabit
+12772	The first time you take control of a character in a save, open a summary of the character controls. Turning this off hides it everywhere, including in saves that have not shown it yet.
+12773	If you have rebound your keys, these may no longer apply. This will only show once per save.
+12774	Movement
+12775	Interacting
+12776	Your character
+12777	WASD
+12778	Hold left shift
+12779	Hold left ctrl
+12780	Press left shift
+12781	Press left ctrl
+12782	Left click
+12783	Hold left click
+12784	Right click
+12785	Right click (while hauling)
+12786	Double click (while hauling)
+12787	Q
+12788	H
+12789	J
+12790	Move
+12791	Sprint
+12792	Sneak
+12793	Begin hauling an item, or otherwise operate it
+12794	Specific tasks like building, mining, or chopping
+12795	Queue more advanced jobs on things
+12796	Store the carried item in your inventory
+12797	Equip the carried item
+12798	Open your inventory
+12799	Open your needs tab
+12800	Open your health tab
+12801	Have your character eat food
+12802	Do recreation
+12803	Select your character playstyle
+12804	Authentic style
+12805	You must stick with the character you choose forever. You may never switch to omniscient view, and are always in your character's shoes.\n\nRecommended for narrative experiences.
+12806	Swap style
+12807	You may switch between characters, but must always remain in the perspective of the characters.\n\nRecommended for players who like the playstyle but want more control over multiple characters.
+12808	Dynamic style
+12809	While your primary form of play will be within your characters, you may swap between director style play or playing as any of your characters at any point.\n\nRecommended for players who want the flexibility of all perspective playstyles.
+12810	Zoom speed: {0}
+12811	Minimum zoom: {0}
+12812	Maximum zoom: {0}
+12813	Grab range: {0}
+12814	Disable aiming time for player character
+12815	When checked, your controlled character fires weapons instantly without having to wait for the weapon's aiming cycle. Cooldown between shots still applies.
+12816	Enable damage screen effect
+12817	Shows a brief red overlay when your controlled character takes damage.
+12818	Damage effect style
+12819	Full screen flash
+12820	Edge vignette
+12821	Instant double-click equip
+12822	Double-clicking a carried weapon or apparel equips or wears it immediately, skipping the equip job and its wear delay. Replaced gear is dropped at your feet.
+12823	Sleeping prevents vision
+12824	While the character you are inhabiting is asleep or unconscious, the world fades to black until they wake up. Your interface stays visible.
+12825	Weapon tooltips
+12826	Hovering a weapon within reach shows its name, quality, and how its DPS and armor penetration compare with what you have equipped.
+12827	Apparel tooltips
+12828	Hovering apparel within reach shows its name, quality, and how its armor and insulation compare with whatever it would replace.
+12829	Custom cursors
+12830	Master switch for every cursor on this tab. Turn it off to keep the normal mouse pointer instead of job and drop cursors.
+12831	Hauling cursor
+12832	While you are carrying something, the cursor becomes a drop marker, replacing the aiming reticle even while drafted. Bench cursors take priority where clicking would drop it into a bill.
+12833	Food tooltips
+12834	Hovering food within reach shows a hint over it reminding you that double-clicking eats it.
+12835	Drug tooltips
+12836	Show a tooltip with the drug's name and basic stats when standing over one.
+12837	Disable double-click to ingest drugs
+12838	Stop a double-click on a held drug from making the avatar ingest it.
+12839	Book tooltips
+12840	Show a tooltip with the book's title, quality and what reading it would give when standing over one.
+12841	Disable double-click to read books
+12842	Stop a double-click on a held book from making the avatar read it.
+12843	DPS
+12844	AP
+12845	Sharp
+12846	Blunt
+12847	Nutrition
+12848	Joy
+12849	Mental break
+12850	{0}/h
+12851	{0} XP/h
+12852	No gain
+12853	Click and hold to harvest
+12854	Click to harvest
+12855	Harvest tooltips
+12856	Hovering a harvestable plant within reach shows what it yields and that yield's nutrition.
+12857	Workbench tooltips
+12858	Hovering a workbench within reach shows the bill a click would start: what it makes, the ingredients it would use and your skill.
+12859	Click to start this bill
+12860	Click to resume this bill
+12861	Click to use resources on this bill
+12862	Click to resume with this bill
+12863	Double-click to equip
+12864	Double-click to wear
+12865	Double-click to eat
+12866	Double-click to ingest
+12867	Double-click to read
+12868	Wash yourself
+12869	Drink water
+12870	Relieve bladder in water
+12871	Enable sprinting
+12872	Sprint behavior
+12873	Sneak behavior
+12874	Hold
+12875	Sprint speed multiplier: {0}
+12876	Enable sneaking
+12877	Sneak speed multiplier: {0}
+12878	Move speed multiplier: {0}
+12879	Shooting accuracy multiplier: {0}
+12880	Player move speed cap: {0}
+12881	Gizmo UI position
+12882	Move the interface to the next corner.
+12883	Drag to resize the needs and gizmos. Right-click to reset to normal size.
+12884	Total freedom
+12885	Always allow character switching regardless of any settings.
+12886	Allow non-human control
+12887	Allows possessing animals, mechanoids, and other non-colonist pawns.
+12888	Require target to be in faction
+12889	Ensures you can only take control of pawns that are part of your faction. Disable carefully, this is unsupported and only meant for fooling around.
+12890	Disable player rest need
+12891	While inhabiting a character, their rest need stays full.
+12892	Disable player food need
+12893	While inhabiting a character, their food need stays full.
+12894	Disable player recreation need
+12895	While inhabiting a character, their recreation need stays full.
+12896	Disable player hygiene need
+12897	While inhabiting a character, their hygiene need stays full. Requires Dubs Bad Hygiene.
+12898	Disable player bladder need
+12899	While inhabiting a character, their bladder need stays full. Requires Dubs Bad Hygiene.
+12900	Disable player mental breaks
+12901	While inhabiting a character, they will not have mental breaks and no break risk alert is raised for them. Mental states forced by other sources, such as a berserk pulser, still apply.
+12902	Hide inhabited gizmos on world map screen
+12903	While you are inhabiting a character, the character's gizmo panel and need bars are hidden whenever the world map is open, so they do not sit on top of it. They come back as soon as you leave the world map.

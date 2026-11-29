@@ -1,0 +1,97 @@
+### MOD: Standalone Hot Spring
+11750	Residual rejuvenation
+11751	A recent soak in a hot spring accelerates the healing of wounds and recovery from illnesses for slightly over 24 hours after leaving the soothing waters.\n\n(The healing effects of this hediff are the same as the 'Healing waters' hediff. You do not need to constantly direct sick and/or injured pawns to repeatedly use the spring; a single visit per day is sufficient.)
+11752	hot spring
+11753	A natural hot spring whose steaming waters act as a meditative joy source, help cleanse the body of illnesses, and assist in the healing of wounds. Built on top of a naturally occuring steam geyser.\n\nA large amount of clever excavation and painstakingly assembled stoneworks are required to allow the boiling hot waters deep underground to come to the surface as pure bathing water. Construction of this building requires an exceptionally high amount of labor. Average constructors will need several workdays in optimal conditions to complete this building. (Eight hours of labor at 100% work speed is about 333 work.)\n\nThis building can be manually used. Sick and/or injured pawns that are capable of moving on their own should be directed to use the spring once a day. Pawns incapable of moving cannot safely use the spring's waters without undue risk of drowning, and are thus forbidden.
+### MOD: [RH2] Faction: V.O.I.D.
+11754	V.O.I.D. Expansion
+11755	{FACTION_name} has been overwhelmed during a raid. {0} has been captured by V.O.I.D.
+11756	Enable V.O.I.D. expansion (takes over other settlements and sends reinforcements)
+11757	Threat spawn day:
+11758	Enable V.O.I.D. contact
+11759	An N-4 mutant has awakened from hibernation.
+11760	Remaining mutants in hibernation
+11761	{0} hibernation completes in {1}.
+11762	Will awaken
+11763	Use jump pack
+11764	fly to a destination with the jump pack
+11765	Not enough fuel
+11766	jump pack fuel amount: {0}
+11767	Refuel jump pack
+11768	Use chemfuel to refuel jump pack
+11769	Not enough fuel for the jump pack
+11770	{PAWN_nameDef}'s resurrection
+11771	{PAWN_nameDef} has been resurrected, however all their items were lost during the hour.
+11772	Spawn new V.O.I.D. bases near your colony (needs expansion enabled)
+11773	Max number of new V.O.I.D. bases near your colony
+11774	Please enter bunker passcode:
+11775	ACCESS DENIED
+11776	Your nuclear bomb has been intercepted in orbit.
+11777	V.O.I.D. contact
+11778	V.O.I.D. has sent an advisor to negotiate your surrender.
+11779	Contact
+11780	V.O.I.D.
+11781	A booming, familiar monotone voice seemingly from the sky like the noise of thunder talks down to you and your colony. It is similar to the voice of a V.O.I.D. advisor.\n\n"You were warned to leave this world and yet you remain. You have made it clear that you cannot be reasoned with. Consider this a declaration of war."\n\nV.O.I.D. is now hostile towards your colony.
+11782	V.O.I.D. refuses to accept you back.
+11783	cease fire declined
+11784	(*Threat)V.O.I.D.(/Threat) council members have made a collective vote and reversed the decision to leave you in peace despite your begging. (*Threat)V.O.I.D.(/Threat) is now hostile to your colony.
+11785	Protocol
+11786	Submit a protocol to the V.O.I.D. executive controlling this sector. Protocols are codes given by the council that must be followed under special circumstances, even if submitted by a junior member.
+11787	Enter protocol codeword
+11788	Protocol code not recognized.
+11789	Defence Pact Protocol
+11790	Defence Pact Protocol will initiate in 1 day
+11791	Defence Pact Protocol initiated
+11792	Through silver tongues and many reparations, V.O.I.D. has negotiated successfully with all non-hostile faction leaders. Peace has been declared and treaties have been signed, much to the confusion and surprise of the surrounding communities.\n\nBe warned, naturally hostile faction leaders have rejected signing the peace treaty.
+11793	Peace Protocol
+11794	Peace Protocol will initiate in 3 days
+11795	Peace Protocol initiated
+11796	Non-permanently hostile factions have been bought out by V.O.I.D. negotiators.
+11797	Include N7 monsters in manhunter events
+11798	{FACTION_name}: Invited
+11799	We were expecting you. Welcome to {FACTION_name}\n\nPlease ensure you are properly equipped and enhanced to perform your duties. We trust that you do not need to be supervised like a child, therefore any failure on your part to survive any attacks from inhabitants of this world is your responsibility. With that said, please make use of our facilities, we'll by no means refuse to look after one of our own.\n\nYou are not officially associated with us yet, so perhaps make use of this advantage around the other factions. Remember why we're here and why we do what we do, do not cause unnecessary suffering to these people even though they are our enemies.\n\nKeep an eye out for Nerotonin-4 variants, there has been a leak in one of our facilities that caused the virus to run amok some of the local communities. I trust it will be no problem for you, you wouldn't be one of us otherwise.\n\nKind regards, I know you won't let us down.\n{LEADER_nameDef}, {FACTION_name} Executive
+11800	enter passcode
+11801	enter a passcode in a mysterious keypad.
+11802	You are not invited.
+11803	Member of: {FACTION_name}
+11804	Missions
+11805	Missions description
+11806	You walk across a room with a lone projector displaying statistics and intelligence around the current world.
+11807	Select a Mission:
+11808	Start Quest ({0})
+11809	Cancel
+11810	Not enough money
+11811	Storage
+11812	Store items from your caravan to your faction stash. Faction stashes transfer across all of the faction's outposts and will save contents even if you are no longer enlisted.
+11813	Drop Pod service
+11814	Use this faction's drop pod service to travel by air! Free of charge.
+11815	This faction covers the expenses of your travel.
+11816	Storage inventory
+11817	Caravan inventory
+11818	Nerotonin-2 booster
+11819	You cannot afford this service.
+11820	Nerotonin-2 injection that will instantly heal all your caravan's medical conditions. Free of charge.
+11821	Active enlist options
+11822	Salary
+11823	You are entitled to claim payment from this faction every 7 days.
+11824	Provisions
+11825	Provisions will give your caravan inventory the following every 24 hours:\n\n- ×30 Caviar\n- ×5 Red Wine\n- ×10 Glittertech Medicine\n- ×4 Nerotonin-8B pills
+11826	V.O.I.D. Issue
+11827	V.O.I.D. Issue will give your caravan inventory the following every 30 days:\n\n- ×1 Dusk Razor\n- ×1 Dusk Enforcer\n- ×1 Dusk Striker \n- ×3 V.O.I.D. Helmet \n- ×3 V.O.I.D. Reactive\n- ×3 Voidtech skin
+11828	Voidtech Issue
+11829	Voidtech Issue will give your caravan inventory the following every 14 days:\n\n- ×1 Complete set of Voidtech Organs\n- ×1 Complete set of Voidtech Limbs\n- ×1 Complete X-Series implants\n- ×1 Devil's Implant\n- ×1 Volatile Implant\n- ×1 Calamity Implant\n- ×1 Celerity Implant\n- ×1 Versatility Implant\n- ×1 Mastery Implant\n- ×1 Super Seducer Serum\n- ×1 Painstopper\n- ×2 Voidtech Power Cell
+11830	Training: Advanced Survival
+11831	Train your caravan with highly advanced virtual reality and enhanced brain stimulations that throw your pawns in a post apocalyptic scenario.\n\nThis option trains all of your caravan member's skills.\n\nHourly experience gain stops when this faction is resting at night.
+11832	Turn in
+11833	Turn in criminals to the V.O.I.D. Council to be processed.
+11834	Mothership
+11835	Reinforcements
+11836	Call for reinforcements from your enlisted faction. Amount of troops they send depend on your current relations.
+11837	You will leave and denounce V.O.I.D.\n\n(-100 in relations)
+11838	Resigned
+11839	Resign
+11840	You have left {FACTION_name}\n\nThere will be consequences. (-100 relations)
+11841	leave this faction
+11842	Player's settlement required
+11843	cannot enter because you are enlisted with their enemy, {HOSTILEFACTION_name}
+11844	You cannot trade with this faction. You do not belong here.

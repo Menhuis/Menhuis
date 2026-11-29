@@ -1,0 +1,112 @@
+### MOD: ISEKAI RPG LEVELING
+9748	{CHALLENGER} left the field before anything was decided, and a duel with one duellist is not a duel. The challenge is void: {CHAMPION} keeps the title, and the stake left with {CHALLENGER}.
+9749	Title defended
+9750	It ended the way these things are supposed to end: one name proved on marked ground, witnessed by nobody, doubted by nobody. {CHALLENGER} came for {CHAMPION}'s title and could not lift it. The stake of {SILVER} silver lies with the body, along with everything else they trusted to carry them here.
+9751	Title broken
+9752	{CHAMPION} could not hold it. When it was over, {CHALLENGER} staunched the worst of the bleeding, took up their stake, and left without a word, which says more than any wound could. The title still stands, but everyone who matters will know whose mercy it survived by.
+9753	{CHAMPION} left the marked ground with the duel unresolved, and there is a word for that, and everyone knows it. {CHALLENGER} did not give chase. They did not need to.
+9754	Fallen on marked ground
+9755	{CHAMPION} answered alone, as the terms demanded, and did not walk off the ground. {CHALLENGER} has taken the victory and gone. The body, and everything the duel was fought over, remains on the field.
+9756	Challenge withdrawn
+9757	The marked days ran out. {CHALLENGER} has taken up their stake and gone, leaving one line behind: "The name declined." What that costs {CHAMPION} is not written anywhere. It does not need to be.
+9758	Title Duels (Saint and above)
+9759	Rivals occasionally challenge colonists whose build title has reached Saint or higher to a formal one-on-one duel at a marked site near the colony, roughly once a year per titled pawn. The challenged pawn must travel there alone. Turning this off stops new challenges; one already underway concludes normally.
+9760	title holds: coma resisted
+9761	duel focus: resisted
+9762	staggered
+9763	Unlock path: {0} nodes ({1} pts)
+9764	{0} nodes unlocked for {1} points.
+9765	That path needs {0} points across {1} nodes; {2} available.
+9766	No connected route reaches that node.
+9767	the flame goes out
+9768	Isekai Moods: Colonists Only
+9769	Restricts the Isekai identity mood thoughts (unspent points, stagnation, rank standing, gear standing, work suitability) to your own colonists, slaves and prisoners. Visitors, traders and quest guests arrive with a clean slate instead of pre-formed opinions about a colony they are only passing through. Turn off to apply them to every humanlike pawn.
+9770	Isekai moods
+9771	Choose which Isekai moods your colonists can have in this playthrough. Changes take effect when you close this window. Hover over a mood to see when it applies.
+9772	Strength of good moods
+9773	Scales every good Isekai mood and opinion. 100% is as designed, 0% turns them all off.
+9774	Strength of bad moods
+9775	Scales every bad Isekai mood and opinion. 100% is as designed, 0% turns them all off.
+9776	Turn every mood on
+9777	Turn every bad mood off
+9778	RPG moods are off: only the moods that come from traits still apply.
+9779	Events (last a few days)
+9780	Ongoing (while the situation lasts)
+9781	Opinions of other pawns
+9782	From traits (the main switch leaves these on)
+9783	{0} to {1}
+9784	{0} opinion
+9785	Lasts {0} days.
+9786	someone
+9787	Has had stat points or star points they could spend for 2 days without spending them. Star points only count once they can be used (a class chosen, or level 11). Your own colonists only.
+9788	No level gained for 10 days (counted from their first level-up).
+9789	Wielding a weapon refined to +5 or more.
+9790	A-rank or higher and wielding an unrefined weapon that could be refined.
+9791	The strongest colonist on the map is S-rank or higher and outranks them.
+9792	Has the lowest rank among the colonists on the map, two or more ranks below the strongest.
+9793	Has the highest rank among the colonists on the map, two or more ranks above the weakest.
+9794	Doing what their class is for: fighting for a Knight, Duelist, Berserker or Paladin; crafting for a Crafter; research for a Sage or Mage; hunting for a Ranger; animal handling for a Beastmaster; doctoring or cooking for an Alchemist; warden work for a Leader; growing, mining or plant cutting for a Survivor.
+9795	A B-rank or higher Knight, Duelist, Berserker or Paladin made to clean or haul.
+9796	A Knight, Duelist, Berserker or Paladin who has not fought for 15 days (once they have fought at least once).
+9797	Their opinion of someone they know who is three or more ranks above them.
+9798	An A-rank or higher pawn's opinion of someone they know who is three or more ranks below them.
+9799	Their opinion of someone they know who has the same class.
+9800	Their opinion of someone they know whose class opposes theirs: Paladin and Berserker, Berserker and Sage, Leader and Survivor.
+9801	Their opinion of someone they know whose title outranks their own: one, three or five tiers above (or anyone with a title, when they have none).
+9802	Their opinion of someone they know with the same kind of title, both Saint or above and at most one tier apart.
+9803	Holding a title of Saint or above (more at King, Emperor and God).
+9804	Everyone's opinion of a pawn with the Antagonist trait, except other antagonists.
+9805	Has the Summoned Hero trait.
+9806	Has the Lucky trait.
+9807	Has the Cursed Luck trait.
+9808	Has the Undying trait and has cheated death recently.
+9809	Inside a dungeon that has not been cleared (more in deadlier dungeons). Isekai Dungeons also has its own switch for it.
+9810	Their opinion of someone who has ascended to godhood.
+9811	Ranged Damage (creatures & mechs)
+9812	Ranged Damage (humanlikes)
+9813	{0} constellation
+9814	tier {0}
+9815	{0} nodes
+9816	Nodes taken: {0} of {1}
+9817	{0} [tier {1} of 4]: {2}
+9818	{0}: not unlocked yet
+9819	melee damage
+9820	melee damage and move speed
+9821	on the next strike
+9822	tend and surgery quality
+9823	shooting accuracy
+9824	work speed
+9825	social impact
+9826	immunity gain and rest
+9827	taming and training
+9828	{0} stacks
+9829	{0} charges
+9830	{0} damage stored
+9831	building calm
+9832	no other colonists
+9833	mood too high
+9834	no bonded animals
+9835	alchemist's insight
+9836	beastmaster's bond
+9837	berserker's blood
+9838	crafter's hands
+9839	duelist's poise
+9840	knight's discipline
+9841	leader's presence
+9842	mage's attunement
+9843	paladin's vow
+9844	ranger's instinct
+9845	sage's serenity
+9846	survivor's grit
+9847	Guild Delivery Arrived
+9848	A Guild courier pod has touched down on your drop zone.\n\nDelivered: {0}
+9849	{0} item(s) of quest loot
+9850	quest rewards
+9851	constellation
+9852	A path through the stars, walked far enough to leave a mark. What it grants is listed with the constellation itself.
+9853	In a berserker fury, dealing increased damage but with reduced defense.
+9854	raging
+9855	Protected by a magical barrier that absorbs damage.
+9856	shielded
+9857	Rapidly healing from wounds.
+9858	healing

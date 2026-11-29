@@ -1,0 +1,203 @@
+### MOD: ISEKAI RPG LEVELING
+8913	Isekai
+8914	Status
+8915	Warrior
+8916	Mage
+8917	Ranger
+8918	Crafter
+8919	Leader
+8920	Level
+8921	XP
+8922	Skill Points
+8923	Choose Your Class
+8924	Open Constellation
+8925	{0} has reached level {1}!
+8926	Iron Skin
+8927	Blade Mastery
+8928	Berserker
+8929	Critical Strike
+8930	Unstoppable
+8931	Meditation
+8932	Arcane Shield
+8933	Teleport
+8934	Eagle Eye
+8935	Quick Draw
+8936	Evasion
+8937	Swiftness
+8938	Efficient Work
+8939	Master Crafter
+8940	Charisma
+8941	Negotiation Master
+8942	Regeneration
+8943	Vitality
+8944	Berserk
+8945	Haste
+8946	Inspire
+8947	Lifesteal
+8948	berserk rage
+8949	arcane shield
+8950	haste
+8951	inspired
+8952	isekai awakening
+8953	+{0} XP
+8954	{0} Leveled Up!
+8955	{0} has reached level {1}! They have {2} skill point(s) to spend.
+8956	{0} has awakened as a {1}!
+8957	{0} unlocked {1}!
+8958	Mastery
+8959	Stats
+8960	Constellation
+8961	Constellation — Coming soon!
+8962	Stat Points
+8963	● {0} Stat Points Available
+8964	Global Rank
+8965	Level {0} Rank {1}
+8966	Level {0}  •  Rank {1}
+8967	Points
+8968	Shift: +5  Ctrl: +20\nCtrl+Shift: +100
+8969	Shift:+5  Ctrl:+20
+8970	STAT ALLOCATION
+8971	AFFECTED STATS
+8972	Automatically distribute all available points proportionally based on current stat ratios.
+8973	{0}'s stats have been updated!
+8974	STR
+8975	DEX
+8976	VIT
+8977	INT
+8978	WIS
+8979	CHA
+8980	Strength (STR)
+8981	Dexterity (DEX)
+8982	Vitality (VIT)
+8983	Intelligence (INT)
+8984	Wisdom (WIS)
+8985	Charisma (CHA)
+8986	Physical power and raw muscle.\n\nAffects:\n• Melee Damage\n• Carry Capacity\n• Mining Speed
+8987	Agility and precision.\n\nAffects:\n• Move Speed\n• Caravan Speed\n• Melee Hit and Dodge (in skill levels)\n• Shooting Accuracy (in skill levels)\n• Aiming Time\n• Ranged Damage\n• Weapon Range
+8988	Constitution and toughness.\n\nAffects:\n• Max Health and Bleeding\n• Pain Shock Threshold\n• Injury Healing\n• Toxic Resistance\n• Immunity Gain\n• Damage Taken\n• Natural Armor (Sharp/Blunt/Heat)\n• Rest Rate\n• Adult Aging (slower)\n• Neural Heat Limit (with WIS, Royalty)
+8989	Mental acuity and learning.\n\nAffects:\n• Work Speed\n• Research Speed\n• Learning Speed\n• Hacking Speed\n• Crafting Quality\n• Psychic Sensitivity (with WIS)
+8990	Insight and mental fortitude.\n\nAffects:\n• XP Gain\n• Mental Break Threshold\n• Meditation Focus Gain\n• Medical Tend Quality\n• Surgery Success\n• Train Animal Chance\n• Animal Gather Yield\n• Neural Heat Recovery (Royalty)\n• Psyfocus Cost (Royalty)\n• Psychic Sensitivity (with INT)\n• Neural Heat Limit (with VIT, Royalty)
+8991	Social influence and presence.\n\nAffects:\n• Social Impact\n• Negotiation Ability\n• Trade Prices\n• Tame Animal Chance\n• Bond Chance\n• Arrest Success Chance
+8992	\n\n[RoM]\n• Stamina Regen\n• Might Cooldown\n• Stamina Cost
+8993	\n\n[RoM]\n• Max Stamina\n• Max Chi (Monk)
+8994	\n\n[RoM]\n• Max Mana\n• Magic Cooldown\n• Max Psionic Energy
+8995	\n\n[RoM]\n• Mana Regen\n• Mana Cost
+8996	\n\n[RoM]\n• Summon Duration
+8997	Melee damage • Carry capacity
+8998	Health regen • Damage resist • Armor • Slower aging
+8999	Move speed • Accuracy • Dodge
+9000	Research • Work speed • Craft quality
+9001	Mental stability • Meditation • Psycasting
+9002	Trade prices • Social • Taming
+9003	Core Attributes
+9004	Combat Performance
+9005	Passive Bonuses
+9006	Active Skills
+9007	Active Abilities
+9008	Magic Spells
+9009	Coming Soon
+9010	No abilities unlocked yet
+9011	Abilities will be unlocked through
+9012	constellation progress and class mastery.
+9013	{0}'s Skills
+9014	{0}'s Full Stats
+9015	{0}'s Abilities
+9016	ATK
+9017	ACC
+9018	SPD
+9019	WRK
+9020	Melee Power
+9021	Derived from Strength. Increases melee attack damage.
+9022	Toughness
+9023	Derived from Vitality. Increases damage resistance and durability.
+9024	Derived from Dexterity. Increases dodge chance and agility.
+9025	Derived from Intelligence. Increases work efficiency and precision.
+9026	Insight
+9027	Derived from Wisdom. Increases healing and spiritual awareness.
+9028	Presence
+9029	Derived from Charisma. Increases social impact and leadership.
+9030	Melee Damage
+9031	Carry Capacity
+9032	Mining Speed
+9033	Max Health
+9034	Health Regen
+9035	Move Speed
+9036	Caravan Speed
+9037	Work Speed
+9038	Research Speed
+9039	Crafting Quality
+9040	Learning Rate
+9041	Hacking Speed
+9042	Mental Break Resist
+9043	Meditation Gain
+9044	Social Impact
+9045	Trade Price Improve
+9046	Max Mana
+9047	Mana Regen
+9048	Max Stamina
+9049	Stamina Regen
+9050	Magic Damage (Arcane)
+9051	Might Damage
+9052	Magic Cooldown
+9053	Might Cooldown
+9054	Mana Cost
+9055	Stamina Cost
+9056	Max Chi (Monk)
+9057	Max Psionic Energy
+9058	Summon Duration
+9059	Buff Duration
+9060	F
+9061	E
+9062	D
+9063	C
+9064	B
+9065	A
+9066	S
+9067	SS
+9068	SSS
+9069	Awakened
+9070	Apprentice
+9071	Adventurer
+9072	Champion
+9073	Legend
+9074	Monarch
+9075	Overlord
+9076	Calamity
+9077	Isekai Hero
+9078	RANK
+9079	EXP
+9080	Allocate Stats
+9081	Lv{0}
+9082	LEVEL UP!
+9083	Lv.{0}
+9084	{0}-Rank
+9085	Lv.{0}  [{1}] {2}
+9086	Isekai Leveling Settings
+9087	⚠ Note: Most settings require a game restart to take full effect.
+9088	XP & Leveling
+9089	XP Multiplier
+9090	Skill Points Per Level
+9091	Enable XP Notifications
+9092	Show floating text when pawns gain XP
+9093	Enable Level Up Notifications
+9094	Show letter notifications when pawns level up
+9095	Use Notice Instead of Letter
+9096	Show a small corner notice instead of a letter for level up notifications. Less intrusive for frequent level ups.
+9097	Max Level
+9098	Max Stat Value
+9099	Maximum value any stat (STR, VIT, DEX, etc.) can reach. Set to 9999 for unlimited.
+9100	Starting Colonist Level
+9101	Starting level for new colonists. Set to 0 for random rank-based generation (default). Higher values give your colonists a head start. Adjust before starting a new game.
+9102	Random (Rank-Based)
+9103	Newborns Use Rank Rolling
+9104	When enabled, newborn babies use the same random rank rolling as other pawns instead of starting at level 1 / F-rank. Off by default — babies start blank and grow through XP.
+9105	Mob Ranking
+9106	Show Mob Ranks
+9107	Display rank information in mob inspect panels
+9108	Exclude Animals from Ranking
+9109	When enabled, animals will not receive mob ranks or rank-based stat bonuses. They will behave as vanilla.
+9110	Exclude Mechanoids from Ranking
+9111	When enabled, mechanoids will not receive mob ranks or rank-based stat bonuses. They will behave as vanilla.
+9112	Exclude Anomaly Entities from Ranking
+9113	When enabled, Anomaly DLC entities (sightstealers, revenants, shamblers, chimeras, etc.) will not receive mob ranks or rank-based stat bonuses. They will behave as vanilla.
+9114	Tamed Animal Rank Retention

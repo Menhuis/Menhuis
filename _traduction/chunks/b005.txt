@@ -1,0 +1,195 @@
+### MOD: ISEKAI RPG LEVELING
+9501	Constellation Bonus Multiplier
+9502	Scales all stat bonuses from constellation nodes. At 0.50x, a +10% node gives +5%. At 2.00x, it gives +20%. ClassGimmickTier is unaffected.
+9503	Protagonist
+9504	Antagonist
+9505	Reincarnated
+9506	Regressor
+9507	Summoned Hero
+9508	Natural Talent
+9509	Prodigy
+9510	Late Bloomer
+9511	Quick Learner
+9512	Slow Grind
+9513	Power Spike
+9514	Awakened Potential
+9515	Genius
+9516	Battle Maniac
+9517	Berserker Blood
+9518	Iron Will
+9519	Glass Cannon
+9520	Fortress
+9521	Shadow Step
+9522	Predator's Instinct
+9523	Undying
+9524	Mighty
+9525	Agile
+9526	Resilient
+9527	Brilliant
+9528	Enlightened
+9529	Silver Tongue
+9530	Merchant's Eye
+9531	Craftsman's Soul
+9532	Beast Whisperer
+9533	Healer's Touch
+9534	Lucky
+9535	Cursed Luck
+9536	Hollow Core
+9537	Fragile Vessel
+9538	Echo of Defeat
+9539	Sealed Power
+9540	Hero's Awakening Scroll
+9541	An ancient scroll radiating golden light. When used, it awakens the Protagonist trait within a pawn, granting them x10 XP gain at the cost of social standing.
+9542	Reincarnation Crystal
+9543	A shimmering crystal containing memories from another life. When used, it resets the pawn's level and stats, then grants the Reincarnated trait — x5 XP gain, +10 star points, and accelerated constellation growth. Constellation tree progress is preserved.
+9544	Villain's Mask
+9545	A sinister mask radiating malevolent energy. When worn, it awakens the Antagonist trait — x8 XP gain and devastating combat power, but the wearer becomes reviled by all.
+9546	Summoning Circle Scroll
+9547	A mystical scroll inscribed with otherworldly runes. Activating it tears open a rift between worlds, summoning a new colonist with the Summoned Hero trait. Does not affect the user.
+9548	Regression Orb
+9549	A temporal orb that sends one's consciousness backward. Grants the Regressor trait — x4 XP gain and free constellation respec at will.
+9550	{0}'s sealed power has broken free! They surge with overwhelming energy!
+9551	{0}'s dormant potential has finally awakened! All stats increased by 50%!
+9552	{0} should have died, but the Undying trait saved them!
+9553	{0} learns from defeat — XP doubled for 3 days!
+9554	A Hero Arrives — {0}!
+9555	A summoning circle has torn open a rift between worlds!\n\n{0} has been pulled from another dimension and joins your colony as a Summoned Hero.
+9556	A Hero Has Been Summoned!
+9557	{0} has been reincarnated! Level and stats reset to base — constellation progress preserved.
+9558	Refinement Forge
+9559	The Forge System is disabled in mod settings.
+9560	Select equipment to refine
+9561	Refinement
+9562	Refine
+9563	Refinement above +5 risks item destruction!\n\nSuccess: {0}%\nDowngrade: {1}%\nDestruction: {2}%\n\nProceed?
+9564	Refinement successful! {0} is now +{1}.
+9565	{0} failed refinement and was downgraded to +{1}.
+9566	{0} was destroyed during refinement!
+9567	Required Materials
+9568	Success Rate
+9569	Destruction Risk
+9570	Runic Station
+9571	Select equipment to view rune slots
+9572	Rune Slots
+9573	[ Empty Slot ]
+9574	Available Runes
+9575	Remove {0} from {1}?\n\nThe rune will be DESTROYED permanently.
+9576	Slots Full
+9577	No compatible rune items found on the map. Craft runes at the Runic Station bills tab.
+9578	WEAPON MASTERY
+9579	Novice
+9580	Journeyman
+9581	Expert
+9582	Master
+9583	Grandmaster
+9584	{0} dropped a Reinforcement Core!
+9585	{0} dropped a {1}!
+9586	Open Forge
+9587	Open the Refinement Forge to refine weapons and armor.
+9588	Open the Runic Station to apply or remove runes on equipment.
+9589	Open Refinement Forge
+9590	Open Runic Station
+9591	Search...
+9592	In storage
+9593	Melee Attack Speed
+9594	Ranged Accuracy
+9595	Stun Chance
+9596	Fire Damage
+9597	Slow Chance
+9598	Armor Penetration
+9599	AoE Splash
+9600	Ranged Damage
+9601	Healing Rate
+9602	melee attack speed
+9603	ranged accuracy
+9604	lifesteal
+9605	stun chance
+9606	bonus fire damage
+9607	slow chance
+9608	armor penetration
+9609	AoE splash damage
+9610	ranged damage
+9611	max health
+9612	dodge chance
+9613	damage reduction
+9614	healing rate
+9615	mental break threshold
+9616	immunity gain speed
+9617	move speed
+9618	Refinement: +{0} ({1})
+9619	+{0}% dmg, -{1}% cd, -{2}% mass
+9620	+{0}% dmg, -{1}% cd, +{2}% acc
+9621	+{0}% armor, +{1}% spd, -{2}% mass
+9622	Runes ({0}/{1}): {2}
+9623	Rune Slots: {0}/{1}
+9624	This item has been refined at the Refinement Forge to +{0}.
+9625	Melee Damage: +{0}%
+9626	Attack Cooldown: -{0}%
+9627	Weapon Mass: -{0}%
+9628	Ranged Damage: +{0}%
+9629	Cooldown: -{0}%
+9630	Accuracy: +{0}%
+9631	Armor Rating: +{0}%
+9632	Move Speed: +{0}%
+9633	Armor Mass: -{0}%
+9634	Refinement can be increased up to +10 at the Refinement Forge.
+9635	Forge Refinement
+9636	This item has {0} rune slot(s). {1} currently in use.
+9637	Applied runes:
+9638	Runes can be applied at a Runic Station.
+9639	Total {0}: {1}
+9640	Sources:
+9641	Rune: {0}
+9642	Refinement +{0}: +{1}%
+9643	Refinement +{0}: -{1}% cooldown
+9644	Forge refinement: +{0}%
+9645	Refinement +{0}: +{1}% accuracy
+9646	Refinement +{0}: -{1}% mass
+9647	Forge refinement: +{0}% move speed
+9648	Refinement +{0}: +{1}% durability
+9649	Refinement +{0}: +{1}% damage
+9650	Weapon mastery: {0}
+9651	Rune enchantment: {0}
+9652	Rune enchantments: +{0}%
+9653	Select equipment\nfrom the list
+9654	This item cannot be enhanced.
+9655	Quality: {0}
+9656	Refinement: +{0}
+9657	Refinement: None
+9658	+{0}% melee damage
+9659	-{0}% attack cooldown
+9660	-{0}% weapon mass
+9661	+{0}% ranged damage
+9662	-{0}% cooldown
+9663	+{0}% accuracy
+9664	+{0}% armor rating
+9665	+{0}% move speed
+9666	-{0}% armor mass
+9667	MAX REFINEMENT\n+10
+9668	Refine to +{0}
+9669	Materials:
+9670	Success: {0}%
+9671	Downgrade: {0}%
+9672	No effect: {0}%
+9673	DESTROY: {0}%
+9674	Missing materials
+9675	Refining to +{0} has a {1}% chance to DESTROY the item.\n\nProceed?
+9676	Refining to +{0} succeeds {1}% of the time.\n\nOn failure the item drops one level and the materials are lost. It will not be destroyed.\n\nProceed?
+9677	Durability: {0}/{1} ({2}%)
+9678	Need Mana Essence
+9679	Repair
+9680	Repaired!
+9681	SUCCESS! +{0}
+9682	Failed... →+{0}
+9683	No effect…
+9684	DESTROYED!
+9685	Select equipment\nto view rune slots
+9686	This item cannot hold runes.
+9687	Type: Weapon
+9688	Type: Armor
+9689	Rune Slots ({0}/{1})
+9690	Remove {0} (Destroyed)
+9691	Select equipment first
+9692	DEV
+9693	Enable RPG Mood Thoughts
+9694	Pawns react emotionally to their adventuring life — levelling up, ascending a rank, unlocking constellation nodes, forging masterworks (or destroying them), slaying monsters above their rank, clearing dungeons, and how they measure up to the rest of the colony. Turn off if you prefer a clean mood tab. Moods that come from traits are not affected: switch those off one by one below.

@@ -1,0 +1,82 @@
+### MOD: ISEKAI RPG LEVELING
+10006	Absorb star fragment
+10007	Read awakening scroll
+10008	hero's awakening scroll
+10009	An ancient scroll radiating golden light. When used, it awakens the Protagonist trait within a pawn, granting them x10 XP gain at the cost of social standing.\n\nThis is the power of the chosen one — overwhelming, isolating, and absolute.
+10010	Absorb reincarnation crystal
+10011	reincarnation crystal
+10012	A shimmering crystal containing memories from another life. When used, it resets the pawn's level to 1 and all stats to base, then grants the Reincarnated trait — a New Game+ rebirth with x5 XP gain, +10 bonus star points, and accelerated constellation growth.\n\nConstellation tree progress is preserved. The bearer starts over with past-life memories, growing far faster the second time around.
+10013	Don the villain's mask
+10014	villain's mask
+10015	A sinister mask radiating malevolent energy. When worn, it awakens the Antagonist trait — x8 XP gain and devastating combat power, but the wearer becomes reviled by all.\n\nThose who don this mask gain terrifying strength at the cost of all bonds.
+10016	Activate summoning circle
+10017	summoning circle scroll
+10018	A mystical scroll inscribed with otherworldly runes. Activating it tears open a rift between worlds, summoning a brand new hero from another dimension who joins your colony.\n\nThe summoned hero arrives with the Summoned Hero trait: x3 XP, +1 stat point per level, mental break immunity, and a permanent mood penalty from dimensional displacement.\n\nThis scroll does not affect the user — it creates a new colonist.
+10019	Activate regression orb
+10020	regression orb
+10021	A temporal orb that sends one's consciousness backward. Grants the Regressor trait — x4 XP gain and free constellation respec at will.\n\nThe regressor knows what's coming — armed with knowledge from timelines yet to unfold.
+10022	reinforcement core
+10023	A dense crystallized core imbued with extraordinary magical energy. Extracted from the most powerful elite creatures, this core stabilizes equipment during high-level refinement. Without it, pushing a weapon or armor beyond +5 is impossible.\n\nRequired for refinement from +6 to +10 at the Refinement Forge.
+10024	mana essence
+10025	A refined and purified essence of mana, distilled from mana cores at a Refinement Forge. This shimmering liquid is the primary ingredient for crafting runes at a Runic Station.\n\nProduced at the Refinement Forge by distilling mana cores.
+10026	refinement forge
+10027	A mystical forge infused with otherworldly energy. Used to refine weapons and armor to extraordinary levels of power, and to distill mana cores into pure mana essence.\n\nRefinement strengthens equipment from +1 to +10, with increasing risk at higher levels. Equipment above +5 requires rare Reinforcement Cores and risks destruction on failure.
+10028	runic station
+10029	An arcane workstation inscribed with ancient runes. Used to craft magical runes from mana essence and socket them into weapons and armor, granting powerful enchantments.\n\nWeapons can hold up to 2 runes. Armor can hold up to 3 runes. Removing a socketed rune destroys it.
+10030	distill small mana cores
+10031	Distill a small mana core into 3 vials of pure mana essence.
+10032	Distilling mana cores.
+10033	distill mana cores
+10034	Distill 1 mana core into 10 vials of pure mana essence.
+10035	distill big mana core
+10036	Distill 1 big mana core into 25 vials of pure mana essence. A significant amount of magical energy is lost in the process, but the resulting essence is invaluable for rune crafting.
+10037	Distilling big mana core.
+10038	distill huge mana core
+10039	Distill 1 huge mana core into 60 vials of pure mana essence. The overwhelming magical energy within produces an extraordinary yield, though absorbing the core directly would grant far more raw power.
+10040	Distilling huge mana core.
+10041	refine at forge
+10042	refine
+10043	craft at runic station
+10044	craft
+10045	rune of fury I
+10046	A blazing rune stone that quickens the hand of its bearer. Rank I rune - apply to a weapon at a Runic Station.
+10047	rune of fury II
+10048	A blazing rune stone that quickens the hand of its bearer. Rank II rune - apply to a weapon at a Runic Station.
+10049	rune of fury III
+10050	A blazing rune stone that quickens the hand of its bearer. Rank III rune - apply to a weapon at a Runic Station.
+10051	rune of fury IV
+10052	A blazing rune stone that quickens the hand of its bearer. Rank IV rune - apply to a weapon at a Runic Station.
+10053	rune of fury V
+10054	A blazing rune stone that quickens the hand of its bearer. Rank V rune - apply to a weapon at a Runic Station.
+10055	rune of precision I
+10056	A calm, focused rune stone that steadies aim at range. Rank I rune - apply to a weapon at a Runic Station.
+10057	rune of precision II
+10058	A calm, focused rune stone that steadies aim at range. Rank II rune - apply to a weapon at a Runic Station.
+10059	rune of precision III
+10060	A calm, focused rune stone that steadies aim at range. Rank III rune - apply to a weapon at a Runic Station.
+10061	rune of precision IV
+10062	A calm, focused rune stone that steadies aim at range. Rank IV rune - apply to a weapon at a Runic Station.
+10063	rune of precision V
+10064	A calm, focused rune stone that steadies aim at range. Rank V rune - apply to a weapon at a Runic Station.
+10065	rune of vampirism I
+10066	A dark crimson rune stone that drains life from struck foes. Rank I rune - apply to a weapon at a Runic Station.
+10067	rune of vampirism II
+10068	A dark crimson rune stone that drains life from struck foes. Rank II rune - apply to a weapon at a Runic Station.
+10069	rune of vampirism III
+10070	A dark crimson rune stone that drains life from struck foes. Rank III rune - apply to a weapon at a Runic Station.
+10071	rune of vampirism IV
+10072	A dark crimson rune stone that drains life from struck foes. Rank IV rune - apply to a weapon at a Runic Station.
+10073	rune of vampirism V
+10074	A dark crimson rune stone that drains life from struck foes. Rank V rune - apply to a weapon at a Runic Station.
+10075	rune of thunder I
+10076	A crackling rune stone of lightning that can briefly paralyze a struck foe. Rank I rune - apply to a weapon at a Runic Station.
+10077	rune of thunder II
+10078	A crackling rune stone of lightning that can briefly paralyze a struck foe. Rank II rune - apply to a weapon at a Runic Station.
+10079	rune of thunder III
+10080	A crackling rune stone of lightning that can briefly paralyze a struck foe. Rank III rune - apply to a weapon at a Runic Station.
+10081	rune of thunder IV
+10082	A crackling rune stone of lightning that can briefly paralyze a struck foe. Rank IV rune - apply to a weapon at a Runic Station.
+10083	rune of thunder V
+10084	A crackling rune stone of lightning that can briefly paralyze a struck foe. Rank V rune - apply to a weapon at a Runic Station.
+10085	rune of flame I
+10086	An incandescent rune stone that wreaths strikes in scorching fire. Rank I rune - apply to a weapon at a Runic Station.

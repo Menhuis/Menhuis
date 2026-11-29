@@ -1,0 +1,109 @@
+### MOD: ISEKAI RPG LEVELING
+9393	[Guild] {0}-Rank Contract: {1}
+9394	<color=#FFD700>━━━ HUNT CONTRACT ━━━</color>\n\nTarget: {1} ({0}-Rank)\n\nMission Briefing:\nA creature has been reported in the area. The Guild is offering a bounty for its elimination.\n\nUpon Completion:\n• {2} XP distributed among all hunters\n• {3} Silver bounty payment\n• Additional loot from the creature\n\nAccept this contract to summon the target to your hunting grounds.\n\n<color=#666666>— Adventurer's Guild</color>
+9395	<color=#FFD700>━━━ EXPEDITION CONTRACT ━━━</color>\n\nTarget: {1} ({0}-Rank)\nLocation: ~{4} tiles away\n\nMission Briefing:\nA powerful creature has established territory in a distant region. The Guild is offering a substantial bounty for hunters willing to travel and eliminate this threat.\n\nUpon Completion:\n• {2} XP distributed among all hunters\n• {3} Silver bounty payment\n• Additional loot from the creature\n\nForm a caravan and travel to the marked location. The mission begins upon arrival.\n\n<color=#666666>— Adventurer's Guild</color>
+9396	Awaiting acceptance... Target {0} will spawn on your map.
+9397	Contract accepted. {0} will spawn when you arrive at a settlement.
+9398	Awaiting acceptance... Accept to reveal the {0}'s location.
+9399	Travel to {0} to begin the mission.
+9400	Target: {0} (Alive)
+9401	Target: Eliminated ✓
+9402	Contract offer expires in {0}
+9403	The Guild will reassign this contract if not accepted in time.
+9404	Hunt contract completion deadline
+9405	The Guild requires timely completion of accepted contracts. Failure to complete within the deadline will result in contract cancellation.
+9406	Bounty: {0} Silver + {1} XP
+9407	✦ Bonus: {0} XP (distributed among all participants)
+9408	Additional Spoils:
+9409	[GUILD] Contract accepted! The {1} ({0}-Rank) has been located. Travel to the marked location to begin.
+9410	⚔ COMBAT ALERT ⚔\n\nThe {0}-Rank {1} has detected your presence! It's hostile — defend yourselves!
+9411	<color=#FFD700>✓ CONTRACT COMPLETE</color>\n\nThe target has been eliminated. Gather any spoils before departing. Your bounty will be delivered upon return.\n\n<color=#666666>— Adventurer's Guild</color>
+9412	Experience distributed among all participating hunters
+9413	━━ ADVENTURER'S GUILD CONTRACT ━━
+9414	Target: {0}
+9415	Threat Level: {0}-Rank
+9416	Bounty: {0} silver + {1} XP
+9417	Send a caravan to begin the hunt.
+9418	View Contract
+9419	Open the quest tab to view this contract's details.
+9420	Jump to Target
+9421	Jump camera to the {0} on the map
+9422	Hunt Target: {0} has spawned at {1}. Click to jump to target.
+9423	Unknown Location
+9424	Begin Hunt
+9425	[Guild] Pack member defeated! {0} remaining.
+9426	Pack Status: {0}/{1} remaining
+9427	— Adventurer's Guild
+9428	Rise. Hunt. Conquer.
+9429	This pawn has no Isekai stats to reset.
+9430	This pawn has nothing to reset (no stat points or constellation nodes).
+9431	{0} used a Respec Orb! {1} stat points returned for reallocation.
+9432	{0} used a Respec Orb! {1} stat points and {2} constellation points returned. Class reset — choose a new constellation.
+9433	+{0} points returned!
+9434	{0} has already used all 3 constellation respecs.
+9435	Respecs: {0}/3
+9436	No respecs remaining
+9437	Mechanitor Mech Scaling
+9438	Player mechs inherit stat bonuses from their mechanitor's Isekai level and stats, making them scale with your progression.
+9439	Stat Pts
+9440	Level: {0}
+9441	Rank: {0} — {1}
+9442	XP: {0} / {1}
+9443	Unspent Stat Points: {0}
+9444	Active Title: {0}
+9445	XP Progress: {0} / {1} ({2}%)
+9446	This pawn has unspent stat points! Open the Isekai tab to allocate them.
+9447	<color=#9933FF>World Boss</color>: {0}
+9448	<color=#FF4444>⚠ EMERGENCY GUILD ALERT ⚠</color>\n\nA catastrophic entity has been detected — a <color=#9933FF>{0}</color> of such immense power that it has been classified as <color=#9933FF>Nation-rank</color>, a threat that could devastate entire settlements.\n\nThe Adventurer's Guild is offering an astronomical bounty for its elimination:\n  • <color=#FFD700>{1} XP</color>\n  • <color=#FFD700>{2} Silver</color>\n  • <color=#FFD700>Legendary equipment, archotech parts, and rare materials</color>\n\nThe creature has been sighted approximately {3} tiles from your colony. You have <color=#FF4444>7 days</color> to reach the site before the trail goes cold.\n\n<color=#FF4444>WARNING</color>: <color=#9933FF>Nation-rank</color> creatures possess overwhelming strength. Bring your strongest forces. Other factions may already be engaging the target.\n\n— The Adventurer's Guild, Emergency Division
+9449	<color=#FF4444>[GUILD]</color> <color=#9933FF>World Boss</color> Sighted!
+9450	<color=#FF4444>URGENT — EMERGENCY DISPATCH</color>\n\nTo all <color=#FFD700>S-Rank</color> and above adventurers:\n\nA creature of unimaginable power has been located — a <color=#9933FF>{0}</color>, now classified as <color=#9933FF>Nation-rank</color>. Its energy signature alone has set off every detection ward within a hundred-mile radius.\n\nThe creature has been spotted approximately {1} tiles from your position. The Guild is scrambling every available asset, but you are our best hope.\n\n<color=#FF4444>This is not a hunt. This is a war.</color>\n\nProceed with extreme caution. Other factions have been alerted and may engage independently.\n\nBounty: <color=#FFD700>MAXIMUM CLASSIFICATION</color>\n\n— Adventurer's Guild, Emergency Division
+9451	<color=#9933FF>World Boss</color> Territory: {0}
+9452	<color=#FFD700>[Guild]</color> <color=#9933FF>World Boss</color> territory marked on the world map! A <color=#9933FF>{0}</color> of <color=#9933FF>Nation-rank</color> awaits. Travel there before the trail goes cold.
+9453	<color=#9933FF>The World Boss Awakens</color>
+9454	The ground trembles. The air grows heavy.\n\n<color=#9933FF>{0}</color> towers before you — a <color=#9933FF>Nation-rank</color> entity of terrifying power. Its sheer presence makes the hairs on your neck stand on end.\n\n<color=#FF4444>This is the fight of your life. There is no retreat.</color>\n\nFight with everything you have.
+9455	{0} has sent <color=#FFD700>{1} warriors</color> to engage the <color=#9933FF>World Boss</color>!
+9456	<color=#FFD700>{0}</color> fights alongside you against the <color=#9933FF>World Boss</color>.
+9457	<color=#FF4444>{0} is hostile!</color> They will attack both you and the <color=#9933FF>World Boss</color>.
+9458	<color=#FF4444>The World Boss Rages!</color>
+9459	The <color=#9933FF>{0}</color> lets out a deafening roar as its body pulses with raw energy!\n\nIts power is fracturing. Copies of the creature — smaller but still devastatingly powerful — are manifesting from the boss's overflowing energy.\n\n<color=#FF4444>S-Rank creatures are spawning! Hold the line!</color>
+9460	<color=#FF4444>[ALERT]</color> Wave {2}: <color=#FF4444>{0}x S-Rank {1}</color> have spawned from the <color=#9933FF>World Boss</color>'s energy!
+9461	<color=#FFD700>[GUILD]</color> <color=#9933FF>World Boss {0}</color> has been <color=#FFD700>DEFEATED</color>! An extraordinary victory! The Guild salutes your courage.
+9462	<color=#9933FF>World Boss {0}</color> — <color=#FFD700>DEFEATED!</color>
+9463	<color=#FFD700>[GUILD EMERGENCY — RESOLVED]</color>\n\nThe <color=#9933FF>Nation-rank</color> threat "<color=#9933FF>{0}</color>" has been eliminated.\n\nThe Adventurer's Guild extends its highest honors to all who participated in this legendary hunt.\n\n<color=#FFD700>Rewards Distributed:</color>\n• <color=#FFD700>{1} XP</color> shared among all participating adventurers\n• <color=#FFD700>{2} silver</color> recovered from the battlefield\n• <color=#FFD700>Legendary loot and rare materials have been secured</color>\n\nThis victory will be remembered across nations. The Guild salutes your extraordinary courage.
+9464	The Adventurer's Guild has detected a <color=#9933FF>{0}</color> of <color=#9933FF>Nation rank</color>. Accept this quest to receive the coordinates.
+9465	Travel to {0} and engage the <color=#9933FF>World Boss</color>. <color=#FF4444>Time is running out.</color>
+9466	The <color=#9933FF>Nation-rank {0}</color> has been slain. <color=#FFD700>A legendary victory.</color>
+9467	<color=#FF4444>ENGAGING</color>: <color=#9933FF>{0}</color>\nBoss Health: {1}%
+9468	Nation
+9469	World Boss
+9470	<color=#FFD700>Reinforcements Arrive!</color>
+9471	<color=#FFD700>[GUILD BROADCAST]</color>\n\nA group from {0} has arrived at the <color=#9933FF>World Boss</color> battlefield to join the fight against <color=#9933FF>{1}</color>.\n\n<color=#FF4444>The battle rages on!</color>
+9472	{0} Star Points
+9473	{0} Allocated
+9474	Respec
+9475	Coming soon!
+9476	No constellation data found
+9477	KEYSTONE
+9478	Notable Passive
+9479	Minor Passive
+9480	Starting Node
+9481	Allocated
+9482	Cost: {0} point(s)
+9483	Select a node to view details
+9484	Click to allocate
+9485	Unlock Node
+9486	Not enough points
+9487	Not connected
+9488	Constellation Summary
+9489	Nodes
+9490	Keystones
+9491	Points Spent
+9492	Points Available
+9493	Active Bonuses:
+9494	No bonuses yet
+9495	Choose this class to activate
+9496	Requires: Absorbed Star Fragment (multiclass)
+9497	Multiclass Unlock: Ready ✓
+9498	Requires: D Rank (Level 11)
+9499	Enable Star Fragment Drops
+9500	Star Fragments drop from elite S/SS/SSS ranked creatures and world bosses. When absorbed by an adventurer, each one grants 1 Star Point and 1 Multiclass Unlock for the Constellation tree.

@@ -1,0 +1,88 @@
+### MOD: ISEKAI RPG LEVELING
+9115	How much of their rank bonuses (HP, armor, speed, damage, pain threshold) tamed animals keep. 0% = no bonuses (vanilla stats), 50% = half bonuses, 100% = full bonuses as if still wild.
+9116	None (Vanilla)
+9117	World Rank Difficulty
+9118	Default: Normal
+9119	Shifts every creature's rank up or down the ladder. The ranks are calibrated on vanilla animals, so a bestiary or megafauna mod can push most of its roster into SS. Lower this to spread them out, or raise it for a harsher world. Changing it re-ranks creatures already on your maps, but never a levelled pet or a world boss.
+9120	Super Easy
+9121	Easy
+9122	Hard
+9123	thrumbo: {0}
+9124	Elite: +{0}% melee damage, hit, dodge and move speed, +{1}% armour, +{2}% health. Kept when tamed.
+9125	Use Legacy Creature Ranking (RNG)
+9126	Restores the original random ranking used before v1.1.8.
+9127	Every creature rolls its rank from a fixed table (F 35%, E 28.5%, down to SSS 0.02%) instead of reading it from the species, so the same bird can come out E or S and a thrumbo is usually F. World difficulty and the per-creature variance roll are both ignored while this is on.
+9128	Requires restarting the game to take effect.
+9129	Mob Speed Multiplier
+9130	Speed bonus ranked creatures get from their rank. Applies only to creatures you don't own (animals, insects, mechanoids, entities), never to colonists, raiders, or your own tamed creatures and mechs. 0.0 = none, 1.0 = default (S = +20%), 2.0 = double (S = +40%)
+9131	Mob Armor Multiplier
+9132	Armor bonus ranked creatures get from their rank. Applies only to creatures you don't own (animals, insects, mechanoids, entities), never to colonists, raiders, or your own tamed creatures and mechs. 0.0 = none, 1.0 = default (S = +30% armor), 2.0 = double (S = +60%)
+9133	Mob Health Multiplier
+9134	Health bonus ranked creatures get from their rank. Applies only to creatures you don't own (animals, insects, mechanoids, entities), never to colonists, raiders, or your own tamed creatures and mechs. 0.0 = vanilla health, 1.0 = default (S = x2.2), 2.0 = double (S = x3.4)
+9135	Mob Rank Market Value Multiplier
+9136	Controls how much ranked mobs get market value bonuses. 0.0 = no value bonus, 1.0 = default (SSS=10x), 2.0 = double bonus (SSS=19x)
+9137	Pawn Level Market Value Multiplier
+9138	Controls how much pawn levels affect market value. 0.0 = no value bonus, 1.0 = default (high level = 5x), 2.0 = double bonus (high level = 9x)
+9139	Raid Enemy Ranks
+9140	Enable Raid Ranking
+9141	Assign ranks to raid enemies based on raid strength
+9142	Raid Points Multiplier
+9143	Lower = weaker raids. Reduce this if enemies are too strong for your colony.
+9144	Cap Raids at S Rank
+9145	Normal raids max at S rank (SS/SSS reserved for special events)
+9146	Max Raid Rank
+9147	Maximum rank that can appear in normal raids. Lower this if high-rank raiders are overwhelming you. SS/SSS are always reserved for quests and special events.
+9148	Classic RNG Raids
+9149	Use classic chaotic variance - raids can be much stronger or weaker than expected. More exciting but can overwhelm early colonies!
+9150	Adaptive Raid Ranks
+9151	Clamp raid enemy ranks to within ±1 of your colony's strongest pawn. Prevents S-rank enemies from appearing in a new colony and D-rank threats in a late-game colony. Off by default.
+9152	Mechanitor XP (Biotech)
+9153	Mechanitor Gets Mech Kill XP
+9154	Mechanitors receive XP when their controlled mechs deal damage or kill enemies
+9155	Mechs Gain Creature XP
+9156	When disabled, mechanoid creatures will not gain any XP from combat, kills, or quest rewards. They will still receive rank injection but won't level up.
+9157	Automatically distribute all available stat points. If a class is assigned, points are weighted towards the class's primary and secondary stats. Otherwise, points are distributed evenly.
+9158	Auto-Distribute Stats
+9159	When enabled, stat points are automatically distributed on level-up. If a class is assigned, points are weighted towards primary and secondary stats. Otherwise, points are spread evenly.
+9160	Kill XP Sharing
+9161	Share Kill XP Across Maps
+9162	When enabled, pawns who dealt damage to an enemy receive kill XP even if they are on a different map tile. When disabled, only pawns on the same map as the victim get kill XP. Mechanitor XP is not affected by this setting.
+9163	Guild Quests
+9164	Enable Guild Quests
+9165	Daily hunt quests with ranked creatures and rewards
+9166	Quest Frequency
+9167	How often new guild quests appear
+9168	{0}x per day
+9169	Every {0} days
+9170	Max Available Quests
+9171	Maximum number of guild quests that can be waiting in the Available tab at once. New quests won't appear until old ones are accepted or expire.
+9172	Minimum Quest Rank
+9173	Quests below this rank will not appear. Useful for reducing quest tab clutter at higher levels.
+9174	Elite Mobs
+9175	Show Elite Mob Overlay
+9176	Display elite mob name plates, health bars, and hover effects. Disabling this completely skips all per-frame overlay checks, improving performance.
+9177	Colored Trait Labels
+9178	Color isekai trait names by rarity in the character card (Gold = archetype, Purple = rare, Green = uncommon, Red = curse). Disable for plain white labels.
+9179	Quest Creature Mod Blacklist
+9180	Exclude creatures from specific mods from appearing as quest targets. Enter comma-separated keywords that match the mod's name or package ID.
+9181	Example: "ayameduki, alpha animals" — partial matches work. Check your mod list for the exact mod name.
+9182	Built-in exclusions (always active): Anomaly DLC entities, A RimWorld of Magic summons/constructs, larvae, vehicles.
+9183	Quest Creature Mod Whitelist
+9184	When set, ONLY creatures and bounty targets from the listed mods can appear in hunts and bounties. Enter comma-separated keywords that match the mod's name or package ID. Leave empty for no restriction.
+9185	Example: "alpha animals, megafauna" — partial matches work. Add "Core" to also allow vanilla creatures. The blacklist and built-in exclusions still apply on top.
+9186	Reset All Stat Multipliers to Defaults
+9187	Reset Stats Window Position
+9188	Stats window position reset to center.
+9189	Stats Window Position
+9190	The Stats window can be dragged by clicking and holding the top area. Your position is saved automatically. Use the button below to reset to center if needed.
+9191	Isekai Soundtrack
+9192	Custom music that plays in place of RimWorld's own. Ritual and ceremony music is never replaced.
+9193	Enable Isekai OST
+9194	Adds the Isekai soundtrack to the game's music. Turn this off to hear only RimWorld's original music.
+9195	Replace vanilla music
+9196	On: every track is from the Isekai OST, combat included. Off: Isekai tracks join RimWorld's calm rotation and share time with the original music, while RimWorld's own tense tracks still cover raids.
+9197	Isekai OST volume
+9198	Anomaly and Odyssey replace the whole soundtrack with their own music while their conditions hold. Override them and the Isekai OST keeps playing instead.
+9199	Override Anomaly music
+9200	Anomaly takes over the soundtrack whenever a gray pall is out or the monolith has been activated, and it holds for as long as that is true. Turn this on and the Isekai OST plays through those conditions instead. Turn it off to hear Anomaly's horror music.
+9201	Override Odyssey music

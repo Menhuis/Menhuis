@@ -1,0 +1,95 @@
+### MOD: [RH2] Faction: V.O.I.D.
+11845	There is nothing you can offer this faction. You do not belong here.
+11846	Exiled
+11847	An order for your excommunication from {FACTION_name} has been authorized by The Council. You have been exiled. You can never join again.
+11848	Promote
+11849	Promote one of your pawns to the Advisor role
+11850	In order to promote, one of your colonists need to satisfy the following skill requirements:\n{0}
+11851	Advisor Issue
+11852	Advisor Issue will give your caravan inventory the following every 30 days:\n\n- ×1 Dusk MAG\n- ×1 V.O.I.D. Helmet \n- ×1 V.O.I.D. Reactive\n- ×1 Voidtech skin\n- ×1 Voidtech suit\n- ×1 Complete set of Elite Implants (EXCL Dawn)\n- ×1 Complete set of Epic Implants\n- ×1 Cat Eye Implant\n- ×1 Destruction Implant\n- ×1 Amber Implant\n- ×1 Genius Implant\n- ×1 Data Implant\n- ×1 Havoc Implant\n- ×1 Nerotonin-V Implant\n- ×1 Nerotonin-2B Implant\n- ×75,000 Silver\n- ×3 Voidtech Power Cell\n- ×2 Infinite Chemreactor
+11853	{PAWN_nameDef} has eaten tainted flesh. The N-4 virus has taken hold.
+11854	{PAWN_nameDef}'s N-4 infection has reached the {1} stage.
+11855	N-4 terminal
+11856	{PAWN_nameDef}'s N-4 infection has reached its end. They are lost to rage and will stay that way until the infection is gone. Only a nerotonin-2b or nerotonin-4b serum can pull them back.\n\nIf they die like this, the body will change.
+11857	Terminal. Tending no longer helps; only a nerotonin serum can clear it. If the host dies, the body will change.
+11858	N-4 mutation
+11859	The body of {0} has burst open. A {1} has climbed out of it.
+11860	Tainted with the N-4 virus. Eating it, raw or in a meal, builds up an N-4 infection.
+11861	An N-4b infected has resurrected.
+11862	{PAWN_nameDef} has resurrected.
+11863	regrowing {0}
+11864	\nGrowth: {0}. About {1} left.
+11865	{PAWN_nameDef}'s {1} has grown back.
+11866	Guarantee V.O.I.D. base garrisons
+11867	When a V.O.I.D. base is generated, pawns that could not be placed (for example because turrets took their spot) are moved to the nearest free cell, pawns buried inside buildings are freed, and a base that still ends up with too few defenders is topped up. Turn this off to get the old behaviour.
+11868	Tamed Stalker breathing volume
+11869	How loud a Stalker is while it is not hostile to you (tamed or allied). Set to 0% to silence it completely. Hostile Stalkers are not affected.
+11870	Hush ambience near a hostile Stalker
+11871	While a hostile Stalker is on the map, ambient sounds are held back so its breathing stands out. Tamed Stalkers never do this. Turn this off to keep normal ambience at all times.
+11872	Smarter V.O.I.D. tactics
+11873	Badly hurt V.O.I.D. shooters pull back out of the enemy's line of sight toward their own people, bandage themselves, and rejoin the fight. Soldiers on their own, in melee, or with an enemy already on top of them keep fighting. Turn this off for the plain behaviour.
+11874	V.O.I.D. garrison size
+11875	How many defenders a newly generated V.O.I.D. base receives. 100% is the default; lower it if base maps load slowly or run badly on your machine, raise it for a harder fight. Bases that already exist are not changed.
+11876	Gauss rifle particle effects
+11877	Muzzle flash, tracer trail and impact sparks when a Gauss rifle fires and lands. Turn this off if you fire a lot of them at once and notice slowdown.
+11878	Monster footsteps, smoke and growls
+11879	Dust and smoke kicked up by the big monsters, footstep and growl sounds, and extra hit and strike effects. Turn this off for the plain animation only.
+11880	Monster sound volume
+11881	Scales the footsteps, growls and attack sounds added by this mod.
+11882	Footstep screen shake
+11883	How much the screen shudders when a giant walks past. The game's own screen shake option still applies on top of this. Set to 0% for none.
+11884	!HIDDEN! fast corpse decay
+11885	acid
+11886	{0} has been dissolved by acid.
+11887	acid residue
+11888	volatile acid
+11889	acid burn
+11890	an acid burn
+11891	An acid burn.
+11892	burn scar
+11893	Burned off
+11894	Burned out
+11895	We are in control.
+11896	apocalyptic survivor
+11897	survivor
+11898	[PAWN_nameDef] grew up as one of many survivors of the catastrophic Nerotonin-4 outbreak. [PAWN_pronoun] lived in one of the many outposts Fairview, migrating from the Holdout to the last reamining Secronom Bunker.\n\n[PAWN_nameDef] has seen many horrors and had to endure losing friends and remaining family on a daily basis on top of fighting the never ending horde of infected creatures out in the inner city walls.\n\n[PAWN_nameDef] learning knowledge of bartering in [PAWN_possessive] early age on top of having to fight in order to avoid going hungry when looting is not viable, and crops were too slow.
+11899	death row looter
+11900	death row
+11901	[PAWN_nameDef] was a scavenger during the midst of a Nerotonin-4 outbreak. [PAWN_pronoun] encountered several dangerous creatures and lost many of [PAWN_possessive] comrades during [PAWN_possessive] time as a survivor. What [PAWN_pronoun] was known for is undertaking one of the most dangerous tasks in the inner city. Looting the "Death Row" purple zones, an area occupied by evolved strains of the virus.\n\n[PAWN_nameDef] grew up having to sharpen [PAWN_possessive] silver tongue and personal relations, on top of [PAWN_possessive] combat abilities in order to continue putting food in the table for [PAWN_possessive] family at a young age.
+11902	elite survivor
+11903	elite
+11904	[PAWN_nameDef] was recruited into a mysterious organization that manifested itself among the flames and foundations of bodies in the inner city. [PAWN_pronoun] did not ask to join, they were invited. From then on, [PAWN_possessive] life was changed forever. The clan had access to the most powerful arsenal in their world, the Dusk gear. They also manipulated the market in order to hoard masses of resources for themselves when other survivors barely got by looting in the Inner City.\n\n[PAWN_possessive] was trained in all possible skills each clan member had to offer and learned in a higher capacity than normal means due to implants. The clan found means to escape the planet after re-developing space flight systems in complete secrecy from the average scavengers who still had their minds set on survival alone.
+11905	dusk champion
+11906	[PAWN_nameDef] participated in a competition known as top survivor during a dusk event in Fairview. [PAWN_pronoun] won after losing several of [PAWN_possessive] friends and clanmates clearing innumerable hordes of N-4 infected through the wasteland, fighting other clans who encountered them trying to win the highly sought after Dusk Gear.\n\n[PAWN_nameDef] was later recruited into a mysterious organization for [PAWN_possessive] talents, and the memories will never leave [PAWN_possessive] mind.
+11907	.50 BMG bullet
+11908	14.5x114mm bullet
+11909	GAUSS rifle
+11910	laser beam
+11911	.40 SW bullet
+11912	.45 ACP bullet
+11913	.45 ACP bullet (AP)
+11914	9x19mm Parabellum bullet
+11915	9x18mm Makarov bullet
+11916	9x19mm Parabellum bullet (AP)
+11917	4.6x30mm bullet
+11918	5.7x28mm bullet
+11919	.50 AE bullet
+11920	7.62x25mm Tokarev bullet
+11921	7.62x38mmR bullet
+11922	.454 Casull bullet
+11923	.44 Magnum bullet
+11924	.45 Colt bullet
+11925	.38 Special bullet
+11926	.357 Magnum bullet
+11927	5.45x39mm bullet
+11928	.300 AAC Blackout bullet
+11929	.380 bullet
+11930	.32 ACP bullet
+11931	12 Gauge shotgun blast
+11932	23x75mmR blast
+11933	7.62x54mmR bullet
+11934	7.62x51mm NATO bullet
+11935	7.62x39R bullet
+11936	.223 Remington bullet
+11937	5.56x45mm bullet
+11938	.303 British bullet

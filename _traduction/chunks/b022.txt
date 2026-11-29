@@ -1,0 +1,101 @@
+### MOD: ISEKAI RPG LEVELING
+11425	legendary contract fulfilled
+11426	They post contracts like that expecting nobody to come back. I came back.
+11427	failed the contract
+11428	I took the job and I couldn't finish it. That stain follows an adventurer.
+11429	bounty claimed
+11430	Tracked it, found it, killed it, got paid. Exactly how it's supposed to go.
+11431	a strong one has fallen
+11432	One of our strongest is dead. If they could die, what chance do the rest of us have?
+11433	a legend has fallen
+11434	They were supposed to be untouchable. Watching them die took something out of all of us.
+11435	unsettling presence
+11436	Something about {0} fills me with dread. Their very presence radiates malice.
+11437	displaced from home
+11438	I was torn from my world to be someone else's hero. I never asked for this.
+11439	feeling lucky
+11440	I have a good feeling about today. Things always seem to work out for me.
+11441	cursed by fate
+11442	Bad luck follows me everywhere. Something terrible is bound to happen soon.
+11443	touched by death
+11444	I've felt death's cold embrace. Fate won't let me die, but the memory lingers.
+11445	known for something
+11446	{0} has a name for what they do. I don't, not really.
+11447	spoken of elsewhere
+11448	People who have never met {0} still know the name. That is not nothing.
+11449	a living legend
+11450	{0} is what people mean when they talk about the top of a discipline. I am standing next to it.
+11451	rival in the same art
+11452	{0} does what I do, about as well as I do it. Only one of us gets to be the one they name.
+11453	recognised
+11454	I am not just competent at this any more. There is a word for what I am.
+11455	among the strongest
+11456	Very few people alive can do what I do. I know exactly where I stand.
+11457	a power in the world
+11458	What I have become reshapes whatever I turn it toward. Little troubles me now.
+11459	the summit
+11460	There is nothing above this. Nothing left to prove, and no one left to prove it to.
+11461	duelling ground
+11462	Open ground marked out for a formal duel of titles. One challenger waits for one name. Anyone else who walks in voids the terms.
+11463	hunt grounds
+11464	A guild-designated hunting ground where a powerful creature has established territory.
+11465	world boss territory
+11466	The Adventurer's Guild has identified a catastrophic creature prowling this area. Only the strongest should approach.
+11467	Rune of Fortitude
+11468	A sturdy rune that reinforces the structure of any armor, greatly increasing its durability.
+11469	Rune of Evasion
+11470	A swift rune that makes the wearer lighter on their feet, improving dodge chance in melee.
+11471	Rune of Resistance
+11472	A dense rune that hardens worn armor, absorbing a portion of all incoming damage.
+11473	Rune of Regeneration
+11474	A pulsating green rune that hastens the natural healing of wounds.
+11475	Rune of Warding
+11476	A calming rune that protects the wearer's mind, lowering their mental break threshold.
+11477	Rune of Vitality
+11478	A warm rune that bolsters the body's defenses, speeding immunity development against disease.
+11479	Rune of Swiftness
+11480	A light rune that enhances the wearer's agility, granting greater movement speed.
+11481	Rune of Bulwark
+11482	A massive protective rune that greatly reduces all damage taken. Stacks with Resistance.
+11483	Rune of Fury
+11484	A blazing rune that quickens the hand of its bearer, reducing melee weapon cooldown.
+11485	Rune of Precision
+11486	A calm, focused rune that steadies aim and sharpens the eye at range.
+11487	Rune of Vampirism
+11488	A dark crimson rune that drains the life force of struck foes, healing the wielder.
+11489	Rune of Thunder
+11490	A crackling rune of lightning that can briefly paralyze a struck foe.
+11491	Rune of Flame
+11492	An incandescent rune that wreath strikes in scorching fire.
+11493	Rune of Frost
+11494	A freezing rune that chills struck enemies to the bone, slowing their movements.
+11495	Rune of Sharpness
+11496	A keen rune that hones the edge of any weapon to cut through the toughest armor.
+11497	Rune of Havoc
+11498	A violent rune that channels destructive force outward, damaging enemies near the target.
+11499	Rune of Devastation
+11500	A volatile rune that amplifies the destructive force of ranged projectiles, increasing their damage.
+11501	protagonist
+11502	This individual is the Protagonist — chosen by fate itself. They gain experience at an extraordinary rate and grow faster than anyone else.\n\n• x10 XP multiplier\n• Cannot have: Antagonist, Regressor, Summoned Hero
+11503	antagonist
+11504	This individual walks the path of the Antagonist — feared and reviled. They grow powerful through conflict, gaining massive combat bonuses, but their very presence unsettles others.\n\n• x8 XP multiplier\n• +25% melee damage\n• +10% move speed\n• -25% social impact\n• -25 opinion from all other pawns\n• Cannot have: Protagonist, Summoned Hero
+11505	reincarnated
+11506	This individual has been reincarnated — reborn into a new life with memories of the old. Their level and stats were reset, but they retained their constellation progress and earned powerful growth bonuses.\n\n• Resets level to 1 and all stats to base (New Game+)\n• x5 XP multiplier\n• +10 bonus star points\n• +1 star point every 3 levels instead of 5\n• Constellation tree progress preserved\n• Cannot have: Protagonist, Antagonist, Hollow Core
+11507	regressor
+11508	This individual has regressed — returned to the past with fragments of future knowledge. They level faster and can freely readapt their constellation at any time.\n\n• x4 XP multiplier\n• Free constellation respec (always)\n• Cannot have: Protagonist
+11509	summoned hero
+11510	This individual was summoned from another world as a hero. They gain power rapidly and are mentally resilient, but the displacement from their home world weighs on them.\n\n• x3 XP multiplier\n• +1 bonus stat point per level\n• Highly resistant to mental breaks\n• +25% social impact\n• -8 mood (displaced from home)\n• Cannot have: Protagonist, Antagonist
+11511	natural talent
+11512	Born with exceptional latent potential. This individual earns bonus star points as they level, allowing them to unlock more constellation nodes.\n\n• +1 bonus star point every 5 levels (2 instead of 1)
+11513	prodigy
+11514	A genius who absorbs knowledge at an astonishing rate. Their mind operates on another level entirely.\n\n• x2 XP multiplier\n• +50% research speed
+11515	late bloomer
+11516	Starts slow but becomes unstoppable. XP gain scales dramatically with level — weak early, godlike late.\n\n• Level 1-10: x0.5 XP\n• Level 11-25: x1.0 XP\n• Level 26-50: x1.5 XP\n• Level 51-100: x2.0 XP\n• Level 101+: x3.0 XP
+11517	quick learner
+11518	Grows and gains power faster than most. A reliable, steady advantage in all situations.\n\n• x1.5 XP multiplier
+11519	slow grind
+11520	Levels slowly but squeezes maximum potential from every level gained. Quality over speed.\n\n• x0.5 XP multiplier\n• +2 bonus stat points per level
+11521	power spike
+11522	Experiences sudden surges of power at regular intervals, gaining massive stat boosts at milestone levels.\n\n• +5 bonus stat points every 10 levels
+11523	awakened potential
+11524	Dormant power awakens at level 25, dramatically increasing all stat effectiveness. Before awakening, the pawn is unremarkable.\n\n• Below level 25: -10% all stats\n• Level 25+: +50% all stat effectiveness

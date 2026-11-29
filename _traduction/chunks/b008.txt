@@ -1,0 +1,148 @@
+### MOD: ISEKAI RPG LEVELING
+9859	Moving with supernatural speed.
+9860	accelerated
+9861	Filled with renewed vigor and determination from an inspiring leader.
+9862	This pawn has awakened to their Isekai potential, gaining the ability to grow stronger through experience.
+9863	awakened
+9864	stone skin
+9865	Skin has taken on the toughness of stone, greatly increasing armor.
+9866	earth sense
+9867	Attuned to vibrations in the ground, sensing nearby movement.
+9868	sensing
+9869	knocked down
+9870	Knocked to the ground by a powerful tremor.
+9871	prone
+9872	mountain's embrace
+9873	Protected by the spirit of the mountain, gaining immense durability.
+9874	embraced
+9875	avatar of stone
+9876	Transformed into a living stone avatar with immense power.
+9877	avatar
+9878	glacial armor
+9879	Encased in protective ice armor.
+9880	armored
+9881	chilled
+9882	Body temperature lowered, slowing movement.
+9883	cold
+9884	frostbitten
+9885	Suffering from magical frostbite, severely slowed.
+9886	frozen
+9887	ice prison
+9888	Trapped in a prison of ice, unable to move.
+9889	imprisoned
+9890	deep freeze
+9891	Frozen to the core by intense magical cold.
+9892	Protected by a barrier of magical ice.
+9893	soothing breeze
+9894	Surrounded by a cooling breeze that heals and refreshes.
+9895	refreshed
+9896	absolute zero
+9897	Frozen to absolute zero, completely immobilized.
+9898	inner fire
+9899	Burning with an inner flame that increases combat prowess.
+9900	burning
+9901	burning inferno
+9902	Engulfed in magical flames that empower attacks.
+9903	infernal
+9904	flame shield
+9905	Surrounded by a protective barrier of flames.
+9906	blazing speed
+9907	Moving with the speed of a raging fire.
+9908	blazing
+9909	phoenix blessing
+9910	Blessed by the phoenix, will revive upon death.
+9911	blessed
+9912	shocked
+9913	Muscles spasming from electrical shock.
+9914	spasming
+9915	amplified
+9916	Electrical energy coursing through the body, amplifying power.
+9917	electrified
+9918	Charged with electrical energy.
+9919	charged
+9920	overcharged
+9921	Supercharged with electrical power.
+9922	supercharged
+9923	stunned
+9924	Temporarily incapacitated by a powerful shock.
+9925	incapacitated
+9926	electric field
+9927	Surrounded by a crackling electric field.
+9928	storm avatar
+9929	Transformed into a living storm with incredible power.
+9930	Blessed with divine light, gaining protection and healing.
+9931	shield of light
+9932	Protected by a radiant shield of divine light.
+9933	divine protection
+9934	Under the protection of divine power.
+9935	protected
+9936	avatar of light
+9937	Transformed into a radiant avatar of divine light.
+9938	cloaked in shadows
+9939	Hidden within shadows, difficult to detect.
+9940	cloaked
+9941	cursed
+9942	Afflicted by a dark curse that weakens the body.
+9943	afflicted
+9944	nightshade
+9945	Shrouded in dark energy that enhances stealth.
+9946	shrouded
+9947	veiled in shadows
+9948	Completely hidden within shadow, nearly invisible.
+9949	invisible
+9950	marked for death
+9951	Marked by dark magic, taking increased damage.
+9952	marked
+9953	avatar of shadow
+9954	Transformed into a living shadow with terrifying power.
+9955	overwhelmed
+9956	Pinned under an overwhelming aura. Body locked, unable to move or fight until the pressure fades.
+9957	pinned
+9958	aura pressure
+9959	Pressed under an overwhelming aura. The body keeps moving, but every thought comes slower and heavier the wider the gulf in power.
+9960	unnerved
+9961	pressed
+9962	burdened
+9963	crushed
+9964	smothered
+9965	Newcomer
+9966	Veteran
+9967	Elite
+9968	Warrior Initiate
+9969	Mage Initiate
+9970	Ranger Initiate
+9971	Artisan Initiate
+9972	Leader Initiate
+9973	isekai
+9974	creature rank
+9975	The Isekai rank of this creature, from F (weakest) to Nation (world boss). Higher ranks have stronger stats and are more dangerous.
+9976	creature level
+9977	The Isekai level of this creature. Creatures gain XP and level up when owned by the player.
+9978	Isekai Level & Rank
+9979	Isekai Stat Points
+9980	Isekai XP
+9981	reset to level 1
+9982	Isekai Protagonist
+9983	You awaken alone on an unknown rimworld with nothing but the overwhelming power of a Protagonist.\n\nWith x10 XP gain, you'll rise from nothing to conquer the Rim — if you can survive long enough.
+9984	One protagonist, no supplies, limitless potential.
+9985	A blinding light. A rush of wind. The world spins.\n\nYou open your eyes to find yourself on an unknown rimworld — no memories of how you got here, no supplies, no allies. Just the raw, overwhelming power surging through your veins.\n\nYou are the Protagonist. Rise from nothing, grow stronger with every challenge, and carve your legend into this world.
+9986	Isekai Hunt
+9987	guild drop zone
+9988	A tile marked out with the Guild's colours, kept clear for courier deliveries.\n\nWhile a drop zone stands in your colony, the Guild delivers quest rewards straight to it by pod instead of leaving them where the contract was completed — no more hauling loot home across the world map.\n\nWithout one, rewards are left at the quest location as usual.
+9989	Absorb mana core
+9990	small mana core
+9991	A tiny crystallized fragment of mana extracted from a slain creature. It pulses with a faint blue glow. While not very powerful, it still holds enough magical essence to strengthen an adventurer.\n\nAbsorbing this core grants 700 XP.
+9992	mana core
+9993	A crystallized fragment of mana extracted from a slain creature. It glows with a steady blue light and hums softly when touched. The concentrated magical energy within can significantly empower an adventurer.\n\nAbsorbing this core grants 2,100 XP.
+9994	big mana core
+9995	A large crystallized core of concentrated mana. It radiates a brilliant blue light and emanates warmth. Extracted from powerful creatures, the sheer energy within can propel an adventurer past their current limits.\n\nAbsorbing this core grants 7,000 XP.
+9996	huge mana core
+9997	An enormous crystallized core of pure, concentrated mana. It blazes with an intense azure light that casts dancing shadows, and the air around it crackles with magical energy. Only the mightiest creatures yield such treasures. The overwhelming energy within can catapult an adventurer several levels beyond their current strength.\n\nAbsorbing this core grants 21,000 XP.
+9998	rebirth orb
+9999	A shimmering crystal orb infused with the essence of rebirth. When used on an adventurer, it resets all allocated stat points back to their base values, returning all spent points for reallocation.\n\nThe orb dissolves upon use, its energy reshaping the adventurer's potential. Level, XP, and titles are preserved — only stat distribution is reset.\n\nCan be crafted at a machining table from mana cores, or purchased from exotic traders.
+10000	Use rebirth orb to reset stat points
+10001	craft rebirth orb
+10002	Fuse mana cores together to create a rebirth orb capable of resetting an adventurer's stat allocation.
+10003	Crafting rebirth orb.
+10004	star fragment
+10005	A crystallized shard of stellar energy, torn loose from a powerful creature at the moment of its death. It shimmers with a cold, ethereal light and resonates with the Constellation within an Isekai adventurer.\n\nAbsorbing this fragment grants 1 Star Point and 1 Multiclass Unlock, allowing the adventurer to enter a second (or third) class tree in the Constellation. Rarely available from exotic goods traders.

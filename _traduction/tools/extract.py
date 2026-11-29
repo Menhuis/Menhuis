@@ -80,7 +80,7 @@ def merge(parent, child):
         else:
             res.append(copy.deepcopy(c))
     return res
-def collect(e, path, out):
+def collect(e, path, out, extra=frozenset()):
     for c in e:
         if not isinstance(c.tag,str) or c.tag in SKIP_CONTAINERS: continue
         kids = [x for x in c if isinstance(x.tag,str)]
@@ -91,10 +91,10 @@ def collect(e, path, out):
             if all(k.tag=="li" for k in kids):
                 for i,k in enumerate(kids):
                     kk = [x for x in k if isinstance(x.tag,str)]
-                    if kk: collect(k, path+[name,str(i)], out)
+                    if kk: collect(k, path+[name,str(i)], out, extra)
             else:
-                collect(c, path+[name], out)
-        elif name in FIELDS and has_letters(c.text) and not re.search(r'[/\\]\w', c.text.strip()[:3]):
+                collect(c, path+[name], out, extra)
+        elif (name in FIELDS or name in extra) and has_letters(c.text) and not re.search(r'[/\\]\w', c.text.strip()[:3]):
             out.append((".".join(path+[name]), c.text.strip()))
 mods = {}
 for mid in sorted(os.listdir(ROOT)):
@@ -138,7 +138,7 @@ for mid in sorted(os.listdir(ROOT)):
         dn = e.findtext("defName")
         if not dn: continue
         r = resolve(e)
-        out=[]; collect(r, [dn.strip()], out)
+        out=[]; collect(r, [dn.strip()], out, frozenset({'text','name','summary'}) if e.tag=='ScenarioDef' else frozenset())
         if not out: continue
         dtype = e.tag.split(".")[-1]
         fn = dtype + "/" + os.path.basename(x)
