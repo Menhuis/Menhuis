@@ -1,0 +1,114 @@
+6543	Spécimen de poisson : tête de requin
+6544	Les requins vivent sur Terre depuis environ 180 millions d'années, et leurs ancêtres existaient il y a plus de 300 millions d'années.
+6545	Spécimen de poisson : ordinaire
+6546	Les poissons sont les plus anciens vertébrés ; ils respirent par des branchies, se déplacent grâce à leurs nageoires et gardent ainsi leur équilibre.
+6547	Spécimen de poisson : grand
+6548	Les grandes espèces de poissons jouent un rôle important dans les écosystèmes marins : elles se nourrissent de petits poissons et d'autres organismes aquatiques et sont un élément important de l'océan.
+6549	Spécimen de poisson : tropical
+6550	Les poissons tropicaux sont des espèces nées dans les eaux tropicales et ayant une valeur ornementale.
+6551	Spécimen de poisson : rare
+6552	Des eaux chaudes aux fonds marins glacés, il existe de nombreuses espèces de poissons à l'aspect étrange.
+6553	Spécimen de poisson : spécial
+6554	Bien qu'ils vivent tous dans l'océan, les nautiles sont des mollusques, les crabes et homards des arthropodes, et les hippocampes des poissons.
+6555	Mur de style tropical
+6556	Murs de style tropical, plus esthétiques mais aussi plus fragiles que les murs normaux.
+6557	Colonne de style tropical
+6558	Les colonnes de style tropical consomment moins de matériaux mais sont aussi plus fragiles que les colonnes normales.
+6559	Colonne décorative de style tropical
+6560	Un pilier mural sculpté en forme de poisson.
+6561	Colonne décorative aquarium
+6562	Combinaison d'un aquarium et d'une colonne décorative, éclairée par des algues fluorescentes.
+6563	Chaise en rotin
+6564	Une chaise en rotin, confortable et écologique.
+6565	Canapé en rotin
+6566	Un canapé deux places en rotin, idéal sur un balcon pour profiter de la brise marine.
+6567	Table en rotin
+6568	Une table décorée d'une natte en rotin, facile à nettoyer.
+6569	Meuble en rotin
+6570	Des meubles tressés en rotin sous diverses formes.
+6571	Armoire en rotin
+6572	Cette armoire tressée en lanières de rotin dégage un parfum végétal qui aide à dormir.
+6573	Lit en rotin
+6574	Un lit couvert de nattes en rotin, même s'il est un peu froid au toucher.
+6575	Lit double en rotin
+6576	Un lit double avec une natte en rotin et une couverture pour plus de confort.
+6577	Petite décoration tropicale
+6578	Quelques pots de fleurs tropicales, des paniers d'ananas et du jus de coco : voilà votre programme de vacances.
+6579	Grande décoration tropicale
+6580	Plantes tropicales en pot, composées notamment d'hibiscus et d'ananas.
+6581	Tapis en rotin
+6582	Un tapis en rotin frais et confortable, frangé sur les bords.
+6583	Aquarium
+6584	Grand aquarium décoratif, éclairé par des algues fluorescentes.
+6585	Petit aquarium
+6586	Petit aquarium décoratif, éclairé par des algues fluorescentes.
+6587	Colonnes en miroir
+6588	Si activé, les colonnes sont inversées pour le marchand.
+6589	Durabilité
+6590	C'est l'onglet « Contenu » du panneau en bas à gauche quand un bâtiment est sélectionné. « Aucun » affiche le contenu à la manière vanilla, via les gizmos « Sélectionner x » de la barre de droite, au lieu d'un onglet.
+6591	Lâcher une quantité précise
+6592	capacité de stockage totale
+6593	Le nombre maximum de piles que peut contenir ce bâtiment de stockage, toutes cases confondues.\n\n{sizeX} * {sizeZ} cases avec des capacités définies individuellement.
+6594	Le nombre maximum de piles que peut contenir ce bâtiment de stockage, toutes cases confondues.\n\n{sizeX} * {sizeZ} cases avec une capacité maximale de {maxItemsInCell} piles par case.
+6595	Ouvrir automatiquement l'onglet Contenu
+6596	Si activé, sélectionner un bâtiment de stockage ouvre automatiquement son onglet Contenu, ou les réglages de stockage s'il est vide.
+6597	Masquer les étiquettes en dézoomant
+6598	Affecte les étiquettes affichées sur la carte, comme [ nombre ] ou Objet xY. Si activé, elles ne s'affichent qu'en zoom rapproché.
+6599	Masquer les étiquettes jusqu'au survol
+6600	Affecte les étiquettes affichées sur la carte, comme [ nombre ] ou Objet xY. Si activé, elles ne s'affichent qu'au survol de la souris. Remplacé par le mod Toggleable Overlays s'il est activé.
+6601	Style d'étiquette par défaut
+6602	Ce qu'il faut afficher sur les étiquettes de stockage sur la carte. Chaque bâtiment peut le remplacer dans sa configuration.
+6603	Niveau de zoom maximum
+6604	Le niveau de zoom maximum auquel les étiquettes sont affichées. Au-delà, elles sont masquées.
+6605	Autres objets
+6606	Automatique
+6607	Choisit automatiquement entre les noms d'objets avec leur nombre quand le contenu est caché, et le nombre seul quand le contenu est visible, directement ou parce que le bâtiment n'accepte qu'un seul type
+6608	Nombre total
+6609	Affiche le nombre total d'objets stockés au format [ NOMBRE ]
+6610	Noms d'objets avec nombre
+6611	Affiche les noms des objets et leur nombre au format Objet xY, une entrée par ligne
+6612	Noms d'objets avec nombre ou nombre total
+6613	Affiche jusqu'à 3 noms d'objets et leur nombre au format Objet xY, une entrée par ligne, ou le nombre total s'il y a plus d'objets
+6614	Noms d'objets
+6615	Affiche les noms des objets stockés, une entrée par ligne
+6616	Noms d'objets ou nombre total
+6617	Affiche jusqu'à 3 noms d'objets stockés, une entrée par ligne, ou le nombre total s'il y a plus d'objets
+6618	Noms d'objets ou nombre de noms
+6619	Affiche jusqu'à 3 noms d'objets stockés, une entrée par ligne, ou le nombre de noms différents s'il y a plus d'objets
+6620	Aucun
+6621	N'afficher aucune étiquette
+6622	Afficher le nombre de chaque objet individuellement
+6623	aucune attente
+6624	Des attentes ? C'est quoi ?
+6625	rassemblement tribal inefficace
+6626	Nous avons essayé de discuter des nouveautés de la tribu, mais ça a dégénéré en chamailleries mesquines sur la nourriture et les abris...
+6627	rassemblement tribal peu inspirant
+6628	Quelques nouvelles idées circulaient, mais pas grand-chose de concret. Au moins, c'était un peu divertissant.
+6629	rassemblement tribal encourageant
+6630	Hé, certaines de ces idées étaient vraiment bonnes ! Je crois qu'on tient quelque chose.
+6631	rassemblement tribal inspirant
+6632	Nous sommes proches d'une percée, je le sens !
+6633	Avant de désinstaller Better Autocasting
+6634	Après avoir désinstallé Better Autocasting
+6635	Intervalle de lancement automatique en mobilisation (psysorts patchés uniquement)
+6636	Intervalle de lancement automatique en mobilisation : {0} ticks
+6637	Intervalle de lancement automatique hors mobilisation (psysorts patchés uniquement)
+6638	Intervalle de lancement automatique hors mobilisation : {0} ticks
+6639	Le defName du JobDef
+6640	<b>Vraiment tout décocher ?</b>
+6641	Tout décocher
+6642	<b>Vraiment tout cocher ?</b>
+6643	Tout cocher
+6644	Gérer les tâches qui ne doivent pas être interrompues par le lancement automatique.
+6645	Une liste de tous les JobDefs, avec une option pour indiquer s'ils ne doivent <b><i>pas</i></b> être interrompus par le lancement automatique.
+6646	JobDefs qui n'existent plus mais sont toujours configurés.\nParce qu'ils viennent de mods désinstallés, ont été retirés par des mises à jour, etc.\nIls peuvent être conservés sans problème ou nettoyés ici.
+6647	Le reportString du JobDef
+6648	Tâches bloquées
+6649	Lancer en mobilisation
+6650	Lancer hors mobilisation
+6651	« À portée » ci-dessous tient compte des zones autorisées hors mobilisation, mais les ignore en mobilisation.\n\nLes cibles interdites sont ignorées sauf en mobilisation.\nCela inclut la vérification qu'elles sont dans les zones autorisées ou réservées par un pion.\n\nTous les psysorts vérifient que la cible est valide selon les règles normales avant le lancement.\n\nTous les psysorts qui ciblent des pions sans hediffs précis vérifient aussi que le lancement ne sera pas considéré comme une action hostile.
+6652	Journaliser les messages de débogage du lancement automatique.
+6653	Le defName des MentalStateDefs
+6654	Gérer les états mentaux qui ne doivent <b><i>pas</i></b> être ciblés par les pions lançant automatiquement Parole de sérénité.
+6655	Le nom des MentalStateDefs
+6656	Une liste de tous les MentalStateDefs, avec une option pour indiquer s'ils ne doivent <b><i>pas</i></b> être ciblés par les pions lançant automatiquement Parole de sérénité.

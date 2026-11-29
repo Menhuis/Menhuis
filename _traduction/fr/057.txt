@@ -1,0 +1,84 @@
+6657	MentalStateDefs qui n'existent plus mais sont toujours configurés.\nParce qu'ils viennent de mods désinstallés, ont été retirés par des mises à jour, etc.\nIls peuvent être conservés sans problème ou nettoyés ici.
+6658	États mentaux ignorés
+6659	Psyconcentration minimale pour qu'un colon lance automatiquement
+6660	Seuil de psyconcentration minimal : {0}
+6661	<b>Aucun def inexistant configuré, rien à faire ici.</b>
+6662	<b>Vraiment réinitialiser les réglages ?</b>
+6663	Réinitialiser les réglages
+6664	Better Autocasting pour VPE
+6665	Afficher les messages de validation de cible (pour le débogage)
+6666	Cibler les colons
+6667	Cibler les animaux de la colonie
+6668	Cibler les ennemis
+6669	Cibler les prisonniers
+6670	Se cibler soi-même
+6671	Cibler les esclaves
+6672	Cibler les visiteurs
+6673	Cibler les animaux sauvages
+6674	Voulez-vous vraiment désinstaller le mod de la partie en cours ?
+6675	Chargez une sauvegarde pour en désinstaller ce mod
+6676	Retire tous les éléments de ce mod de la partie chargée pour pouvoir le désinstaller sans risque.\nCrée une sauvegarde de secours avant et après le retrait, puis vous ramène au menu principal.\n\nDésactive aussi le lancement automatique de tous les psysorts patchés. Pour des raisons techniques, cela ne vérifie pas s'ils peuvent être lancés automatiquement sans le mod ; il faudra peut-être le réactiver au rechargement.\n\nNe fonctionne que si une sauvegarde est chargée.
+6677	Désinstaller le mod de la partie en cours
+6678	Emplacements de cristal de glace
+6679	Ajouter des emplacements de cristal de glace
+6680	Désigner une zone où les façonneurs de givre lanceront automatiquement Cristal de glace.
+6681	Retirer des emplacements de cristal de glace
+6682	Retire des emplacements de cristal de glace. Les façonneurs de givre ne lanceront plus automatiquement Cristal de glace dans cette zone.
+6683	Afficher les désignateurs d'emplacements de cristal de glace
+6684	Zone froide²
+6685	Agrandir la zone froide
+6686	Désigner une zone où les façonneurs de givre lanceront automatiquement Zone froide.
+6687	Réduire la zone froide
+6688	Afficher les désignateurs de zone froide
+6689	Emplacements de trou d'épingle solaire
+6690	Ajouter des emplacements de trou d'épingle solaire
+6691	Désigner une zone où les maîtres du saut lanceront automatiquement Trou d'épingle solaire.
+6692	Retirer des emplacements de trou d'épingle solaire
+6693	Retire des emplacements de trou d'épingle solaire. Les maîtres du saut ne lanceront plus automatiquement Trou d'épingle solaire dans cette zone.
+6694	Afficher les désignateurs d'emplacements de trou d'épingle solaire
+6695	Atelier de saut temporel d'artisanat
+6696	Ajouter un atelier de saut temporel d'artisanat
+6697	Désigner une zone où les chronopathes lanceront automatiquement Saut temporel d'artisanat.
+6698	Retirer l'atelier de saut temporel d'artisanat
+6699	Retire l'atelier de saut temporel d'artisanat. Les chronopathes ne lanceront plus automatiquement Saut temporel d'artisanat dans cette zone.
+6700	Afficher les désignateurs d'atelier de saut temporel d'artisanat
+6701	Lancera automatiquement dès que le bonus n'est pas actif.
+6702	Lancera Saut temporel d'artisanat sur l'objet inachevé le plus proche dans la zone de l'atelier.\n(Les zones de stockage ne sont pas utilisées car on stocke rarement des objets inachevés.)
+6703	Lancera automatiquement dès que le bonus n'est pas actif.\nSinon, ciblera le colon sensible psychiquement et non à terre le plus proche sans le bonus à portée.
+6704	Cible le pion le plus proche sans bouclier de mort à portée, par groupe dans l'ordre ci-dessous.\nC'est-à-dire les colons d'abord, puis les animaux de la colonie s'il n'y a pas de colons, etc.
+6705	Lancera automatiquement quand il n'y a pas d'éclipse en cours
+6706	Cherchera des objets enchantables dans l'ordre ci-dessous.\n\nPour les endroits « bien nommés », cherchera les noms contenant le mot « enchant ».\nPar exemple : `Enchantement`, `enchant`, `L'Enchanteresse de Florence`
+6707	Cherchera des cadavres dans l'ordre ci-dessous.\n\nPour les endroits « bien nommés », cherchera les noms contenant le mot « thrall ».\nPar exemple : `Cadavres thrall`, `Enthralling`, `thrall`
+6708	Lancera automatiquement dès que le bonus n'est pas actif.\nSinon, ciblera le pion sensible psychiquement et non à terre le plus proche sans le bonus à portée, dans l'ordre ci-dessous.
+6709	Cible le pion ayant la plus haute sensibilité psychique à portée, en ignorant ceux qui n'en ont pas, par groupe dans l'ordre ci-dessous.\nC'est-à-dire soi-même d'abord, puis les colons, etc.
+6710	Créera des cristaux de glace sur une case aléatoire de la zone d'emplacements de cristal de glace.\nNe cible que les cases sans bâtiment.
+6711	Lancera Zone froide sur une case aléatoire de la zone froide.
+6712	Lancera automatiquement dès que le bonus n'est pas actif.\nSinon, ciblera le colon sensible psychiquement et non à terre le plus proche sans le bonus à portée.
+6713	Cherchera des objets endommagés dans l'ordre ci-dessous.\n\nPour les endroits « bien nommés », cherchera les noms contenant le mot « mend ».\nPar exemple : `Mending`, `mend`, `The First Amendment`
+6714	Cible le bâtiment qui consomme le plus d'énergie. Si aucun bâtiment ne consomme d'énergie, cible un méca de la colonie au hasard.
+6715	Cible un colon sensible psychiquement et non à terre au hasard à portée qui n'a pas le bonus Guidage psychique.
+6716	Cherchera des morceaux de roche appropriés dans l'ordre ci-dessous, sauf si le lanceur a dépassé la limite de chaleur neurale.\n\nPour les endroits « bien nommés », cherchera les noms contenant le mot « construct ».\nPar exemple : `Construct`, `construction`, `Under Construction`
+6717	Créera des trous d'épingle solaires sur une case aléatoire de la zone d'emplacements de trou d'épingle solaire.\nNe cible que les cases sans trou d'épingle solaire.
+6718	Préféré au trou d'épingle solaire normal si les deux sont disponibles. Créera des trous d'épingle solaires sur une case aléatoire de la zone d'emplacements.\nNe cible que les cases sans trou d'épingle solaire.\nLes grands et les normaux s'empêchent mutuellement d'être créés au même endroit.
+6719	Cible le pion ayant la plus haute sensibilité psychique à portée, en ignorant ceux qui n'en ont pas, par groupe dans l'ordre ci-dessous.\nC'est-à-dire les prisonniers d'abord, puis les esclaves s'il n'y a pas de prisonniers, etc.
+6720	Cherchera des scories d'acier dans l'ordre ci-dessous, sauf si le lanceur a dépassé la limite de chaleur neurale.\n\nPour les endroits « bien nommés », cherchera les noms contenant le mot « construct ».\nPar exemple : `Construct`, `construction`, `Under Construction`
+6721	Ciblera un pion de la faction ayant la plus faible bonne volonté, en priorité selon la sensibilité psychique puis la distance au lanceur.\nIgnore les factions sans bonne volonté normale, hostiles en permanence ou hors de la plage de bonne volonté ci-dessous.\nLe minimum est inclus, le maximum exclu.\nPar exemple, -20 à 20 ciblera une faction à -20 de bonne volonté, mais ignorera celles à 20.
+6722	Ciblera le pion le plus proche à portée ayant une maladie immunisable et sans le bonus Immunité psychique, par groupe dans l'ordre ci-dessous.\nC'est-à-dire les colons d'abord, puis les animaux de la colonie s'il n'y a pas de colons, etc.
+6723	Ciblera le pion sensible psychiquement et non à terre le plus proche pouvant recevoir une inspiration, par groupe dans l'ordre ci-dessous.\nC'est-à-dire les colons d'abord, puis les esclaves s'il n'y a pas de colons.
+6724	Cible le colon sensible psychiquement et non à terre le plus proche à portée, sans l'effet de bonheur et sous le seuil d'humeur configuré.\nLe seuil est comparé à l'humeur « visée », pas à la valeur actuelle de l'humeur.
+6725	Cible un colon non à terre au hasard à portée qui n'a pas le bonus de productivité.
+6726	Cible le pion sensible psychiquement le plus proche à portée qui est dans un état mental.
+6727	Chaleur neurale maximale : {0}
+6728	Créer des constructions depuis les zones de stockage
+6729	Créer des constructions depuis le stockage (ex. étagères)
+6730	Ne créer des constructions que depuis des zones de stockage bien nommées
+6731	Ne créer des constructions que depuis des groupes de stockage bien nommés
+6732	Enchanter les objets des zones de stockage
+6733	Enchanter les objets du stockage (ex. étagères)
+6734	N'enchanter que les objets des zones de stockage bien nommées
+6735	N'enchanter que les objets des groupes de stockage bien nommés
+6736	Asservir les cadavres des zones de stockage
+6737	Asservir les cadavres du stockage (ex. étagères)
+6738	N'asservir que les cadavres des zones de stockage bien nommées
+6739	N'asservir que les cadavres des groupes de stockage bien nommés
+6740	Santé maximale d'un objet pour être ciblé automatiquement
