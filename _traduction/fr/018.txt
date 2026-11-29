@@ -1,0 +1,94 @@
+2147	S'exécute tous les {0} {1}.
+2148	1 pic sur les {0} derniers {1} : pire {2} ms, exécution habituelle {3} ms.
+2149	{0} pics sur les {1} derniers {2} : pire {3} ms, exécution habituelle {4} ms.
+2150	Ils sont bien au-dessus de son exécution habituelle, l'intervalle ne les explique donc pas.
+2151	Chaque exécution prend environ {0} ms. C'est normal pour cette méthode, mais cela provoque un à-coup régulier.
+2152	Chaque exécution prend environ {0} ms, donc son temps arrive par salves. C'est normal.
+2153	Tracer les appelants
+2154	Enregistre quels chemins de code appellent cette méthode, échantillon par échantillon, pour que vous puissiez cliquer sur un point ci-dessous et voir qui a fait les appels. Recocher lance un nouvel enregistrement.
+2155	Traçage de {0} : {1} piles capturées, {2} chemins différents. Mettez Analyzer en pause pour figer les échantillons.
+2156	Arrêté : {0} piles capturées, {1} chemins différents.
+2157	Cochez « Tracer les appelants » pour lancer l'enregistrement.
+2158	Faites glisser pour redimensionner les échantillons et les piles en dessous.
+2159	Cliquez sur un échantillon pour voir ses piles, molette pour zoomer sur la souris, glisser pour se déplacer
+2160	Sélectionné : il y a {0} (cliquez à nouveau pour tout afficher)
+2161	Il y a {0} {1} : {2} ms, {3} appels
+2162	Aucune pile enregistrée pour cet échantillon.
+2163	Cliquez pour voir qui a fait ces appels.
+2164	Échantillon d'il y a {0} {1} : {2} appels
+2165	sur {0}
+2166	réparti par appelant d'après les piles échantillonnées
+2167	Tous les échantillons enregistrés
+2168	Tous les échantillons enregistrés, appels sur {0}
+2169	Aucune pile n'a été enregistrée pour l'échantillon sélectionné
+2170	Appelé depuis
+2171	Mod
+2172	Chaque ligne est un chemin d'appel distinct vers cette méthode. Chaque appel est compté. Quand un échantillon contient beaucoup d'appels, les piles sont capturées pour les 128 premiers puis pour un appel sur 2, 4, 8..., et chaque pile capturée compte pour les appels qu'elle représente : la répartition entre appelants est alors une estimation dont le total correspond au vrai total. Quand la ligne sélectionnée est un type d'une méthode partagée (comme Pawn sous Tick Things), seuls les appels sur ce type sont enregistrés. « Appelé depuis » est la méthode qui a fait l'appel. « Patchs » compte les patchs Harmony sur chaque méthode du chemin. Cliquez sur une ligne pour voir sa pile d'appels complète.
+2173	Sélectionnez une ligne pour voir sa pile d'appels complète
+2174	Pile d'appels complète, appelant le plus proche en premier. Cliquez sur une méthode pour la profiler
+2175	Profiler {0} (personnalisé {1})
+2176	Profiler les méthodes appelées par {0} (personnalisé {1})
+2177	Profiler les patchs Harmony de {0} (personnalisé {1})
+2178	Copier
+2179	Ouvrir dans dnSpy
+2180	Mod inconnu
+2181	Toutes les lignes de ce mod. Les valeurs sont les totaux de ses lignes, et les groupes suivent la colonne de tri. Cliquez pour replier ou déplier.
+2182	Dubs Performance Analyzer
+2183	Raccourcis de Dubs Performance Analyzer.
+2184	Redémarrer le jeu
+2185	Activer/désactiver les alertes
+2186	Ouvrir Analyzer.
+2187	Prunes en séchage
+2188	Ces prunes sont congelées et ne sècheront pas en pruneaux
+2189	Ces prunes sont réfrigérées et ne sècheront pas en pruneaux aussi vite que possible (sèches dans {0})
+2190	Ces prunes sèchent correctement en pruneaux (sèches dans {0})
+2191	pommes
+2192	Des pommes rouges et brillantes. Depuis les débuts de l'humanité, les pommes servent d'en-cas, d'ingrédient de dessert et sont brassées en cidre.
+2193	pêches
+2194	Un fruit juteux comestible appelé pêche ou nectarine. Une pêche mûre a un arôme parfumé et se déguste fraîche, à même la main.
+2195	cerises
+2196	De minuscules cerises sucrées rouge violacé. Les cerises ont besoin d'une courte période de gel, ce qui en a vite fait un fruit apprécié des cultures occidentales du nord.
+2197	prunes
+2198	Un fruit violet à la peau lisse. De nombreuses cultures sèchent les prunes en pruneaux pour les conserver longtemps. Au lieu de pourrir, au bout de 15 jours les prunes sèchent en pruneaux, qui sont considérés comme de la nourriture conservée.
+2199	pruneaux
+2200	Des prunes séchées. Les pruneaux mettent très longtemps à se détériorer.
+2201	poires
+2202	Des poires vertes et croquantes. Semblables aux pommes au premier abord, les poires sont un peu plus fibreuses et moins sucrées.
+2203	figues de Barbarie
+2204	Des fruits roses comestibles ressemblant à des melons, utilisés autrefois par les peuples du désert comme en-cas et comme remède.
+2205	raisins d'ours
+2206	Ce sont de petites baies roses appelées raisins d'ours. Crues, elles ont un goût acide et fade, mais une fois cuites, une douceur naturelle ressort et elles deviennent bien plus agréables.
+2207	bananes
+2208	Des baies jaunes et allongées qui s'épluchent facilement pour révéler une chair très sucrée, presque fondante. Elles sont appréciées des humains et des autres primates des tropiques depuis des millénaires.
+2209	oranges
+2210	Sphériques et perforées, les oranges sont réputées pénibles à éplucher et assez pulpeuses, mais ce sont parmi les fruits les plus juteux qui soient, avec un goût vif et un arrière-goût acidulé.
+2211	oignons
+2212	Un bulbe comestible au goût et à l'odeur piquants et savoureux, avec presque autant de variétés que d'usages en cuisine.
+2213	citrouilles
+2214	Techniquement une baie géante, la citrouille est réputée pour être d'une simplicité enfantine à semer comme à récolter.
+2215	piments
+2216	De petites gousses pourpres et piquantes, souvent utilisées en sauce, condiment ou poudre. Le goût lui-même est doux, mais la capsaïcine qu'elles contiennent les rend étrangement addictives pour les humains, quoique douloureuses en grande quantité. Les animaux évitent totalement cette plante.
+2217	pois
+2218	Des graines vertes sphériques bien à l'abri dans une cosse charnue. Les pois se conservent potentiellement très longtemps s'ils sont bien séchés.
+2219	aubergines
+2220	Un fruit violet et bulbeux de la famille des solanacées. L'aubergine est rarement servie en accompagnement ; elle constitue généralement l'élément principal du plat.
+2221	choux
+2222	Un légume vert feuillu assez robuste, souvent émincé puis fermenté ou mijoté.
+2223	betteraves
+2224	Un légume herbacé très cultivé pour les humains comme pour le bétail, particulièrement nutritif et utilisé autrefois pour la teinture.
+2225	tomates
+2226	Des fruits rouges, juteux et brillants poussant en grappes sur une vigne, couramment utilisés comme légume. Une longue cuisson libère leurs sucres naturels et adoucit leur acidité.
+2227	sol labouré
+2228	Le labour est la préparation agricole du sol par agitation mécanique, qui augmente la fertilité du terrain. On ne peut labourer que le sol normal (pas le sol riche). Quand une plante est récoltée sur un sol labouré, il redevient un sol normal et doit être labouré à nouveau manuellement.
+2229	Herbe
+2230	Herbe cultivée. Pousse partout où il y a un peu de lumière et un sol un minimum fertile.\n\n<color=#E5E54C>Effet en jeu :</color> l'herbe peut nourrir le bétail, comme le foin. Elle n'est pas touchée par la rouille, mais ne peut pas être récoltée et stockée comme le foin.
+2231	hautes herbes
+2232	Hautes herbes cultivées. Poussent partout où il y a un peu de lumière et un sol un minimum fertile. Ralentissent ceux qui les traversent.\n\n<color=#E5E54C>Effet en jeu :</color> l'herbe peut nourrir le bétail, comme le foin. Elle n'est pas touchée par la rouille, mais ne peut pas être récoltée et stockée comme le foin.
+2233	agave
+2234	Une plante du désert à grandes feuilles, aux fleurs et aux tiges comestibles.
+2235	oignon
+2236	Un bulbe comestible au goût et à l'odeur piquants et savoureux, avec presque autant de variétés que d'usages en cuisine.\n\n<color=#E5E54C>Effet en jeu :</color> l'oignon n'est pas touché par la rouille.
+2237	plant de citrouille
+2238	Techniquement une baie géante, la citrouille est réputée pour être d'une simplicité enfantine à semer comme à récolter. Sa robustesse implique cependant du poids et du volume : trop encombrante pour les bacs hydroponiques.\n\n<color=#E5E54C>Effet en jeu :</color> la récolte de citrouilles réussit toujours, quelle que soit la compétence en culture du colon.
+2239	plant de piment
+2240	De petites gousses pourpres et piquantes, souvent utilisées en sauce, condiment ou poudre. Le goût lui-même est doux, mais la capsaïcine qu'elles contiennent les rend étrangement addictives pour les humains, quoique douloureuses en grande quantité. Les animaux évitent totalement de les manger.\n\n<color=#E5E54C>Effet en jeu :</color> les animaux ne mangent pas le plant de piment, dont la valeur nutritive est en pratique nulle. Ils mangeront cependant normalement les piments récoltés.
