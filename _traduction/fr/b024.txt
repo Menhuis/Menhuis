@@ -1,0 +1,261 @@
+12854	Cliquer pour récolter
+12855	Infobulles de récolte
+12856	Survoler une plante récoltable à portée affiche ce qu'elle rapporte et la valeur nutritive de la récolte.
+12857	Infobulles d'établi
+12858	Survoler un établi à portée affiche la commande qu'un clic lancerait : ce qu'elle fabrique, les ingrédients utilisés et votre compétence.
+12859	Cliquer pour lancer cette commande
+12860	Cliquer pour reprendre cette commande
+12861	Cliquer pour utiliser des ressources pour cette commande
+12862	Cliquer pour reprendre avec cette commande
+12863	Double-cliquer pour équiper
+12864	Double-cliquer pour porter
+12865	Double-cliquer pour manger
+12866	Double-cliquer pour consommer
+12867	Double-cliquer pour lire
+12868	Se laver
+12869	Boire de l'eau
+12870	Se soulager dans l'eau
+12871	Activer le sprint
+12872	Comportement du sprint
+12873	Comportement de la marche furtive
+12874	Maintenir
+12875	Multiplicateur de vitesse de sprint : {0}
+12876	Activer la marche furtive
+12877	Multiplicateur de vitesse furtive : {0}
+12878	Multiplicateur de vitesse de déplacement : {0}
+12879	Multiplicateur de précision de tir : {0}
+12880	Vitesse de déplacement max du joueur : {0}
+12881	Position de l'interface des commandes
+12882	Déplacer l'interface vers le coin suivant.
+12883	Faites glisser pour redimensionner les besoins et les commandes. Clic droit pour revenir à la taille normale.
+12884	Liberté totale
+12885	Toujours autoriser le changement de personnage, quels que soient les réglages.
+12886	Autoriser le contrôle des non-humains
+12887	Permet de posséder les animaux, mécanoïdes et autres pions non colons.
+12888	Exiger que la cible soit de la faction
+12889	Garantit que vous ne pouvez prendre le contrôle que des pions de votre faction. Désactivez avec prudence : ce n'est pas pris en charge et ne sert qu'à s'amuser.
+12890	Désactiver le besoin de repos du joueur
+12891	Quand vous incarnez un personnage, son besoin de repos reste plein.
+12892	Désactiver le besoin de nourriture du joueur
+12893	Quand vous incarnez un personnage, son besoin de nourriture reste plein.
+12894	Désactiver le besoin de divertissement du joueur
+12895	Quand vous incarnez un personnage, son besoin de divertissement reste plein.
+12896	Désactiver le besoin d'hygiène du joueur
+12897	Quand vous incarnez un personnage, son besoin d'hygiène reste plein. Nécessite Dubs Bad Hygiene.
+12898	Désactiver le besoin de vessie du joueur
+12899	Quand vous incarnez un personnage, son besoin de vessie reste plein. Nécessite Dubs Bad Hygiene.
+12900	Désactiver les crises mentales du joueur
+12901	Quand vous incarnez un personnage, il n'aura pas de crises mentales et aucune alerte de risque de crise n'est levée pour lui. Les états mentaux forcés par d'autres sources, comme un pulseur de rage, s'appliquent toujours.
+12902	Masquer les commandes d'incarnation sur la carte du monde
+12903	Quand vous incarnez un personnage, son panneau de commandes et ses barres de besoins sont masqués quand la carte du monde est ouverte, pour ne pas la recouvrir. Ils réapparaissent dès que vous la quittez.
+12904	Désactiver l'interface de commandes personnalisée
+12905	Désactive la surcouche de commandes de Perspective Shift. Vous devrez cliquer manuellement sur votre personnage pour voir ses commandes, comme dans RimWorld de base.
+12906	Activer la commande « Satisfaire les besoins »
+12907	Affiche une commande qui permet à votre personnage contrôlé de s'occuper de ses besoins quand vous n'êtes pas occupé à autre chose.
+12908	Satisfaire les besoins
+12909	Si activé, votre personnage ira manger, dormir et prendre soin de lui quand il est inactif.\n\nClic droit pour choisir les besoins gérés.
+12910	Nourriture
+12911	Sommeil
+12912	Vessie
+12913	Hygiène
+12914	Divertissement
+12915	Sous {0}
+12916	Revenir à l'emplacement d'origine après la tâche
+12917	Une fois que votre personnage a satisfait un besoin de lui-même, il retourne là où il se trouvait au début.
+12918	Afficher les annonces de tâches
+12919	Votre personnage annonce ce qu'il part faire et dit quand il est de retour.
+12920	Jouer un son de fin
+12921	Joue un son quand l'avatar a fini de satisfaire ses besoins.
+12922	Mange…
+12923	Dort…
+12924	Défèque…
+12925	Se lave…
+12926	Se détend…
+12927	Terminé.
+12928	Voulez-vous assister à la fête ?
+12929	Voulez-vous assister au mariage ?
+12930	Choisissez votre personnage
+12931	Choisissez votre personnage de départ
+12932	Vous devez choisir un personnage avant de continuer.
+12933	(vous)
+12934	Revenir au personnage
+12935	Contrôle direct
+12936	Bonus de précision en contrôle direct
+12937	Vous essayez de placer {0} dans {1}, mais ses réglages de stockage ne le permettent pas. Voulez-vous autoriser le stockage de cet objet ?\n\nRemarque : les autres colons pourront aussi stocker cet objet ici.
+12938	{0} ne peut pas être stocké ici.
+12939	Vous ne pouvez plus porter de poids. Pensez à lâcher quelques objets.
+12940	Ce plan dispose de tous les matériaux nécessaires à la construction.
+12941	Discuter avec {0}
+12942	Insulter {0}
+12943	Vous êtes incapable de faire : {0}.
+12944	Aucun projet de recherche sélectionné.
+12945	Joueur uniquement
+12946	Restrictions joueur uniquement
+12947	Aucune restriction
+12948	Les colons ne peuvent pas stocker
+12949	Les colons ne peuvent pas prendre
+12950	Seul le joueur peut utiliser
+12951	Réglages de perspective
+12952	Modifier
+12953	Le stockage n'accepte pas cet objet.
+12954	Déposez l'objet ici pour le prendre
+12955	Garder
+12956	Porter
+12957	Équiper
+12958	Vous êtes mort.
+12959	Incarner un nouveau personnage
+12960	Continuer en mode dynamique
+12961	Continuer en mode échange
+12962	Continuer en mode réalisateur
+12963	Terminer la partie
+12964	{0} vous fait des avances.
+12965	{0} vous demande en mariage.
+12966	Répondre
+12967	Lui répondre et devenir amants.
+12968	Repousser
+12969	Refuser les avances.
+12970	Suivre son instinct
+12971	Laisser faire les chiffres : ce que ferait ce personnage s'il n'était pas sous votre contrôle.
+12972	Accepter la demande.
+12973	Refuser la demande.
+12974	Mort permanente
+12975	Avec cette option activée, pendant toute cette partie vous ne pourrez ni passer à d'autres pions ni revenir au mode réalisateur pour continuer après votre mort. Vous êtes votre seul espoir.\n\nRecommandé uniquement aux joueurs prêts à tout perdre : impossible de revenir en arrière après avoir activé cette option.
+12976	Autoriser le passage au mode réalisateur
+12977	Avec cette option activée, pendant toute cette partie vous pourrez passer au mode réalisateur quand vous le souhaitez. Vous restez toutefois obligé d'incarner un seul colon et de protéger sa vie.\n\nRecommandé aux joueurs qui veulent incarner un personnage précis tout en gardant, en option, le jeu d'origine intact.
+12978	Multiplicateur de consommation de nourriture en sprint : {0}
+12979	Multiplicateur de fatigue en sprint : {0}
+12980	Recherche passive
+12981	Cherche et attaque automatiquement les ennemis à portée. Indisponible en mode combat.
+12982	L'attaque à volonté est indisponible en mode combat. Le mode combat est réservé au contrôle manuel.
+12983	Jouez quelqu'un d'autre dans votre partie. Vous reviendrez au mode réalisateur, où vous pourrez cliquer sur un nouveau personnage et choisir de l'incarner définitivement.
+12984	Continuez votre partie en liberté totale : passez à volonté entre vos personnages ou le mode réalisateur.
+12985	Continuez votre partie du point de vue de vos personnages, en passant librement de l'un à l'autre.
+12986	Continuez votre partie d'un point de vue omniscient, en dirigeant et gérant vos personnages.
+12987	{0} annulé à cause du déplacement.
+12988	{0} n'a pas de siège libre.
+12989	{0} ne peut pas être déposé : le stockage est plein.
+12990	Sauvegarder et terminer la partie
+12991	Ce lit est réservé aux prisonniers.
+12992	Ce lit est réservé aux esclaves.
+12993	Ce lit est réservé aux colons.
+12994	Mange {0}
+12995	Vous êtes {0}
+12996	Aucun divertissement disponible
+12997	{0} chargé
+12998	Maintenir pour tirer
+12999	Maintenir le bouton gauche de la souris en mode combat tire en continu avec votre arme, sans désactiver les temps de recharge.
+13000	Activer le lissage de la caméra
+13001	Rapproche la caméra de votre personnage en douceur. Désactivez si vous souffrez du mal des transports.
+13002	Exiger un clic maintenu pour certaines tâches (couper, miner, etc.)
+13003	Vous devez maintenir le bouton gauche de la souris pour continuer des tâches comme miner ou récolter. Désactivez pour l'accessibilité.
+13004	Désactiver le double-clic pour équiper
+13005	Double-cliquer sur une destination en portant une arme ou un vêtement ne l'équipera ou ne le revêtira plus au lieu de le déposer.
+13006	Désactiver le double-clic pour manger
+13007	Double-cliquer sur une destination en portant de la nourriture ne la mangera plus au lieu de la déposer.
+13008	Multiplicateur de vitesse de travail : {0}
+13009	Vitesse de travail en contrôle direct
+13010	Vous êtes parfaitement reposé.
+13011	Votre besoin de {1} est au plus bas.
+13012	Vous mourez de faim.
+13013	Vous avez besoin de repos.
+13014	Vous faites une crise mentale.
+13015	Vous vous sentez très mal à l'aise.
+13016	Vous vous ennuyez énormément.
+13017	Impossible de déposer ici : le plan n'a pas besoin de ce matériau.
+13018	{PAWN_nameDef} a été enlevé.
+13019	{PAWN_nameDef} n'est plus sous votre contrôle.
+13020	Vous êtes trop épuisé pour sprinter.
+13021	Cette plateforme de confinement est déjà occupée.
+13022	Cette entité ne peut pas être capturée sur une plateforme de confinement.
+13023	Commencer à pêcher
+13024	nécessite {0}
+13025	incapable de pêcher
+13026	Curseur de minage
+13027	Remplace le curseur par une pioche au survol de la roche ou d'un mur que votre personnage pourrait miner.
+13028	Curseur de lissage
+13029	Affiche un curseur au survol d'un mur marqué pour le lissage que votre personnage pourrait lisser maintenant. Prioritaire sur le curseur de minage pour ce mur. Ne s'affiche que si Construction est assigné à votre personnage.
+13030	Soulever {0}
+13031	Développé militaire avec {0}
+13032	Squat avec {0}
+13033	trop fatigué
+13034	s'est déjà assez entraîné
+13035	Réinitialiser…
+13036	Réinitialiser l'onglet {0}
+13037	Réinitialiser tous les réglages
+13038	Remettre tous les réglages de Perspective Shift à leur valeur par défaut ?
+13039	Caméra
+13040	Interaction
+13041	Curseurs
+13042	Interface
+13043	Jouabilité
+13044	Curseur de construction
+13045	Remplace le curseur par un marteau au survol d'une structure en construction qui a tous ses matériaux.
+13046	Curseur d'abattage
+13047	Remplace le curseur par une hache au survol d'un arbre que votre personnage pourrait abattre.
+13048	Curseur de récolte
+13049	Remplace le curseur par une faucille au survol d'une plante que votre personnage pourrait récolter.
+13050	Curseur de coupe
+13051	Affiche un curseur en forme de faux quand maintenir le clic gauche couperait une plante marquée pour la coupe.
+13052	Curseur de plantation
+13053	Affiche un curseur au survol d'une case de zone de culture, de bac hydroponique ou de pot que votre personnage pourrait semer maintenant. Ne s'affiche que si Culture est assigné à votre personnage.
+13054	Curseur de déblaiement
+13055	Affiche un curseur au survol de neige ou de sable dans la zone de déblaiement que votre personnage pourrait dégager maintenant. Ne s'affiche que si Nettoyage est assigné à votre personnage.
+13056	Curseur de passage
+13057	Affiche un curseur au survol d'escaliers, d'échelles ou d'un ascenseur que l'avatar peut utiliser pour changer de niveau. Nécessite As above, So below II.
+13058	Curseurs de rechargement
+13059	Affiche un curseur de flèche, de munitions ou de charge au survol d'un bâtiment de ravitaillement qui peut recharger l'arme équipée de l'avatar. Nécessite Progression: Ammunition.
+13060	Curseur d'ouverture
+13061	Affiche un curseur au survol d'un objet que l'avatar peut ouvrir, comme une caisse, un cercueil ou une tombe remplie.
+13062	Curseur de décollage
+13063	Remplace le curseur au survol d'une console de pilotage depuis laquelle votre personnage pourrait faire décoller le vaisseau gravitationnel. Masqué quand le vaisseau ne peut pas décoller, par exemple sans carburant ou avec des propulseurs bloqués.
+13064	Curseur de sommeil
+13065	Remplace le curseur au survol d'un lit où votre personnage pourrait dormir. Masqué si vous vous reposez déjà.
+13066	Curseur de divertissement
+13067	Affiche un curseur au survol d'un bâtiment de divertissement utilisable par l'avatar, comme une table d'échecs ou de billard. Pour les bâtiments à regarder, comme une télévision, il s'affiche quand l'avatar se trouve à un endroit d'où il peut regarder.
+13068	Curseur de recherche
+13069	Remplace le curseur au survol d'un établi de recherche où votre personnage pourrait travailler. Masqué si vous faites déjà de la recherche.
+13070	Curseur de cuisine
+13071	Affiche un curseur au survol d'une cuisinière ou d'un feu de camp où un clic lancerait la cuisine. Ne s'affiche que si une commande de cuisine est prête, que ses ingrédients sont à portée et que Cuisine est assigné à votre personnage. En portant un ingrédient, il montre aussi où un clic le déposerait pour lancer la cuisine.
+13072	Curseur de boucherie
+13073	Affiche un curseur au survol d'une table ou d'un emplacement de boucherie où un clic lancerait la découpe. Ne s'affiche que si une commande de boucherie est prête, qu'un cadavre est à portée et que Cuisine est assigné à votre personnage. En portant un cadavre, il montre aussi où un clic le déposerait pour lancer la découpe.
+13074	Curseur de taille de pierre
+13075	Affiche un curseur au survol d'une table de tailleur de pierre où un clic lancerait la taille de blocs. Ne s'affiche que si une commande de taille est prête, qu'un morceau de roche est à portée et que Artisanat est assigné à votre personnage. En portant un morceau de roche, il montre aussi où un clic le déposerait pour lancer la taille.
+13076	Curseur de brassage
+13077	Affiche un curseur au survol d'une brasserie où un clic lancerait le brassage. Ne s'affiche que si une commande de brassage est prête, que ses ingrédients sont à portée et que Cuisine est assigné à votre personnage. En portant un ingrédient, il montre aussi où un clic le déposerait pour lancer le brassage.
+13078	Curseur de fonte
+13079	Affiche un curseur au survol d'une fonderie où un clic lancerait la fonte. Ne s'affiche que si une commande de fonte est prête, que quelque chose à fondre est à portée et que Artisanat est assigné à votre personnage. En portant quelque chose à fondre, il montre aussi où un clic le déposerait pour lancer la fonte.
+13080	Curseur de couture
+13081	Affiche un curseur au survol d'un établi de couture où un clic lancerait la couture. Ne s'affiche que si une commande de couture est prête, que ses matériaux sont à portée et que Couture est assigné à votre personnage. En portant des matériaux, il montre aussi où un clic les déposerait pour lancer la couture.
+13082	Curseur de dressage
+13083	Affiche un curseur au survol d'un animal marqué pour l'apprivoisement que votre personnage pourrait apprivoiser maintenant. Ne s'affiche que si Dressage est assigné à votre personnage et qu'il porte ou a à portée une nourriture adaptée.
+13084	Curseur d'abattage d'animaux
+13085	Affiche un curseur au survol d'un animal marqué pour l'abattage que votre personnage pourrait abattre maintenant. Ne s'affiche que si Dressage est assigné à votre personnage.
+13086	Curseur de remise en liberté
+13087	Affiche un curseur au survol d'un animal marqué pour la remise en liberté que votre personnage pourrait relâcher maintenant. Ne s'affiche que si Dressage est assigné à votre personnage.
+13088	Curseur de toiture
+13089	Remplace le curseur au survol d'une case marquée pour la toiture que votre personnage pourrait couvrir.
+13090	Mini-jeu de pêche
+13091	Remplace les zones de pêche par un mini-jeu interactif. Faites un clic droit sur une eau poissonneuse avec votre personnage pour lancer la ligne, attendez une touche, puis remontez-la. Tant que c'est activé, le pion incarné ne pêche plus automatiquement.
+13092	Remonter
+13093	TOUCHE !
+13094	Attrapé !
+13095	Il s'est échappé.
+13096	La prise s'est décrochée.
+13097	{0} attrapé.
+13098	Ça ne mord pas ici.
+13099	pêche.
+13100	Perspective Shift
+13101	Commandes de contrôle direct du personnage.
+13102	Avancer
+13103	Reculer
+13104	Aller à gauche
+13105	Aller à droite
+13106	Marcher
+13107	Ouvrir l'onglet équipement
+13108	Ouvrir l'onglet santé
+13109	Ouvrir l'onglet besoins
+13110	Manger
+13111	Basculer la vue réalisateur
+13112	Se divertir
+13113	Rayon d'affichage : {0} cases
+13114	Rayon d'affichage : toutes les cases
