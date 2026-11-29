@@ -1,0 +1,146 @@
+9202	Odyssey prend le contrôle de la bande son quand une carte se trouve sur une case spatiale ou qu'une mécaruche est en jeu. Activez ceci pour que la BO Isekai y joue à la place. Désactivez pour entendre la musique orbitale d'Odyssey.
+9203	Style d'interface
+9204	Interface Isekai personnalisée
+9205	Utiliser l'interface thématique Isekai pour les onglets de statut et les panneaux. Désactivez pour le style d'interface vanilla de RimWorld.
+9206	Réglages des effets visuels
+9207	Activer le butin de noyaux de mana
+9208	Active ou désactive les cristaux de mana lâchés par toutes les créatures classées (rang D et plus). Décochez pour supprimer tout butin de noyaux de mana.
+9209	Autoriser automatiquement le transport des cristaux
+9210	Si activé, les noyaux de mana et fragments d'étoile apparaissent autorisés au transport au lieu d'interdits. Utile pour les styles de jeu paisibles où les pions ne doivent pas courir au danger.
+9211	Noyau de mana
+9212	Ce pion ne peut pas absorber de noyaux de mana.
+9213	Un noyau creux ne peut pas utiliser de points d'étoile.
+9214	Absorber tous les noyaux de mana ({0}, {1} XP)
+9215	{0} a absorbé {1} noyaux de mana pour {2} XP.
+9216	Effets d'aura en mobilisation (style DBZ)
+9217	Flammes d'énergie verticales avec lueur et particules
+9218	Activer l'aura en mobilisation
+9219	Afficher une aura d'énergie autour des pions mobilisés (rang B et plus uniquement)
+9220	Opacité de l'aura
+9221	Multiplicateur de taille de l'aura
+9222	Activer la pulsation de l'aura
+9223	Les flammes pulsent et vacillent dynamiquement
+9224	Vitesse de pulsation
+9225	Utiliser la couleur favorite du pion
+9226	Si activé, la couleur de l'aura correspond à la couleur favorite du pion au lieu des couleurs selon le rang. Idéal pour une touche personnelle !
+9227	Aura : {0}
+9228	Flamme par défaut
+9229	Auras propres aux constellations
+9230	Chaque constellation a sa propre palette d'aura, son comportement de flamme et un effet secondaire unique (pilier du paladin, runes du sage, glyphes du mage, étincelles de l'artisan, etc.). Le rang teinte toujours l'accent aux niveaux élevés. Désactivez pour une aura simple basée uniquement sur le rang.
+9231	Points de stats par niveau
+9232	Multiplicateurs de Force (FOR)
+9233	Multiplicateurs de Dextérité (DEX)
+9234	Multiplicateurs de Vitalité (VIT)
+9235	Multiplicateurs d'Intelligence (INT)
+9236	Multiplicateurs de Sagesse (SAG)
+9237	Multiplicateurs de Charisme (CHA)
+9238	Bonus par point au-dessus de la base de 5
+9239	Réduction du temps de visée
+9240	Portée des armes à distance
+9241	Bonus de psysorts de haut rang (VPE)
+9242	Avec Vanilla Psycasts Expanded, les PNJ de rang B et plus obtiennent un second tirage de psysorts en plus du normal. Les rangs élevés ont bien plus de chances d'être de puissants psylanceurs, et un pion SSS ou Nation peut arriver proche du niveau max de psysort avec plusieurs capacités. N'affecte pas vos colons, les rangs inférieurs à B, ni le tirage déjà fait par VPE.
+9243	Vitesse d'apprentissage
+9244	Bonus de qualité de fabrication
+9245	Vitesse de construction
+9246	Chance de toucher au corps à corps
+9247	Chance d'esquive au corps à corps
+9248	Précision au tir
+9249	Facteur de régén. de santé
+9250	Résistance toxique
+9251	Vitesse de gain d'immunité
+9252	Réduction des dégâts
+9253	Facteur de durée de vie
+9254	Vitesse de repos (sommeil)
+9255	Def de composant d'affinage
+9256	Nom du ThingDef de composant consommé par l'affinage. Changez-le si un mod (ex. Medieval Overhaul) retire ou désactive les composants industriels : entrez le defName du composant de ce mod. Les noms invalides reviennent à ComponentIndustrial.
+9257	Vitesse de travail générale
+9258	Réduction du seuil de crise mentale
+9259	Concentration en méditation
+9260	Qualité des soins
+9261	Chance de réussite chirurgicale
+9262	Chance de dressage
+9263	Rendement de récolte animale
+9264	Sensibilité psychique (moyenne INT+SAG)
+9265	Limite de chaleur neurale (moyenne VIT+SAG)
+9266	Récupération de chaleur neurale
+9267	Réduction du coût en psyconcentration
+9268	Capacité de négociation
+9269	Bonus aux prix du commerce
+9270	Chance de réussite d'arrestation
+9271	Gain d'immunité
+9272	Armure tranchante
+9273	Armure contondante
+9274	Armure thermique
+9275	Seuil de douleur
+9276	Taux de saignement
+9277	Vitesse de repos
+9278	Vitesse de vieillissement adulte
+9279	La VIT ralentit le vieillissement de ce pion une fois adulte : il vieillit à {SPEED} du rythme normal, donc les {BASE} ans prévus pour sa race lui durent environ {YEARS}.
+9280	Chance d'esquive
+9281	Délai de visée
+9282	Sensibilité psychique
+9283	Limite de chaleur neurale
+9284	Coût en psyconcentration
+9285	SAG Isekai : -{0} % de coût en psyconcentration
+9286	Qualité des soins
+9287	Réussite chirurgicale
+9288	Dressage
+9289	Portée des armes
+9290	Chance de lien
+9291	{0} niv. de compétence
+9292	{0} paliers
+9293	Dégâts subis
+9294	Gain d'XP
+9295	Seuil de crise mentale
+9296	Augmente les dégâts au corps à corps et la capacité de charge.
+9297	Améliore la vitesse de déplacement, le toucher et l'esquive au corps à corps, et les dégâts à distance.
+9298	Augmente la santé max, la guérison, le gain d'immunité, le repos, la résistance toxique et l'armure naturelle, et ralentit le vieillissement.
+9299	Aucun effet sur les créatures.
+9300	Augmente la vitesse de gain d'XP. Plus la SAG est élevée, plus on monte vite de niveau.
+9301	Aucun effet sur les créatures
+9302	Un mécanoïde combat avec les stats de son mécanicien, pas les siennes.
+9303	Élite : dégâts au corps à corps x1,15
+9304	Élite : toucher, esquive et vitesse x1,15
+9305	Élite : armure +10 %, santé x1,2
+9306	Force
+9307	Dextérité
+9308	Sagesse
+9309	Menace mondiale
+9310	Superprédateur
+9311	Bête alpha
+9312	Légendaire
+9313	Mortel
+9314	Dangereux
+9315	Menaçant
+9316	Commun
+9317	Faible
+9318	Inoffensif
+9319	Négociation
+9320	Apprivoisement
+9321	Réussite d'arrestation
+9322	Palier de spécificité de classe
+9323	Passif de classe
+9324	Palier
+9325	Multiplicateur de valeur x{0}
+9326	Stats Isekai
+9327	Nv.
+9328	Relancer les stats
+9329	Convient à tout aventurier éveillé.
+9330	Recommandé : aventurier de rang E ou plus.
+9331	Recommandé : aventurier de rang D ou petit groupe.
+9332	Recommandé : aventurier de rang C ou groupe bien équipé.
+9333	Recommandé : groupe de rang B correctement équipé.
+9334	Recommandé : groupe de rang A ou plusieurs aventuriers de rang B.
+9335	Requis : au minimum un groupe complet d'aventuriers de rang A.
+9336	Requis : plusieurs aventuriers de rang S travaillant ensemble.
+9337	Requis : équipe d'élite d'aventuriers de rang S. Menace légendaire.
+9338	Requis : une coalition. Le rang Nation est une menace qui se mesure à des armées, pas à des aventuriers.
+9339	[Guilde] Contrat de chasse de rang {0}
+9340	<color=#FFD700>━━━ GUILDE DES AVENTURIERS ━━━</color>\n\nUn nouveau contrat de chasse a été publié !\n\nCible : {1}\nNiveau de menace : rang {0}\nPrime : {3} pièces d'argent + {2} XP\n\n<color=#888888>Difficulté : convient aux aventuriers débutants à intermédiaires.</color>\n\n<color=#999999>La Guilde a désigné cette créature pour élimination. Un travail simple pour les chasseurs en herbe.</color>\n\n<color=#666666>— Envoyé par la Guilde des aventuriers</color>
+9341	[Guilde] Chasse de rang {0} : {1}
+9342	<color=#FFD700>━━━ CONTRAT DE CHASSE ━━━</color>\n\nCible : {1} (rang {0})\n\n<color=#888888>⚔ Difficulté : convient aux aventuriers débutants à intermédiaires.\nTout colon ayant une formation de combat de base peut s'en charger.</color>\n\nBriefing de mission :\nUne créature a été signalée dans la zone. La Guilde offre une prime pour son élimination.\n\nÀ la fin de la mission :\n• {2} XP répartis entre tous les chasseurs\n• {3} pièces d'argent de prime\n• Butin supplémentaire de la créature\n\nAcceptez ce contrat pour faire venir la cible sur votre terrain de chasse.\n\n<color=#666666>— Guilde des aventuriers</color>
+9343	[GUILDE] Contrat de chasse activé ! Votre cible {1} (rang {0}) vous attend.
+9344	[Guilde] Chasse de rang {0} terminée !
+9345	<color=#FFD700>━━━ CONTRAT REMPLI ━━━</color>\n\nBien joué, chasseur !\n\nVous avez éliminé la cible de rang {0}.\n\nRécompenses obtenues :\n• {1} XP <color=#888888>(répartis entre les colons)</color>\n• {2} pièces d'argent\n\n<color=#999999>La Guilde prend note de vos talents grandissants.</color>\n\n<color=#666666>— Envoyé par la Guilde des aventuriers</color>
+9346	[Guilde] Contrat d'expédition de rang {0}
+9347	<color=#FFD700>━━━ GUILDE DES AVENTURIERS ━━━</color>\n\nUn contrat d'expédition a été émis !\n\nCible : {1}\nNiveau de menace : rang {0}\nPrime : {3} pièces d'argent + {2} XP\n\n<color=#FFAA00>⚔ Difficulté : recommandé pour les groupes de rang B ou plusieurs aventuriers expérimentés.</color>\n\n<color=#999999>Cette créature s'est établie au-delà de vos frontières. La Guilde cherche des chasseurs expérimentés prêts à former une expédition pour éliminer cette menace.</color>\n\n<color=#666666>— Envoyé par la Guilde des aventuriers</color>
