@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Acid spat out by the Mother. Burns like fire (and sets pawns alight in code) but is chemical, so it also eats buildings. -->
+  <DamageDef ParentName="Flame">
+    <defName>RH_Damage_AcidVomit</defName>
+    <label>acid</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <deathMessage>{0} has been dissolved by acid.</deathMessage>
+    <hediff>DF_VolatileAcid_Burn</hediff>
+    <hediffSolid>DF_VolatileAcid_Burn</hediffSolid>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <canInterruptJobs>true</canInterruptJobs>
+    <defaultDamage>7</defaultDamage>
+    <defaultArmorPenetration>0.4</defaultArmorPenetration>
+    <buildingDamageFactor>2.5</buildingDamageFactor>
+    <plantDamageFactor>4</plantDamageFactor>
+    <scaleDamageToBuildingsBasedOnFlammability>false</scaleDamageToBuildingsBasedOnFlammability>
+  </DamageDef>
+
+  <!-- What the acid leaves on the floor. -->
+  <ThingDef ParentName="BaseFilth">
+    <defName>RH_Filth_AcidResidue</defName>
+    <label>acid residue</label>
+    <statBases>
+      <Beauty>-20</Beauty>
+      <Cleanliness>-10</Cleanliness>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Filth/AcidResidue</texPath>
+    </graphicData>
+    <filth>
+      <disappearsInDays>8~12</disappearsInDays>
+      <rainWashes>true</rainWashes>
+      <cleaningWorkToReduceThickness>50</cleaningWorkToReduceThickness>
+      <canFilthAttach>true</canFilthAttach>
+      <cleaningSound>Interact_CleanFilth_Fluid</cleaningSound>
+    </filth>
+  </ThingDef>
+
+</Defs>

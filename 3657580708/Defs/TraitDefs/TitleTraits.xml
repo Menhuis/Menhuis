@@ -1,0 +1,559 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GENERATED build-title traits: 7 disciplines x 6 rungs = 42 titles.
+
+     Disciple 20 | Expert 50 | Saint 100 | King 200 | Emperor 400 | God 800
+     (allocated points; the base 5 never counts)
+
+     ONE NOUN PER BUILD. Only the rank word moves: Sword Disciple -> Sword God.
+     Your highest EXPRESSIVE stat is your title. VIT names nothing: it is a
+     survival tax every build pays. INT and WIS are ONE axis and both read
+     as Magic, so the five expressive stats resolve to four identities.
+
+     Three hybrids fire when a second stat holds 60% of the first, ranked off
+     the WEAKER half so they cost more than a pure title:
+       Warlord STR+DEX | Warmage STR+INT/WIS | Stormcaller DEX+INT/WIS
+     INT and WIS count as one casting axis for that pairing.
+
+     DEGREE 0 IS VACANT. The original ladder put Beginner there; Disciple and Expert
+     have since taken rungs 1 and 2 back, but 0 stays empty because the degree is
+     written into every existing save and shifting it would demote live pawns. It is
+     still declared below so an old save holding it loads without an error.
+     It also receives the twenty RETIRED titles (Titan, Tempest, Rune...): their
+     stubs were deleted, and Patch_Trait_RetiredTitles points an old save's
+     reference at Sword degree 0 as it loads, for the title applier to replace.
+
+     Disciple and Expert sit BELOW Saint on purpose: no mood, no fire or coma
+     immunity. They are a name and nothing more, which is what makes reaching Saint
+     read as an event rather than the next entry on a ladder.
+
+     commonality 0 so pawn generation never rolls one; applied forced by the title
+     system and swapped when the build changes. Each title also grants a
+     FIGHTING-STYLE buff that its own stat does not provide, so a Sword God
+     gets faster rather than stronger and no title feeds its own stat. RimWorld
+     renders those numbers itself, so the prose never quotes them. Descriptions
+     deliberately do NOT quote the opinion or mood numbers: a title is a reputation,
+     not a stat block. The mechanics live in Defs/ThoughtDefs/IsekaiTitleThoughts.xml. -->
+<Defs>
+
+    <TraitDef>
+        <defName>Isekai_Title_Sword</defName>
+        <label>sword</label>
+        <description>Everything spent on the arm that swings. Strength with an edge put on it, and no second answer to anything.</description>
+        <commonality>0</commonality>
+        <disabledWorkTags />
+        <degreeDatas>
+            <li><degree>0</degree><label>retired title</label><description>A title from an earlier version of this mod. It is replaced automatically the first time this save is loaded.</description></li>
+            <li>
+                <degree>1</degree>
+                <label>Sword Disciple</label>
+                <description>Everything spent on the arm that swings. Strength with an edge put on it, and no second answer to anything.\n\nThe blade still argues back. They win more of those arguments than they lose now, which is new.\n\nNo one has heard of them yet, and that is fair enough.
+
++5% move speed and melee dodge.</description>
+                <statFactors>
+                    <MoveSpeed>1.05</MoveSpeed>
+                    <MeleeDodgeChance>1.05</MeleeDodgeChance>
+                </statFactors>
+            </li>
+            <li>
+                <degree>2</degree>
+                <label>Sword Expert</label>
+                <description>Everything spent on the arm that swings. Strength with an edge put on it, and no second answer to anything.\n\nThe blade still argues back. They win more of those arguments than they lose now, which is new.\n\nThe one people send for when it matters locally.
+
++9% move speed and melee dodge.</description>
+                <statFactors>
+                    <MoveSpeed>1.09</MoveSpeed>
+                    <MeleeDodgeChance>1.09</MeleeDodgeChance>
+                </statFactors>
+            </li>
+            <li>
+                <degree>3</degree>
+                <label>Sword Saint</label>
+                <description>Everything spent on the arm that swings. Strength with an edge put on it, and no second answer to anything.\n\nArmour is a suggestion. What they hit stops being a problem in one motion, and anyone who has seen it knows to stand clear.\n\nThe name travels now. It gets repeated by people who have never met them.\n\nFire finds nothing to hold on them. Flame that touches this one gutters out on its own, and they carry on with whatever they were doing rather than break off to beat at themselves. Heat still burns; they simply do not catch.
+
++13% move speed and melee dodge.</description>
+                <statFactors>
+                    <MoveSpeed>1.13</MoveSpeed>
+                    <MeleeDodgeChance>1.13</MeleeDodgeChance>
+                </statFactors>
+            </li>
+            <li>
+                <degree>4</degree>
+                <label>Sword King</label>
+                <description>Everything spent on the arm that swings. Strength with an edge put on it, and no second answer to anything.\n\nArmour is a suggestion. What they hit stops being a problem in one motion, and anyone who has seen it knows to stand clear.\n\nSpoken of well beyond here, and not always kindly by those walking the same road.\n\nFire finds nothing to hold on them. Flame that touches this one gutters out on its own, and they carry on with whatever they were doing rather than break off to beat at themselves. Heat still burns; they simply do not catch.
+
++17% move speed and melee dodge.</description>
+                <statFactors>
+                    <MoveSpeed>1.17</MoveSpeed>
+                    <MeleeDodgeChance>1.17</MeleeDodgeChance>
+                </statFactors>
+            </li>
+            <li>
+                <degree>5</degree>
+                <label>Sword Emperor</label>
+                <description>Everything spent on the arm that swings. Strength with an edge put on it, and no second answer to anything.\n\nStrength with no practical limit left. No guard holds, no weapon survives the parry, and nothing remains that a single swing does not settle.\n\nA name people grow up hearing. Those below look up, and those in the same art cannot quite share a roof with them.\n\nFire finds nothing to hold on them. Flame that touches this one gutters out on its own, and they carry on with whatever they were doing rather than break off to beat at themselves. Heat still burns; they simply do not catch.
+
++21% move speed and melee dodge.</description>
+                <statFactors>
+                    <MoveSpeed>1.21</MoveSpeed>
+                    <MeleeDodgeChance>1.21</MeleeDodgeChance>
+                </statFactors>
+            </li>
+            <li>
+                <degree>6</degree>
+                <label>Sword God</label>
+                <description>Everything spent on the arm that swings. Strength with an edge put on it, and no second answer to anything.\n\nStrength with no practical limit left. No guard holds, no weapon survives the parry, and nothing remains that a single swing does not settle.\n\nChildren are told about people like this. There is no one left above to look up to, and no one in the same art who can stand near them without feeling it.\n\nFire finds nothing to hold on them. Flame that touches this one gutters out on its own, and they carry on with whatever they were doing rather than break off to beat at themselves. Heat still burns; they simply do not catch.
+
++25% move speed and melee dodge.</description>
+                <statFactors>
+                    <MoveSpeed>1.25</MoveSpeed>
+                    <MeleeDodgeChance>1.25</MeleeDodgeChance>
+                </statFactors>
+            </li>
+        </degreeDatas>
+    </TraitDef>
+
+    <TraitDef>
+        <defName>Isekai_Title_Archer</defName>
+        <label>archer</label>
+        <description>Everything spent on the hand that steadies. Distance is not a disadvantage to them, it is where they would rather the fight happened.</description>
+        <commonality>0</commonality>
+        <disabledWorkTags />
+        <degreeDatas>
+            <li><degree>0</degree><label>retired title</label><description>A title from an earlier version of this mod. It is replaced automatically the first time this save is loaded.</description></li>
+            <li>
+                <degree>1</degree>
+                <label>Archer Disciple</label>
+                <description>Everything spent on the hand that steadies. Distance is not a disadvantage to them, it is where they would rather the fight happened.\n\nThe shot lands more often than not, and the ones that miss still teach them something.\n\nNo one has heard of them yet, and that is fair enough.
+
+-5% aiming time.</description>
+                <statFactors>
+                    <AimingDelayFactor>0.95</AimingDelayFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>2</degree>
+                <label>Archer Expert</label>
+                <description>Everything spent on the hand that steadies. Distance is not a disadvantage to them, it is where they would rather the fight happened.\n\nThe shot lands more often than not, and the ones that miss still teach them something.\n\nThe one people send for when it matters locally.
+
+-9% aiming time.</description>
+                <statFactors>
+                    <AimingDelayFactor>0.91</AimingDelayFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>3</degree>
+                <label>Archer Saint</label>
+                <description>Everything spent on the hand that steadies. Distance is not a disadvantage to them, it is where they would rather the fight happened.\n\nThey pick which part of a target they want and take it. Cover is a delay rather than a defence.\n\nThe name travels now. It gets repeated by people who have never met them.
+
+-13% aiming time.</description>
+                <statFactors>
+                    <AimingDelayFactor>0.87</AimingDelayFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>4</degree>
+                <label>Archer King</label>
+                <description>Everything spent on the hand that steadies. Distance is not a disadvantage to them, it is where they would rather the fight happened.\n\nThey pick which part of a target they want and take it. Cover is a delay rather than a defence.\n\nSpoken of well beyond here, and not always kindly by those walking the same road.
+
+-17% aiming time.</description>
+                <statFactors>
+                    <AimingDelayFactor>0.83</AimingDelayFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>5</degree>
+                <label>Archer Emperor</label>
+                <description>Everything spent on the hand that steadies. Distance is not a disadvantage to them, it is where they would rather the fight happened.\n\nRange has stopped meaning anything. If they can see it, it is already decided, and most things never learn where the shot came from.\n\nA name people grow up hearing. Those below look up, and those in the same art cannot quite share a roof with them.
+
+-21% aiming time.</description>
+                <statFactors>
+                    <AimingDelayFactor>0.79</AimingDelayFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>6</degree>
+                <label>Archer God</label>
+                <description>Everything spent on the hand that steadies. Distance is not a disadvantage to them, it is where they would rather the fight happened.\n\nRange has stopped meaning anything. If they can see it, it is already decided, and most things never learn where the shot came from.\n\nChildren are told about people like this. There is no one left above to look up to, and no one in the same art who can stand near them without feeling it.
+
+-25% aiming time.</description>
+                <statFactors>
+                    <AimingDelayFactor>0.75</AimingDelayFactor>
+                </statFactors>
+            </li>
+        </degreeDatas>
+    </TraitDef>
+
+    <TraitDef>
+        <defName>Isekai_Title_Magic</defName>
+        <label>magic</label>
+        <description>Everything spent on the mind that shapes force. Where a swordsman trains an arm, this one trains understanding, and understanding does not tire.</description>
+        <commonality>0</commonality>
+        <disabledWorkTags />
+        <degreeDatas>
+            <li><degree>0</degree><label>retired title</label><description>A title from an earlier version of this mod. It is replaced automatically the first time this save is loaded.</description></li>
+            <li>
+                <degree>1</degree>
+                <label>Magic Disciple</label>
+                <description>Everything spent on the mind that shapes force. Where a swordsman trains an arm, this one trains understanding, and understanding does not tire.\n\nThe weave holds when they ask it to. Usually.\n\nNo one has heard of them yet, and that is fair enough.
+
++5% armour, sharp and blunt.</description>
+                <statOffsets>
+                    <ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+                    <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+                </statOffsets>
+            </li>
+            <li>
+                <degree>2</degree>
+                <label>Magic Expert</label>
+                <description>Everything spent on the mind that shapes force. Where a swordsman trains an arm, this one trains understanding, and understanding does not tire.\n\nThe weave holds when they ask it to. Usually.\n\nThe one people send for when it matters locally.
+
++9% armour, sharp and blunt.</description>
+                <statOffsets>
+                    <ArmorRating_Sharp>0.09</ArmorRating_Sharp>
+                    <ArmorRating_Blunt>0.09</ArmorRating_Blunt>
+                </statOffsets>
+            </li>
+            <li>
+                <degree>3</degree>
+                <label>Magic Saint</label>
+                <description>Everything spent on the mind that shapes force. Where a swordsman trains an arm, this one trains understanding, and understanding does not tire.\n\nThey rewrite the conditions of a fight, and everyone else adapts to the new ones.\n\nThe name travels now. It gets repeated by people who have never met them.\n\nTheir art no longer turns on its wielder: the great workings that drop lesser casters into a psychic coma leave them standing. Only the heat of an overdrawn mind can still bring them down.
+
++13% armour, sharp and blunt.</description>
+                <statOffsets>
+                    <ArmorRating_Sharp>0.13</ArmorRating_Sharp>
+                    <ArmorRating_Blunt>0.13</ArmorRating_Blunt>
+                </statOffsets>
+            </li>
+            <li>
+                <degree>4</degree>
+                <label>Magic King</label>
+                <description>Everything spent on the mind that shapes force. Where a swordsman trains an arm, this one trains understanding, and understanding does not tire.\n\nThey rewrite the conditions of a fight, and everyone else adapts to the new ones.\n\nSpoken of well beyond here, and not always kindly by those walking the same road.\n\nTheir art no longer turns on its wielder: the great workings that drop lesser casters into a psychic coma leave them standing. Only the heat of an overdrawn mind can still bring them down.
+
++17% armour, sharp and blunt.</description>
+                <statOffsets>
+                    <ArmorRating_Sharp>0.17</ArmorRating_Sharp>
+                    <ArmorRating_Blunt>0.17</ArmorRating_Blunt>
+                </statOffsets>
+            </li>
+            <li>
+                <degree>5</degree>
+                <label>Magic Emperor</label>
+                <description>Everything spent on the mind that shapes force. Where a swordsman trains an arm, this one trains understanding, and understanding does not tire.\n\nIntellect at a scale that has stopped resembling study. What they know how to do to a place, they do, and the place gets no say in it.\n\nA name people grow up hearing. Those below look up, and those in the same art cannot quite share a roof with them.\n\nTheir art no longer turns on its wielder: the great workings that drop lesser casters into a psychic coma leave them standing. Only the heat of an overdrawn mind can still bring them down.
+
++21% armour, sharp and blunt.</description>
+                <statOffsets>
+                    <ArmorRating_Sharp>0.21</ArmorRating_Sharp>
+                    <ArmorRating_Blunt>0.21</ArmorRating_Blunt>
+                </statOffsets>
+            </li>
+            <li>
+                <degree>6</degree>
+                <label>Magic God</label>
+                <description>Everything spent on the mind that shapes force. Where a swordsman trains an arm, this one trains understanding, and understanding does not tire.\n\nIntellect at a scale that has stopped resembling study. What they know how to do to a place, they do, and the place gets no say in it.\n\nChildren are told about people like this. There is no one left above to look up to, and no one in the same art who can stand near them without feeling it.\n\nTheir art no longer turns on its wielder: the great workings that drop lesser casters into a psychic coma leave them standing. Only the heat of an overdrawn mind can still bring them down.
+
++25% armour, sharp and blunt.</description>
+                <statOffsets>
+                    <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+                    <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+                </statOffsets>
+            </li>
+        </degreeDatas>
+    </TraitDef>
+
+    <TraitDef>
+        <defName>Isekai_Title_Voice</defName>
+        <label>voice</label>
+        <description>Everything spent on presence. A room rearranges itself around them, and they very rarely need to raise it.</description>
+        <commonality>0</commonality>
+        <disabledWorkTags />
+        <degreeDatas>
+            <li><degree>0</degree><label>retired title</label><description>A title from an earlier version of this mod. It is replaced automatically the first time this save is loaded.</description></li>
+            <li>
+                <degree>1</degree>
+                <label>Voice Disciple</label>
+                <description>Everything spent on presence. A room rearranges itself around them, and they very rarely need to raise it.\n\nPeople listen a little longer than they meant to.\n\nNo one has heard of them yet, and that is fair enough.
+
+-5% mental break threshold, +5% pain tolerance.</description>
+                <statFactors>
+                    <MentalBreakThreshold>0.95</MentalBreakThreshold>
+                    <PainShockThreshold>1.05</PainShockThreshold>
+                </statFactors>
+            </li>
+            <li>
+                <degree>2</degree>
+                <label>Voice Expert</label>
+                <description>Everything spent on presence. A room rearranges itself around them, and they very rarely need to raise it.\n\nPeople listen a little longer than they meant to.\n\nThe one people send for when it matters locally.
+
+-9% mental break threshold, +9% pain tolerance.</description>
+                <statFactors>
+                    <MentalBreakThreshold>0.91</MentalBreakThreshold>
+                    <PainShockThreshold>1.09</PainShockThreshold>
+                </statFactors>
+            </li>
+            <li>
+                <degree>3</degree>
+                <label>Voice Saint</label>
+                <description>Everything spent on presence. A room rearranges itself around them, and they very rarely need to raise it.\n\nRooms go their way. Negotiations end where they had decided they would end before anyone sat down.\n\nThe name travels now. It gets repeated by people who have never met them.
+
+-13% mental break threshold, +13% pain tolerance.</description>
+                <statFactors>
+                    <MentalBreakThreshold>0.87</MentalBreakThreshold>
+                    <PainShockThreshold>1.13</PainShockThreshold>
+                </statFactors>
+            </li>
+            <li>
+                <degree>4</degree>
+                <label>Voice King</label>
+                <description>Everything spent on presence. A room rearranges itself around them, and they very rarely need to raise it.\n\nRooms go their way. Negotiations end where they had decided they would end before anyone sat down.\n\nSpoken of well beyond here, and not always kindly by those walking the same road.
+
+-17% mental break threshold, +17% pain tolerance.</description>
+                <statFactors>
+                    <MentalBreakThreshold>0.83</MentalBreakThreshold>
+                    <PainShockThreshold>1.17</PainShockThreshold>
+                </statFactors>
+            </li>
+            <li>
+                <degree>5</degree>
+                <label>Voice Emperor</label>
+                <description>Everything spent on presence. A room rearranges itself around them, and they very rarely need to raise it.\n\nThey no longer persuade, they state, and the world reorganises. Refusing has stopped occurring to people.\n\nA name people grow up hearing. Those below look up, and those in the same art cannot quite share a roof with them.
+
+-21% mental break threshold, +21% pain tolerance.</description>
+                <statFactors>
+                    <MentalBreakThreshold>0.79</MentalBreakThreshold>
+                    <PainShockThreshold>1.21</PainShockThreshold>
+                </statFactors>
+            </li>
+            <li>
+                <degree>6</degree>
+                <label>Voice God</label>
+                <description>Everything spent on presence. A room rearranges itself around them, and they very rarely need to raise it.\n\nThey no longer persuade, they state, and the world reorganises. Refusing has stopped occurring to people.\n\nChildren are told about people like this. There is no one left above to look up to, and no one in the same art who can stand near them without feeling it.
+
+-25% mental break threshold, +25% pain tolerance.</description>
+                <statFactors>
+                    <MentalBreakThreshold>0.75</MentalBreakThreshold>
+                    <PainShockThreshold>1.25</PainShockThreshold>
+                </statFactors>
+            </li>
+        </degreeDatas>
+    </TraitDef>
+
+    <TraitDef>
+        <defName>Isekai_Title_Warlord</defName>
+        <label>warlord</label>
+        <description>Power that arrives before it can be read. Not the strongest in the room, but first, and first tends to settle it.</description>
+        <commonality>0</commonality>
+        <disabledWorkTags />
+        <degreeDatas>
+            <li><degree>0</degree><label>retired title</label><description>A title from an earlier version of this mod. It is replaced automatically the first time this save is loaded.</description></li>
+            <li>
+                <degree>1</degree>
+                <label>Warlord Disciple</label>
+                <description>Power that arrives before it can be read. Not the strongest in the room, but first, and first tends to settle it.\n\nThey are quick, and beginning to be heavy with it.\n\nNo one has heard of them yet, and that is fair enough.
+
+-5% melee cooldown.</description>
+                <statFactors>
+                    <MeleeCooldownFactor>0.95</MeleeCooldownFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>2</degree>
+                <label>Warlord Expert</label>
+                <description>Power that arrives before it can be read. Not the strongest in the room, but first, and first tends to settle it.\n\nThey are quick, and beginning to be heavy with it.\n\nThe one people send for when it matters locally.
+
+-9% melee cooldown.</description>
+                <statFactors>
+                    <MeleeCooldownFactor>0.91</MeleeCooldownFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>3</degree>
+                <label>Warlord Saint</label>
+                <description>Power that arrives before it can be read. Not the strongest in the room, but first, and first tends to settle it.\n\nOpenings they should not have found, taken before anyone saw them appear.\n\nThe name travels now. It gets repeated by people who have never met them.\n\nFire finds nothing to hold on them. Flame that touches this one gutters out on its own, and they carry on with whatever they were doing rather than break off to beat at themselves. Heat still burns; they simply do not catch.
+
+-13% melee cooldown.</description>
+                <statFactors>
+                    <MeleeCooldownFactor>0.87</MeleeCooldownFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>4</degree>
+                <label>Warlord King</label>
+                <description>Power that arrives before it can be read. Not the strongest in the room, but first, and first tends to settle it.\n\nOpenings they should not have found, taken before anyone saw them appear.\n\nSpoken of well beyond here, and not always kindly by those walking the same road.\n\nFire finds nothing to hold on them. Flame that touches this one gutters out on its own, and they carry on with whatever they were doing rather than break off to beat at themselves. Heat still burns; they simply do not catch.
+
+-17% melee cooldown.</description>
+                <statFactors>
+                    <MeleeCooldownFactor>0.83</MeleeCooldownFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>5</degree>
+                <label>Warlord Emperor</label>
+                <description>Power that arrives before it can be read. Not the strongest in the room, but first, and first tends to settle it.\n\nSpeed and force at the same ceiling. The exchange is finished at the moment it begins, and the other side is still working out what happened.\n\nA name people grow up hearing. Those below look up, and those in the same art cannot quite share a roof with them.\n\nFire finds nothing to hold on them. Flame that touches this one gutters out on its own, and they carry on with whatever they were doing rather than break off to beat at themselves. Heat still burns; they simply do not catch.
+
+-21% melee cooldown.</description>
+                <statFactors>
+                    <MeleeCooldownFactor>0.79</MeleeCooldownFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>6</degree>
+                <label>Warlord God</label>
+                <description>Power that arrives before it can be read. Not the strongest in the room, but first, and first tends to settle it.\n\nSpeed and force at the same ceiling. The exchange is finished at the moment it begins, and the other side is still working out what happened.\n\nChildren are told about people like this. There is no one left above to look up to, and no one in the same art who can stand near them without feeling it.\n\nFire finds nothing to hold on them. Flame that touches this one gutters out on its own, and they carry on with whatever they were doing rather than break off to beat at themselves. Heat still burns; they simply do not catch.
+
+-25% melee cooldown.</description>
+                <statFactors>
+                    <MeleeCooldownFactor>0.75</MeleeCooldownFactor>
+                </statFactors>
+            </li>
+        </degreeDatas>
+    </TraitDef>
+
+    <TraitDef>
+        <defName>Isekai_Title_Warmage</defName>
+        <label>warmage</label>
+        <description>A blade carrying its own spellwork into the swing. Two disciplines most people are warned never to mix.</description>
+        <commonality>0</commonality>
+        <disabledWorkTags />
+        <degreeDatas>
+            <li><degree>0</degree><label>retired title</label><description>A title from an earlier version of this mod. It is replaced automatically the first time this save is loaded.</description></li>
+            <li>
+                <degree>1</degree>
+                <label>Warmage Disciple</label>
+                <description>A blade carrying its own spellwork into the swing. Two disciplines most people are warned never to mix.\n\nThe steel and the sigil still fight each other slightly.\n\nNo one has heard of them yet, and that is fair enough.
+
+-5% incoming damage.</description>
+                <statFactors>
+                    <IncomingDamageFactor>0.95</IncomingDamageFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>2</degree>
+                <label>Warmage Expert</label>
+                <description>A blade carrying its own spellwork into the swing. Two disciplines most people are warned never to mix.\n\nThe steel and the sigil still fight each other slightly.\n\nThe one people send for when it matters locally.
+
+-9% incoming damage.</description>
+                <statFactors>
+                    <IncomingDamageFactor>0.91</IncomingDamageFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>3</degree>
+                <label>Warmage Saint</label>
+                <description>A blade carrying its own spellwork into the swing. Two disciplines most people are warned never to mix.\n\nEvery swing arrives twice, once as a blade and once as whatever was written on it.\n\nThe name travels now. It gets repeated by people who have never met them.\n\nTheir art no longer turns on its wielder: the great workings that drop lesser casters into a psychic coma leave them standing. Only the heat of an overdrawn mind can still bring them down.\n\nFire finds nothing to hold on them. Flame that touches this one gutters out on its own, and they carry on with whatever they were doing rather than break off to beat at themselves. Heat still burns; they simply do not catch.
+
+-13% incoming damage.</description>
+                <statFactors>
+                    <IncomingDamageFactor>0.87</IncomingDamageFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>4</degree>
+                <label>Warmage King</label>
+                <description>A blade carrying its own spellwork into the swing. Two disciplines most people are warned never to mix.\n\nEvery swing arrives twice, once as a blade and once as whatever was written on it.\n\nSpoken of well beyond here, and not always kindly by those walking the same road.\n\nTheir art no longer turns on its wielder: the great workings that drop lesser casters into a psychic coma leave them standing. Only the heat of an overdrawn mind can still bring them down.\n\nFire finds nothing to hold on them. Flame that touches this one gutters out on its own, and they carry on with whatever they were doing rather than break off to beat at themselves. Heat still burns; they simply do not catch.
+
+-17% incoming damage.</description>
+                <statFactors>
+                    <IncomingDamageFactor>0.83</IncomingDamageFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>5</degree>
+                <label>Warmage Emperor</label>
+                <description>A blade carrying its own spellwork into the swing. Two disciplines most people are warned never to mix.\n\nArm and mind at full extension together. No defence is shaped for both at once, and they have never had to choose.\n\nA name people grow up hearing. Those below look up, and those in the same art cannot quite share a roof with them.\n\nTheir art no longer turns on its wielder: the great workings that drop lesser casters into a psychic coma leave them standing. Only the heat of an overdrawn mind can still bring them down.\n\nFire finds nothing to hold on them. Flame that touches this one gutters out on its own, and they carry on with whatever they were doing rather than break off to beat at themselves. Heat still burns; they simply do not catch.
+
+-21% incoming damage.</description>
+                <statFactors>
+                    <IncomingDamageFactor>0.79</IncomingDamageFactor>
+                </statFactors>
+            </li>
+            <li>
+                <degree>6</degree>
+                <label>Warmage God</label>
+                <description>A blade carrying its own spellwork into the swing. Two disciplines most people are warned never to mix.\n\nArm and mind at full extension together. No defence is shaped for both at once, and they have never had to choose.\n\nChildren are told about people like this. There is no one left above to look up to, and no one in the same art who can stand near them without feeling it.\n\nTheir art no longer turns on its wielder: the great workings that drop lesser casters into a psychic coma leave them standing. Only the heat of an overdrawn mind can still bring them down.\n\nFire finds nothing to hold on them. Flame that touches this one gutters out on its own, and they carry on with whatever they were doing rather than break off to beat at themselves. Heat still burns; they simply do not catch.
+
+-25% incoming damage.</description>
+                <statFactors>
+                    <IncomingDamageFactor>0.75</IncomingDamageFactor>
+                </statFactors>
+            </li>
+        </degreeDatas>
+    </TraitDef>
+
+    <TraitDef>
+        <defName>Isekai_Title_Stormcaller</defName>
+        <label>stormcaller</label>
+        <description>Every shot carries more than the shot. Marksmanship with something written into it before it leaves the string.</description>
+        <commonality>0</commonality>
+        <disabledWorkTags />
+        <degreeDatas>
+            <li><degree>0</degree><label>retired title</label><description>A title from an earlier version of this mod. It is replaced automatically the first time this save is loaded.</description></li>
+            <li>
+                <degree>1</degree>
+                <label>Stormcaller Disciple</label>
+                <description>Every shot carries more than the shot. Marksmanship with something written into it before it leaves the string.\n\nThe shot lands, and sometimes so does what was written on it.\n\nNo one has heard of them yet, and that is fair enough.
+
++5% shooting accuracy and move speed.</description>
+                <statFactors>
+                    <ShootingAccuracyPawn>1.05</ShootingAccuracyPawn>
+                    <MoveSpeed>1.05</MoveSpeed>
+                </statFactors>
+            </li>
+            <li>
+                <degree>2</degree>
+                <label>Stormcaller Expert</label>
+                <description>Every shot carries more than the shot. Marksmanship with something written into it before it leaves the string.\n\nThe shot lands, and sometimes so does what was written on it.\n\nThe one people send for when it matters locally.
+
++9% shooting accuracy and move speed.</description>
+                <statFactors>
+                    <ShootingAccuracyPawn>1.09</ShootingAccuracyPawn>
+                    <MoveSpeed>1.09</MoveSpeed>
+                </statFactors>
+            </li>
+            <li>
+                <degree>3</degree>
+                <label>Stormcaller Saint</label>
+                <description>Every shot carries more than the shot. Marksmanship with something written into it before it leaves the string.\n\nThey put a spell exactly where a spell has no business reaching.\n\nThe name travels now. It gets repeated by people who have never met them.\n\nTheir art no longer turns on its wielder: the great workings that drop lesser casters into a psychic coma leave them standing. Only the heat of an overdrawn mind can still bring them down.
+
++13% shooting accuracy and move speed.</description>
+                <statFactors>
+                    <ShootingAccuracyPawn>1.13</ShootingAccuracyPawn>
+                    <MoveSpeed>1.13</MoveSpeed>
+                </statFactors>
+            </li>
+            <li>
+                <degree>4</degree>
+                <label>Stormcaller King</label>
+                <description>Every shot carries more than the shot. Marksmanship with something written into it before it leaves the string.\n\nThey put a spell exactly where a spell has no business reaching.\n\nSpoken of well beyond here, and not always kindly by those walking the same road.\n\nTheir art no longer turns on its wielder: the great workings that drop lesser casters into a psychic coma leave them standing. Only the heat of an overdrawn mind can still bring them down.
+
++17% shooting accuracy and move speed.</description>
+                <statFactors>
+                    <ShootingAccuracyPawn>1.17</ShootingAccuracyPawn>
+                    <MoveSpeed>1.17</MoveSpeed>
+                </statFactors>
+            </li>
+            <li>
+                <degree>5</degree>
+                <label>Stormcaller Emperor</label>
+                <description>Every shot carries more than the shot. Marksmanship with something written into it before it leaves the string.\n\nPrecision and power at the same ceiling. Every shot arrives where it was aimed, and does something the target has no answer for.\n\nA name people grow up hearing. Those below look up, and those in the same art cannot quite share a roof with them.\n\nTheir art no longer turns on its wielder: the great workings that drop lesser casters into a psychic coma leave them standing. Only the heat of an overdrawn mind can still bring them down.
+
++21% shooting accuracy and move speed.</description>
+                <statFactors>
+                    <ShootingAccuracyPawn>1.21</ShootingAccuracyPawn>
+                    <MoveSpeed>1.21</MoveSpeed>
+                </statFactors>
+            </li>
+            <li>
+                <degree>6</degree>
+                <label>Stormcaller God</label>
+                <description>Every shot carries more than the shot. Marksmanship with something written into it before it leaves the string.\n\nPrecision and power at the same ceiling. Every shot arrives where it was aimed, and does something the target has no answer for.\n\nChildren are told about people like this. There is no one left above to look up to, and no one in the same art who can stand near them without feeling it.\n\nTheir art no longer turns on its wielder: the great workings that drop lesser casters into a psychic coma leave them standing. Only the heat of an overdrawn mind can still bring them down.
+
++25% shooting accuracy and move speed.</description>
+                <statFactors>
+                    <ShootingAccuracyPawn>1.25</ShootingAccuracyPawn>
+                    <MoveSpeed>1.25</MoveSpeed>
+                </statFactors>
+            </li>
+        </degreeDatas>
+    </TraitDef>
+
+</Defs>

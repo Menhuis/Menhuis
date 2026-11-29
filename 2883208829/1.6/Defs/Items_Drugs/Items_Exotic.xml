@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+  <!--=============== Mech serums ====================-->
+
+  <ThingDef ParentName="ResourceBase" Name="RH_Nerotonin8BBase" Abstract="True">
+    <thingClass>ThingWithComps</thingClass>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MaxHitPoints>40</MaxHitPoints>
+      <Mass>0.05</Mass>
+      <DeteriorationRate>2.0</DeteriorationRate>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <techLevel>Ultra</techLevel>
+    <tradeTags>
+      <li>RH_ExoticMisc</li>
+    </tradeTags>
+  </ThingDef>
+
+  <ThingDef ParentName="RH_Nerotonin8BBase">
+    <defName>RH_Nerotonin8B</defName>
+    <label>nerotonin-8B</label>
+    <description>The N-8B (Nerotonin-8B) pill is a revolutionary discovery in the medical field, capable of rapidly healing a variety of health conditions. Unearthed from an abandoned Secronom building years after the devastating N-4 virus outbreak, this mysterious pill was not mentioned in any of the corporation's records. It was revealed to be the cure they failed to release, but only effective for those who have not yet succumbed to the virus or death itself. After being brought back to Fort Pastor, intense research was initiated to allow surviving scientists to reproduce this lost medicine and make it available to those who need it most. However, rumors persist that the true origins of this miraculous pill are rooted in the forbidden knowledge of ancient and malevolent entities.</description>
+    <graphicData>
+      <texPath>Things/Item/Special/Nerotonin8B</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <stackLimit>100</stackLimit>
+    <statBases>
+      <MarketValue>2800</MarketValue>
+    </statBases>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
+    <tradeability>All</tradeability>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Use {0_label}</useLabel>
+        <useDuration>50</useDuration>
+      </li>
+      <li Class="RH2_CustomMechSerum.CompProperties_CustomMechSerum">
+        <countOfInjuriesToFix>1~3</countOfInjuriesToFix>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  
+    <RecipeDef>
+    <defName>AdministerRHNerotonin8B</defName> <!-- Dear modder, this needs a patch to work with pawns -->
+    <label>administer nerotonin-8B</label>
+    <description>Administer a nerotonin-8B.</description>
+    <workerClass>Recipe_AdministerUsableItem</workerClass>
+    <jobString>Administering nerotonin-8B.</jobString>
+    <targetsBodyPart>false</targetsBodyPart>
+    <anesthetize>false</anesthetize>
+    <workAmount>600</workAmount>
+    <dontShowIfAnyIngredientMissing>true</dontShowIfAnyIngredientMissing>
+    <surgeryOutcomeEffect IsNull="True"/>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RH_Nerotonin8B</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>RH_Nerotonin8B</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+</Defs>

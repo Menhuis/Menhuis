@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    The constellation readout, shown on the whole body in the Health tab.
+
+    ONE PER TREE THE PAWN HAS ENTERED. Everything a player reads on it is generated at
+    runtime by Hediff_Constellation from the live PassiveTreeTracker: the tree's name, how
+    many of its nodes are taken, the class gimmick's tier, and what that gimmick is paying
+    out right this second. The label and description below are only the fallback for a
+    hediff whose tree cannot be resolved.
+
+    IT CARRIES NO EFFECTS ON PURPOSE. The passive tree already applies every bonus it
+    grants; giving this stage statOffsets or capMods would pay the tree out a second time.
+    The single stage exists because a HediffDef needs one, and it is deliberately empty.
+
+    Severity holds the node count so the hediff clears vanilla's `Severity <= 0` removal,
+    which is why maxSeverity is above the largest tree (56 nodes). It is never shown:
+    Hediff_Constellation returns null from SeverityLabel so nobody reads it as a wound.
+  -->
+  <HediffDef>
+    <defName>Isekai_Constellation</defName>
+    <label>constellation</label>
+    <description>A path through the stars, walked far enough to leave a mark. What it grants is listed with the constellation itself.</description>
+    <hediffClass>IsekaiLeveling.SkillTree.Hediff_Constellation</hediffClass>
+    <defaultLabelColor>(0.85, 0.78, 0.45)</defaultLabelColor>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>200</maxSeverity>
+    <stages>
+      <li />
+    </stages>
+  </HediffDef>
+
+</Defs>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+      <ThingCategoryDef>
+        <defName>RH2_Nerotonin_Serum</defName>
+        <label>nerotonin serum</label>
+        <parent>BodyParts</parent>
+      </ThingCategoryDef>      
+	        
+	<ThingCategoryDef>
+        <defName>RH2_Voidtech_BodyParts</defName>
+        <label>voidtech</label>
+        <parent>BodyParts</parent>
+      </ThingCategoryDef>      
+	  
+	  <ThingCategoryDef>
+        <defName>RH2_Implants_Elite</defName>
+        <label>elite collection</label>
+        <parent>BodyParts</parent>
+      </ThingCategoryDef>	  
+	  
+	  <ThingCategoryDef>
+        <defName>RH2_Implants_LE</defName>
+        <label>LE collection</label>
+        <parent>BodyParts</parent>
+      </ThingCategoryDef>		  
+	  
+	  <ThingCategoryDef>
+        <defName>RH2_Implants_Epic</defName>
+        <label>epic collection</label>
+        <parent>BodyParts</parent>
+      </ThingCategoryDef>	  
+	  
+	  <ThingCategoryDef>
+        <defName>RH2_Implants_X</defName>
+        <label>x collection</label>
+        <parent>BodyParts</parent>
+      </ThingCategoryDef>
+
+</Defs>

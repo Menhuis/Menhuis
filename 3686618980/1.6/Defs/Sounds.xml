@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <SoundDef>
+        <defName>PS_PackInventory</defName>
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <onCamera>True</onCamera>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>PS_PackInventory</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>150~150</volumeRange>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>PS_NeedsDone</defName>
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <onCamera>True</onCamera>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>PS_NeedsDone</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>5~5</volumeRange>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>PS_StorageOpen</defName>
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <onCamera>True</onCamera>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>UI/TinyBell</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>9~9</volumeRange>
+                <pitchRange>0.85~1.15</pitchRange>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>PS_SprintSound</defName>
+        <maxSimultaneous>99</maxSimultaneous>
+        <subSounds>
+            <li>
+                <onCamera>True</onCamera>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>PS_Sprint</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>10~20</volumeRange>
+                <pitchRange>1~1.2</pitchRange>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>PS_FishBite</defName>
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <onCamera>True</onCamera>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>PS_FishBite</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>38~38</volumeRange>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>PS_FishHit</defName>
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <onCamera>True</onCamera>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>PS_FishHit</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>34~34</volumeRange>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>PS_FishEscape</defName>
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <onCamera>True</onCamera>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>PS_FishEscape</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>32~32</volumeRange>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>PS_ReelSlow</defName>
+        <sustain>True</sustain>
+        <priorityMode>PrioritizeNearest</priorityMode>
+        <maxVoices>1</maxVoices>
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <onCamera>True</onCamera>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>PS_SlowReel</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>26~26</volumeRange>
+                <sustainAttack>0.04</sustainAttack>
+                <sustainRelease>0.08</sustainRelease>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>PS_ReelFast</defName>
+        <sustain>True</sustain>
+        <priorityMode>PrioritizeNearest</priorityMode>
+        <maxVoices>1</maxVoices>
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <onCamera>True</onCamera>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>PS_FastReel</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>30~30</volumeRange>
+                <sustainAttack>0.04</sustainAttack>
+                <sustainRelease>0.08</sustainRelease>
+            </li>
+        </subSounds>
+    </SoundDef>
+</Defs>

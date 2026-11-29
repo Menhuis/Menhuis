@@ -1,0 +1,263 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <!-- ================================== VOID Helmet ====================================-->
+	
+  <ThingDef Name="RH_ReactiveHelmet_VOIDBase" ParentName="RH2_ArmorHelmetBase" Abstract="True">
+    <techLevel>Spacer</techLevel>
+    <!--<recipeMaker>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>PoweredArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+    </recipeMaker>-->
+    <uiIconScale>1.25</uiIconScale>
+    <tradeTags>
+      <li>HiTechArmor_VOID</li>
+    </tradeTags>
+    <generateCommonality>2</generateCommonality>
+    <statBases>
+      <WorkToMake>21000</WorkToMake>
+      <MaxHitPoints>150</MaxHitPoints>
+      <MarketValue>1200</MarketValue>
+	  <Mass>1.5</Mass>
+      <Flammability>0.4</Flammability>
+      <ArmorRating_Sharp>1.2</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.6</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <Insulation_Heat>2</Insulation_Heat>
+      <EquipDelay>4</EquipDelay>
+    </statBases>
+	
+	<equippedStatOffsets>
+	  <PsychicSensitivity>-1.0</PsychicSensitivity>
+	  <ToxicEnvironmentResistance>1.0</ToxicEnvironmentResistance>
+	  <HypoxiaResistance MayRequire="kentington.saveourship2">1.0</HypoxiaResistance>
+      <DecompressionResistance MayRequire="kentington.saveourship2">1.0</DecompressionResistance>
+      <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">4</VacuumSpeedMultiplier>
+    </equippedStatOffsets>
+	
+	<!--<thingCategories>
+      <li>RHHeadgear_PoweredArmorHelmets</li>
+    </thingCategories>-->
+	
+    <costList>
+      <ComponentSpacer>1</ComponentSpacer>
+      <Plasteel>40</Plasteel>
+    </costList>
+    <apparel>
+      <renderSkipFlags>
+        <li>Hair</li>
+        <li>Beard</li>
+      </renderSkipFlags>
+      <drawData>
+      </drawData>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+	  <careIfWornByCorpse>false</careIfWornByCorpse>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+	  <immuneToToxGasExposure>true</immuneToToxGasExposure>
+	  
+	  <parentTagDef MayRequire="CETeam.CombatExtended">ApparelHead</parentTagDef>
+    </apparel>
+		
+		<comps>
+			<li MayRequire="kentington.saveourship2">
+                <compClass>SaveOurShip2.CompEVA</compClass>
+            </li>
+		</comps>
+	
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(0.33,0.33,0.33,1)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(0.65,0.65,0.65,1)</only>
+        </li>
+        <li>
+          <weight>6</weight>
+          <min>(0.3,0.3,0.3,1)</min>
+          <max>(0.5,0.5,0.5,1)</max>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(0.9,0.9,0.9,1)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+  </ThingDef>
+
+  <ThingDef ParentName="RH_ReactiveHelmet_VOIDBase">
+    <defName>RHApparel_VOIDReactive_Helmet</defName>
+    <label>V.O.I.D. helmet</label>
+    <description>An ancient powered armor helmet, The V.O.I.D. helmet has a built-in interface that aids the user in combat and navigating terrain.\n\nThe V.O.I.D. helmet protects the user from psychic attacks and toxic fallouts, it was designed and invented by an infamouse worldhopper known by the name AdminPwn who created these specialized series of armour for V.O.I.D. under the impression that they would stay end help the fallen world they inhabited. Instead, the N-4 variants slowly but surely took over their world as the safe territories that survivors could inhabit in Farview shrunk little by little.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/VOID_Helmet22</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+	
+	<apparel>
+      
+	  <tags>
+        <li>RH_Helmet_VOID</li>
+		<li>PrestigeCombatGear</li>
+		<!--<li>EVA</li>--> <!-- Doesnt work, needs Middle and Shell layers occupied for the power armor. -->
+      </tags>
+	
+	<wornGraphicPath>Things/Apparel/Combat_Headgear/VOID_Helmet22</wornGraphicPath>
+	</apparel>
+	
+	
+	</ThingDef>  
+	
+	    <!-- ================================== Dusk Helmet ====================================-->
+	
+  <ThingDef Name="RH_ReactiveHelmet_DuskBase" ParentName="RH2_ArmorHelmetBase" Abstract="True">
+    <techLevel>Spacer</techLevel>
+    <!--<recipeMaker>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>PoweredArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+    </recipeMaker>-->
+    <uiIconScale>1.25</uiIconScale>
+    <tradeTags>
+      <li>HiTechArmor_Dusk</li>
+    </tradeTags>
+    <generateCommonality>2</generateCommonality>
+    <statBases>
+      <WorkToMake>21000</WorkToMake>
+      <MaxHitPoints>150</MaxHitPoints>
+      <MarketValue>1200</MarketValue>
+	  <Mass>1.5</Mass>
+      <Flammability>0.4</Flammability>
+      <ArmorRating_Sharp>1.45</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.8</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <EquipDelay>4</EquipDelay>
+    </statBases>
+	
+	<equippedStatOffsets>
+	  <PsychicSensitivity>-1.0</PsychicSensitivity>
+	  <ToxicEnvironmentResistance>1.0</ToxicEnvironmentResistance>
+	  <HypoxiaResistance MayRequire="kentington.saveourship2">1.0</HypoxiaResistance>
+      <DecompressionResistance MayRequire="kentington.saveourship2">1.0</DecompressionResistance>
+      <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">4</VacuumSpeedMultiplier>
+    </equippedStatOffsets>
+	
+	<!--<thingCategories>
+      <li>RHHeadgear_PoweredArmorHelmets</li>
+    </thingCategories>-->
+	
+    <costList>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Plasteel>60</Plasteel>
+    </costList>
+    <apparel>
+      <renderSkipFlags>
+        <li>Hair</li>
+        <li>Beard</li>
+      </renderSkipFlags>
+      <drawData>
+      </drawData>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+	  <careIfWornByCorpse>false</careIfWornByCorpse>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+	  <immuneToToxGasExposure>true</immuneToToxGasExposure>
+	  
+	  <parentTagDef MayRequire="CETeam.CombatExtended">ApparelHead</parentTagDef>
+    </apparel>
+	
+		<comps>
+			<li MayRequire="kentington.saveourship2">
+                <compClass>SaveOurShip2.CompEVA</compClass>
+            </li>
+		</comps>
+	
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(0.33,0.33,0.33,1)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(0.65,0.65,0.65,1)</only>
+        </li>
+        <li>
+          <weight>6</weight>
+          <min>(0.3,0.3,0.3,1)</min>
+          <max>(0.5,0.5,0.5,1)</max>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(0.9,0.9,0.9,1)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  
+    <ThingDef ParentName="RH_ReactiveHelmet_DuskBase">
+    <defName>RHApparel_DuskReactive_Helmet</defName>
+    <label>Dusk helmet</label>
+    <description>The ancient Dusk helmet. Part of the dusk gear that infamous worldhopper only known by AdminPwn created. Legends say that formerly, the only way to obtain this helmet was through winning bloodsport among other survivors in a world overrun by the N-4 infected.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/Dusk_Helmet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+	
+	<apparel>
+      
+	  <tags>
+        <li>RH_Helmet_Dusk</li>
+		<li>PrestigeCombatGear</li>
+		<li>EVA</li>
+      </tags>
+	
+	<wornGraphicPath>Things/Apparel/Combat_Headgear/Dusk_Helmet</wornGraphicPath>
+	</apparel>
+		
+	</ThingDef>
+  
+</Defs>

@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Acid vomit ===== -->
+
+  <FleckDef ParentName="FleckBase_RandomGraphic_Thrown">
+    <defName>RH_Fleck_AcidFlame</defName>
+    <randomGraphics>
+      <li>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <texPath>Things/Mote/VoidFx/AcidFlame_A</texPath>
+        <shaderType>MoteGlow</shaderType>
+      </li>
+      <li>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <texPath>Things/Mote/VoidFx/AcidFlame_B</texPath>
+        <shaderType>MoteGlow</shaderType>
+      </li>
+      <li>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <texPath>Things/Mote/VoidFx/AcidFlame_C</texPath>
+        <shaderType>MoteGlow</shaderType>
+      </li>
+    </randomGraphics>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.02</fadeInTime>
+    <solidTime>0.12</solidTime>
+    <fadeOutTime>0.5</fadeOutTime>
+    <growthRate>2.2</growthRate>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RH_Fleck_AcidGlow</defName>
+    <graphicData>
+      <texPath>Things/Mote/VoidFx/AcidGlow</texPath>
+      <shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.04</fadeInTime>
+    <solidTime>0.1</solidTime>
+    <fadeOutTime>0.4</fadeOutTime>
+    <growthRate>1.2</growthRate>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RH_Fleck_AcidDrop</defName>
+    <graphicData>
+      <texPath>Things/Mote/VoidFx/AcidDrop</texPath>
+      <shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.25</solidTime>
+    <fadeOutTime>0.5</fadeOutTime>
+    <growthRate>-0.25</growthRate>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_RandomGraphic_Thrown">
+    <defName>RH_Fleck_AcidSmoke</defName>
+    <randomGraphics>
+      <li>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <texPath>Things/Mote/VoidFx/AcidSmoke_A</texPath>
+        <shaderType>Mote</shaderType>
+        <renderInstanced>true</renderInstanced>
+      </li>
+      <li>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <texPath>Things/Mote/VoidFx/AcidSmoke_B</texPath>
+        <shaderType>Mote</shaderType>
+        <renderInstanced>true</renderInstanced>
+      </li>
+    </randomGraphics>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.15</fadeInTime>
+    <solidTime>0.6</solidTime>
+    <fadeOutTime>1.6</fadeOutTime>
+    <growthRate>0.55</growthRate>
+  </FleckDef>
+
+  <!-- ===== Gauss rifle ===== -->
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RH_Fleck_GaussFlash</defName>
+    <graphicData>
+      <texPath>Things/Mote/VoidFx/GaussFlash</texPath>
+      <shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.03</solidTime>
+    <fadeOutTime>0.16</fadeOutTime>
+    <growthRate>1.5</growthRate>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RH_Fleck_GaussGlow</defName>
+    <graphicData>
+      <texPath>Things/Mote/VoidFx/GaussGlow</texPath>
+      <shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.06</solidTime>
+    <fadeOutTime>0.35</fadeOutTime>
+    <growthRate>0.8</growthRate>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RH_Fleck_GaussRing</defName>
+    <graphicData>
+      <texPath>Things/Mote/VoidFx/GaussRing</texPath>
+      <shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.02</solidTime>
+    <fadeOutTime>0.4</fadeOutTime>
+    <growthRate>7</growthRate>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RH_Fleck_GaussSpark</defName>
+    <graphicData>
+      <texPath>Things/Mote/VoidFx/GaussSpark</texPath>
+      <shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.06</solidTime>
+    <fadeOutTime>0.3</fadeOutTime>
+    <growthRate>-0.4</growthRate>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RH_Fleck_GaussChip</defName>
+    <graphicData>
+      <texPath>Things/Mote/VoidFx/GaussChip</texPath>
+      <shaderType>Mote</shaderType>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.25</solidTime>
+    <fadeOutTime>0.35</fadeOutTime>
+  </FleckDef>
+
+  <!-- Purple fireball at the Gauss slug's impact: three ragged plasma balls with a white-hot core, and glowing embers. -->
+
+  <FleckDef ParentName="FleckBase_RandomGraphic_Thrown">
+    <defName>RH_Fleck_GaussFireball</defName>
+    <randomGraphics>
+      <li>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <texPath>Things/Mote/VoidFx/GaussFireball_A</texPath>
+        <shaderType>MoteGlow</shaderType>
+      </li>
+      <li>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <texPath>Things/Mote/VoidFx/GaussFireball_B</texPath>
+        <shaderType>MoteGlow</shaderType>
+      </li>
+      <li>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <texPath>Things/Mote/VoidFx/GaussFireball_C</texPath>
+        <shaderType>MoteGlow</shaderType>
+      </li>
+    </randomGraphics>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.1</solidTime>
+    <fadeOutTime>0.45</fadeOutTime>
+    <growthRate>2.4</growthRate>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RH_Fleck_GaussEmber</defName>
+    <graphicData>
+      <texPath>Things/Mote/VoidFx/GaussEmber</texPath>
+      <shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.15</solidTime>
+    <fadeOutTime>0.5</fadeOutTime>
+    <growthRate>-0.3</growthRate>
+  </FleckDef>
+
+</Defs>

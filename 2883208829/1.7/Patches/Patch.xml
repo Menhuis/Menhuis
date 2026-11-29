@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- The Stalker needs extra comps: its breathing loop (with a quieter one for when it is on your side) and the swallowed-items store. -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/ThingDef[defName="RH_DF2_Stalker"]</xpath>
+		<value>
+			<comps>
+				<li Class="VoidEvents.CompProperties_AmbientSound">
+					<ambientSound>RHPawn_Stalker_Breathing</ambientSound>
+					<!-- Used instead while the Stalker is not hostile to the player (tamed / allied). -->
+					<calmAmbientSound>RHPawn_Stalker_Breathing_Calm</calmAmbientSound>
+				</li>
+				<li Class="VoidEvents.CompProperties_SwallowedItems">
+					<maxSwallowedItems>30</maxSwallowedItems>
+				</li>
+			</comps>
+		</value>
+	</Operation>
+</Patch>

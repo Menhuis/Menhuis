@@ -1,0 +1,1215 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	
+	<!-- EV Rumbler -->
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF_EvolvedRumbler</defName>
+		<label>evolved rumbler</label>
+		<description>An evolved rumbler. This creature is a Nerotonin Type-4 variant that was commonly found in dangerous areas known as "purple zones" on maps where the plague has spread. These areas are known to be more dangerous than black zones and have been labelled by survivors as "Death Row" due to the high mortality rates of looters in the area.</description>
+		<statBases>
+			<MoveSpeed>10.1</MoveSpeed>
+			<Flammability>0</Flammability>
+			<ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+			<ArmorRating_Sharp>0.80</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>10</Insulation_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+		</statBases>
+		<tools>
+			<li>
+				<label>left claw</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>3.8</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4RightHand</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>10</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>right claw</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>12</power>
+				<cooldownTime>3.5</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4LeftHand</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>10</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>head</label>
+				<capacities>
+					<li>ToxicBite</li>
+				</capacities>
+				<power>14</power>
+				<cooldownTime>5.2</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4Teeth</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<thinkTreeMain>Animal</thinkTreeMain>
+			<body>RH_N4Mutant</body>
+			<!--<deathActionWorkerClass>VoidEvents.DeathActionWorker_NoFireExplosion</deathActionWorkerClass>-->
+			<baseBodySize>3.0</baseBodySize>
+			<baseHealthScale>5.4</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.1</minAge>
+					<soundWounded>RHPawn_Infected_Quiet</soundWounded>
+					<soundDeath>RHPawn_Infected_Quiet</soundDeath>
+					<soundCall>RHPawn_EvolvedRumbler_Call</soundCall>
+					<soundAngry>RHPawn_Infected_Quiet</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>12000</min>
+				<max>24000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RHPawn_InfectedHit_Scratch</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RHPawn_InfectedHit_Scratch</soundMeleeHitBuilding>
+			<soundMeleeMiss>RHPawn_InfectedHit_Miss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Shamble</gait>
+				<stride>0.9</stride>
+				<bob>0.015</bob>
+				<sway>0.03</sway>
+				<roll>6</roll>
+				<lurch>0.15</lurch>
+				<snap>3.5</snap>
+				<limp>0.5</limp>
+				<twitch>2.6</twitch>
+				<twitchSize>0.03</twitchSize>
+				<twitchAngle>5</twitchAngle>
+				<idleShudder>0.36</idleShudder>
+				<stumble>0.1</stumble>
+				<lean>0.04</lean>
+				<seizure>1.5</seizure>
+				<seizureSize>0.06</seizureSize>
+				<frenzy>1.2</frenzy>
+				<lunge>0.22</lunge>
+				<flinch>0.1</flinch>
+				<noticeAngle>20</noticeAngle>
+				<stepSound>RH_Fx_MutantStep</stepSound>
+				<growlSound>RH_Fx_BeastGrowl</growlSound>
+				<growlEvery>26</growlEvery>
+				<noticeSound>RH_Fx_BeastGrowl</noticeSound>
+				<attackSound>RH_Fx_MutantAttack</attackSound>
+				<hurtSound>RH_Fx_MutantHurt</hurtSound>
+				<rotStartDays>0.2</rotStartDays>
+				<dessicatedDays>0.7</dessicatedDays>
+				<skeletonLingerDays>1.2</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Monkey/Dessicated_Monkey</skeletonTexPath>
+				<skeletonScale>0.9</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- RUMBLER END -->
+
+
+	<PawnKindDef ParentName="RH_BaseN4MutantKind">
+		<defName>RH_DF_EvolvedRumbler</defName>
+		<label>evolved rumbler</label>
+		<defaultFactionDef>RH2_Nerotonin4_Horde</defaultFactionDef>
+		<race>RH_DF_EvolvedRumbler</race>
+		<combatPower>75</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Evolved/EvolvedRumbler</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>1.8</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>
+	
+	
+		<!-- evolved long arm -->
+
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF_EvolvedLongArms</defName>
+		<label>evolved long arms</label>
+		<description>An evolved long arms, the creature has reinforced bones sticking out of its elongated arms that form the shape of a blade. This creature is a Nerotonin Type-4 variant that was commonly found in dangerous areas known as "purple zones" on maps where the plague has spread. These areas are known to be more dangerous than black zones and have been labelled by survivors as "Death Row" due to the high mortality rates of looters in the area.</description>
+		<statBases>
+			<MoveSpeed>12.4</MoveSpeed>
+			<Flammability>0</Flammability>
+			<ArmorRating_Blunt>0.60</ArmorRating_Blunt>
+			<ArmorRating_Sharp>0.70</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>10</Insulation_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+		</statBases>
+		<tools>
+			<li>
+				<label>left arm blade</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>3.8</cooldownTime>
+				<linkedBodyPartsGroup>RH_LeftArmBlade</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>8</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>right arm blade</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>14</power>
+				<cooldownTime>3</cooldownTime>
+				<linkedBodyPartsGroup>RH_RightBlade</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>8</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>head</label>
+				<capacities>
+					<li>ToxicBite</li>
+				</capacities>
+				<power>15</power>
+				<cooldownTime>5.2</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4Teeth</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<thinkTreeMain>Animal</thinkTreeMain>
+			<body>RH_N4Mutant_ArmBlade</body>
+			<baseBodySize>3</baseBodySize>
+			<baseHealthScale>4.5</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.1</minAge>
+					<soundWounded>RHPawn_Infected_Quiet</soundWounded>
+					<soundDeath>RHPawn_EvolvedLongArms_Death</soundDeath>
+					<soundCall>RHPawn_EvolvedLongArms_Call</soundCall>
+					<soundAngry>RHPawn_Infected_Quiet</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>12000</min>
+				<max>24000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RHPawn_InfectedHit_Scratch</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RHPawn_InfectedHit_Scratch</soundMeleeHitBuilding>
+			<soundMeleeMiss>RHPawn_InfectedHit_Miss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Pendulum</gait>
+				<stride>0.8</stride>
+				<bob>0.015</bob>
+				<sway>0.05</sway>
+				<roll>9</roll>
+				<lurch>0.05</lurch>
+				<limp>0.1</limp>
+				<twitch>3.25</twitch>
+				<twitchSize>0.03</twitchSize>
+				<twitchAngle>6</twitchAngle>
+				<idleShudder>0.36</idleShudder>
+				<stumble>0.05</stumble>
+				<lean>0.02</lean>
+				<seizure>1.2</seizure>
+				<frenzy>1.2</frenzy>
+				<lunge>0.26</lunge>
+				<flinch>0.08</flinch>
+				<noticeAngle>22</noticeAngle>
+				<stepSound>RH_Fx_MutantStep</stepSound>
+				<growlSound>RH_Fx_BeastGrowl</growlSound>
+				<growlEvery>30</growlEvery>
+				<attackSound>RH_Fx_MutantAttack</attackSound>
+				<hurtSound>RH_Fx_MutantHurt</hurtSound>
+				<rotStartDays>0.2</rotStartDays>
+				<dessicatedDays>0.7</dessicatedDays>
+				<skeletonLingerDays>1.2</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Ostrich/Dessicated_Ostrich</skeletonTexPath>
+				<skeletonScale>0.9</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- evolved long arm END -->
+
+
+	<PawnKindDef ParentName="RH_BaseN4MutantKind">
+		<defName>RH_DF_EvolvedLongArms</defName>
+		<label>evolved long arm</label>
+		<defaultFactionDef>RH2_Nerotonin4_Horde</defaultFactionDef>
+		<race>RH_DF_EvolvedLongArms</race>
+		<combatPower>75</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Evolved/EvolvedLongArm</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>1.8</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>
+	
+			<!-- irradiated long arm -->
+
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF_IrridiatedLongArms</defName>
+		<label>irradiated long arms</label>
+		<description>The irradiated long arms, a step further from the evolved long arms variant growing in size, change of skin colour and ferocity. This creature is a Nerotonin Type-4 variant that was commonly found in dangerous areas known as "purple zones" on maps where the plague has spread. These areas are known to be more dangerous than black zones and have been labelled by survivors as "Death Row" due to the high mortality rates of looters in the area.</description>
+		<statBases>
+			<MoveSpeed>24.2</MoveSpeed>
+			<Flammability>0</Flammability>
+			<ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+			<ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>10</Insulation_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+		</statBases>
+		<tools>
+			<li>
+				<label>left arm blade</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>60</power>
+				<cooldownTime>4</cooldownTime>
+				<armorPenetration>0.75</armorPenetration>
+				<linkedBodyPartsGroup>RH_LeftArmBlade</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>50</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>right arm blade</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>64</power>
+				<cooldownTime>4.4</cooldownTime>
+				<armorPenetration>0.75</armorPenetration>
+				<linkedBodyPartsGroup>RH_RightBlade</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>60</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>head</label>
+				<capacities>
+					<li>ToxicBite</li>
+				</capacities>
+				<power>78</power>
+				<cooldownTime>8.2</cooldownTime>
+				<armorPenetration>0.5</armorPenetration>
+				<linkedBodyPartsGroup>RH_N4Teeth</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<thinkTreeMain>Animal</thinkTreeMain>
+			<body>RH_N4Mutant_ArmBlade</body>
+			<baseBodySize>6</baseBodySize>
+			<baseHealthScale>16.2</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.1</minAge>
+					<soundWounded>RHPawn_Infected_Quiet</soundWounded>
+					<soundDeath>RHPawn_EvolvedLongArms_Death</soundDeath>
+					<soundCall>RHPawn_EvolvedLongArms_Call</soundCall>
+					<soundAngry>RHPawn_Infected_Quiet</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>12000</min>
+				<max>24000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RHPawn_InfectedHit_Scratch</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RHPawn_InfectedHit_Scratch</soundMeleeHitBuilding>
+			<soundMeleeMiss>RHPawn_InfectedHit_Miss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Pendulum</gait>
+				<stride>1.2</stride>
+				<bob>0.02</bob>
+				<sway>0.07</sway>
+				<roll>11</roll>
+				<lurch>0.08</lurch>
+				<limp>0.15</limp>
+				<frames>5</frames>
+				<twitch>6.5</twitch>
+				<twitchSize>0.04</twitchSize>
+				<twitchAngle>10</twitchAngle>
+				<idleShudder>0.72</idleShudder>
+				<stumble>0.08</stumble>
+				<lean>0.03</lean>
+				<seizure>3</seizure>
+				<seizureSize>0.08</seizureSize>
+				<frenzy>1.6</frenzy>
+				<lunge>0.26</lunge>
+				<flinch>0.08</flinch>
+				<noticeAngle>26</noticeAngle>
+				<stepSound>RH_Fx_MutantStep</stepSound>
+				<growlSound>RH_Fx_BeastGrowl</growlSound>
+				<growlEvery>22</growlEvery>
+				<noticeSound>RH_Fx_BeastGrowl</noticeSound>
+				<attackSound>RH_Fx_MutantAttack</attackSound>
+				<hurtSound>RH_Fx_MutantHurt</hurtSound>
+				<rotStartDays>0.15</rotStartDays>
+				<dessicatedDays>0.6</dessicatedDays>
+				<skeletonLingerDays>1</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Ostrich/Dessicated_Ostrich</skeletonTexPath>
+				<skeletonScale>0.9</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- irradiated long arm END -->
+
+
+	<PawnKindDef ParentName="RH_BaseN4MutantKind">
+		<defName>RH_DF_IrridiatedLongArms</defName>
+		<label>irradiated long arm</label>
+		<defaultFactionDef>RH2_Nerotonin4_Horde</defaultFactionDef>
+		<race>RH_DF_IrridiatedLongArms</race>
+		<combatPower>300</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Evolved/IrridiatedLongArm</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>2.6</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>
+	
+
+	<!-- Volatile Leaper -->
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF_VolatileLeaper</defName>
+		<label>volatile leaper</label>
+		<description>The Volatile Leaper. Incredibly fast. An evolved version of the leaper that explodes in irradiated substances upon death; its signature movement is a twitching, as if possessed, at very high speed.\n\nThe Leaper was an infamous type of creature well known for killing unsuspecting survivors in Fairview. Slow on the ground, it made up for it with its tongue, its main weapon, hardened to the point of piercing most materials known to man, and with skin nearly impervious to small-arms damage. Originally the creature was the size of a six-foot-tall human being; the Volatile Leaper has undergone several forced mutations to make it superior to its predecessor in every way.\n\nDue to how the N-4 virus strain works, this creature is immune to heat damage, though the creature is still vulnerable to heatstrokes.</description>
+		<statBases>
+			<MoveSpeed>27.2</MoveSpeed>
+			<Flammability>0</Flammability>
+			<ArmorRating_Blunt>0.60</ArmorRating_Blunt>
+			<ArmorRating_Sharp>1.45</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>10</Insulation_Heat>
+			<Insulation_Cold>10</Insulation_Cold>
+			<ComfyTemperatureMin>-9999</ComfyTemperatureMin>
+		</statBases>
+		<tools>
+			<li>
+				<label>left claw</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>34</power>
+				<cooldownTime>3.7</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4LeftHand</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>30</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>right claw</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>38</power>
+				<cooldownTime>3.5</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4RightHand</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>30</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>tongue</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>525</power>
+				<cooldownTime>4.2</cooldownTime>
+				<armorPenetration>1.0</armorPenetration>
+				<linkedBodyPartsGroup>RH_LeaperTongue</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>1.0</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<thinkTreeMain>Animal</thinkTreeMain>
+			<body>RH_N4Mutant_BlackLeaper</body>
+			<baseBodySize>30.0</baseBodySize>
+			<baseHealthScale>24.3</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.1</minAge>
+					<soundWounded>RHPawn_Infected_Quiet</soundWounded>
+					<soundDeath>RHPawn_BlackLeaper_Death</soundDeath>
+					<soundCall>RHPawn_BlackLeaper_Call</soundCall>
+					<soundAngry>RHPawn_BlackLeaper_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>12000</min>
+				<max>24000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RH_HulkPoundVictim</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RH_HulkPoundVictim</soundMeleeHitBuilding>
+			<soundMeleeMiss>RH_HulkMiss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Coil</gait>
+				<stride>0.5</stride>
+				<bob>0.1</bob>
+				<sway>0.03</sway>
+				<roll>4</roll>
+				<lurch>0.1</lurch>
+				<snap>2</snap>
+				<squash>0.18</squash>
+				<twitch>5.2</twitch>
+				<twitchSize>0.04</twitchSize>
+				<twitchAngle>6</twitchAngle>
+				<idleShudder>0.72</idleShudder>
+				<stumble>0</stumble>
+				<lean>0.02</lean>
+				<seizure>2</seizure>
+				<frenzy>1.4</frenzy>
+				<lunge>0.36</lunge>
+				<flinch>0.1</flinch>
+				<noticeAngle>24</noticeAngle>
+				<stepSound>RH_Fx_LeapLand</stepSound>
+				<stepDust>2</stepDust>
+				<stepDustSize>1</stepDustSize>
+				<noticeSound>RH_Fx_BeastGrowl</noticeSound>
+				<attackSound>RH_Fx_BeastAttack</attackSound>
+				<hurtSound>RH_Fx_MutantHurt</hurtSound>
+				<rotStartDays>0.1</rotStartDays>
+				<dessicatedDays>0.5</dessicatedDays>
+				<skeletonLingerDays>1</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Cougar/Dessicated_Cougar</skeletonTexPath>
+				<skeletonScale>0.8</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- Volatile Leaper END -->
+
+
+	<PawnKindDef ParentName="RH_BaseN4MutantKind">
+		<defName>RH_DF_VolatileLeaper</defName>
+		<label>Volatile Leaper</label>
+		<defaultFactionDef>RH2_Nerotonin4_Horde</defaultFactionDef>
+		<race>RH_DF_VolatileLeaper</race>
+		<combatPower>700</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/VolatileLeaper</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>8</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>
+
+		<!-- BLACK TITAN -->
+
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF_BlackTitan</defName>
+		<label>black titan</label>
+		<description>A weaponized Black Titan, the result of a Titan's prolonged exposure to high temperature in a controlled environment.\n\nIt has soot-black skin, a larger frame and bones protruding from its body as a result of its "change". It is significantly faster and stronger than its Titan predecessor; its bones and muscle have adapted to be as hard as titanium. The Nerotonin-4 virus, having been known to survive high temperatures, under the right circumstances could potentially evolve in an attempt to preserve its host. Black Titans were among the most feared abominations within the Fairview Wasteland, very few survivors lived to report sightings in black zones.\n\nDue to how the N-4 virus strain works, this creature is immune to heat damage, though the creature is still vulnerable to heatstrokes.</description>
+		<statBases>
+			<MoveSpeed>25.5</MoveSpeed>
+			<Flammability>0</Flammability>
+			<ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+			<ArmorRating_Sharp>1.35</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>5</Insulation_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+			<ComfyTemperatureMin>-9999</ComfyTemperatureMin>
+		</statBases>
+		<tools>
+			<li>
+				<label>left fist</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>72</power>
+				<cooldownTime>4.8</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4LeftHand</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>70</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>right fist</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>76</power>
+				<cooldownTime>3.4</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4RightHand</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>70</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>head</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>90</power>
+				<cooldownTime>4.2</cooldownTime>
+				<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<thinkTreeMain>Animal</thinkTreeMain>
+			<body>RH_N4Mutant</body>
+			<baseBodySize>25.0</baseBodySize>
+			<baseHealthScale>22.5</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.1</minAge>
+					<soundWounded>RHPawn_Titan_Injured</soundWounded>
+					<soundDeath>RHPawn_Titan_Death</soundDeath>
+					<soundCall>RHPawn_Titan_Call</soundCall>
+					<soundAngry>RHPawn_Titan_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>12000</min>
+				<max>24000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RH_HulkPunch</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RH_HulkPoundVictim</soundMeleeHitBuilding>
+			<soundMeleeMiss>RH_HulkMiss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Heave</gait>
+				<stride>0.5</stride>
+				<bob>0.05</bob>
+				<sway>0.02</sway>
+				<roll>2</roll>
+				<lurch>0.07</lurch>
+				<snap>2.5</snap>
+				<limp>0.2</limp>
+				<squash>0.07</squash>
+				<twitch>3.9</twitch>
+				<twitchSize>0.03</twitchSize>
+				<twitchAngle>4</twitchAngle>
+				<idleShudder>0.84</idleShudder>
+				<breathe>0.015</breathe>
+				<stumble>0.05</stumble>
+				<lean>0.02</lean>
+				<seizure>0.6</seizure>
+				<frenzy>0.6</frenzy>
+				<lunge>0.12</lunge>
+				<flinch>0.04</flinch>
+				<flinchAngle>6</flinchAngle>
+				<noticeAngle>10</noticeAngle>
+				<stepSound>RH_Fx_GiantStep</stepSound>
+				<stepDust>3</stepDust>
+				<stepDustSize>1.9</stepDustSize>
+				<stepShake>0.05</stepShake>
+				<smoke>2.2</smoke>
+				<smokeSize>2.2</smokeSize>
+				<growlSound>RH_Fx_GiantGrowl</growlSound>
+				<growlEvery>13</growlEvery>
+				<noticeSound>RH_Fx_GiantRoar</noticeSound>
+				<attackSound>RH_Fx_GiantAttack</attackSound>
+				<hurtSound>RH_Fx_GiantHurt</hurtSound>
+				<rotStartDays>0.3</rotStartDays>
+				<dessicatedDays>1</dessicatedDays>
+				<skeletonLingerDays>1.5</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Thrumbo/Dessicated_Thrumbo</skeletonTexPath>
+				<skeletonScale>0.9</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- BLACK TITAN END -->
+
+
+	<PawnKindDef Name="RH_BaseN4MutantKind_BT">
+		<defName>RH_BlackTitan</defName>
+		<label>black titan</label>
+		<defaultFactionDef>RH2_Nerotonin4_Horde</defaultFactionDef>
+		<race>RH_DF_BlackTitan</race>
+		<combatPower>400</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/BlackTitan</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>8</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>
+	
+		<!-- WRAITH -->
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF_BlackWraith</defName>
+		<label>Black Wraith</label>
+		<description>Nerotonin Type-4 variant Black Wraith, The Charred Destroying Angel. Black Wraiths are an evolution further from the Wraith variant caused by circumstances leading to the subject's mutation under constant exposure to high temperature.\n\nThe Wraith's tentacles are capable of penetrating heavy armour found in tanks. They are the archetype of all female N-4 mutants. Wraiths are perhaps the least mentally affected by the mutations of Nerotonin-4, allowing them to retain their premortem mental acuity. Known back in their world as an eerie reminder of humanity’s best.\n\nThe N-4 strain allows this subject to be heavily resistant to fire.</description>
+		<statBases>
+			<MoveSpeed>27.2</MoveSpeed>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+			<ArmorRating_Sharp>1.25</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>6</Insulation_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+		</statBases>
+		<tools>
+			<li>
+				<label>tentacles</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>87</power>
+				<cooldownTime>3.5</cooldownTime>
+				<linkedBodyPartsGroup>RH_LeftTentacle</linkedBodyPartsGroup>
+				<armorPenetration>0.85</armorPenetration>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>85</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>tentacles</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>99</power>
+				<cooldownTime>3.8</cooldownTime>
+				<linkedBodyPartsGroup>RH_RightTentacle</linkedBodyPartsGroup>
+				<armorPenetration>0.85</armorPenetration>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>105</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>head</label>
+				<capacities>
+					<li>ToxicBite</li>
+				</capacities>
+				<power>81</power>
+				<cooldownTime>3.5</cooldownTime>
+				<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<thinkTreeMain>Animal</thinkTreeMain>
+			<body>RH_N4Mutant_Wraith</body>
+			<baseBodySize>24.0</baseBodySize>
+			<baseHealthScale>23.4</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.1</minAge>
+					<!--<soundWounded>RHPawn_Wraith_Injured</soundWounded>-->
+                    <soundDeath>RHPawn_Wraith_Injured</soundDeath>
+					<soundCall>RHPawn_Wraith_Call</soundCall>
+					<soundAngry>RHPawn_Wraith_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>12000</min>
+				<max>24000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RH_HulkPoundVictim</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RH_HulkPunch</soundMeleeHitBuilding>
+			<soundMeleeMiss>RH_HulkMiss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Glitch</gait>
+				<stride>1.8</stride>
+				<bob>0.01</bob>
+				<sway>0.05</sway>
+				<roll>6</roll>
+				<lurch>0.14</lurch>
+				<snap>3</snap>
+				<frames>2</frames>
+				<stutterTicks>2</stutterTicks>
+				<jitter>0.06</jitter>
+				<twitch>13</twitch>
+				<twitchSize>0.06</twitchSize>
+				<twitchAngle>12</twitchAngle>
+				<idleShudder>1.08</idleShudder>
+				<stumble>0</stumble>
+				<lean>0</lean>
+				<seizure>4</seizure>
+				<seizureSize>0.09</seizureSize>
+				<frenzy>1.6</frenzy>
+				<lunge>0.34</lunge>
+				<flinch>0.12</flinch>
+				<flinchAngle>18</flinchAngle>
+				<noticeAngle>30</noticeAngle>
+				<noticeSound>RH_Fx_WraithWhoosh</noticeSound>
+				<attackSound>RH_Fx_WraithAttack</attackSound>
+				<hurtSound>RH_Fx_MutantHurt</hurtSound>
+				<rotStartDays>0.15</rotStartDays>
+				<dessicatedDays>0.6</dessicatedDays>
+				<skeletonLingerDays>1</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Spelopede/Dessicated_Spelopede</skeletonTexPath>
+				<skeletonScale>0.85</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- Black WRAITH END -->
+
+
+	<PawnKindDef ParentName="RH_BaseN4MutantKind">
+		<defName>RH_BlackWraith</defName>
+		<label>black wraith</label>
+		<defaultFactionDef>RH2_Nerotonin4_Horde</defaultFactionDef>
+		<race>RH_DF_BlackWraith</race>
+		<combatPower>450</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/BlackWraith</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>7</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>
+	
+		<!-- BLACK LEAPER -->
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF_BlackLeaper</defName>
+		<label>black leaper</label>
+		<description>An experimental weaponized Black Leaper, a mutant infected with a modified strain of the N-4 virus.\n\nThe Leaper was an infamous type of creature well known for killing unsuspecting survivors in Fairview. Slow on the ground, it made up for it with its tongue, its main weapon, hardened to the point of piercing most materials known to man, and with skin nearly impervious to small-arms damage. Originally the creature was the size of a six-foot-tall human being; the Black Leaper has undergone several forced mutations to make it superior to its predecessor in every way.\n\nDue to how the N-4 virus strain works, this creature is immune to heat damage, though the creature is still vulnerable to heatstrokes.</description>
+		<statBases>
+			<MoveSpeed>2.5</MoveSpeed>
+			<Flammability>0</Flammability>
+			<ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+			<ArmorRating_Sharp>1.45</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>6</Insulation_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+			<ComfyTemperatureMin>-9999</ComfyTemperatureMin>
+		</statBases>
+		<tools>
+			<li>
+				<label>left claw</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>32</power>
+				<cooldownTime>5.5</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4LeftHand</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>30</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>right claw</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>33</power>
+				<cooldownTime>5.4</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4RightHand</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>30</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>tongue</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>450</power>
+				<cooldownTime>6.7</cooldownTime>
+				<armorPenetration>1.0</armorPenetration>
+				<linkedBodyPartsGroup>RH_LeaperTongue</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<thinkTreeMain>Animal</thinkTreeMain>
+			<body>RH_N4Mutant_BlackLeaper</body>
+			<baseBodySize>30.0</baseBodySize>
+			<baseHealthScale>20.7</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.1</minAge>
+					<soundWounded>RHPawn_BlackLeaper_Attack</soundWounded>
+					<soundDeath>RHPawn_BlackLeaper_Death</soundDeath>
+					<soundCall>RHPawn_BlackLeaper_Call</soundCall>
+					<soundAngry>RHPawn_BlackLeaper_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>12000</min>
+				<max>24000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RH_HulkPoundVictim</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RH_HulkPoundVictim</soundMeleeHitBuilding>
+			<soundMeleeMiss>RH_HulkMiss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Coil</gait>
+				<stride>0.45</stride>
+				<bob>0.14</bob>
+				<sway>0.03</sway>
+				<roll>4</roll>
+				<lurch>0.12</lurch>
+				<snap>2.5</snap>
+				<squash>0.22</squash>
+				<twitch>3.9</twitch>
+				<twitchSize>0.04</twitchSize>
+				<twitchAngle>6</twitchAngle>
+				<idleShudder>0.48</idleShudder>
+				<lean>0.02</lean>
+				<seizure>2</seizure>
+				<frenzy>1.4</frenzy>
+				<lunge>0.4</lunge>
+				<flinch>0.1</flinch>
+				<noticeAngle>24</noticeAngle>
+				<stepSound>RH_Fx_LeapLand</stepSound>
+				<stepDust>3</stepDust>
+				<stepDustSize>1.3</stepDustSize>
+				<stepShake>0.012</stepShake>
+				<growlSound>RH_Fx_BeastGrowl</growlSound>
+				<growlEvery>24</growlEvery>
+				<noticeSound>RH_Fx_BeastGrowl</noticeSound>
+				<attackSound>RH_Fx_BeastAttack</attackSound>
+				<hurtSound>RH_Fx_MutantHurt</hurtSound>
+				<rotStartDays>0.15</rotStartDays>
+				<dessicatedDays>0.6</dessicatedDays>
+				<skeletonLingerDays>1</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Bear/Dessicated_Bear</skeletonTexPath>
+				<skeletonScale>0.8</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- BLACK LEAPER END -->
+
+
+	<PawnKindDef ParentName="RH_BaseN4MutantKind">
+		<defName>RH_DF_BlackLeaper</defName>
+		<label>Black Leaper</label>
+		<defaultFactionDef>RH2_Nerotonin4_Horde</defaultFactionDef>
+		<race>RH_DF_BlackLeaper</race>
+		<combatPower>500</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/BlackLeaper</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>8</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>
+	
+		<!-- Devil Hound -->
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF_DevilHound</defName>
+		<label>Devil Hound</label>
+		<description>The dreaded Devil Hound of the wastelands, a K-9 infected with an unstable strain of the N-4 virus.\n\nThe Devil Hound is among the most dangerous Nerotonin Type-4 creatures on record. Though it does not have the same lethality guaranteed by a Volatile Leaper's tongue, it is the fastest and most resilient creature on the roster of the abominable variants.</description>
+		<statBases>
+			<MoveSpeed>29.8</MoveSpeed>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+			<ArmorRating_Sharp>1.40</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>100</Insulation_Heat>
+			<Insulation_Cold>100</Insulation_Cold>
+		</statBases>
+		<tools>
+			<li>
+				<label>claws</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>65</power>
+				<cooldownTime>3.6</cooldownTime>
+				<linkedBodyPartsGroup>RH_LeftClaw</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>85</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>claws</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>69</power>
+				<cooldownTime>3.1</cooldownTime>
+				<linkedBodyPartsGroup>RH_RightClaw</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>85</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>head</label>
+				<capacities>
+					<li>ToxicBite</li>
+				</capacities>
+				<power>112</power>
+				<cooldownTime>4.7</cooldownTime>
+				<linkedBodyPartsGroup>RH_N4Teeth</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<thinkTreeMain>Animal</thinkTreeMain>
+			<body>RH_N4Mutant</body>
+			<baseBodySize>33.0</baseBodySize>
+			<baseHealthScale>29.7</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.1</minAge>
+					<soundWounded>RHPawn_Infected_Quiet</soundWounded>
+                    <soundDeath>RHPawn_DevilHound_Death</soundDeath>
+					<soundCall>RHPawn_DevilHound_Call</soundCall>
+					<soundAngry>RHPawn_DevilHound_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>12000</min>
+				<max>24000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RH_GiantSpiderHit</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RH_GiantSpiderHit</soundMeleeHitBuilding>
+			<soundMeleeMiss>RH_HulkMiss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Prowl</gait>
+				<stride>1.3</stride>
+				<bob>0.05</bob>
+				<sway>0.015</sway>
+				<roll>2</roll>
+				<lurch>0.09</lurch>
+				<snap>2</snap>
+				<squash>0.1</squash>
+				<twitch>7.8</twitch>
+				<twitchSize>0.04</twitchSize>
+				<twitchAngle>12</twitchAngle>
+				<idleShudder>0.6</idleShudder>
+				<stumble>0.03</stumble>
+				<lean>0.05</lean>
+				<seizure>1</seizure>
+				<frenzy>1.4</frenzy>
+				<lunge>0.3</lunge>
+				<flinch>0.08</flinch>
+				<noticeAngle>22</noticeAngle>
+				<growlSound>RH_Fx_BeastGrowl</growlSound>
+				<growlEvery>14</growlEvery>
+				<noticeSound>RH_Fx_BeastGrowl</noticeSound>
+				<attackSound>RH_Fx_BeastAttack</attackSound>
+				<hurtSound>RH_Fx_MutantHurt</hurtSound>
+				<rotStartDays>0.15</rotStartDays>
+				<dessicatedDays>0.6</dessicatedDays>
+				<skeletonLingerDays>1</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Warg/Dessicated_Warg</skeletonTexPath>
+				<skeletonScale>0.9</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- Devil Hound END -->
+
+
+	<PawnKindDef ParentName="RH_BaseN4MutantKind">
+		<defName>RH_DF_DevilHound</defName>
+		<label>Devil Hound</label>
+		<defaultFactionDef>RH2_Nerotonin4_Horde</defaultFactionDef>
+		<race>RH_DF_DevilHound</race>
+		<combatPower>900</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/DevilHound</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>9</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>
+
+
+</Defs>

@@ -1,0 +1,10 @@
+<ModMetaData>
+    <name>Food Pot: Perpetual stew</name>
+    <author>Argón</author>
+    <packageId>Argon.CauldronMod</packageId>
+    <supportedVersions>
+        <li>1.4</li>
+        <li>1.5</li>
+    </supportedVersions>
+    <description>A commissioned mod that adds a cauldron to cook food in.</description>
+</ModMetaData>

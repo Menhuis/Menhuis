@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+ <!-- ====================================== Ecstacy of Gold =========================================== -->
+
+  
+  <!-- ====================================== Combat Fleece =========================================== -->
+  
+  	 <ThingDef ParentName="ApparelBase">
+    <defName>RHApparel_VOID_SpeedSkin</defName>
+    <description>A speed skin that utilizes nano technology. It allows the user to perform actions almost as fast as they think them, with the skin suit preventing burnout, acid buildup and other issued to allow the wearer's body to move freely at meta human speeds.\n\nIt was something "borrowed" by VOID from Glitterworlds during their early stages of venturing through the stars.</description>
+    <label>Voidtech skin</label>
+
+    <graphicData>
+      <texPath>Things/Apparel/Display/Voidtech_Speedskin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+	  <drawSize>0.90</drawSize>
+    </graphicData>
+	
+	<!--<recipeMaker>
+      <researchPrerequisite>ComplexClothing</researchPrerequisite>
+    </recipeMaker>-->
+	
+	<costList>
+	  <ComponentSpacer>10</ComponentSpacer>
+	</costList>
+	
+	<costStuffCount>150</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+	
+    <thingCategories>
+      <li>DF_VoidtechApparel</li>
+    </thingCategories>
+	
+	<generateCommonality>1</generateCommonality>
+    <statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<WorkToMake>8000</WorkToMake>
+			<MarketValue>2800</MarketValue>
+      <Mass>0.5</Mass>
+	  <Flammability>0.25</Flammability>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>5.00</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>2.00</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>2</EquipDelay>
+    </statBases>
+	
+		<equippedStatOffsets>
+			<MoveSpeed>3.0</MoveSpeed>
+			<WorkSpeedGlobal>3.0</WorkSpeedGlobal>
+		</equippedStatOffsets>
+	
+		<apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+		<li>Shoulders</li>
+        <li>Arms</li>
+		<li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Apparel/Onskin/Voidtech_Speedskin</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+            <tags>
+				<li>RH_Onskin_VOID</li>
+				<li>RoyalTier7</li>
+			</tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+    </apparel>
+	<colorGenerator Class="ColorGenerator_StandardApparel" />
+  </ThingDef>
+
+  <!--
+    Issue undersuit for V.O.I.D. rank and file (the "basic" pawn kinds). Same look as the speed skin, but none of its bonuses
+    and cheap. It exists so those pawns are always dressed in V.O.I.D. gear instead of whatever vanilla clothing the random
+    apparel roll happens to afford. It has its own tag, so no other pawn kind rolls it by chance.
+  -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>RHApparel_VOID_Bodysuit</defName>
+    <label>Voidtech undersuit</label>
+    <description>A plain issue undersuit worn by V.O.I.D. rank and file. It is woven the same way as the speed skin but without the nano-technology that makes the speed skin special, so it gives cover, a little protection and nothing more.</description>
+
+    <graphicData>
+      <texPath>Things/Apparel/Display/Voidtech_Speedskin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>0.90</drawSize>
+    </graphicData>
+
+    <costStuffCount>40</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+
+    <thingCategories>
+      <li>DF_VoidtechApparel</li>
+    </thingCategories>
+
+    <generateCommonality>1</generateCommonality>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToMake>3000</WorkToMake>
+      <Mass>0.5</Mass>
+      <Flammability>0.25</Flammability>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>1.00</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>1.00</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Apparel/Onskin/Voidtech_Speedskin</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>RH_Onskin_VOIDBasic</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+      <useWornGraphicMask>true</useWornGraphicMask>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_StandardApparel" />
+  </ThingDef>
+
+</Defs>

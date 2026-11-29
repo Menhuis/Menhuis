@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <PS_LostControl>Lost control of character.</PS_LostControl>
+    <PS_TakeControl>Inhabit character</PS_TakeControl>
+    <PS_SwapCharacter>Swap to this character</PS_SwapCharacter>
+    <PS_ReturnToDirector>Return to director view</PS_ReturnToDirector>
+    <PS_AuthenticLocked>Locked to character</PS_AuthenticLocked>
+    <PS_AuthenticLockedReason>Authentic mode prevents switching characters.</PS_AuthenticLockedReason>
+    <PS_DirectorToggleUnavailable>Your playstyle does not allow switching between director view and a character.</PS_DirectorToggleUnavailable>
+    <PS_DirectorToggleNoCharacter>There is no character to return to. Inhabit one first.</PS_DirectorToggleNoCharacter>
+    <PS_PickedUp>Picked up {0}</PS_PickedUp>
+    <PS_MoveCancelled>Move cancelled</PS_MoveCancelled>
+    <PS_ControlTaken>You are now {0}.</PS_ControlTaken>
+
+    <PS_SelectRole>Select your role</PS_SelectRole>
+    <PS_RoleDirector>Play as a director</PS_RoleDirector>
+    <PS_RoleDirectorDesc>Experience the game from an omniscient point of view, only managing the characters. The classic experience.</PS_RoleDirectorDesc>
+    <PS_RoleCharacter>Play as characters</PS_RoleCharacter>
+    <PS_RoleCharacterDesc>Experience the game from the point of view of one or many of your characters. Customizable.</PS_RoleCharacterDesc>
+    <PS_Recommended>RECOMMENDED</PS_Recommended>
+    <PS_Setup>Setup</PS_Setup>
+    <PS_Configure>Configure</PS_Configure>
+    <PS_SettingsChangeableNote>These settings can be changed at any time under 'Gameplay' options in the pause menu.</PS_SettingsChangeableNote>
+
+    <PS_InhabitedControls>List of controls while inhabited</PS_InhabitedControls>
+    <PS_NeverShowAgain>Never show this again</PS_NeverShowAgain>
+    <PS_ShowControlsOnFirstInhabit>Show controls on first ever inhabit</PS_ShowControlsOnFirstInhabit>
+    <PS_ShowControlsOnFirstInhabitDesc>The first time you take control of a character in a save, open a summary of the character controls. Turning this off hides it everywhere, including in saves that have not shown it yet.</PS_ShowControlsOnFirstInhabitDesc>
+    <PS_InhabitedControlsRebindWarning>If you have rebound your keys, these may no longer apply. This will only show once per save.</PS_InhabitedControlsRebindWarning>
+    <PS_ControlsMovement>Movement</PS_ControlsMovement>
+    <PS_ControlsInteracting>Interacting</PS_ControlsInteracting>
+    <PS_ControlsCharacter>Your character</PS_ControlsCharacter>
+    <PS_KeyWASD>WASD</PS_KeyWASD>
+    <PS_KeyShiftHold>Hold left shift</PS_KeyShiftHold>
+    <PS_KeyCtrlHold>Hold left ctrl</PS_KeyCtrlHold>
+    <PS_KeyShiftPress>Press left shift</PS_KeyShiftPress>
+    <PS_KeyCtrlPress>Press left ctrl</PS_KeyCtrlPress>
+    <PS_KeyLeftClick>Left click</PS_KeyLeftClick>
+    <PS_KeyLeftClickHold>Hold left click</PS_KeyLeftClickHold>
+    <PS_KeyRightClick>Right click</PS_KeyRightClick>
+    <PS_KeyRightClickHauling>Right click (while hauling)</PS_KeyRightClickHauling>
+    <PS_KeyDoubleClickHauling>Double click (while hauling)</PS_KeyDoubleClickHauling>
+    <PS_KeyE>E</PS_KeyE>
+    <PS_KeyQ>Q</PS_KeyQ>
+    <PS_KeyH>H</PS_KeyH>
+    <PS_KeyF>F</PS_KeyF>
+    <PS_KeyJ>J</PS_KeyJ>
+    <PS_ControlMove>Move</PS_ControlMove>
+    <PS_ControlSprint>Sprint</PS_ControlSprint>
+    <PS_ControlSneak>Sneak</PS_ControlSneak>
+    <PS_ControlLeftClick>Begin hauling an item, or otherwise operate it</PS_ControlLeftClick>
+    <PS_ControlLeftClickHold>Specific tasks like building, mining, or chopping</PS_ControlLeftClickHold>
+    <PS_ControlRightClick>Queue more advanced jobs on things</PS_ControlRightClick>
+    <PS_ControlStoreItem>Store the carried item in your inventory</PS_ControlStoreItem>
+    <PS_ControlEquipItem>Equip the carried item</PS_ControlEquipItem>
+    <PS_ControlInventory>Open your inventory</PS_ControlInventory>
+    <PS_ControlNeeds>Open your needs tab</PS_ControlNeeds>
+    <PS_ControlHealth>Open your health tab</PS_ControlHealth>
+    <PS_ControlEat>Have your character eat food</PS_ControlEat>
+    <PS_ControlRecreation>Do recreation</PS_ControlRecreation>
+
+    <PS_SelectPlaystyle>Select your character playstyle</PS_SelectPlaystyle>
+    <PS_ModeAuthentic>Authentic style</PS_ModeAuthentic>
+    <PS_ModeAuthenticDesc>You must stick with the character you choose forever. You may never switch to omniscient view, and are always in your character's shoes.\n\nRecommended for narrative experiences.</PS_ModeAuthenticDesc>
+    <PS_ModeSwap>Swap style</PS_ModeSwap>
+    <PS_ModeSwapDesc>You may switch between characters, but must always remain in the perspective of the characters.\n\nRecommended for players who like the playstyle but want more control over multiple characters.</PS_ModeSwapDesc>
+    <PS_ModeDynamic>Dynamic style</PS_ModeDynamic>
+    <PS_ModeDynamicDesc>While your primary form of play will be within your characters, you may swap between director style play or playing as any of your characters at any point.\n\nRecommended for players who want the flexibility of all perspective playstyles.</PS_ModeDynamicDesc>
+
+    <PS_ZoomSpeed>Zoom speed: {0}</PS_ZoomSpeed>
+    <PS_MinZoom>Minimum zoom: {0}</PS_MinZoom>
+    <PS_MaxZoom>Maximum zoom: {0}</PS_MaxZoom>
+    <PS_GrabRange>Grab range: {0}</PS_GrabRange>
+    <PS_DisableAimingDelay>Disable aiming time for player character</PS_DisableAimingDelay>
+    <PS_DisableAimingDelayDesc>When checked, your controlled character fires weapons instantly without having to wait for the weapon's aiming cycle. Cooldown between shots still applies.</PS_DisableAimingDelayDesc>
+
+    <PS_EnableDamageScreenEffect>Enable damage screen effect</PS_EnableDamageScreenEffect>
+    <PS_EnableDamageScreenEffectDesc>Shows a brief red overlay when your controlled character takes damage.</PS_EnableDamageScreenEffectDesc>
+    <PS_DamageEffectStyle>Damage effect style</PS_DamageEffectStyle>
+    <PS_DamageEffectStyle_Flash>Full screen flash</PS_DamageEffectStyle_Flash>
+    <PS_DamageEffectStyle_Vignette>Edge vignette</PS_DamageEffectStyle_Vignette>
+    <PS_InstantEquip>Instant double-click equip</PS_InstantEquip>
+    <PS_InstantEquipDesc>Double-clicking a carried weapon or apparel equips or wears it immediately, skipping the equip job and its wear delay. Replaced gear is dropped at your feet.</PS_InstantEquipDesc>
+    <PS_SleepingPreventsVision>Sleeping prevents vision</PS_SleepingPreventsVision>
+    <PS_SleepingPreventsVisionDesc>While the character you are inhabiting is asleep or unconscious, the world fades to black until they wake up. Your interface stays visible.</PS_SleepingPreventsVisionDesc>
+    <PS_WeaponTooltips>Weapon tooltips</PS_WeaponTooltips>
+    <PS_WeaponTooltipsDesc>Hovering a weapon within reach shows its name, quality, and how its DPS and armor penetration compare with what you have equipped.</PS_WeaponTooltipsDesc>
+    <PS_ApparelTooltips>Apparel tooltips</PS_ApparelTooltips>
+    <PS_ApparelTooltipsDesc>Hovering apparel within reach shows its name, quality, and how its armor and insulation compare with whatever it would replace.</PS_ApparelTooltipsDesc>
+    <PS_CustomCursors>Custom cursors</PS_CustomCursors>
+    <PS_CustomCursorsDesc>Master switch for every cursor on this tab. Turn it off to keep the normal mouse pointer instead of job and drop cursors.</PS_CustomCursorsDesc>
+    <PS_HaulingCursor>Hauling cursor</PS_HaulingCursor>
+    <PS_HaulingCursorDesc>While you are carrying something, the cursor becomes a drop marker, replacing the aiming reticle even while drafted. Bench cursors take priority where clicking would drop it into a bill.</PS_HaulingCursorDesc>
+    <PS_EatTooltips>Food tooltips</PS_EatTooltips>
+    <PS_EatTooltipsDesc>Hovering food within reach shows a hint over it reminding you that double-clicking eats it.</PS_EatTooltipsDesc>
+    <PS_DrugTooltips>Drug tooltips</PS_DrugTooltips>
+    <PS_DrugTooltipsDesc>Show a tooltip with the drug's name and basic stats when standing over one.</PS_DrugTooltipsDesc>
+    <PS_DisableDoubleClickDrug>Disable double-click to ingest drugs</PS_DisableDoubleClickDrug>
+    <PS_DisableDoubleClickDrugDesc>Stop a double-click on a held drug from making the avatar ingest it.</PS_DisableDoubleClickDrugDesc>
+    <PS_BookTooltips>Book tooltips</PS_BookTooltips>
+    <PS_BookTooltipsDesc>Show a tooltip with the book's title, quality and what reading it would give when standing over one.</PS_BookTooltipsDesc>
+    <PS_DisableDoubleClickRead>Disable double-click to read books</PS_DisableDoubleClickRead>
+    <PS_DisableDoubleClickReadDesc>Stop a double-click on a held book from making the avatar read it.</PS_DisableDoubleClickReadDesc>
+    <PS_HintDps>DPS</PS_HintDps>
+    <PS_HintArmorPenetration>AP</PS_HintArmorPenetration>
+    <PS_HintArmorSharp>Sharp</PS_HintArmorSharp>
+    <PS_HintArmorBlunt>Blunt</PS_HintArmorBlunt>
+    <PS_HintInsulationCold>Cold</PS_HintInsulationCold>
+    <PS_HintInsulationHeat>Heat</PS_HintInsulationHeat>
+    <PS_HintNutrition>Nutrition</PS_HintNutrition>
+    <PS_HintJoy>Joy</PS_HintJoy>
+    <PS_HintAddictiveness>Addiction</PS_HintAddictiveness>
+    <PS_HintMentalBreak>Mental break</PS_HintMentalBreak>
+    <PS_HintPerHour>{0}/h</PS_HintPerHour>
+    <PS_HintXpPerHour>{0} XP/h</PS_HintXpPerHour>
+    <PS_HintNoGain>No gain</PS_HintNoGain>
+    <PS_ClickAndHoldToHarvest>Click and hold to harvest</PS_ClickAndHoldToHarvest>
+    <PS_ClickToHarvest>Click to harvest</PS_ClickToHarvest>
+    <PS_HarvestTooltips>Harvest tooltips</PS_HarvestTooltips>
+    <PS_HarvestTooltipsDesc>Hovering a harvestable plant within reach shows what it yields and that yield's nutrition.</PS_HarvestTooltipsDesc>
+    <PS_BillTooltips>Workbench tooltips</PS_BillTooltips>
+    <PS_BillTooltipsDesc>Hovering a workbench within reach shows the bill a click would start: what it makes, the ingredients it would use and your skill.</PS_BillTooltipsDesc>
+    <PS_ClickToStartBill>Click to start this bill</PS_ClickToStartBill>
+    <PS_ClickToResumeBill>Click to resume this bill</PS_ClickToResumeBill>
+    <PS_ClickToDropAndStartBill>Click to use resources on this bill</PS_ClickToDropAndStartBill>
+    <PS_ClickToDropAndResumeBill>Click to resume with this bill</PS_ClickToDropAndResumeBill>
+    <PS_DoubleClickToEquip>Double-click to equip</PS_DoubleClickToEquip>
+    <PS_DoubleClickToWear>Double-click to wear</PS_DoubleClickToWear>
+    <PS_DoubleClickToEat>Double-click to eat</PS_DoubleClickToEat>
+    <PS_DoubleClickToIngest>Double-click to ingest</PS_DoubleClickToIngest>
+    <PS_DoubleClickToRead>Double-click to read</PS_DoubleClickToRead>
+    <PS_WashYourself>Wash yourself</PS_WashYourself>
+    <PS_DrinkWater>Drink water</PS_DrinkWater>
+    <PS_RelieveBladder>Relieve bladder in water</PS_RelieveBladder>
+
+    <PS_EnableSprinting>Enable sprinting</PS_EnableSprinting>
+    <PS_SprintBehavior>Sprint behavior</PS_SprintBehavior>
+    <PS_SneakBehavior>Sneak behavior</PS_SneakBehavior>
+    <PS_KeyHoldMode_Hold>Hold</PS_KeyHoldMode_Hold>
+    <PS_KeyHoldMode_Toggle>Toggle</PS_KeyHoldMode_Toggle>
+    <PS_SprintSpeedMultiplier>Sprint speed multiplier: {0}</PS_SprintSpeedMultiplier>
+    <PS_EnableSneaking>Enable sneaking</PS_EnableSneaking>
+    <PS_SneakSpeedMultiplier>Sneak speed multiplier: {0}</PS_SneakSpeedMultiplier>
+    <PS_MoveSpeedMultiplier>Move speed multiplier: {0}</PS_MoveSpeedMultiplier>
+    <PS_ShootAccuracyMultiplier>Shooting accuracy multiplier: {0}</PS_ShootAccuracyMultiplier>
+    <PS_PlayerMoveSpeedCap>Player move speed cap: {0}</PS_PlayerMoveSpeedCap>
+    <PS_GizmoCorner>Gizmo UI position</PS_GizmoCorner>
+    <PS_RotateCornerTip>Move the interface to the next corner.</PS_RotateCornerTip>
+    <PS_ScaleInterfaceTip>Drag to resize the needs and gizmos. Right-click to reset to normal size.</PS_ScaleInterfaceTip>
+    <PS_TotalFreedom>Total freedom</PS_TotalFreedom>
+    <PS_TotalFreedomDesc>Always allow character switching regardless of any settings.</PS_TotalFreedomDesc>
+    <PS_AllowNonHuman>Allow non-human control</PS_AllowNonHuman>
+    <PS_AllowNonHumanDesc>Allows possessing animals, mechanoids, and other non-colonist pawns.</PS_AllowNonHumanDesc>
+    <PS_RequirePawnInFaction>Require target to be in faction</PS_RequirePawnInFaction>
+    <PS_RequirePawnInFactionDesc>Ensures you can only take control of pawns that are part of your faction. Disable carefully, this is unsupported and only meant for fooling around.</PS_RequirePawnInFactionDesc>
+
+  <PS_NoPlayerRestNeed>Disable player rest need</PS_NoPlayerRestNeed>
+  <PS_NoPlayerRestNeedDesc>While inhabiting a character, their rest need stays full.</PS_NoPlayerRestNeedDesc>
+  <PS_NoPlayerFoodNeed>Disable player food need</PS_NoPlayerFoodNeed>
+  <PS_NoPlayerFoodNeedDesc>While inhabiting a character, their food need stays full.</PS_NoPlayerFoodNeedDesc>
+  <PS_NoPlayerRecreationNeed>Disable player recreation need</PS_NoPlayerRecreationNeed>
+  <PS_NoPlayerRecreationNeedDesc>While inhabiting a character, their recreation need stays full.</PS_NoPlayerRecreationNeedDesc>
+  <PS_NoPlayerHygieneNeed>Disable player hygiene need</PS_NoPlayerHygieneNeed>
+  <PS_NoPlayerHygieneNeedDesc>While inhabiting a character, their hygiene need stays full. Requires Dubs Bad Hygiene.</PS_NoPlayerHygieneNeedDesc>
+  <PS_NoPlayerBladderNeed>Disable player bladder need</PS_NoPlayerBladderNeed>
+  <PS_NoPlayerBladderNeedDesc>While inhabiting a character, their bladder need stays full. Requires Dubs Bad Hygiene.</PS_NoPlayerBladderNeedDesc>
+  <PS_NoPlayerMentalBreaks>Disable player mental breaks</PS_NoPlayerMentalBreaks>
+  <PS_NoPlayerMentalBreaksDesc>While inhabiting a character, they will not have mental breaks and no break risk alert is raised for them. Mental states forced by other sources, such as a berserk pulser, still apply.</PS_NoPlayerMentalBreaksDesc>
+    <PS_HideGizmosOnWorldMap>Hide inhabited gizmos on world map screen</PS_HideGizmosOnWorldMap>
+    <PS_HideGizmosOnWorldMapDesc>While you are inhabiting a character, the character's gizmo panel and need bars are hidden whenever the world map is open, so they do not sit on top of it. They come back as soon as you leave the world map.</PS_HideGizmosOnWorldMapDesc>
+    <PS_DisableCustomGizmos>Disable custom gizmo UI</PS_DisableCustomGizmos>
+    <PS_DisableCustomGizmosDesc>Disables the custom Perspective Shift gizmo overlay. You will need to manually click/select your character to see their gizmos, just like in vanilla RimWorld.</PS_DisableCustomGizmosDesc>
+    <PS_EnableFulfillNeedsGizmo>Enable fulfill needs gizmo</PS_EnableFulfillNeedsGizmo>
+    <PS_EnableFulfillNeedsGizmoDesc>Shows a gizmo that lets your controlled character take care of its own needs when you are not busy with something else.</PS_EnableFulfillNeedsGizmoDesc>
+    <PS_FulfillNeeds>Fulfill needs</PS_FulfillNeeds>
+    <PS_FulfillNeedsDesc>While enabled, your character will go eat, sleep and otherwise look after itself when it is idle.\n\nRight-click to choose which needs it handles.</PS_FulfillNeedsDesc>
+    <PS_AutoNeed_Food>Food</PS_AutoNeed_Food>
+    <PS_AutoNeed_Sleep>Sleep</PS_AutoNeed_Sleep>
+    <PS_AutoNeed_Bladder>Bladder</PS_AutoNeed_Bladder>
+    <PS_AutoNeed_Hygiene>Hygiene</PS_AutoNeed_Hygiene>
+    <PS_AutoNeed_Recreation>Recreation</PS_AutoNeed_Recreation>
+  <PS_AutoNeedThreshold>Below {0}</PS_AutoNeedThreshold>
+  <PS_ReturnAfterFulfillment>Return to original location after fulfillment job</PS_ReturnAfterFulfillment>
+  <PS_ReturnAfterFulfillmentDesc>After your character finishes seeing to a need on their own, they walk back to where they were standing when it started.</PS_ReturnAfterFulfillmentDesc>
+  <PS_ShowJobCallouts>Show job callouts</PS_ShowJobCallouts>
+  <PS_ShowJobCalloutsDesc>Your character announces what they are going off to do, and says when they are back.</PS_ShowJobCalloutsDesc>
+  <PS_PlayDoneSound>Play done sound</PS_PlayDoneSound>
+  <PS_PlayDoneSoundDesc>Play a sound when the avatar finishes fulfilling their needs.</PS_PlayDoneSoundDesc>
+  <PS_Callout_Food>Eating...</PS_Callout_Food>
+  <PS_Callout_Sleep>Sleeping...</PS_Callout_Sleep>
+  <PS_Callout_Bladder>Defecating...</PS_Callout_Bladder>
+  <PS_Callout_Hygiene>Washing...</PS_Callout_Hygiene>
+  <PS_Callout_Recreation>Relaxing...</PS_Callout_Recreation>
+  <PS_Callout_Done>Done.</PS_Callout_Done>
+  <PS_AttendParty>Would you like to attend the party?</PS_AttendParty>
+  <PS_AttendWedding>Would you like to attend the wedding?</PS_AttendWedding>
+
+    <PS_ChooseYourCharacter>Choose your character</PS_ChooseYourCharacter>
+    <PS_ChooseYourStartingCharacter>Choose your starting character</PS_ChooseYourStartingCharacter>
+    <PS_MustSelectCharacter>You must select a character before continuing.</PS_MustSelectCharacter>
+    <PS_You>(you)</PS_You>
+    <PS_ReturnToCharacter>Return to character</PS_ReturnToCharacter>
+    <PS_StatPart_AvatarAimingDelay>Direct control</PS_StatPart_AvatarAimingDelay>
+    <PS_StatPart_AvatarShootingAccuracy>Direct control accuracy bonus</PS_StatPart_AvatarShootingAccuracy>
+
+    <PS_StorageNotPermitted>You are trying to place {0} into {1}, but it is not permitted to be stored there in it's storage settings. Would you like to enable storing this item?\n\nNote: This will let other colonists store this item here too.</PS_StorageNotPermitted>
+    <PS_StorageImpossible>{0} cannot be stored here.</PS_StorageImpossible>
+    <PS_CannotCarryMoreWeight>You cannot carry any more weight. Consider dropping some items.</PS_CannotCarryMoreWeight>
+    <PS_BlueprintFull>This blueprint has all materials necessary to build.</PS_BlueprintFull>
+
+    <PS_ChatWith>Chat with {0}</PS_ChatWith>
+    <PS_Insult>Insult {0}</PS_Insult>
+    <PS_IncapableOfWorkType>You are incapable of doing {0}.</PS_IncapableOfWorkType>
+    <PS_NoResearchProject>No research project selected.</PS_NoResearchProject>
+    <PS_PlayerOnly>Player only</PS_PlayerOnly>
+    <PS_PlayerOnlyRestrictions>Player only restrictions</PS_PlayerOnlyRestrictions>
+    <PS_NoRestriction>No restriction</PS_NoRestriction>
+    <PS_OnlyPlayerCanStore>Colonists cannot store</PS_OnlyPlayerCanStore>
+    <PS_OnlyPlayerCanTake>Colonists cannot take</PS_OnlyPlayerCanTake>
+    <PS_OnlyPlayerCanUse>Only player can use</PS_OnlyPlayerCanUse>
+    <PS_PerspectiveSettings>Perspective settings</PS_PerspectiveSettings>
+    <PS_Modify>Modify</PS_Modify>
+    <PS_Storage>Storage</PS_Storage>
+    <PS_StorageDoesNotAccept>Storage does not accept this item.</PS_StorageDoesNotAccept>
+    <PS_DropItemHereToTake>Drop item here to take</PS_DropItemHereToTake>
+    <PS_Keep>Keep</PS_Keep>
+    <PS_Hold>Hold</PS_Hold>
+    <PS_Wear>Wear</PS_Wear>
+    <PS_Equip>Equip</PS_Equip>
+    <PS_YouDied>You died.</PS_YouDied>
+    <PS_InhabitNewCharacter>Inhabit a new character</PS_InhabitNewCharacter>
+    <PS_ContinueDynamicMode>Continue in dynamic mode</PS_ContinueDynamicMode>
+    <PS_ContinueSwapMode>Continue in swap mode</PS_ContinueSwapMode>
+    <PS_ContinueDirectorMode>Continue in director mode</PS_ContinueDirectorMode>
+    <PS_EndRun>End run</PS_EndRun>
+    <PS_RomanceAdvanceTitle>{0} is making a romantic advance on you.</PS_RomanceAdvanceTitle>
+    <PS_MarriageProposalTitle>{0} is asking for your hand in marriage.</PS_MarriageProposalTitle>
+    <PS_Reciprocate>Reciprocate</PS_Reciprocate>
+    <PS_Reciprocate_Desc>Respond back and become lovers.</PS_Reciprocate_Desc>
+    <PS_Rebuff>Rebuff</PS_Rebuff>
+    <PS_Rebuff_Desc>Turn down the romantic advance.</PS_Rebuff_Desc>
+    <PS_GoWithYourGut>Go with your gut</PS_GoWithYourGut>
+    <PS_GoWithYourGut_Desc>Leave it up to the numbers, what this character would do if not under your control.</PS_GoWithYourGut_Desc>
+    <PS_Yes>Yes</PS_Yes>
+    <PS_Yes_Desc>Accept the proposal.</PS_Yes_Desc>
+    <PS_No>No</PS_No>
+    <PS_No_Desc>Turn down the proposal.</PS_No_Desc>
+    <PS_Permadeath>Permadeath</PS_Permadeath>
+    <PS_PermadeathDesc>With this toggle enabled, for the duration of this run you will not be able to swap to any other pawns or back to director mode to continue your run after you die. You are your only hope.\n\nRecommended only for players willing to lose everything, there is no going back after using this toggle.</PS_PermadeathDesc>
+    <PS_AllowSwitchingToDirectorMode>Allow switching to director mode</PS_AllowSwitchingToDirectorMode>
+    <PS_AllowSwitchingToDirectorModeDesc>With this toggle enabled, for the duration of this run you may switch to director mode whenever you'd like. However, you are still forced to embody only one colonist and to protect their life.\n\nRecommended for players who want to embody a specific character, but would like to optionally keep the original gameplay fully intact.</PS_AllowSwitchingToDirectorModeDesc>
+    <PS_SprintFoodDrainMultiplier>Sprint food drain multiplier: {0}</PS_SprintFoodDrainMultiplier>
+    <PS_SprintSleepDrainMultiplier>Sprint sleep drain multiplier: {0}</PS_SprintSleepDrainMultiplier>
+    <PS_SeekAtWill>Passively seek</PS_SeekAtWill>
+    <PS_SeekAtWillDesc>Automatically seek and attack enemies within range. Not available while drafted.</PS_SeekAtWillDesc>
+    <PS_SeekAtWillDraftedReason>Seek at will is not available while drafted. Draft mode is for manual control only.</PS_SeekAtWillDraftedReason>
+    <PS_InhabitNewCharacter_Desc>Play as somebody else in your game. This will send you back into director mode, where you can click a new character and choose to permanently embody them.</PS_InhabitNewCharacter_Desc>
+    <PS_ContinueDynamicMode_Desc>Continue your game in total freedom, where you can swap between any of your characters or director mode at will.</PS_ContinueDynamicMode_Desc>
+    <PS_ContinueSwapMode_Desc>Continue your game from the perspective of your characters, freely swapping between them.</PS_ContinueSwapMode_Desc>
+    <PS_ContinueDirectorMode_Desc>Continue your game from an omniscient point of view, directing and managing your characters.</PS_ContinueDirectorMode_Desc>
+    <PS_AbilityCancelled>{0} cancelled due to movement.</PS_AbilityCancelled>
+    <PS_VehicleNoSeat>{0} has no free seat.</PS_VehicleNoSeat>
+    <PS_StorageFull>{0} cannot be deposited as the storage is full.</PS_StorageFull>
+    <PS_SaveAndEndRun>Save and end run</PS_SaveAndEndRun>
+    <PS_BedForPrisonersOnly>This bed is for prisoners only.</PS_BedForPrisonersOnly>
+    <PS_BedForSlavesOnly>This bed is for slaves only.</PS_BedForSlavesOnly>
+    <PS_BedForColonistsOnly>This bed is for colonists only.</PS_BedForColonistsOnly>
+    <PS_EatingFood>Eating {0}</PS_EatingFood>
+    <PS_DoingRecreation>You are {0}</PS_DoingRecreation>
+    <PS_NoRecreationAvailable>No recreation available</PS_NoRecreationAvailable>
+    <PS_ShellLoaded>Loaded {0}</PS_ShellLoaded>
+    <PS_HoldToFire>Hold to fire</PS_HoldToFire>
+    <PS_HoldToFireDesc>Holding the left mouse button while drafted will continuously fire your weapon without disabling cooldowns.</PS_HoldToFireDesc>
+    <PS_CameraEasing>Enable camera easing</PS_CameraEasing>
+    <PS_CameraEasingDesc>Smoothly interpolates the camera toward your character. Disable if you experience motion sickness.</PS_CameraEasingDesc>
+    <PS_RequireHeldClickForJobs>Require held click for some jobs (cut, mine, etc)</PS_RequireHeldClickForJobs>
+    <PS_RequireHeldClickForJobsDesc>You must hold the left mouse button to continue jobs like mining or harvesting. Disable for accessibility.</PS_RequireHeldClickForJobsDesc>
+    <PS_DisableDoubleClickEquip>Disable double-click to equip</PS_DisableDoubleClickEquip>
+    <PS_DisableDoubleClickEquipDesc>Double-clicking a destination while carrying a weapon or apparel will no longer wear or equip it instead of dropping it.</PS_DisableDoubleClickEquipDesc>
+    <PS_DisableDoubleClickEat>Disable double-click to eat</PS_DisableDoubleClickEat>
+    <PS_DisableDoubleClickEatDesc>Double-clicking a destination while carrying food will no longer eat it instead of dropping it.</PS_DisableDoubleClickEatDesc>
+    <PS_WorkSpeedMultiplier>Work speed multiplier: {0}</PS_WorkSpeedMultiplier>
+    <PS_StatPart_AvatarWorkSpeed>Direct control work speed</PS_StatPart_AvatarWorkSpeed>
+    <PS_FullyRested>You are fully rested.</PS_FullyRested>
+    <PS_NeedRanOut>Your {1} need has hit bottom.</PS_NeedRanOut>
+    <PS_NeedRanOut_Food>You are starving.</PS_NeedRanOut_Food>
+    <PS_NeedRanOut_Rest>You need to rest.</PS_NeedRanOut_Rest>
+    <PS_NeedRanOut_Mood>You are having a mental break.</PS_NeedRanOut_Mood>
+    <PS_NeedRanOut_Comfort>You are feeling very uncomfortable.</PS_NeedRanOut_Comfort>
+    <PS_NeedRanOut_Joy>You feel very bored.</PS_NeedRanOut_Joy>
+    <PS_CannotDropOnBlueprint>Cannot drop here: blueprint does not need this material.</PS_CannotDropOnBlueprint>
+    <PS_Kidnapped>{PAWN_nameDef} has been kidnapped.</PS_Kidnapped>
+    <PS_LostToFaction>{PAWN_nameDef} is no longer under your control.</PS_LostToFaction>
+    <PS_CannotSprintExhausted>You are too exhausted to sprint.</PS_CannotSprintExhausted>
+    <PS_HoldingPlatformOccupied>This holding platform is already occupied.</PS_HoldingPlatformOccupied>
+    <PS_CannotCaptureEntity>This entity cannot be captured to a holding platform.</PS_CannotCaptureEntity>
+    <PS_StartFishing>Start fishing</PS_StartFishing>
+    <PS_FishingNeedsResearch>requires {0}</PS_FishingNeedsResearch>
+    <PS_FishingIncapable>incapable of fishing</PS_FishingIncapable>
+    <PS_MineCursor>Mine cursor</PS_MineCursor>
+    <PS_MineCursorDesc>Swaps the cursor to a pickaxe when hovering over rock or a wall your character could mine.</PS_MineCursorDesc>
+    <PS_SmoothCursor>Smooth cursor</PS_SmoothCursor>
+    <PS_SmoothCursorDesc>Show a cursor when hovering a wall marked for smoothing that your character could smooth right now. Takes priority over the mine cursor on that wall. Only shows when Construction is assigned to your character.</PS_SmoothCursorDesc>
+    <PS_ChunkWorkoutLift>Lift {0}</PS_ChunkWorkoutLift>
+    <PS_ChunkWorkoutPress>Overhead press {0}</PS_ChunkWorkoutPress>
+    <PS_ChunkWorkoutSquat>Squat with {0}</PS_ChunkWorkoutSquat>
+    <PS_ChunkWorkoutTooTired>too tired</PS_ChunkWorkoutTooTired>
+    <PS_ChunkWorkoutExhausted>already worked out enough</PS_ChunkWorkoutExhausted>
+    <PS_ResetToDefault>Reset to default...</PS_ResetToDefault>
+    <PS_ResetThisTab>Reset {0} tab</PS_ResetThisTab>
+    <PS_ResetAll>Reset all settings</PS_ResetAll>
+    <PS_ResetAllConfirm>Reset every Perspective Shift setting back to its default value?</PS_ResetAllConfirm>
+    <PS_TabCamera>Camera</PS_TabCamera>
+    <PS_TabInteraction>Interaction</PS_TabInteraction>
+    <PS_TabCursors>Cursors</PS_TabCursors>
+    <PS_TabMovement>Movement</PS_TabMovement>
+    <PS_TabInterface>Interface</PS_TabInterface>
+    <PS_TabGameplay>Gameplay</PS_TabGameplay>
+    <PS_BuildCursor>Build cursor</PS_BuildCursor>
+    <PS_BuildCursorDesc>Swaps the cursor to a hammer when hovering over a construction frame that has all of its materials.</PS_BuildCursorDesc>
+    <PS_ChopCursor>Chop cursor</PS_ChopCursor>
+    <PS_ChopCursorDesc>Swaps the cursor to an axe when hovering over a tree your character could chop.</PS_ChopCursorDesc>
+    <PS_HarvestCursor>Harvest cursor</PS_HarvestCursor>
+    <PS_HarvestCursorDesc>Swaps the cursor to a sickle when hovering over a plant your character could harvest.</PS_HarvestCursorDesc>
+    <PS_CutCursor>Cut cursor</PS_CutCursor>
+    <PS_CutCursorDesc>Show a scythe cursor when holding left click would cut a plant marked for cutting.</PS_CutCursorDesc>
+    <PS_PlantCursor>Plant cursor</PS_PlantCursor>
+    <PS_PlantCursorDesc>Show a cursor when hovering a growing zone, hydroponics basin or plant pot cell your character could sow right now. Only shows when Growing is assigned to your character.</PS_PlantCursorDesc>
+    <PS_PlowCursor>Plow cursor</PS_PlowCursor>
+    <PS_PlowCursorDesc>Show a cursor when hovering snow or sand inside the snow/sand clear area that your character could clear right now. Only shows when Cleaning is assigned to your character.</PS_PlowCursorDesc>
+    <PS_TraverseCursor>Traverse cursor</PS_TraverseCursor>
+    <PS_TraverseCursorDesc>Show a cursor when hovering stairs, ladders or an elevator the avatar can use to change level. Requires As above, So below II.</PS_TraverseCursorDesc>
+    <PS_ReloadCursors>Reload cursors</PS_ReloadCursors>
+    <PS_ReloadCursorsDesc>Show an arrow, ammo or charge cursor when hovering a resupply building that can reload the avatar's equipped weapon. Requires Progression: Ammunition.</PS_ReloadCursorsDesc>
+    <PS_OpenCursor>Open cursor</PS_OpenCursor>
+    <PS_OpenCursorDesc>Show a cursor when hovering something the avatar can open, such as a crate, a casket or a filled grave.</PS_OpenCursorDesc>
+    <PS_LaunchCursor>Launch cursor</PS_LaunchCursor>
+    <PS_LaunchCursorDesc>Swaps the cursor when hovering over a pilot console your character could launch the gravship from. Hidden while the gravship cannot launch, for example without fuel or with blocked thrusters.</PS_LaunchCursorDesc>
+    <PS_SleepCursor>Sleep cursor</PS_SleepCursor>
+    <PS_SleepCursorDesc>Swaps the cursor when hovering over a bed your character could sleep in. Hidden while you are already resting.</PS_SleepCursorDesc>
+    <PS_RecreationCursor>Recreation cursor</PS_RecreationCursor>
+    <PS_RecreationCursorDesc>Show a cursor when hovering a recreation building the avatar can use, like a chess or billiards table. Watched buildings such as a television show it while the avatar stands somewhere it can watch from.</PS_RecreationCursorDesc>
+    <PS_ResearchCursor>Research cursor</PS_ResearchCursor>
+    <PS_ResearchCursorDesc>Swaps the cursor when hovering over a research bench your character could work at. Hidden while you are already researching.</PS_ResearchCursorDesc>
+    <PS_CookCursor>Cook cursor</PS_CookCursor>
+    <PS_CookCursorDesc>Show a cursor when hovering a stove or campfire where clicking would start cooking. Only shows when a cooking bill is ready, its ingredients are within reach, and Cooking is assigned to your character. While carrying an ingredient, it also shows where clicking would drop it and start cooking.</PS_CookCursorDesc>
+    <PS_ButcherCursor>Butcher cursor</PS_ButcherCursor>
+    <PS_ButcherCursorDesc>Show a cursor when hovering a butcher table or spot where clicking would start butchering. Only shows when a butchering bill is ready, a corpse is within reach, and Cooking is assigned to your character. While carrying a corpse, it also shows where clicking would drop it and start butchering.</PS_ButcherCursorDesc>
+    <PS_StonecuttingCursor>Stonecutting cursor</PS_StonecuttingCursor>
+    <PS_StonecuttingCursorDesc>Show a cursor when hovering a stonecutter's table where clicking would start cutting stone blocks. Only shows when a stonecutting bill is ready, a stone chunk is within reach, and Crafting is assigned to your character. While carrying a stone chunk, it also shows where clicking would drop it and start cutting.</PS_StonecuttingCursorDesc>
+    <PS_BrewCursor>Brew cursor</PS_BrewCursor>
+    <PS_BrewCursorDesc>Show a cursor when hovering a brewery where clicking would start brewing. Only shows when a brewing bill is ready, its ingredients are within reach, and Cooking is assigned to your character. While carrying an ingredient, it also shows where clicking would drop it and start brewing.</PS_BrewCursorDesc>
+    <PS_SmeltCursor>Smelt cursor</PS_SmeltCursor>
+    <PS_SmeltCursorDesc>Show a cursor when hovering a smelter where clicking would start smelting. Only shows when a smelting bill is ready, something to smelt is within reach, and Crafting is assigned to your character. While carrying something to smelt, it also shows where clicking would drop it and start smelting.</PS_SmeltCursorDesc>
+    <PS_TailorCursor>Tailor cursor</PS_TailorCursor>
+    <PS_TailorCursorDesc>Show a cursor when hovering a tailoring bench where clicking would start tailoring. Only shows when a tailoring bill is ready, its materials are within reach, and Tailoring is assigned to your character. While carrying materials, it also shows where clicking would drop them and start tailoring.</PS_TailorCursorDesc>
+    <PS_TameCursor>Tame cursor</PS_TameCursor>
+    <PS_TameCursorDesc>Show a cursor when hovering an animal marked for taming that your character could tame right now. Only shows when Handling is assigned to your character and suitable food is on them or within reach.</PS_TameCursorDesc>
+    <PS_SlaughterCursor>Slaughter cursor</PS_SlaughterCursor>
+    <PS_SlaughterCursorDesc>Show a cursor when hovering an animal marked for slaughter that your character could slaughter right now. Only shows when Handling is assigned to your character.</PS_SlaughterCursorDesc>
+    <PS_ReleaseToWildCursor>Release to wild cursor</PS_ReleaseToWildCursor>
+    <PS_ReleaseToWildCursorDesc>Show a cursor when hovering an animal marked for release that your character could release to the wild right now. Only shows when Handling is assigned to your character.</PS_ReleaseToWildCursorDesc>
+    <PS_RoofCursor>Roof cursor</PS_RoofCursor>
+    <PS_RoofCursorDesc>Swaps the cursor when hovering over a cell marked for roofing that your character could roof.</PS_RoofCursorDesc>
+    <PS_FishingMinigame>Fishing minigame</PS_FishingMinigame>
+    <PS_FishingMinigameDesc>Replaces fishing zones with a hands-on minigame. Right-click any fishable water as your character to cast a line, wait for a bite, then reel it in. While this is on, the inhabited pawn no longer can automatically fish.</PS_FishingMinigameDesc>
+    <PS_FishingMinigameTitle>Reel in</PS_FishingMinigameTitle>
+    <PS_FishingHit>HIT!</PS_FishingHit>
+    <PS_FishingLanded>Caught!</PS_FishingLanded>
+    <PS_FishingReelHint>Hold left click</PS_FishingReelHint>
+    <PS_FishingEscaped>It got away.</PS_FishingEscaped>
+    <PS_FishingEscapedMessage>The catch slipped off the line.</PS_FishingEscapedMessage>
+    <PS_FishingCaught>Caught {0}.</PS_FishingCaught>
+    <PS_FishingNothingBiting>Nothing is biting here.</PS_FishingNothingBiting>
+</LanguageData>

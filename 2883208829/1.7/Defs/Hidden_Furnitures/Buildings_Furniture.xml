@@ -1,0 +1,741 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+  <ThingDef Name="RHCorpo_FurnitureBase" ParentName="BuildingBase" Abstract="True">
+    <!--<designationCategory>Furniture</designationCategory>-->
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+  </ThingDef>
+  
+  <ThingDef Name="RHCorpo_FurnitureWithQualityBase" ParentName="RHCorpo_FurnitureBase" Abstract="True">
+    <comps>
+      <li>
+        <compClass>CompQuality</compClass>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef Name="RHCorpo_ArtableFurnitureBase" ParentName="RHCorpo_FurnitureBase" Abstract="True">
+    <comps>
+      <li Class="CompProperties_Art">
+        <nameMaker>NamerArtFurniture</nameMaker>
+        <descriptionMaker>ArtDescription_Furniture</descriptionMaker>
+        <minQualityForArtistic>Excellent</minQualityForArtistic>
+      </li>
+    </comps>
+    <inspectorTabs>
+      <li>ITab_Art</li>
+    </inspectorTabs>
+  </ThingDef>
+
+  <ThingDef Name="RHCorpo_ArtableFurnitureRegardlessOfQualityBase" ParentName="RHCorpo_FurnitureBase" Abstract="True">
+    <comps>
+      <li Class="CompProperties_Art">
+        <nameMaker>NamerArtFurniture</nameMaker>
+        <descriptionMaker>ArtDescription_Furniture</descriptionMaker>
+        <minQualityForArtistic>Awful</minQualityForArtistic>
+      </li>
+    </comps>
+    <inspectorTabs>
+      <li>ITab_Art</li>
+    </inspectorTabs>
+  </ThingDef>
+  
+  <!-- VOID-o-metric power cell -->
+  
+    <ThingDef ParentName="BuildingBase">
+    <defName>RH_VOIDPowerCell</defName>
+    <label>Voidtech power cell</label>
+    <description>Generates infinite energy. This technology is developed by intergalactic aerospace and bionics manufacturing giant Voidtech. This their re-production and re-design of vanometric power cells. It was the result of a 100 year chapter in research and seeking ways to replicate the technology for use of whoever can afford such a device. Scholars are still scratching their heads as to how Voidtech unlocked the answers to their questions.</description>
+    <graphicData>
+      <texPath>Things/Building/Special/Power_Cell</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.1, 2.1)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <passability>PassThroughOnly</passability>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <canOverlapZones>false</canOverlapZones>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>100000</MarketValue>
+      <MaxHitPoints>250</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Mass>20</Mass>
+    </statBases>
+    <tickerType>Normal</tickerType>
+    <size>(1, 2)</size>
+	<!--<designationCategory>Power</designationCategory>  FOR MODDING BASES ONLY -->
+    <costList>
+      <Steel>25</Steel>
+      <Plasteel>100</Plasteel>
+      <ComponentSpacer>50</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerPlant</compClass>
+        <basePowerConsumption>-1000</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(156, 64, 255)</glowColor>
+      </li>
+    </comps>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <tradeability>Sellable</tradeability>
+    <tradeTags>
+      <li>ExoticBuilding</li>
+    </tradeTags>
+  </ThingDef>
+
+
+  <!--============================== Corpo stuff ==============================-->
+
+
+  <ThingDef ParentName="RHCorpo_FurnitureWithQualityBase">
+    <defName>RH_Corpo_Armchair</defName>
+    <label>corpo armchair</label>
+    <description>A large, soft, comfy modern seat. Great for relaxation. Can be used at tables, work stations, and elsewhere.</description>
+    <graphicData>
+      <texPath>Things/Building/Corpo_Furniture/Corporate_Chair</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(1.5,1.5)</drawSize>
+      <damageData>
+        <rectN>(0,0,1,0.703125)</rectN>
+        <rectS>(0.09375,0,0.84375,1)</rectS>
+        <rectE>(0,0,0.84375,0.625)</rectE>
+        <rectW>(0.15625,0,0.84375,0.625)</rectW>
+      </damageData>
+      <shadowData>
+        <volume>(0.3, 0.33, 0.3)</volume>
+      </shadowData>
+    </graphicData>
+	<!--<designationCategory>Furniture</designationCategory>-->
+    <uiIconScale>0.9</uiIconScale>
+    <altitudeLayer>Building</altitudeLayer>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>14000</WorkToBuild>
+      <Mass>16</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>4</Beauty>
+      <Comfort>0.8</Comfort>
+    </statBases>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <costStuffCount>110</costStuffCount>
+    <pathCost>30</pathCost>
+    <fillPercent>0.40</fillPercent>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <building>
+      <isSittable>true</isSittable>
+      <destroySound>BuildingDestroyed_Soft_Small</destroySound>
+    </building>
+  </ThingDef>
+
+
+
+
+  <!-- Table base -->
+  <ThingDef Abstract="True" ParentName="RHCorpo_FurnitureWithQualityBase" Name="RHCorpo_TableBase">
+    <description>People eat off tables when chairs are placed facing them.</description>
+    <thingClass>Building</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <castEdgeShadows>true</castEdgeShadows>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <canOverlapZones>false</canOverlapZones>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+    <staticSunShadowHeight>0.20</staticSunShadowHeight>
+    <surfaceType>Eat</surfaceType>
+	<!--<designationCategory>Furniture</designationCategory>-->
+  </ThingDef>
+
+  <ThingDef Abstract="True" ParentName="RHCorpo_TableBase" Name="RHCorpo_TableGatherSpotBase">
+    <comps>
+      <li>
+        <compClass>CompGatherSpot</compClass>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RHCorpo_TableGatherSpotBase">
+    <defName>RH_Corpo_Table1x2c</defName>
+    <label>corpo table (1x2)</label>
+    <graphicData>
+      <texPath>Things/Building/Corpo_Furniture/table1x2</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(1.5,2.25)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <uiIconScale>0.8</uiIconScale>
+    <statBases>
+      <MaxHitPoints>75</MaxHitPoints>
+      <WorkToBuild>750</WorkToBuild>
+      <Mass>5</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>0.5</Beauty>
+    </statBases>
+    <size>(1,2)</size>
+    <costStuffCount>28</costStuffCount>
+  </ThingDef>  
+  
+  <ThingDef ParentName="RHCorpo_TableGatherSpotBase">
+    <defName>RH_Corpo_Desk1x2c</defName>
+    <label>corpo desk (1x2)</label>
+    <graphicData>
+      <texPath>Things/Building/Corpo_Furniture/Desk</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(1.5,2.25)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <uiIconScale>0.8</uiIconScale>
+    <statBases>
+      <MaxHitPoints>75</MaxHitPoints>
+      <WorkToBuild>750</WorkToBuild>
+      <Mass>5</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>0.5</Beauty>
+    </statBases>
+    <size>(1,2)</size>
+    <costStuffCount>28</costStuffCount>
+  </ThingDef>
+
+  <!--<ThingDef ParentName="RHCorpo_TableGatherSpotBase">
+    <defName>RH_Corpo_Table2x2c</defName>
+    <label>table (2x2)</label>
+    <graphicData>
+      <texPath>Things/Building/Corpo_Furniture/Table2x2</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(4,4)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <uiIconScale>0.8</uiIconScale>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>1500</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <size>(2,2)</size>
+    <costStuffCount>50</costStuffCount>
+    <rotatable>false</rotatable>
+  </ThingDef>-->
+
+  <ThingDef ParentName="RHCorpo_TableGatherSpotBase">
+    <defName>RH_Corpo_Table2x4c</defName>
+    <label>corpo table (2x4)</label>
+    <graphicData>
+      <texPath>Things/Building/Corpo_Furniture/Table2x4</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(3,4.2)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Mass>20</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <size>(2,4)</size>
+    <costStuffCount>95</costStuffCount>
+    <building>
+      <buildingSizeCategory>Medium</buildingSizeCategory>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="RHCorpo_TableGatherSpotBase">
+    <defName>RH_Corpo_Table1x1c</defName>
+    <label>corpo table (1x1)</label>
+    <graphicData>
+      <texPath>Things/Building/Corpo_Furniture/table1x1</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(1.2,1.2)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <uiIconScale>0.9</uiIconScale>
+    <statBases>
+      <MaxHitPoints>175</MaxHitPoints>
+      <WorkToBuild>3300</WorkToBuild>
+      <Mass>2</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <size>(1,1)</size>
+    <costStuffCount>100</costStuffCount>
+    <rotatable>false</rotatable>
+    <building>
+      <buildingSizeCategory>Medium</buildingSizeCategory>
+    </building>
+  </ThingDef>
+
+  <!-- ======================== Lighting ======================= -->
+
+
+  <ThingDef Abstract="True" Name="RHCorpo_LampBase" ParentName="BuildingBase">
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <selectable>true</selectable>
+    <fillPercent>0.20</fillPercent>
+    <pathCost>14</pathCost>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+    <!--<designationCategory>Furniture</designationCategory>-->
+    <rotatable>false</rotatable>
+    <uiIconOffset>(0, 0.03)</uiIconOffset>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.3, 0.6, 0.3)</volume>
+        <offset>(0,0,-0.1)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+      <Flammability>1.0</Flammability>
+    </statBases>
+    <researchPrerequisites>
+      <li>Electricity</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef Abstract="True" Name="RHCorpo_StandingLampBase" ParentName="LampBase">
+    <graphicData>
+      <texPath>Things/Building/Corpo_Furniture/ModernLamp</texPath>
+	  <drawSize>(2,1.5)</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>25</Steel>
+    </costList>
+    <statBases>
+      <Mass>2</Mass>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>25</basePowerConsumption>
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <!-- Lamp Designator -->
+  
+  <DesignatorDropdownGroupDef>
+    <defName>RHCorpo_StandingLampColored</defName>
+    <label>fine carpet</label>
+  </DesignatorDropdownGroupDef>
+  
+  <!-- -->
+  
+  <ThingDef ParentName="RHCorpo_StandingLampBase" >
+    <defName>RH_Corpo_StandingLamp</defName>
+    <label>corpo lamp</label>
+    <description>An electrical standing lamp that lights an area. People need light to move and work at full speed.</description>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>15</glowRadius>
+        <glowColor>(217,217,208,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RHCorpo_StandingLampBase">
+    <defName>RH_Corpo_StandingLamp_Red</defName>
+    <label>corpo lamp (red)</label>
+    <description>A standing lamp that lights an area in red.</description>
+    <designatorDropdown>RHCorpo_StandingLampColored</designatorDropdown>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>15</glowRadius>
+        <glowColor>(217,80,80,0)</glowColor>
+      </li>
+    </comps>
+    <researchPrerequisites Inherit="False">
+      <li>ColoredLights</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="RHCorpo_StandingLampBase">
+    <defName>RH_Corpo_StandingLamp_Green</defName>
+    <label>corpo lamp (green)</label>
+    <description>A standing lamp that lights an area in green.</description>
+    <designatorDropdown>RHCorpo_StandingLampColored</designatorDropdown>
+    <comps>   
+      <li Class="CompProperties_Glower">
+        <glowRadius>15</glowRadius>
+        <glowColor>(80,217,80,0)</glowColor>
+      </li>
+    </comps>
+    <researchPrerequisites Inherit="False">
+      <li>ColoredLights</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="RHCorpo_StandingLampBase">
+    <defName>RH_Corpo_StandingLamp_Blue</defName>
+    <label>corpo lamp (blue)</label>
+    <description>A standing lamp that lights an area in blue.</description>
+    <designatorDropdown>RHCorpo_StandingLampColored</designatorDropdown>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>15</glowRadius>
+        <glowColor>(80,80,217,0)</glowColor>
+      </li>
+    </comps>
+    <researchPrerequisites Inherit="False">
+      <li>ColoredLights</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!--============================== Drapes, Royalty stuff ==============================-->
+  
+    <ThingDef ParentName="RHCorpo_FurnitureBase">
+    <defName>RH_Corpo_Drape</defName>
+    <label>corpo drape</label>
+    <description>A decorative sheet hanging from a vertical wooden frame. Appropriate for corporate rooms.</description>
+    <!--<designationCategory>Furniture</designationCategory>-->
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.40</fillPercent>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2000</WorkToBuild>
+      <Mass>15</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>7.5</Beauty>
+    </statBases>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>150</costStuffCount>
+    <costList>
+      <WoodLog>50</WoodLog>
+    </costList>
+    <canOverlapZones>true</canOverlapZones>
+    <pathCost>14</pathCost>
+    <rotatable>true</rotatable>
+    <size>(2,1)</size>
+    <uiIconOffset>(0, 0.15)</uiIconOffset>
+    <filthLeaving>Filth_Trash</filthLeaving>
+    <building>
+      <destroySound>BuildingDestroyed_Soft_Medium</destroySound>
+      <destroyShakeAmount>0</destroyShakeAmount>
+    </building>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <graphicData>
+      <drawSize>(5.8,7.8)</drawSize>
+      <texPath>Things/Building/Corpo_Furniture/Drape</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <shadowData>
+        <volume>(2,0.5,0.3)</volume>
+        <offset>(0,0,-0.2</offset>
+      </shadowData>
+      <damageData>
+        <rectN>(0.1, 0.1, 1.8, 1.5)</rectN>
+        <rectS>(0.1, 0.1, 1.8, 1.5)</rectS>
+        <rectE>(0.25, 0.5, 0.5, 1.5)</rectE>
+        <rectW>(0.25, 0.5, 0.5, 1.5)</rectW>
+      </damageData>
+    </graphicData>
+  </ThingDef>
+  
+    <!--============================== Boards, Royalty stuff ==============================-->
+  
+    <ThingDef ParentName="RHCorpo_FurnitureBase">
+    <defName>RH_Corpo_Whiteboard_A</defName>
+    <label>meeting whiteboard (graphs)</label>
+    <description>A decorative board hanging from a vertical wooden frame. Appropriate for corporate rooms.</description>
+    <!--<designationCategory>Furniture</designationCategory>-->
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+	<defaultPlacingRot>South</defaultPlacingRot>
+    <fillPercent>0.40</fillPercent>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2000</WorkToBuild>
+      <Mass>15</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>30.9</Beauty>
+    </statBases>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>100</costStuffCount>
+    <costList>
+      <WoodLog>50</WoodLog>
+    </costList>
+    <canOverlapZones>true</canOverlapZones>
+    <pathCost>14</pathCost>
+    <rotatable>true</rotatable>
+    <size>(2,1)</size>
+    <uiIconOffset>(0, 0.15)</uiIconOffset>
+    <filthLeaving>Filth_Trash</filthLeaving>
+    <building>
+      <destroySound>BuildingDestroyed_Soft_Medium</destroySound>
+      <destroyShakeAmount>0</destroyShakeAmount>
+    </building>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <graphicData>
+      <drawSize>(6,6)</drawSize>
+      <texPath>Things/Building/Corpo_Furniture/Whiteboard</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <shadowData>
+        <volume>(2,0.5,0.3)</volume>
+        <offset>(0,0,-0.2</offset>
+      </shadowData>
+      <damageData>
+        <rectN>(0.1, 0.1, 1.8, 1.5)</rectN>
+        <rectS>(0.1, 0.1, 1.8, 1.5)</rectS>
+        <rectE>(0.25, 0.5, 0.5, 1.5)</rectE>
+        <rectW>(0.25, 0.5, 0.5, 1.5)</rectW>
+      </damageData>
+    </graphicData>
+  </ThingDef>
+  
+  
+      <ThingDef ParentName="RHCorpo_FurnitureBase">
+    <defName>RH_Corpo_Whiteboard_B</defName>
+    <label>meeting whiteboard (charts)</label>
+   <description>A decorative board hanging from a vertical wooden frame. Appropriate for corporate rooms.</description>
+     <!--<designationCategory>Furniture</designationCategory>-->
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+	<defaultPlacingRot>South</defaultPlacingRot>
+    <fillPercent>0.40</fillPercent>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2000</WorkToBuild>
+      <Mass>15</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>30.9</Beauty>
+    </statBases>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>100</costStuffCount>
+    <costList>
+      <WoodLog>50</WoodLog>
+    </costList>
+    <canOverlapZones>true</canOverlapZones>
+    <pathCost>14</pathCost>
+    <rotatable>true</rotatable>
+    <size>(2,1)</size>
+    <uiIconOffset>(0, 0.15)</uiIconOffset>
+    <filthLeaving>Filth_Trash</filthLeaving>
+    <building>
+      <destroySound>BuildingDestroyed_Soft_Medium</destroySound>
+      <destroyShakeAmount>0</destroyShakeAmount>
+    </building>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <graphicData>
+      <drawSize>(6,6)</drawSize>
+      <texPath>Things/Building/Corpo_Furniture/Whiteboard2</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <shadowData>
+        <volume>(2,0.5,0.3)</volume>
+        <offset>(0,0,-0.2</offset>
+      </shadowData>
+      <damageData>
+        <rectN>(0.1, 0.1, 1.8, 1.5)</rectN>
+        <rectS>(0.1, 0.1, 1.8, 1.5)</rectS>
+        <rectE>(0.25, 0.5, 0.5, 1.5)</rectE>
+        <rectW>(0.25, 0.5, 0.5, 1.5)</rectW>
+      </damageData>
+    </graphicData>
+  </ThingDef>
+  
+  
+  <!---->
+
+  <ThingDef ParentName="RHCorpo_FurnitureBase">
+    <defName>RH_Corpo_Brazier</defName>
+    <label>corpo brazier</label>
+    <description>A square-shaped furnishing used to hold a fire. Will light the surroundings and create heat.</description>
+    <category>Building</category>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <fillPercent>0.15</fillPercent>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>100</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>15</Mass>
+      <MeditationFocusStrength>0.0</MeditationFocusStrength>
+    </statBases>
+    <selectable>true</selectable>
+    <!--<designationCategory>Furniture</designationCategory>-->
+    <uiIconOffset>(0, -0.04)</uiIconOffset>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>50</costStuffCount>
+    <placeWorkers>
+      <li>PlaceWorker_Heater</li>
+      <li>PlaceWorker_MeditationOffsetBuildingsNear</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <comps>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>1.75</fuelConsumptionRate>
+        <fuelCapacity>30.0</fuelCapacity>
+        <fuelConsumptionPerTickInRain>0.0006</fuelConsumptionPerTickInRain>
+        <fuelFilter>
+          <thingDefs>
+            <li>WoodLog</li>
+          </thingDefs>
+        </fuelFilter>
+        <initialFuelPercent>0</initialFuelPercent>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>10</glowRadius>
+        <glowColor>(252,187,113,0)</glowColor>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>3.5</heatPerSecond>
+        <heatPushMaxTemperature>23</heatPushMaxTemperature>
+      </li>
+      <li Class="CompProperties_FireOverlay">
+        <fireSize>1</fireSize>
+        <offset>(0,0,0.18)</offset>
+      </li>
+      <li Class="CompProperties_MeditationFocus">
+        <statDef>MeditationFocusStrength</statDef>
+        <focusTypes><li>Flame</li></focusTypes>
+        <offsets>
+          <li Class="FocusStrengthOffset_Lit">
+            <offset>0.15</offset>
+          </li>
+          <li Class="FocusStrengthOffset_BuildingDefsLit">
+            <defs>
+              <li>Campfire</li>
+              <li>TorchLamp</li>
+              <!--<li>Brazier</li>-->
+            </defs>
+            <offsetPerBuilding>0.02</offsetPerBuilding>
+            <radius>9.9</radius>
+            <maxBuildings>8</maxBuildings>
+            <explanationKey>MeditationFocusPerFlame</explanationKey>
+            <explanationKeyAbstract>MeditationFocusPerFlameAbstract</explanationKeyAbstract>
+          </li>
+        </offsets>
+      </li>
+    </comps>
+    <canOverlapZones>false</canOverlapZones>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <rotatable>false</rotatable>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <graphicData> <!-- art+to -->
+      <texPath>Things/Building/Corpo_Furniture/Brazier</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <drawSize>(1.5, 1.5)</drawSize>
+      <shaderType>CutoutComplex</shaderType>
+      <shadowData>
+        <volume>(0.55, 0.35, 0.3)</volume>
+        <offset>(0, 0, -0.28)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.3,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+  </ThingDef>
+
+
+</Defs>

@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+	<!-- ==================================== VOID Reactive =====================================-->
+
+	<ThingDef Name="RH_VOIDReactiveBase" ParentName="ApparelBase" Abstract="True">
+		<techLevel>Spacer</techLevel>
+		<!--<recipeMaker>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>PoweredArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+    </recipeMaker>-->
+		<graphicData>
+			<texPath>Things/Apparel/Display/VoidArmor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<generateCommonality>2</generateCommonality>
+		<statBases>
+			<WorkToMake>70000</WorkToMake>
+			<MarketValue>5000</MarketValue>
+			<MaxHitPoints>420</MaxHitPoints>
+			<Mass>8</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>1.25</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+			<ArmorRating_Heat>1.5</ArmorRating_Heat>
+			<Insulation_Cold>60</Insulation_Cold>
+			<Insulation_Heat>60</Insulation_Heat>	  
+			<EquipDelay>14</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>0.5</MoveSpeed>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">0.75</HypoxiaResistance>
+            <DecompressionResistance MayRequire="kentington.saveourship2">0.75</DecompressionResistance>
+            <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">4</VacuumSpeedMultiplier>
+		</equippedStatOffsets>
+		<thingCategories>
+			<li>DF_Armor</li>
+		</thingCategories>
+		<tradeTags>
+			<li>HiTechArmor</li>
+		</tradeTags>
+		<costList>
+			<ComponentSpacer>20</ComponentSpacer>
+			<Plasteel>120</Plasteel>
+			<Uranium>20</Uranium>
+		</costList>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Armor/VoidArmor/VoidArmor</wornGraphicPath>
+			<layers>
+				<li>Middle</li>
+				<!--<li>Shell</li>-->
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+			<careIfWornByCorpse>false</careIfWornByCorpse>
+			<useWornGraphicMask>true</useWornGraphicMask>
+		</apparel>
+		<colorGenerator Class="ColorGenerator_Options">
+			<options>
+				<li>
+					<weight>10</weight>
+					<only>(0.33,0.33,0.33)</only>
+				</li>
+				<li>
+					<weight>10</weight>
+					<only>(0.65,0.65,0.65)</only>
+				</li>
+				<li>
+					<weight>6</weight>
+					<min>(0.3,0.3,0.3)</min>
+					<max>(0.5,0.5,0.5)</max>
+				</li>
+				<li>
+					<weight>10</weight>
+					<only>(0.9,0.9,0.9)</only>
+				</li>
+			</options>
+		</colorGenerator>
+		<thingSetMakerTags>
+			<li>RewardStandardHighFreq</li>
+		</thingSetMakerTags>
+	</ThingDef>
+
+	<ThingDef ParentName="RH_VOIDReactiveBase">
+		<defName>RHApparel_VOIDReactive_PowerArmor</defName>
+		<label>V.O.I.D. reactive</label>
+		<description>An ancient suit of powered armor. The V.O.I.D. Reactive was crafted by a worldhopper known only by AdminPwn. He was stranded in an earth like world in the midst of a Nerotonin-4 viral outbreak. Through the years he used his knowledge from his journeys through other worlds in order to aid survivors by advancing their technology significantly. Legend says he was the reason why the human race stood a chance in the self contained world of Fairview, where monstrosities beyond imagination lurked outside the inner city walls.</description>
+		<tickerType>Normal</tickerType>
+		<statBases>
+			<EnergyShieldRechargeRate>1.12</EnergyShieldRechargeRate>
+			<EnergyShieldEnergyMax>2.0</EnergyShieldEnergyMax>
+		</statBases>
+		<comps>
+			<li Class="CompProperties_Biocodable"/>
+			<li Class="CompProperties_Shield">
+				<compClass>RH_ShieldApparel.CompRangedShieldBelt</compClass>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+                <compClass>SaveOurShip2.CompEVA</compClass>
+            </li>
+		</comps>
+		<apparel>
+			<tags>
+				<li>RH_Armor_VOID</li>
+				<li>PrestigeCombatGear</li>
+				<!--<li>EVA</li>-->
+				<!-- Doesnt work, needs Middle and Shell layers occupied for the power armor. -->
+			</tags>
+		</apparel>
+	</ThingDef>
+
+
+	<!-- ==================================== VOID Guard =====================================-->
+
+	<ThingDef Name="RH_VengeanceGuardBase" ParentName="ApparelBase" Abstract="True">
+		<techLevel>Spacer</techLevel>
+		<!--<recipeMaker>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>PoweredArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+    </recipeMaker>-->
+		<graphicData>
+			<texPath>Things/Apparel/Display/VGuard</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<generateCommonality>2</generateCommonality>
+		<statBases>
+			<WorkToMake>90000</WorkToMake>
+			<MarketValue>25000</MarketValue>
+			<MaxHitPoints>500</MaxHitPoints>
+			<Mass>10</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>1.55</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+			<ArmorRating_Heat>1.5</ArmorRating_Heat>
+			<Insulation_Cold>60</Insulation_Cold>
+			<Insulation_Heat>80</Insulation_Heat>	  
+			<EquipDelay>14</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>0.25</MoveSpeed>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">0.75</HypoxiaResistance>
+            <DecompressionResistance MayRequire="kentington.saveourship2">0.75</DecompressionResistance>
+            <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">4</VacuumSpeedMultiplier>
+		</equippedStatOffsets>
+		<thingCategories>
+			<li>DF_Armor</li>
+		</thingCategories>
+		<tradeTags>
+			<li>HiTechArmor</li>
+		</tradeTags>
+		<costList>
+			<ComponentSpacer>25</ComponentSpacer>
+			<Plasteel>160</Plasteel>
+			<Uranium>20</Uranium>
+			<Synthread>50</Synthread>
+		</costList>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Armor/VengeanceGuard/VGuard</wornGraphicPath>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+			<careIfWornByCorpse>false</careIfWornByCorpse>
+			<useWornGraphicMask>true</useWornGraphicMask>
+		</apparel>
+		<colorGenerator Class="ColorGenerator_Options">
+			<options>
+				<li>
+					<weight>10</weight>
+					<only>(92, 76, 60)</only>
+				</li>
+				<li>
+					<weight>9</weight>
+					<only>(84, 28, 28)</only>
+				</li>				
+				<li>
+					<weight>8</weight>
+					<only>(32, 35, 69)</only>
+				</li>
+				<li>
+					<weight>7</weight>
+					<only>(237, 237, 237)</only>
+				</li>				
+				<li>
+					<weight>6</weight>
+					<only>(212, 152, 49)</only>
+				</li>				
+				<li>
+					<weight>5</weight>
+					<only>(50, 82, 50)</only>
+				</li>
+			</options>
+		</colorGenerator>
+		<thingSetMakerTags>
+			<li>RewardStandardHighFreq</li>
+		</thingSetMakerTags>
+	</ThingDef>
+
+	<ThingDef ParentName="RH_VengeanceGuardBase">
+		<defName>RHApparel_VengeanceGuard_PowerArmor</defName>
+		<label>Vengeance Guard</label>
+		<description>The Vengeance Guard. It was one of the last known reactive armours invented by a world class craftsman and infamous worldhopper known by the name of AdminPwn. The Vengeance Guard was a solution to a growing Devil Hound threat in an ancient world overrun by the Nerotonin-4 infected. Unfortunately, though it is capable of surviving hits, the same cannot be said for the wearer due to the sheer force of the creature's ferocious attacks.</description>
+		<tickerType>Normal</tickerType>
+		<apparel>
+			<tags>
+				<li>RH_Armor_VOID</li>
+				<li>RH_Armor_VG</li>
+				<li>PrestigeCombatGear</li>
+				<li>EVA</li>
+				<!-- Doesnt work, needs Middle and Shell layers occupied for the power armor. -->
+			</tags>
+		</apparel>
+		<statBases>
+			<EnergyShieldRechargeRate>0.8</EnergyShieldRechargeRate>
+			<EnergyShieldEnergyMax>3.0</EnergyShieldEnergyMax>
+		</statBases>
+		<comps>
+			<li Class="CompProperties_Biocodable"/>
+			<li Class="CompProperties_Shield">
+				<compClass>RH_ShieldApparel.CompRangedShieldBelt</compClass>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+                <compClass>SaveOurShip2.CompEVA</compClass>
+            </li>
+		</comps>
+		<!--<verbs>
+			<li>
+				<verbClass>VoidEvents.Verb_ShootApparelWeapon</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>RNBullet_LazerWrist_Shot</defaultProjectile>
+				<warmupTime>3</warmupTime>
+				<defaultCooldownTime>1</defaultCooldownTime>
+				<range>10</range>
+				<soundCast>RNShot_LazerWrist</soundCast>
+				<soundCastTail>GunTail_Light</soundCastTail>
+				<muzzleFlashScale>9</muzzleFlashScale>-->
+				<!--<targetParams>
+					<canTargetAnimals>true</canTargetAnimals>
+					<canTargetBuildings>true</canTargetBuildings>
+					<canTargetHumans>true</canTargetHumans>
+					<canTargetItems>false</canTargetItems>
+					<canTargetLocations>true</canTargetLocations>
+					<canTargetMechs>true</canTargetMechs>
+					<canTargetPawns>true</canTargetPawns>
+					<canTargetFires>false</canTargetFires>
+					<canTargetSelf>false</canTargetSelf>
+				</targetParams>
+			</li>
+		</verbs>-->
+	</ThingDef>
+
+</Defs>

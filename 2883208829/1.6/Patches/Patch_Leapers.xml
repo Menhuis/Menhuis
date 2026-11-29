@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- Leaper animation tweaks. The Black Leaper walks like a slow, heavy brute instead of springing, and both leapers squash and stretch much less. -->
+	<!-- Black Leaper: slow lumbering walk, no leap -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/gait</xpath>
+		<value><gait>Heave</gait></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/stride</xpath>
+		<value><stride>0.5</stride></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/bob</xpath>
+		<value><bob>0.04</bob></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/sway</xpath>
+		<value><sway>0.025</sway></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/roll</xpath>
+		<value><roll>3</roll></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/lurch</xpath>
+		<value><lurch>0.07</lurch></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/snap</xpath>
+		<value><snap>1.6</snap></value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]</xpath>
+		<value><limp>0.2</limp></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/squash</xpath>
+		<value><squash>0.05</squash></value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]</xpath>
+		<value><squish>0.35</squish></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/twitch</xpath>
+		<value><twitch>2.6</twitch></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/twitchSize</xpath>
+		<value><twitchSize>0.03</twitchSize></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/twitchAngle</xpath>
+		<value><twitchAngle>4</twitchAngle></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/idleShudder</xpath>
+		<value><idleShudder>0.4</idleShudder></value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]</xpath>
+		<value><breathe>0.012</breathe></value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]</xpath>
+		<value><stumble>0.05</stumble></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/lean</xpath>
+		<value><lean>0.04</lean></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/seizure</xpath>
+		<value><seizure>1</seizure></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/frenzy</xpath>
+		<value><frenzy>1</frenzy></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/lunge</xpath>
+		<value><lunge>0.16</lunge></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/flinch</xpath>
+		<value><flinch>0.06</flinch></value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]</xpath>
+		<value><flinchAngle>8</flinchAngle></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/noticeAngle</xpath>
+		<value><noticeAngle>14</noticeAngle></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/stepSound</xpath>
+		<value><stepSound>RH_Fx_MutantStep</stepSound></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/stepDust</xpath>
+		<value><stepDust>2</stepDust></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/stepDustSize</xpath>
+		<value><stepDustSize>1.4</stepDustSize></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="RH_DF_BlackLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]/stepShake</xpath>
+		<value><stepShake>0.02</stepShake></value>
+	</Operation>
+	<!-- Volatile Leaper: same springing walk, much less squash and stretch -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/ThingDef[defName="RH_DF_VolatileLeaper"]/modExtensions/li[@Class="VoidEvents.MutantVisuals"]</xpath>
+		<value><squish>0.35</squish></value>
+	</Operation>
+</Patch>

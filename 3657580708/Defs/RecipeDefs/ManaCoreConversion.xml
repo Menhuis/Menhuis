@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ══════════════════════════════════════════════════════════════════════
+       MANA CORE CONVERSION — split a core into smaller ones, or fuse smaller
+       ones back into a bigger one. At the Refinement Forge.
+
+       EVERY RATIO IS EXACT, AND THAT IS THE WHOLE DESIGN. A mana core's worth
+       is the XP it grants when absorbed, and the four tiers sit on clean
+       multiples of the small core:
+
+           small   700 XP     50 silver     = 1 unit
+           mana  2,100 XP    150 silver     = 3 units
+           big   7,000 XP    500 silver     = 10 units
+           huge 21,000 XP  1,500 silver     = 30 units
+
+       XP and market value scale IDENTICALLY across the tiers, so a conversion
+       that preserves one preserves the other. Every recipe below moves exactly
+       the same number of units in as it moves out. No conversion, and no chain
+       of conversions, can produce a single point of XP or silver that did not
+       already exist. A round trip is worth precisely what you started with.
+
+       WHY THE SMALL CORE IS THE UNIVERSAL UNIT. 10 and 3 do not divide, so a
+       direct big <-> mana exchange could not be exact and is deliberately NOT
+       offered: it would have to round, and rounding is where an exploit lives.
+       Route through small cores instead and it stays exact — a big core breaks
+       into 10 smalls, which fuse into 3 manas with 1 small left over, and 3x3+1
+       is exactly the 10 you started with.
+
+       NO WORK SKILL, ON PURPOSE. These recipes deliberately declare no
+       <workSkill>. RimWorld only grants crafting XP when a recipe names a skill
+       (Toils_Recipe checks `workSkill != null` at both grant sites), and this
+       mod converts vanilla skill XP into Isekai XP through the SkillRecord.Learn
+       catch-all patch. A conversion recipe that taught Crafting would therefore
+       be an infinite Isekai XP farm: split a core, fuse it back, repeat forever
+       at zero material cost. Leaving workSkill unset closes that completely.
+       Do not add one.
+
+       Fusing costs more work than splitting: breaking a thing apart is easier
+       than putting it back together, and it gives the player a reason to think
+       before disassembling a huge core they will want whole later.
+       ══════════════════════════════════════════════════════════════════════ -->
+
+
+  <!-- ─────────────────────────  SPLIT  ───────────────────────── -->
+
+  <RecipeDef>
+    <defName>Isekai_SplitManaCore</defName>
+    <label>split mana core</label>
+    <description>Break 1 mana core into 3 small mana cores. The total energy is unchanged.</description>
+    <jobString>Splitting mana core.</jobString>
+    <workAmount>300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Isekai_ManaCore</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Isekai_ManaCore</li></thingDefs></fixedIngredientFilter>
+    <products><Isekai_SmallManaCore>3</Isekai_SmallManaCore></products>
+    <recipeUsers><li>Isekai_Forge</li></recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>Isekai_SplitBigManaCore</defName>
+    <label>split big mana core</label>
+    <description>Break 1 big mana core into 10 small mana cores. The total energy is unchanged.</description>
+    <jobString>Splitting big mana core.</jobString>
+    <workAmount>600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Isekai_BigManaCore</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Isekai_BigManaCore</li></thingDefs></fixedIngredientFilter>
+    <products><Isekai_SmallManaCore>10</Isekai_SmallManaCore></products>
+    <recipeUsers><li>Isekai_Forge</li></recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>Isekai_SplitHugeManaCore</defName>
+    <label>split huge mana core</label>
+    <description>Break 1 huge mana core into 30 small mana cores. The total energy is unchanged.</description>
+    <jobString>Splitting huge mana core.</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Isekai_HugeManaCore</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Isekai_HugeManaCore</li></thingDefs></fixedIngredientFilter>
+    <products><Isekai_SmallManaCore>30</Isekai_SmallManaCore></products>
+    <recipeUsers><li>Isekai_Forge</li></recipeUsers>
+  </RecipeDef>
+
+  <!-- Huge -> big is exact (30 = 3 x 10), so it is offered directly rather than
+       forcing a 30-small detour. -->
+  <RecipeDef>
+    <defName>Isekai_SplitHugeToBigManaCore</defName>
+    <label>split huge mana core into big</label>
+    <description>Break 1 huge mana core into 3 big mana cores. The total energy is unchanged.</description>
+    <jobString>Splitting huge mana core.</jobString>
+    <workAmount>900</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Isekai_HugeManaCore</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Isekai_HugeManaCore</li></thingDefs></fixedIngredientFilter>
+    <products><Isekai_BigManaCore>3</Isekai_BigManaCore></products>
+    <recipeUsers><li>Isekai_Forge</li></recipeUsers>
+  </RecipeDef>
+
+
+  <!-- ─────────────────────────  FUSE  ───────────────────────── -->
+
+  <RecipeDef>
+    <defName>Isekai_FuseManaCore</defName>
+    <label>fuse mana core</label>
+    <description>Fuse 3 small mana cores into 1 mana core. The total energy is unchanged.</description>
+    <jobString>Fusing mana cores.</jobString>
+    <workAmount>400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Isekai_SmallManaCore</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Isekai_SmallManaCore</li></thingDefs></fixedIngredientFilter>
+    <products><Isekai_ManaCore>1</Isekai_ManaCore></products>
+    <recipeUsers><li>Isekai_Forge</li></recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>Isekai_FuseBigManaCore</defName>
+    <label>fuse big mana core</label>
+    <description>Fuse 10 small mana cores into 1 big mana core. The total energy is unchanged.</description>
+    <jobString>Fusing mana cores.</jobString>
+    <workAmount>800</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Isekai_SmallManaCore</li></thingDefs></filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Isekai_SmallManaCore</li></thingDefs></fixedIngredientFilter>
+    <products><Isekai_BigManaCore>1</Isekai_BigManaCore></products>
+    <recipeUsers><li>Isekai_Forge</li></recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>Isekai_FuseHugeManaCore</defName>
+    <label>fuse huge mana core</label>
+    <description>Fuse 30 small mana cores into 1 huge mana core. The total energy is unchanged.</description>
+    <jobString>Fusing mana cores.</jobString>
+    <workAmount>1600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Isekai_SmallManaCore</li></thingDefs></filter>
+        <count>30</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Isekai_SmallManaCore</li></thingDefs></fixedIngredientFilter>
+    <products><Isekai_HugeManaCore>1</Isekai_HugeManaCore></products>
+    <recipeUsers><li>Isekai_Forge</li></recipeUsers>
+  </RecipeDef>
+
+  <!-- Big -> huge is exact (3 x 10 = 30), offered directly so a player sitting on
+       big cores does not have to shatter them into 30 smalls first. -->
+  <RecipeDef>
+    <defName>Isekai_FuseHugeFromBigManaCore</defName>
+    <label>fuse huge mana core from big</label>
+    <description>Fuse 3 big mana cores into 1 huge mana core. The total energy is unchanged.</description>
+    <jobString>Fusing mana cores.</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Isekai_BigManaCore</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Isekai_BigManaCore</li></thingDefs></fixedIngredientFilter>
+    <products><Isekai_HugeManaCore>1</Isekai_HugeManaCore></products>
+    <recipeUsers><li>Isekai_Forge</li></recipeUsers>
+  </RecipeDef>
+
+</Defs>

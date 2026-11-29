@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	
+	<!-- STALKER and I don't mean the ones from Cherynobl -->
+	
+		<!-- STALKER -->
+
+	<ThingDef ParentName="Base_RHN4Mutant">
+		<defName>RH_DF2_Stalker</defName>
+		<label>stalker</label>
+		<description>A new Nerotonin Type-4 variant, the Stalker is an incredibly smart creature that seems to be capable of finding thrill in hunting its prey. Survivors who have escaped the Stalker speak of hearing ominous heavy breathing when approaching its presence out of sight.</description>
+		
+		<statBases>
+			<MoveSpeed>4.5</MoveSpeed>
+			<Flammability>0</Flammability>
+			<ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+			<ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+			<ArmorRating_Heat>2.0</ArmorRating_Heat>
+			<Insulation_Heat>6</Insulation_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+		</statBases>
+		<tools>
+			<li>
+				<label>left claw</label>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>14</power>
+				<cooldownTime>4.9</cooldownTime>
+				<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>30</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>right fist</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>16</power>
+				<cooldownTime>3.1</cooldownTime>
+				<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>30</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>head</label>
+				<capacities>
+					<li>ToxicBite</li>
+				</capacities>
+				<power>27</power>
+				<cooldownTime>6</cooldownTime>
+				<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+			</li>
+		</tools>
+		<!--<comps>
+			<li Class="VoidEvents.CompProperties_AmbientSound">
+				<ambientSound>RHPawn_Stalker_Breathing</ambientSound>
+			</li>
+			<li Class="VoidEvents.CompProperties_SwallowedItems">
+				<maxSwallowedItems>30</maxSwallowedItems>
+			</li> 
+		</comps>--> <!-- Note: Stalker's comps are in the patch.xml file, game would cry duplicate comps if not put there -->
+		<race>
+			<thinkTreeMain>RH_DF2_Stalker</thinkTreeMain>
+			<body>RH_N4Mutant</body>
+			<baseBodySize>3.0</baseBodySize>
+			<baseHealthScale>13.5</baseHealthScale>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.15</minAge>
+					<soundWounded>RHPawn_Infected_Quiet</soundWounded>
+					<soundDeath>RHPawn_Stalker_Death</soundDeath>
+					<soundCall>RHPawn_Stalker_Angry</soundCall>
+					<soundAngry>RHPawn_Infected_Quiet</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundCallIntervalRange>
+				<min>10000</min>
+				<max>15000</max>
+			</soundCallIntervalRange>
+			<soundMeleeHitPawn>RH_StalkerHit</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>RH_StalkerHit</soundMeleeHitBuilding>
+			<soundMeleeMiss>RH_StalkerMiss</soundMeleeMiss>
+		</race>
+		<modExtensions>
+			<li Class="VoidEvents.MutantVisuals">
+				<gait>Prowl</gait>
+				<stride>1.2</stride>
+				<bob>0.03</bob>
+				<sway>0.02</sway>
+				<roll>3</roll>
+				<lurch>0.07</lurch>
+				<snap>2.5</snap>
+				<squash>0.05</squash>
+				<stutterTicks>2</stutterTicks>
+				<twitch>10.4</twitch>
+				<twitchSize>0.03</twitchSize>
+				<twitchAngle>10</twitchAngle>
+				<idleShudder>0.6</idleShudder>
+				<stumble>0.02</stumble>
+				<lean>0.04</lean>
+				<seizure>1</seizure>
+				<frenzy>1.3</frenzy>
+				<lunge>0.28</lunge>
+				<flinch>0.08</flinch>
+				<noticeAngle>22</noticeAngle>
+				<attackSound>RH_Fx_BeastAttack</attackSound>
+				<rotStartDays>0.2</rotStartDays>
+				<dessicatedDays>0.7</dessicatedDays>
+				<skeletonLingerDays>1.2</skeletonLingerDays>
+				<skeletonTexPath>Things/Pawn/Animal/Monkey/Dessicated_Monkey_east</skeletonTexPath>
+				<skeletonScale>1</skeletonScale>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- MOTHER END -->
+
+
+	<PawnKindDef ParentName="RH_BaseN4MutantKind">
+		<defName>RH_DF2_Stalker</defName>
+		<label>Stalker</label>
+		<defaultFactionDef>RH2_Nerotonin4_Horde</defaultFactionDef>
+		<race>RH_DF2_Stalker</race>
+		<combatPower>200</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Stalker/Stalker</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>2</drawSize>
+					<shadowData>
+						<volume>(0.3, 0.3, 0.3)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+		<apparelMoney>
+			<min>-10</min>
+			<max>-10</max>
+		</apparelMoney>
+	</PawnKindDef>
+
+</Defs>

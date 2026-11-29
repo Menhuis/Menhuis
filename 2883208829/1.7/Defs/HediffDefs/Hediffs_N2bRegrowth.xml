@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- Added by nerotonin-2b: a missing part grows back over days instead of being restored at once. -->
+	<HediffDef>
+		<defName>RH2_N2bRegrowth</defName>
+		<label>regrowing part</label>
+		<description>A lost body part is growing back, fed by the nerotonin-2b serum. The part counts as missing until the growth is finished, and the body draws on its food reserves the whole time. Growth stalls if the host is starving.</description>
+		<hediffClass>RH_RapidHealing.Hediff_LimbRegrowth</hediffClass>
+		<isBad>false</isBad>
+		<everCurableByItem>false</everCurableByItem>
+		<defaultLabelColor>(89, 201, 214)</defaultLabelColor>
+		<comps>
+			<li Class="RH_RapidHealing.HediffCompProperties_LimbRegrowth">
+				<ticksPerHealth>5000</ticksPerHealth>
+				<minTicks>45000</minTicks>
+				<maxTicks>300000</maxTicks>
+				<foodPerDay>0.4</foodPerDay>
+				<minFood>0.08</minFood>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<!-- What is left once the growth finishes: the new part is sore for a couple of days. -->
+	<HediffDef>
+		<defName>RH2_N2bTenderTissue</defName>
+		<label>tender new tissue</label>
+		<description>Newly regrown flesh. Sore and not yet strong, it toughens up over a couple of days.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>false</isBad>
+		<initialSeverity>1</initialSeverity>
+		<defaultLabelColor>(89, 201, 214)</defaultLabelColor>
+		<comps>
+			<li Class="HediffCompProperties_SeverityPerDay">
+				<severityPerDay>-0.45</severityPerDay>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<painOffset>0.08</painOffset>
+			</li>
+		</stages>
+	</HediffDef>
+
+</Defs>

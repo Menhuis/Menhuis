@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- Caught from tainted monster meat. Builds towards 100; at 100 the host is berserk until it is cured, and a host that dies like that changes. -->
+	<HediffDef>
+		<defName>RH_N4Infection</defName>
+		<label>N-4 infection</label>
+		<description>A strain of the Nerotonin Type 4 virus carried in the flesh of infected creatures. It builds with every tainted meal and fades slowly once the host stops eating it. At its terminal stage the host goes permanently berserk, and if they die like that, the body changes into one of the infected.\n\nTending slows it before it reaches the terminal stage. The nerotonin-2b and nerotonin-4b serums purge it from the blood at any stage.</description>
+		<hediffClass>VoidEvents.Hediff_N4Infection</hediffClass>
+		<isBad>true</isBad>
+		<tendable>true</tendable>
+		<everCurableByItem>false</everCurableByItem>
+		<makesSickThought>false</makesSickThought>
+		<initialSeverity>0.01</initialSeverity>
+		<maxSeverity>100</maxSeverity>
+		<alwaysShowSeverity>true</alwaysShowSeverity>
+		<defaultLabelColor>(0.55, 0.78, 0.22)</defaultLabelColor>
+		<comps>
+			<li Class="HediffCompProperties_TendDuration">
+				<baseTendDurationHours>24</baseTendDurationHours>
+				<severityPerDayTended>-10</severityPerDayTended>
+			</li>
+			<li Class="VoidEvents.HediffCompProperties_N4Infection">
+				<terminalSeverity>100</terminalSeverity>
+				<decayPerDay>4</decayPerDay>
+				<serumPurgePerDay>60</serumPurgePerDay>
+				<severityPerNutrition>45</severityPerNutrition>
+				<cookedFactor>0.6</cookedFactor>
+				<mutationTicks>420</mutationTicks>
+				<protectiveHediffs>
+					<li>RH2_Nerotonin2b_Implant</li>
+					<li>RH2_Nerotonin4b_Implant</li>
+				</protectiveHediffs>
+				<mutations>
+					<li><kind>RH_DF_EvolvedRumbler</kind><weight>30</weight></li>
+					<li><kind>RH_DF_EvolvedLongArms</kind><weight>18</weight></li>
+					<li><kind>RH_Wraith</kind><weight>14</weight></li>
+					<li><kind>RH_DF_Tendril</kind><weight>10</weight></li>
+					<li><kind>RH_DF_Bone</kind><weight>8</weight></li>
+					<li><kind>RH_DF_VolatileLeaper</kind><weight>8</weight></li>
+					<li><kind>RH_DF_Reaper</kind><weight>6</weight></li>
+					<li><kind>RH_DF_IrridiatedLongArms</kind><weight>5</weight></li>
+					<li><kind>RH_DFGiantSpider</kind><weight>4</weight></li>
+					<li><kind>RH_Titan</kind><weight>3</weight></li>
+					<li><kind>RH_DF_DevilHound</kind><weight>2</weight></li>
+				</mutations>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<label>dormant</label>
+			</li>
+			<li>
+				<label>seeding</label>
+				<minSeverity>20</minSeverity>
+				<hungerRateFactorOffset>0.1</hungerRateFactorOffset>
+				<statOffsets>
+					<MentalBreakThreshold>0.03</MentalBreakThreshold>
+				</statOffsets>
+			</li>
+			<li>
+				<label>spreading</label>
+				<minSeverity>45</minSeverity>
+				<hungerRateFactorOffset>0.25</hungerRateFactorOffset>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>-0.05</offset>
+					</li>
+				</capMods>
+				<statOffsets>
+					<MentalBreakThreshold>0.08</MentalBreakThreshold>
+				</statOffsets>
+			</li>
+			<li>
+				<label>fevered</label>
+				<minSeverity>75</minSeverity>
+				<painOffset>0.1</painOffset>
+				<hungerRateFactorOffset>0.5</hungerRateFactorOffset>
+				<socialFightChanceFactor>2</socialFightChanceFactor>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>-0.12</offset>
+					</li>
+					<li>
+						<capacity>Manipulation</capacity>
+						<offset>-0.08</offset>
+					</li>
+				</capMods>
+				<statOffsets>
+					<MentalBreakThreshold>0.15</MentalBreakThreshold>
+				</statOffsets>
+				<mentalStateGivers>
+					<li>
+						<mentalState>Berserk</mentalState>
+						<mtbDays>6</mtbDays>
+					</li>
+				</mentalStateGivers>
+			</li>
+			<li>
+				<label>terminal</label>
+				<minSeverity>100</minSeverity>
+				<painOffset>0.1</painOffset>
+				<hungerRateFactorOffset>0.8</hungerRateFactorOffset>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>-0.1</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+</Defs>

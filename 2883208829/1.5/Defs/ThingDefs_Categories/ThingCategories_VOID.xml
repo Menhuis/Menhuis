@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+  <!-- Weapons -->
+
+	    <!-- DF Melee -->
+		
+	<ThingCategoryDef>
+      <defName>DF_MeleeMain</defName>
+      <label>Fairview melee</label>
+      <parent>WeaponsMelee</parent>
+    </ThingCategoryDef>
+
+      <ThingCategoryDef>
+        <defName>DF_RangedMain</defName>
+        <label>Fairview ranged</label>
+        <parent>WeaponsRanged</parent>
+      </ThingCategoryDef>        
+	  
+	  <!-- Armor -->
+
+	    <!-- DF Armors -->
+		
+ <ThingCategoryDef>
+    <defName>DF_VoidtechApparel</defName>
+    <label>Voidtech apparel</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+		
+	<ThingCategoryDef>
+      <defName>DF_ArmorHeadgear</defName>
+      <label>Fairview armor headgear</label>
+      <parent>ArmorHeadgear</parent>
+    </ThingCategoryDef>
+
+      <ThingCategoryDef>
+        <defName>DF_Armor</defName>
+        <label>Fairview armor</label>
+        <parent>ApparelArmor</parent>
+      </ThingCategoryDef>      
+
+      <ThingCategoryDef>
+        <defName>VOID_Monsters</defName>
+        <label>VOID monsters</label>
+        <parent>Root</parent>
+		<resourceReadoutRoot>true</resourceReadoutRoot>
+		<iconPath>UI/Icons/ThingCategories/Foods</iconPath>
+      </ThingCategoryDef>      
+
+
+</Defs>

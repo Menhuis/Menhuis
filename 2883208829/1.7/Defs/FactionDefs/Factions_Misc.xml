@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+  	<FactionDef Name="RH_VOIDFactionBase" Abstract="True">
+    <raidLootValueFromPointsCurve>
+      <points>
+        <li>(350,     150)</li>
+        <li>(1000,   1200)</li>
+        <li>(10000,  5000)</li>
+        <li>(20000,  8000)</li>
+        <li>(40000, 10000)</li>
+      </points>
+    </raidLootValueFromPointsCurve>
+	</FactionDef>
+
+  <FactionDef ParentName="RH_VOIDFactionBase" Name="RH_FactionBase_VOID" Abstract="True">
+    <pawnSingular>member</pawnSingular>
+    <pawnsPlural>members</pawnsPlural>
+    <listOrderPriority>30</listOrderPriority>
+    <settlementGenerationWeight>1</settlementGenerationWeight>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>30</configurationListOrderPriority>
+    <canMakeRandomly>false</canMakeRandomly>
+	<maxCountAtGameStart>1</maxCountAtGameStart>
+    <canSiege>false</canSiege>
+	<autoFlee>false</autoFlee>
+	<leaderTitle>executive</leaderTitle>
+	
+    <canStageAttacks>true</canStageAttacks>
+	<naturalEnemy>true</naturalEnemy>
+	
+	<!--<permanentEnemyToEveryoneExcept>
+      <li>PlayerTribe</li>
+      <li>PlayerColony</li>
+    </permanentEnemyToEveryoneExcept>
+    <permanentEnemy>false</permanentEnemy>-->
+	
+	<allowedCultures><li>RH2_VOIDKriminul</li></allowedCultures>
+	<disallowedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Blindsight</li>
+	  <li MayRequire="Ludeon.RimWorld.Ideology">PainIsVirtue</li>
+	  <li MayRequire="Ludeon.RimWorld.Ideology">Structure_Animist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Nudism</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Structure_OriginChristian</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Structure_OriginHindu</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Structure_OriginIslamic</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Structure_OriginBuddhist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">MaleSupremacy</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">FemaleSupremacy</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">NaturePrimacy</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">FleshPurity</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Cannibal</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">HighLife</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Rancher</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Darkness</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Tunneler</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">TreeConnection</li>
+    </disallowedMemes>
+    <disallowedPrecepts>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Nudity_Male_CoveringAnythingButGroinDisapproved</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Nudity_Female_CoveringAnythingButGroinDisapproved</li>
+    </disallowedPrecepts>
+	
+    <factionIconPath>Things/World/VOIDLogo3</factionIconPath>
+	<settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+		
+		<fixedName>V.O.I.D.</fixedName>
+		<!--<factionNameMaker>NamerFactionOutlander</factionNameMaker>-->
+		<settlementNameMaker>RH_NamerVOIDOutposts</settlementNameMaker>
+		
+		<techLevel>Ultra</techLevel>
+		
+	<structureMemeWeights>
+      <Structure_TheistEmbodied MayRequire="Ludeon.RimWorld.Ideology">0.25</Structure_TheistEmbodied>
+      <Structure_TheistAbstract MayRequire="Ludeon.RimWorld.Ideology">0.35</Structure_TheistAbstract>
+      <Structure_Ideological MayRequire="Ludeon.RimWorld.Ideology">1</Structure_Ideological>
+      <Structure_Archist MayRequire="Ludeon.RimWorld.Ideology">0</Structure_Archist>
+      <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">0</Structure_OriginChristian>
+      <Structure_OriginIslamic MayRequire="Ludeon.RimWorld.Ideology">0</Structure_OriginIslamic>
+      <Structure_OriginHindu MayRequire="Ludeon.RimWorld.Ideology">0</Structure_OriginHindu>
+      <Structure_OriginBuddhist MayRequire="Ludeon.RimWorld.Ideology">0</Structure_OriginBuddhist>
+    </structureMemeWeights>
+	
+	<requiredMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Supremacist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Transhumanist</li>
+    </requiredMemes>
+	
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Pirate</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+		
+	<apparelStuffFilter>
+		<thingDefs>
+			<li>Hyperweave</li>
+			<li>Plasteel</li>
+		</thingDefs>
+	</apparelStuffFilter>
+
+    
+	<allowedArrivalTemperatureRange>
+      <min>-40</min>
+      <max>45</max>
+    </allowedArrivalTemperatureRange>
+	
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(0,35)</li>
+        <li>(70, 50)</li>
+        <li>(700, 100)</li>
+        <li>(1300, 150)</li>
+        <li>(100000, 10000)</li>
+        <li>(150000, 20000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    
+	<pawnGroupMakers>
+	
+	      <li>
+				<!-- Normal fights, no undying or black leaper -->
+				<kindDef>Combat</kindDef>
+        <commonality>50</commonality>
+        <options>
+		  <RH_VOID_Operative>14</RH_VOID_Operative>
+		  <RH_VOID_Guard>10</RH_VOID_Guard>
+		  <RH_VOID_Marksman>8</RH_VOID_Marksman>
+		  <RH_VOID_Gunner>6</RH_VOID_Gunner>
+		  <RH_VOID_Breacher>6</RH_VOID_Breacher>
+		  <RH_VOID_Member>10</RH_VOID_Member>
+		  <RH_VOID_Associate>8</RH_VOID_Associate>
+		  <RH_VOID_Destroyer>8</RH_VOID_Destroyer>
+		  <RH_VOID_Grinder>5</RH_VOID_Grinder>
+		  <RH_VOID_Collaborator>10</RH_VOID_Collaborator>
+		  <RH_Titan>8</RH_Titan>
+		  <RH_Wraith>8</RH_Wraith>
+		  <RH_DFGiantSpider>8</RH_DFGiantSpider>
+		  <RH_DF_Mother>5</RH_DF_Mother>
+          <RH_VOID_Elite>5</RH_VOID_Elite>
+          <RH_VOID_Boss>5</RH_VOID_Boss>
+        </options>
+      </li>
+      <li>
+        <!-- Difficulty up -->
+        <kindDef>Combat</kindDef>
+        <commonality>100</commonality>
+        <options>
+		  <RH_VOID_Guard>6</RH_VOID_Guard>
+		  <RH_VOID_Marksman>6</RH_VOID_Marksman>
+		  <RH_VOID_Gunner>6</RH_VOID_Gunner>
+		  <RH_VOID_Breacher>6</RH_VOID_Breacher>
+		  <RH_BlackTitan>5</RH_BlackTitan>
+		  <RH_BlackWraith>5</RH_BlackWraith>
+		  <RH_VOID_Grinder>5</RH_VOID_Grinder>
+		  <RH_VOID_Collaborator>8</RH_VOID_Collaborator>
+		  <RH_VOID_Destroyer>10</RH_VOID_Destroyer>
+		  <RH_DF_DevilHound>20</RH_DF_DevilHound>
+		  <RH_DF_VolatileLeaper>10</RH_DF_VolatileLeaper>
+		  <RH_Titan>8</RH_Titan>
+		  <RH_Wraith>10</RH_Wraith>
+		  <RH_DFGiantSpider>8</RH_DFGiantSpider>
+          <RH_VOID_Elite>30</RH_VOID_Elite>
+          <RH_VOID_Boss>5</RH_VOID_Boss>
+		  <RH_VOID_Undying>20</RH_VOID_Undying>
+        </options>
+      </li>
+      <li>
+        <!-- Just the elites and the pets. -->
+        <kindDef>Combat</kindDef>
+        <commonality>15</commonality>
+        <disallowedStrategies>
+          <li>Siege</li>
+          <li>StageThenAttack</li>
+          <li>ImmediateAttack</li>
+        </disallowedStrategies>
+        <options>
+		  <RH_BlackTitan>5</RH_BlackTitan>
+		  <RH_BlackWraith>5</RH_BlackWraith>
+		  <RH_Titan>8</RH_Titan>
+		  <RH_Wraith>10</RH_Wraith>
+		  <RH_DF_Mother>10</RH_DF_Mother>
+		  <RH_DFGiantSpider>5</RH_DFGiantSpider>
+		  <RH_DF_DevilHound>20</RH_DF_DevilHound>
+          <RH_VOID_Elite>10</RH_VOID_Elite>
+          <RH_VOID_Boss>10</RH_VOID_Boss>
+		  <RH_VOID_Undying>10</RH_VOID_Undying>
+        </options>
+      </li>        
+	  <li>
+	  <!-- This is bad. -->
+        <kindDef>Combat</kindDef>
+        <commonality>30</commonality>
+        <disallowedStrategies>
+          <li>Siege</li>
+          <li>StageThenAttack</li>
+          <li>ImmediateAttack</li>
+        </disallowedStrategies>
+        <options>
+		  <RH_BlackTitan>5</RH_BlackTitan>
+		  <RH_BlackWraith>5</RH_BlackWraith>
+		  <RH_DF_DevilHound>20</RH_DF_DevilHound>
+		  <RH_DF_VolatileLeaper>10</RH_DF_VolatileLeaper>
+		  <RH_VOID_Elite>20</RH_VOID_Elite>
+		  <RH_VOID_Undying>10</RH_VOID_Undying>
+        </options>
+      </li>	  
+	  <li>
+	  <!-- This is REALLY bad. -->
+        <kindDef>Combat</kindDef>
+        <commonality>30</commonality>
+        <disallowedStrategies>
+          <li>Siege</li>
+          <li>StageThenAttack</li>
+          <li>ImmediateAttack</li>
+        </disallowedStrategies>
+        <options>
+		  <RH_DF_DevilHound>20</RH_DF_DevilHound>
+		  <RH_DF_VolatileLeaper>10</RH_DF_VolatileLeaper>
+		  <RH_VOID_Undying>30</RH_VOID_Undying>
+        </options>
+      </li>
+      
+	  <li>
+        <!-- Rank and file: more bodies, lighter gear. -->
+        <kindDef>Combat</kindDef>
+        <commonality>40</commonality>
+        <options>
+		  <RH_VOID_Operative>20</RH_VOID_Operative>
+		  <RH_VOID_Guard>14</RH_VOID_Guard>
+		  <RH_VOID_Marksman>10</RH_VOID_Marksman>
+		  <RH_VOID_Gunner>8</RH_VOID_Gunner>
+		  <RH_VOID_Breacher>8</RH_VOID_Breacher>
+		  <RH_VOID_Member>6</RH_VOID_Member>
+		  <RH_VOID_Elite>3</RH_VOID_Elite>
+        </options>
+      </li>
+
+	  <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+		  <RH_VOID_Operative>16</RH_VOID_Operative>
+		  <RH_VOID_Guard>14</RH_VOID_Guard>
+		  <RH_VOID_Marksman>8</RH_VOID_Marksman>
+		  <RH_VOID_Gunner>8</RH_VOID_Gunner>
+		  <RH_VOID_Breacher>8</RH_VOID_Breacher>
+		  <RH_VOID_Member>10</RH_VOID_Member>
+		  <RH_VOID_Associate>8</RH_VOID_Associate>
+		  <RH_VOID_Destroyer>8</RH_VOID_Destroyer>
+		  <RH_VOID_Grinder>5</RH_VOID_Grinder>
+		  <RH_VOID_Collaborator>10</RH_VOID_Collaborator>
+          <RH_VOID_Elite>10</RH_VOID_Elite>
+          <RH_VOID_Boss>5</RH_VOID_Boss>
+		  <RH_VOID_Undying>5</RH_VOID_Undying>
+        </options>
+      </li>
+    
+	</pawnGroupMakers>
+	
+		<baseTraderKinds>
+			<li>RHBase_VOID_Standard</li>
+		</baseTraderKinds>
+	
+	<disallowedRaidAgeRestrictions>
+      <li MayRequire="Ludeon.RimWorld.Biotech">Children</li>
+    </disallowedRaidAgeRestrictions>
+  </FactionDef>
+
+  <FactionDef ParentName="RH_FactionBase_VOID">
+    <defName>RH_VOID</defName>
+    <label>???</label>
+    <description>V.O.I.D. is an intergalactic conglomerate consisting of "Omnitech Viral Intelligence Development" (OVID) and "Voidtech," known for their groundbreaking scientific advancements in aerospace, bionics, and pharmaceuticals. OVID has been blamed for several catastrophic virus outbreaks across Midworlds and Urbworlds in their mission to find a cure for death, regardless of the consequences. Their secondary company, Voidtech, produces bionics and weaponry covertly for V.O.I.D. and targets extremely wealthy individuals for their revenue.\n\nThe origins of V.O.I.D. are speculated, but their miracle pill, "Nerotonin," is believed to be stolen technology from a defunct company, Secronom. It is rumored that V.O.I.D. manipulates the geopolitics of different worlds for their benefit or personal amusement.</description>
+    <colorSpectrum>
+      <!--<li>(255, 255, 255)</li>-->
+	  <li>(90,0,214)</li>
+      <!--<li>(0.45, 0.40, 0.90)</li>-->
+    </colorSpectrum>
+	<modExtensions>
+		<li Class="FactionTweaks.FactionOptions">
+			<hideFactionLeader>true</hideFactionLeader>
+			<!--<leaderNames>
+				<li>
+					<first>John</first>
+					<nick></nick>
+					<last>Smith</last>
+				</li>
+			</leaderNames>-->
+			
+			<preceptsToAdd>
+				<!--li MayRequire="Ludeon.RimWorld.Ideology">Raiding_Respected</li>-->
+				<li MayRequire="Ludeon.RimWorld.Ideology">Cannibalism_Disapproved</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Acceptable</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Biosculpting_Accelerated</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Corpses_DontCare</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">WorkDrive_Tripled</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">IdeoDiversity_Disapproved</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">MarriageName_Random</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">SpouseCount_Male_Unlimited</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">SpouseCount_Female_Unlimited</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">OrganUse_Acceptable</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Execution_RespectedIfGuilty</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Lovin_SpouseOnly_Mild</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Indoors_Acceptable</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Research_VeryFast</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">BodyMod_Approved</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Apostasy_Abhorrent</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">InsectMeatEating_Loved</li>
+			</preceptsToAdd>
+			
+			<hasUniqueIdeo MayRequire="Ludeon.RimWorld.Ideology">true</hasUniqueIdeo>
+			<customIdeoIcon MayRequire="Ludeon.RimWorld.Ideology">RH_VoidIcon</customIdeoIcon>
+			<customIdeoColor MayRequire="Ludeon.RimWorld.Ideology">Purple</customIdeoColor>
+			<customIdeoDescription>Only through chaos can true order be established. The human construct of right and wrong is far too subjective to be deemed reliable and those without the will to break through the constraints of morality and personal weaknesses are to be kept out of the loop. With that said, unnecessary cruelty and distasteful barbarism are frowned upon in our society. Acts of treachery are abominable of the highest order. If we are respectul of others, including our enemies, we display a great example as their future rulers.\n\nThere is something greater than all of us out there, and it is waiting for its turn to destroy us all. Only through human intervention, research and many sacrifices can a true utopia be established, transcending all natural limitations and overcoming death itself. The ends justify the means. We have the ability to manipulate reality through the very tools nature provides, and the masses must be subdued in order to keep them from getting in the way of our goals.</customIdeoDescription>
+		</li>
+		<li Class="Enlist.FactionEnlistOptions">
+			<enlistOptionsDefs>
+				<li>RH_VOID</li>
+			</enlistOptionsDefs>
+			<ignoreAutoAssignedDefs>true</ignoreAutoAssignedDefs>
+		</li>
+	</modExtensions>
+		    <classicIdeo>false</classicIdeo>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>10</configurationListOrderPriority>
+  </FactionDef>
+ 
+   <IdeoIconDef>
+    <defName>RH_VoidIcon</defName>
+    <iconPath>Things/World/VOIDLogoStar_2</iconPath>
+    <cultures>
+      <li MayRequire="Ludeon.RimWorld.Ideology">RH2_VOIDKriminul</li>
+    </cultures>
+    <memes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Transhumanist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Supremacist</li>
+    </memes>
+  </IdeoIconDef>
+
+</Defs>

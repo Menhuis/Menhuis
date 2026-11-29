@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Isekai original soundtrack.
+
+    clipPath is relative to Sounds/, so "ost/1" resolves to Sounds/ost/1.mp3.
+    RimWorld accepts .mp3 (ModContentLoader.GetFormat maps the extension to
+    AudioFormat.mp3), and any file over 300 KB is streamed from disk rather than
+    decoded into memory, so these do not inflate RAM.
+
+    tense is deliberately left false here but is overwritten at runtime by
+    IsekaiOST.SyncTense. See the comment in IsekaiOST.cs — with a single pool of
+    general-purpose tracks, a mismatch between the playing song's tense flag and
+    the current danger state makes MusicManagerPlay fade the song out on loop.
+
+    commonality is the relative pick weight; raise it on a track to hear it more.
+  -->
+
+  <SongDef>
+    <defName>Isekai_OST_01</defName>
+    <label>Isekai OST 1</label>
+    <clipPath>ost/1</clipPath>
+    <volume>1.0</volume>
+    <commonality>1.0</commonality>
+    <tense>false</tense>
+  </SongDef>
+
+  <SongDef>
+    <defName>Isekai_OST_02</defName>
+    <label>Isekai OST 2</label>
+    <clipPath>ost/2</clipPath>
+    <volume>1.0</volume>
+    <commonality>1.0</commonality>
+    <tense>false</tense>
+  </SongDef>
+
+  <SongDef>
+    <defName>Isekai_OST_03</defName>
+    <label>Isekai OST 3</label>
+    <clipPath>ost/3</clipPath>
+    <volume>1.0</volume>
+    <commonality>1.0</commonality>
+    <tense>false</tense>
+  </SongDef>
+
+  <SongDef>
+    <defName>Isekai_OST_04</defName>
+    <label>Isekai OST 4</label>
+    <clipPath>ost/4</clipPath>
+    <volume>1.0</volume>
+    <commonality>1.0</commonality>
+    <tense>false</tense>
+  </SongDef>
+
+  <SongDef>
+    <defName>Isekai_OST_05</defName>
+    <label>Isekai OST 5</label>
+    <clipPath>ost/5</clipPath>
+    <volume>1.0</volume>
+    <commonality>1.0</commonality>
+    <tense>false</tense>
+  </SongDef>
+
+  <SongDef>
+    <defName>Isekai_OST_06</defName>
+    <label>Isekai OST 6</label>
+    <clipPath>ost/6</clipPath>
+    <volume>1.0</volume>
+    <commonality>1.0</commonality>
+    <tense>false</tense>
+  </SongDef>
+
+</Defs>

@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!-- Bed -->
+
+  <ThingDef ParentName="BedWithQualityBase">
+    <defName>RH2_CorpoBed</defName>
+    <label>corpo bed</label>
+    <description>A cozy mattress and sheets on a sleek frame for resting. Comes with a smart mattress and a silky-smooth duvet. Beautiful to look at during inspection.</description>
+    <graphicData>
+      <texPath>Things/Building/VOID_Beds/Corpo_Bed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2,2)</drawSize>
+      <damageData>
+        <rect>(0,0.05,1,1.95)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>EndTable</li>
+          <li>Dresser</li>
+		  <li MayRequire="CP.Uncle.Boris.Used.Furniture">RH2_ClassicFootlocker</li>
+		  <li MayRequire="CP.Uncle.Boris.Used.Furniture">RH2_LampEndTable</li>
+		  <li MayRequire="CP.Uncle.Boris.Used.Furniture">RH2_DoubleWardrobe</li>
+		  <li MayRequire="CP.Uncle.Boris.Used.Furniture">RH2_MilitaryCrateDresser</li>
+          <li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
+        </linkableFacilities>
+      </li>
+    </comps>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Flammability>1.0</Flammability>
+      <Beauty>5</Beauty>
+      <WorkToBuild>1200</WorkToBuild>
+      <Mass>20</Mass>
+      <BedRestEffectiveness>1.08</BedRestEffectiveness>
+      <Comfort>0.85</Comfort>
+      <ImmunityGainSpeedFactor>1.07</ImmunityGainSpeedFactor>
+      <SurgerySuccessChanceFactor>1</SurgerySuccessChanceFactor>
+    </statBases>
+    <size>(1,2)</size>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>45</costStuffCount>
+    <building>
+      <bed_showSleeperBody>False</bed_showSleeperBody>
+      <bed_healPerDay>4</bed_healPerDay>
+    </building>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>42</pathCost>
+    <staticSunShadowHeight>0.17</staticSunShadowHeight>
+    <castEdgeShadows>True</castEdgeShadows>
+    <designationHotKey>Misc2</designationHotKey>
+    <techLevel>Medieval</techLevel>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <uiIconScale>0.90</uiIconScale>
+  </ThingDef>
+  
+  <!-- Officer Bed -->
+  
+    <ThingDef ParentName="ArtableBedBase">
+    <defName>RH2_CorpoDoubleBed</defName>
+    <label>corpo double bed</label>
+    <description>A luxurious bed fit for executives. Comes with a smart mattress and a silky-smooth duvet; it is a work of art in itself. Fits two.</description>
+    <graphicData>
+      <texPath>Things/Building/VOID_Beds/Corpo_DoubleBed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.5,2.0)</drawSize>
+      <damageData>
+        <rect>(0,0.05,2,1.95)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>EndTable</li>
+          <li>Dresser</li>
+		  <li MayRequire="CP.Uncle.Boris.Used.Furniture">RH2_ClassicFootlocker</li>
+		  <li MayRequire="CP.Uncle.Boris.Used.Furniture">RH2_LampEndTable</li>
+		  <li MayRequire="CP.Uncle.Boris.Used.Furniture">RH2_DoubleWardrobe</li>
+		  <li MayRequire="CP.Uncle.Boris.Used.Furniture">RH2_MilitaryCrateDresser</li>
+          <li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
+        </linkableFacilities>
+      </li>
+    </comps>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Flammability>1.0</Flammability>
+      <WorkToBuild>50000</WorkToBuild>
+      <Mass>40</Mass>
+      <Beauty>55</Beauty>
+      <BedRestEffectiveness>1.10</BedRestEffectiveness>
+      <Comfort>0.90</Comfort>
+      <ImmunityGainSpeedFactor>1.07</ImmunityGainSpeedFactor>
+      <SurgerySuccessChanceFactor>1</SurgerySuccessChanceFactor>
+    </statBases>
+    <size>(2,2)</size>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>100</costStuffCount>
+    <building>
+      <bed_showSleeperBody>False</bed_showSleeperBody>
+      <bed_healPerDay>4</bed_healPerDay>
+    </building>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>42</pathCost>
+    <leaveResourcesWhenKilled>True</leaveResourcesWhenKilled>
+    <staticSunShadowHeight>0.17</staticSunShadowHeight>
+    <castEdgeShadows>True</castEdgeShadows>
+    <designationHotKey>Misc4</designationHotKey>
+    <techLevel>Medieval</techLevel>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <uiIconScale>0.90</uiIconScale>
+  </ThingDef>
+
+
+</Defs>
