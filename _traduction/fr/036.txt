@@ -1,0 +1,112 @@
+4126	royauté : baron
+4127	royauté : comte
+4128	royauté : archicomte
+4129	royauté : marquis
+4130	royauté : duc
+4131	royauté : archiduc
+4132	royauté : consul
+4133	royauté : magister
+4134	royauté : despote
+4135	royauté : stellarque
+4136	royauté : haut stellarque
+4137	titres
+4138	héréditaires
+4139	La noblesse coule dans le sang : les titres passent des défunts à leurs proches. La mort d'un parent élève l'aîné, qui hérite du manteau du commandement.
+4140	concentration psychique
+4141	Maîtriser le pouvoir de l'esprit est essentiel pour assurer sa place dans l'univers.
+4142	psychique
+4143	mentaliste
+4144	psionique
+4145	royal
+4146	Les gens doivent suivre la royauté et la traiter avec un grand respect.
+4147	ordre de travail
+4148	Ordonne à tout l'entourage de travailler plus dur et avec plus d'application, ce qui augmente la vitesse de travail globale mais épuise les loisirs. L'effet reste attaché au lanceur pendant 24 heures.
+4149	La vitesse de travail de cette personne est augmentée parce qu'elle est près de quelqu'un qui utilise la capacité d'ordre de travail.
+4150	corrupteurs astrologiques
+4151	Les étoiles nous appellent, et nous obéissons. Nous serons les porteurs sans visage d'un nouvel éveil, car nous avons contemplé l'inconnu et son immensité nous a emplis d'émerveillement.
+4152	ravageurs inhumains
+4153	Les sombres confins de l'univers cachaient l'existence de la Chair affamée, une conversion transdimensionnelle qui révèle la vraie réalité de la vie. Nous répandrons de force ses bienfaits dans toute la galaxie, effaçant les exemples obsolètes des formes de vie antérieures, défectueuses et incomplètes.
+4154	pâtissier
+4155	Un fournisseur talentueux et gourmand de toutes les douceurs. Capable de transformer habilement n'importe quel repas en un dessert des plus alléchants. Remarquablement rapide en cuisine, quel que soit le type de repas.\n\n<color=#E5E54C>Stats :</color>\n - Le pâtissier reçoit un bonus de +20 % de vitesse de cuisine.
+4156	sucreries
+4157	a mangé un dessert simple
+4158	a mangé un dessert raffiné
+4159	a mangé un dessert fastueux
+4160	a mangé un dessert gastronomique
+4161	a mangé du chocolat
+4162	désirées
+4163	Les desserts et les friandises ne doivent pas être refusés ; il faut manger des douceurs au moins tous les deux jours.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Ce précepte nécessite un minimum d'attentes. Des attentes modérées ou plus sont nécessaires pour que le besoin « Desserts » apparaisse.\n\n - Desserts qui remplissent le besoin : chocolat (15 %), dessert simple (30 %), dessert raffiné (40 %), dessert fastueux (50 %), dessert gastronomique (75 %)
+4164	impartial
+4165	Les sucreries ne sont pas si géniales, on peut facilement s'en passer.
+4166	a mangé un dessert simple (désiré)
+4167	Ce dessert était très simple, mais vraiment bon.
+4168	a mangé un dessert raffiné (désiré)
+4169	Ce dessert était vraiment bon ! J'en veux encore !
+4170	a mangé un dessert fastueux (désiré)
+4171	Ce dessert était incroyablement bon, j'ai tellement hâte d'en manger encore !
+4172	a mangé un dessert gastronomique (désiré)
+4173	Oh mon Dieu ! Mon palais n'avait jamais connu une telle explosion de saveurs orgasmiques. C'était du pur food porn. J'en veux encore !
+4174	a mangé du chocolat (désiré)
+4175	Le chocolat, C'EST l'amour.
+4176	becs sucrés
+4177	Chaque repas doit inclure un dessert, il est important de se faire plaisir.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Débloque un besoin « Desserts » qui rend les colons plus heureux s'ils mangent régulièrement des desserts et du chocolat (nécessite des attentes modérées ou plus)\n - Débloque la culture du cacaoyer nain, une plante productrice de cacao plus efficace que l'arbre, cultivable en intérieur et en hydroponie\n - La colonie reçoit 15 chocolats au départ
+4178	gourmand
+4179	desserts
+4180	Le besoin de desserts représente l'envie de se gaver de délicieuses créations sucrées et coupables.
+4181	envie folle de dessert
+4182	J'ai terriblement envie de sucré... Je suis si fatigué... c'est ridicule, je ferais n'importe quoi pour un seul vermicelle en sucre.
+4183	envie de dessert
+4184	Je n'ai pas mangé de douceur depuis un moment. Une barre de chocolat ou une part de gâteau, c'est trop demander ?
+4185	aimerait un dessert
+4186	Et si on prenait un dessert ? Ça fait un moment...
+4187	rassasié
+4188	J'ai récemment mangé un dessert, c'était incroyable.
+4189	totalement rassasié
+4190	Je suis au paradis. Un paradis sucré, gras et délicieux.
+4191	cacaoyer nain
+4192	Un buisson bas qui produit du chocolat, génétiquement modifié pour sucrer lui-même sa production et pouvoir être planté dans presque n'importe quel récipient.
+4193	faire un dessert
+4194	Cible un repas pour le transformer en dessert.
+4195	boîte de pêche
+4196	Une petite boîte en métal remplie d'hameçons, de flotteurs et d'appâts variés, destinés à attirer les poissons petits et gros avant de les remonter avec la ligne et la canne.
+4197	pêche
+4198	experte
+4199	La pêche est la bonne voie ; l'élevage et l'agriculture ne le sont pas.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les pêcheurs experts peuvent attraper des poissons supplémentaires dans les zones de pêche. Ces « prises expertes » apportent deux fois plus de nutrition que les autres poissons de même taille.
+4200	découragée
+4201	Pourquoi élever des animaux terrestres ou chasser, perdre notre temps à les dresser et à les découper, alors que la mer nous donne toute la viande dont nous avons besoin ?
+4202	La pêche est l'une des activités les plus relaxantes et épanouissantes pour occuper son temps libre.\n\n<color=#E5E54C>Stats :</color>\n - Les colons gagnent des loisirs en pêchant.
+4203	culture de la pêche
+4204	Sereins et thérapeutiques, les lacs paisibles et les rivages ondoyants sont terriblement sous-estimés. Avec un peu de temps ou une ingénierie simple, rivières et océans peuvent remplir nos ventres de délicieux poissons.
+4205	pêche à la ligne
+4206	fabriquer une boîte de pêche
+4207	Fabriquer une boîte de pêche.
+4208	Fabrique une boîte de pêche.
+4209	lecture
+4210	a lu un livre
+4211	Il est important d'absorber chaque information possible, sinon comment apprendre ? La plupart des livres sont en plus très divertissants.
+4212	La lecture est une telle corvée. Nous n'en retenons rien.
+4213	a lu un livre
+4214	Lire un bon livre, c'est nourrir l'esprit.
+4215	Je déteste lire. On m'a forcé à lire ce livre et j'ai détesté chaque seconde.
+4216	écriture
+4217	vitesse d'écriture
+4218	a écrit un livre
+4219	Transmettre son savoir est un acte respectable. Les auteurs de ce monde et leurs héritiers seront ceux qui en hériteront, avec tous ses fruits.
+4220	A écrit un nouveau livre incroyable
+4221	Pourquoi écrire ce qui s'enseigne bien plus vite à l'oral ou par essais et erreurs ? Quelle perte de temps absolue.
+4222	A couché des mots impies sur le papier
+4223	L'écriture nous vient naturellement, nous écrivons vite et efficacement.
+4224	L'écriture est une corvée qui fait perdre du temps et demande un énorme effort.
+4225	a écrit un livre
+4226	J'ai réussi ! Je suis maintenant un auteur distingué.
+4227	auteur distingué
+4228	J'ai dû écrire un livre. Coucher ses pensées sur le papier est impie et répugnant.
+4229	écrivain de pensées
+4230	bibliothèque
+4231	Un lieu d'apprentissage est essentiel à notre communauté. Une belle collection de tomes merveilleux et d'étagères pleines emplira nos cœurs de joie.\n\n<color=#E5E54C>Effet en jeu :</color>\n - Les colons ont des malus / bonus d'humeur selon la taille des bibliothèques de la carte. Seules les bibliothèques au moins « correctes » en impressionnabilité comptent. Les bibliothèques doivent aussi être propres, sinon les colons se plaindront !
+4232	besoin d'une bibliothèque
+4233	Nous n'avons pas de lieu de savoir.
+4234	bibliothèque minable
+4235	Nous avons une bibliothèque, mais elle doit être au moins « correcte » !
+4236	bibliothèque sale
+4237	Nous avons une bibliothèque, mais elle est incroyablement sale. Nous ne sommes pas des animaux !
