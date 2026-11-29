@@ -1,0 +1,114 @@
+6429	Intervalle d'analyse en ticks
+6430	Le nombre de ticks entre deux analyses de tous les pions de la carte à la recherche d'opportunités d'exécution, de duel ou de lasso automatiques.\nDes valeurs élevées peuvent augmenter les FPS au détriment de la réactivité.
+6431	Bonus de létalité des pions alliés
+6432	Des valeurs positives donnent un bonus de létalité aux pions alliés (esclaves compris) dans les exécutions et duels, qui seront donc mortels plus souvent.
+6433	Bonus de capacité en duel des pions alliés
+6434	Des valeurs positives donnent un bonus de capacité en duel aux pions alliés (esclaves compris), qui gagneront donc plus souvent.
+6435	Distribution normale des duels
+6436	Des valeurs élevées rendent le résultat des duels moins dépendant de la capacité en duel et plus du hasard ; des valeurs basses font l'inverse.\n\nTechnique : c'est l'écart-type de la courbe de distribution normale du résultat des duels.
+6437	Avertir avant d'exécuter un allié
+6438	Évite d'exécuter accidentellement un pion allié en exigeant de maintenir [Maj] lors de sa sélection pour une exécution.
+6439	Envoyer des statistiques de patch anonymes
+6440	Quand un mod n'a pas de patch (permettant aux armes de corps à corps d'être animées), son ID est enregistré anonymement pour que l'auteur de ce mod sache qu'un patch est nécessaire. Les <b>seules</b> informations enregistrées sont : ID du mod, nom du mod, nombre d'armes.\nVous pouvez refuser en désactivant cette option.\nRemarque : aucun enregistrement n'a lieu au premier lancement du jeu avec ce mod.
+6441	Chance d'échec d'exécution (compétence basse)
+6442	La chance qu'une tentative d'exécution échoue, étourdissant l'attaquant et le laissant vulnérable un court instant.\nC'est la chance pour un pion avec 0 en corps à corps.\nAffecte tous les pions.
+6443	Chance d'échec d'exécution (compétence haute)
+6444	La chance qu'une tentative d'exécution échoue, étourdissant l'attaquant et le laissant vulnérable un court instant.\nC'est la chance pour un pion avec 20 en corps à corps.\nAffecte tous les pions.
+6445	Blessé
+6446	À terre
+6447	Tué
+6448	Raté !
+6449	Melee Animation : bagarre
+6450	Illustration créée par @No_Tables pour le mod Melee Animation.\nCe fond est dynamique, avec un effet de parallaxe.
+6451	Duel
+6452	En duel avec [OTHER].
+6453	Gagner un duel amical
+6454	Bat [OTHER] en duel !
+6455	Salut de duel
+6456	Salue avant un duel.
+6457	Exécute [OTHER].
+6458	Exécution : estocade
+6459	Exécution : échec
+6460	Exécution : coup de surin
+6461	Exécution : coup de massue
+6462	Exécution : gros coup de massue
+6463	Exécution : taille ascendante
+6464	Exécution : taille ascendante (double)
+6465	Exécution : taille haut et bas
+6466	Exécution : poignard acrobatique dans le dos
+6467	Exécution : lancer de lame
+6468	Exécution : coup de pied
+6469	Exécution : coup à la tête
+6470	Exécution : estocade après renversement
+6471	Exécution : passe
+6472	Exécution : tourbillon
+6473	Exécution : adieu la tête
+6474	Exécution : décapitation
+6475	Exécution : décapitation sautée
+6476	Exécution : coup de lance
+6477	Exécution : lancer sauté
+6478	Exécution : sable de poche !
+6479	assommé
+6480	en train d'être assommé
+6481	Résultat d'un assommage lors d'un combat au corps à corps.\nLa guérison se fait automatiquement avec le temps, ou un autre pion peut le soigner, même sans médicament.
+6482	en animation
+6483	lance une animation
+6484	se dirige vers TargetA pour l'exécuter.
+6485	fait un duel amical avec TargetA
+6486	regarde un duel : encourage TargetC
+6487	prend un pion au lasso
+6488	entraînement au duel
+6489	emplacement de lasso
+6490	Un lasso en tissu qui peut tirer des ennemis à portée de corps à corps depuis une certaine distance, ou mettre des alliés hors de danger.
+6491	Lasso en soie du diable
+6492	Un lasso en soie du diable qui peut tirer des ennemis à portée de corps à corps depuis une certaine distance, ou mettre des alliés hors de danger.\nPortée supérieure à celle d'un lasso normal.
+6493	Lasso en hypertissu
+6494	Un lasso en hypertissu qui peut tirer des ennemis à portée de corps à corps depuis une certaine distance, ou mettre des alliés hors de danger.\nPortée supérieure à celle d'un lasso en soie du diable.
+6495	emplacement de duel
+6496	Désigne un emplacement où peuvent avoir lieu des duels amicaux. Deux colons ayant des armes de corps à corps valides peuvent s'y affronter pour s'amuser et s'entraîner.
+6497	Distance max du lasso
+6498	La distance maximale à laquelle ce pion peut prendre un ennemi au lasso.\nDépend du type de lasso équipé.
+6499	Létalité au corps à corps
+6500	La létalité de ce pion lors des exécutions. Cette valeur représente la chance de tuer lors des animations d'exécution, y compris en gagnant un duel.
+6501	Capacité en duel
+6502	L'efficacité de ce pion en duel au corps à corps. Cette valeur est comparée à celle de l'adversaire et influence le résultat du duel.
+6503	Recharge du lasso
+6504	Le temps de recharge, en secondes, entre deux utilisations du lasso. Dépend du type de lasso et de l'état de santé du pion.
+6505	Recharge d'exécution
+6506	Le temps de recharge, en secondes, entre deux exécutions au corps à corps. Dépend de la compétence de corps à corps du pion et d'autres facteurs.
+6507	Vitesse de traction du lasso
+6508	La vitesse à laquelle le lasso attrape puis ramène un ennemi.\nDes valeurs élevées réduisent le temps pour attraper et tirer la cible à portée de corps à corps.\nCe n'est PAS la recharge du lasso.
+6509	a gagné un duel amical
+6510	J'ai gagné un duel amical contre {OTHERPAWN} !\nC'était un combat détendu, mais ça fait quand même du bien de gagner.
+6511	a perdu un duel amical
+6512	J'ai perdu un duel amical contre {OTHERPAWN}.\nC'est décevant de perdre, mais c'était un bon entraînement. Je l'aurai la prochaine fois !
+6513	Invocation mystique d'armes
+6514	Invoque une myriade d'armes d'origine inconnue pour empaler la cible.\nNe nécessite pas de ligne de vue, et le déluge d'armes tue la victime à coup sûr.\nCependant, un tel exploit psychique plonge l'invocateur dans un coma psychique pendant environ 2 jours.
+6515	Lame écarlate
+6516	Transpercer un ennemi unique avec la Lame écarlate, le tuant instantanément.
+6517	Lance ultrakill
+6518	Tuer une cible unique dans une animation complexe et stylée qui la projette dans les airs.\nTue toujours la cible.
+6519	Exécution : invocation mystique d'armes
+6520	Lance la compétence unique : invocation mystique d'armes
+6521	Oh oh...
+6522	Exécution : vous avez insulté ma dame
+6523	Exécution : Gáe Bulg
+6524	Une arme légendaire d'origine inconnue.\nSon porteur se sent obligé de porter un long manteau sombre et de répondre aux questions par un grognement. Certains trouvent cela troublant, mais personne ne peut nier son efficacité au combat.\nDébloque une animation de compétence spéciale unique et mortelle.
+6525	MUS
+6526	Ajoute divers styles d'objets d'exposition de musée.
+6527	Tas de poissons
+6528	Depuis le néolithique, la pêche a toujours joué un rôle important dans la production alimentaire humaine.
+6529	Étagère à poissons
+6530	Les anciens fabriquaient des filets de pêche en nouant de la toile grossière et du chanvre, ce qui a beaucoup amélioré leur efficacité.
+6531	Rames de bateau
+6532	Les rames sont apparues avec les canoës dès le néolithique.
+6533	Canoë
+6534	L'humanité a commencé avec les canoës, puis a créé les bateaux en bois et tous les types de navires actuels.
+6535	Poissons suspendus
+6536	Sur Terre, il existait au moins 12 000 espèces de poissons dans l'océan.
+6537	Bateau en bois
+6538	En ajoutant des planches de chaque côté du canoë et des renforts latéraux dans la coque, on obtient la forme initiale du bateau en bois.
+6539	Fruits de mer
+6540	Les fruits de mer comprennent les poissons, crevettes, crabes, coquillages, mollusques et d'autres catégories.
+6541	Caisse de poissons
+6542	La plupart des poissons contiennent 18 à 20 % de protéines, plus que la viande, la volaille, les œufs et le lait.

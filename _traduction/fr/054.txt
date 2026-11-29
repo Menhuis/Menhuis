@@ -1,0 +1,69 @@
+6360	Vitesse du lasso
+6361	Règle la vitesse <b>(pas le temps de recharge)</b> des lassos, pour attraper et tirer un ennemi plus ou moins vite.\nPlus la valeur est élevée, plus le lasso est rapide.\nAffecte tous les pions.
+6362	Remplissage max des bâtiments pour le traînage au lasso
+6363	Le pourcentage de « remplissage » maximal d'un bâtiment à travers lequel un pion peut être traîné au lasso.\nDes valeurs basses signifient que les pions ne peuvent <b>pas</b> être traînés à travers/par-dessus des abris partiels comme les sacs de sable ou les embrasures. À 100 %, le lasso peut tirer les pions à travers/par-dessus tout, sauf les murs et bâtiments entièrement pleins.
+6364	Exécutions et duels
+6365	Activer les exécutions
+6366	Active ou désactive entièrement le système d'exécution. Désactivé, aucun pion ne pourra jamais faire d'exécution et l'option disparaît de l'interface.
+6367	Exécution automatique
+6368	Si activé, vos pions exécuteront automatiquement les pions ennemis au combat, sans votre intervention.\nCela peut inclure l'utilisation opportuniste de leur lasso si l'option de lasso automatique est activée.\n\nCela ne change que le réglage <b>par défaut</b>. Il peut aussi être configuré pion par pion.
+6369	Les ennemis peuvent faire des exécutions
+6370	Les ennemis peuvent-ils effectuer des animations d'exécution ?
+6371	Intervalle moyen d'exécution automatique (alliés)
+6372	Temps moyen, en secondes, au bout duquel les pions alliés tentent de lancer une animation d'exécution sur l'ennemi qu'ils combattent.\nPar exemple, à 5, si votre pion combat au corps à corps, une animation d'exécution se déclenchera en moyenne au bout de 5 secondes.\nCela n'affecte pas le temps de recharge des exécutions, qui est une statistique propre à chaque pion.\n\nDes valeurs basses peuvent fortement affecter les performances sur les cartes peuplées.
+6373	Intervalle moyen d'exécution automatique (ennemis)
+6374	Temps moyen, en secondes, au bout duquel les pions ennemis tentent de lancer une animation d'exécution sur la cible qu'ils combattent.\nPar exemple, à 5, si un ennemi combat au corps à corps, une animation d'exécution se déclenchera en moyenne au bout de 5 secondes.\nCela n'affecte pas le temps de recharge des exécutions, qui est une statistique propre à chaque pion.\n\nDes valeurs basses peuvent fortement affecter les performances sur les cartes peuplées.
+6375	Les animaux peuvent être exécutés
+6376	Autorise l'exécution des animaux.\nVous êtes une mauvaise personne si vous activez ceci.
+6377	Modificateur de létalité des exécutions
+6378	Modificateur général de la létalité des animations d'exécution. Des valeurs élevées rendent les exécutions plus mortelles. Affecte tous les pions.
+6379	Exécutions non létales sur les alliés
+6380	Si activé, les animations d'exécution sur les pions alliés ne sont jamais létales, quels que soient les autres réglages.\nLes prisonniers et les esclaves sont considérés comme alliés.\n\nUtile pour arrêter une crise mentale ou une révolte de prisonniers sans bain de sang.
+6381	Efficacité des armures contre les exécutions
+6382	Multiplicateur de l'efficacité des armures dans le calcul du résultat des exécutions.\nDes valeurs basses réduisent l'effet de l'armure, des valeurs élevées le renforcent.\nMettez 0 % pour ignorer l'armure.
+6383	Les exécutions peuvent détruire des parties du corps
+6384	Si activé, les exécutions peuvent détruire des parties vitales précises, comme le cœur ou la tête.\nSi désactivé, le pion est simplement tué par « magie » (aucune partie précise n'est touchée).\nRemarque : désactivé, le journal de combat ne fonctionne pas correctement pour l'exécution et affiche un message par défaut : « <i>nom a été tué.</i> »
+6385	Influence de la compétence sur la recharge d'exécution
+6386	L'influence de la compétence de corps à corps sur le temps de recharge des exécutions.\nUne meilleure compétence réduit la recharge ; cette valeur augmente ou diminue cet effet.\nMettez 0 % pour ne pas tenir compte de la compétence.\n\nRemarque : n'affecte que les pions alliés.
+6387	Facteur de recharge d'exécution (alliés)
+6388	Règle le temps de recharge des exécutions pour les pions alliés. Des valeurs basses réduisent la recharge. Le temps final est visible dans les statistiques du pion.
+6389	Facteur de recharge d'exécution (ennemis)
+6390	Règle le temps de recharge des exécutions pour les pions hostiles. Des valeurs basses réduisent la recharge. Le temps final est visible dans les statistiques du pion.
+6391	Durée minimale des duels
+6392	Le nombre minimal d'attaques dans un duel. N'affecte que la durée de l'animation, pas le résultat du duel.
+6393	Durée maximale des duels
+6394	Le nombre maximal d'attaques dans un duel. N'affecte que la durée de l'animation, pas le résultat du duel.
+6395	Recharge des duels amicaux
+6396	Le temps de recharge, en secondes, après un duel amical pendant lequel un nouveau duel amical ne peut pas commencer.
+6397	Visuels
+6398	Afficher les mains
+6399	Les mains des pions doivent-elles être affichées tenant les armes de corps à corps ?
+6400	Effet de dégâts
+6401	Active ou désactive l'effet de dégâts dans les animations.\nC'est normalement une petite giclée de sang temporaire.
+6402	Sang (saleté)
+6403	Active ou désactive l'apparition de sang dans les animations.\nLe sang est une saleté qui doit être nettoyée. Inclut le sang moddé et le sang des mécanoïdes (huile).
+6404	Mode de décalage des cadavres
+6405	Pour que l'animation s'enchaîne parfaitement avec le jeu normal, les exécutions laissent le cadavre de la victime dans des positions et rotations non vanilla.\nCe décalage peut prêter à confusion, car le cadavre n'occupe plus le centre de la case.\n<b>Remarque :</b> les cadavres décalés sont réinitialisés après un rechargement.
+6406	Vitesse des animations de déplacement
+6407	Change la vitesse des animations de déplacement.\nDes valeurs élevées l'augmentent. C'est un changement purement visuel, qui ne change évidemment pas la vitesse de déplacement du pion.
+6408	Accélérer l'animation quand les attaques sont rapides
+6409	Si activé, la vitesse des animations d'attaque au corps à corps est automatiquement augmentée pour correspondre à la vitesse de corps à corps du pion.\nSinon, la vitesse ne change jamais, mais l'animation peut être interrompue par la suivante avant d'être finie.\nC'est un changement purement visuel qui n'affecte pas le combat.
+6410	Intervalle moyen des animations au repos
+6411	Les pions debout avec leur arme sortie (par exemple mobilisés) jouent parfois une animation où ils font tournoyer leur arme, font des moulinets, etc.\nCette option contrôle le temps moyen, en secondes, entre ces animations.\nMettez 0 pour les désactiver complètement.
+6412	Durée de la pause à l'impact
+6413	Lors d'une attaque normale au corps à corps, l'animation marque une très brève pause au moment où l'arme touche la cible.\nCela permet de savoir si l'attaque a porté et donne plus de <i>punch</i> visuel au coup.\nCe réglage change la durée de cette pause ou la désactive. C'est un changement purement visuel qui n'affecte pas le combat.
+6414	Couleur des traînées d'arme
+6415	La couleur de base des traînées d'arme. Avec un alpha à 0, les traînées sont désactivées.
+6416	Longueur des traînées d'arme
+6417	Multiplicateur de la longueur des traînées d'arme. À 0 %, les traînées sont désactivées.
+6418	Afficher les noms pendant l'animation
+6419	Si activé, le nom des pions est affiché sous eux, comme dans le jeu de base.\nSinon, le nom n'est pas affiché, pour une animation plus cinématographique.
+6420	Afficher le texte du résultat d'exécution
+6421	Active ou désactive le texte qui affiche le résultat d'une exécution (blessé, à terre ou tué) pendant l'animation.
+6422	Performances
+6423	Threads de traitement max
+6424	Le nombre maximal de threads CPU utilisés pour traiter les pions pour les exécutions et lassos automatiques.\nÀ 0, le nombre est déterminé automatiquement selon votre CPU ; à 1, le traitement multithread est désactivé.\nMettez 1 si vous avez une avalanche d'erreurs causée par un conflit de mods, mais les performances baisseront nettement.
+6425	Calculs matriciels multithread
+6426	Si activé, plusieurs threads CPU calculent les transformations matricielles complexes nécessaires aux animations.\nLe nombre de threads est défini par le réglage Threads de traitement max.
+6427	Masquage hors écran
+6428	Si activé, les animations hors écran ne sont pas dessinées pour gagner du temps et des FPS.\nCette option n'existe qu'au cas où ce masquage provoquerait des bugs inattendus.
