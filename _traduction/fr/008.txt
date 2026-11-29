@@ -1,0 +1,110 @@
+860	Multiplie par 10 l'effet de ralentissement
+861	Les pièges ne ralentissent pas
+862	Supprime le ralentissement causé par les pièges actifs
+863	L'immunité aux pièges compte
+864	Une entité immunisée contre les pièges l'est aussi contre ceux-ci
+865	Les entités immunisées connaissent les pièges
+866	Une entité immunisée contre les pièges les connaît et essaie de les éviter
+867	Vitesse de réarmement
+868	Nombre de ticks pour réarmer un piège
+869	piège à poids réarmable
+870	Un poids hérissé de pointes suspendu à un déclencheur délicat. Quand la victime touche le déclencheur, le poids se libère et lui tombe sur la tête ou le torse.
+871	réarme la cible.
+872	réarmer les pièges
+873	réarmer
+874	Réarmer
+875	Réarmeur
+876	Réarmement du piège
+877	Réarmer les pièges utilisés
+878	pièges réarmés
+879	Le nombre de pièges que j'ai réarmés.
+880	(Cette recette ne peut pas avoir de surplus car elle a plusieurs ingrédients.)
+881	Personnes pour la commande :
+882	Modifier qui compte comme personne
+883	Utiliser comme compteur de personnes
+884	Un par colon + X
+885	X par colon
+886	Avec surplus
+887	Un par esclave + X
+888	X par esclave
+889	Un par personne (+ X)
+890	X par personne
+891	Valeur nutritive de l'herbe : {0} %
+892	Chance de détruire une touffe d'herbe en la mangeant : {0} %
+893	Dégâts infligés à une culture selon la part consommée par rapport au rendement : {0} %
+894	{0}, équipé par {1}, s'est entièrement détérioré.
+895	Cette arme se détériore après un certain nombre de tirs.
+896	Tirs restants : {0}
+897	pelle
+898	L'un des outils les plus polyvalents du soldat, la pelle de tranchée est une arme simple mais efficace. Avec son manche solide et sa lame lourde et affûtée, elle sert aussi bien à creuser une tranchée qu'à assommer un ennemi.
+899	manche
+900	tranchant
+901	matraque
+902	Une matraque robuste et lestée servant à neutraliser et à contrôler les foules. Sa construction dense inflige de violents traumatismes contondants. Elle est appréciée des forces de police et de sécurité pour les interventions non létales (et parfois létales).
+903	couteau de combat
+904	Outil raffiné et mortel, le couteau de combat militaire a pris de nombreuses formes, mais le principe est toujours le même : un manche pour une prise sûre et un tranchant pour couper et percer, optimisé pour le champ de bataille.
+905	lame
+906	marteau
+907	Une arme simple à une main avec une tête lourde, conçue pour écraser les ennemis par des coups puissants. Utiliser un marteau augmente légèrement la vitesse de construction.
+908	hache de guerre
+909	Une lourde hache à deux mains conçue pour fendre les ennemis. Sa large lame tranchante inflige des dégâts dévastateurs, et sa masse permet des coups puissants mais lents.
+910	hache d'armes
+911	Une arme d'hast polyvalente dotée d'une tête de hache tranchante et d'une pointe arrière, conçue pour porter des coups rapides et décisifs aux ennemis en armure. Son allonge permet de frapper des ennemis bien plus éloignés.
+912	hampe
+913	pointe
+914	hachette
+915	Une petite hache à une main conçue pour des coups rapides et répétés. Sa légèreté et son manche court permettent de frapper vite. Utiliser une hachette augmente légèrement le rendement des récoltes.
+916	lance-roquettes
+917	Un lance-roquettes à usage unique tirant une énorme ogive explosive. Lent à viser et doté d'une portée minimale importante à cause de sa puissance, il excelle contre les structures, les mécanoïdes et les ennemis en armure. Encombrant, à usage unique et terriblement destructeur, c'est une vision rare et effrayante au combat.
+918	canon
+919	roquette
+920	arc à poulies
+921	Un arc de chasse à poulies compact et sophistiqué. Son système de cames emmagasine beaucoup d'énergie, ce qui offre une précision supérieure et lance des flèches perforantes à grande vitesse. Sa discrétion sonore le rend idéal pour la chasse furtive.
+922	branche
+923	flèche d'arc à poulies
+924	balle de revolver lourd
+925	revolver lourd
+926	Un revolver massif de gros calibre, conçu pour porter un seul coup dévastateur. Sa carcasse lourde et son long canon absorbent l'énorme recul, ce qui le rend lent à dégainer mais très efficace pour abattre des cibles grâce à ses munitions puissantes et perforantes.
+927	poignée
+928	balle de pistolet de combat
+929	pistolet de combat
+930	Un pistolet semi-automatique moderne à culasse non calée, conçu pour le combat rapproché. Il peut tirer rapidement pour une létalité supérieure à courte portée et il est un peu plus précis que les pistolets automatiques standards.
+931	décharge de fusil à pompe
+932	fusil à canon scié
+933	Un fusil à double canon compact, à crosse et canons raccourcis. Conçu pour le combat rapproché, il tire une décharge dévastatrice très dispersée à très courte portée, ce qui en fait une terrifiante arme d'embuscade.
+934	crosse
+935	grenade à fragmentation
+936	lance-grenades
+937	Un lance-grenades léger à chargement par la culasse qui tire des grenades à fragmentation à moyenne distance, infligeant des dégâts dans un petit rayon d'explosion.
+938	lance-flammes
+939	Une arme incendiaire portative spécialisée. Elle projette un jet de carburant brûlant qui s'enflamme au contact, propageant rapidement les flammes à courte et moyenne portée. Très efficace contre les cibles sans armure, idéale pour nettoyer les espaces clos ou brûler les abris inflammables.
+940	balle de fusil semi-automatique
+941	fusil semi-automatique
+942	Un fusil semi-automatique robuste conçu pour un tir rapide et contrôlé à moyenne et longue portée. Son mécanisme permet une cadence bien supérieure à celle des fusils à verrou, ce qui le rend idéal pour maintenir une pression constante sur l'ennemi.
+943	balle de carabine à levier
+944	carabine à levier
+945	Un fusil de chasse traditionnel à mécanisme à levier. Il offre une puissance de feu modérée, une précision correcte et un second tir plus rapide qu'un fusil à verrou, ce qui en fait une arme fiable à moyenne portée.
+946	balle de pistolet-mitrailleur léger
+947	pistolet-mitrailleur léger
+948	Un petit pistolet-mitrailleur léger conçu pour la maniabilité en combat rapproché. Il tire des rafales rapides de petit calibre, très efficaces à courte portée, mais perd vite en précision avec la distance.
+949	balle de pistolet-mitrailleur
+950	pistolet-mitrailleur
+951	Un pistolet-mitrailleur moderne à chargeur, conçu pour un feu écrasant en combat rapproché. Il tire de longues rafales de petit calibre, sacrifiant la précision à longue portée au profit d'une puissance de feu brute à bout portant.
+952	balle de mitrailleuse lourde
+953	mitrailleuse lourde
+954	Une mitrailleuse lourde à emprunt de gaz. Sa carcasse massive et son long canon la rendent extrêmement lourde et lente à manier, mais elle tire de longues rafales dévastatrices de gros calibre, conçues pour neutraliser et déchiqueter les cibles blindées et les groupes d'ennemis.
+955	balle de fusil réglementaire
+956	fusil réglementaire
+957	Un fusil d'assaut polyvalent et robuste, très utilisé dans la galaxie par les milices et les mercenaires.\n\nMoins puissant qu'un fusil d'assaut, mais tire des rafales de 4 coups.
+958	balle de fusil de combat
+959	fusil de combat
+960	Un fusil à emprunt de gaz conçu pour des tirs puissants et précis à moyenne et longue portée. Il utilise un calibre plus lourd qu'un fusil d'assaut standard, sacrifiant la taille des rafales au profit de dégâts et d'une pénétration supérieurs.
+961	balle de carabine
+962	carabine
+963	Un fusil d'assaut polyvalent à emprunt de gaz, légèrement raccourci et allégé pour une meilleure maniabilité. Il tire de longues rafales de calibre intermédiaire, avec une bonne précision à courte et moyenne portée mais une précision moindre à longue distance.
+964	balle de fusil de précision
+965	fusil de précision
+966	Un fusil semi-automatique spécialisé. Il tire une munition puissante plus rapide que celle d'un fusil d'assaut standard, offrant un excellent équilibre entre précision à longue portée et cadence de tir.
+967	obus à impact antimatériel
+968	fusil antimatériel
+969	Un fusil à verrou dévastateur de gros calibre, conçu pour attaquer les positions fortifiées et les cibles blindées. Il tire une munition exceptionnellement grosse, aux dégâts et à la pénétration supérieurs à très longue portée. À cause de son poids et de son recul, il est physiquement exigeant et demande une longue visée avant de pouvoir tirer avec précision.
